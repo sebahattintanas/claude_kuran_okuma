@@ -115,6 +115,10 @@ BAGLAR = {"AS_araf": [
  {'bag': '3:99 → 7:86', 'kural': "okuma — ölçüm xref 3:99; lemma dizisi eşi 'dizi 7 86 6 11'; en uzun ortak lemma dizisi 'sadde 'an sebîl allâh men âmene' (dizi 7 86 6 11)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '27:14 → 7:86', 'kural': "okuma — ölçüm xref 27:14; lemma dizisi eşi 'dizi 7 86 21 24'; en uzun ortak lemma dizisi 'keyfe kâne 'âqibe mufsid' (dizi 7 86 21 24)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '10:109 → 7:87', 'kural': "okuma — harekesiz 've huve xayru'l-hâkimîn'; sayım 'say 7:87 17-19'; en uzun ortak lemma dizisi 'sabera hattâ hakeme allâh' (dizi 7 87 12 15)", 'not': 'kalıp eşi (sayım).'},
+ # blok 88-89
+ {'bag': '81:29 → 7:89', 'kural': "okuma — harekesiz 'illâ en yeşâ'e'llâhu'; sayım 'say 7:89 21-24'; en uzun ortak lemma dizisi 'illâ en şâ'e allâh rabb' (dizi 7 89 21 25)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '10:85 → 7:89', 'kural': "okuma — harekesiz ''ala'llâhi tevekkelnâ rabbene'; sayım 'say 7:89 31-34'; en uzun ortak lemma dizisi ''alâ allâh tevekkel rabb' (dizi 7 89 31 34)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '5:25 → 7:89', 'kural': "okuma — harekesiz 'beynenâ ve beyne'; sayım 'say 7:89 36-37'; en uzun ortak lemma dizisi 'beyn beyn qavm' (dizi 7 89 36 38)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
