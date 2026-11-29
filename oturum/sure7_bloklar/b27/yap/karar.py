@@ -1,0 +1,17 @@
+KARAR.update({
+ 'aç-': "'aç-' ← 'fetahnâ', 'tufettehu', 'yubdiye': farklı lemma ve kök (فتح, بدو) — çakışma — tam okuma sonu",
+ 'getir-': "'getir-' ← ''tinâ', 'beddelnâ', 'ci'nâ', 'i'tinâ': farklı lemma ve kök (أتي, بدل, جيأ; 'bi' ile) — çakışma — tam okuma sonu",
+ 'sakın-': "'sakın-' ← 'tetteqû', 'tetteqûn', 'ttaqâ', 'tteqav': bir lemma ('itteqâ'; morph LEM eşit) — çakışma değil",
+ 'yakala-': "'yakala-' ← 'exazet', 'exaznâ', 'ye'xuze': bir lemma ('exaze'; morph LEM eşit) — çakışma değil",
+ 'yer': "'yer' ← 'ard', 'haysu', 'mekân': farklı lemma ve kök (أرض, حيث, كون) — çakışma — tam okuma sonu",
+ 'dokun-': "'dokun-' ← 'messe', 'temessû': bir lemma ('messe'; morph LEM eşit) — çakışma değil",
+ 'halk': "'halk' ← 'ashâb', 'ehl': farklı lemma ve kök (صحب, أهل) — çakışma — tam okuma sonu",
+ 'kazan-': "'kazan-' ← 'teksibûn', 'yeksibûn': bir lemma ('kesebe'; morph LEM eşit) — çakışma değil",
+ 'kötülük': "'kötülük' ← 'seyyi'e', 'sû'': farklı lemma, bir kök (سوأ) — çakışma — tam okuma sonu",
+ 'sıkıntı': "'sıkıntı' ← 'darrâ'' (ضرر), 'harac' (حرج): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'yalvar-': "'yalvar-' ← 'tadarru'', 'yeddarra'ûn': farklı lemma, bir kök (ضرع) — çakışma — tam okuma sonu",
+ 'KÖK gönder-': "KÖK 'gönder-' ← 'gönder-' (رسل; 'erselnâ', 'ursile', 'ursiltu', 'yursilu'), 'gönderilmiş' (رسل; 'mursel'): farklı lemma, bir kök (رسل) — çakışma — tam okuma sonu",
+ 'KÖK sakın-': "KÖK 'sakın-' ← 'sakın-' (وقي; 'tetteqû', 'tetteqûn', 'ttaqâ', 'tteqav'), 'sakınma' (وقي; 'taqvâ'): farklı lemma, bir kök (وقي) — çakışma — tam okuma sonu",
+ 'KÖK yer-': "KÖK 'yer-' ← 'kalacak yer' (قرر; 'musteqarr'), 'yer' (أرض; 'ard'; حيث; 'haysu'; كون; 'mekân'), 'yerilmiş' (ذأم; 'mez'ûm'), 'çirkin yer' (سوأ; 'sev'e'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK ol-': "KÖK 'ol-' ← 'farkında ol-' (شعر; 'yeş'urûn'), 'hak ol-' (حقق; 'haqqa'), 'kötü ol-' (خبث; 'xabuse'), 'ol-' (كون; 'kunnâ', 'kunte', 'kuntum', 'kâne', 'kânet', 'kânû', 'nekûnenne', 'tekûnâ', 'yekun', 'yekûnu'), 'yüce ol-' (برك; 'tebâraka'): farklı lemma ve kök — çakışma — tam okuma sonu",
+})
