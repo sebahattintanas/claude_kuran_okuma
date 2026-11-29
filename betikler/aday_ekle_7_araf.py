@@ -123,6 +123,10 @@ BAGLAR = {"AS_araf": [
  {'bag': '11:67 → 7:91', 'kural': "okuma — ölçüm xref 11:67; lemma dizisi eşi 'dizi 7 91 3 6'; en uzun ortak lemma dizisi 'esbaha fî dâr câsim' (dizi 7 91 3 6)", 'not': 'lemma dizisi eşi (sayım).'},
  {'bag': '11:94 → 7:91', 'kural': "okuma — ölçüm xref 11:94; lemma dizisi eşi 'dizi 7 91 3 6'; en uzun ortak lemma dizisi 'esbaha fî dâr câsim' (dizi 7 91 3 6)", 'not': 'lemma dizisi eşi (sayım).'},
  # blok 94-96
+ # blok 97-102
+ {'bag': '10:13 → 7:101', 'kural': "okuma — harekesiz 'rusuluhum bi'l-beyyinâti'; sayım 'say 7:101 9-10'; en uzun ortak lemma dizisi 'câ'e rasûl beyyine mâ kâne âmene' (dizi 7 101 8 13)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '10:74 → 7:101', 'kural': "okuma — ölçüm xref 10:74; lemma dizisi eşi 'dizi 7 101 10 15'; en uzun ortak lemma dizisi 'beyyine mâ kâne âmene mâ kezzebe' (dizi 7 101 10 15)", 'not': 'lemma dizisi eşi (sayım).'},
+ {'bag': '10:74 → 7:100', 'kural': "okuma — lemma dizisi eşi 'dizi 7 100 14 16'; en uzun ortak lemma dizisi 'tabe'a 'alâ qalb' (dizi 7 100 14 16)", 'not': 'lemma dizisi eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

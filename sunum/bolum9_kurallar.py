@@ -120,6 +120,10 @@ for b in BAG:
         elif not any(em in liste(k) for k in ks): H.append("(3) bag %s: '%s' listesinde emsal yok — kural ölçüm xref adıyla yazılır" % (b['bag'], ks[0]))
     elif 'ölçüm xref' in b['kural']:
         if not re.search(r'→ [^·|]*\b%s\b' % re.escape(em), olc[a - A]): H.append('(3) bag %s ölçüm xref satırında emsal yok' % b['bag'])
+    elif re.search(r"lemma dizisi eşi '(dizi %d %d \d+ \d+)'" % (S, a), b['kural']):  # sûre 7 bölüm 10 kapanışı: xref'siz ve harekesiz eşsiz emsal bağı lemma dizisiyle
+        k_ = re.search(r"lemma dizisi eşi '(dizi %d %d \d+ \d+)'" % (S, a), b['kural']).group(1)
+        if k_ not in BLK: H.append("(3) bag %s lemma dizisi koşusu yok ('%s')" % (b['bag'], k_))
+        elif em not in liste(k_): H.append("(3) bag %s: '%s' listesinde emsal yok" % (b['bag'], k_))
     else: H.append("(3) bag %s kuralı ne kalıp ne ölçüm xref" % b['bag'])
 print('(3) bağ: %d' % len(BAG))
 # (4) R5 gerekçe
