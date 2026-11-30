@@ -1,7 +1,7 @@
 # sûre 7 bölüm 11 kapanış denetimi araç kuralları (bekleyen_ariza_7_b31.txt 2. öğe) — salt okur:
 #  (1) FAIL_FIILDEN_SONRA: "fiil uyumu; … N. kelime — fail M. kelime" kaydında M > N (fail fiilin ardında; önceki ada giden gizli zamir 'adsız; gönderge' ile yazılır)
 #  (2) FAIL_NOM: "fiil uyumu; … — fail M. kelime" kaydında M. kelime morph'ta NOM taşır
-#  (3) TAKDIR_ICINDE_CELISKI: aynı ayetin seg notlarında "('W' içinde" alıntısı ile "'W' takdiri" bir arada geçmez
+#  (3) TAKDIR_ICINDE_CELISKI: bir ayetin seg notlarında "('W' içinde" alıntısı ile "'W' takdiri" bir arada geçmez
 #  (4) BAG_SINIF_HAREKESIZ: bag kaydı 'lemma dizisi eşi 'dizi S a i j'' iken eş aralığın harekesiz sayımı ('say S:a i-j') emsali listeliyorsa bağ harekesiz kalıpla kurulur
 #  (5) ADDR_DIST: ◇ kip kaydında 'ADDR' anılan kelimede morph DIST parçası varsa 'DIST' de anılır
 # kullanım (/home/claude'dan): python3 sunum/bolum47_kurallar.py A B NN
