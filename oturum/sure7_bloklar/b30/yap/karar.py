@@ -1,0 +1,15 @@
+KARAR.update({
+ 'at-': "'at-' ← 'elqav', 'elqâ', 'elqû', 'tulqiye': bir lemma ('elqâ'; morph LEM eşit) — çakışma değil",
+ 'getir-': "'getir-' ← ''ti', ''tinâ', 'beddelnâ', 'ci'nâ', 'ci'te', 'ci'tu', 'câ'û', 'i'tinâ', 'ye'tû': farklı lemma ve kök (أتي, بدل, جيأ; 'bi' ile) — çakışma — tam okuma sonu",
+ 'göz': "'göz' ← ''ayn', 'basar': farklı lemma ve kök (عين, بصر) — çakışma — tam okuma sonu",
+ 'iste-': "'iste-' ← 'tebğûne', 'yebğûne', 'yurîdu': farklı lemma ve kök (بغي, رود) — çakışma — tam okuma sonu; önceki karar (blok 24: çakışma sayılmamıştı), gerekçe: 'yurîdu' (رود) gruba katıldı",
+ 'ol-': "'ol-' ← 'kunnâ', 'kunte', 'kuntum', 'kâne', 'kânet', 'kânû', 'nekûne', 'nekûnenne', 'tekûnâ', 'yekun', 'yekûnu': bir lemma ('kâne'; morph LEM eşit) — çakışma değil",
+ 'yakın': "'yakın' ← 'muqarrab', 'qarîb': farklı lemma, bir kök (قرب) — çakışma — tam okuma sonu",
+ 'yurt': "'yurt' ← 'ard', 'dâr': farklı lemma ve kök (أرض, دور) — çakışma — tam okuma sonu",
+ 'çıkar-': "'çıkar-' ← 'axrace', 'exracnâ', 'exricû', 'nuxrice', 'nuxricu', 'tuxracûn', 'yuxrice': bir lemma ('axrace'; morph LEM eşit) — çakışma değil",
+ 'şehir': "'şehir' ← 'medâ'in', 'qarye': farklı lemma ve kök (مدن, قري) — çakışma — tam okuma sonu",
+ 'KÖK at-': "KÖK 'at-' ← 'at-' (لقي; 'elqav', 'elqâ', 'elqû', 'tulqiye'), 'atan' (لقي; 'mulqî'): farklı lemma, bir kök (لقي) — çakışma — tam okuma sonu",
+ 'KÖK gel-': "KÖK 'gel-' ← 'ağır gel-' (ثقل; 'sequlet'), 'galip gelen' (غلب; 'ğâlib'), 'gel-' (جيأ, أتي; 'ci'te', 'câ'e', 'câ'et', 'ye'tiye', 'ye'tiyenne', 'ye'tî', 'âtiyenne'), 'hafif gel-' (خفف; 'xaffet'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK çıkar-': "KÖK 'çıkar-' ← 'çekip çıkar-' (نزع; 'neza'a'), 'çıkar-' (خرج; 'axrace', 'exracnâ', 'exricû', 'nuxrice', 'nuxricu', 'tuxracûn', 'yuxrice'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK ol-': "KÖK 'ol-' ← 'emin ol-' (أمن; 'emine', 'eminû', 'ye'menu'), 'farkında ol-' (شعر; 'yeş'urûn'), 'hak ol-' (حقق; 'haqqa'), 'kötü ol-' (خبث; 'xabuse'), 'ol-' (كون; 'kunnâ', 'kunte', 'kuntum', 'kâne', 'kânet', 'kânû', 'nekûne', 'nekûnenne', 'tekûnâ', 'yekun', 'yekûnu'), 'yüce ol-' (برك; 'tebâraka'): farklı lemma ve kök — çakışma — tam okuma sonu",
+})

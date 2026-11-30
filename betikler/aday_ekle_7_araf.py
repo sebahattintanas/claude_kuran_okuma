@@ -135,6 +135,15 @@ BAGLAR = {"AS_araf": [
  {'bag': '26:33 → 7:108', 'kural': "okuma — ölçüm xref 26:33; harekesiz 've neza'a yedehû fe-izâ hiye beydâ'u li'n-nâzirîn'; sayım 'say 7:108 1-6'; en uzun ortak lemma dizisi 'neza'a yed izâ _ ebyad nâzir' (dizi 7 108 1 6)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '26:33 → 7:107', 'kural': "okuma — harekesiz 'fe-izâ hiye'; sayım 'say 7:107 3-4'; en uzun ortak lemma dizisi 'izâ _' (dizi 7 107 3 4)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '26:32 → 7:108', 'kural': "okuma — harekesiz 'fe-izâ hiye'; sayım 'say 7:108 3-4'; en uzun ortak lemma dizisi 'izâ _' (dizi 7 108 3 4)", 'not': 'kalıp eşi (sayım).'},
+ # blok 109-116
+ {'bag': '26:35 → 7:110', 'kural': "okuma — ölçüm xref 26:35; harekesiz 'yurîdu en yuxricekum min ardikum'; sayım 'say 7:110 1-5'; en uzun ortak lemma dizisi 'erâde en exrece min ard' (dizi 7 110 1 5)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '20:63 → 7:110', 'kural': "okuma — ölçüm xref 20:63; lemma dizisi eşi 'dizi 7 110 1 5'; en uzun ortak lemma dizisi 'erâde en exrece min ard' (dizi 7 110 1 5)", 'not': 'lemma dizisi eşi (sayım).'},
+ {'bag': '26:36 → 7:111', 'kural': "okuma — ölçüm xref 26:36; harekesiz 'ercih ve exâhu'; sayım 'say 7:111 2-3'; en uzun ortak lemma dizisi 'qâle turcî ax' (dizi 7 111 1 3)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '26:53 → 7:111', 'kural': "okuma — ölçüm xref 26:53; harekesiz 'fi'l-medâ'ini hâşirîn'; sayım 'say 7:111 5-7'; en uzun ortak lemma dizisi 'fî medâ'in hâşir' (dizi 7 111 5 7)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '10:79 → 7:112', 'kural': "okuma — ölçüm xref 10:79; lemma dizisi eşi 'dizi 7 112 1 4'; en uzun ortak lemma dizisi 'etâ kull sâhir 'alîm' (dizi 7 112 1 4)", 'not': 'lemma dizisi eşi (sayım).'},
+ {'bag': '26:41 → 7:113', 'kural': "okuma — ölçüm xref 26:41; harekesiz 'lenâ le-ecran in kunnâ nahnu'l-ğâlibîn'; sayım 'say 7:113 6-11'; en uzun ortak lemma dizisi 'inne _ ecr in kâne _ ğâlib' (dizi 7 113 5 11)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '26:42 → 7:114', 'kural': "okuma — harekesiz 'qâle na'am ve innekum'; sayım 'say 7:114 1-3'; en uzun ortak lemma dizisi 'qâle na'am inne' (dizi 7 114 1 3)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '20:65 → 7:115', 'kural': "okuma — ölçüm xref 20:65; harekesiz 'immâ en tulqiye'; sayım 'say 7:115 3-5'; en uzun ortak lemma dizisi 'qâle mûsâ immâ en elqâ immâ en kâne' (dizi 7 115 1 8)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
