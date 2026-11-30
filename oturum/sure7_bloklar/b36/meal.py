@@ -1,0 +1,2 @@
+M={142:"Mûsâ ile otuz gece için sözleştik ve onu on ile tamamladık; böylece Rabbinin buluşma vakti kırk gece olarak tamamlandı. Mûsâ kardeşi Hârûn'a dedi ki: Kavmimin içinde yerime geç ve ıslah et; bozguncuların yoluna uyma.",
+143:"Mûsâ buluşma vaktimize gelip Rabbi onunla konuşunca dedi ki: Rabbim, bana göster, sana bakayım. Dedi ki: Beni asla göremezsin; fakat dağa bak, eğer o yerinde durursa o zaman beni göreceksin. Rabbi dağa tecelli edince onu darmadağın kıldı ve Mûsâ bayılıp düştü. Ayılınca dedi ki: Seni tenzih ederim; sana tövbe ettim ve ben inananların öncüsüyüm."}

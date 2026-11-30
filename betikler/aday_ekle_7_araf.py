@@ -172,6 +172,9 @@ BAGLAR = {"AS_araf": [
  {'bag': '11:16 → 7:139', 'kural': "okuma — ölçüm xref 11:16; harekesiz 've bâtılun mâ kânû ya'melûn'; sayım 'say 7:139 7-10'; en uzun ortak lemma dizisi 'fî bâtıl mâ kâne 'amile' (dizi 7 139 6 10)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '2:49 → 7:141', 'kural': "okuma — ölçüm xref 2:49; harekesiz 've yestahyûne nisâ'ekum'; sayım 'say 7:141 11-12'; en uzun ortak lemma dizisi 'ibn yestahyî nisâ' fî zâ belâ' min rabb 'azîm' (dizi 7 141 10 18)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '14:6 → 7:141', 'kural': "okuma — ölçüm xref 14:6; harekesiz 've yestahyûne nisâ'ekum'; sayım 'say 7:141 11-12'; en uzun ortak lemma dizisi 'ibn yestahyî nisâ' fî zâ belâ' min rabb 'azîm' (dizi 7 141 10 18)", 'not': 'kalıp eşi (sayım).'},
+ # blok 142-143
+ {'bag': '3:38 → 7:143', 'kural': "okuma — ölçüm xref 3:38; harekesiz 'rabbuhû qâle rabbi'; sayım 'say 7:143 6-8'; en uzun ortak lemma dizisi 'rabb qâle rabb' (dizi 7 143 6 8)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '2:260 → 7:143', 'kural': "okuma — ölçüm xref 2:260; harekesiz 'rabbi erinî'; sayım 'say 7:143 8-9'; en uzun ortak lemma dizisi 'rabb eray' (dizi 7 143 8 9)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

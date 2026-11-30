@@ -1619,7 +1619,7 @@ KARAR = {
     '6:165:20': 'ilahi',  # 've innehû le-ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Rab)
     '6:165:21': 'ilahi',  # 've innehû le-ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Rab; morph ADJ ile 'ğafûr'un sıfatı)
     # sure 7 blok 1-5
-    '7:2:13': 'degil',  # 've zikrâ li'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (inanan insanlar)
+    '7:2:13': 'degil',  # 've zikrâ li'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (inananların öncüsü — Mûsâ'nın kendi nitelemesi)
     '7:3:11': 'degil',  # 've lâ tettebi'û min dûnihî evliyâ'' — esmâ adı esmâ dışı göndergeyle → degil (O'ndan başka edinilen dostlar)
     # sure 7 blok 14-18
     '7:17:15': 'degil',  # 've lâ tecidu ekserahum şâkirîn' — esmâ adı esmâ dışı göndergeyle → degil (şükreden insanlar)
@@ -1663,4 +1663,7 @@ KARAR = {
     '7:132:12': 'degil',  # 'bi-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (Firavun kavminin olumsuz nitelemesi)
     # sure 7 blok 134-137
     # sure 7 blok 138-141
+    # sure 7 blok 142-143
+    '7:143:40': 'degil',  # 'evvelu'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (inananların öncüsü — Mûsâ'nın kendi nitelemesi)
+    '7:143:41': 'degil',  # 'evvelu'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (inananların öncüsü — Mûsâ'nın kendi nitelemesi)
 }
