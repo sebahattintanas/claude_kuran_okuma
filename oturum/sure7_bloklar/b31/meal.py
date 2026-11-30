@@ -1,0 +1,10 @@
+M={117:"Mûsâ'ya asânı at diye vahyettik; bir anda uydurduklarını yutuyor.",
+118:"Böylece hak gerçekleşti ve işlemekte oldukları boşa çıktı.",
+119:"Orada yenildiler ve aşağılananlar olarak döndüler.",
+120:"Büyücüler secde ederek yere atıldı.",
+121:"Dediler ki: Âlemlerin Rabbine iman ettik.",
+122:"Mûsâ'nın ve Hârûn'un Rabbine.",
+123:"Firavun dedi ki: Ben size izin vermeden önce ona iman ettiniz. Bu elbette halkını oradan çıkarmak için şehirde kurduğunuz bir tuzaktır. Yakında bileceksiniz.",
+124:"Andolsun ellerinizi ve ayaklarınızı çaprazlama keseceğim; sonra hepinizi asacağım.",
+125:"Dediler ki: Biz Rabbimize döneceğiz.",
+126:"Sen bizden ancak Rabbimizin âyetleri bize geldiğinde onlara iman ettiğimiz için öç alıyorsun. Rabbimiz üzerimize sabır dök ve canımızı müslümanlar olarak al."}

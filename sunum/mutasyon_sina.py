@@ -595,4 +595,7 @@ var7('bolum46_kurallar.py', ['94', '96', '27'], "(4)", "b46 kural 4: isabetsiz",
 var7('bolum46_kurallar.py', ['97', '102', '28'], "(5) 7:102", "b46 kural 5: dişil gönderge notu")
 var7('bolum46_kurallar.py', ['94', '96', '27'], "(5)", "b46 kural 5: isabetsiz", True)
 for ad, ok in SON[130:]: print(('tamam ' if ok else 'BAŞARISIZ ') + ad)
+# sûre 7 blok 31: 'kes.py' yer tutucu kalıbı çok haneli sıra — '\\d+' bozulunca 10. sıra kalır
+mutp('/home/claude/sunum/kes.py', "(\\d+)\\|(.*?)", "(\\d)\\|(.*?)", 'kes.py', ['--sina'], 'yer tutucu kaldı', "b31 araç: 'kes.py' çok haneli sıra bozulunca yer tutucu kalır")
+var('kes.py', ['--sina'], 'çok haneli sıra çözüldü', "b31 araç: 'kes.py' sağlam kayıtta çözülür")
 print('mutasyon sınaması: %d / %d' % (sum(ok for _, ok in SON), len(SON)))
