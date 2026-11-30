@@ -1,0 +1,3 @@
+M={127:"Firavun kavminden ileri gelenler dedi ki: Mûsâ'yı ve kavmini yeryüzünde bozgunculuk yapsınlar ve seni ve ilâhlarını bıraksın diye mi bırakacaksın? Dedi ki: Oğullarını öldüreceğiz ve kadınlarını sağ bırakacağız; onların üstünde kahredicileriz.",
+128:"Mûsâ kavmine dedi ki: Allah'tan yardım dileyin ve sabredin. Yeryüzü Allah'ındır; onu kullarından dilediğine miras bırakır. Son ise sakınanlarındır.",
+129:"Dediler ki: Sen bize gelmeden önce de bize geldikten sonra da eziyet gördük. Dedi ki: Umulur ki Rabbiniz düşmanınızı helâk eder ve sizi yeryüzünde halifeler kılar da nasıl davranacağınıza bakar."}

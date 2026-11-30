@@ -1658,4 +1658,5 @@ KARAR = {
     # sure 7 blok 109-116
     '7:109:9': 'degil',  # 'le-sâhirun 'alîm' — esmâ adı esmâ dışı göndergeyle → degil (büyücünün sıfatı)
     '7:112:4': 'degil',  # 'bi-kulli sâhirin 'alîm' — esmâ adı esmâ dışı göndergeyle → degil (büyücünün sıfatı)
+    # sure 7 blok 127-129
 }

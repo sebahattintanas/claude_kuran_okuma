@@ -1,0 +1,1900 @@
+### say 7:127 1-5
+kalıp: وقال الملأ من قوم فرعون | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 1-5 --on
+kalıp: وقال الملأ من قوم فرعون | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 1-2
+kalıp: وقال الملأ | mod: tam
+ayet: 3
+liste: 7:90, 7:127†, 23:33
+sûre içi (7): 7:90, 7:127
+
+3 {'bu': ['7:127'], 'basilan': ['7:90', '23:33'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 1-2 --on
+kalıp: وقال الملأ | mod: on 
+ayet: 3
+liste: 7:90, 7:127†, 23:33
+sûre içi (7): 7:90, 7:127
+
+3 {'bu': ['7:127'], 'basilan': ['7:90', '23:33'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 1-3
+kalıp: وقال الملأ من | mod: tam
+ayet: 2
+liste: 7:127†, 23:33
+sûre içi (7): 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['23:33'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 1-3 --on
+kalıp: وقال الملأ من | mod: on 
+ayet: 2
+liste: 7:127†, 23:33
+sûre içi (7): 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['23:33'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 1-4
+kalıp: وقال الملأ من قوم | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 1-4 --on
+kalıp: وقال الملأ من قوم | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 2-3
+kalıp: الملأ من | mod: tam
+ayet: 4
+liste: 7:60, 7:109, 7:127†, 23:33
+sûre içi (7): 7:60, 7:109, 7:127
+
+4 {'bu': ['7:127'], 'basilan': ['7:60', '7:109', '23:33'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 2-3 --on
+kalıp: الملأ من | mod: on 
+ayet: 4
+liste: 7:60, 7:109, 7:127†, 23:33
+sûre içi (7): 7:60, 7:109, 7:127
+
+4 {'bu': ['7:127'], 'basilan': ['7:60', '7:109', '23:33'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 2-4
+kalıp: الملأ من قوم | mod: tam
+ayet: 2
+liste: 7:109, 7:127†
+sûre içi (7): 7:109, 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 2-4 --on
+kalıp: الملأ من قوم | mod: on 
+ayet: 2
+liste: 7:109, 7:127†
+sûre içi (7): 7:109, 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 2-5
+kalıp: الملأ من قوم فرعون | mod: tam
+ayet: 2
+liste: 7:109, 7:127†
+sûre içi (7): 7:109, 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 2-5 --on
+kalıp: الملأ من قوم فرعون | mod: on 
+ayet: 2
+liste: 7:109, 7:127†
+sûre içi (7): 7:109, 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 3-4
+kalıp: من قوم | mod: tam
+ayet: 7
+liste: 4:92, 7:109, 7:127†, 8:58†, 27:43, 28:76, 49:11
+sûre içi (7): 7:109, 7:127
+
+7 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 4, 'okunmus_si': 0, 'henuz': 1, 'henuz_si': 0}
+
+### say 7:127 3-4 --on
+kalıp: من قوم | mod: on 
+ayet: 8
+liste: 4:92, 7:109, 7:127†, 7:159†, 8:58†, 27:43, 28:76, 49:11
+sûre içi (7): 7:109, 7:127, 7:159
+
+8 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 4, 'okunmus_si': 0, 'henuz': 2, 'henuz_si': 1}
+
+### say 7:127 3-5
+kalıp: من قوم فرعون | mod: tam
+ayet: 2
+liste: 7:109, 7:127†
+sûre içi (7): 7:109, 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 3-5 --on
+kalıp: من قوم فرعون | mod: on 
+ayet: 2
+liste: 7:109, 7:127†
+sûre içi (7): 7:109, 7:127
+
+2 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 4-5
+kalıp: قوم فرعون | mod: tam
+ayet: 4
+liste: 7:109, 7:127†, 26:11, 44:17
+sûre içi (7): 7:109, 7:127
+
+4 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 4-5 --on
+kalıp: قوم فرعون | mod: on 
+ayet: 4
+liste: 7:109, 7:127†, 26:11, 44:17
+sûre içi (7): 7:109, 7:127
+
+4 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-13
+kalıp: أتذر موسى وقومه ليفسدوا فى الأرض ويذرك وءالهتك | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-13 --on
+kalıp: أتذر موسى وقومه ليفسدوا فى الأرض ويذرك وءالهتك | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-7
+kalıp: أتذر موسى | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-7 --on
+kalıp: أتذر موسى | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-8
+kalıp: أتذر موسى وقومه | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-8 --on
+kalıp: أتذر موسى وقومه | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-9
+kalıp: أتذر موسى وقومه ليفسدوا | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-9 --on
+kalıp: أتذر موسى وقومه ليفسدوا | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 7-8
+kalıp: موسى وقومه | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 7-8 --on
+kalıp: موسى وقومه | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 7-9
+kalıp: موسى وقومه ليفسدوا | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 7-9 --on
+kalıp: موسى وقومه ليفسدوا | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 7-10
+kalıp: موسى وقومه ليفسدوا فى | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 7-10 --on
+kalıp: موسى وقومه ليفسدوا فى | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 8-9
+kalıp: وقومه ليفسدوا | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 8-9 --on
+kalıp: وقومه ليفسدوا | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 8-10
+kalıp: وقومه ليفسدوا فى | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 8-10 --on
+kalıp: وقومه ليفسدوا فى | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 8-11
+kalıp: وقومه ليفسدوا فى الأرض | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 8-11 --on
+kalıp: وقومه ليفسدوا فى الأرض | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 9-10
+kalıp: ليفسدوا فى | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 9-10 --on
+kalıp: ليفسدوا فى | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 9-11
+kalıp: ليفسدوا فى الأرض | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 9-11 --on
+kalıp: ليفسدوا فى الأرض | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 9-12
+kalıp: ليفسدوا فى الأرض ويذرك | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 9-12 --on
+kalıp: ليفسدوا فى الأرض ويذرك | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 10-11
+kalıp: فى الأرض | mod: tam
+ayet: 170
+liste: 2:11, 2:27, 2:29, 2:30, 2:36, 2:60, 2:168, 2:205, 2:255, 2:273, 2:284, 3:5, 3:29, 3:109, 3:129, 3:137, 3:156, 4:97, 4:100, 4:101, 4:126, 4:131, 4:132, 4:171, 5:17, 5:26, 5:31, 5:32, 5:33, 5:36, 5:64, 5:97, 5:106, 6:6, 6:11, 6:35, 6:38, 6:71, 6:116, 7:10, 7:24, 7:56, 7:74, 7:85, 7:127†, 7:129†, 7:146†, 7:168†, 8:26†, 8:63†, 8:67†, 8:73†, 9:2, 9:74, 10:14, 10:18, 10:23, 10:54, 10:61, 10:66, 10:68, 10:78, 10:83, 10:99, 11:6, 11:20, 11:85, 11:116, 12:21, 12:56, 12:73, 12:109, 13:17, 13:18, 13:25, 13:33, 14:2, 14:8, 14:38, 15:39, 16:13, 16:15, 16:36, 16:49, 17:4, 17:37, 17:95, 18:84, 18:94, 20:6, 21:31, 22:18, 22:41, 22:46, 22:64, 22:65, 23:18, 23:79, 23:112, 24:55, 24:57, 26:152, 26:183, 27:48, 27:69, 27:87, 28:4, 28:5, 28:6, 28:19, 28:39, 28:77, 28:83, 29:20, 29:22, 29:36, 29:39, 30:9, 30:42, 31:10, 31:16, 31:18, 31:20, 31:27, 32:10, 34:1, 34:2, 34:3, 34:22, 35:39, 35:43, 35:44, 38:26, 38:28, 39:21, 39:47, 39:68, 40:21, 40:26, 40:29, 40:75, 40:82, 41:15, 42:4, 42:5, 42:27, 42:31, 42:42, 42:53, 43:60, 45:13, 46:20, 46:32, 47:10, 47:22, 49:16, 53:31, 57:4, 57:22, 58:7, 59:1, 61:1, 62:1, 62:10, 64:1, 67:24, 70:14, 72:10, 72:12, 73:20
+sûre içi (7): 7:10, 7:24, 7:56, 7:74, 7:85, 7:127, 7:129, 7:146, 7:168
+
+170 {'bu': ['7:127'], 'basilan': ['2:36', '2:60', '2:168', '4:171', '5:17', '5:97', '5:106', '6:6', '6:11', '6:35', '6:38', '6:71', '6:116', '7:10', '7:24', '7:56', '7:74', '7:85', '7:129', '10:14', '10:61', '10:66', '10:68', '11:6', '11:85', '16:13', '22:18', '26:183', '27:69', '29:36', '46:20'], 'eski': 1, 'okunmus': 131, 'okunmus_si': 0, 'henuz': 6, 'henuz_si': 2}
+
+### say 7:127 10-11 --on
+kalıp: فى الأرض | mod: on 
+ayet: 174
+liste: 2:11, 2:27, 2:29, 2:30, 2:36, 2:60, 2:168, 2:205, 2:255, 2:273, 2:284, 3:5, 3:29, 3:109, 3:129, 3:137, 3:156, 4:97, 4:100, 4:101, 4:126, 4:131, 4:132, 4:171, 5:17, 5:26, 5:31, 5:32, 5:33, 5:36, 5:64, 5:97, 5:106, 6:3, 6:6, 6:11, 6:35, 6:38, 6:71, 6:116, 7:10, 7:24, 7:56, 7:74, 7:85, 7:127†, 7:129†, 7:146†, 7:168†, 8:26†, 8:63†, 8:67†, 8:73†, 9:2, 9:74, 10:14, 10:18, 10:23, 10:54, 10:61, 10:66, 10:68, 10:78, 10:83, 10:99, 11:6, 11:20, 11:85, 11:116, 12:21, 12:56, 12:73, 12:109, 13:4, 13:17, 13:18, 13:25, 13:33, 14:2, 14:8, 14:38, 15:39, 16:13, 16:15, 16:36, 16:49, 17:4, 17:37, 17:95, 18:84, 18:94, 20:6, 21:31, 22:18, 22:41, 22:46, 22:64, 22:65, 23:18, 23:79, 23:112, 24:55, 24:57, 26:152, 26:183, 27:48, 27:69, 27:87, 28:4, 28:5, 28:6, 28:19, 28:39, 28:77, 28:83, 29:20, 29:22, 29:36, 29:39, 30:9, 30:42, 31:10, 31:16, 31:18, 31:20, 31:27, 32:10, 34:1, 34:2, 34:3, 34:22, 35:39, 35:43, 35:44, 38:26, 38:28, 39:21, 39:47, 39:68, 40:21, 40:26, 40:29, 40:75, 40:82, 41:15, 42:4, 42:5, 42:27, 42:31, 42:42, 42:53, 43:60, 43:84, 45:13, 46:20, 46:32, 47:10, 47:22, 49:16, 51:20, 53:31, 57:4, 57:22, 58:7, 59:1, 61:1, 62:1, 62:10, 64:1, 67:24, 70:14, 72:10, 72:12, 73:20
+sûre içi (7): 7:10, 7:24, 7:56, 7:74, 7:85, 7:127, 7:129, 7:146, 7:168
+
+174 {'bu': ['7:127'], 'basilan': ['2:36', '2:60', '2:168', '4:171', '5:17', '5:97', '5:106', '6:3', '6:6', '6:11', '6:35', '6:38', '6:71', '6:116', '7:10', '7:24', '7:56', '7:74', '7:85', '7:129', '10:14', '10:61', '10:66', '10:68', '11:6', '11:85', '16:13', '22:18', '26:183', '27:69', '29:36', '46:20'], 'eski': 1, 'okunmus': 134, 'okunmus_si': 0, 'henuz': 6, 'henuz_si': 2}
+
+### say 7:127 10-12
+kalıp: فى الأرض ويذرك | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 10-12 --on
+kalıp: فى الأرض ويذرك | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 10-13
+kalıp: فى الأرض ويذرك وءالهتك | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 10-13 --on
+kalıp: فى الأرض ويذرك وءالهتك | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 11-12
+kalıp: الأرض ويذرك | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 11-12 --on
+kalıp: الأرض ويذرك | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 11-13
+kalıp: الأرض ويذرك وءالهتك | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 11-13 --on
+kalıp: الأرض ويذرك وءالهتك | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 12-13
+kalıp: ويذرك وءالهتك | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 12-13 --on
+kalıp: ويذرك وءالهتك | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-16
+kalıp: سنقتل أبنءاءهم | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-16 --on
+kalıp: سنقتل أبنءاءهم | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-17
+kalıp: سنقتل أبنءاءهم ونستحى | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-17 --on
+kalıp: سنقتل أبنءاءهم ونستحى | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-18
+kalıp: سنقتل أبنءاءهم ونستحى نسءاءهم | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-18 --on
+kalıp: سنقتل أبنءاءهم ونستحى نسءاءهم | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-17
+kalıp: أبنءاءهم ونستحى | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-17 --on
+kalıp: أبنءاءهم ونستحى | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-18
+kalıp: أبنءاءهم ونستحى نسءاءهم | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-18 --on
+kalıp: أبنءاءهم ونستحى نسءاءهم | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 17-18
+kalıp: ونستحى نسءاءهم | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 17-18 --on
+kalıp: ونستحى نسءاءهم | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 19-20
+kalıp: وإنا فوقهم | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 19-20 --on
+kalıp: وإنا فوقهم | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 19-21
+kalıp: وإنا فوقهم قهرون | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 19-21 --on
+kalıp: وإنا فوقهم قهرون | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 20-21
+kalıp: فوقهم قهرون | mod: tam
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 20-21 --on
+kalıp: فوقهم قهرون | mod: on 
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 1-2
+kalıp: قال موسى | mod: tam
+ayet: 10
+liste: 2:54, 2:67, 5:20, 7:128†, 10:77, 10:81, 14:6, 18:60, 27:7, 61:5
+sûre içi (7): 7:128
+
+10 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 1-2 --on
+kalıp: قال موسى | mod: on 
+ayet: 17
+liste: 2:54, 2:67, 5:20, 7:104, 7:128†, 7:142†, 10:77, 10:81, 10:84, 10:88, 14:6, 14:8, 18:60, 27:7, 28:37, 40:27, 61:5
+sûre içi (7): 7:104, 7:128, 7:142
+
+17 {'bu': ['7:128'], 'basilan': ['7:104', '28:37'], 'eski': 0, 'okunmus': 13, 'okunmus_si': 0, 'henuz': 1, 'henuz_si': 1}
+
+### say 7:128 1-3
+kalıp: قال موسى لقومه | mod: tam
+ayet: 6
+liste: 2:54, 2:67, 5:20, 7:128†, 14:6, 61:5
+sûre içi (7): 7:128
+
+6 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 1-3 --on
+kalıp: قال موسى لقومه | mod: on 
+ayet: 6
+liste: 2:54, 2:67, 5:20, 7:128†, 14:6, 61:5
+sûre içi (7): 7:128
+
+6 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 2-3
+kalıp: موسى لقومه | mod: tam
+ayet: 7
+liste: 2:54, 2:60, 2:67, 5:20, 7:128†, 14:6, 61:5
+sûre içi (7): 7:128
+
+7 {'bu': ['7:128'], 'basilan': ['2:60'], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 2-3 --on
+kalıp: موسى لقومه | mod: on 
+ayet: 7
+liste: 2:54, 2:60, 2:67, 5:20, 7:128†, 14:6, 61:5
+sûre içi (7): 7:128
+
+7 {'bu': ['7:128'], 'basilan': ['2:60'], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 4-5
+kalıp: استعينوا بالله | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 4-5 --on
+kalıp: استعينوا بالله | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 4-6
+kalıp: استعينوا بالله واصبروا | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 4-6 --on
+kalıp: استعينوا بالله واصبروا | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 5-6
+kalıp: بالله واصبروا | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 5-6 --on
+kalıp: بالله واصبروا | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 7-8
+kalıp: إن الأرض | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 7-8 --on
+kalıp: إن الأرض | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 7-9
+kalıp: إن الأرض لله | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 7-9 --on
+kalıp: إن الأرض لله | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 8-9
+kalıp: الأرض لله | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 8-9 --on
+kalıp: الأرض لله | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-14
+kalıp: يورثها من يشءاء من عباده | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-14 --on
+kalıp: يورثها من يشءاء من عباده | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-11
+kalıp: يورثها من | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-11 --on
+kalıp: يورثها من | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-12
+kalıp: يورثها من يشءاء | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-12 --on
+kalıp: يورثها من يشءاء | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-13
+kalıp: يورثها من يشءاء من | mod: tam
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-13 --on
+kalıp: يورثها من يشءاء من | mod: on 
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-12
+kalıp: من يشءاء | mod: tam
+ayet: 56
+liste: 2:90, 2:105, 2:142, 2:212, 2:213, 2:247, 2:269, 2:272, 2:284, 3:13, 3:37, 3:73, 3:74, 3:129, 3:179, 4:49, 5:18, 5:40, 5:54, 6:88, 7:128†, 9:15, 9:27, 10:25, 10:107, 13:13, 13:27, 14:4, 14:11, 16:2, 16:93, 24:21, 24:35, 24:38, 24:43, 24:46, 28:56, 29:21, 30:5, 30:48, 35:8, 35:22, 39:23, 40:15, 42:8, 42:13, 42:19, 42:50, 48:14, 48:25, 57:21, 57:29, 59:6, 62:4, 74:31, 76:31
+sûre içi (7): 7:128
+
+56 {'bu': ['7:128'], 'basilan': ['6:88', '10:107', '24:21', '39:23'], 'eski': 0, 'okunmus': 51, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-12 --on
+kalıp: من يشءاء | mod: on 
+ayet: 70
+liste: 2:90, 2:105, 2:142, 2:212, 2:213, 2:247, 2:261, 2:269, 2:272, 2:284, 3:13, 3:37, 3:73, 3:74, 3:129, 3:179, 4:48, 4:49, 4:116, 5:18, 5:40, 5:54, 6:88, 7:128†, 9:15, 9:27, 10:25, 10:107, 13:13, 13:26, 13:27, 14:4, 14:11, 16:2, 16:93, 17:30, 24:21, 24:35, 24:38, 24:43, 24:46, 28:56, 28:82, 29:21, 29:62, 30:5, 30:37, 30:48, 34:36, 34:39, 35:8, 35:22, 39:23, 39:52, 40:15, 42:8, 42:12, 42:13, 42:19, 42:49, 42:50, 48:14, 48:25, 53:26, 57:21, 57:29, 59:6, 62:4, 74:31, 76:31
+sûre içi (7): 7:128
+
+70 {'bu': ['7:128'], 'basilan': ['6:88', '10:107', '24:21', '39:23'], 'eski': 0, 'okunmus': 65, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-13
+kalıp: من يشءاء من | mod: tam
+ayet: 8
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 30:48, 40:15
+sûre içi (7): 7:128
+
+8 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-13 --on
+kalıp: من يشءاء من | mod: on 
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-14
+kalıp: من يشءاء من عباده | mod: tam
+ayet: 8
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 30:48, 40:15
+sûre içi (7): 7:128
+
+8 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-14 --on
+kalıp: من يشءاء من عباده | mod: on 
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-13
+kalıp: يشءاء من | mod: tam
+ayet: 12
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:13, 34:39, 40:15
+sûre içi (7): 7:128
+
+12 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-13 --on
+kalıp: يشءاء من | mod: on 
+ayet: 12
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:13, 34:39, 40:15
+sûre içi (7): 7:128
+
+12 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-14
+kalıp: يشءاء من عباده | mod: tam
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-14 --on
+kalıp: يشءاء من عباده | mod: on 
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 13-14
+kalıp: من عباده | mod: tam
+ayet: 14
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 27:15, 28:82, 29:62, 30:48, 34:39, 35:28, 40:15, 43:15
+sûre içi (7): 7:128
+
+14 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 11, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 13-14 --on
+kalıp: من عباده | mod: on 
+ayet: 15
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 19:61, 27:15, 28:82, 29:62, 30:48, 34:39, 35:28, 40:15, 43:15
+sûre içi (7): 7:128
+
+15 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 12, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 15-16
+kalıp: والعقبة للمتقين | mod: tam
+ayet: 2
+liste: 7:128†, 28:83
+sûre içi (7): 7:128
+
+2 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 15-16 --on
+kalıp: والعقبة للمتقين | mod: on 
+ayet: 2
+liste: 7:128†, 28:83
+sûre içi (7): 7:128
+
+2 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-10
+kalıp: أوذينا من قبل أن تأتينا ومن بعد ما جئتنا | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-10 --on
+kalıp: أوذينا من قبل أن تأتينا ومن بعد ما جئتنا | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-3
+kalıp: أوذينا من | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-3 --on
+kalıp: أوذينا من | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-4
+kalıp: أوذينا من قبل | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-4 --on
+kalıp: أوذينا من قبل | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-5
+kalıp: أوذينا من قبل أن | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 2-5 --on
+kalıp: أوذينا من قبل أن | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 3-4
+kalıp: من قبل | mod: tam
+ayet: 92
+liste: 2:25, 2:89, 2:91, 2:108, 2:237, 2:254, 3:4, 3:93, 3:143, 3:164, 4:47, 4:94, 4:136, 4:164, 5:34, 5:59, 5:77, 6:28, 6:84, 6:158, 7:53, 7:101, 7:129†, 7:155†, 7:173†, 8:71†, 9:30, 9:48, 9:50, 9:107, 10:74, 11:49, 11:109, 12:6, 12:26, 12:64, 12:77, 12:100, 14:22, 14:31, 14:44, 15:27, 16:118, 19:7, 19:9, 19:67, 20:90, 20:114, 20:115, 20:134, 21:51, 21:76, 22:78, 23:83, 24:58, 27:68, 28:12, 28:48, 30:4, 30:42, 30:43, 30:49, 33:15, 33:38, 33:49, 33:62, 34:53, 34:54, 39:8, 39:54, 39:55, 40:34, 40:67, 40:74, 41:48, 42:47, 46:4, 48:15, 48:16, 48:23, 51:46, 52:28, 53:52, 57:10, 57:16, 57:22, 58:3, 58:4, 62:2, 63:10, 64:5, 71:1
+sûre içi (7): 7:53, 7:101, 7:129, 7:155, 7:173
+
+92 {'bu': ['7:129'], 'basilan': ['3:4', '5:77', '6:28', '6:84', '6:158', '7:53', '7:101', '10:74', '28:48', '40:74'], 'eski': 0, 'okunmus': 78, 'okunmus_si': 0, 'henuz': 3, 'henuz_si': 2}
+
+### say 7:129 3-4 --on
+kalıp: من قبل | mod: on 
+ayet: 94
+liste: 2:25, 2:89, 2:91, 2:108, 2:237, 2:254, 3:4, 3:93, 3:143, 3:164, 4:47, 4:94, 4:136, 4:164, 5:34, 5:59, 5:77, 6:28, 6:84, 6:158, 7:53, 7:101, 7:129†, 7:155†, 7:173†, 8:71†, 9:30, 9:48, 9:50, 9:107, 10:74, 11:49, 11:78, 11:109, 12:6, 12:26, 12:64, 12:77, 12:80, 12:100, 14:22, 14:31, 14:44, 15:27, 16:118, 19:7, 19:9, 19:67, 20:90, 20:114, 20:115, 20:134, 21:51, 21:76, 22:78, 23:83, 24:58, 27:68, 28:12, 28:48, 30:4, 30:42, 30:43, 30:49, 33:15, 33:38, 33:49, 33:62, 34:53, 34:54, 39:8, 39:54, 39:55, 40:34, 40:67, 40:74, 41:48, 42:47, 46:4, 48:15, 48:16, 48:23, 51:46, 52:28, 53:52, 57:10, 57:16, 57:22, 58:3, 58:4, 62:2, 63:10, 64:5, 71:1
+sûre içi (7): 7:53, 7:101, 7:129, 7:155, 7:173
+
+94 {'bu': ['7:129'], 'basilan': ['3:4', '5:77', '6:28', '6:84', '6:158', '7:53', '7:101', '10:74', '28:48', '40:74'], 'eski': 0, 'okunmus': 80, 'okunmus_si': 0, 'henuz': 3, 'henuz_si': 2}
+
+### say 7:129 3-5
+kalıp: من قبل أن | mod: tam
+ayet: 21
+liste: 2:237, 2:254, 3:93, 3:143, 4:47, 5:34, 7:129†, 14:31, 20:114, 20:134, 30:43, 30:49, 33:49, 39:54, 39:55, 42:47, 57:22, 58:3, 58:4, 63:10, 71:1
+sûre içi (7): 7:129
+
+21 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 20, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 3-5 --on
+kalıp: من قبل أن | mod: on 
+ayet: 21
+liste: 2:237, 2:254, 3:93, 3:143, 4:47, 5:34, 7:129†, 14:31, 20:114, 20:134, 30:43, 30:49, 33:49, 39:54, 39:55, 42:47, 57:22, 58:3, 58:4, 63:10, 71:1
+sûre içi (7): 7:129
+
+21 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 20, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 3-6
+kalıp: من قبل أن تأتينا | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 3-6 --on
+kalıp: من قبل أن تأتينا | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 4-5
+kalıp: قبل أن | mod: tam
+ayet: 29
+liste: 2:237, 2:254, 3:93, 3:143, 4:47, 5:34, 7:123, 7:129†, 12:37, 14:31, 18:109, 20:71, 20:114, 20:134, 26:49, 27:38, 27:39, 27:40, 30:43, 30:49, 33:49, 39:54, 39:55, 42:47, 57:22, 58:3, 58:4, 63:10, 71:1
+sûre içi (7): 7:123, 7:129
+
+29 {'bu': ['7:129'], 'basilan': ['7:123', '20:71', '26:49'], 'eski': 0, 'okunmus': 25, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 4-5 --on
+kalıp: قبل أن | mod: on 
+ayet: 29
+liste: 2:237, 2:254, 3:93, 3:143, 4:47, 5:34, 7:123, 7:129†, 12:37, 14:31, 18:109, 20:71, 20:114, 20:134, 26:49, 27:38, 27:39, 27:40, 30:43, 30:49, 33:49, 39:54, 39:55, 42:47, 57:22, 58:3, 58:4, 63:10, 71:1
+sûre içi (7): 7:123, 7:129
+
+29 {'bu': ['7:129'], 'basilan': ['7:123', '20:71', '26:49'], 'eski': 0, 'okunmus': 25, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 4-6
+kalıp: قبل أن تأتينا | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 4-6 --on
+kalıp: قبل أن تأتينا | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 4-7
+kalıp: قبل أن تأتينا ومن | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 4-7 --on
+kalıp: قبل أن تأتينا ومن | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 5-6
+kalıp: أن تأتينا | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 5-6 --on
+kalıp: أن تأتينا | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 5-7
+kalıp: أن تأتينا ومن | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 5-7 --on
+kalıp: أن تأتينا ومن | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 5-8
+kalıp: أن تأتينا ومن بعد | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 5-8 --on
+kalıp: أن تأتينا ومن بعد | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 6-7
+kalıp: تأتينا ومن | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 6-7 --on
+kalıp: تأتينا ومن | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 6-8
+kalıp: تأتينا ومن بعد | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 6-8 --on
+kalıp: تأتينا ومن بعد | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 6-9
+kalıp: تأتينا ومن بعد ما | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 6-9 --on
+kalıp: تأتينا ومن بعد ما | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 7-8
+kalıp: ومن بعد | mod: tam
+ayet: 3
+liste: 7:129†, 24:58, 30:4
+sûre içi (7): 7:129
+
+3 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 7-8 --on
+kalıp: ومن بعد | mod: on 
+ayet: 3
+liste: 7:129†, 24:58, 30:4
+sûre içi (7): 7:129
+
+3 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 7-9
+kalıp: ومن بعد ما | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 7-9 --on
+kalıp: ومن بعد ما | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 7-10
+kalıp: ومن بعد ما جئتنا | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 7-10 --on
+kalıp: ومن بعد ما جئتنا | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 8-9
+kalıp: بعد ما | mod: tam
+ayet: 27
+liste: 2:75, 2:109, 2:145, 2:159, 2:209, 2:211, 2:213, 2:253, 3:19, 3:61, 3:105, 4:115, 4:153, 7:129†, 9:113, 9:117, 12:35, 16:41, 16:110, 26:227, 42:14, 42:16, 42:28, 45:17, 47:25, 47:32, 98:4
+sûre içi (7): 7:129
+
+27 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 26, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 8-9 --on
+kalıp: بعد ما | mod: on 
+ayet: 27
+liste: 2:75, 2:109, 2:145, 2:159, 2:209, 2:211, 2:213, 2:253, 3:19, 3:61, 3:105, 4:115, 4:153, 7:129†, 9:113, 9:117, 12:35, 16:41, 16:110, 26:227, 42:14, 42:16, 42:28, 45:17, 47:25, 47:32, 98:4
+sûre içi (7): 7:129
+
+27 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 26, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 8-10
+kalıp: بعد ما جئتنا | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 8-10 --on
+kalıp: بعد ما جئتنا | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 9-10
+kalıp: ما جئتنا | mod: tam
+ayet: 2
+liste: 7:129†, 11:53
+sûre içi (7): 7:129
+
+2 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 9-10 --on
+kalıp: ما جئتنا | mod: on 
+ayet: 2
+liste: 7:129†, 11:53
+sûre içi (7): 7:129
+
+2 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-16
+kalıp: عسى ربكم أن يهلك عدوكم | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-16 --on
+kalıp: عسى ربكم أن يهلك عدوكم | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-13
+kalıp: عسى ربكم | mod: tam
+ayet: 3
+liste: 7:129†, 17:8, 66:8
+sûre içi (7): 7:129
+
+3 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-13 --on
+kalıp: عسى ربكم | mod: on 
+ayet: 3
+liste: 7:129†, 17:8, 66:8
+sûre içi (7): 7:129
+
+3 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-14
+kalıp: عسى ربكم أن | mod: tam
+ayet: 3
+liste: 7:129†, 17:8, 66:8
+sûre içi (7): 7:129
+
+3 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-14 --on
+kalıp: عسى ربكم أن | mod: on 
+ayet: 3
+liste: 7:129†, 17:8, 66:8
+sûre içi (7): 7:129
+
+3 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-15
+kalıp: عسى ربكم أن يهلك | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 12-15 --on
+kalıp: عسى ربكم أن يهلك | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 13-14
+kalıp: ربكم أن | mod: tam
+ayet: 3
+liste: 7:129†, 17:8, 66:8
+sûre içi (7): 7:129
+
+3 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 13-14 --on
+kalıp: ربكم أن | mod: on 
+ayet: 4
+liste: 7:129†, 17:8, 44:20, 66:8
+sûre içi (7): 7:129
+
+4 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 3, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 13-15
+kalıp: ربكم أن يهلك | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 13-15 --on
+kalıp: ربكم أن يهلك | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 13-16
+kalıp: ربكم أن يهلك عدوكم | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 13-16 --on
+kalıp: ربكم أن يهلك عدوكم | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 14-15
+kalıp: أن يهلك | mod: tam
+ayet: 2
+liste: 5:17, 7:129†
+sûre içi (7): 7:129
+
+2 {'bu': ['7:129'], 'basilan': ['5:17'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 14-15 --on
+kalıp: أن يهلك | mod: on 
+ayet: 2
+liste: 5:17, 7:129†
+sûre içi (7): 7:129
+
+2 {'bu': ['7:129'], 'basilan': ['5:17'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 14-16
+kalıp: أن يهلك عدوكم | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 14-16 --on
+kalıp: أن يهلك عدوكم | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 15-16
+kalıp: يهلك عدوكم | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 15-16 --on
+kalıp: يهلك عدوكم | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 17-18
+kalıp: ويستخلفكم فى | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 17-18 --on
+kalıp: ويستخلفكم فى | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 17-19
+kalıp: ويستخلفكم فى الأرض | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 17-19 --on
+kalıp: ويستخلفكم فى الأرض | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 18-19
+kalıp: فى الأرض | mod: tam
+ayet: 170
+liste: 2:11, 2:27, 2:29, 2:30, 2:36, 2:60, 2:168, 2:205, 2:255, 2:273, 2:284, 3:5, 3:29, 3:109, 3:129, 3:137, 3:156, 4:97, 4:100, 4:101, 4:126, 4:131, 4:132, 4:171, 5:17, 5:26, 5:31, 5:32, 5:33, 5:36, 5:64, 5:97, 5:106, 6:6, 6:11, 6:35, 6:38, 6:71, 6:116, 7:10, 7:24, 7:56, 7:74, 7:85, 7:127†, 7:129†, 7:146†, 7:168†, 8:26†, 8:63†, 8:67†, 8:73†, 9:2, 9:74, 10:14, 10:18, 10:23, 10:54, 10:61, 10:66, 10:68, 10:78, 10:83, 10:99, 11:6, 11:20, 11:85, 11:116, 12:21, 12:56, 12:73, 12:109, 13:17, 13:18, 13:25, 13:33, 14:2, 14:8, 14:38, 15:39, 16:13, 16:15, 16:36, 16:49, 17:4, 17:37, 17:95, 18:84, 18:94, 20:6, 21:31, 22:18, 22:41, 22:46, 22:64, 22:65, 23:18, 23:79, 23:112, 24:55, 24:57, 26:152, 26:183, 27:48, 27:69, 27:87, 28:4, 28:5, 28:6, 28:19, 28:39, 28:77, 28:83, 29:20, 29:22, 29:36, 29:39, 30:9, 30:42, 31:10, 31:16, 31:18, 31:20, 31:27, 32:10, 34:1, 34:2, 34:3, 34:22, 35:39, 35:43, 35:44, 38:26, 38:28, 39:21, 39:47, 39:68, 40:21, 40:26, 40:29, 40:75, 40:82, 41:15, 42:4, 42:5, 42:27, 42:31, 42:42, 42:53, 43:60, 45:13, 46:20, 46:32, 47:10, 47:22, 49:16, 53:31, 57:4, 57:22, 58:7, 59:1, 61:1, 62:1, 62:10, 64:1, 67:24, 70:14, 72:10, 72:12, 73:20
+sûre içi (7): 7:10, 7:24, 7:56, 7:74, 7:85, 7:127, 7:129, 7:146, 7:168
+
+170 {'bu': ['7:129'], 'basilan': ['2:36', '2:60', '2:168', '4:171', '5:17', '5:97', '5:106', '6:6', '6:11', '6:35', '6:38', '6:71', '6:116', '7:10', '7:24', '7:56', '7:74', '7:85', '7:127', '10:14', '10:61', '10:66', '10:68', '11:6', '11:85', '16:13', '22:18', '26:183', '27:69', '29:36', '46:20'], 'eski': 1, 'okunmus': 131, 'okunmus_si': 0, 'henuz': 6, 'henuz_si': 2}
+
+### say 7:129 18-19 --on
+kalıp: فى الأرض | mod: on 
+ayet: 174
+liste: 2:11, 2:27, 2:29, 2:30, 2:36, 2:60, 2:168, 2:205, 2:255, 2:273, 2:284, 3:5, 3:29, 3:109, 3:129, 3:137, 3:156, 4:97, 4:100, 4:101, 4:126, 4:131, 4:132, 4:171, 5:17, 5:26, 5:31, 5:32, 5:33, 5:36, 5:64, 5:97, 5:106, 6:3, 6:6, 6:11, 6:35, 6:38, 6:71, 6:116, 7:10, 7:24, 7:56, 7:74, 7:85, 7:127†, 7:129†, 7:146†, 7:168†, 8:26†, 8:63†, 8:67†, 8:73†, 9:2, 9:74, 10:14, 10:18, 10:23, 10:54, 10:61, 10:66, 10:68, 10:78, 10:83, 10:99, 11:6, 11:20, 11:85, 11:116, 12:21, 12:56, 12:73, 12:109, 13:4, 13:17, 13:18, 13:25, 13:33, 14:2, 14:8, 14:38, 15:39, 16:13, 16:15, 16:36, 16:49, 17:4, 17:37, 17:95, 18:84, 18:94, 20:6, 21:31, 22:18, 22:41, 22:46, 22:64, 22:65, 23:18, 23:79, 23:112, 24:55, 24:57, 26:152, 26:183, 27:48, 27:69, 27:87, 28:4, 28:5, 28:6, 28:19, 28:39, 28:77, 28:83, 29:20, 29:22, 29:36, 29:39, 30:9, 30:42, 31:10, 31:16, 31:18, 31:20, 31:27, 32:10, 34:1, 34:2, 34:3, 34:22, 35:39, 35:43, 35:44, 38:26, 38:28, 39:21, 39:47, 39:68, 40:21, 40:26, 40:29, 40:75, 40:82, 41:15, 42:4, 42:5, 42:27, 42:31, 42:42, 42:53, 43:60, 43:84, 45:13, 46:20, 46:32, 47:10, 47:22, 49:16, 51:20, 53:31, 57:4, 57:22, 58:7, 59:1, 61:1, 62:1, 62:10, 64:1, 67:24, 70:14, 72:10, 72:12, 73:20
+sûre içi (7): 7:10, 7:24, 7:56, 7:74, 7:85, 7:127, 7:129, 7:146, 7:168
+
+174 {'bu': ['7:129'], 'basilan': ['2:36', '2:60', '2:168', '4:171', '5:17', '5:97', '5:106', '6:3', '6:6', '6:11', '6:35', '6:38', '6:71', '6:116', '7:10', '7:24', '7:56', '7:74', '7:85', '7:127', '10:14', '10:61', '10:66', '10:68', '11:6', '11:85', '16:13', '22:18', '26:183', '27:69', '29:36', '46:20'], 'eski': 1, 'okunmus': 134, 'okunmus_si': 0, 'henuz': 6, 'henuz_si': 2}
+
+### say 7:129 20-21
+kalıp: فينظر كيف | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 20-21 --on
+kalıp: فينظر كيف | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 20-22
+kalıp: فينظر كيف تعملون | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 20-22 --on
+kalıp: فينظر كيف تعملون | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 21-22
+kalıp: كيف تعملون | mod: tam
+ayet: 2
+liste: 7:129†, 10:14
+sûre içi (7): 7:129
+
+2 {'bu': ['7:129'], 'basilan': ['10:14'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 21-22 --on
+kalıp: كيف تعملون | mod: on 
+ayet: 2
+liste: 7:129†, 10:14
+sûre içi (7): 7:129
+
+2 {'bu': ['7:129'], 'basilan': ['10:14'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 127 1 5
+lemma dizisi [('قالَ',), ('مَلَأ',), ('مِن',), ('قَوْم',), ('فِرْعَوْن',)] | ayet 2
+7:109, 7:127†
+
+2 {'bu': ['7:127'], 'basilan': ['7:109'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 127 1 4
+lemma dizisi [('قالَ',), ('مَلَأ',), ('مِن',), ('قَوْم',)] | ayet 4
+7:60, 7:109, 7:127†, 23:33
+
+4 {'bu': ['7:127'], 'basilan': ['7:60', '7:109', '23:33'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 127 15 18
+lemma dizisi [('قُتِّلُ',), ('ابْن',), ('يَسْتَحْىِۦ',), ('نِساء',)] | ayet 2
+7:127†, 7:141†
+
+2 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 1, 'henuz_si': 1}
+
+### dizi 7 127 9 11
+lemma dizisi [('أَفْسَدُ',), ('فِي',), ('أَرْض',)] | ayet 11
+2:11, 2:27, 7:56, 7:85, 7:127†, 12:73, 13:25, 17:4, 26:152, 27:48, 47:22
+
+11 {'bu': ['7:127'], 'basilan': ['7:56', '7:85'], 'eski': 1, 'okunmus': 7, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 129 20 22
+lemma dizisi [('نَظَرَ',), ('كَيْف',), ('عَمِلَ',)] | ayet 2
+7:129†, 10:14
+
+2 {'bu': ['7:129'], 'basilan': ['10:14'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 129 11 13
+lemma dizisi [('قالَ',), ('عَسَى',), ('رَبّ',)] | ayet 2
+7:129†, 28:22
+
+2 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 11-13
+kalıp: قال عسى ربكم | mod: tam
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 127 6 8
+lemma dizisi [('يَذَرَ',), ('مُوسَى',), ('قَوْم',)] | ayet 1
+7:127†
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 128 4 6
+lemma dizisi [('اسْتَعِينُ',), ('اللَّه',), ('صَبَرَ',)] | ayet 1
+7:128†
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-13 --medde
+kalıp: أتذر موسى وقومه ليفسدوا فى الأرض ويذرك والهتك | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 6-13 --on --medde
+kalıp: أتذر موسى وقومه ليفسدوا فى الأرض ويذرك والهتك | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 10-13 --medde
+kalıp: فى الأرض ويذرك والهتك | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 10-13 --on --medde
+kalıp: فى الأرض ويذرك والهتك | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 11-13 --medde
+kalıp: الأرض ويذرك والهتك | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 11-13 --on --medde
+kalıp: الأرض ويذرك والهتك | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 12-13 --medde
+kalıp: ويذرك والهتك | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 12-13 --on --medde
+kalıp: ويذرك والهتك | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-16 --medde
+kalıp: سنقتل أبناءهم | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-16 --on --medde
+kalıp: سنقتل أبناءهم | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-17 --medde
+kalıp: سنقتل أبناءهم ونستحى | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-17 --on --medde
+kalıp: سنقتل أبناءهم ونستحى | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-18 --medde
+kalıp: سنقتل أبناءهم ونستحى نساءهم | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 15-18 --on --medde
+kalıp: سنقتل أبناءهم ونستحى نساءهم | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-17 --medde
+kalıp: أبناءهم ونستحى | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-17 --on --medde
+kalıp: أبناءهم ونستحى | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-18 --medde
+kalıp: أبناءهم ونستحى نساءهم | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 16-18 --on --medde
+kalıp: أبناءهم ونستحى نساءهم | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 17-18 --medde
+kalıp: ونستحى نساءهم | mod: tam medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:127 17-18 --on --medde
+kalıp: ونستحى نساءهم | mod: on  medde
+ayet: 1
+liste: 7:127†
+sûre içi (7): 7:127
+
+1 {'bu': ['7:127'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-14 --medde
+kalıp: يورثها من يشاء من عباده | mod: tam medde
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-14 --on --medde
+kalıp: يورثها من يشاء من عباده | mod: on  medde
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-12 --medde
+kalıp: يورثها من يشاء | mod: tam medde
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-12 --on --medde
+kalıp: يورثها من يشاء | mod: on  medde
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-13 --medde
+kalıp: يورثها من يشاء من | mod: tam medde
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 10-13 --on --medde
+kalıp: يورثها من يشاء من | mod: on  medde
+ayet: 1
+liste: 7:128†
+sûre içi (7): 7:128
+
+1 {'bu': ['7:128'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-12 --medde
+kalıp: من يشاء | mod: tam medde
+ayet: 56
+liste: 2:90, 2:105, 2:142, 2:212, 2:213, 2:247, 2:269, 2:272, 2:284, 3:13, 3:37, 3:73, 3:74, 3:129, 3:179, 4:49, 5:18, 5:40, 5:54, 6:88, 7:128†, 9:15, 9:27, 10:25, 10:107, 13:13, 13:27, 14:4, 14:11, 16:2, 16:93, 24:21, 24:35, 24:38, 24:43, 24:46, 28:56, 29:21, 30:5, 30:48, 35:8, 35:22, 39:23, 40:15, 42:8, 42:13, 42:19, 42:50, 48:14, 48:25, 57:21, 57:29, 59:6, 62:4, 74:31, 76:31
+sûre içi (7): 7:128
+
+56 {'bu': ['7:128'], 'basilan': ['6:88', '10:107', '24:21', '39:23'], 'eski': 0, 'okunmus': 51, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-12 --on --medde
+kalıp: من يشاء | mod: on  medde
+ayet: 70
+liste: 2:90, 2:105, 2:142, 2:212, 2:213, 2:247, 2:261, 2:269, 2:272, 2:284, 3:13, 3:37, 3:73, 3:74, 3:129, 3:179, 4:48, 4:49, 4:116, 5:18, 5:40, 5:54, 6:88, 7:128†, 9:15, 9:27, 10:25, 10:107, 13:13, 13:26, 13:27, 14:4, 14:11, 16:2, 16:93, 17:30, 24:21, 24:35, 24:38, 24:43, 24:46, 28:56, 28:82, 29:21, 29:62, 30:5, 30:37, 30:48, 34:36, 34:39, 35:8, 35:22, 39:23, 39:52, 40:15, 42:8, 42:12, 42:13, 42:19, 42:49, 42:50, 48:14, 48:25, 53:26, 57:21, 57:29, 59:6, 62:4, 74:31, 76:31
+sûre içi (7): 7:128
+
+70 {'bu': ['7:128'], 'basilan': ['6:88', '10:107', '24:21', '39:23'], 'eski': 0, 'okunmus': 65, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-13 --medde
+kalıp: من يشاء من | mod: tam medde
+ayet: 8
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 30:48, 40:15
+sûre içi (7): 7:128
+
+8 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-13 --on --medde
+kalıp: من يشاء من | mod: on  medde
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-14 --medde
+kalıp: من يشاء من عباده | mod: tam medde
+ayet: 8
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 30:48, 40:15
+sûre içi (7): 7:128
+
+8 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 11-14 --on --medde
+kalıp: من يشاء من عباده | mod: on  medde
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-13 --medde
+kalıp: يشاء من | mod: tam medde
+ayet: 12
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:13, 34:39, 40:15
+sûre içi (7): 7:128
+
+12 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-13 --on --medde
+kalıp: يشاء من | mod: on  medde
+ayet: 12
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:13, 34:39, 40:15
+sûre içi (7): 7:128
+
+12 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-14 --medde
+kalıp: يشاء من عباده | mod: tam medde
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:128 12-14 --on --medde
+kalıp: يشاء من عباده | mod: on  medde
+ayet: 11
+liste: 2:90, 6:88, 7:128†, 10:107, 14:11, 16:2, 28:82, 29:62, 30:48, 34:39, 40:15
+sûre içi (7): 7:128
+
+11 {'bu': ['7:128'], 'basilan': ['6:88', '10:107'], 'eski': 0, 'okunmus': 8, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 7:129 11-13 --on
+kalıp: قال عسى ربكم | mod: on 
+ayet: 1
+liste: 7:129†
+sûre içi (7): 7:129
+
+1 {'bu': ['7:129'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 7 127 10 11
+lemma dizisi [('فِي',), ('أَرْض',)] | ayet 176
+2:11, 2:27, 2:29, 2:30, 2:36, 2:60, 2:168, 2:205, 2:255, 2:273, 2:284, 3:5, 3:29, 3:109, 3:129, 3:137, 3:156, 4:97, 4:100, 4:101, 4:126, 4:131, 4:132, 4:171, 5:17, 5:26, 5:31, 5:32, 5:33, 5:36, 5:64, 5:97, 5:106, 6:3, 6:6, 6:11, 6:35, 6:38, 6:71, 6:116, 7:10, 7:24, 7:56, 7:73, 7:74, 7:85, 7:127†, 7:129†, 7:146†, 7:168†, 8:26†, 8:63†, 8:67†, 8:73†, 9:2, 9:74, 10:14, 10:18, 10:23, 10:54, 10:61, 10:66, 10:68, 10:78, 10:83, 10:99, 11:6, 11:20, 11:64, 11:85, 11:116, 12:21, 12:56, 12:73, 12:109, 13:4, 13:17, 13:18, 13:25, 13:33, 14:2, 14:8, 14:38, 15:39, 16:13, 16:15, 16:36, 16:49, 17:4, 17:37, 17:95, 18:84, 18:94, 20:6, 21:31, 22:18, 22:41, 22:46, 22:64, 22:65, 23:18, 23:79, 23:112, 24:55, 24:57, 26:152, 26:183, 27:48, 27:69, 27:87, 28:4, 28:5, 28:6, 28:19, 28:39, 28:77, 28:83, 29:20, 29:22, 29:36, 29:39, 30:9, 30:42, 31:10, 31:16, 31:18, 31:20, 31:27, 32:10, 34:1, 34:2, 34:3, 34:22, 35:39, 35:43, 35:44, 38:26, 38:28, 39:21, 39:47, 39:68, 40:21, 40:26, 40:29, 40:75, 40:82, 41:15, 42:4, 42:5, 42:27, 42:31, 42:42, 42:53, 43:60, 43:84, 45:13, 46:20, 46:32, 47:10, 47:22, 49:16, 51:20, 53:31, 57:4, 57:22, 58:7, 59:1, 61:1, 62:1, 62:10, 64:1, 67:24, 70:14, 72:10, 72:12, 73:20
+
+176 {'bu': ['7:127'], 'basilan': ['2:36', '2:60', '2:168', '4:171', '5:17', '5:97', '5:106', '6:3', '6:6', '6:11', '6:35', '6:38', '6:71', '6:116', '7:10', '7:24', '7:56', '7:73', '7:74', '7:85', '7:129', '10:14', '10:61', '10:66', '10:68', '11:6', '11:64', '11:85', '16:13', '22:18', '26:183', '27:69', '29:36', '46:20'], 'eski': 1, 'okunmus': 134, 'okunmus_si': 0, 'henuz': 6, 'henuz_si': 2}
+
+### dizi 7 129 18 19
+lemma dizisi [('فِي',), ('أَرْض',)] | ayet 176
+2:11, 2:27, 2:29, 2:30, 2:36, 2:60, 2:168, 2:205, 2:255, 2:273, 2:284, 3:5, 3:29, 3:109, 3:129, 3:137, 3:156, 4:97, 4:100, 4:101, 4:126, 4:131, 4:132, 4:171, 5:17, 5:26, 5:31, 5:32, 5:33, 5:36, 5:64, 5:97, 5:106, 6:3, 6:6, 6:11, 6:35, 6:38, 6:71, 6:116, 7:10, 7:24, 7:56, 7:73, 7:74, 7:85, 7:127†, 7:129†, 7:146†, 7:168†, 8:26†, 8:63†, 8:67†, 8:73†, 9:2, 9:74, 10:14, 10:18, 10:23, 10:54, 10:61, 10:66, 10:68, 10:78, 10:83, 10:99, 11:6, 11:20, 11:64, 11:85, 11:116, 12:21, 12:56, 12:73, 12:109, 13:4, 13:17, 13:18, 13:25, 13:33, 14:2, 14:8, 14:38, 15:39, 16:13, 16:15, 16:36, 16:49, 17:4, 17:37, 17:95, 18:84, 18:94, 20:6, 21:31, 22:18, 22:41, 22:46, 22:64, 22:65, 23:18, 23:79, 23:112, 24:55, 24:57, 26:152, 26:183, 27:48, 27:69, 27:87, 28:4, 28:5, 28:6, 28:19, 28:39, 28:77, 28:83, 29:20, 29:22, 29:36, 29:39, 30:9, 30:42, 31:10, 31:16, 31:18, 31:20, 31:27, 32:10, 34:1, 34:2, 34:3, 34:22, 35:39, 35:43, 35:44, 38:26, 38:28, 39:21, 39:47, 39:68, 40:21, 40:26, 40:29, 40:75, 40:82, 41:15, 42:4, 42:5, 42:27, 42:31, 42:42, 42:53, 43:60, 43:84, 45:13, 46:20, 46:32, 47:10, 47:22, 49:16, 51:20, 53:31, 57:4, 57:22, 58:7, 59:1, 61:1, 62:1, 62:10, 64:1, 67:24, 70:14, 72:10, 72:12, 73:20
+
+176 {'bu': ['7:129'], 'basilan': ['2:36', '2:60', '2:168', '4:171', '5:17', '5:97', '5:106', '6:3', '6:6', '6:11', '6:35', '6:38', '6:71', '6:116', '7:10', '7:24', '7:56', '7:73', '7:74', '7:85', '7:127', '10:14', '10:61', '10:66', '10:68', '11:6', '11:64', '11:85', '16:13', '22:18', '26:183', '27:69', '29:36', '46:20'], 'eski': 1, 'okunmus': 134, 'okunmus_si': 0, 'henuz': 6, 'henuz_si': 2}
+

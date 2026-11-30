@@ -1,0 +1,18 @@
+KARAR.update({
+ 'bak-': "'bak-' ← 'nzur', 'nzurû', 'yenzura': bir lemma ('nazara'; morph LEM eşit) — çakışma değil",
+ 'bozgunculuk yap-': "'bozgunculuk yap-' ← 'tufsidû', 'yufsidû': bir lemma ('efsedu' (morph LEM ham biçim); morph LEM eşit) — çakışma değil",
+ 'bırak-': "'bırak-' ← 'nezera', 'tezeru', 'yezere', 'zerû': bir lemma ('yezere' (morph LEM ham biçim); morph LEM eşit) — çakışma değil",
+ 'dile-': "'dile-' ← 'neşâ'u', 'yeşâ'e', 'yeşâ'u', 'şi'tumâ': bir lemma ('şâ'e'; morph LEM eşit) — çakışma değil",
+ 'gel-': "'gel-' ← 'ci'te', 'câ'e', 'câ'et', 'te'tiye', 'ye'tiye', 'ye'tiyenne', 'ye'tî', 'âtiyenne': farklı lemma ve kök (جيأ, أتي) — çakışma — tam okuma sonu",
+ 'helâk et-': "'helâk et-' ← 'ehleknâ', 'yuhlike': bir lemma ('ehleke'; morph LEM eşit) — çakışma değil",
+ 'oğul': "'oğul' ← 'bunayy', 'ibn': farklı lemma, bir kök (بني) — çakışma — tam okuma sonu",
+ 'KÖK bak-': "KÖK 'bak-' ← 'bak-' (نظر; 'nzur', 'nzurû', 'yenzura'), 'bakan' (نظر; 'nâzir'): farklı lemma, bir kök (نظر) — çakışma — tam okuma sonu",
+ 'KÖK bırak-': "KÖK 'bırak-' ← 'bırak-' (وذر; 'nezera', 'tezeru', 'yezere', 'zerû'), 'miras bırak-' (ورث; 'yûrisu'), 'sağ bırak-' (حيي; 'nestahyî'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK dile-': "KÖK 'dile-' ← 'dile-' (شيأ; 'neşâ'u', 'yeşâ'e', 'yeşâ'u', 'şi'tumâ'), 'yardım dile-' (عون; 'ista'înû'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK gel-': "KÖK 'gel-' ← 'ağır gel-' (ثقل; 'sequlet'), 'galip gelen' (غلب; 'ğâlib'), 'gel-' (جيأ, أتي; 'ci'te', 'câ'e', 'câ'et', 'te'tiye', 'ye'tiye', 'ye'tiyenne', 'ye'tî', 'âtiyenne'), 'hafif gel-' (خفف; 'xaffet'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK gör-': "KÖK 'gör-' ← 'eziyet gör-' (أذي; 'ûzînâ'), 'gör-' (رأي; 'nazara', 'nerâ', 'teravne', 'yerâ'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK kıl-': "KÖK 'kıl-' ← 'halife kıl-' (خلف; 'yestaxlife'), 'haram kıl-' (حرم; 'harrame'), 'hâlis kıl-' (خلص; 'muxlis'), 'kıl-' (جعل; 'ce'ale', 'ce'alne', 'tec'al'), 'miras kıl-' (ورث; 'ûristumû'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK sakın-': "KÖK 'sakın-' ← 'sakın-' (وقي; 'tetteqû', 'tetteqûn', 'ttaqâ', 'tteqav'), 'sakınan' (وقي; 'muttaqî'), 'sakınma' (وقي; 'taqvâ'): farklı lemma, bir kök (وقي) — çakışma — tam okuma sonu",
+ 'KÖK yap-': "KÖK 'yap-' ← 'bozgunculuk yap-' (فسد; 'tufsidû', 'yufsidû'), 'tam yap-' (وفي; 'evfu'), 'yap-' (فعل, أتي; 'fe'alû', 'te'tûne'), 'önce yap-' (سبق; 'sebeqa'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK et-': "KÖK 'et-' ← 'bile bile inkâr et-' (جحد; 'yechadûn'), 'dua et-' (دعو; 'd'û', 'ted'ûne', 'ud'û'), 'helâk et-' (هلك; 'ehleknâ', 'yuhlike'), 'iman eden' (أمن; 'mu'min'), 'iman et-' (أمن; 'yu'minû', 'yu'minûn', 'âmene', 'âmennâ', 'âmentum', 'âmenû'), 'inkâr eden' (كفر; 'kâfir'), 'inkâr et-' (كفر; 'kefarû'), 'israf eden' (سرف; 'musrif'), 'israf et-' (سرف; 'tusrifû'), 'istivâ et-' (سوي; 'stevâ'), 'iyilik et-' (حسن; 'muhsin'), 'kulluk et-' (عبد; ''budu', 'na'bude', 'ya'budu'), 'lânet et-' (لعن; 'le'anet'), 'merhamet et-' (رحم; 'terham'), 'secde eden' (سجد; 'sâcid'), 'secde et-' (سجد; 'scudû', 'secedû', 'tescude'), 'taşkınlık et-' (عثو; 'ta'sev'), 'tebliğ et-' (بلغ; 'ebleğtu', 'ubelliğu'), 'tehdit et-' (وعد; 'tû'idûne'), 'vaat et-' (وعد; 'te'idu', 've'ade'), 'var et-' (جعل; 'ce'alnâ'), 'yemin et-' (قسم; 'aqsamtum', 'qâseme'), 'şahitlik et-' (شهد; 'şehidû'), 'şefaat et-' (شفع; 'yeşfe'û'): farklı lemma ve kök — çakışma — tam okuma sonu",
+})
