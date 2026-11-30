@@ -178,6 +178,9 @@ BAGLAR = {"AS_araf": [
  # blok 144-147
  {'bag': '30:16 → 7:147', 'kural': "okuma — ölçüm xref 30:16; lemma dizisi eşi 'dizi 7 147 2 5'; en uzun ortak lemma dizisi 'kezzebe âye liqâ' âxir' (dizi 7 147 2 5)", 'not': 'lemma dizisi eşi (sayım).'},
  {'bag': '30:16 → 7:146', 'kural': "okuma — önek kesilmiş 'kezzebû bi-âyâtinâ'; sayım 'say 7:146 32-33 --on'", 'not': 'kalıp eşi (sayım).'},
+ # blok 148-150
+ {'bag': '20:88 → 7:148', 'kural': "okuma — ölçüm xref 20:88; harekesiz ''iclen ceseden lehû xuvârun'; sayım 'say 7:148 8-11'; en uzun ortak lemma dizisi ''icl cesed _ xuvâr' (dizi 7 148 8 11)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '20:86 → 7:150', 'kural': "okuma — ölçüm xref 20:86; harekesiz 'mûsâ ilâ qavmihî ğadbâne esifen'; sayım 'say 7:150 3-7'; en uzun ortak lemma dizisi 'raca'a mûsâ ilâ qavm ğadbân esif qâle' (dizi 7 150 2 8)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

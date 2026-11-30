@@ -1,4 +1,4 @@
-# karşılık çakışması çıkarıcı (bölüm 9 denetimi kuralı 3): ARIZA meal maddelerinden "'TR' 'AR' karşılığı/açılımı" çiftleri
+# karşılık çakışması çıkarıcı (bölüm 9 denetimi kuralı 3): ARIZA meal maddelerinden "'TR' 'AR' karşılığı/açılımı (N. kelime" çiftleri (sûre 7 bölüm 13 kapanışı, bolum49 kuralı 3: kelime numarasız karar cümleleri üye vermez)
 import sys, ast, re, collections
 TR = collections.defaultdict(set)
 SON = set()  # son dosyadaki karşılıklar — KÖK eşlemesi yalnız bunlara dokunan gruplar için
@@ -8,7 +8,7 @@ for f in sys.argv[1:]:
     for v in d.values():
         for m in v:
             if not m.startswith('meal'): continue
-            for tr, ar in re.findall(r"(?<![^\s(\[])'((?:[^']|(?<=[A-Za-zâîûçğışöüÇĞİÖŞÜ])'(?=[a-zâîûçğışöü]))+)' '((?:[^' ]|'(?=[a-zâîûçğışöü])|'(?=' ))+)' (?:karşılığı|açılımı)", m):
+            for tr, ar in re.findall(r"(?<![^\s(\[])'((?:[^']|(?<=[A-Za-zâîûçğışöüÇĞİÖŞÜ])'(?=[a-zâîûçğışöü]))+)' '((?:[^' ]|'(?=[a-zâîûçğışöü])|'(?=' ))+)' (?:karşılığı|açılımı) \((?:\d+\. kelime|\d+-\d+\. kelime)", m):  # bölüm 13 kapanış denetimi (bolum49 kuralı 3): üye yalnız kelime numaralı kayıttan — karar cümlesi yapıntısı alınmaz
                 TR[tr].add(ar)
                 if f == sys.argv[-1]: SON.add(tr)
 for tr, ars in sorted(TR.items()):

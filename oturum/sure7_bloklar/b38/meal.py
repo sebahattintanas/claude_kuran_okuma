@@ -1,0 +1,3 @@
+M={148:"Mûsâ'nın kavmi onun ardından süs eşyalarından böğürmesi olan bir buzağı heykeli edindi. Onun onlarla konuşmadığını ve onları bir yola iletmediğini görmediler mi? Zalim olarak onu edindiler.",
+149:"Pişmanlık ellerine düşürülüp saptıklarını görünce dediler ki: Rabbimiz bize merhamet etmez ve bizi bağışlamazsa mutlaka ziyana uğrayanlardan oluruz.",
+150:"Mûsâ öfkeli ve üzgün olarak kavmine dönünce dedi ki: Benden sonra yerime ne kötü geçtiniz! Rabbinizin emrini acele mi ettiniz? Levhaları attı ve kardeşinin başını yakaladı, onu kendine doğru çekiyordu. Dedi ki: Anamın oğlu! Kavim beni zayıf saydı ve neredeyse beni öldüreceklerdi; düşmanları bana sevindirme ve beni zalim kavimle beraber kılma."}
