@@ -15,7 +15,7 @@ S = 7
 METIN = 'araf_metin_1'
 KAYIT = 'araf_kayit'
 # blok başı kayıt: blok okundukça listeye eklenir (başlık okuma sonrası yazılır)
-BLOKLAR = [(1, 5), (6, 10), (11, 13), (14, 18), (19, 21), (22, 25), (26, 27), (28, 30), (31, 34), (35, 37), (38, 41), (42, 43), (44, 47), (48, 51), (52, 53), (54, 56), (57, 58), (59, 64), (65, 69), (70, 72), (73, 75), (76, 79), (80, 84), (85, 87), (88, 89), (90, 93), (94, 96), (97, 102), (103, 108), (109, 116), (117, 126), (127, 129), (130, 133), (134, 137)]
+BLOKLAR = [(1, 5), (6, 10), (11, 13), (14, 18), (19, 21), (22, 25), (26, 27), (28, 30), (31, 34), (35, 37), (38, 41), (42, 43), (44, 47), (48, 51), (52, 53), (54, 56), (57, 58), (59, 64), (65, 69), (70, 72), (73, 75), (76, 79), (80, 84), (85, 87), (88, 89), (90, 93), (94, 96), (97, 102), (103, 108), (109, 116), (117, 126), (127, 129), (130, 133), (134, 137), (138, 141)]
 BASLIK = {
  (1, 5): "7:1-5 — Kitap indirildi; helak edilen kentler; tartı; yeryüzünde yerleştirme",
  (6, 10): "7:6-10 — Kitap indirildi; helak edilen kentler; tartı; yeryüzünde yerleştirme",
@@ -51,6 +51,7 @@ BASLIK = {
  (127, 129): "7:127-129 — Firavun kavmi; belalar; denizde boğulma",
  (130, 133): "7:130-133 — Firavun kavmi; belalar; denizde boğulma",
  (134, 137): "7:134-137 — Firavun kavmi; belalar; denizde boğulma",
+ (138, 141): "7:138-141 — Denizi geçiş; Mûsâ'nın buluşması; levhalar",
 }
 
 SABLON = r'''# -*- coding: utf-8 -*-

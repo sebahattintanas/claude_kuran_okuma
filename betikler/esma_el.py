@@ -1662,4 +1662,5 @@ KARAR = {
     # sure 7 blok 130-133
     '7:132:12': 'degil',  # 'bi-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (Firavun kavminin olumsuz nitelemesi)
     # sure 7 blok 134-137
+    # sure 7 blok 138-141
 }

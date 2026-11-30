@@ -1,0 +1,11 @@
+KARAR.update({
+ 'kıl-': "'kıl-' ← 'ce'ale', 'ce'alne', 'ic'al', 'tec'al': bir lemma ('ce'ale'; morph LEM eşit) — çakışma değil",
+ 'ara-': "'ara-' ← 'ebğî', 'yatlubu': farklı lemma ve kök (بغي, طلب) — çakışma — tam okuma sonu",
+ 'deniz': "'deniz' ← 'bahr', 'yemm': farklı lemma ve kök (بحر, يمم) — çakışma — tam okuma sonu",
+ 'sağ bırak-': "'sağ bırak-' ← 'nestahyî', 'yestahyûn': bir lemma ('yestahyî' (morph LEM ham biçim); morph LEM eşit) — çakışma değil",
+ 'öldür-': "'öldür-' ← 'nuqattilu', 'yuqattilûn': bir lemma ('qutillu' (morph LEM ham biçim); morph LEM eşit) — çakışma değil",
+ 'KÖK ara-': "KÖK 'ara-' ← 'ara' (بين; 'beyn', 'beyne'), 'ara-' (بغي, طلب; 'ebğî', 'yatlubu'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK bırak-': "KÖK 'bırak-' ← 'bırak-' (وذر; 'nezera', 'tezeru', 'yezere', 'zerû'), 'miras bırak-' (ورث; 'yûrisu'), 'sağ bırak-' (حيي; 'nestahyî', 'yestahyûn'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK kıl-': "KÖK 'kıl-' ← 'halife kıl-' (خلف; 'yestaxlife'), 'haram kıl-' (حرم; 'harrame'), 'hâlis kıl-' (خلص; 'muxlis'), 'kıl-' (جعل; 'ce'ale', 'ce'alne', 'ic'al', 'tec'al'), 'miras kıl-' (ورث; 'evrasnâ', 'ûristumû'), 'üstün kıl-' (فضل; 'faddale'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK et-': "KÖK 'et-' ← 'bile bile inkâr et-' (جحد; 'yechadûn'), 'cahillik et-' (جهل; 'techelûn'), 'dua et-' (دعو; 'd'û', 'ted'ûne', 'ud'u', 'ud'û'), 'helâk et-' (هلك; 'ehleknâ', 'yuhlike'), 'iman eden' (أمن; 'mu'min'), 'isabet et-' (صوب; 'tusib'), 'iman et-' (أمن; 'yu'minû', 'yu'minûn', 'âmene', 'âmennâ', 'âmentum', 'âmenû'), 'inkâr eden' (كفر; 'kâfir'), 'inkâr et-' (كفر; 'kefarû'), 'israf eden' (سرف; 'musrif'), 'israf et-' (سرف; 'tusrifû'), 'istivâ et-' (سوي; 'stevâ'), 'iyilik et-' (حسن; 'muhsin'), 'kulluk et-' (عبد; ''budu', 'na'bude', 'ya'budu'), 'lânet et-' (لعن; 'le'anet'), 'merhamet et-' (رحم; 'terham'), 'secde eden' (سجد; 'sâcid'), 'secde et-' (سجد; 'scudû', 'secedû', 'tescude'), 'taşkınlık et-' (عثو; 'ta'sev'), 'tebliğ et-' (بلغ; 'ebleğtu', 'ubelliğu'), 'tehdit et-' (وعد; 'tû'idûne'), 'vaat et-' (وعد; 'te'idu', 've'ade'), 'var et-' (جعل; 'ce'alnâ'), 'yemin et-' (قسم; 'aqsamtum', 'qâseme'), 'yerle bir et-' (دمر; 'dammarnâ'), 'şahitlik et-' (شهد; 'şehidû'), 'şefaat et-' (شفع; 'yeşfe'û'): farklı lemma ve kök — çakışma — tam okuma sonu",
+})
