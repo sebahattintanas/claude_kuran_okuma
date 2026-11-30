@@ -1666,4 +1666,7 @@ KARAR = {
     # sure 7 blok 142-143
     '7:143:40': 'degil',  # 'evvelu'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (inananların öncüsü — Mûsâ'nın kendi nitelemesi)
     '7:143:41': 'degil',  # 'evvelu'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (inananların öncüsü — Mûsâ'nın kendi nitelemesi)
+    # sure 7 blok 144-147
+    '7:144:14': 'degil',  # 've kun mine'ş-şâkirîn' — esmâ adı esmâ dışı göndergeyle → degil (Mûsâ'ya emredilen nitelik)
+    '7:147:5': 'degil',  # 've liqâ'i'l-âxirati' — esmâ adı esmâ dışı göndergeyle → degil (âhiret günü)
 }
