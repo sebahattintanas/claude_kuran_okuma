@@ -1659,4 +1659,6 @@ KARAR = {
     '7:109:9': 'degil',  # 'le-sâhirun 'alîm' — esmâ adı esmâ dışı göndergeyle → degil (büyücünün sıfatı)
     '7:112:4': 'degil',  # 'bi-kulli sâhirin 'alîm' — esmâ adı esmâ dışı göndergeyle → degil (büyücünün sıfatı)
     # sure 7 blok 127-129
+    # sure 7 blok 130-133
+    '7:132:12': 'degil',  # 'bi-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (Firavun kavminin olumsuz nitelemesi)
 }

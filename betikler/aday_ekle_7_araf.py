@@ -158,6 +158,10 @@ BAGLAR = {"AS_araf": [
  # blok 127-129
  {'bag': '10:14 → 7:129', 'kural': "okuma — ölçüm xref 10:14; harekesiz 'keyfe ta'melûn'; sayım 'say 7:129 21-22'; en uzun ortak lemma dizisi 'nazara keyfe 'amile' (dizi 7 129 20 22)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '10:14 → 7:127', 'kural': "okuma — harekesiz 'fi'l-ardi'; sayım 'say 7:127 10-11'; en uzun ortak lemma dizisi 'fî ard' (dizi 7 127 10 11)", 'not': 'kalıp eşi (sayım).'},
+ # blok 130-133
+ {'bag': '27:47 → 7:131', 'kural': "okuma — ölçüm xref 27:47; harekesiz ''inde'llâhi'; sayım 'say 7:131 17-18'; en uzun ortak lemma dizisi 'tâ'ir 'inde allâh' (dizi 7 131 16 18)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '10:75 → 7:133', 'kural': "okuma — ölçüm xref 10:75; harekesiz 'fe'stekberû ve kânû qavmen mucrimîn'; sayım 'say 7:133 10-13'; en uzun ortak lemma dizisi 'istekbere kâne qavm mucrim' (dizi 7 133 10 13)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '45:31 → 7:133', 'kural': "okuma — ölçüm xref 45:31; harekesiz 'qavmen mucrimîn'; sayım 'say 7:133 12-13'; en uzun ortak lemma dizisi 'istekbere kâne qavm mucrim' (dizi 7 133 10 13)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
