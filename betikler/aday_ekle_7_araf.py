@@ -214,6 +214,9 @@ BAGLAR = {"AS_araf": [
  {'bag': '2:63 → 7:171', 'kural': "okuma — ölçüm xref 2:63; harekesiz 'xuzû mâ âteynâkum bi-quvvetin ve'zkurû mâ fîhi le'allekum tetteqûn'; sayım 'say 7:171 11-19'; en uzun ortak lemma dizisi 'exaze mâ âtâ quvve zekere mâ fî le'alle ittaqâ' (dizi 7 171 11 19)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '2:93 → 7:171', 'kural': "okuma — ölçüm xref 2:93; harekesiz 'xuzû mâ âteynâkum bi-quvvetin'; sayım 'say 7:171 11-14'; en uzun ortak lemma dizisi 'exaze mâ âtâ quvve' (dizi 7 171 11 14)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '2:63 → 7:169', 'kural': "okuma — ayetler arası kalıp 'mâ fîhi' (7:169 / 7:171); harekesiz 'mâ fîhi'; sayım 'say 7:169 32-33'; en uzun ortak lemma dizisi 'mâ fî' (dizi 7 169 32 33)", 'not': 'kalıp eşi (sayım).'},
+ # blok 172-174
+ {'bag': '10:24 → 7:174', 'kural': "okuma — harekesiz 'nufassilu'l-âyâti'; sayım 'say 7:174 2-3'; en uzun ortak lemma dizisi 'zâ fassale âye' (dizi 7 174 1 3)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '30:28 → 7:174', 'kural': "okuma — harekesiz 'nufassilu'l-âyâti'; sayım 'say 7:174 2-3'; en uzun ortak lemma dizisi 'zâ fassale âye' (dizi 7 174 1 3)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
