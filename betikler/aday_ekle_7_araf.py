@@ -204,6 +204,9 @@ BAGLAR = {"AS_araf": [
  {'bag': '29:34 → 7:161', 'kural': "okuma — harekesiz 'hâzihi'l-qaryete'; sayım 'say 7:161 5-6'; en uzun ortak lemma dizisi 'zâ qarye' (dizi 7 161 5 6)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '2:59 → 7:162', 'kural': "okuma — ölçüm xref 2:59; harekesiz 'qavlen ğayra'llezî qîle lehum'; sayım 'say 7:162 5-9'; en uzun ortak lemma dizisi 'qavl ğayr ellezî qâle _' (dizi 7 162 5 9)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '29:34 → 7:162', 'kural': "okuma — ölçüm xref 29:34; harekesiz 'riczen mine's-semâ'i bimâ kânû'; sayım 'say 7:162 12-16'; en uzun ortak lemma dizisi 'ricz min semâ' mâ kâne' (dizi 7 162 12 16)", 'not': 'kalıp eşi (sayım).'},
+ # blok 163-165
+ {'bag': '12:82 → 7:163', 'kural': "okuma — ölçüm xref 12:82; harekesiz 'l-qaryeti'lletî'; sayım 'say 7:163 3-4'; en uzun ortak lemma dizisi 'qarye ellezî kâne' (dizi 7 163 3 5)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '17:58 → 7:164', 'kural': "okuma — ölçüm xref 17:58; harekesiz ''azâben şedîden'; sayım 'say 7:164 12-13'; en uzun ortak lemma dizisi 'ev mu'azzib 'azâb şedîd' (dizi 7 164 10 13)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

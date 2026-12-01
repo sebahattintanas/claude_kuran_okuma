@@ -1679,4 +1679,5 @@ KARAR = {
     # sure 7 blok 157-158
     '7:157:37': 'degil',  # 've'ttebe'u'n-nûra'llezî unzile ma'ahû' — esmâ adı esmâ dışı göndergeyle → degil (indirilen nur — kitap)
     # sure 7 blok 159-162
+    # sure 7 blok 163-165
 }

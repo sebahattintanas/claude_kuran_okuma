@@ -1,0 +1,3 @@
+M={163:"Onlara denizin kıyısında olan kasabayı sor. Hani Cumartesi günü sınırı aşıyorlardı. Hani Cumartesi günlerinde balıkları onlara su yüzüne çıkarak geliyordu, Cumartesi tatili yapmadıkları gün ise onlara gelmiyordu. Yoldan çıkmakta olmaları sebebiyle onları böyle sınıyorduk.",
+164:"Hani onlardan bir ümmet şöyle demişti: Allah'ın helâk edeceği ya da şiddetli bir azapla azap edeceği bir kavme niçin öğüt veriyorsunuz? Onlar şöyle dediler: Rabbinize karşı bir mazeret için; ola ki sakınırlar.",
+165:"Kendilerine hatırlatılanı unuttuklarında, kötülüğü yasaklayanları kurtardık; zulmedenleri de yoldan çıkmakta olmaları sebebiyle çetin bir azapla yakaladık."}
