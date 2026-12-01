@@ -109928,6 +109928,86 @@
   "ton": null,
   "ton_kismi": false
  },
+ "7:155": {
+  "a": false,
+  "bant": "KAPI_KAPALI",
+  "bekleyen": [],
+  "cift": false,
+  "e_el": true,
+  "e_oto": true,
+  "esma": [
+   [
+    35,
+    "وَلِيّ"
+   ]
+  ],
+  "esma_el": {
+   "7:155:35": "ilahi"
+  },
+  "humme": false,
+  "muhur": true,
+  "muhur_lem": [
+   "وَلِيّ"
+  ],
+  "r": true,
+  "sinif_el": "R",
+  "sinif_oto": "R",
+  "son3": [
+   [
+    35,
+    "وَلِيّ"
+   ],
+   [
+    40,
+    "خَيْر"
+   ],
+   [
+    41,
+    "غافِر"
+   ]
+  ],
+  "ton": "cemâl",
+  "ton_kismi": false
+ },
+ "7:156": {
+  "a": false,
+  "bant": "KAPI_KAPALI",
+  "bekleyen": [],
+  "cift": false,
+  "e_el": false,
+  "e_oto": true,
+  "esma": [
+   [
+    8,
+    "آخِر"
+   ]
+  ],
+  "esma_el": {
+   "7:156:8": "degil"
+  },
+  "humme": false,
+  "muhur": false,
+  "muhur_lem": [],
+  "r": false,
+  "sinif_el": "0",
+  "sinif_oto": "E",
+  "son3": [
+   [
+    21,
+    "شَىْء"
+   ],
+   [
+    26,
+    "زَكاة"
+   ],
+   [
+    29,
+    "آيَة"
+   ]
+  ],
+  "ton": null,
+  "ton_kismi": false
+ },
  "7:16": {
   "a": false,
   "bant": "KAPI_KAPALI",

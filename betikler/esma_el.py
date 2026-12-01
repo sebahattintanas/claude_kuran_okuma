@@ -1673,4 +1673,7 @@ KARAR = {
     # sure 7 blok 151-154
     '7:153:13': 'ilahi',  # 'inne rabbeke min ba'dihâ le-ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Rab)
     '7:153:14': 'ilahi',  # 'inne rabbeke min ba'dihâ le-ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Rab; morph ADJ ile 'ğafûr'un sıfatı)
+    # sure 7 blok 155-156
+    '7:155:35': 'ilahi',  # 'ente veliyyunâ' — zamirin haberi → ilahi (Rab; muhatap 'ente')
+    '7:156:8': 'degil',  # 've fi'l-âxirati' — esmâ adı esmâ dışı göndergeyle → degil (âhiret günü)
 }

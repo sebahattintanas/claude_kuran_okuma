@@ -183,6 +183,13 @@ BAGLAR = {"AS_araf": [
  {'bag': '20:86 → 7:150', 'kural': "okuma — ölçüm xref 20:86; harekesiz 'mûsâ ilâ qavmihî ğadbâne esifen'; sayım 'say 7:150 3-7'; en uzun ortak lemma dizisi 'raca'a mûsâ ilâ qavm ğadbân esif qâle' (dizi 7 150 2 8)", 'not': 'kalıp eşi (sayım).'},
  # blok 151-154
  {'bag': '16:110 → 7:153', 'kural': "okuma — ölçüm xref 16:110; harekesiz 'inne rabbeke min ba'dihâ le-ğafûrun rahîm'; sayım 'say 7:153 9-14'; en uzun ortak lemma dizisi 'inne rabb min ba'd ğafûr rahîm' (dizi 7 153 9 14)", 'not': 'kalıp eşi (sayım).'},
+ # blok 155-156
+ {'bag': '23:109 → 7:155', 'kural': "okuma — ölçüm xref 23:109; harekesiz 'fe'ğfir lenâ ve'rhamnâ ve ente'; sayım 'say 7:155 36-39'; en uzun ortak lemma dizisi 'ğafera _ rahime _ xayr' (dizi 7 155 36 40)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '23:118 → 7:155', 'kural': "okuma — ölçüm xref 23:118; harekesiz 've ente xayru'; sayım 'say 7:155 39-40'; en uzun ortak lemma dizisi '_ xayr' (dizi 7 155 39 40)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '2:201 → 7:156', 'kural': "okuma — ölçüm xref 2:201; harekesiz 'd-dunyâ haseneten ve fi'l-âxirati'; sayım 'say 7:156 5-8'; en uzun ortak lemma dizisi 'dunyâ hasene fî âxir' (dizi 7 156 5 8)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '16:122 → 7:156', 'kural': "okuma — ölçüm xref 16:122; harekesiz 'd-dunyâ haseneten'; sayım 'say 7:156 5-6'; en uzun ortak lemma dizisi 'dunyâ hasene' (dizi 7 156 5 6)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '20:98 → 7:156', 'kural': "okuma — ölçüm xref 20:98; harekesiz 'kulle şey'in'; sayım 'say 7:156 20-21'; en uzun ortak lemma dizisi 'vesi'a kull şey'' (dizi 7 156 19 21)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '40:7 → 7:156', 'kural': "okuma — ölçüm xref 40:7; harekesiz 'vesi'at kulle şey'in'; sayım 'say 7:156 19-21'; en uzun ortak lemma dizisi 'vesi'a kull şey'' (dizi 7 156 19 21)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
