@@ -1680,4 +1680,7 @@ KARAR = {
     '7:157:37': 'degil',  # 've'ttebe'u'n-nûra'llezî unzile ma'ahû' — esmâ adı esmâ dışı göndergeyle → degil (indirilen nur — kitap)
     # sure 7 blok 159-162
     # sure 7 blok 163-165
+    # sure 7 blok 166-168
+    '7:167:18': 'ilahi',  # 've innehû le-ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Rab)
+    '7:167:19': 'ilahi',  # 've innehû le-ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Rab; morph ADJ ile 'ğafûr'un sıfatı)
 }

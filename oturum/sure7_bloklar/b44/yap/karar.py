@@ -1,0 +1,16 @@
+KARAR.update({
+'KÖK bağışla-': "KÖK 'bağışla-' ← 'bağışla-' (غفر; 'nağfir', 'teğfir', 'yağfir', 'ğfir'), 'bağışlayan' (غفر; 'ğafûr', 'ğâfir'): farklı lemma, bir kök (غفر) — çakışma — tam okuma sonu",
+ 'dön-': "'dön-' ← ''ud', 'hudnâ', 'ne'ûde', 'nqalebû', 'raca'a', 'te'ûdu', 'te'ûdûn', 'yerci'ûn': farklı lemma ve kök (عود, هود, قلب, رجع) — çakışma — tam okuma sonu",
+ 'gönder-': "'gönder-' ← 'be'asnâ', 'erselnâ', 'ersil', 'nursilenne', 'ursile', 'ursiltu', 'yeb'asenne', 'yursilu': farklı lemma ve kök (بعث, رسل) — çakışma — tam okuma sonu",
+ 'ol-': "'ol-' ← 'kun', 'kunnâ', 'kunte', 'kuntum', 'kâne', 'kânet', 'kânû', 'kûnû', 'nekûne', 'nekûnenne', 'tekûnâ', 'yekun', 'yekûnu': bir lemma ('kâne'; morph LEM eşit) — çakışma değil",
+ 'yasakla-': "'yasakla-' ← 'enhe', 'nehâ', 'nuhû', 'yenhevne', 'yenhâ': bir lemma ('nehâ'; morph LEM eşit) — çakışma değil",
+ 'tattır-': "'tattır-' ← 'yesûmu', 'yesûmûn': bir lemma ('yesûmu' (morph LEM ham biçim); morph LEM eşit, kök سوم) — çakışma değil",
+ 'sına-': "'sına-' ← 'belevnâ', 'neblu': bir lemma ('belev' (morph LEM ham biçim); morph LEM eşit, kök بلو) — çakışma değil",
+ 'KÖK aşağılan-': "KÖK 'aşağılan-' ← 'aşağılanan' (صغر; 'sâğir'), 'aşağılanmış' (خسأ; 'xâsi''): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK dön-': "KÖK 'dön-' ← 'dön-' (عود, هود, قلب, رجع; ''ud', 'hudnâ', 'ne'ûde', 'nqalebû', 'raca'a', 'te'ûdu', 'te'ûdûn', 'yerci'ûn'), 'dönen' (قلب; 'munqalib'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK gönder-': "KÖK 'gönder-' ← 'gönder-' (بعث, رسل; 'be'asnâ', 'erselnâ', 'ersil', 'nursilenne', 'ursile', 'ursiltu', 'yeb'asenne', 'yursilu'), 'gönderilmiş' (رسل; 'mursel'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK kaldır-': "KÖK 'kaldır-' ← 'baş kaldır-' (عتو; ''atev'), 'kaldır-' (كشف, وضع; 'keşefnâ', 'keşefte', 'yeda'u'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK kötü-': "KÖK 'kötü-' ← 'kötü' (سوأ; 'sû''), 'ne kötü' (بأس; 'bi'se'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK sına-': "KÖK 'sına-' ← 'sına-' (بلو; 'belevnâ', 'neblu'), 'sınama' (بلو, فتن; 'belâ'', 'fitne'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK ol-': "KÖK 'ol-' ← 'emin ol-' (أمن; 'emine', 'eminû', 'ye'menu'), 'farkında ol-' (شعر; 'yeş'urûn'), 'hak ol-' (حقق; 'haqqa'), 'kötü ol-' (خبث; 'xabuse'), 'kıyısında olan' (حضر; 'hâdira'), 'ol-' (كون; 'kun', 'kunnâ', 'kunte', 'kuntum', 'kâne', 'kânet', 'kânû', 'kûnû', 'nekûne', 'nekûnenne', 'tekûnâ', 'yekun', 'yekûnu'), 'yüce ol-' (برك; 'tebâraka'): farklı lemma ve kök — çakışma — tam okuma sonu",
+})
