@@ -1,0 +1,4 @@
+M={159:"Mûsâ'nın kavminden, hakla ileten ve onunla adaletle davranan bir ümmet vardır.",
+160:"Onları on iki oymak hâlinde ümmetlere ayırdık. Kavmi ondan su istediğinde Mûsâ'ya asânla taşa vur diye vahyettik; ondan on iki pınar fışkırdı; her topluluk kendi su alacağı yeri bildi; üzerlerine bulutu gölge yaptık, üzerlerine kudret helvasıyla bıldırcın indirdik: Size rızık olarak verdiğimiz temiz şeylerden yiyin. Onlar bize zulmetmediler, ama kendilerine zulmediyorlardı.",
+161:"Hani onlara şöyle denmişti: Bu şehirde oturun, orada dilediğiniz yerden yiyin; af deyin, kapıdan secde ederek girin ki hatalarınızı bağışlayalım; iyilik edenlere daha fazlasını vereceğiz.",
+162:"Onlardan zulmedenler, kendilerine denilen sözü başka bir sözle değiştirdiler; biz de zulmetmekte olmaları sebebiyle üzerlerine gökten bir bela gönderdik."}
