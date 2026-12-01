@@ -110008,6 +110008,79 @@
   "ton": null,
   "ton_kismi": false
  },
+ "7:157": {
+  "a": false,
+  "bant": "KAPI_KAPALI",
+  "bekleyen": [],
+  "cift": false,
+  "e_el": false,
+  "e_oto": true,
+  "esma": [
+   [
+    37,
+    "نُور"
+   ]
+  ],
+  "esma_el": {
+   "7:157:37": "degil"
+  },
+  "humme": false,
+  "muhur": true,
+  "muhur_lem": [
+   "نُور"
+  ],
+  "r": false,
+  "sinif_el": "0",
+  "sinif_oto": "E",
+  "son3": [
+   [
+    27,
+    "غِلّ"
+   ],
+   [
+    37,
+    "نُور"
+   ],
+   [
+    43,
+    "مُفْلِح"
+   ]
+  ],
+  "ton": "denge",
+  "ton_kismi": false
+ },
+ "7:158": {
+  "a": true,
+  "bant": "KAPI_KAPALI",
+  "bekleyen": [],
+  "cift": false,
+  "e_el": false,
+  "e_oto": false,
+  "esma": [],
+  "esma_el": {},
+  "humme": false,
+  "muhur": false,
+  "muhur_lem": [],
+  "r": false,
+  "sinif_el": "A",
+  "sinif_oto": "A",
+  "son3": [
+   [
+    24,
+    "أُمِّيّ"
+   ],
+   [
+    27,
+    "اللَّه"
+   ],
+   [
+    28,
+    "كَلِمَة"
+   ]
+  ],
+  "ton": null,
+  "ton_kismi": false
+ },
  "7:16": {
   "a": false,
   "bant": "KAPI_KAPALI",

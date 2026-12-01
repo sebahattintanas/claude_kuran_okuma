@@ -1676,4 +1676,6 @@ KARAR = {
     # sure 7 blok 155-156
     '7:155:35': 'ilahi',  # 'ente veliyyunâ' — zamirin haberi → ilahi (Rab; muhatap 'ente')
     '7:156:8': 'degil',  # 've fi'l-âxirati' — esmâ adı esmâ dışı göndergeyle → degil (âhiret günü)
+    # sure 7 blok 157-158
+    '7:157:37': 'degil',  # 've'ttebe'u'n-nûra'llezî unzile ma'ahû' — esmâ adı esmâ dışı göndergeyle → degil (indirilen nur — kitap)
 }

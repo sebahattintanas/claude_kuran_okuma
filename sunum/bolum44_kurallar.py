@@ -101,7 +101,7 @@ for n in range(A, B + 1):
         for it in its:
             fm = re.match(r"'[^']+-' '([^']+)' (?:karşılığı|açılımı)", it)
             if fm: fiil.append(fm.group(1))
-    for m in re.finditer(r"(?:[Hh]arekesiz|[Öö]nek kesilmiş) " + Q + r" \d+ ayet: ([^;]*)", d):
+    for m in re.finditer(r"(?:[Hh]arekesiz|[Öö]nek kesilmiş) " + Q + r" \d+ ayet: ([^;.]*)", d):
         lab, lst = m.group(1), m.group(2)
         for e in sorted(set(re.findall(r'\d+:\d+', lst)) & EMS):
             for f in fiil:

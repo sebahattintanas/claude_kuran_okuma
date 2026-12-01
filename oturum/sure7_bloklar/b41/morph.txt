@@ -1,0 +1,74 @@
+7:157:1	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+7:157:2	يَتَّبِعُونَ	V|IMPF|VF:8|ROOT:تبع|LEM:اتَّبَعَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+7:157:3	ٱلرَّسُولَ	P|DET|PREF|LEM:ال + N|ROOT:رسل|LEM:رَسُول|M|ACC
+7:157:4	ٱلنَّبِىَّ	P|DET|PREF|LEM:ال + N|ROOT:نبأ|LEM:نَبِيّ|M|ACC
+7:157:5	ٱلْأُمِّىَّ	P|DET|PREF|LEM:ال + N|ROOT:أمم|LEM:أُمِّيّ|MS|ACC|ADJ
+7:157:6	ٱلَّذِى	N|REL|LEM:الَّذِي|MS
+7:157:7	يَجِدُونَهُۥ	V|IMPF|VF:1|ROOT:وجد|LEM:وَجَدَ|3MP|MOOD:IND + N|PRON|SUFF|3MP + N|PRON|SUFF|3MS
+7:157:8	مَكْتُوبًا	N|PASS_PCPL|VF:1|ROOT:كتب|LEM:مَكْتُوب|M|INDEF|ACC
+7:157:9	عِندَهُمْ	N|LOC|ROOT:عند|LEM:عِند|ACC + N|PRON|SUFF|3MP
+7:157:10	فِى	P|P|LEM:فِي
+7:157:11	ٱلتَّوْرَىٰةِ	P|DET|PREF|LEM:ال + N|PN|LEM:تَوْراة|GEN
+7:157:12	وَٱلْإِنجِيلِ	P|CONJ|PREF|LEM:و + P|DET|PREF|LEM:ال + N|PN|LEM:إِنجِيل|GEN
+7:157:13	يَأْمُرُهُم	V|IMPF|VF:1|ROOT:أمر|LEM:أَمَرَ|3MS|MOOD:IND + N|PRON|SUFF|3MP
+7:157:14	بِٱلْمَعْرُوفِ	P|P|PREF|LEM:ب + P|DET|PREF|LEM:ال + N|PASS_PCPL|VF:1|ROOT:عرف|LEM:مَعْرُوف|M|GEN
+7:157:15	وَيَنْهَىٰهُمْ	P|CONJ|PREF|LEM:و + V|IMPF|VF:1|ROOT:نهي|LEM:نَهَى|3MS|MOOD:IND + N|PRON|SUFF|3MP
+7:157:16	عَنِ	P|P|LEM:عَن
+7:157:17	ٱلْمُنكَرِ	P|DET|PREF|LEM:ال + N|PASS_PCPL|VF:4|ROOT:نكر|LEM:مُنكَر|M|GEN
+7:157:18	وَيُحِلُّ	P|CONJ|PREF|LEM:و + V|IMPF|VF:4|ROOT:حلل|LEM:أَحَلَّ|3MS|MOOD:IND
+7:157:19	لَهُمُ	P|P|PREF|LEM:ل + N|PRON|3MP
+7:157:20	ٱلطَّيِّبَٰتِ	P|DET|PREF|LEM:ال + N|ROOT:طيب|LEM:طَيِّبَة|FP|ACC
+7:157:21	وَيُحَرِّمُ	P|CONJ|PREF|LEM:و + V|IMPF|VF:2|ROOT:حرم|LEM:حَرَّمَ|3MS|MOOD:IND
+7:157:22	عَلَيْهِمُ	P|P|LEM:عَلَى + N|PRON|SUFF|3MP
+7:157:23	ٱلْخَبَٰٓئِثَ	P|DET|PREF|LEM:ال + N|ROOT:خبث|LEM:خَبِيثَة|MP|ACC
+7:157:24	وَيَضَعُ	P|CONJ|PREF|LEM:و + V|IMPF|VF:1|ROOT:وضع|LEM:وَضَعَ|3MS|MOOD:IND
+7:157:25	عَنْهُمْ	P|P|LEM:عَن + N|PRON|SUFF|3MP
+7:157:26	إِصْرَهُمْ	N|ROOT:أصر|LEM:إِصْر|M|ACC + N|PRON|SUFF|3MP
+7:157:27	وَٱلْأَغْلَٰلَ	P|CONJ|PREF|LEM:و + P|DET|PREF|LEM:ال + N|ROOT:غلل|LEM:غِلّ|MP|ACC
+7:157:28	ٱلَّتِى	N|REL|LEM:الَّذِي|FS
+7:157:29	كَانَتْ	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3FS
+7:157:30	عَلَيْهِمْ	P|P|LEM:عَلَى + N|PRON|SUFF|3MP
+7:157:31	فَٱلَّذِينَ	P|REM|PREF|LEM:ف + N|REL|LEM:الَّذِي|MP
+7:157:32	ءَامَنُوا۟	V|PERF|VF:4|ROOT:أمن|LEM:آمَنَ|3MP + N|PRON|SUFF|3MP
+7:157:33	بِهِۦ	P|P|PREF|LEM:ب + N|PRON|3MS
+7:157:34	وَعَزَّرُوهُ	P|CONJ|PREF|LEM:و + V|PERF|VF:2|ROOT:عزر|LEM:عَزَّرُ|3MP + N|PRON|SUFF|3MP + N|PRON|SUFF|3MS
+7:157:35	وَنَصَرُوهُ	P|CONJ|PREF|LEM:و + V|PERF|VF:1|ROOT:نصر|LEM:نَصَرَ|3MP + N|PRON|SUFF|3MP + N|PRON|SUFF|3MS
+7:157:36	وَٱتَّبَعُوا۟	P|CONJ|PREF|LEM:و + V|PERF|VF:8|ROOT:تبع|LEM:اتَّبَعَ|3MP + N|PRON|SUFF|3MP
+7:157:37	ٱلنُّورَ	P|DET|PREF|LEM:ال + N|ROOT:نور|LEM:نُور|M|ACC
+7:157:38	ٱلَّذِىٓ	N|REL|LEM:الَّذِي|MS
+7:157:39	أُنزِلَ	V|PERF|VF:4|PASS|ROOT:نزل|LEM:أَنزَلَ|3MS
+7:157:40	مَعَهُۥٓ	N|LOC|LEM:مَع|ACC + N|PRON|SUFF|3MS
+7:157:41	أُو۟لَٰٓئِكَ	N|DEM|LEM:ذا|P + P|ADDR|SUFF|M
+7:157:42	هُمُ	N|PRON|3MP
+7:157:43	ٱلْمُفْلِحُونَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:4|ROOT:فلح|LEM:مُفْلِح|MP|NOM
+7:158:1	قُلْ	V|IMPV|VF:1|ROOT:قول|LEM:قالَ|2MS
+7:158:2	يَٰٓأَيُّهَا	P|VOC|PREF|LEM:ي + N|ROOT:أيي|LEM:أَيّ|ACC + P|ATT|SUFF|LEM:ه
+7:158:3	ٱلنَّاسُ	P|DET|PREF|LEM:ال + N|ROOT:أنس|LEM:ناس|MP|NOM
+7:158:4	إِنِّى	P|ACC|LEM:إِنّ|FAM:إِنّ + N|PRON|SUFF|1S
+7:158:5	رَسُولُ	N|ROOT:رسل|LEM:رَسُول|M|NOM
+7:158:6	ٱللَّهِ	N|PN|ROOT:أله|LEM:اللَّه|GEN
+7:158:7	إِلَيْكُمْ	P|P|LEM:إِلَى + N|PRON|SUFF|2MP
+7:158:8	جَمِيعًا	N|ROOT:جمع|LEM:جَمِيع|M|INDEF|ACC
+7:158:9	ٱلَّذِى	N|REL|LEM:الَّذِي|MS
+7:158:10	لَهُۥ	P|P|PREF|LEM:ل + N|PRON|3MS
+7:158:11	مُلْكُ	N|ROOT:ملك|LEM:مُلْك|M|NOM
+7:158:12	ٱلسَّمَٰوَٰتِ	P|DET|PREF|LEM:ال + N|ROOT:سمو|LEM:سَماء|FP|GEN
+7:158:13	وَٱلْأَرْضِ	P|CONJ|PREF|LEM:و + P|DET|PREF|LEM:ال + N|ROOT:أرض|LEM:أَرْض|F|GEN
+7:158:14	لَآ	P|NEG|LEM:لا|FAM:إِنّ
+7:158:15	إِلَٰهَ	N|ROOT:أله|LEM:إِلٰه|MS|ACC
+7:158:16	إِلَّا	P|EXP|LEM:إِلّا
+7:158:17	هُوَ	N|PRON|3MS
+7:158:18	يُحْىِۦ	V|IMPF|VF:4|ROOT:حيي|LEM:أَحْيا|3MS|MOOD:IND
+7:158:19	وَيُمِيتُ	P|CONJ|PREF|LEM:و + V|IMPF|VF:4|ROOT:موت|LEM:أَماتَ|3MS|MOOD:IND
+7:158:20	فَـَٔامِنُوا۟	P|REM|PREF|LEM:ف + V|IMPV|VF:4|ROOT:أمن|LEM:آمَنَ|2MP + N|PRON|SUFF|2MP
+7:158:21	بِٱللَّهِ	P|P|PREF|LEM:ب + N|PN|ROOT:أله|LEM:اللَّه|GEN
+7:158:22	وَرَسُولِهِ	P|CONJ|PREF|LEM:و + N|ROOT:رسل|LEM:رَسُول|M|GEN + N|PRON|SUFF|3MS
+7:158:23	ٱلنَّبِىِّ	P|DET|PREF|LEM:ال + N|ROOT:نبأ|LEM:نَبِيّ|M|GEN
+7:158:24	ٱلْأُمِّىِّ	P|DET|PREF|LEM:ال + N|ROOT:أمم|LEM:أُمِّيّ|MS|GEN|ADJ
+7:158:25	ٱلَّذِى	N|REL|LEM:الَّذِي|MS
+7:158:26	يُؤْمِنُ	V|IMPF|VF:4|ROOT:أمن|LEM:آمَنَ|3MS|MOOD:IND
+7:158:27	بِٱللَّهِ	P|P|PREF|LEM:ب + N|PN|ROOT:أله|LEM:اللَّه|GEN
+7:158:28	وَكَلِمَٰتِهِۦ	P|CONJ|PREF|LEM:و + N|ROOT:كلم|LEM:كَلِمَة|FP|GEN + N|PRON|SUFF|3MS
+7:158:29	وَٱتَّبِعُوهُ	P|CONJ|PREF|LEM:و + V|IMPV|VF:8|ROOT:تبع|LEM:اتَّبَعَ|2MP + N|PRON|SUFF|2MP + N|PRON|SUFF|3MS
+7:158:30	لَعَلَّكُمْ	P|ACC|LEM:لَعَلّ|FAM:إِنّ + N|PRON|SUFF|2MP
+7:158:31	تَهْتَدُونَ	V|IMPF|VF:8|ROOT:هدي|LEM:اهْتَدَى|2MP|MOOD:IND + N|PRON|SUFF|2MP
