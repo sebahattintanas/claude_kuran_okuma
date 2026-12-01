@@ -24,6 +24,12 @@ M = {}; exec(open(Y + 'metin_%d_%d_%d.txt' % (S, A, B), encoding='utf-8').read()
 TUM = ast.literal_eval('{' + open(Y + 'ariza_%d_%d_%d.txt' % (S, A, B), encoding='utf-8').read() + '}')[(A, B)]
 ITEMS = [m for m in TUM if not re.match(r'bölüm (denetimi \(|\d+ denetiminden)', m)]
 def item(bas): return [m for m in ITEMS if m.startswith(bas)]
+_BL = [l.strip() for l in open('/home/claude/sunum/basilan.txt') if l.strip()]
+if '%d:%d' % (S, B) in _BL:  # sûre 7 bölüm 14 kapanışı: basılan listesi blok anıyla — bloğun son ayetinden sonraki blok başlangıcına kadar (sonraki emsal basımları eski bloğun 'okunmuş' sayısını değiştirmez)
+    _j = _BL.index('%d:%d' % (S, B)) + 1
+    while _j < len(_BL) and not (_BL[_j].startswith('%d:' % S) and int(_BL[_j].split(':')[1]) > B): _j += 1
+    _BL = _BL[:_j]
+BAS_X = set(_BL)
 BAS = {l.strip() for l in open('/home/claude/sunum/basilan.txt') if l.strip()}
 SON = int(__import__('os').environ.get('SON') or re.search(r'^SON = (\d+)', open('/home/claude/sunum/sinifla.py').read(), re.M).group(1))
 def oku(s, a): return a <= SON if s == S else (s < S or s >= 9)  # sûre 6 hazırlığı: önceki sûreler okunmuş
@@ -123,7 +129,7 @@ for a in range(A, B + 1):
     for l in re.findall(r'xref ([^|\n]*)', o):  # blok 26: bir xref alanında ' · ' ile ayrılmış birden çok kalıp (her '→' grubu)
         for g in l.split(' · '): hed |= set(re.findall(r'\d+:\d+', g.split('→', 1)[1])) if '→' in g else set()
     if 'başka ayet' in M[a]: H.append("(6) %d:%d ◇'de 'başka ayet'" % (S, a))
-    bm = [h for h in hed if h not in BAS]
+    bm = [h for h in hed if h not in BAS_X]
     ok = len([h for h in bm if oku(*map(int, h.split(':')))]); hz = len(bm) - ok
     hsi = len([h for h in bm if not oku(*map(int, h.split(':'))) and int(h.split(':')[0]) == S])
     xc = ' '.join(re.findall(r'Ölçüm xref[^.]*\.', M[a]))  # bölüm 11 denetimi kuralı 4: sayı yalnız ◇ 'Ölçüm xref …' cümlesinde

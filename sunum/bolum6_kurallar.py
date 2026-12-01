@@ -82,9 +82,10 @@ for l in open('/home/claude/calisma/morph.txt', encoding='utf-8'):
     m = re.search(r'LEM:([^|]+)', ft)
     if m and t == 'N': LEM.setdefault(k, m.group(1))
 ONCE = {}
-for l in open('/home/claude/calisma/esma_el.py', encoding='utf-8'):
+SIRA = {}  # sûre 7 bölüm 14 kapanışı: 'önceki kayıtlar' esma_el.py dosya sırasıyla — sonradan eklenen kayıt eski bloğun emsali sayılmaz
+for _i, l in enumerate(open('/home/claude/calisma/esma_el.py', encoding='utf-8')):
     m = re.match(r"\s*'(\d+:\d+:\d+)':\s*'(\w+)',\s*#\s*(.*)", l)
-    if m: ONCE.setdefault((LEM.get(m.group(1)), m.group(2)), []).append((m.group(1), m.group(3)))
+    if m: ONCE.setdefault((LEM.get(m.group(1)), m.group(2)), []).append((m.group(1), m.group(3))); SIRA.setdefault(m.group(1), _i)
 # bölüm 8 kuralı 2: esmâ kural adı kapalı listeden; listede olmayan ad isabet (yeni ad yalnız esma_el.py emsali anılarak ve kullanıcı kararıyla eklenir); ARIZA'da 'tam okuma sonu' notlu karar esma_el'e kapalı karar olarak girmez
 KAPALI = ("'inne/enne' haberi", "'ve'llâhu X' kuralı", 'esmâ adı esmâ dışı göndergeyle', 'çoğul insan göndergeli', 'olumsuz nekre ehad', 'lafzın haberi',
           "'ve kâna'llâhu X' lafzın haberi", "'kefâ bi'llâhi X' temyizi", "'vecede'llâhe X' mef'ûlü", 'zamirin haberi', 'tamlama içinde ad')  # sûre 6 blok 23 sonrası kullanıcı kararı (2026-11-22): 'tamlama içinde ad' — esma_el.py emsali 36:38:7-8
@@ -99,7 +100,7 @@ for k, kr, yorum in re.findall(r"'(\d+:\d+:\d+)':\s*'(\w+)',\s*#\s*(.*)", blk):
     sg = re.search(r'%s .*?(?=\d+:\d+:\d+ |$)' % re.escape(k), esm_it)
     if sg and 'tam okuma sonu' in sg.group(0): H.append("esmâ kararı 'tam okuma sonu' notlu ama esma_el'de kapalı: %s" % k)
     kural = next((x for x in KW if x in yorum), None)
-    onc = [(kk, c) for kk, c in ONCE.get((LEM.get(k), kr), []) if kk != k and not (kk.startswith('%d:' % S) and A <= int(kk.split(':')[1]) <= B) and (' → ' in c or any(x in c for x in KAPALI))]  # sûre 6 blok 15: emsal yalnız kural adlı ('X → karar') kayıt
+    onc = [(kk, c) for kk, c in ONCE.get((LEM.get(k), kr), []) if kk != k and SIRA.get(kk, 0) < SIRA.get(k, 10 ** 9) and not (kk.startswith('%d:' % S) and A <= int(kk.split(':')[1]) <= B) and (' → ' in c or any(x in c for x in KAPALI))]  # sûre 6 blok 15: emsal yalnız kural adlı ('X → karar') kayıt
     yapi = re.sub(r"^'+", '', yorum.split()[0])[:8] if yorum.split() else ''
     ayni = [(kk, c) for kk, c in onc if yapi and yapi in c.replace("'", "'")]  # emsal: aynı yapıyla başlayan önceki kayıtlar (örn. 'fi'l-âxira')
     if ayni: onc = ayni
