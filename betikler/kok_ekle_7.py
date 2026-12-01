@@ -25,6 +25,8 @@ ISTEK = [
     # blok 38
     ('جرر', 'çekme, sürükleme (yecurru; korpusta 1)'),
     ('شمت', 'düşmanı sevindirme (tuşmit; korpusta 1)'),
+    # blok 39
+    ('سكت', 'susma, dinme (sekete; korpusta 1)'),
 ]
 
 def nfc(s): return unicodedata.normalize('NFC', s)
