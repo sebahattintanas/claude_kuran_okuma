@@ -1,6 +1,6 @@
 # sûre 7 bölüm 15 kapanış denetimi araç kuralları (bekleyen_ariza_7_b42.txt 2. öğe) — salt okur:
 #  (1) EMSAL_ALINTI_KALIP_DISI: emsal meal satırının emsal alıntısı, ayetin kalıp dışı bir kelimesine verilen seg fiil karşılığının (gövde ≥ 4 harf) biçimini taşıyorsa bulgu — alıntı denetleyiciyi geçmek için kalıbın dışına uzatılmış olur
-#  (2) EMSAL_SATIR_ETIKET: emsal meal karşılık farkları kesiminde sûre dışı emsalle kurulan her "'K' S:a 'X' / E 'Y'" satırı '(emsal metninde)' etiketi taşır ve Y, E'nin emsal mealinde tam bir kez geçer; etiketsiz ya da birden çok geçen alıntı bulgu
+#  (2) EMSAL_SATIR_ETIKET: emsal meal karşılık farkları kesiminde sûre dışı emsalle kurulan her "'K' S:a 'X' / E 'Y'" satırı '(emsal metninde)' etiketi taşır ve Y, E'nin emsal mealinde bir yerde geçer; etiketsiz ya da birden çok yerde geçen alıntı bulgu
 #  (3) A1_ILERI_TUTARLILIK: ◇ A1 kesiminde ayet içi gönderge "gönderge 'X' G. kelime, W. kelime" için G > W ise parantezde 'ileri' bulunur, G < W ise bulunmaz
 #  (4) GONDERGE_ZINCIRI_KAPSAM: A1'de ayet içi gönderge olarak anılan her 'X' alıntısı, ARIZA 'gönderge zinciri' maddesinin o ayete düşen kesiminde anılır
 #  (5) ARIZA_YER_TUTUCU_YOK: ARIZA maddelerinde doldurulmamış sonuç alanı ('— ?' ya da '(?)') kalmaz; araç değişikliği maddesinde mutasyon sonucu 'N / N' biçiminde yazılır
