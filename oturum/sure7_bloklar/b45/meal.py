@@ -1,0 +1,3 @@
+M={169:"Onlardan sonra Kitab'a vâris olan bir nesil geldi; bu aşağı dünyanın geçici malını alıyorlar ve şöyle diyorlar: Bize bağışlanacak. Onlara onun benzeri geçici bir mal gelse onu alırlar. Allah hakkında haktan başkasını söylememeleri için onlardan Kitab'ın misakı alınmamış mıydı? Oysa içindekini okumuşlardı. Âhiret yurdu sakınanlar için daha hayırlıdır. Hâlâ akıl erdirmez misiniz?",
+170:"Kitab'a sımsıkı sarılanlara ve namazı kılanlara gelince: Şüphesiz biz ıslah edenlerin ücretini zayi etmeyiz.",
+171:"Hani dağı bir gölgelik gibi onların üstüne sarsıp kaldırmıştık; onu üzerlerine düşecek sandılar. Size verdiğimizi sıkıca tutun ve içindekini anın; ola ki sakınırsınız."}
