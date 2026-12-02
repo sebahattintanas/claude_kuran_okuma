@@ -1,0 +1,52 @@
+8:15:1	يَٰٓأَيُّهَا	P|VOC|PREF|LEM:ي + N|ROOT:أيي|LEM:أَيّ|ACC + P|ATT|SUFF|LEM:ه
+8:15:2	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:15:3	ءَامَنُوٓا۟	V|PERF|VF:4|ROOT:أمن|LEM:آمَنَ|3MP + N|PRON|SUFF|3MP
+8:15:4	إِذَا	N|T|LEM:إِذا
+8:15:5	لَقِيتُمُ	V|PERF|VF:1|ROOT:لقي|LEM:لَقُ|2MP + N|PRON|SUFF|2MP
+8:15:6	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:15:7	كَفَرُوا۟	V|PERF|VF:1|ROOT:كفر|LEM:كَفَرَ|3MP + N|PRON|SUFF|3MP
+8:15:8	زَحْفًا	N|ROOT:زحف|LEM:زَحْف|M|INDEF|ACC
+8:15:9	فَلَا	P|RSLT|PREF|LEM:ف + P|PRO|LEM:لا
+8:15:10	تُوَلُّوهُمُ	V|IMPF|VF:2|ROOT:ولي|LEM:وَلَّى|2MP|MOOD:JUS + N|PRON|SUFF|2MP + N|PRON|SUFF|3MP
+8:15:11	ٱلْأَدْبَارَ	P|DET|PREF|LEM:ال + N|ROOT:دبر|LEM:دُبُر|MP|ACC
+8:16:1	وَمَن	P|REM|PREF|LEM:و + N|COND|LEM:مَن
+8:16:2	يُوَلِّهِمْ	V|IMPF|VF:2|ROOT:ولي|LEM:وَلَّى|3MS|MOOD:JUS + N|PRON|SUFF|3MP
+8:16:3	يَوْمَئِذٍ	N|T|ROOT:يوم|LEM:يَوْم + N|T|LEM:إِذ
+8:16:4	دُبُرَهُۥٓ	N|ROOT:دبر|LEM:دُبُر|M|ACC + N|PRON|SUFF|3MS
+8:16:5	إِلَّا	P|RES|LEM:إِلّا
+8:16:6	مُتَحَرِّفًا	N|ACT_PCPL|VF:5|ROOT:حرف|LEM:مُتَحَرِّف|M|INDEF|ACC
+8:16:7	لِّقِتَالٍ	P|P|PREF|LEM:ل + N|ROOT:قتل|LEM:قِتال|M|INDEF|GEN
+8:16:8	أَوْ	P|CONJ|LEM:أَو
+8:16:9	مُتَحَيِّزًا	N|ACT_PCPL|VF:5|ROOT:حوز|LEM:مُتَحَيِّز|M|INDEF|ACC
+8:16:10	إِلَىٰ	P|P|LEM:إِلَى
+8:16:11	فِئَةٍ	N|ROOT:فأي|LEM:فِئَة|F|INDEF|GEN
+8:16:12	فَقَدْ	P|RSLT|PREF|LEM:ف + P|CERT|LEM:قَد
+8:16:13	بَآءَ	V|PERF|VF:1|ROOT:بوأ|LEM:باءَ|3MS
+8:16:14	بِغَضَبٍ	P|P|PREF|LEM:ب + N|ROOT:غضب|LEM:غَضَب|M|INDEF|GEN
+8:16:15	مِّنَ	P|P|LEM:مِن
+8:16:16	ٱللَّهِ	N|PN|ROOT:أله|LEM:اللَّه|GEN
+8:16:17	وَمَأْوَىٰهُ	P|REM|PREF|LEM:و + N|ROOT:أوي|LEM:مَأْوَى|M|NOM + N|PRON|SUFF|3MS
+8:16:18	جَهَنَّمُ	N|PN|LEM:جَهَنَّم|NOM
+8:16:19	وَبِئْسَ	P|REM|PREF|LEM:و + V|PERF|VF:1|ROOT:بأس|LEM:بِئْسَ|3MS
+8:16:20	ٱلْمَصِيرُ	P|DET|PREF|LEM:ال + N|ROOT:صير|LEM:مَصِير|NOM
+8:17:1	فَلَمْ	P|REM|PREF|LEM:ف + P|NEG|LEM:لَم
+8:17:2	تَقْتُلُوهُمْ	V|IMPF|VF:1|ROOT:قتل|LEM:قَتَلَ|2MP|MOOD:JUS + N|PRON|SUFF|2MP + N|PRON|SUFF|3MP
+8:17:3	وَلَٰكِنَّ	P|REM|PREF|LEM:و + P|ACC|LEM:لٰكِنّ|FAM:إِنّ
+8:17:4	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:17:5	قَتَلَهُمْ	V|PERF|VF:1|ROOT:قتل|LEM:قَتَلَ|3MS + N|PRON|SUFF|3MP
+8:17:6	وَمَا	P|REM|PREF|LEM:و + P|NEG|LEM:ما
+8:17:7	رَمَيْتَ	V|PERF|VF:1|ROOT:رمي|LEM:رَمَى|2MS + N|PRON|SUFF|2MS
+8:17:8	إِذْ	N|T|LEM:إِذ
+8:17:9	رَمَيْتَ	V|PERF|VF:1|ROOT:رمي|LEM:رَمَى|2MS + N|PRON|SUFF|2MS
+8:17:10	وَلَٰكِنَّ	P|REM|PREF|LEM:و + P|ACC|LEM:لٰكِنّ|FAM:إِنّ
+8:17:11	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:17:12	رَمَىٰ	V|PERF|VF:1|ROOT:رمي|LEM:رَمَى|3MS
+8:17:13	وَلِيُبْلِىَ	P|CONJ|PREF|LEM:و + P|PRP|PREF|LEM:ل + V|IMPF|VF:4|ROOT:بلو|LEM:يُبْلِيَ|3MS|MOOD:SUBJ
+8:17:14	ٱلْمُؤْمِنِينَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:4|ROOT:أمن|LEM:مُؤْمِن|MP|ACC
+8:17:15	مِنْهُ	P|P|LEM:مِن + N|PRON|SUFF|3MS
+8:17:16	بَلَآءً	N|ROOT:بلو|LEM:بَلاء|M|INDEF|ACC
+8:17:17	حَسَنًا	N|ROOT:حسن|LEM:حَسَن|MS|INDEF|ACC|ADJ
+8:17:18	إِنَّ	P|ACC|LEM:إِنّ|FAM:إِنّ
+8:17:19	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:17:20	سَمِيعٌ	N|ROOT:سمع|LEM:سَمِيع|MS|INDEF|NOM
+8:17:21	عَلِيمٌ	N|ROOT:علم|LEM:عَلِيم|MS|INDEF|NOM|ADJ

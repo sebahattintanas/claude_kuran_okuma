@@ -11,6 +11,9 @@ ISTEK = [
     # sûre 8 (Enfâl) — blok blok eklenir (2026-12-02); korpus geçişleri kok_envanteri ayet_sayisi ile
     # blok 2
     ('شوك', 'diken, silah gücü (şevke, korpusta 1 kelime)'),
+    # blok 5
+    ('زحف', 'sürünerek ilerleme, toplu yürüyüş (zahf, korpusta 1 kelime)'),
+    ('حوز', 'bir yere katılma, yönelme (mütehayyiz, korpusta 1 kelime)'),
 ]
 
 def nfc(s): return unicodedata.normalize('NFC', s)

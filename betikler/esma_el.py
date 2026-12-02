@@ -1711,4 +1711,8 @@ KARAR = {
     '8:10:17': 'ilahi',  # 'inna'llâhe 'azîzun hakîm' — 'inne/enne' haberi → ilahi (Allah)
     '8:10:18': 'ilahi',  # 'inna'llâhe 'azîzun hakîm' — 'inne/enne' haberi → ilahi (Allah; morph ADJ ile ''azîz'in sıfatı)
     # sure 8 blok 12-14
+    # sure 8 blok 15-17
+    '8:17:14': 'degil',  # 've li-yubliye'l-mu'minîne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
+    '8:17:20': 'ilahi',  # 'inna'llâhe semî'un 'alîm' — 'inne/enne' haberi → ilahi (Allah)
+    '8:17:21': 'ilahi',  # 'inna'llâhe semî'un 'alîm' — 'inne/enne' haberi → ilahi (Allah; morph ADJ ile 'semî''in sıfatı)
 }
