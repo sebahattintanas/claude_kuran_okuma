@@ -22,6 +22,8 @@ BAGLAR = {"AS_enfal": [
  {'bag': '42:24 → 8:8', 'kural': "okuma — lemma dizisi eşi 'dizi 8 8 1 2'; en uzun ortak lemma dizisi 'yuhiqqa haqq' (dizi 8 8 1 2)", 'not': 'lemma dizisi eşi (sayım).'},
  # blok 9-11
  {'bag': '3:126 → 8:10', 'kural': "okuma — ölçüm xref 3:126; harekesiz 've me'n-nasru illâ min 'indi'llâhi'; sayım 'say 8:10 9-14'; en uzun ortak lemma dizisi 'mâ nasr illâ min 'ind allâh' (dizi 8 10 9 14)", 'not': 'kalıp eşi (sayım).'},
+ # blok 12-14
+ {'bag': '59:4 → 8:13', 'kural': "okuma — ölçüm xref 59:4; harekesiz 'zâlike bi-ennehum şâqqu'llâhe ve rasûlehû ve men'; sayım 'say 8:13 1-6'; en uzun ortak lemma dizisi 'zâ enne şâqqu allâh rasûl men şâqqu allâh' (dizi 8 13 1 8)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
