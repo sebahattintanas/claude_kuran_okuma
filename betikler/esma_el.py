@@ -1696,4 +1696,7 @@ KARAR = {
     '7:189:29': 'degil',  # 'mine'ş-şâkirîn' — esmâ adı esmâ dışı göndergeyle → degil (şükredenler)
     # sure 7 blok 194-198
     '7:196:2': 'ilahi',  # 'inne veliyyiye'llâhu' — 'inne/enne' haberi → ilahi (velî Allah'tır; lafız 'inne' haberi)
+    # sure 7 blok 199-202
+    '7:200:9': 'ilahi',  # 'innehû semî'un 'alîm' — 'inne/enne' haberi → ilahi (zamirin göndergesi lafız)
+    '7:200:10': 'ilahi',  # 'innehû semî'un 'alîm' — 'inne/enne' haberi → ilahi (morph ADJ ile 'semî'' sıfatı)
 }

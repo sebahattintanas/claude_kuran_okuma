@@ -244,6 +244,10 @@ BAGLAR = {"AS_araf": [
  {'bag': '35:13 → 7:197', 'kural': "okuma — harekesiz 've'llezîne ted'ûne min dûnihî'; sayım 'say 7:197 1-4'; en uzun ortak lemma dizisi 'ellezî de'â min dûn' (dizi 7 197 1 4)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '35:13 → 7:194', 'kural': "okuma — harekesiz 'ted'ûne min'; sayım 'say 7:194 3-4'; en uzun ortak lemma dizisi 'ellezî de'â min dûn' (dizi 7 194 2 5)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '22:73 → 7:197', 'kural': "okuma — harekesiz 'ted'ûne min'; sayım 'say 7:197 2-3'; en uzun ortak lemma dizisi 'ellezî de'â min dûn' (dizi 7 197 1 4)", 'not': 'kalıp eşi (sayım).'},
+ # blok 199-202
+ {'bag': '15:94 → 7:199', 'kural': "okuma — harekesiz 've a'rid 'ani'; sayım 'say 7:199 5-6'; en uzun ortak lemma dizisi 'a'rada 'an' (dizi 7 199 5 6)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '41:36 → 7:200', 'kural': "okuma — harekesiz 've immâ yenzeğanneke mine'ş-şeytâni nezğun fe'ste'iz bi'llâhi innehû'; sayım 'say 7:200 1-8'; en uzun ortak lemma dizisi 'nezeğa min şeytân nezğ ste'iz allâh inne' (dizi 7 200 2 8); ölçüm esit2 BENZER", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '41:36 → 7:201', 'kural': "okuma — harekesiz 'mine'ş-şeytâni'; sayım 'say 7:201 7-8'", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
