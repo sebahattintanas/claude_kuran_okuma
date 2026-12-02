@@ -1700,4 +1700,9 @@ KARAR = {
     '7:200:9': 'ilahi',  # 'innehû semî'un 'alîm' — 'inne/enne' haberi → ilahi (zamirin göndergesi lafız)
     '7:200:10': 'ilahi',  # 'innehû semî'un 'alîm' — 'inne/enne' haberi → ilahi (morph ADJ ile 'semî'' sıfatı)
     # sure 7 blok 203-206
+    # sure 8 blok 1-4
+    '8:1:18': 'degil',  # 'in kuntum mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
+    '8:2:2': 'degil',  # 'innema'l-mu'minûne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
+    '8:4:3': 'degil',  # 'ulâ'ike humu'l-mu'minûne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
+    '8:4:11': 'degil',  # 've rizqun kerîm' — esmâ adı esmâ dışı göndergeyle → degil (rızkın sıfatı)
 }

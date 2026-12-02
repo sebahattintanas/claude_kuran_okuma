@@ -11,6 +11,10 @@ ENFAL = [
 ]
 
 BAGLAR = {"AS_enfal": [
+ # blok 1-4
+ {'bag': '58:13 → 8:1', 'kural': "okuma — harekesiz 've atî'û'llâhe ve rasûlehû'; sayım 'say 8:1 13-15'; en uzun ortak lemma dizisi 'etâ'a allâh rasûl' (dizi 8 1 13 15)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '22:35 → 8:2', 'kural': "okuma — harekesiz 'izâ zukira'llâhu vecilet qulûbuhum'; sayım 'say 8:2 3-8'; en uzun ortak lemma dizisi 'ellezî izâ zekera allâh vecilet qalb' (dizi 8 2 3 8)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '22:35 → 8:3', 'kural': "okuma — harekesiz 've mimmâ razaqnâhum yunfiqûn'; sayım 'say 8:3 4-6'; en uzun ortak lemma dizisi 'salâ mimmâ razaqa enfeqa' (dizi 8 3 3 6)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
