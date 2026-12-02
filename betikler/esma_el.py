@@ -1686,4 +1686,5 @@ KARAR = {
     # sure 7 blok 169-171
     '7:169:35': 'degil',  # 've'd-dâru'l-âxiratu' — esmâ adı esmâ dışı göndergeyle → degil (yurdun sıfatı)
     # sure 7 blok 172-174
+    # sure 7 blok 175-177
 }
