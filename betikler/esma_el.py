@@ -1707,4 +1707,7 @@ KARAR = {
     '8:4:11': 'degil',  # 've rizqun kerîm' — esmâ adı esmâ dışı göndergeyle → degil (rızkın sıfatı)
     # sure 8 blok 5-8
     '8:5:10': 'degil',  # 'mine'l-mu'minîne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
+    # sure 8 blok 9-11
+    '8:10:17': 'ilahi',  # 'inna'llâhe 'azîzun hakîm' — 'inne/enne' haberi → ilahi (Allah)
+    '8:10:18': 'ilahi',  # 'inna'llâhe 'azîzun hakîm' — 'inne/enne' haberi → ilahi (Allah; morph ADJ ile ''azîz'in sıfatı)
 }

@@ -1,0 +1,51 @@
+8:9:1	إِذْ	N|T|LEM:إِذ
+8:9:2	تَسْتَغِيثُونَ	V|IMPF|VF:10|ROOT:غوث|LEM:اسْتَغاثَ|2MP|MOOD:IND + N|PRON|SUFF|2MP
+8:9:3	رَبَّكُمْ	N|ROOT:ربب|LEM:رَبّ|M|ACC + N|PRON|SUFF|2MP
+8:9:4	فَٱسْتَجَابَ	P|CAUS|PREF|LEM:ف + V|PERF|VF:10|ROOT:جوب|LEM:اسْتَجابَ|3MS
+8:9:5	لَكُمْ	P|P|PREF|LEM:ل + N|PRON|2MP
+8:9:6	أَنِّى	P|ACC|LEM:أَنّ|FAM:إِنّ + N|PRON|SUFF|1S
+8:9:7	مُمِدُّكُم	N|ACT_PCPL|VF:4|ROOT:مدد|LEM:مُمِدّ|M|NOM + N|PRON|SUFF|2MP
+8:9:8	بِأَلْفٍ	P|P|PREF|LEM:ب + N|ROOT:ألف|LEM:أَلْف|M|INDEF|GEN
+8:9:9	مِّنَ	P|P|LEM:مِن
+8:9:10	ٱلْمَلَٰٓئِكَةِ	P|DET|PREF|LEM:ال + N|ROOT:ملك|LEM:مَلَك|MP|GEN
+8:9:11	مُرْدِفِينَ	N|ACT_PCPL|VF:4|ROOT:ردف|LEM:مُرْدِف|MP|ACC
+8:10:1	وَمَا	P|REM|PREF|LEM:و + P|NEG|LEM:ما
+8:10:2	جَعَلَهُ	V|PERF|VF:1|ROOT:جعل|LEM:جَعَلَ|3MS + N|PRON|SUFF|3MS
+8:10:3	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:10:4	إِلَّا	P|RES|LEM:إِلّا
+8:10:5	بُشْرَىٰ	N|ROOT:بشر|LEM:بُشْرَى|F|ACC
+8:10:6	وَلِتَطْمَئِنَّ	P|CONJ|PREF|LEM:و + P|PRP|PREF|LEM:ل + V|IMPF|VF:4|ROOT:طمأن|LEM:اطْمَأَنَّ|3FS|MOOD:SUBJ
+8:10:7	بِهِۦ	P|P|PREF|LEM:ب + N|PRON|3MS
+8:10:8	قُلُوبُكُمْ	N|ROOT:قلب|LEM:قَلْب|FP|NOM + N|PRON|SUFF|2MP
+8:10:9	وَمَا	P|REM|PREF|LEM:و + P|NEG|LEM:ما
+8:10:10	ٱلنَّصْرُ	P|DET|PREF|LEM:ال + N|ROOT:نصر|LEM:نَصْر|M|NOM
+8:10:11	إِلَّا	P|RES|LEM:إِلّا
+8:10:12	مِنْ	P|P|LEM:مِن
+8:10:13	عِندِ	N|ROOT:عند|LEM:عِند|GEN
+8:10:14	ٱللَّهِ	N|PN|ROOT:أله|LEM:اللَّه|GEN
+8:10:15	إِنَّ	P|ACC|LEM:إِنّ|FAM:إِنّ
+8:10:16	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:10:17	عَزِيزٌ	N|ROOT:عزز|LEM:عَزِيز|MS|INDEF|NOM
+8:10:18	حَكِيمٌ	N|ROOT:حكم|LEM:حَكِيم|MS|INDEF|NOM|ADJ
+8:11:1	إِذْ	N|T|LEM:إِذ
+8:11:2	يُغَشِّيكُمُ	V|IMPF|VF:2|ROOT:غشو|LEM:غَشَّى|3MS|MOOD:IND + N|PRON|SUFF|2MP
+8:11:3	ٱلنُّعَاسَ	P|DET|PREF|LEM:ال + N|ROOT:نعس|LEM:نُعاس|M|ACC
+8:11:4	أَمَنَةً	N|ROOT:أمن|LEM:أَمَنَة|INDEF|ACC
+8:11:5	مِّنْهُ	P|P|LEM:مِن + N|PRON|SUFF|3MS
+8:11:6	وَيُنَزِّلُ	P|CONJ|PREF|LEM:و + V|IMPF|VF:2|ROOT:نزل|LEM:نَزَّلَ|3MS|MOOD:IND
+8:11:7	عَلَيْكُم	P|P|LEM:عَلَى + N|PRON|SUFF|2MP
+8:11:8	مِّنَ	P|P|LEM:مِن
+8:11:9	ٱلسَّمَآءِ	P|DET|PREF|LEM:ال + N|ROOT:سمو|LEM:سَماء|F|GEN
+8:11:10	مَآءً	N|ROOT:موه|LEM:ماء|M|INDEF|ACC
+8:11:11	لِّيُطَهِّرَكُم	P|PRP|PREF|LEM:ل + V|IMPF|VF:2|ROOT:طهر|LEM:طَهَّرَ|3MS|MOOD:SUBJ + N|PRON|SUFF|2MP
+8:11:12	بِهِۦ	P|P|PREF|LEM:ب + N|PRON|3MS
+8:11:13	وَيُذْهِبَ	P|CONJ|PREF|LEM:و + V|IMPF|VF:4|ROOT:ذهب|LEM:أَذْهَبَ|3MS|MOOD:SUBJ
+8:11:14	عَنكُمْ	P|P|LEM:عَن + N|PRON|SUFF|2MP
+8:11:15	رِجْزَ	N|ROOT:رجز|LEM:رِجْز|M|ACC
+8:11:16	ٱلشَّيْطَٰنِ	P|DET|PREF|LEM:ال + N|PN|ROOT:شطن|LEM:شَيْطان|M|GEN
+8:11:17	وَلِيَرْبِطَ	P|CONJ|PREF|LEM:و + P|PRP|PREF|LEM:ل + V|IMPF|VF:1|ROOT:ربط|LEM:رَبَطْ|3MS|MOOD:SUBJ
+8:11:18	عَلَىٰ	P|P|LEM:عَلَى
+8:11:19	قُلُوبِكُمْ	N|ROOT:قلب|LEM:قَلْب|FP|GEN + N|PRON|SUFF|2MP
+8:11:20	وَيُثَبِّتَ	P|CONJ|PREF|LEM:و + V|IMPF|VF:2|ROOT:ثبت|LEM:ثَبَّتْ|3MS|MOOD:SUBJ
+8:11:21	بِهِ	P|P|PREF|LEM:ب + N|PRON|3MS
+8:11:22	ٱلْأَقْدَامَ	P|DET|PREF|LEM:ال + N|ROOT:قدم|LEM:قَدَم|MP|ACC
