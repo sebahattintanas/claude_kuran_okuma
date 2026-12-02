@@ -1,0 +1,2 @@
+M={187:"Sana o saati soruyorlar: ne zaman demir atacak? De ki: Onun bilgisi yalnız Rabbimin katındadır; onu vaktinde O'ndan başkası açığa çıkarmaz. Göklerde ve yerde ağır gelmiştir; size ancak ansızın gelir. Sanki sen onu iyice bilirmişsin gibi sana soruyorlar. De ki: Onun bilgisi yalnız Allah katındadır; fakat insanların çoğu bilmez.",
+188:"De ki: Allah'ın dilediği dışında kendime bir fayda da zarar da veremem. Eğer gaybı bilseydim, hayırdan çok şey edinirdim ve bana kötülük dokunmazdı. Ben ancak bir uyarıcı ve inanan bir kavim için bir müjdeciyim."}

@@ -230,6 +230,10 @@ BAGLAR = {"AS_araf": [
  {'bag': '68:44 → 7:182', 'kural': "okuma — harekesiz 'se-nestedricuhum min haysu lâ ya'lemûn'; sayım 'say 7:182 4-8'; en uzun ortak lemma dizisi 'nestedricu min haysu lâ 'alime' (dizi 7 182 4 8)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '68:45 → 7:183', 'kural': "okuma — harekesiz 've umlî lehum inne keydî metîn'; sayım 'say 7:183 1-5'; lemma dizisi (dizi 7 183 1 5) 2. öğesi önek lemmalı ('lehum'), dizi adı bağda anılmadı", 'not': 'kalıp eşi (sayım; ölçüm esit2 TAM).'},
  {'bag': '77:50 → 7:185', 'kural': "okuma — harekesiz 'fe-bi-eyyi hadîsin ba'dehû yu'minûn'; sayım 'say 7:185 19-22'; en uzun ortak lemma dizisi 'eyy hadîs ba'd âmene' (dizi 7 185 19 22)", 'not': 'kalıp eşi (sayım).'},
+ # blok 187-188
+ {'bag': '79:42 → 7:187', 'kural': "okuma — harekesiz 'yes'elûneke 'ani's-sâ'ati eyyâne mursâhâ'; sayım 'say 7:187 1-5'; en uzun ortak lemma dizisi 'se'ele 'an sâ'a eyyân mursâ' (dizi 7 187 1 5)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '33:63 → 7:187', 'kural': "okuma — harekesiz 'qul innemâ 'ilmuhâ 'inda'llâhi'; sayım 'say 7:187 28-32'; en uzun ortak lemma dizisi 'qâle innemâ 'ilm 'inde allâh' (dizi 7 187 28 32)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '26:115 → 7:188', 'kural': "okuma — harekesiz 'in ene illâ nezîrun'; sayım 'say 7:188 22-25'; en uzun ortak lemma dizisi 'in _ illâ nezîr' (dizi 7 188 22 25)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

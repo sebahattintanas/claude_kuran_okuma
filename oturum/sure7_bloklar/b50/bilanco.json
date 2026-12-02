@@ -1,0 +1,50 @@
+{
+ "etiket": "TAM SAYIM — defter.json / esma_kayit.json / cipa_tarama4_adaylari.json",
+ "ayet": 2,
+ "kelime_toplam": 65,
+ "lafiz_token": 2,
+ "lafiz_ayet": 2,
+ "rab_token": 1,
+ "edilgen_ayet": [],
+ "iltifat_ayet": [],
+ "kafiye_kirik_ayet": [],
+ "hapaks2": {},
+ "yildiz_dagilim": {
+  "1": 1,
+  "2": 1
+ },
+ "yildiz_kaynak": {
+  "187": {
+   "yildiz": 2,
+   "kaynak": "n",
+   "z": 2.61,
+   "esigi_gecen_diger": {},
+   "kafiye_kirik": false
+  },
+  "188": {
+   "yildiz": 1,
+   "kaynak": "n",
+   "z": 1.65,
+   "esigi_gecen_diger": {},
+   "kafiye_kirik": false
+  }
+ },
+ "mm2_ayet": [],
+ "nakarat3_ayet": [
+  187
+ ],
+ "say_isareti": {
+  "187": [
+   "أَكْثَر"
+  ],
+  "188": [
+   "اسْتَكْثَرْ"
+  ]
+ },
+ "esma_token_oto": 0,
+ "esma_sinif_oto": {},
+ "esma_sinif_el": {},
+ "esma_muhur_43": [],
+ "esma_muhur_43_gecerli": [],
+ "tarayici_v4_aday": []
+}
