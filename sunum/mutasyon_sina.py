@@ -701,6 +701,21 @@ var7('bolum56_kurallar.py', ['203', '206', '54'], "(4) 'dizi 7 203 16 17'", "b56
 var7('bolum56_kurallar.py', ['199', '202', '53'], "(4)", "b56 kural 4: isabetsiz", True)
 var7('bolum56_kurallar.py', ['203', '206', '54'], "(5) 7:205 6. kelime seg notu 'mastar'", "b56 kural 5: mastar / VN")
 var7('bolum56_kurallar.py', ['199', '202', '53'], "(5)", "b56 kural 5: isabetsiz", True)
+# sûre 8 bölüm 1 kapanış kuralları (bolum57) — sûre 8 kayıtlarında, sûre 8 ortamıyla; isabetsiz sınamaları sûre 7 kayıtlarında
+def var8(arac, arg, aranan, ad, yok_=False):
+    env = dict(os.environ, SURE='8', SON='999', BKOK='/home/claude/')
+    o = subprocess.run(['python3', 'sunum/' + arac] + list(arg), capture_output=True, text=True, cwd='/home/claude', env=env).stdout
+    SON.append((ad, (aranan not in o) if yok_ else (aranan in o)))
+var8('bolum57_kurallar.py', ['1', '4', '01'], "(1) ARIZA çıktısında yer tutucu kaldı: GENIS", "b57 kural 1: yer tutucu kalıntısı")
+var7('bolum57_kurallar.py', ['1', '5', '01'], "(1)", "b57 kural 1: isabetsiz", True)
+var8('bolum57_kurallar.py', ['1', '4', '01'], "(2) 8:2 4. kelime T 'izâ'", "b57 kural 2: T 'izâ' blok kaydı")
+var7('bolum57_kurallar.py', ['194', '198', '52'], "(2)", "b57 kural 2: isabetsiz", True)
+var8('bolum57_kurallar.py', ['1', '4', '01'], "(3) 'say 8:3 3-6'", "b57 kural 3: say koşusu anılışı")
+var7('bolum57_kurallar.py', ['6', '10', '02'], "(3)", "b57 kural 3: isabetsiz", True)
+var8('bolum57_kurallar.py', ['1', '4', '01'], "(4) bag 22:35 → 8:2", "b57 kural 4: bag alıntısı say alıntısıyla eş")
+var7('bolum57_kurallar.py', ['203', '206', '54'], "(4)", "b57 kural 4: isabetsiz", True)
+var8('bolum57_kurallar.py', ['1', '4', '01'], "(5) 8:3 2. kelime seg eki '-rlar'", "b57 kural 5: seg eki gövde sonrası")
+var7('bolum57_kurallar.py', ['194', '198', '52'], "(5)", "b57 kural 5: isabetsiz", True)
 # sûre 7 blok 31: 'kes.py' yer tutucu kalıbı çok haneli sıra — '\\d+' bozulunca 10. sıra kalır
 mutp('/home/claude/sunum/kes.py', "(\\d+)\\|(.*?)", "(\\d)\\|(.*?)", 'kes.py', ['--sina'], 'yer tutucu kaldı', "b31 araç: 'kes.py' çok haneli sıra bozulunca yer tutucu kalır")
 var('kes.py', ['--sina'], 'çok haneli sıra çözüldü', "b31 araç: 'kes.py' sağlam kayıtta çözülür")
