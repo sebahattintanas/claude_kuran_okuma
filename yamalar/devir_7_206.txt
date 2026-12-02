@@ -1,0 +1,21 @@
+# DEVİR NOTU — oturum 2026-12-02 (sûre 7 bloklar 50-54, bölüm 18-20 kapanışları, sûre 7 kapanışı, sûre 8 hazırlığı) → sonraki adım: SÛRE 8 blok 1
+# Bu dosya ARIZA biçiminde DEĞİLDİR. "SONRAKİ BLOK ARIZA BAŞI" maddesi sûre 8 blok 1'in ARIZA listesinin EN BAŞINA aynen kopyalanır (kur.py BEK satırı bu dosyadan okur — s7/b01/yap/kur.py emsali).
+# basilan.txt BOŞALTILMAZ (726 satır; kullanıcı kararı). Madde yine de NUMARASIZ yazıldı; kopyadan sonra sızıntı ve yasaklı taraması.
+# bekleyen_ariza_7_b54.txt NUMARALIDIR (sûre 7 ayet numaraları) — sûre 8'e KOPYALANMAZ; numarasız özeti aşağıdaki maddede; beş araç kuralı sunum/bolum56_kurallar.py'de yürürlükte.
+
+## SONRAKİ BLOK ARIZA BAŞI (aynen kopyalanacak madde)
+
+  "devir (sûre 7 sonu; bölüm 20 bağımsız denetimi, bekleyen_ariza_7_b54.txt — numaralı, sûre 8'e kopyalanmadı): D4 şahıs sayıları, A1 kelime numaraları, A4 geçiş uçları, D3 ⇔ bag, emsal alıntıları, aday kök listesi ve bölüm içi eş edat listesi kaynaklarla eş bulundu; bulgu 12 — sûre kapanış ayetinin A4'ünde 'sûre kapanışı' etiketinin eksikliği; T 'izâ' ile kurulan şart → cevap kaydının bölüm içinde eşit uygulanmaması; REM sapması başlığında 'REL' kayması; koşulmuş iki lemma dizisinin anılmaması ve bir harekesiz kalıbın emsal yazımı yüzünden tutmaması; medde eşlerinin D3 notunda eksik anılması; '--on' koşusunun eklediği sûre içi eşin anılmaması; morph kip etiketinin (nasb edatsız SUBJ) notsuz taşınması; D1 zincirinde gayr-i munsarif bir ada yuva açılmaması; morph VN taşımayan kelimeye seg notunda 'mastar' denmesi; bir lemma adının iki biçimle yazılması; seg fiil kalemlerinde şahıs yazımının düzensizliği; edilgen fiilin ardındaki NOM adın A1'de 'naib-i faili' / 'fiil uyumu' usulleri arasında ayrışması. Kayıtlar geriye dönük yeniden yazılmadı; hepsi tam okuma sonu listesinde. Araç kuralı 5 madde (sunum/bolum56_kurallar.py: SURE_KAPANIS_A4, IZA_T_SART_CEVAP_ESIT, REM_SAPMA_BASLIK_REM, DIZI_SONUC_ANILIS, SEG_MASTAR_VN) mutasyon sınaması (587 / 587) ve geriye dönük koşuyla (b54k, isabet 1905) yürürlükte",
+
+## Oturum özeti (bilgi; ARIZA'ya kopyalanmaz)
+- Okunan: sûre 7 bloklar 50-54 (bölüm 18-20 kapandı; bağımsız denetimler: bekleyen_ariza_7_b50 … b54). Sûre 7 TAM — kapanış 2026-12-02 (araf_kapanis.py, araf_paket_md.py → notlar/sure7_araf_okuma.md; kapanış notu betikler/araf_kapanis_notu.txt).
+- Sayaçlar: okunan 6161 / 6236 (%98,8); TAM sûreler 1-7, 9-114; kok_turkce 1646; esmâ KARAR 1343; AS_araf 187; aday havuzu 1–1042 (sonraki 1043); anahtar BOZUK 70 (taban); basilan.txt 726 satır.
+- Denetim araçları: sunum/bolum4_kurallar.py … bolum56_kurallar.py, mutasyon_sina 587 / 587, geriye dönük koşu yamalar/geriye_donuk_7_b54k.txt; yardımcılar sunum/yardimci/.
+- Blok çalışma dosyaları: sûre 7 → repo/oturum/sure7_bloklar/b01 … b54 (çalışma yeri /home/claude/s7/; mutasyon_sina sûre 7 sınamaları BKOK=/home/claude/s7/), sûre 6 → /home/claude/s6/, sûre 5 → /home/claude/s5/. Sûre 8 blokları /home/claude/bNN, depoda repo/oturum/sure8_bloklar/.
+- Sûre 8 hazırlığı (2026-12-02): yamalar/blok_plani_8.txt (10 bölüm / 27 blok — onaylı), yamalar/iskele_8.py → enfal_* dosya ailesi (kok_ekle_8, enfal_metin_1, enfal_kayit, uret_blok_8, aday_ekle_8_enfal, duzeltme_8, yama_retroaktif_gloss_8, enfal_kapanis, enfal_paket_md; cipa_tarama8_adaylari.json), yamalar/yama_{kayit,metin,uret,bag}_8.py, yama_kok_8_sablon.py, sunum/denetim_8.sh; sunum/sure.py ve sinifla.py varsayılanı 8 (SON = 0).
+
+## Tam okuma sonu listesi (§8'e eklenenler, bu oturum)
+1. Bölüm 18-20 bulguları: bekleyen_ariza_7_b50 … b54 (geriye dönük düzeltilmedi; geriye_donuk_7_b54k.txt isabet listesi).
+2. Yasaklı taramasında blok 49 metnindeki deyim ('adım adım' — art arda eş sözcük; IZIN kaydı gerekli); sunum/yasakli.sh dosya bağımsız değişkeni olmadan koşunca dosya taramıyor.
+3. Meal karşılık çakışmaları (sûre 7 kararlarında 'tam okuma sonu' olanlar — s7/bNN/yap/karar_meal.py dosyalarında) ve etiket tanımları (araf_kapanis_notu.txt).
+4. Önceki devir listeleri (devir_6_165, devir_6_135, devir_5_120, devir_5_70, devir_4_176, devir_4_152, devir_4_70, devir_4_28, devir_3_200, devir_3_179) değişmeden sürer.

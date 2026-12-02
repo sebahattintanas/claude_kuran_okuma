@@ -5,6 +5,7 @@ import sys as _sy; _sy.path.insert(0, '/home/claude/sunum'); from sure import BK
 import subprocess, shutil, sys, os
 # sûre 6 hazırlığı: sınamaların hepsi sûre 5 kayıtlarında — sûre 5 blok dizinleri /home/claude/s5/ (repo/oturum/sure5_bloklar'dan)
 # sûre 7 hazırlığı (2026-11-24): sûre 6 sınamaları (var6 / mutp6 …) sûre 6 blok dizinleriyle — /home/claude/s6/ (repo/oturum/sure6_bloklar'dan)
+# sûre 8 hazırlığı (2026-12-02): sûre 7 sınamaları (var7 …) sûre 7 blok dizinleriyle — /home/claude/s7/ (repo/oturum/sure7_bloklar'dan)
 Y = '/home/claude/yamalar/'
 def run(*a): return subprocess.run(['python3'] + list(a), capture_output=True, text=True, cwd='/home/claude').stdout
 SON = []
@@ -467,7 +468,7 @@ var6('bolum35_kurallar.py', ['161', '165', '40'], "(5)", "b35 kural 5: isabetsiz
 var6('bolum23_kurallar.py', ['145', '147', '35'], "(3) 6:146 kişi toplamı", "b23 kural 3 (bölüm 17 düzeltmesi): yalnız A4")
 # sûre 7 bölüm 1 denetimi kuralları (bolum36) — sûre 7 kayıtlarında, sûre 7 ortamıyla
 def var7(arac, arg, aranan, ad, yok_=False):
-    env = dict(os.environ, SURE='7', SON='999', BKOK='/home/claude/')
+    env = dict(os.environ, SURE='7', SON='999', BKOK='/home/claude/s7/')
     o = subprocess.run(['python3', 'sunum/' + arac] + list(arg), capture_output=True, text=True, cwd='/home/claude', env=env).stdout
     SON.append((ad, (aranan not in o) if yok_ else (aranan in o)))
 var7('bolum36_kurallar.py', ['1', '5', '01'], "(1) 7:2 A4 şahıs geçişi", "b36 kural 1: A4 baskın '—'")
@@ -522,7 +523,7 @@ def mutp7(p, eski, yeni, arac, arg, aranan, ad):  # sûre 7 bölüm 5: sûre 7 o
     assert eski in s_, (ad, 'mutasyon kaynağı yok')
     open(p, 'w', encoding='utf-8').write(s_.replace(eski, yeni))
     try:
-        env = dict(os.environ, SURE='7', SON='999', BKOK='/home/claude/')
+        env = dict(os.environ, SURE='7', SON='999', BKOK='/home/claude/s7/')
         o = subprocess.run(['python3', 'sunum/' + arac] + list(arg), capture_output=True, text=True, cwd='/home/claude', env=env).stdout
     finally: shutil.copy('/tmp/mut_yedek', p)
     SON.append((ad, aranan in o))

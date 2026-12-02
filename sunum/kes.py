@@ -9,7 +9,7 @@ def kes(t):
         return mm.group(0)
     return re.sub(r'\{\{(\d+)\|(.*?)\}\}', f, t)  # sûre 7 blok 31: 10 ayetlik blok — çok haneli sıra
 if __name__ == '__main__' and sys.argv[1:2] == ['--sina']:  # mutasyon_sina: çok haneli sıra (sûre 7 blok 31)
-    O[:] = [l.replace('**','') for l in open('/home/claude/b31/olcum.txt',encoding='utf-8').read().split('\n\n') if l.strip()]
+    O[:] = [l.replace('**','') for l in open('/home/claude/s7/b31/olcum.txt',encoding='utf-8').read().split('\n\n') if l.strip()]
     print('çok haneli sıra çözüldü' if '{{' not in kes('{{10|dış düğüm \\d+}}') else 'yer tutucu kaldı')
 elif __name__ == '__main__':
     src, dst = sys.argv[1], sys.argv[2]
