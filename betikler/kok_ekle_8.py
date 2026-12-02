@@ -9,6 +9,8 @@ kt = json.load(open('kok_turkce.json', encoding='utf-8'))
 
 ISTEK = [
     # sûre 8 (Enfâl) — blok blok eklenir (2026-12-02); korpus geçişleri kok_envanteri ayet_sayisi ile
+    # blok 2
+    ('شوك', 'diken, silah gücü (şevke, korpusta 1 kelime)'),
 ]
 
 def nfc(s): return unicodedata.normalize('NFC', s)

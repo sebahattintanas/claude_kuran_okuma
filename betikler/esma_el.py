@@ -1705,4 +1705,6 @@ KARAR = {
     '8:2:2': 'degil',  # 'innema'l-mu'minûne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
     '8:4:3': 'degil',  # 'ulâ'ike humu'l-mu'minûne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
     '8:4:11': 'degil',  # 've rizqun kerîm' — esmâ adı esmâ dışı göndergeyle → degil (rızkın sıfatı)
+    # sure 8 blok 5-8
+    '8:5:10': 'degil',  # 'mine'l-mu'minîne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
 }

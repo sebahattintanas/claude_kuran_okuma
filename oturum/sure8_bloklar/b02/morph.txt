@@ -1,0 +1,52 @@
+8:5:1	كَمَآ	P|P|PREF|LEM:ك + P|SUB|LEM:ما
+8:5:2	أَخْرَجَكَ	V|PERF|VF:4|ROOT:خرج|LEM:أَخْرَجَ|3MS + N|PRON|SUFF|2MS
+8:5:3	رَبُّكَ	N|ROOT:ربب|LEM:رَبّ|M|NOM + N|PRON|SUFF|2MS
+8:5:4	مِنۢ	P|P|LEM:مِن
+8:5:5	بَيْتِكَ	N|ROOT:بيت|LEM:بَيْت|M|GEN + N|PRON|SUFF|2MS
+8:5:6	بِٱلْحَقِّ	P|P|PREF|LEM:ب + P|DET|PREF|LEM:ال + N|ROOT:حقق|LEM:حَقّ|M|GEN
+8:5:7	وَإِنَّ	P|CIRC|PREF|LEM:و + P|ACC|LEM:إِنّ|FAM:إِنّ
+8:5:8	فَرِيقًا	N|ROOT:فرق|LEM:فَرِيق|M|INDEF|ACC
+8:5:9	مِّنَ	P|P|LEM:مِن
+8:5:10	ٱلْمُؤْمِنِينَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:4|ROOT:أمن|LEM:مُؤْمِن|MP|GEN
+8:5:11	لَكَٰرِهُونَ	P|EMPH|PREF|LEM:ل + N|ACT_PCPL|VF:1|ROOT:كره|LEM:كارِه|MP|NOM
+8:6:1	يُجَٰدِلُونَكَ	V|IMPF|VF:3|ROOT:جدل|LEM:جادَلُ|3MP|MOOD:IND + N|PRON|SUFF|3MP + N|PRON|SUFF|2MS
+8:6:2	فِى	P|P|LEM:فِي
+8:6:3	ٱلْحَقِّ	P|DET|PREF|LEM:ال + N|ROOT:حقق|LEM:حَقّ|M|GEN
+8:6:4	بَعْدَمَا	N|T|ROOT:بعد|LEM:بَعْد + N|REL|LEM:ما
+8:6:5	تَبَيَّنَ	V|PERF|VF:5|ROOT:بين|LEM:تَبَيَّنَ|3MS
+8:6:6	كَأَنَّمَا	P|ACC|LEM:كَأَنّ|FAM:إِنّ + P|PREV|LEM:ما
+8:6:7	يُسَاقُونَ	V|IMPF|VF:1|PASS|ROOT:سوق|LEM:سِيقَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:6:8	إِلَى	P|P|LEM:إِلَى
+8:6:9	ٱلْمَوْتِ	P|DET|PREF|LEM:ال + N|ROOT:موت|LEM:مَوْت|M|GEN
+8:6:10	وَهُمْ	P|CIRC|PREF|LEM:و + N|PRON|3MP
+8:6:11	يَنظُرُونَ	V|IMPF|VF:1|ROOT:نظر|LEM:نَظَرَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:7:1	وَإِذْ	P|REM|PREF|LEM:و + N|T|LEM:إِذ
+8:7:2	يَعِدُكُمُ	V|IMPF|VF:1|ROOT:وعد|LEM:وَعَدَ|3MS|MOOD:IND + N|PRON|SUFF|2MP
+8:7:3	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:7:4	إِحْدَى	N|ROOT:أحد|LEM:إِحْدَى|F|ACC
+8:7:5	ٱلطَّآئِفَتَيْنِ	P|DET|PREF|LEM:ال + N|ROOT:طوف|LEM:طائِفَة|FD|GEN
+8:7:6	أَنَّهَا	P|ACC|LEM:أَنّ|FAM:إِنّ + N|PRON|SUFF|3FS
+8:7:7	لَكُمْ	P|P|PREF|LEM:ل + N|PRON|2MP
+8:7:8	وَتَوَدُّونَ	P|CIRC|PREF|LEM:و + V|IMPF|VF:1|ROOT:ودد|LEM:وَدَّ|2MP|MOOD:IND + N|PRON|SUFF|2MP
+8:7:9	أَنَّ	P|ACC|LEM:أَنّ|FAM:إِنّ
+8:7:10	غَيْرَ	N|ROOT:غير|LEM:غَيْر|M|ACC
+8:7:11	ذَاتِ	N|LEM:ذُو|FS|GEN
+8:7:12	ٱلشَّوْكَةِ	P|DET|PREF|LEM:ال + N|ROOT:شوك|LEM:شَوْكَة|F|GEN
+8:7:13	تَكُونُ	V|IMPF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3FS|MOOD:IND
+8:7:14	لَكُمْ	P|P|PREF|LEM:ل + N|PRON|2MP
+8:7:15	وَيُرِيدُ	P|CONJ|PREF|LEM:و + V|IMPF|VF:4|ROOT:رود|LEM:أَرادَ|3MS|MOOD:IND
+8:7:16	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:7:17	أَن	P|SUB|LEM:أَن
+8:7:18	يُحِقَّ	V|IMPF|VF:4|ROOT:حقق|LEM:يُحِقَّ|3MS|MOOD:SUBJ
+8:7:19	ٱلْحَقَّ	P|DET|PREF|LEM:ال + N|ROOT:حقق|LEM:حَقّ|M|ACC
+8:7:20	بِكَلِمَٰتِهِۦ	P|P|PREF|LEM:ب + N|ROOT:كلم|LEM:كَلِمَة|FP|GEN + N|PRON|SUFF|3MS
+8:7:21	وَيَقْطَعَ	P|CONJ|PREF|LEM:و + V|IMPF|VF:1|ROOT:قطع|LEM:قُطِعَ|3MS|MOOD:SUBJ
+8:7:22	دَابِرَ	N|ROOT:دبر|LEM:دابِر|M|ACC
+8:7:23	ٱلْكَٰفِرِينَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:1|ROOT:كفر|LEM:كافِر|MP|GEN
+8:8:1	لِيُحِقَّ	P|PRP|PREF|LEM:ل + V|IMPF|VF:4|ROOT:حقق|LEM:يُحِقَّ|3MS|MOOD:SUBJ
+8:8:2	ٱلْحَقَّ	P|DET|PREF|LEM:ال + N|ROOT:حقق|LEM:حَقّ|M|ACC
+8:8:3	وَيُبْطِلَ	P|CONJ|PREF|LEM:و + V|IMPF|VF:4|ROOT:بطل|LEM:يُبْطِلَ|3MS|MOOD:SUBJ
+8:8:4	ٱلْبَٰطِلَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:1|ROOT:بطل|LEM:باطِل|M|ACC
+8:8:5	وَلَوْ	P|CIRC|PREF|LEM:و + P|COND|LEM:لَو
+8:8:6	كَرِهَ	V|PERF|VF:1|ROOT:كره|LEM:كَرِهَ|3MS
+8:8:7	ٱلْمُجْرِمُونَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:4|ROOT:جرم|LEM:مُجْرِم|MP|NOM
