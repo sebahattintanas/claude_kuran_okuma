@@ -15,6 +15,7 @@ import subprocess, sys
 # aynen '_eski_ozet' altına taşınır (sûre 2-6 kapanış emsali; silinen 0).
 # BLOK_LISTESI_ELLE sûre sonunda elle doldurulur (uret_blok_7.BLOKLAR ile birebir).
 # önkoşul: esmâ kaydı tüm bloklar için güncel (aday 1006 oturumundaki sıralama hatası dersi)
+BLOK_LISTESI_ELLE = [(1, 5), (6, 10), (11, 13), (14, 18), (19, 21), (22, 25), (26, 27), (28, 30), (31, 34), (35, 37), (38, 41), (42, 43), (44, 47), (48, 51), (52, 53), (54, 56), (57, 58), (59, 64), (65, 69), (70, 72), (73, 75), (76, 79), (80, 84), (85, 87), (88, 89), (90, 93), (94, 96), (97, 102), (103, 108), (109, 116), (117, 126), (127, 129), (130, 133), (134, 137), (138, 141), (142, 143), (144, 147), (148, 150), (151, 154), (155, 156), (157, 158), (159, 162), (163, 165), (166, 168), (169, 171), (172, 174), (175, 177), (178, 179), (180, 186), (187, 188), (189, 193), (194, 198), (199, 202), (203, 206)]
 S, N = 7, 206
 for a, b in BLOK_LISTESI_ELLE:
     subprocess.run([sys.executable, 'esma_kayit.py', str(S), str(a), str(b)], check=True, stdout=subprocess.DEVNULL)
