@@ -1694,4 +1694,6 @@ KARAR = {
     # sure 7 blok 187-188
     # sure 7 blok 189-193
     '7:189:29': 'degil',  # 'mine'ş-şâkirîn' — esmâ adı esmâ dışı göndergeyle → degil (şükredenler)
+    # sure 7 blok 194-198
+    '7:196:2': 'ilahi',  # 'inne veliyyiye'llâhu' — 'inne/enne' haberi → ilahi (velî Allah'tır; lafız 'inne' haberi)
 }
