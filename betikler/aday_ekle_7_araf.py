@@ -222,6 +222,10 @@ BAGLAR = {"AS_araf": [
  {'bag': '62:5 → 7:177', 'kural': "okuma — harekesiz 'el-qavmu'llezîne kezzebû'; sayım 'say 7:177 3-5'; en uzun ortak lemma dizisi 'mesel qavm ellezî kezzebe âye' (dizi 7 177 2 6)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '25:36 → 7:176', 'kural': "okuma — harekesiz 'l-qavmi'llezîne kezzebû bi-âyâtinâ'; sayım 'say 7:176 23-26'; en uzun ortak lemma dizisi 'ellezî kezzebe âye' (dizi 7 176 24 26)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '25:36 → 7:177', 'kural': "okuma — harekesiz 'el-qavmu'llezîne kezzebû bi-âyâtinâ'; sayım 'say 7:177 3-6'; en uzun ortak lemma dizisi 'ellezî kezzebe âye' (dizi 7 177 4 6)", 'not': 'kalıp eşi (sayım).'},
+ # blok 178-179
+ {'bag': '18:17 → 7:178', 'kural': "okuma — harekesiz 'men yehdi'llâhu fe-huve'; sayım 'say 7:178 1-4'; en uzun ortak lemma dizisi 'men hedâ allâh' (dizi 7 178 1 3)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '25:44 → 7:179', 'kural': "okuma — harekesiz 'ke'l-en'âmi bel hum edallu'; sayım 'say 7:179 24-27'; en uzun ortak lemma dizisi 'na'am bel _ edall' (dizi 7 179 24 27)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '16:108 → 7:179', 'kural': "okuma — harekesiz 'humu'l-ğâfilûn'; sayım 'say 7:179 29-30'; en uzun ortak lemma dizisi '_ ğâfil' (dizi 7 179 29 30); daha uzun lemma dizisi 'zâ _ ğâfil' (dizi 7 179 28 30)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
