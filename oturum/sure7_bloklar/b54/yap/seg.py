@@ -1,0 +1,38 @@
+# sûre 7 blok 54 meal kesimleri
+SEG = {
+ 203: [
+  ("Onlara bir âyet getirmediğin zaman", "ve izâ lem te'tihim bi-âyetin", ["'ve' 1. kelimede karşılıksız (morph CONJ; cümle başı)", "'izâ' 1. kelimede 'zaman' ile (morph T)", "'lem' 2. kelimede '-me-' ile ('getirmediğin' içinde; morph NEG)", "'getir-' 'te'ti' açılımı (3. kelime; I. bab; 2MS; JUS; 'bi' ile getirme; '-diğin')", "'him' 3. kelimede 'Onlara' ile (fiil yönetimi takdiri)", "'bi' 4. kelimede karşılıksız ('getir-' açılımında)", "'âyet' 'âye' karşılığı (4. kelime; nekre 'bir')", 'sıralama: tümleç ve nesne öne, fiil sona alındı']),
+  ("derler ki", "qâlû", ["'de-' 'qâlû' karşılığı (5. kelime; I. bab; 3MP; '-rler')", "'ki' takdiri (söz açılışı)"]),
+  ("Onu seçseydin ya", "levle'ctebeytehâ", ["'levlâ' 6. kelimede 'ya' ile (morph EXH — teşvik)", "'seç-' 'ctebeytehâ' açılımı (7. kelime; VIII. bab; 2MS; '-seydin')", "'hâ' 7. kelimede 'Onu' ile", 'sıralama: nesne öne, fiil sona alındı']),
+  ("De ki", "qul", ["'de-' 'qul' karşılığı (8. kelime; I. bab; emir, 2MS)", "'ki' takdiri (söz açılışı)"]),
+  ("Ben ancak Rabbimden bana vahyolunana uyarım", "innemâ ettebi'u mâ yûhâ ileyye min rabbî", ["'inne' 9. kelimede 'ancak' ile (morph ACC; 'mâ' ile kasr)", "'mâ' 9. kelimede karşılıksız (morph PREV — kasr)", "'Ben' takdiri (özne vurgusu)", "'uy-' 'ettebi'u' karşılığı (10. kelime; VIII. bab; 1S; '-rım')", "'mâ' 11. kelimede '-ana' ile ('vahyolunana' içinde; morph REL; ortak — 'yûhâ' ile; fiil yönetimi takdiri)", "'vahyolun-' 'yûhâ' açılımı (12. kelime; IV. bab; edilgen; 3MS; '-ana')", "'ilâ' 13. kelimede yönelme eki ile ('bana' içinde)", "'î' 13. kelimede 'bana' ile", "'min' 14. kelimede ayrılma eki ile ('Rabbimden' içinde)", "'Rab' 'rabb' karşılığı (15. kelime; iyelik eki ile 'Rabbim')", "'î' 15. kelimede iyelik eki ile ('Rabbimden' içinde)", 'sıralama: tümleç öne, fiil sona alındı']),
+  ("Bu, Rabbinizden basiretlerdir", "hâzâ basâ'iru min rabbikum", ["'hâzâ' 16. kelimede 'Bu' ile (morph DEM)", "'basiret' 'basîre' karşılığı (17. kelime; çoğul 'basâ'ir', '-ler')", "'-dir' takdiri ('basiretlerdir' içinde)", "'min' 18. kelimede ayrılma eki ile ('Rabbinizden' içinde)", "'Rab' 'rabb' karşılığı (19. kelime; iyelik eki ile 'Rabbiniz')", "'kum' 19. kelimede iyelik eki ile ('Rabbinizden' içinde)", 'sıralama: haber sona alındı']),
+  ("iman eden bir kavim için yol gösterici ve rahmettir", "ve hudan ve rahmetun li-qavmin yu'minûn", ["'ve' 20. kelimede karşılıksız (morph CONJ; noktalı virgül)", "'yol gösterici' 'hudâ' açılımı (20. kelime; nekre — takdirsiz)", "'ve' 21. kelimede 've' ile (morph CONJ)", "'rahmet' 'rahme' karşılığı (21. kelime; nekre — takdirsiz)", "'-tir' takdiri ('rahmettir' içinde)", "'li' 22. kelimede 'için' ile", "'kavim' 'qavm' karşılığı (22. kelime; nekre 'bir')", "'iman et-' 'yu'minûn' açılımı (23. kelime; IV. bab; 3MP; sıfat — '-en')", 'sıralama: tümleç öne alındı']),
+ ],
+ 204: [
+  ("Kur'an okunduğu zaman", "ve izâ quri'e'l-qur'ânu", ["'ve' 1. kelimede karşılıksız (morph REM; cümle başı)", "'izâ' 1. kelimede 'zaman' ile (morph T)", "'okun-' 'quri'e' açılımı (2. kelime; I. bab; edilgen; 3MS; '-duğu')", "'Kur'an' 'qur'ân' karşılığı (3. kelime; belirli — takdirsiz; özel ad)", 'sıralama: özne öne, fiil sona alındı']),
+  ("onu dinleyin", "fe'stemi'û lehû", ["'fe' 4. kelimede karşılıksız (morph RSLT)", "'dinle-' 'stemi'û' karşılığı (4. kelime; VIII. bab; emir, 2MP; '-yin')", "'li' 5. kelimede belirtme eki ile ('onu' içinde)", "'hû' 5. kelimede 'onu' ile", 'sıralama: nesne öne, fiil sona alındı']),
+  ("ve susun", "ve ensitû", ["'ve' 6. kelimede 've' ile (morph CONJ)", "'sus-' 'ensitû' karşılığı (6. kelime; IV. bab; emir, 2MP; '-un'; LEM 'ensitu' (morph LEM ham biçim))"]),
+  ("ola ki merhamet olunursunuz", "le'allekum turhamûn", ["'le'alle' 7. kelimede 'ola ki' ile (morph ACC)", "'kum' 7. kelimede karşılıksız (özne fiil ekinde)", "'merhamet olun-' 'turhamûn' açılımı (8. kelime; I. bab; edilgen; 2MP; '-ursunuz')"]),
+ ],
+ 205: [
+  ("Rabbini an", "ve'zkur rabbeke", ["'ve' 1. kelimede karşılıksız (morph CONJ; cümle başı)", "'an-' 'zkur' karşılığı (1. kelime; I. bab; emir, 2MS)", "'Rab' 'rabb' karşılığı (2. kelime; iyelik ve belirtme eki ile 'Rabbini')", "'ke' 2. kelimede iyelik eki ile ('Rabbini' içinde)", 'sıralama: nesne öne, fiil sona alındı']),
+  ("içinden", "fî nefsike", ["'fî' 3. kelimede karşılıksız ('nefs' ile 'içinden')", "'iç' 'nefs' açılımı (4. kelime; iyelik ve ayrılma eki ile 'içinden' — fiil yönetimi takdiri)", "'ke' 4. kelimede iyelik eki ile ('içinden' içinde)"]),
+  ("yalvararak ve korkarak", "tadarru'an ve xîfeten", ["'yalvar-' 'tadarru'' açılımı (5. kelime; nekre — takdirsiz; V. bab mastar; '-arak')", "'ve' 6. kelimede 've' ile (morph CONJ)", "'kork-' 'xîfe' açılımı (6. kelime; nekre — takdirsiz; mastar; '-arak')"]),
+  ("sözün yüksek sesinden aşağı olarak", "ve dûne'l-cehri mine'l-qavli", ["'ve' 7. kelimede karşılıksız (morph CONJ; virgül)", "'aşağı' 'dûn' açılımı (7. kelime)", "'olarak' takdiri ('aşağı olarak' içinde)", "'yüksek ses' 'cehr' açılımı (8. kelime; belirli — takdirsiz; iyelik ve ayrılma eki ile 'yüksek sesinden' — fiil yönetimi takdiri)", "'min' 9. kelimede tamlayan eki ile ('sözün' içinde)", "'söz' 'qavl' karşılığı (10. kelime; belirli — takdirsiz; tamlayan eki ile 'sözün')", 'sıralama: tamlayan öne alındı']),
+  ("sabahları ve akşamüstleri", "bi'l-ğuduvvi ve'l-âsâli", ["'bi' 11. kelimede karşılıksız (zaman zarfı '-ları' ile)", "'sabah' 'ğuduvv' karşılığı (11. kelime; belirli — takdirsiz; '-ları' zaman zarfı)", "'ve' 12. kelimede 've' ile (morph CONJ)", "'akşamüstü' 'asîl' karşılığı (12. kelime; belirli — takdirsiz; çoğul 'âsâl'; '-leri' zaman zarfı)"]),
+  ("habersizlerden olma", "ve lâ tekun mine'l-ğâfilîn", ["'ve' 13. kelimede karşılıksız (morph CONJ; noktalı virgül)", "'lâ' 13. kelimede '-ma-' ile ('olma' içinde; morph PRO)", "'ol-' 'tekun' karşılığı (14. kelime; I. bab; JUS — yasak; 2MS)", "'min' 15. kelimede ayrılma eki ile ('habersizlerden' içinde)", "'habersiz' 'ğâfil' karşılığı (16. kelime; belirli — takdirsiz; I. bab etken ortaç; çoğul '-ler')", 'sıralama: tümleç öne, fiil sona alındı']),
+ ],
+ 206: [
+  ("Şüphesiz Rabbinin katında olanlar", "inne'llezîne 'inde rabbike", ["'inne' 1. kelimede 'Şüphesiz' ile (morph ACC)", "'ellezî' 2. kelimede '-anlar' ile ('olanlar' içinde; morph REL)", "'olan' takdiri ('olanlar' içinde — sıla)", "'kat' ''ind' karşılığı (3. kelime; bulunma eki ile 'katında')", "'Rab' 'rabb' karşılığı (4. kelime; iyelik ve tamlayan eki ile 'Rabbinin')", "'ke' 4. kelimede iyelik eki ile ('Rabbinin' içinde)"]),
+  ("O'na kulluk etmekten büyüklenmezler", "lâ yestekbirûne 'an 'ibâdetihî", ["'lâ' 5. kelimede '-me-' ile ('büyüklenmezler' içinde; morph NEG)", "'büyüklen-' 'yestekbirûne' karşılığı (6. kelime; X. bab; '-mezler')", "''an' 7. kelimede ayrılma eki ile ('etmekten' içinde)", "'kulluk' ''ibâde' açılımı (8. kelime; 'kulluk etmek' içinde)", "'et-' takdiri ('kulluk etmekten' içinde)", "'hî' 8. kelimede 'O'na' ile", 'sıralama: tümleç öne, fiil sona alındı']),
+  ("O'nu tesbih ederler", "ve yusebbihûnehû", ["'ve' 9. kelimede karşılıksız (morph REM; noktalı virgül)", "'tesbih et-' 'yusebbihûne' açılımı (9. kelime; II. bab; '-rler')", "'hû' 9. kelimede 'O'nu' ile", 'sıralama: nesne öne, fiil sona alındı']),
+  ("ve O'na secde ederler", "ve lehû yescudûn", ["'ve' 10. kelimede 've' ile (morph CONJ)", "'li' 10. kelimede yönelme eki ile ('O'na' içinde)", "'hû' 10. kelimede 'O'na' ile", "'secde et-' 'yescudûn' açılımı (11. kelime; I. bab; '-rler')", 'sıralama: tümleç öne, fiil sona alındı']),
+ ],
+}
+
+def meals():
+    out = []
+    for n in range(203, 207):
+        out.append('7:%d ' % n + '; '.join("'%s' ('%s', %s)" % (tr, ar, ', '.join(it)) for tr, ar, it in SEG[n]))
+    return tuple(out)

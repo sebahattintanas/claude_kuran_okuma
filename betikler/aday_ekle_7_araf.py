@@ -248,6 +248,10 @@ BAGLAR = {"AS_araf": [
  {'bag': '15:94 → 7:199', 'kural': "okuma — harekesiz 've a'rid 'ani'; sayım 'say 7:199 5-6'; en uzun ortak lemma dizisi 'a'rada 'an' (dizi 7 199 5 6)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '41:36 → 7:200', 'kural': "okuma — harekesiz 've immâ yenzeğanneke mine'ş-şeytâni nezğun fe'ste'iz bi'llâhi innehû'; sayım 'say 7:200 1-8'; en uzun ortak lemma dizisi 'nezeğa min şeytân nezğ ste'iz allâh inne' (dizi 7 200 2 8); ölçüm esit2 BENZER", 'not': 'kalıp eşi (sayım).'},
  {'bag': '41:36 → 7:201', 'kural': "okuma — harekesiz 'mine'ş-şeytâni'; sayım 'say 7:201 7-8'", 'not': 'kalıp eşi (sayım).'},
+ # blok 203-206
+ {'bag': '45:20 → 7:203', 'kural': "okuma — harekesiz 've hudan ve rahmetun li-qavmin'; sayım 'say 7:203 20-22'; en uzun ortak lemma dizisi 'hudâ rahme qavm' (dizi 7 203 20 22)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '4:148 → 7:205', 'kural': "okuma — harekesiz 'mine'l-qavli'; sayım 'say 7:205 9-10'", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '16:49 → 7:206', 'kural': "okuma — harekesiz 'lâ yestekbirûne'; sayım 'say 7:206 5-6'", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

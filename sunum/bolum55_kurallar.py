@@ -131,4 +131,4 @@ for g in re.finditer(r"%d:(\d+) ayet içi karşıt çift ('(?:[^']|'(?=[a-zâî�
             H.append("(5) %d:%d aday 1039 %s → %d. kelime fiil; baş kelime edat ('%s')" % (S, a_, q, w, bas))
 
 for h in H: print('HATA', h)
-print('bolum55_kurallar hata: %d (%s)' % (len(H), ', '.join('%s %d' % kv for kv in sorted(EN.items()))))
+print('bolum55_kurallar hata: %d%s' % (len(H), (' (' + ', '.join('%s %d' % kv for kv in sorted(EN.items())) + ')') if EN else ''))  # blok 54: sayaç yokken boş ayraç basılmaz

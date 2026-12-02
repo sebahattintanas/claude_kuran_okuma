@@ -1699,4 +1699,5 @@ KARAR = {
     # sure 7 blok 199-202
     '7:200:9': 'ilahi',  # 'innehû semî'un 'alîm' — 'inne/enne' haberi → ilahi (zamirin göndergesi lafız)
     '7:200:10': 'ilahi',  # 'innehû semî'un 'alîm' — 'inne/enne' haberi → ilahi (morph ADJ ile 'semî'' sıfatı)
+    # sure 7 blok 203-206
 }
