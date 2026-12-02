@@ -234,6 +234,10 @@ BAGLAR = {"AS_araf": [
  {'bag': '79:42 → 7:187', 'kural': "okuma — harekesiz 'yes'elûneke 'ani's-sâ'ati eyyâne mursâhâ'; sayım 'say 7:187 1-5'; en uzun ortak lemma dizisi 'se'ele 'an sâ'a eyyân mursâ' (dizi 7 187 1 5)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '33:63 → 7:187', 'kural': "okuma — harekesiz 'qul innemâ 'ilmuhâ 'inda'llâhi'; sayım 'say 7:187 28-32'; en uzun ortak lemma dizisi 'qâle innemâ 'ilm 'inde allâh' (dizi 7 187 28 32)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '26:115 → 7:188', 'kural': "okuma — harekesiz 'in ene illâ nezîrun'; sayım 'say 7:188 22-25'; en uzun ortak lemma dizisi 'in _ illâ nezîr' (dizi 7 188 22 25)", 'not': 'kalıp eşi (sayım).'},
+ # blok 189-193
+ {'bag': '4:1 → 7:189', 'kural': "okuma — harekesiz 'llezî xalaqakum min nefsin vâhidetin'; sayım 'say 7:189 2-6'; en uzun ortak lemma dizisi 'ellezî xalaqa min nefs vâhide' (dizi 7 189 2 6)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '16:20 → 7:191', 'kural': "okuma — harekesiz 'şey'en ve hum yuxlaqûn'; sayım 'say 7:191 5-7'; daha uzun lemma dizisi (dizi 7 191 3 7) 6. kelime öğesi önek lemmalı ('ve hum'), dizi adı bağda anılmadı", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '25:3 → 7:191', 'kural': "okuma — harekesiz 'şey'en ve hum yuxlaqûn'; sayım 'say 7:191 5-7'; daha uzun lemma dizisi (dizi 7 191 3 7) 6. kelime öğesi önek lemmalı ('ve hum'), dizi adı bağda anılmadı", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

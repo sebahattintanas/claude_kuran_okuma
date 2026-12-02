@@ -1,0 +1,68 @@
+{
+ "etiket": "TAM SAYIM — defter.json / esma_kayit.json / cipa_tarama4_adaylari.json",
+ "ayet": 5,
+ "kelime_toplam": 67,
+ "lafiz_token": 2,
+ "lafiz_ayet": 2,
+ "rab_token": 1,
+ "edilgen_ayet": [
+  191
+ ],
+ "iltifat_ayet": [],
+ "kafiye_kirik_ayet": [],
+ "hapaks2": {
+  "193": [
+   "صمت"
+  ]
+ },
+ "yildiz_dagilim": {
+  "0": 2,
+  "1": 2,
+  "3": 1
+ },
+ "yildiz_kaynak": {
+  "189": {
+   "yildiz": 1,
+   "kaynak": "n",
+   "z": 1.76,
+   "esigi_gecen_diger": {},
+   "kafiye_kirik": false
+  },
+  "191": {
+   "yildiz": 1,
+   "kaynak": "pas",
+   "z": 1.57,
+   "esigi_gecen_diger": {},
+   "kafiye_kirik": false
+  },
+  "193": {
+   "yildiz": 3,
+   "kaynak": "hapaks",
+   "z": 3.28,
+   "esigi_gecen_diger": {},
+   "kafiye_kirik": false
+  }
+ },
+ "mm2_ayet": [
+  189
+ ],
+ "nakarat3_ayet": [
+  189,
+  192,
+  193
+ ],
+ "say_isareti": {
+  "189": [
+   "واحِدَة",
+   "زَوْج"
+  ]
+ },
+ "esma_token_oto": 0,
+ "esma_sinif_oto": {},
+ "esma_sinif_el": {},
+ "esma_muhur_43": [],
+ "esma_muhur_43_gecerli": [],
+ "tarayici_v4_aday": [
+  "7:189"
+ ]
+}

@@ -1692,4 +1692,6 @@ KARAR = {
     '7:183:5': 'degil',  # 'inne keydî metîn' — esmâ adı esmâ dışı göndergeyle → degil (düzenin niteliği)
     '7:184:11': 'degil',  # 'nezîrun mubîn' — esmâ adı esmâ dışı göndergeyle → degil (uyarıcının sıfatı)
     # sure 7 blok 187-188
+    # sure 7 blok 189-193
+    '7:189:29': 'degil',  # 'mine'ş-şâkirîn' — esmâ adı esmâ dışı göndergeyle → degil (şükredenler)
 }
