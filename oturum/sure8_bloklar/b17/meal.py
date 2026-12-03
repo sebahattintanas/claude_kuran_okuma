@@ -1,0 +1,2 @@
+M={48:"Hani şeytan onlara işlerini süslü göstermiş ve demişti ki: Bugün insanlardan size galip gelen yoktur ve ben sizin koruyucunuzum. İki topluluk birbirini görünce ökçeleri üzerine geri döndü ve dedi ki: Doğrusu ben sizden uzağım; ben görmediğinizi görüyorum; ben Allah'tan korkarım. Allah'ın cezası çetindir.",
+49:"Hani münafıklar ve kalplerinde hastalık olanlar diyordu ki: Bunları dinleri aldattı. Kim Allah'a dayanırsa, bilsin ki Allah güçlüdür, hüküm ve hikmet sahibidir."}

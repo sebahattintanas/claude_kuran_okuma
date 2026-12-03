@@ -57,6 +57,9 @@ BAGLAR = {"AS_enfal": [
  {'bag': '3:120 → 8:47', 'kural': "okuma — ölçüm xref 3:120; harekesiz 'bi-mâ ya'melûne muhît'; sayım 'say 8:47 15-17'; en uzun ortak lemma dizisi 'allâh mâ 'amile muhît' (dizi 8 47 14 17)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '57:10 → 8:47', 'kural': "okuma — ölçüm xref 57:10; harekesiz 'sebîli'llâhi'; sayım 'say 8:47 12-13'; en uzun ortak lemma dizisi 'sebîl allâh allâh' (dizi 8 47 12 14); ortak lemma dizisi 'allâh mâ 'amile' (dizi 8 47 14 16)", 'not': 'kalıp eşi (sayım; harekesiz 12-14 korpusta 1 — dizi 8 47 12 14 emsali).'},
  {'bag': '3:120 → 8:46', 'kural': "okuma — sayım eşi (8:47 emsali); harekesiz 'inna'llâhe'; sayım 'say 8:46 10-11'; en uzun ortak lemma dizisi 'inne allâh' (dizi 8 46 10 11)", 'not': 'kalıp eşi (sayım; çapraz bağ).'},
+ # blok 48-49
+ {'bag': '33:12 → 8:49', 'kural': "okuma — ölçüm xref 33:12; önek kesilmiş 'iz yeqûlu'l-munâfiqûne ve'llezîne fî qulûbihim maradun'; sayım 'say 8:49 1-7 --on'; en uzun ortak lemma dizisi 'iz qâle munâfiq ellezî fî qalb marad' (dizi 8 49 1 7)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '33:60 → 8:49', 'kural': "okuma — ölçüm xref 33:60; harekesiz 'l-munâfiqûne ve'llezîne fî qulûbihim maradun'; sayım 'say 8:49 3-7'; en uzun ortak lemma dizisi 'munâfiq ellezî fî qalb marad' (dizi 8 49 3 7)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
