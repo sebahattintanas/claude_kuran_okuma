@@ -1,0 +1,335 @@
+# geriye dönük koşu (b13k, 2026-12-03): bolum4_kurallar, bolum5_kurallar, bolum6_kurallar (--tazelik-yok), bolum7_kurallar, bolum8_kurallar, bolum9_kurallar, bolum10_kurallar (--tazelik-yok), bolum11_kurallar, bolum12_kurallar, bolum13_kurallar, bolum14_kurallar, bolum15_kurallar, bolum16_kurallar, bolum17_kurallar, bolum18_kurallar, bolum19_kurallar, bolum20_kurallar, bolum21_kurallar, bolum22_kurallar, bolum23_kurallar, bolum24_kurallar, bolum25_kurallar, bolum26_kurallar, bolum27_kurallar, bolum28_kurallar, bolum29_kurallar, bolum30_kurallar, bolum31_kurallar, bolum32_kurallar, bolum33_kurallar, bolum34_kurallar, bolum35_kurallar, bolum36_kurallar, bolum37_kurallar, bolum38_kurallar, bolum39_kurallar, bolum40_kurallar, bolum41_kurallar, bolum42_kurallar, bolum43_kurallar, bolum44_kurallar, bolum45_kurallar, bolum46_kurallar, bolum47_kurallar, bolum48_kurallar, bolum49_kurallar, bolum50_kurallar, bolum51_kurallar, bolum52_kurallar, bolum53_kurallar, bolum54_kurallar, bolum55_kurallar, bolum56_kurallar, bolum57_kurallar, bolum58_kurallar, bolum59_kurallar, bolum60_kurallar, bolum61_kurallar, kural13, es_edat tanınmayan, gloss_tara KAPSAMAYAN, kelime_kontrol, yasakli.sh — okunmuş bütün bloklar (sûre 8); isabet 246
+# önceki dosyayla fark (geriye_donuk_8_b09k.txt): düşen 0, yeni 73
+#   düşen sınıfı: kayıt değişti 0, araç değişti 0, basılan değişti 0
+#   yeni: blok 01 (4) R5 8:2 gerekçe r5_gerekce çıktısını taşımıyor ('8:31 zamir eki')
+#   yeni: blok 02 (1) 8:7 've yurîdu'llâhu' (15.) — alıntı 16. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 02 (2) 8:6 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 02 (2) 8:7 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 02 (4) 8:5 'ke' karşılığı 'gibi' — bölüm içi eş edat listesinde bayt eş yok
+#   yeni: blok 03 (1) 8:10 've me'n-nasru' (9.) — alıntı 10. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 03 (2) 8:10 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 03 (2) 8:9 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 04 (1) 8:13 'fe-inna'llâhe' (10.) — alıntı 11. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 04 (2) 8:13 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 04 (2) 8:14 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 05 (1) 8:16 've bi'se'l-masîr' (19.) — alıntı 20. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 05 (1) 8:17 've li-yubliye'l-mu'minîne' (13.) — alıntı 14. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 05 (1) 8:17 've lâkinna'llâhe' (10.) — alıntı 11. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 05 (1) 8:17 've lâkinna'llâhe' (3.) — alıntı 4. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 05 (2) 8:16 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 05 (2) 8:17 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 05 (4) 8:16 'hû' karşılığı 'Onun' — bölüm içi eş edat listesinde bayt eş yok
+#   yeni: blok 05 (4) 8:17 'hum' karşılığı 'Onları' — bölüm içi eş edat listesinde bayt eş yok
+#   yeni: blok 06 (1) 8:18 've enna'llâhe' (2.) — alıntı 3. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 06 (1) 8:19 've enna'llâhe' (21.) — alıntı 22. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 07 (1) 8:22 ''inda'llâhi' (4.) — alıntı 5. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 08 (1) 8:24 've li'r-rasûli' (6.) — alıntı 7. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 08 (4) R5 8:24 gerekçe r5_gerekce çıktısını taşımıyor ('8:25 yazım eş; 8:40 önek')
+#   yeni: blok 08 (4) R5 8:25 gerekçe r5_gerekce çıktısını taşımıyor ('8:24 yazım eş; 8:40 önek')
+#   yeni: blok 08 (5) 8:24 A1 kaydı yinelenmiş: 'aktör adsız 'l-mer'i' (16. kelime; ölçüm mer)'
+#   yeni: blok 10 (5) 8:32 A1 kaydı yinelenmiş: 'aktör adlı 'llâhumme' (3. kelime; ölçüm rol konusan+meful)'
+#   yeni: blok 10 KAPSAMAYAN 9
+#   yeni: blok 10 ZAMİR KAYITSIZ 31 10 نَا 1P
+#   yeni: blok 10 ZAMİR KAYITSIZ 31 3 هِمْ 3MP
+#   yeni: blok 10 ZAMİR KAYITSIZ 31 4 نَا 1P
+#   yeni: blok 10 ZAMİR KAYITSIZ 31 5 وا۟ 3MP
+#   yeni: blok 10 ZAMİR KAYITSIZ 31 7 نَا 1P
+#   yeni: blok 10 ZAMİR KAYITSIZ 32 10 كَ 2MS
+#   yeni: blok 10 ZAMİR KAYITSIZ 32 12 نَا 1P
+#   yeni: blok 10 ZAMİR KAYITSIZ 32 17 نَا 1P
+#   yeni: blok 10 ZAMİR KAYITSIZ 32 2 وا۟ 3MP
+#   yeni: blok 10 ZAMİR KAYITSIZ 32 7 هُوَ 3MS
+#   yeni: blok 11 KAPSAMAYAN 5
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 12 وٓا۟ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 13 هُۥٓ 3MS
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 15 هُۥٓ 3MS
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 19 هُمْ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 2 هُمْ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 21 ونَ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 4 هُمُ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 6 هُمْ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 34 7 ونَ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 35 12 تُمْ 2MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 35 13 ونَ 2MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 35 3 هُمْ 3MP
+#   yeni: blok 11 ZAMİR KAYITSIZ 35 9 وا۟ 2MP
+#   yeni: blok 12 (1) 8:37 'li-yemîza'llâhu' (1.) — alıntı 2. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 12 (2) 8:37 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 12 (2) 8:38 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+#   yeni: blok 12 (4) 8:36 'him' karşılığı 'onlar' — bölüm içi eş edat listesinde bayt eş yok
+#   yeni: blok 12 KAPSAMAYAN 14
+#   yeni: blok 12 ZAMİR KAYITSIZ 37 11 هُۥ 3MS
+#   yeni: blok 12 ZAMİR KAYITSIZ 37 13 هُۥ 3MS
+#   yeni: blok 12 ZAMİR KAYITSIZ 37 17 هُمُ 3MP
+#   yeni: blok 12 ZAMİR KAYITSIZ 37 8 هُۥ 3MS
+#   yeni: blok 12 ZAMİR KAYITSIZ 38 12 وا۟ 3MP
+#   yeni: blok 12 ZAMİR KAYITSIZ 38 3 وٓا۟ 3MP
+#   yeni: blok 12 ZAMİR KAYITSIZ 38 5 وا۟ 3MP
+#   yeni: blok 12 ZAMİR KAYITSIZ 38 7 هُم 3MP
+#   yeni: blok 13 (1) 8:39 'fe-inna'llâhe' (12.) — alıntı 13. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 13 (1) 8:40 've ni'me'n-nasîr' (9.) — alıntı 10. kelimeyi (harf-i tarifli) kapsıyor
+#   yeni: blok 13 (2) ARIZA aday 1039 ayetler arası çift (8:39, 8:40) — ◇ ayetler arası alanları 'yok'
+#   yeni: blok 13 (3) 8:39 A1 muhatap 2MS → 2MP — A4'te 'muhatap geçişi' yok
+#   yeni: blok 13 KAPSAMAYAN 13
+#   yeni: blok 13 ZAMİR KAYITSIZ 40 2 وْا۟ 3MP
+#   yeni: blok 13 ZAMİR KAYITSIZ 40 3 وٓا۟ 2MP
+#   yeni: blok 13 ZAMİR KAYITSIZ 40 6 كُمْ 2MP
+## blok 01 (8:1-4)
+bolum9_kurallar: (4) R5 8:1 gerekçe r5_gerekce çıktısını taşımıyor ('8:20 önek; basılmamış eş yazım eş')
+bolum9_kurallar: (4) R5 8:2 gerekçe r5_gerekce çıktısını taşımıyor ('8:31 zamir eki')
+bolum57_kurallar: (1) ARIZA çıktısında yer tutucu kaldı: GENIS
+bolum57_kurallar: (2) 8:2 4. kelime T 'izâ' — A4'te 'şart → cevap' / 'kapsam dışı' kaydı yok
+bolum57_kurallar: (2) 8:2 9. kelime T 'izâ' — A4'te 'şart → cevap' / 'kapsam dışı' kaydı yok
+bolum57_kurallar: (3) 'say 8:3 3-5' 3 ayet — ◇ kaynağında ve ARIZA'da anılmamış
+bolum57_kurallar: (3) 'say 8:3 3-6' 3 ayet — ◇ kaynağında ve ARIZA'da anılmamış
+bolum57_kurallar: (4) bag 22:35 → 8:2 — harekesiz alıntı 'izâ zukira'llâhu vecilet qulûbuhum' / 'say 8:2 3-8' ◇ alıntısı 'ellezîne izâ zukira'llâhu vecilet qulûbuhum'
+bolum57_kurallar: (5) 8:1 1. kelime seg eki '-yorlar' — meal sözcüğü 'soruyorlar' gövde 'sor' sonrası 'uyorlar'
+bolum57_kurallar: (5) 8:3 2. kelime seg eki '-rlar' — meal sözcüğü 'kılarlar' gövde 'kıl' sonrası 'arlar'
+bolum58_kurallar: (2) 8:1 'ganimetleri' içindeki belirtme eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:2 'kalpleri' içindeki iyelik eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:2 'Rablerine' içindeki yönelme eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:4 'Rableri' içindeki iyelik eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (3) bölüm içi eş edat 'him' ('kendilerine' / iyelik eki) listede yok
+bolum58_kurallar: (3) bölüm içi eş edat 'mâ' ('-diğimiz' / karşılıksız) listede yok
+bolum59_kurallar: (3) 8:2 11. kelime 'kendilerine' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (4) 8:1 A4'te ayetler arası 'şahıs geçişi' kaydı yok
+gloss_tara: KAPSAMAYAN 14
+kelime_kontrol: ZAMİR KAYITSIZ 2 8 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 2 11 هِمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 2 12 هُۥ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 2 13 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 2 16 هِمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 2 17 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 3 2 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 3 5 نَٰ 1P
+kelime_kontrol: ZAMİR KAYITSIZ 3 5 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 3 6 ونَ 3MP
+## blok 02 (8:5-8)
+bolum58_kurallar: (2) 8:5 'evinden' içindeki ayrılma eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:5 'Rabbin' içindeki iyelik eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:6 'ölüme' içindeki yönelme eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:7 'sözleriyle' içindeki iyelik eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:7 'sizin' içindeki tamlayan eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (3) bölüm içi eş edat 'ke' listesinde eksik karşılık: 'gibi'
+bolum58_kurallar: (3) bölüm içi eş edat 'li' ('için' / tamlayan eki) listede yok
+bolum58_kurallar: (3) bölüm içi eş edat 'mâ' ('-dığı' / '-tıktan' / karşılıksız) listede yok
+bolum59_kurallar: (3) 8:7 7. kelime 'sizin' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (3) 8:7 14. kelime 'sizin' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum60_kurallar: (5) 8:7 7. kelime A1'de 'eki' grubunda — morph PRON|SUFF yok
+bolum60_kurallar: (5) 8:7 14. kelime A1'de 'eki' grubunda — morph PRON|SUFF yok
+bolum61_kurallar: (1) 8:7 've yurîdu'llâhu' (15.) — alıntı 16. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (2) 8:6 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (2) 8:7 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (4) 8:5 'ke' karşılığı 'gibi' — bölüm içi eş edat listesinde bayt eş yok
+gloss_tara: KAPSAMAYAN 14
+kelime_kontrol: ZAMİR KAYITSIZ 6 1 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 6 1 كَ 2MS
+kelime_kontrol: ZAMİR KAYITSIZ 6 7 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 6 10 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 6 11 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 7 2 كُمُ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 7 6 هَا 3FS
+kelime_kontrol: ZAMİR KAYITSIZ 7 7 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 7 8 ونَ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 7 14 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 7 20 هِۦ 3MS
+## blok 03 (8:9-11)
+bolum58_kurallar: (1) 8:9 seg 'iki nokta ile açılım' — ◈A A3 '—' (söz biçimli içerik kaydı yok)
+bolum58_kurallar: (2) 8:10 'katından' içindeki ayrılma eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:10 'kalpleriniz' içindeki iyelik eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:11 'gökten' içindeki ayrılma eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:11 'kalplerinizi' içindeki belirtme eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (3) bölüm içi eş edat 'hû' ('bunu' / 'kendisinden') listede yok
+bolum58_kurallar: (3) bölüm içi eş edat 'ke' listesinde eksik karşılık: 'gibi'
+bolum58_kurallar: (3) bölüm içi eş edat 'mâ' ('-dığı' / '-tıktan' / karşılıksız) listede yok
+bolum58_kurallar: (5) 8:10 'Yardım ancak Allah katındandır' kesiminde morph V / ACT_PCPL yok — 'fiil yönetimi takdiri': 'kat' ''ind' karşılığı (13. kelime; iyelik ve ayrı
+bolum59_kurallar: (3) 8:9 5. kelime 'size' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (3) 8:11 5. kelime 'kendisinden' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (3) 8:11 7. kelime 'üzerinize' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (3) 8:11 14. kelime 'sizden' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (5) bölüm içi eş edat listesinde 'hu' — bölüm bloklarının seg kalemlerinde ad olarak yok
+bolum60_kurallar: (5) 8:9 5. kelime A1'de 'eki' grubunda — morph PRON|SUFF yok
+bolum61_kurallar: (1) 8:10 've me'n-nasru' (9.) — alıntı 10. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (2) 8:9 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (2) 8:10 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+gloss_tara: KAPSAMAYAN 11
+kelime_kontrol: ZAMİR KAYITSIZ 10 2 هُ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 10 7 هِۦ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 10 8 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 11 2 كُمُ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 11 5 هُ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 11 7 كُم 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 11 11 كُم 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 11 12 هِۦ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 11 14 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 11 19 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 11 21 هِ 3MS
+## blok 04 (8:12-14)
+bolum9_kurallar: (4) R5 8:13 gerekçe r5_gerekce çıktısını taşımıyor ('8:25 yazım eş; basılmamış eş i'râb, önek')
+bolum58_kurallar: (2) 8:12 'Rabbin' içindeki iyelik eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:12 'kalplerine' içindeki yönelme eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:12 'meleklere' içindeki yönelme eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (2) 8:13 'elçisine' içindeki iyelik eki 2 kalemde sahiplenilmiş (parantezli biçim dahil)
+bolum58_kurallar: (3) bölüm içi eş edat 'fe' listesinde eksik karşılık: 'da'
+bolum58_kurallar: (3) bölüm içi eş edat 'ke' listesinde eksik karşılık: 'gibi'
+bolum58_kurallar: (3) bölüm içi eş edat 'mâ' ('-dığı' / '-tıktan' / karşılıksız) listede yok
+bolum58_kurallar: (4) 8:13 'fe-inna'llâhe şedîdu' / 59:4 daraltılmış kalıp notu — kalıp bag harekesiz alıntısının ('zâlike bi-ennehum şâqqu'llâhe ve rasûleh') alt dizesi değil
+bolum58_kurallar: (5) 8:12 'Ben sizinle beraberim' kesiminde morph V / ACT_PCPL yok — 'fiil yönetimi takdiri': 'kum' 7. kelimede 'sizinle' ile (fiil yönetimi tak
+bolum59_kurallar: (3) 8:12 21. kelime 'onların' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (5) bölüm içi eş edat listesinde 'hu' — bölüm bloklarının seg kalemlerinde ad olarak yok
+bolum61_kurallar: (1) 8:13 'fe-inna'llâhe' (10.) — alıntı 11. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (1) 8:13 'fe-inna'llâhe' (10.) — alıntı 11. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (2) 8:13 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (2) 8:14 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+gloss_tara: KAPSAMAYAN 13
+kelime_kontrol: ZAMİR KAYITSIZ 13 2 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 13 3 وا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 13 5 هُۥ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 13 9 هُۥ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 14 2 و 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 14 2 هُ 3MS
+## blok 05 (8:15-17)
+bolum59_kurallar: (2) kip notunda 'tuvellûhumu' IMPF JUS / SUBJ — kip sapma notunda yok
+bolum59_kurallar: (3) 8:17 15. kelime 'kendinden' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (5) bölüm içi eş edat listesinde 'hu' — bölüm bloklarının seg kalemlerinde ad olarak yok
+bolum59_kurallar: (5) bölüm içi eş edat 'hû' karşılığı 'onun' seg karşılığıyla bayt eş değil
+bolum60_kurallar: (2) 8:17 fiil kalemi ''sına-' 'yubliye' karşılığı (13. kelime; IV. bab; ' — olumsuzluk eki 'lâ' kaleminde ayrıca sahiplenilmiş, 'ortak' notu yok
+bolum61_kurallar: (1) 8:16 've bi'se'l-masîr' (19.) — alıntı 20. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (1) 8:17 've lâkinna'llâhe' (3.) — alıntı 4. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (1) 8:17 've lâkinna'llâhe' (10.) — alıntı 11. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (1) 8:17 've li-yubliye'l-mu'minîne' (13.) — alıntı 14. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (2) 8:16 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (2) 8:17 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (4) 8:16 'hû' karşılığı 'Onun' — bölüm içi eş edat listesinde bayt eş yok
+bolum61_kurallar: (4) 8:17 'hum' karşılığı 'Onları' — bölüm içi eş edat listesinde bayt eş yok
+gloss_tara: KAPSAMAYAN 14
+kelime_kontrol: ZAMİR KAYITSIZ 16 2 هِمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 16 4 هُۥٓ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 16 17 هُ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 17 2 و 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 17 2 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 17 5 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 17 7 تَ 2MS
+kelime_kontrol: ZAMİR KAYITSIZ 17 9 تَ 2MS
+kelime_kontrol: ZAMİR KAYITSIZ 17 15 هُ 3MS
+## blok 06 (8:18-19)
+bolum59_kurallar: (1) 8:19 17. kelime morph LEM فِئَت korpusta yalnız bu konumda (eş biçim فِئَة 10) — kalemde 'morph LEM ham biçim' notu yok
+bolum59_kurallar: (3) 8:19 16. kelime 'size' iki kalemde sahiplenilmiş, 'ortak' notu yok
+bolum59_kurallar: (4) 8:18 A4'te ayetler arası 'şahıs geçişi' kaydı yok
+bolum59_kurallar: (4) 8:19 A4'te ayetler arası 'şahıs geçişi' kaydı yok
+bolum59_kurallar: (5) bölüm içi eş edat listesinde 'hu' — bölüm bloklarının seg kalemlerinde ad olarak yok
+bolum60_kurallar: (2) 8:19 fiil kalemi ''kazandır-' 'tuğniye' karşılığı (15. kelime; IV. b' — olumsuzluk eki 'lâ' kaleminde ayrıca sahiplenilmiş, 'ortak' notu yok
+bolum60_kurallar: (5) 8:19 10. kelime A1'de 'eki' grubunda — morph PRON|SUFF yok
+bolum61_kurallar: (1) 8:18 've enna'llâhe' (2.) — alıntı 3. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (1) 8:19 've enna'llâhe' (21.) — alıntı 22. kelimeyi (harf-i tarifli) kapsıyor
+gloss_tara: KAPSAMAYAN 8
+kelime_kontrol: ZAMİR KAYITSIZ 19 2 وا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 19 7 وا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 19 12 وا۟ 2MP
+## blok 07 (8:20-23)
+bolum61_kurallar: (1) 8:22 ''inda'llâhi' (4.) — alıntı 5. kelimeyi (harf-i tarifli) kapsıyor
+gloss_tara: KAPSAMAYAN 7
+kelime_kontrol: ZAMİR KAYITSIZ 21 2 وا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 21 4 وا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 21 5 نَا 1P
+kelime_kontrol: ZAMİR KAYITSIZ 21 6 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 21 8 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 22 10 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 23 4 هِمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 23 6 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 23 8 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 23 9 وا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 23 10 هُم 3MP
+## blok 08 (8:24-26)
+bolum9_kurallar: (4) R5 8:24 gerekçe r5_gerekce çıktısını taşımıyor ('8:25 yazım eş; 8:40 önek')
+bolum9_kurallar: (4) R5 8:25 gerekçe r5_gerekce çıktısını taşımıyor ('8:24 yazım eş; 8:40 önek')
+bolum60_kurallar: (2) 8:25 fiil kalemi ''dokun-' 'tusîbenne' karşılığı (4. kelime; IV. bab' — olumsuzluk eki 'lâ' kaleminde ayrıca sahiplenilmiş, 'ortak' notu yok
+bolum61_kurallar: (1) 8:24 've li'r-rasûli' (6.) — alıntı 7. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (5) 8:24 A1 kaydı yinelenmiş: 'aktör adsız 'l-mer'i' (16. kelime; ölçüm mer)'
+gloss_tara: KAPSAMAYAN 13
+kelime_kontrol: ZAMİR KAYITSIZ 25 1 وا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 25 6 وا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 25 7 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 25 9 وٓا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 1 وٓا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 3 أَنتُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 8 ونَ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 10 كُمُ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 12 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 13 كُم 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 14 هِۦ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 26 15 كُم 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 18 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 26 19 ونَ 2MP
+## blok 09 (8:27-29)
+bolum60_kurallar: (1) 8:29 'yağfir' kip sapma notunda -ar — seg fiil kaleminde ekler -r
+bolum60_kurallar: (2) 8:27 fiil kalemi ''hıyanet et-' 'texûnu' açılımı (5. kelime; I. bab;' — olumsuzluk eki 'lâ' kaleminde ayrıca sahiplenilmiş, 'ortak' notu yok
+bolum60_kurallar: (2) 8:27 fiil kalemi ''hıyanet et-' 'texûnû' açılımı (8. kelime; I. bab;' — olumsuzluk eki 'lâ' kaleminde ayrıca sahiplenilmiş, 'ortak' notu yok
+bolum60_kurallar: (3) 8:29 'yukeffir' kip sapma notunda şart cevabı — A4'te anılmamış
+bolum60_kurallar: (3) 8:29 'yağfir' kip sapma notunda şart cevabı — A4'te anılmamış
+bolum60_kurallar: (4) ARIZA etiket maddesi alıntısı ''inde' — metin dosyasında tırnaklı bayt eş yok
+bolum60_kurallar: (5) 8:29 8. kelime A1'de 'eki' grubunda — morph PRON|SUFF yok
+bolum60_kurallar: (5) 8:29 14. kelime A1'de 'eki' grubunda — morph PRON|SUFF yok
+gloss_tara: KAPSAMAYAN 10
+kelime_kontrol: ZAMİR KAYITSIZ 28 1 وٓا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 28 3 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 28 4 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 28 8 هُۥٓ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 29 3 وٓا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 29 5 وا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 29 8 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 29 11 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 29 12 كُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 29 14 كُمْ 2MP
+## blok 10 (8:30-32)
+bolum61_kurallar: (5) 8:32 A1 kaydı yinelenmiş: 'aktör adlı 'llâhumme' (3. kelime; ölçüm rol konusan+meful)'
+gloss_tara: KAPSAMAYAN 9
+kelime_kontrol: ZAMİR KAYITSIZ 31 3 هِمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 31 4 نَا 1P
+kelime_kontrol: ZAMİR KAYITSIZ 31 5 وا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 31 7 نَا 1P
+kelime_kontrol: ZAMİR KAYITSIZ 31 10 نَا 1P
+kelime_kontrol: ZAMİR KAYITSIZ 32 2 وا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 32 7 هُوَ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 32 10 كَ 2MS
+kelime_kontrol: ZAMİR KAYITSIZ 32 12 نَا 1P
+kelime_kontrol: ZAMİR KAYITSIZ 32 17 نَا 1P
+## blok 11 (8:33-35)
+gloss_tara: KAPSAMAYAN 5
+kelime_kontrol: ZAMİR KAYITSIZ 34 2 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 34 4 هُمُ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 34 6 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 34 7 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 34 12 وٓا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 34 13 هُۥٓ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 34 15 هُۥٓ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 34 19 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 34 21 ونَ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 35 3 هُمْ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 35 9 وا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 35 12 تُمْ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 35 13 ونَ 2MP
+## blok 12 (8:36-38)
+bolum61_kurallar: (1) 8:37 'li-yemîza'llâhu' (1.) — alıntı 2. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (2) 8:37 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (2) 8:38 ARIZA aday 1039 ayet içi çift listeliyor — ◇ 'ayet içi: yok'
+bolum61_kurallar: (4) 8:36 'him' karşılığı 'onlar' — bölüm içi eş edat listesinde bayt eş yok
+gloss_tara: KAPSAMAYAN 14
+kelime_kontrol: ZAMİR KAYITSIZ 37 8 هُۥ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 37 11 هُۥ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 37 13 هُۥ 3MS
+kelime_kontrol: ZAMİR KAYITSIZ 37 17 هُمُ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 38 3 وٓا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 38 5 وا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 38 7 هُم 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 38 12 وا۟ 3MP
+## blok 13 (8:39-40)
+bolum61_kurallar: (1) 8:39 'fe-inna'llâhe' (12.) — alıntı 13. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (1) 8:39 'fe-inna'llâhe' (12.) — alıntı 13. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (1) 8:40 've ni'me'n-nasîr' (9.) — alıntı 10. kelimeyi (harf-i tarifli) kapsıyor
+bolum61_kurallar: (2) ARIZA aday 1039 ayetler arası çift (8:39, 8:40) — ◇ ayetler arası alanları 'yok'
+bolum61_kurallar: (3) 8:39 A1 muhatap 2MS → 2MP — A4'te 'muhatap geçişi' yok
+gloss_tara: KAPSAMAYAN 13
+kelime_kontrol: ZAMİR KAYITSIZ 40 2 وْا۟ 3MP
+kelime_kontrol: ZAMİR KAYITSIZ 40 3 وٓا۟ 2MP
+kelime_kontrol: ZAMİR KAYITSIZ 40 6 كُمْ 2MP
