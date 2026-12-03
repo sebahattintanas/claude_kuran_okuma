@@ -1,0 +1,73 @@
+_OL = [l.replace('**', '') for l in open('/home/claude/b09/olcum.txt', encoding='utf-8').read().split('\n\n') if l.strip()]
+_F = [re.search(r'fâsıla (\S+) →', l).group(1) for l in _OL]
+_MB = open('/home/claude/b09/yap/metin_body.py', encoding='utf-8').read().replace('\\\\', '\\')
+_MB = re.sub(r'" \+ _F\[(\d)\] \+ "', lambda m_: _F[int(m_.group(1))], _MB)
+def _esc2(t):
+    for c in '.()[]|+*': t = t.replace(c, '\\' + c)
+    return t
+_PAT = {}
+for _m in re.finditer(r'D\[(\d+)\] = blok\(.*?(?=\nD\[|\nout = )', _MB, re.S):
+    _PAT[int(_m.group(1))] = list(dict.fromkeys(re.findall(r"\{\{([^}]*)\}\}", _m.group(0))))
+def _pat(n):
+    p = ["'{{%d|%s}}'" % (n - 26, x) for x in _PAT.get(n, [])]
+    return '8:%d ' % n + (', '.join(p[:-1]) + ' ve ' + p[-1] if len(p) > 1 else p[0])
+I = list(BEK) + [
+ "araç değişikliği (bölüm 5 kuralı 11, bölüm 7 kuralı 10 — komut 'python3 sunum/arac_degisim.py'): " + ARAC + "; gerekçe: bu blokta araç kuralı değişmedi (repo HEAD ile fark yok); sûre 8 bölüm 3 kapanışı araçları (sunum/bolum59_kurallar.py, geriye_donuk.py bolum59 satırı, mutasyon_sina.py b59 sınamaları) blok 7'den beri yürürlükte; mutasyon sınaması 617 / 617; "
+ "basilan satır sayısı (blok anı): 768",
+ "geriye dönük koşu (sûre 8 bölüm 3 kapanışı, komut 'python3 sunum/geriye_donuk.py b06k'): GERI_P",
+ "gloss kapsam taraması (komut 'python3 sunum/gloss_tara.py 27 29 09'; bölüm 7 kuralı 5: TARANMAYAN 0 olmadan teslim yok): " + ' · '.join(GLS) + "; tam okuma sonu",
+ "esmâ: 8:27-29 esmâ yok, esma_el kaydı yok; 8:27 lafız (6. kelime); 8:28 lafız (7. kelime); 8:29 lafız (6. ve 15. kelime); Rab yok (bölüm 6 kuralı 14 — betikle: B6_ESMA); A1'de esmâ anılmadı (bölüm 11 denetimi kuralı 7)",
+ "esma_kayit (bölüm 8 kuralı 3 — komut 'python3 sunum/esma_muhur.py 27 29 09'; bölüm 13 denetimi kuralı 2; bölüm 15 denetimi kuralı 5; 8:27-29 muhur hayır / ölçüm esmâ yok — uyuşuyor): " + EMH,
+ "ölçüm: " + '; '.join(_pat(n) for n in range(27, 30)) + " — satır aynen (◇'de de; bayt eşitliği satir_aynen araçlarıyla denetlendi, iki araç 0); "
+ "simetri / İÇ düğüm alanı olmayan ayetler (komut 'python3 sunum/bolum4_kurallar.py 27 29 09'): KALAN_P",
+ "ölçüm aktör: 8:27, 8:28 ve 8:29 aktör yok",
+ "ölçüm edim / kip (ayet ayet; D2 ölçüm etiketiyle; biçim etiketi D2'de yazılmaz — bölüm 10 denetimi kuralı 7): 8:27 yasak, nida — PRO 1 'lâ' (4.), VOC 1 'yâ' (1.); 8:28 emir — IMPV 1 ''lemû' (1.); 8:29 nida, şart — COND 1 'in' (4.), VOC 1 'yâ' (1.)",
+ "morph REL ('llezîne' 8:27 2., 8:29 2.), CONJ ('ve' 8:27 7. ve 8., 8:28 4. ve 6., 8:29 10., 13. ve 15.), CIRC ('ve' 8:27 10.), REM ('ve' 8:28 1.), ACC ('enne' 8:28 2. ve 6.), PREV ('mâ' 8:28 2.), LOC (''inde' 8:28 8.) ölçüm kipinde yok",
+ "yıldız (bölüm 6 kuralı 13 — blok_bilanco yıldız kaynağı biçimiyle): 8:29 ★ (kaynak allah, z=1,69); 8:27 ve 8:28 yıldız yok",
+ "fâsıla: 8:26 ن → 8:27 ن (" + _F[0] + ") → 8:28 م (" + _F[1] + ") → 8:29 م (" + _F[2] + ") — N sınıfı (ölçüm); aday 1042 için kayıt (test edilmedi)",
+ "ölçüm xref (bölüm 10 denetimi kuralı 6, bölüm 13 denetimi kuralı 1, bölüm 15 denetimi kuralı 14): 8:27 xref yok; 8:28 64:15 (emsal olarak basıldı; esit2 BENZER), 9:22 (emsal olarak basıldı); 8:29 okunmuş 2 ayet (harekesiz sayım bulmuyor; emsal basılmadı)",
+ "araç tanımı farkları (R5 — nakarat3 'tür' alanı 'ic' sûre içi; sûre içi toplam = bu + basılmış sûre içi + okunmus_si + henuz_si; kalıp adı morph LEM ham adıyla, ◇ lemma dizisi adıyla eş, önceki bloklardaki adla öğe bazında eş (bölüm 12 denetimi kuralı 4), joker '_' yalnız lemmasız öğede; bölüm 6 kuralı 8: gerekçede terimler say2 anahtarıyla, bir ölçüden; bölüm 8 kuralı 1: kapanmayan satırda öneksiz eş koşusu; bölüm 13 denetimi kuralı 6: 'tutmuyor' satırı r5_gerekce çıktısını aynen taşır): " + ('; '.join(r5) or 'bu blokta nakarat3 kalıbı yok'),
+ "nakarat3 (R3: kalıp adıyla özetlendi): 8:27 'eyy _ âmene' süzgeç GEÇER; 8:29 'eyy _ âmene' süzgeç GEÇER, 'ğafera _ allâh' süzgeç GEÇMEZ; 8:28 nakarat3 kalıbı yok",
+ "aktör / ad (1017, R1; bölüm 3 kuralı 5, bölüm 4 kuralı 9, bölüm 5 kuralları 1 ve 14, bölüm 6 kuralı 15, bölüm 7 kuralı 3, bölüm 8 kuralları 7 ve 14 — ölçüt: zamirlerin hepsi 'adsız', etiketin kendi parantezinde; 2. şahıs 'muhatap', 1. şahıs 'konuşan' ile; alıntı ve kelime numarası ◇ konumuyla; "
+ "A3 içi 1. / 2. şahıs 'söz içi' — bölüm 13 denetimi kuralı 5; fiilin ardındaki zamirsiz NOM ad 'fiil uyumu; fail' — bölüm 16 denetimi kuralı 1; başka ayete giden gönderge 'S:a N. kelime' — sûre 6 bölüm 2 denetimi kuralı 8; ekler fiillerden ayrı grupta — bölüm 16 ve 17 denetimi A1_EK_AYRIMI): "
+ "8:27 muhatap 2MP ('texûnu', 'texûnû', 'ta'lemûn'; zamir 've entum'; ek 'emânâtikum'), 3MP ('âmenû' — gönderge 'llezîne'); 8:28 muhatap 2MP (''lemû'; ekler 'emvâlukum', 'evlâdukum'), 3MS eki (''indehû' — gönderge 'llâhe'); "
+ "8:29 muhatap 2MP ('tettequ'; ekler 'lekum', ''ankum', 'seyyi'âtikum', 'lekum'), 3MP ('âmenû' — gönderge 'llezîne'), 3MS ('yec'al', 'yukeffir', 'yağfir' — gönderge 'llâhe' 6. kelime)",
+ "8:27-29 gönderge zinciri: 8:27 3MP göndergesi 'llezîne'; 8:28 3MS eki göndergesi 'llâhe'; 8:29 3MP göndergesi 'llezîne', 3MS göndergesi 'llâhe' (okuma)",
+ "edilgen: 8:27-29 edilgen fiil yok",
+ "söz / tırnak (bölüm 3 kuralı 7, bölüm 4 kuralı 1, bölüm 14 denetimi kuralı 4, bölüm 15 denetimi kuralları 2-4, bölüm 16 denetimi kuralı 2): 8:27, 8:28 ve 8:29 söz yok; "
+ "REM sapması (komut 'python3 sunum/bolum4_kurallar.py 27 29 09' — A3 aralığında morph REM; bölüm 13 denetimi kuralı 3): KREM_P; "
+ "morph 've' / 'fe' konumlarıyla kontrol edildi: 8:27 've'r-rasûle' (7.) ve 've texûnû' (8.) CONJ, 've entum' (10.) CIRC; 8:28 've'lemû' (1.) REM, 've evlâdukum' (4.) ve 've enna' (6.) CONJ; 8:29 've yukeffir' (10.), 've yağfir' (13.) ve 've'llâhu' (15.) CONJ",
+ "◈ tetik (alıntılar önek ve edatsız; alt sınıf kökten — betikle: KHATA_TETIK): 8:27-29 tetik yok",
+ "tetik dışı tarama (bölüm 5 kuralı 7, bölüm 6 kuralı 4 — komut 'python3 sunum/bolum5_kurallar.py 27 29 09'): TETIKDISI; anılış: ANILIS_P; oturum_tetik kuru koşu 0 ayet / 0 uyuşmaz, oturum_xy 0 uyuşmaz",
+ "◈D D3 / bag (R8): D3 eşleri bag listesiyle birebir — 8:27 (yok), 8:28 (64:15, 9:22), 8:29 (yok); D3'te ölçüm kök ikilemeleri (bölüm 17 denetimi D3_KOK_IKILEME): 8:27 أمن ×2, خون ×2; 8:29 أله ×2; ayetler arası kalıp 'yâ eyyuhe'llezîne âmenû' (8:27, 8:29) — lemma dizisi 'dizi 8 27 1 3' / 'dizi 8 29 1 3'; nidâ kalıbı, bağ kurulmadı (kontrol.py ile; bag alıntıları ◇ alt dizesi — bölüm 7 kuralı 6; bağ kalıbı say2 listesinde emsali buluyor — bölüm 9 kuralı 3; en uzun ortak lemma dizisi bag kaydında — sûre 6 bölüm 15 denetimi kuralı 5); "
+ "D3 dışı bırakılan basılmış sayım eşleri (bölüm 7 kuralı 7, bölüm 10 denetimi kuralı 11 — ayet başına, betikle): D3DISI_P — kalıp başına ölçüt: bloğun emsal dosyasında olmayan basılmış eş (önceki bloklarda basılmış ya da sûre içi), bağ kurulmadı (bölüm 3 kuralı 11)",
+ "◈A A4 (R9 + kapsam; betikle: KHATA_A4): 8:27 nidâ, muhatap 2MP, şahıs geçişi yok, edim geçişi emir → yasak, nida; 8:28 muhatap 2MP, şahıs geçişi yok, edim geçişi yasak, nida → emir; 8:29 nidâ, şart → cevap (ayet içi; 'in' 4. kelime), muhatap 2MP, şahıs geçişi yok, edim geçişi emir → nida, şart, bölüm kapanışı; ölçüm iltifât 8:27-29 0",
+ "sözdizimi (okuma; morph etiketiyle): 8:29 'in tettequ'llâhe yec'al' — şart ve cevap (morph COND + V + PN + V)",
+ "okuma (gözlem) (iddialar ölçüm ve morph ile; 'ile açılıyor' yalnız 1. kelimeden başlayan aralık için; ikileme iddiaları ölçüm kök ikilemesi alanından): 8:27 1-3. kelime — sûre içi ve sûre dışı lemma dizisi eşi (sayım: 'dizi 8 27 1 3'); 8:28 3-5. kelime — sûre dışı lemma dizisi eşi 64:15 (sayım: 'dizi 8 28 3 5'); 8:29 13-15. kelime — sûre içi lemma dizisi eşi (sayım: 'dizi 8 29 13 15'); 8:28 7-10. kelime — sûre dışı lemma dizisi eşi 64:15 ve 9:22 (sayım: 'dizi 8 28 7 10'); 8:29 5-7. kelime — sûre dışı lemma dizisi eşi 65:2 ve 65:4 (sayım: 'dizi 8 29 5 7'; harekesiz sayım bulmuyor); "
+ "8:27 kök أمن ve خون ikilemesi, 8:29 kök أله ikilemesi; geniş eşli sayımlar: 'say 8:28 7-9' (2 ayet), 'say 8:28 7-10' (2 ayet), 'say 8:28 8-10' (3 ayet), 'say 8:28 6-7' (25 ayet)",
+ "meal (okuma, tam okuma sonu): " + '; '.join(MEALS) + "; blok içi eş edat / zamir karşılıkları (komut 'python3 sunum/es_edat.py 09'): " + ES
+ + "; eş lemmaya farklı karşılık (komut 'python3 sunum/es_lemma.py " + ' '.join(BLOKLAR) + " --numarasiz'; çıktı aynen — bölüm 10 denetimi kuralı 9): " + (ESL or 'yok')
+ + "; emsal meal karşılık farkları (elle; bölüm 9 kuralı 3: yalnız emsalde geçen kalıp; bölüm 12 denetimi kuralı 2: kapalı sözlük; bölüm 13 denetimi kuralı 10: emsal alıntısı bayt eşit; sûre 6 bölüm 15 denetimi kuralı 3): "
+ "'emvâlukum ve evlâdukum' 8:28 'Mallarınız ve çocuklarınız' / 64:15 'Mallarınız ve çocuklarınız' (emsal metninde) — çakışma değil (daraltılmış kalıp — bag kalıbı iki satıra bölündü; bayt eşit); 'fitnetun' 8:28 'bir sınavdır' / 64:15 'bir sınavdır' (emsal metninde) — çakışma değil (daraltılmış kalıp — bag kalıbı iki satıra bölündü; bayt eşit); "
+ "'llâhe' 8:28 'Allah'ın' / 9:22 'Allah' (emsal metninde) — çakışma — tam okuma sonu (daraltılmış kalıp — bag kalıbının ''ind' ve ''azîm' ile başlayan kelimeleri satır ayrıştırıcısında okunmaz; tamlayan eki 8:28'de var, 9:22'de yok); 'ecrun' 8:28 'bir ödül' / 9:22 'bir karşılık' (emsal metninde) — çakışma — tam okuma sonu (daraltılmış kalıp — bag kalıbının ''ind' ve ''azîm' ile başlayan kelimeleri satır ayrıştırıcısında okunmaz; emsaller arası: 64:15 'ödül', 9:22 'karşılık'); "
+ "kip notu (bölüm 15 denetimi kuralı 18, bölüm 16 denetimi kuralı 9; sûre 6 bölüm 2 denetiminden KIP_KAPSAM elle — her fiil; yinelenen fiil kelime numarasıyla — sûre 6 bölüm 18 denetimi kuralı 4): 8:27 'âmenû' PERF — meal 'inananlar'; 'texûnu' IMPF JUS (5. kelime) — meal 'hıyanet etmeyin'; 'texûnû' IMPF JUS (8. kelime) — meal 'hıyanet etmeyin'; 'ta'lemûn' IMPF IND — meal 'bilirken'; 8:28 ''lemû' IMPV — meal 'Bilin'; "
+ "8:29 'âmenû' PERF — meal 'inananlar'; 'tettequ' IMPF JUS — meal 'sakınırsanız'; 'yec'al' IMPF JUS — meal 'kılar'; 'yukeffir' IMPF JUS — meal 'örter'; 'yağfir' IMPF JUS — meal 'bağışlar'; "
+ "kip sapma notu (sûre 6 bölüm 15 denetiminden KIP_SAPMA_NOTU elle; IMPF IND geniş zaman karşılığı her blokta sapma sayılır — sûre 7 bölüm 3 denetimi kuralı 3): 'âmenû' PERF 8:27'de ve 8:29'da sıfat-fiil ('-anlar') ile; 'texûnu' IMPF JUS 8:27'de olumsuz emir ('-meyin', 5. kelime) ile; 'texûnû' IMPF JUS 8:27'de olumsuz emir ('-meyin', 8. kelime) ile; 'ta'lemûn' IMPF IND 8:27'de zarf-fiil ('-irken') ile; "
+ "'tettequ' IMPF JUS 8:29'da şart ('-ırsanız') ile; 'yec'al' IMPF JUS 8:29'da şart cevabı geniş zaman ('-ar') ile; 'yukeffir' IMPF JUS 8:29'da şart cevabı geniş zaman ('-er') ile; 'yağfir' IMPF JUS 8:29'da şart cevabı geniş zaman ('-ar') ile",
+ "meal karşılık farkı kararları (bölüm 8 kuralı 6, bölüm 10 denetimi kuralı 3, bölüm 11 denetimi kuralı 8 — es_lemma satırları ve ◈D ayetler arası kalıpları, betikle; kapalı sözlük 'çakışma değil' / 'çakışma — tam okuma sonu'): " + (MKK or 'karar gerektiren satır yok') + "; bölüm içi eş edat (bölüm 12 denetimi kuralı 3): 'ellezî' ('-anlar' / '-en' / '-enler') — çakışma değil (sıfat-fiil eki, ünlü uyumu ve çokluk); 'enne' ('ki' / karşılıksız) — çakışma değil ('Bilin ki' bağlacı ve bağlı cümle); 'hum' ('onlara' / karşılıksız) — çakışma değil (fiil yönetimi ve düşen özne / nesne); 'hî' ('O' / iyelik eki) — çakışma değil (yönelme tümleci ve tamlama); 'hû' (iyelik eki / karşılıksız) — çakışma değil (tamlama ve 'enne' ismi); 'kum' ('-siniz' / 'siz' / 'size' / 'sizi' / 'sizin' / iyelik eki) — çakışma değil (şahıs eki, ayrılma tümleci, fiil yönetimi, nesne ve tamlama); 'le' ('elbette' / karşılıksız) — çakışma değil (cevap pekiştirmesi; 9. kelimede fiil kipinde); 'li' ('için' / karşılıksız / yönelme eki) — çakışma değil (yarar, fiil yönetimi ve yönelme); 'lâ' ('-ma-' / '-me-') — çakışma değil (ünlü uyumu); 've' ('-ken' / '-le' / 'de' / 'hâlde' / 'ise' / 've' / karşılıksız) — çakışma değil (hâl, birliktelik, atıf, karşıtlık ve cümle başı)",
+ "meal takdirleri (bölüm 5 kuralı 9 — komut 'python3 sunum/bolum5_kurallar.py 27 29 09'): TAKDIR_P",
+ "KARSILIK_CAKISMA",
+ "çıpa: 8:27-29 tarayıcı vermedi (cipa_tarama8_adaylari.json) — hıyanet yasağı, mal ve çocuğun sınav oluşu, şartlı vaat; doğa iddiası yok; L3 / L4 adayı yok",
+ "aday 1039: 8:27-29 ayet içi karşıt çift yok; ayetler arası karşıt çift yok; eşleme betikle: ADAY_P",
+ "aday 1040: bölüm içi blok sınırı 8:26 → 8:27 (8:26 şükür umudu, 8:27 'yâ eyyuhe'llezîne âmenû' ile hıyanet yasağı; bağ kurulmadı, kayıt)",
+ "aday 1041: kök أمن 8:27 ('âmenû', 'emânâtikum') ve 8:29 ('âmenû') ile blok içi; kök أله 8:27, 8:28 ve 8:29 ile blok içi; kök أيي 8:27 ve 8:29 ile blok içi; kök عظم 8:28 ve 8:29 ile blok içi; kök علم 8:27 ve 8:28 ile blok içi; bölümün önceki bloklarıyla ortak kökler: أيي (8:24 / 8:27), أمن (8:24 / 8:27), أله (8:25 / 8:27), رسل (8:24 / 8:27), علم (8:25 / 8:27), فتن (8:25 / 8:28), عند (8:22 / 8:28), وقي (8:25 / 8:29); okuma",
+ "bölüm: " + BOL + " bölümü, bölüm 4-3 (bölüm 7 kuralı 9 — blok_plani_8.txt'ten) — bölüm blokları 7, 8 ve 9; bölüm kapanışı bu blokta; "
+ "mercek_kayit['8']'deki eski ◇ notlarından bu bloğun ayetlerine düşenler blok yazılırken arşivlenir; medde taraması (sunum/medde.py b09/say2.txt): " + MED + "; " + MEDF,
+ "ham LEM (bölüm 5 kuralı 5, bölüm 6 kuralı 3, bölüm 7 kuralı 11, bölüm 8 kuralı 9, bölüm 11 denetimi kuralı 5 — betikle: komut 'python3 sunum/bolum5_kurallar.py 27 29 09'; lem_bozuk.py 06 çıktısı): HAMLEM_P",
+ "öz denetim (ayrı madde): sunum/ayn_kontrol.py 27 29 → AYN_SONUC; sunum/bolum4_kurallar.py 27 29 09 → KHATA_HEPSI; " + '; '.join('sunum/bolum%d_kurallar.py 27 29 09 → B%d_HEPSI' % (n_, n_) for n_ in range(5, 58)) + "; sunum/yasakli_sina.sh → yasakli sınama tamam",
+ "sonradan basılan (komut 'python3 sunum/sonradan.py --plan 9 --numarasiz'; çıktı aynen): " + SON + " (geriye dönük düzeltme yok)",
+ "korpusta 1 (kayıt; say2'deki tekil sayımlar betikle; öneksiz tekiller '--on' eşiyle — sûre 6 bölüm 1 denetimi kuralı 4): " + ', '.join(K1),
+ "bağ: emsal 64:15 (sayım 'say 8:28 3-5'; ölçüm esit2 BENZER) ve 9:22 (sayım 'say 8:28 7-10') — emsal_8_27_29.md; 8:29 xref 65:2 ve 65:4 harekesiz sayımla bulunmuyor (yalnız 'dizi 8 29 5 7' ile), basılmadı; önceki basım (sunum/onceki_basim.py): " + ONC + "; say2.txt sayımı basılan listesiyle sınıflandı; "
+ "lemma adları morph lemmasından ham transliterasyonla ('eyy', 'ellezî', 'âmene', 'ğafera', 'allâh', 'mâl', 'veled', 'fitne', ''ind', 'ecr', ''azîm', 'ittaqâ', 'ce'ale'); joker '_' ölçüm kalıbındaki lemma alanı boş öğede ('llezîne' — 8:27 2. ve 8:29 2. kelime; 'lekum' — 8:29 14. kelime, morph önek lemması 'li'); "
+ "transliterasyon yalnız ة / tanvin / 'l' birleşme yapıntıları; wasl 'va'' taraması 0; A1 alıntıları ◇ alt dizesi",
+]

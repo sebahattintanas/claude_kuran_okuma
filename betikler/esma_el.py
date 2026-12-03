@@ -1719,4 +1719,5 @@ KARAR = {
     '8:19:24': 'degil',  # 'ma'a'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
     # sure 8 blok 20-23
     # sure 8 blok 24-26
+    # sure 8 blok 27-29
 }
