@@ -32,6 +32,7 @@ BAGLAR = {"AS_enfal": [
  {'bag': '3:32 → 8:20', 'kural': "okuma — ölçüm xref 3:32; harekesiz 'atî'û'llâhe'; sayım 'say 8:20 4-5'; en uzun ortak lemma dizisi 'etâ'a allâh rasûl' (dizi 8 20 4 6)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '4:59 → 8:20', 'kural': "okuma — ölçüm xref 4:59; harekesiz 'yâ eyyuhe'llezîne âmenû atî'û'llâhe'; sayım 'say 8:20 1-5'; en uzun ortak lemma dizisi 'eyy ellezî âmene etâ'a allâh' (dizi 8 20 1 5)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '47:33 → 8:20', 'kural': "okuma — ölçüm xref 47:33; harekesiz 'yâ eyyuhe'llezîne âmenû atî'û'llâhe'; sayım 'say 8:20 1-5'; en uzun ortak lemma dizisi 'eyy ellezî âmene etâ'a allâh' (dizi 8 20 1 5)", 'not': 'kalıp eşi (sayım).'},
+ # blok 24-26
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

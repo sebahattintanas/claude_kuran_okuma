@@ -1,0 +1,52 @@
+8:24:1	يَٰٓأَيُّهَا	P|VOC|PREF|LEM:ي + N|ROOT:أيي|LEM:أَيّ|ACC + P|ATT|SUFF|LEM:ه
+8:24:2	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:24:3	ءَامَنُوا۟	V|PERF|VF:4|ROOT:أمن|LEM:آمَنَ|3MP + N|PRON|SUFF|3MP
+8:24:4	ٱسْتَجِيبُوا۟	V|IMPV|VF:10|ROOT:جوب|LEM:اسْتَجابَ|2MP + N|PRON|SUFF|2MP
+8:24:5	لِلَّهِ	P|P|PREF|LEM:ل + N|PN|ROOT:أله|LEM:اللَّه|GEN
+8:24:6	وَلِلرَّسُولِ	P|CONJ|PREF|LEM:و + P|P|PREF|LEM:ل + P|DET|PREF|LEM:ال + N|ROOT:رسل|LEM:رَسُول|M|GEN
+8:24:7	إِذَا	N|T|LEM:إِذا
+8:24:8	دَعَاكُمْ	V|PERF|VF:1|ROOT:دعو|LEM:دَعا|3MS + N|PRON|SUFF|2MP
+8:24:9	لِمَا	P|P|PREF|LEM:ل + N|REL|LEM:ما
+8:24:10	يُحْيِيكُمْ	V|IMPF|VF:4|ROOT:حيي|LEM:أَحْيا|3MS|MOOD:IND + N|PRON|SUFF|2MP
+8:24:11	وَٱعْلَمُوٓا۟	P|CONJ|PREF|LEM:و + V|IMPV|VF:1|ROOT:علم|LEM:عَلِمَ|2MP + N|PRON|SUFF|2MP
+8:24:12	أَنَّ	P|ACC|LEM:أَنّ|FAM:إِنّ
+8:24:13	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:24:14	يَحُولُ	V|IMPF|VF:1|ROOT:حول|LEM:حالَ|3MS|MOOD:IND
+8:24:15	بَيْنَ	N|LOC|ROOT:بين|LEM:بَيْن|ACC
+8:24:16	ٱلْمَرْءِ	P|DET|PREF|LEM:ال + N|ROOT:مرأ|LEM:مَرْء|M|GEN
+8:24:17	وَقَلْبِهِۦ	P|CONJ|PREF|LEM:و + N|ROOT:قلب|LEM:قَلْب|FS|GEN + N|PRON|SUFF|3MS
+8:24:18	وَأَنَّهُۥٓ	P|CONJ|PREF|LEM:و + P|ACC|LEM:أَنّ|FAM:إِنّ + N|PRON|SUFF|3MS
+8:24:19	إِلَيْهِ	P|P|LEM:إِلَى + N|PRON|SUFF|3MS
+8:24:20	تُحْشَرُونَ	V|IMPF|VF:1|PASS|ROOT:حشر|LEM:حَشَرَ|2MP|MOOD:IND + N|PRON|SUFF|2MP
+8:25:1	وَٱتَّقُوا۟	P|CONJ|PREF|LEM:و + V|IMPV|VF:8|ROOT:وقي|LEM:اتَّقَى|2MP + N|PRON|SUFF|2MP
+8:25:2	فِتْنَةً	N|ROOT:فتن|LEM:فِتْنَة|F|INDEF|ACC
+8:25:3	لَّا	P|NEG|LEM:لا
+8:25:4	تُصِيبَنَّ	V|IMPF|VF:4|ROOT:صوب|LEM:أَصابَ|3FS|MOOD:IND + P|EMPH|SUFF|LEM:ن
+8:25:5	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:25:6	ظَلَمُوا۟	V|PERF|VF:1|ROOT:ظلم|LEM:ظَلَمَ|3MP + N|PRON|SUFF|3MP
+8:25:7	مِنكُمْ	P|P|LEM:مِن + N|PRON|SUFF|2MP
+8:25:8	خَآصَّةً	N|ROOT:خصص|LEM:خاصَّة|MS|INDEF|ACC
+8:25:9	وَٱعْلَمُوٓا۟	P|CONJ|PREF|LEM:و + V|IMPV|VF:1|ROOT:علم|LEM:عَلِمَ|2MP + N|PRON|SUFF|2MP
+8:25:10	أَنَّ	P|ACC|LEM:أَنّ|FAM:إِنّ
+8:25:11	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:25:12	شَدِيدُ	N|ROOT:شدد|LEM:شَدِيد|MS|NOM
+8:25:13	ٱلْعِقَابِ	P|DET|PREF|LEM:ال + N|ROOT:عقب|LEM:عِقاب|M|GEN
+8:26:1	وَٱذْكُرُوٓا۟	P|CONJ|PREF|LEM:و + V|IMPV|VF:1|ROOT:ذكر|LEM:ذَكَرَ|2MP + N|PRON|SUFF|2MP
+8:26:2	إِذْ	N|T|LEM:إِذ
+8:26:3	أَنتُمْ	N|PRON|2MP
+8:26:4	قَلِيلٌ	N|ROOT:قلل|LEM:قَلِيل|MS|INDEF|NOM
+8:26:5	مُّسْتَضْعَفُونَ	N|PASS_PCPL|VF:10|ROOT:ضعف|LEM:مُسْتَضْعَف|MP|NOM|ADJ
+8:26:6	فِى	P|P|LEM:فِي
+8:26:7	ٱلْأَرْضِ	P|DET|PREF|LEM:ال + N|ROOT:أرض|LEM:أَرْض|F|GEN
+8:26:8	تَخَافُونَ	V|IMPF|VF:1|ROOT:خوف|LEM:خافَ|2MP|MOOD:IND + N|PRON|SUFF|2MP
+8:26:9	أَن	P|SUB|LEM:أَن
+8:26:10	يَتَخَطَّفَكُمُ	V|IMPF|VF:5|ROOT:خطف|LEM:يَتَخَطَّفَ|3MS|MOOD:SUBJ + N|PRON|SUFF|2MP
+8:26:11	ٱلنَّاسُ	P|DET|PREF|LEM:ال + N|ROOT:أنس|LEM:ناس|MP|NOM
+8:26:12	فَـَٔاوَىٰكُمْ	P|REM|PREF|LEM:ف + V|PERF|VF:4|ROOT:أوي|LEM:آوَى|3MS + N|PRON|SUFF|2MP
+8:26:13	وَأَيَّدَكُم	P|CONJ|PREF|LEM:و + V|PERF|VF:2|ROOT:أيد|LEM:أَيَّدَ|3MS + N|PRON|SUFF|2MP
+8:26:14	بِنَصْرِهِۦ	P|P|PREF|LEM:ب + N|ROOT:نصر|LEM:نَصْر|M|GEN + N|PRON|SUFF|3MS
+8:26:15	وَرَزَقَكُم	P|CONJ|PREF|LEM:و + V|PERF|VF:1|ROOT:رزق|LEM:رَزَقَ|3MS + N|PRON|SUFF|2MP
+8:26:16	مِّنَ	P|P|LEM:مِن
+8:26:17	ٱلطَّيِّبَٰتِ	P|DET|PREF|LEM:ال + N|ROOT:طيب|LEM:طَيِّبَة|FP|GEN
+8:26:18	لَعَلَّكُمْ	P|ACC|LEM:لَعَلّ|FAM:إِنّ + N|PRON|SUFF|2MP
+8:26:19	تَشْكُرُونَ	V|IMPF|VF:1|ROOT:شكر|LEM:شَكَرَ|2MP|MOOD:IND + N|PRON|SUFF|2MP
