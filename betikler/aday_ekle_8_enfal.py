@@ -50,6 +50,8 @@ BAGLAR = {"AS_enfal": [
  {'bag': '2:177 → 8:41', 'kural': "okuma — ölçüm xref 2:177; harekesiz 'l-qurbâ ve'l-yetâmâ ve'l-mesâkîni ve'bni's-sebîli'; sayım 'say 8:41 11-15'; en uzun ortak lemma dizisi 'zû qurbâ yetîm miskîn ibn sebîl' (dizi 8 41 10 15)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '2:215 → 8:41', 'kural': "okuma — ölçüm xref 2:215; harekesiz 've'l-yetâmâ ve'l-mesâkîni ve'bni's-sebîli'; sayım 'say 8:41 12-15'; en uzun ortak lemma dizisi 'yetîm miskîn ibn sebîl' (dizi 8 41 12 15)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '3:166 → 8:41', 'kural': "okuma — ölçüm xref 3:166; harekesiz 'yevme'l-teqa'l-cem'âni'; sayım 'say 8:41 26-28'; en uzun ortak lemma dizisi 'yevm iltaqâ cem'' (dizi 8 41 26 28)", 'not': 'kalıp eşi (sayım).'},
+ # blok 43-44
+ {'bag': '3:152 → 8:43', 'kural': "okuma — ölçüm xref 3:152; harekesiz 'fi'l-emri'; sayım 'say 8:43 12-13'; en uzun ortak lemma dizisi 'feşil tenâza'u fî emr' (dizi 8 43 10 13; 'feşil' ve 'tenâza'u' morph LEM ham biçim)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
