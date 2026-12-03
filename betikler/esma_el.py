@@ -1727,4 +1727,7 @@ KARAR = {
     '8:34:15': 'degil',  # 'evliyâ'uhû' — esmâ adı esmâ dışı göndergeyle → degil (Mescid'in velileri)
     # sure 8 blok 36-38
     '8:38:16': 'degil',  # 'sunnetu'l-evvelîn' — esmâ adı esmâ dışı göndergeyle → degil (öncekiler)
+    # sure 8 blok 39-40
+    '8:39:16': 'ilahi',  # 'fe-inna'llâhe bi-mâ ya'melûne basîr' — 'inne/enne' haberi → ilahi (Allah)
+    '8:40:6': 'ilahi',  # 'fa'lemû enna'llâhe mevlâkum' — 'inne/enne' haberi → ilahi (Allah)
 }

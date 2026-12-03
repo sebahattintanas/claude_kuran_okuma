@@ -81,7 +81,16 @@ for i, h in enumerate(bas_):
 
 # ── (5) ES_EDAT_MEAL_VAR ──
 MEALT = ''
-for nb in (int(NN) - 2, int(NN) - 1, int(NN)):
+# sûre 8 blok 13 (bölüm 53 kuralı 5 genişletmesi): pencere bloğun planlı bölümündeki önceki bloklar — dört bloklu bölümde (3) bölüm listesi ile (5) üç blok penceresi çelişiyordu; bölüm bilgisi yoksa eski üç blok penceresi
+_BOLB = []
+if os.path.exists(_pp):
+    _cur = []
+    for l in open(_pp, encoding='utf-8'):
+        if l.startswith('■'): _cur = []; _BOLB.append(_cur); continue
+        m = re.match(r'\s*(\d+)\. %d:' % S, l)
+        if m and _BOLB: _cur.append(int(m.group(1)))
+_PEN = next(([x for x in g if x <= int(NN)] for g in _BOLB if int(NN) in g), None)
+for nb in (sorted(set(_PEN) | {int(NN) - 2, int(NN) - 1, int(NN)}) if _PEN else (int(NN) - 2, int(NN) - 1, int(NN))):
     if nb not in PLAN: continue
     a_, b_ = PLAN[nb]
     f = Y + 'metin_%d_%d_%d.txt' % (S, a_, b_)
