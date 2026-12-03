@@ -52,6 +52,11 @@ BAGLAR = {"AS_enfal": [
  {'bag': '3:166 → 8:41', 'kural': "okuma — ölçüm xref 3:166; harekesiz 'yevme'l-teqa'l-cem'âni'; sayım 'say 8:41 26-28'; en uzun ortak lemma dizisi 'yevm iltaqâ cem'' (dizi 8 41 26 28)", 'not': 'kalıp eşi (sayım).'},
  # blok 43-44
  {'bag': '3:152 → 8:43', 'kural': "okuma — ölçüm xref 3:152; harekesiz 'fi'l-emri'; sayım 'say 8:43 12-13'; en uzun ortak lemma dizisi 'feşil tenâza'u fî emr' (dizi 8 43 10 13; 'feşil' ve 'tenâza'u' morph LEM ham biçim)", 'not': 'kalıp eşi (sayım).'},
+ # blok 45-47
+ {'bag': '62:10 → 8:45', 'kural': "okuma — ölçüm xref 62:10; harekesiz 've'zkuru'llâhe kesîran le'allekum tuflihûn'; sayım 'say 8:45 8-12'; en uzun ortak lemma dizisi 'zekera allâh kesîr le'alle eflaha' (dizi 8 45 8 12)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '3:120 → 8:47', 'kural': "okuma — ölçüm xref 3:120; harekesiz 'bi-mâ ya'melûne muhît'; sayım 'say 8:47 15-17'; en uzun ortak lemma dizisi 'allâh mâ 'amile muhît' (dizi 8 47 14 17)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '57:10 → 8:47', 'kural': "okuma — ölçüm xref 57:10; harekesiz 'sebîli'llâhi'; sayım 'say 8:47 12-13'; en uzun ortak lemma dizisi 'sebîl allâh allâh' (dizi 8 47 12 14); ortak lemma dizisi 'allâh mâ 'amile' (dizi 8 47 14 16)", 'not': 'kalıp eşi (sayım; harekesiz 12-14 korpusta 1 — dizi 8 47 12 14 emsali).'},
+ {'bag': '3:120 → 8:46', 'kural': "okuma — sayım eşi (8:47 emsali); harekesiz 'inna'llâhe'; sayım 'say 8:46 10-11'; en uzun ortak lemma dizisi 'inne allâh' (dizi 8 46 10 11)", 'not': 'kalıp eşi (sayım; çapraz bağ).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
