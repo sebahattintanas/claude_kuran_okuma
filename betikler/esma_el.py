@@ -1730,4 +1730,8 @@ KARAR = {
     # sure 8 blok 39-40
     '8:39:16': 'ilahi',  # 'fe-inna'llâhe bi-mâ ya'melûne basîr' — 'inne/enne' haberi → ilahi (Allah)
     '8:40:6': 'ilahi',  # 'fa'lemû enna'llâhe mevlâkum' — 'inne/enne' haberi → ilahi (Allah)
+    # sure 8 blok 41-42
+    '8:41:33': 'ilahi',  # 've'llâhu 'alâ kulli şey'in qadîr' — 've'llâhu X' kuralı → ilahi (Allah)
+    '8:42:34': 'ilahi',  # 've inna'llâhe le-semî'un 'alîm' — 'inne/enne' haberi → ilahi (Allah)
+    '8:42:35': 'ilahi',  # 've inna'llâhe le-semî'un 'alîm' — 'inne/enne' haberi → ilahi (Allah; morph ADJ ile 'semî''in sıfatı)
 }
