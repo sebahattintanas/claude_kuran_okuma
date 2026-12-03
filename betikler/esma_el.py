@@ -1720,4 +1720,6 @@ KARAR = {
     # sure 8 blok 20-23
     # sure 8 blok 24-26
     # sure 8 blok 27-29
+    # sure 8 blok 30-32
+    '8:31:17': 'degil',  # 'esâtîru'l-evvelîn' — esmâ adı esmâ dışı göndergeyle → degil (öncekiler)
 }

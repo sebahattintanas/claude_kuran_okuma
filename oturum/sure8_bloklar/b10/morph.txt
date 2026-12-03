@@ -1,0 +1,52 @@
+8:30:1	وَإِذْ	P|REM|PREF|LEM:و + N|T|LEM:إِذ
+8:30:2	يَمْكُرُ	V|IMPF|VF:1|ROOT:مكر|LEM:مَكَرَ|3MS|MOOD:IND
+8:30:3	بِكَ	P|P|PREF|LEM:ب + N|PRON|2MS
+8:30:4	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:30:5	كَفَرُوا۟	V|PERF|VF:1|ROOT:كفر|LEM:كَفَرَ|3MP + N|PRON|SUFF|3MP
+8:30:6	لِيُثْبِتُوكَ	P|PRP|PREF|LEM:ل + V|IMPF|VF:4|ROOT:ثبت|LEM:يُثْبِتُ|3MP|MOOD:SUBJ + N|PRON|SUFF|3MP + N|PRON|SUFF|2MS
+8:30:7	أَوْ	P|CONJ|LEM:أَو
+8:30:8	يَقْتُلُوكَ	V|IMPF|VF:1|ROOT:قتل|LEM:قَتَلَ|3MP|MOOD:SUBJ + N|PRON|SUFF|3MP + N|PRON|SUFF|2MS
+8:30:9	أَوْ	P|CONJ|LEM:أَو
+8:30:10	يُخْرِجُوكَ	V|IMPF|VF:4|ROOT:خرج|LEM:أَخْرَجَ|3MP|MOOD:SUBJ + N|PRON|SUFF|3MP + N|PRON|SUFF|2MS
+8:30:11	وَيَمْكُرُونَ	P|CONJ|PREF|LEM:و + V|IMPF|VF:1|ROOT:مكر|LEM:مَكَرَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:30:12	وَيَمْكُرُ	P|CONJ|PREF|LEM:و + V|IMPF|VF:1|ROOT:مكر|LEM:مَكَرَ|3MS|MOOD:IND
+8:30:13	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:30:14	وَٱللَّهُ	P|REM|PREF|LEM:و + N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:30:15	خَيْرُ	N|ROOT:خير|LEM:خَيْر|MS|NOM
+8:30:16	ٱلْمَٰكِرِينَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:1|ROOT:مكر|LEM:ماكِر|MP|GEN
+8:31:1	وَإِذَا	P|CONJ|PREF|LEM:و + N|T|LEM:إِذا
+8:31:2	تُتْلَىٰ	V|IMPF|VF:1|PASS|ROOT:تلو|LEM:تَلَى|3FS|MOOD:IND
+8:31:3	عَلَيْهِمْ	P|P|LEM:عَلَى + N|PRON|SUFF|3MP
+8:31:4	ءَايَٰتُنَا	N|ROOT:أيي|LEM:آيَة|FP|NOM + N|PRON|SUFF|1P
+8:31:5	قَالُوا۟	V|PERF|VF:1|ROOT:قول|LEM:قالَ|3MP + N|PRON|SUFF|3MP
+8:31:6	قَدْ	P|CERT|LEM:قَد
+8:31:7	سَمِعْنَا	V|PERF|VF:1|ROOT:سمع|LEM:سَمِعَ|1P + N|PRON|SUFF|1P
+8:31:8	لَوْ	P|COND|LEM:لَو
+8:31:9	نَشَآءُ	V|IMPF|VF:1|ROOT:شيأ|LEM:شاءَ|1P|MOOD:IND
+8:31:10	لَقُلْنَا	P|EMPH|PREF|LEM:ل + V|PERF|VF:1|ROOT:قول|LEM:قالَ|1P + N|PRON|SUFF|1P
+8:31:11	مِثْلَ	N|ROOT:مثل|LEM:مِثْل|M|ACC
+8:31:12	هَٰذَآ	P|ATT|PREF|LEM:ه + N|DEM|LEM:ذا|MS
+8:31:13	إِنْ	P|NEG|LEM:إِن
+8:31:14	هَٰذَآ	P|ATT|PREF|LEM:ه + N|DEM|LEM:ذا|MS
+8:31:15	إِلَّآ	P|RES|LEM:إِلّا
+8:31:16	أَسَٰطِيرُ	N|ROOT:سطر|LEM:أَساطِير|MP|NOM
+8:31:17	ٱلْأَوَّلِينَ	P|DET|PREF|LEM:ال + N|ROOT:أول|LEM:أَوَّل|MP|GEN
+8:32:1	وَإِذْ	P|CONJ|PREF|LEM:و + N|T|LEM:إِذ
+8:32:2	قَالُوا۟	V|PERF|VF:1|ROOT:قول|LEM:قالَ|3MP + N|PRON|SUFF|3MP
+8:32:3	ٱللَّهُمَّ	N|PN|ROOT:أله|LEM:اللَّهُمَّ|ACC + P|VOC|SUFF|LEM:م
+8:32:4	إِن	P|COND|LEM:إِن
+8:32:5	كَانَ	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3MS
+8:32:6	هَٰذَا	P|ATT|PREF|LEM:ه + N|DEM|LEM:ذا|MS
+8:32:7	هُوَ	N|PRON|3MS
+8:32:8	ٱلْحَقَّ	P|DET|PREF|LEM:ال + N|ROOT:حقق|LEM:حَقّ|M|ACC
+8:32:9	مِنْ	P|P|LEM:مِن
+8:32:10	عِندِكَ	N|ROOT:عند|LEM:عِند|GEN + N|PRON|SUFF|2MS
+8:32:11	فَأَمْطِرْ	P|RSLT|PREF|LEM:ف + V|IMPV|VF:4|ROOT:مطر|LEM:أُمْطِرَتْ|2MS
+8:32:12	عَلَيْنَا	P|P|LEM:عَلَى + N|PRON|SUFF|1P
+8:32:13	حِجَارَةً	N|ROOT:حجر|LEM:حِجارَة|F|INDEF|ACC
+8:32:14	مِّنَ	P|P|LEM:مِن
+8:32:15	ٱلسَّمَآءِ	P|DET|PREF|LEM:ال + N|ROOT:سمو|LEM:سَماء|F|GEN
+8:32:16	أَوِ	P|CONJ|LEM:أَو
+8:32:17	ٱئْتِنَا	V|IMPV|VF:1|ROOT:أتي|LEM:أَتَى|2MS + N|PRON|SUFF|1P
+8:32:18	بِعَذَابٍ	P|P|PREF|LEM:ب + N|ROOT:عذب|LEM:عَذاب|M|INDEF|GEN
+8:32:19	أَلِيمٍ	N|ROOT:ألم|LEM:أَلِيم|MS|INDEF|GEN|ADJ
