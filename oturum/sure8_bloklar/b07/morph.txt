@@ -1,0 +1,40 @@
+8:20:1	يَٰٓأَيُّهَا	P|VOC|PREF|LEM:ي + N|ROOT:أيي|LEM:أَيّ|ACC + P|ATT|SUFF|LEM:ه
+8:20:2	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:20:3	ءَامَنُوٓا۟	V|PERF|VF:4|ROOT:أمن|LEM:آمَنَ|3MP + N|PRON|SUFF|3MP
+8:20:4	أَطِيعُوا۟	V|IMPV|VF:4|ROOT:طوع|LEM:أَطاعَ|2MP + N|PRON|SUFF|2MP
+8:20:5	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:20:6	وَرَسُولَهُۥ	P|CONJ|PREF|LEM:و + N|ROOT:رسل|LEM:رَسُول|M|ACC + N|PRON|SUFF|3MS
+8:20:7	وَلَا	P|CONJ|PREF|LEM:و + P|PRO|LEM:لا
+8:20:8	تَوَلَّوْا۟	V|IMPF|VF:5|ROOT:ولي|LEM:تَوَلَّى|2MP|MOOD:JUS + N|PRON|SUFF|2MP
+8:20:9	عَنْهُ	P|P|LEM:عَن + N|PRON|SUFF|3MS
+8:20:10	وَأَنتُمْ	P|CIRC|PREF|LEM:و + N|PRON|2MP
+8:20:11	تَسْمَعُونَ	V|IMPF|VF:1|ROOT:سمع|LEM:سَمِعَ|2MP|MOOD:IND + N|PRON|SUFF|2MP
+8:21:1	وَلَا	P|CONJ|PREF|LEM:و + P|PRO|LEM:لا
+8:21:2	تَكُونُوا۟	V|IMPF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|2MP|MOOD:JUS + N|PRON|SUFF|2MP
+8:21:3	كَٱلَّذِينَ	P|P|PREF|LEM:ك + N|REL|LEM:الَّذِي|MP
+8:21:4	قَالُوا۟	V|PERF|VF:1|ROOT:قول|LEM:قالَ|3MP + N|PRON|SUFF|3MP
+8:21:5	سَمِعْنَا	V|PERF|VF:1|ROOT:سمع|LEM:سَمِعَ|1P + N|PRON|SUFF|1P
+8:21:6	وَهُمْ	P|CIRC|PREF|LEM:و + N|PRON|3MP
+8:21:7	لَا	P|NEG|LEM:لا
+8:21:8	يَسْمَعُونَ	V|IMPF|VF:1|ROOT:سمع|LEM:سَمِعَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:22:1	إِنَّ	P|ACC|LEM:إِنّ|FAM:إِنّ
+8:22:2	شَرَّ	N|ROOT:شرر|LEM:شَرّ|MS|ACC
+8:22:3	ٱلدَّوَآبِّ	P|DET|PREF|LEM:ال + N|ROOT:دبب|LEM:دابَّة|MP|GEN
+8:22:4	عِندَ	N|LOC|ROOT:عند|LEM:عِند|ACC
+8:22:5	ٱللَّهِ	N|PN|ROOT:أله|LEM:اللَّه|GEN
+8:22:6	ٱلصُّمُّ	P|DET|PREF|LEM:ال + N|ROOT:صمم|LEM:أَصَمّ|P|NOM
+8:22:7	ٱلْبُكْمُ	P|DET|PREF|LEM:ال + N|ROOT:بكم|LEM:أَبْكَم|P|NOM
+8:22:8	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:22:9	لَا	P|NEG|LEM:لا
+8:22:10	يَعْقِلُونَ	V|IMPF|VF:1|ROOT:عقل|LEM:عَقَلُ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:23:1	وَلَوْ	P|REM|PREF|LEM:و + P|COND|LEM:لَو
+8:23:2	عَلِمَ	V|PERF|VF:1|ROOT:علم|LEM:عَلِمَ|3MS
+8:23:3	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:23:4	فِيهِمْ	P|P|LEM:فِي + N|PRON|SUFF|3MP
+8:23:5	خَيْرًا	N|ROOT:خير|LEM:خَيْر|MS|INDEF|ACC
+8:23:6	لَّأَسْمَعَهُمْ	P|EMPH|PREF|LEM:ل + V|PERF|VF:4|ROOT:سمع|LEM:أَسْمَعَ|3MS + N|PRON|SUFF|3MP
+8:23:7	وَلَوْ	P|CONJ|PREF|LEM:و + P|COND|LEM:لَو
+8:23:8	أَسْمَعَهُمْ	V|PERF|VF:4|ROOT:سمع|LEM:أَسْمَعَ|3MS + N|PRON|SUFF|3MP
+8:23:9	لَتَوَلَّوا۟	P|EMPH|PREF|LEM:ل + V|PERF|VF:5|ROOT:ولي|LEM:تَوَلَّى|3MP + N|PRON|SUFF|3MP
+8:23:10	وَّهُم	P|CIRC|PREF|LEM:و + N|PRON|3MP
+8:23:11	مُّعْرِضُونَ	N|ACT_PCPL|VF:4|ROOT:عرض|LEM:مُعْرِض|MP|NOM

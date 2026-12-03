@@ -28,6 +28,10 @@ BAGLAR = {"AS_enfal": [
  {'bag': '3:112 → 8:16', 'kural': "okuma — ölçüm xref 3:112; harekesiz 'bi-ğadabin mina'llâhi'; sayım 'say 8:16 14-16'; en uzun ortak lemma dizisi 'bâ'e ğadab min allâh' (dizi 8 16 13 16)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '3:162 → 8:16', 'kural': "okuma — ölçüm xref 3:162; harekesiz 'mina'llâhi ve me'vâhu cehennemu ve bi'se'l-masîr'; sayım 'say 8:16 15-20'; en uzun ortak lemma dizisi 'min allâh me'vâ cehennem bi'se masîr' (dizi 8 16 15 20)", 'not': 'kalıp eşi (sayım).'},
  # blok 18-19
+ # blok 20-23
+ {'bag': '3:32 → 8:20', 'kural': "okuma — ölçüm xref 3:32; harekesiz 'atî'û'llâhe'; sayım 'say 8:20 4-5'; en uzun ortak lemma dizisi 'etâ'a allâh rasûl' (dizi 8 20 4 6)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '4:59 → 8:20', 'kural': "okuma — ölçüm xref 4:59; harekesiz 'yâ eyyuhe'llezîne âmenû atî'û'llâhe'; sayım 'say 8:20 1-5'; en uzun ortak lemma dizisi 'eyy ellezî âmene etâ'a allâh' (dizi 8 20 1 5)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '47:33 → 8:20', 'kural': "okuma — ölçüm xref 47:33; harekesiz 'yâ eyyuhe'llezîne âmenû atî'û'llâhe'; sayım 'say 8:20 1-5'; en uzun ortak lemma dizisi 'eyy ellezî âmene etâ'a allâh' (dizi 8 20 1 5)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
