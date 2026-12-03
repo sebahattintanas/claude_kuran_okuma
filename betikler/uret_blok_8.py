@@ -15,13 +15,14 @@ S = 8
 METIN = 'enfal_metin_1'
 KAYIT = 'enfal_kayit'
 # blok başı kayıt: blok okundukça listeye eklenir (başlık okuma sonrası yazılır)
-BLOKLAR = [(1, 4), (5, 8), (9, 11), (12, 14), (15, 17)]
+BLOKLAR = [(1, 4), (5, 8), (9, 11), (12, 14), (15, 17), (18, 19)]
 BASLIK = {
  (1, 4): "8:1-4 — Enfâl sorusu; müminlerin nitelikleri",
  (5, 8): "8:5-8 — Bedir'e çıkış; meleklerle yardım",
  (9, 11): "8:9-11 — Bedir'e çıkış; meleklerle yardım",
  (12, 14): "8:12-14 — Bedir'e çıkış; meleklerle yardım",
  (15, 17): "8:15-17 — Geri dönmemek; atan Allah'tır",
+ (18, 19): "8:18-19 — Geri dönmemek; atan Allah'tır",
 }
 
 SABLON = r'''# -*- coding: utf-8 -*-
