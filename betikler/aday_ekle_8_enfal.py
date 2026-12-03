@@ -41,6 +41,7 @@ BAGLAR = {"AS_enfal": [
  # blok 33-35
  {'bag': '5:2 → 8:34', 'kural': "okuma — ölçüm xref 5:2; harekesiz ''ani'l-mescidi'l-harâmi'; sayım 'say 8:34 8-10'; en uzun ortak lemma dizisi 'sadde 'an mescid harâm' (dizi 8 34 7 10)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '48:25 → 8:34', 'kural': "okuma — ölçüm xref 48:25; harekesiz ''ani'l-mescidi'l-harâmi'; sayım 'say 8:34 8-10'; en uzun ortak lemma dizisi 'sadde 'an mescid harâm' (dizi 8 34 7 10)", 'not': 'kalıp eşi (sayım).'},
+ # blok 36-38
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

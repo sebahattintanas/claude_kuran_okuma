@@ -1725,4 +1725,6 @@ KARAR = {
     # sure 8 blok 33-35
     '8:34:13': 'degil',  # 'evliyâ'ehû' — esmâ adı esmâ dışı göndergeyle → degil (Mescid'in velileri)
     '8:34:15': 'degil',  # 'evliyâ'uhû' — esmâ adı esmâ dışı göndergeyle → degil (Mescid'in velileri)
+    # sure 8 blok 36-38
+    '8:38:16': 'degil',  # 'sunnetu'l-evvelîn' — esmâ adı esmâ dışı göndergeyle → degil (öncekiler)
 }
