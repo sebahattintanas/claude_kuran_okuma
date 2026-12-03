@@ -1,0 +1,46 @@
+8:33:1	وَمَا	P|REM|PREF|LEM:و + P|NEG|LEM:ما
+8:33:2	كَانَ	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3MS
+8:33:3	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:33:4	لِيُعَذِّبَهُمْ	P|PRP|PREF|LEM:ل + V|IMPF|VF:2|ROOT:عذب|LEM:عَذَّبَ|3MS|MOOD:SUBJ + N|PRON|SUFF|3MP
+8:33:5	وَأَنتَ	P|CIRC|PREF|LEM:و + N|PRON|2MS
+8:33:6	فِيهِمْ	P|P|LEM:فِي + N|PRON|SUFF|3MP
+8:33:7	وَمَا	P|CONJ|PREF|LEM:و + P|NEG|LEM:ما
+8:33:8	كَانَ	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3MS
+8:33:9	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:33:10	مُعَذِّبَهُمْ	N|ACT_PCPL|VF:2|ROOT:عذب|LEM:مُعَذِّب|M|ACC + N|PRON|SUFF|3MP
+8:33:11	وَهُمْ	P|CIRC|PREF|LEM:و + N|PRON|3MP
+8:33:12	يَسْتَغْفِرُونَ	V|IMPF|VF:10|ROOT:غفر|LEM:اسْتَغْفَرَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:34:1	وَمَا	P|REM|PREF|LEM:و + N|INTG|LEM:ما
+8:34:2	لَهُمْ	P|P|PREF|LEM:ل + N|PRON|3MP
+8:34:3	أَلَّا	P|SUB|LEM:أَن + P|NEG|LEM:لا
+8:34:4	يُعَذِّبَهُمُ	V|IMPF|VF:2|ROOT:عذب|LEM:عَذَّبَ|3MS|MOOD:SUBJ + N|PRON|SUFF|3MP
+8:34:5	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:34:6	وَهُمْ	P|CIRC|PREF|LEM:و + N|PRON|3MP
+8:34:7	يَصُدُّونَ	V|IMPF|VF:1|ROOT:صدد|LEM:صَدَّ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:34:8	عَنِ	P|P|LEM:عَن
+8:34:9	ٱلْمَسْجِدِ	P|DET|PREF|LEM:ال + N|ROOT:سجد|LEM:مَسْجِد|M|GEN
+8:34:10	ٱلْحَرَامِ	P|DET|PREF|LEM:ال + N|ROOT:حرم|LEM:حَرام|M|GEN
+8:34:11	وَمَا	P|REM|PREF|LEM:و + P|NEG|LEM:ما
+8:34:12	كَانُوٓا۟	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3MP + N|PRON|SUFF|3MP
+8:34:13	أَوْلِيَآءَهُۥٓ	N|ROOT:ولي|LEM:وَلِيّ|MP|ACC + N|PRON|SUFF|3MS
+8:34:14	إِنْ	P|NEG|LEM:إِن
+8:34:15	أَوْلِيَآؤُهُۥٓ	N|ROOT:ولي|LEM:وَلِيّ|MP|NOM + N|PRON|SUFF|3MS
+8:34:16	إِلَّا	P|RES|LEM:إِلّا
+8:34:17	ٱلْمُتَّقُونَ	P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:8|ROOT:وقي|LEM:مُتَّقي|MP|NOM
+8:34:18	وَلَٰكِنَّ	P|REM|PREF|LEM:و + P|ACC|LEM:لٰكِنّ|FAM:إِنّ
+8:34:19	أَكْثَرَهُمْ	N|ROOT:كثر|LEM:أَكْثَر|MS|ACC + N|PRON|SUFF|3MP
+8:34:20	لَا	P|NEG|LEM:لا
+8:34:21	يَعْلَمُونَ	V|IMPF|VF:1|ROOT:علم|LEM:عَلِمَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:35:1	وَمَا	P|CONJ|PREF|LEM:و + P|NEG|LEM:ما
+8:35:2	كَانَ	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3MS
+8:35:3	صَلَاتُهُمْ	N|ROOT:صلو|LEM:صَلاة|F|NOM + N|PRON|SUFF|3MP
+8:35:4	عِندَ	N|LOC|ROOT:عند|LEM:عِند|ACC
+8:35:5	ٱلْبَيْتِ	P|DET|PREF|LEM:ال + N|ROOT:بيت|LEM:بَيْت|M|GEN
+8:35:6	إِلَّا	P|RES|LEM:إِلّا
+8:35:7	مُكَآءً	N|VN|VF:1|ROOT:مكو|LEM:مُكاء|M|INDEF|ACC
+8:35:8	وَتَصْدِيَةً	P|CONJ|PREF|LEM:و + N|VN|VF:2|ROOT:صدي|LEM:تَصْدِيَة|F|INDEF|ACC
+8:35:9	فَذُوقُوا۟	P|REM|PREF|LEM:ف + V|IMPV|VF:1|ROOT:ذوق|LEM:ذاقُ|2MP + N|PRON|SUFF|2MP
+8:35:10	ٱلْعَذَابَ	P|DET|PREF|LEM:ال + N|ROOT:عذب|LEM:عَذاب|M|ACC
+8:35:11	بِمَا	P|P|PREF|LEM:ب + N|REL|LEM:ما
+8:35:12	كُنتُمْ	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|2MP + N|PRON|SUFF|2MP
+8:35:13	تَكْفُرُونَ	V|IMPF|VF:1|ROOT:كفر|LEM:كَفَرَ|2MP|MOOD:IND + N|PRON|SUFF|2MP
