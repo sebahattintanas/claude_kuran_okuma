@@ -1,0 +1,39 @@
+8:50:1	وَلَوْ	P|REM|PREF|LEM:و + P|COND|LEM:لَو
+8:50:2	تَرَىٰٓ	V|IMPF|VF:1|ROOT:رأي|LEM:رَأَى|2MS|MOOD:IND
+8:50:3	إِذْ	N|T|LEM:إِذ
+8:50:4	يَتَوَفَّى	V|IMPF|VF:5|ROOT:وفي|LEM:تَوَفَّى|3MS|MOOD:IND
+8:50:5	ٱلَّذِينَ	N|REL|LEM:الَّذِي|MP
+8:50:6	كَفَرُوا۟	V|PERF|VF:1|ROOT:كفر|LEM:كَفَرَ|3MP + N|PRON|SUFF|3MP
+8:50:7	ٱلْمَلَٰٓئِكَةُ	P|DET|PREF|LEM:ال + N|ROOT:ملك|LEM:مَلَك|MP|NOM
+8:50:8	يَضْرِبُونَ	V|IMPF|VF:1|ROOT:ضرب|LEM:ضَرَبَ|3MP|MOOD:IND + N|PRON|SUFF|3MP
+8:50:9	وُجُوهَهُمْ	N|ROOT:وجه|LEM:وَجْه|MP|ACC + N|PRON|SUFF|3MP
+8:50:10	وَأَدْبَٰرَهُمْ	P|CONJ|PREF|LEM:و + N|ROOT:دبر|LEM:دُبُر|MP|ACC + N|PRON|SUFF|3MP
+8:50:11	وَذُوقُوا۟	P|CONJ|PREF|LEM:و + V|IMPV|VF:1|ROOT:ذوق|LEM:ذاقُ|2MP + N|PRON|SUFF|2MP
+8:50:12	عَذَابَ	N|ROOT:عذب|LEM:عَذاب|M|ACC
+8:50:13	ٱلْحَرِيقِ	P|DET|PREF|LEM:ال + N|ROOT:حرق|LEM:حَرِيق|M|GEN
+8:51:1	ذَٰلِكَ	N|DEM|LEM:ذا|MS + P|DIST|SUFF|LEM:ل + P|ADDR|SUFF|M
+8:51:2	بِمَا	P|P|PREF|LEM:ب + N|REL|LEM:ما
+8:51:3	قَدَّمَتْ	V|PERF|VF:2|ROOT:قدم|LEM:قَدَّمَ|3FS
+8:51:4	أَيْدِيكُمْ	N|ROOT:يدي|LEM:يَد|FP|NOM + N|PRON|SUFF|2MP
+8:51:5	وَأَنَّ	P|CONJ|PREF|LEM:و + P|ACC|LEM:أَنّ|FAM:إِنّ
+8:51:6	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:51:7	لَيْسَ	V|PERF|VF:1|ROOT:ليس|LEM:لَيْسَ|FAM:كَان|3MS
+8:51:8	بِظَلَّٰمٍ	P|P|PREF|LEM:ب + N|ROOT:ظلم|LEM:ظَلّام|MS|INDEF|GEN
+8:51:9	لِّلْعَبِيدِ	P|P|PREF|LEM:ل + P|DET|PREF|LEM:ال + N|ROOT:عبد|LEM:عَبْد|MP|GEN
+8:52:1	كَدَأْبِ	P|P|PREF|LEM:ك + N|ROOT:دأب|LEM:دَأْب|M|GEN
+8:52:2	ءَالِ	N|ROOT:أول|LEM:آل|M|GEN
+8:52:3	فِرْعَوْنَ	N|PN|LEM:فِرْعَوْن|M|GEN
+8:52:4	وَٱلَّذِينَ	P|CONJ|PREF|LEM:و + N|REL|LEM:الَّذِي|MP
+8:52:5	مِن	P|P|LEM:مِن
+8:52:6	قَبْلِهِمْ	N|ROOT:قبل|LEM:قَبْل|GEN + N|PRON|SUFF|3MP
+8:52:7	كَفَرُوا۟	V|PERF|VF:1|ROOT:كفر|LEM:كَفَرَ|3MP + N|PRON|SUFF|3MP
+8:52:8	بِـَٔايَٰتِ	P|P|PREF|LEM:ب + N|ROOT:أيي|LEM:آيَة|FP|GEN
+8:52:9	ٱللَّهِ	N|PN|ROOT:أله|LEM:اللَّه|GEN
+8:52:10	فَأَخَذَهُمُ	P|CAUS|PREF|LEM:ف + V|PERF|VF:1|ROOT:أخذ|LEM:أَخَذَ|3MS + N|PRON|SUFF|3MP
+8:52:11	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:52:12	بِذُنُوبِهِمْ	P|P|PREF|LEM:ب + N|ROOT:ذنب|LEM:ذَنب|MP|GEN + N|PRON|SUFF|3MP
+8:52:13	إِنَّ	P|ACC|LEM:إِنّ|FAM:إِنّ
+8:52:14	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:52:15	قَوِىٌّ	N|ROOT:قوي|LEM:قَوِيّ|MS|INDEF|NOM
+8:52:16	شَدِيدُ	N|ROOT:شدد|LEM:شَدِيد|MS|NOM
+8:52:17	ٱلْعِقَابِ	P|DET|PREF|LEM:ال + N|ROOT:عقب|LEM:عِقاب|M|GEN
