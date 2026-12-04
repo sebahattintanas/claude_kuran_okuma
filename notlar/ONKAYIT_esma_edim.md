@@ -184,6 +184,15 @@ konumu; bant başına E+ payı.
   Uyarı (keşifte görüldü): tokenlar bağımsız değil — ayet sonu çiftleri ('ğafûrun rahîm', ''azîzun hakîm')
   aynı sınıfa birlikte düşüyor; doğrulama **ayet düzeyinde** (ayet başına bir gözlem) yapılmalı.
 
+### 8.1 Dondurma sonrası uygulama notları (tanım değişikliği değil)
+- 2026-12-04 — test betiği `betikler/esma_edim_test.py` dondurmadan SONRA yazıldı; yalnız §5'i uygular
+  (SHA-256 `dc5c6748a88334a6aec75c3f1ba38c993975f98aac6621410fcc4b7651081ee9`). Doğrulama kümesi koşulmadan önce keşif kümesinde denendi (keşif sonucu: E+ 177 ayet,
+  celâl %13,6; E0 249 ayet, celâl %34,5; p = 0,0001 — KEŞİF, doğrulama değil).
+- Doğrulama kümesinin 749 el kararı `yamalar/esma_dogrulama/` altında (ilahi 342, degil 407; 345 mekanik
+  kural, 404 elle). Onaya açık iki kelime (12:76 ''alîm', 25:59 'xabîr') kullanıcı kararıyla 'degil' kaldı.
+- Kararlar `tablolar/esma_kayit.json`'a henüz işlenmedi; doğrulama koşusu, kararların geçici bir kopyaya
+  eklenmesiyle yapıldı (dondurulmuş betik değişmeden; SHA-256 koşu anında doğrulandı).
+
 ## 9. Dondurma kaydı
 
 - Tarih: 2026-12-04. Kullanıcı onayı: "Evet" (ölçüt: dört işaretin §4 tanımları; doğrulayıcı soru: H-e1).
@@ -192,3 +201,35 @@ konumu; bant başına E+ payı.
 - Dondurma commit'i: `0a72b45`
 - Bu andan sonra §4, §5 ve §6 değişmez; her değişiklik §8'e sapma olarak kaydedilir.
 - Koşulmayanlar: `esma_edim.py --kume dogrulama` (el kararları bitince, bir kez).
+
+## 10. Sonuç kaydı (2026-12-04)
+
+Doğrulama koşusu **bir kez** yapıldı (`esma_edim.py --kume dogrulama --dondurma-sonrasi`, ardından
+`esma_edim_test.py dogrulama`). Çıktılar: `ciktilar/esma_edim_dogrulama.json`,
+`ciktilar/esma_edim_test_dogrulama.json`.
+
+**Sınıflama (token):** 342 'ilahi' token — E+ 93, E0 222, '?' 27. İşaretler: Ş 10, İ 49, A 39, G 14.
+
+**H-e1 (ayet düzeyi, ana test):** E+ 69 ayet, celâl'li 8 (%11,6); E0 136 ayet, celâl'li 36 (%26,5).
+T = 8; null beklenen 13,6; tek yönlü p = 0,0209. Güç koşulu sağlandı (E+ ≥ 30).
+**Karar: H-e1 α = 0,05 düzeyinde DESTEKLENDİ.**
+
+| Bant | E+ ayet | celâl | E0 ayet | celâl |
+|---|---|---|---|---|
+| ≤10 | 10 | 1 | 52 | 19 |
+| 11-20 | 38 | 5 | 59 | 13 |
+| 21-30 | 13 | 0 | 22 | 3 |
+| >30 | 8 | 2 | 3 | 1 |
+
+**Duyarlılık kolları:** Ş geniş p = 0,0160; A dar p = 0,0120; '?' → E+ p = 0,0346; '?' → E0 p = 0,0107;
+token düzeyi p = 0,0657; ''azîz + hakîm' ayetleri çıkarılmış p = 0,0891.
+
+**Sınırlar (sonuçla birlikte okunur):**
+- Etki, ''azîz + hakîm' çiftli ayetler çıkarılınca ve token düzeyinde 0,05'in üstüne çıkıyor: farkın bir
+  kısmı o kapanış kalıbının bağımsız (E0) ayetlerde yoğunlaşmasından geliyor.
+- Tek doğrulayıcı test olarak α = 0,05'i geçiyor; tur sonu toplu testinin global Bonferroni paydasına
+  girerse bu p değeri eşiği geçmez.
+- Doğrulama kümesi korpusun bir dilimi (sûre 1 ve 9–32); kontrol korpusu yok — sonuç Kur'an içi bir
+  karşılaştırmadır.
+- §6'daki el denetimi (rastgele 100 token, κ) **henüz yapılmadı**; yapılana kadar sonuç "κ denetimi
+  bekliyor" notuyla okunur.
