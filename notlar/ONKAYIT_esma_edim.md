@@ -231,5 +231,37 @@ token düzeyi p = 0,0657; ''azîz + hakîm' ayetleri çıkarılmış p = 0,0891.
   girerse bu p değeri eşiği geçmez.
 - Doğrulama kümesi korpusun bir dilimi (sûre 1 ve 9–32); kontrol korpusu yok — sonuç Kur'an içi bir
   karşılaştırmadır.
-- §6'daki el denetimi (rastgele 100 token, κ) **henüz yapılmadı**; yapılana kadar sonuç "κ denetimi
-  bekliyor" notuyla okunur.
+- §6'daki el denetimi yapıldı — aşağıda; sonuç **"ölçüt yetersiz"** notuyla okunur.
+
+### 10.1 El denetimi (§6; 2026-12-04)
+
+Doğrulama kümesinden tohum 20261204 ile rastgele 100 token çekildi (`yamalar/esma_dogrulama/kappa_ornek.json`);
+mekanik sınıf görülmeden, işaretlerin kavramsal tanımıyla elle etiketlendi (`kappa_el.json`).
+
+| | mekanik E+ | mekanik E0 | mekanik '?' |
+|---|---|---|---|
+| el E+ | 26 | 12 | 4 |
+| el E0 | 3 | 50 | 5 |
+
+Mekanik '?' dışındaki 91 tokenda uyum %83,5; **κ = 0,65** (eşik 0,80). Mekanik sınıflama E+ dediğinde
+29'da 26 doğru (kesinlik %90); elle E+ olan 38 tokenın 12'sini kaçırıyor (anma %68).
+Etiketleme notu: ilk geçişte pencere sınırına bağlı kalan dört etiket (1, 2, 22, 25. örnekler) eş metinli
+öbür örneklerle tutarlı olsun diye kavramsal tanıma çekildi; o ilk hâliyle κ = 0,71 idi — iki hâlde de eşik altı.
+
+**Karar (§6 kuralı): ölçüt yetersiz.** H-e1 sonucu bu notla raporlanır; ölçüt bu veri üzerinde değiştirilmez.
+
+Kaçırma nedenleri (kayıt; düzeltme yapılmadı):
+- Şart cevabı: cevabı açan 'fe' morfolojide çoğu yerde REM etiketli; "şart fiili ile token arasında REM yok"
+  koşulu gerçek cevapları da kesiyor (24:33, 22:60, 31:12, 16:115, 27:11). Doğrulama kümesinde Ş yalnız 10.
+- İliştirme: esmâdan SONRA gelen tümleçteki zamir pencere dışında ('alîmun bimâ yef'alûn', 'xabîrun bimâ
+  tef'alûn'); 'inne rabbeke le-huve'l-'azîz' yapısında en yakın yöneten 'huve' sayıldığı için 'rabbeke'
+  pencereye girmiyor; 'kefâ bi-rabbike … xabîran basîrâ'da yöneten 4 kelimeden uzakta.
+- Algı: 'elem ya'lemû enne … ve enna'llâhe huve't-tevvâb' gibi yerlerde bilme fiili ile token arasında
+  başka fiil var.
+- Fazla sayma: söz sınırı ayet sonuna uzatıldığı için söz bittikten sonraki anlatıcı cümlesi
+  (10:68 'subhânehû huve'l-ğaniyy'); REM etiketsiz bağımsız kapanışlar (9:39, 9:47).
+- 1. şahıs zamiri konuşan Allah olduğunda da 'varlık' sayılıyor (20:82 'innî le-ğaffâr').
+
+Yön notu: hatalar çoğunlukla E+'yı E0'a düşürüyor; bu tür sınıflama gürültüsü farkı büyütmez, küçültür —
+ama bu bir çıkarım, ölçüm değil. Örneklemde el etiketiyle celâl tonu: E+ 42 tokenda 3, E0 58 tokenda 11
+(betimsel; test değil).
