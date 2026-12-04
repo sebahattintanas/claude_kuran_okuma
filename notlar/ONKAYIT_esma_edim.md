@@ -1,6 +1,6 @@
 # EK ÖN-KAYIT — Esmânın insan edimine bağlanması (edim sınıfı)
 
-**Durum:** TASLAK. Sayım yapılmadı, betik yazılmadı.
+**Durum:** TASLAK. Betik yazıldı ve yalnız dışlanan sekiz ayette denendi; korpus sayımı yapılmadı.
 **Yazıldığı an:** 2026-12-04, tam okuma bittikten sonra (6236 / 6236), taban commit 82f580b.
 **İlişki:** `notlar/ONKAYIT_esma_katmanlari.md` (donduruldu; H1-H4) **değişmez**. Bu dosya ona ek bir
 sınıflama eksenidir; kendi dondurma kaydı olur.
@@ -38,30 +38,34 @@ iddia edilmez.
 
 Her token için üç işaret ayrı ayrı bakılır; işaretler birbirini dışlamaz, üçü de kayda yazılır.
 
+Tanımlar yalnız `veri/morph.txt` etiketlerine dayanır (A1 / A3 okuma kayıtları kullanılmaz — keşif ve
+doğrulama kümelerinde eşit uygulanabilsin diye). Betik: `betikler/esma_edim.py`. Değerler: 1 (var), 0 (yok),
+'?' (fail ya da gönderge mekanik ayrılamadı).
+
+**Ortak tanım — fiilin faili:** fiil kelimesinden sonraki kelime zamir olmayan NOM adsa fail o addır
+(kökü أله / ربب ise 'ilâhî', değilse 'varlık'). Böyle bir ad yoksa fiilin şahsına bakılır: 2. şahıs → varlık;
+3. şahıs çoğul / ikil → varlık; 3. şahıs tekil ve ayette fiilden önce ad türünde şart edatı ('men' türü)
+varsa → varlık; geri kalanlar (1. şahıs, zamirsiz 3. tekil) → '?'.
+
 ### 4.1 İşaret Ş — şart cevabı
-Token, bir şart cümlesinin **cevabında** yer alır ve şart fiilinin faili insandır.
-- Şart: ayette morph COND etiketli edat; cevap: şart fiilinden sonra gelen bölüm (morph RSLT 'fe' varsa
-  ondan itibaren, yoksa şart fiilinden sonraki ikinci fiil / isim cümlesinden itibaren).
-- "Faili insan": şart fiilinin morph şahsı 1. ya da 2. şahıs; ya da 3. şahıs olup faili lafız, 'rabb' ya da
-  bunlara dönen zamir değil (A1 kaydı olan ayetlerde A1'den; olmayanlarda fiilin ardındaki NOM addan ya da
-  en yakın önceki özneden).
-- Motive eden örnek: 4:110.
+Tokendan önce morph COND etiketli bir edat vardır ve onu izleyen fiilin (şart fiili) faili 'varlık'tır.
+Token şart fiilinden sonradır (cevap sınırı ayrıca aranmaz). Fail '?' ise Ş = '?'.
+- Motive eden örnekler: 4:110, 4:64.
 
 ### 4.2 İşaret İ — iliştirme
-Esmâ kelimesinin kendisinde, ya da esmâ ile onu yöneten öğe (lafız / 'inne' / 'kâne' / 'kefâ') arasındaki
-kelimelerde insan göndergeli zamir bulunur.
-- Sayılan zamirler: 1. ve 2. şahıs zamirleri (bağımsız ya da bitişik); 3. şahıs **çoğul** bitişik zamirler.
-- 3. şahıs tekil zamir sayılmaz (göndergesi mekanik ayrılamıyor); ayrı bir 'belirsiz' bayrağıyla kaydedilir.
+Pencere: tokenın en çok 4 kelime gerisindeki en yakın **yöneten** (lafız; kökü كون / كفي olan fiil; morph ACC
+etiketli edat — 'inne' ailesi; bağımsız 3. tekil zamir) ile token arasındaki kelimeler ve tokenın kendisi.
+Yöneten yoksa pencere yalnız tokendır. Pencerede 1. / 2. şahıs zamiri ya da 3. şahıs çoğul / ikil zamir
+varsa İ = 1; yalnız 3. tekil zamir varsa İ = '?'.
+- Fiildeki fail zamiri de zamirdir ('bi-mâ ta'melûne xabîr' İ = 1 verir).
 - Motive eden örnekler: 3:150 ('mevlâkum'), 4:29 ('bikum rahîmâ'), 4:1 (''aleykum raqîbâ').
 
 ### 4.3 İşaret A — algı / söz nesnesi
-Token, faili insan olan bir bulma, bilme, görme, sanma ya da söyleme fiilinin nesnesi ya da söz içeriğidir.
-- Fiil lemmaları kapalı listedir ve dondurmada sabitlenir (taslak: 'vecede', ''alime', 'ra'â', 'zanne',
-  'hasibe', 'qâle').
-- Algı: lafız fiilin nesnesi (ACC), esmâ ikinci nesne / hâl.
-- Söz: token, 'qâle' lemmasıyla açılan ve faili insan olan bir sözün içindedir (söz sınırı: A3 kaydı olan
-  ayetlerde A3'ten; olmayanlarda 'qâle'den ayet sonuna ya da morph REM'e kadar).
-- Motive eden örnekler: 4:64, 3:173.
+- **Algı:** tokendan önce kökü وجد / علم / رأي / ظنن / حسب olan I. bab bir fiil vardır, o fiille token arasında
+  başka fiil yoktur ve fiilin faili 'varlık'tır.
+- **Söz:** tokendan önce kökü قول olan I. bab bir fiil vardır ve faili 'varlık'tır. Söz sınırı **ayet sonudur**
+  (ana tanım). Morph REM etiketinde kesen dar tanım duyarlılık kolu olarak ayrıca raporlanır ('A dar').
+- Motive eden örnekler: 4:64, 4:110 (algı); 3:173 (söz — dar tanımda düşer: 've ni'me' morph REM).
 
 ### 4.4 Sınıf adları
 - **E0 — bağımsız:** üç işaretin hiçbiri yok (örnek: 4:96 've kâna'llâhu ğafûran rahîmâ').
@@ -83,16 +87,27 @@ alınır ve o zaman global Bonferroni paydasına girer:
 
 Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemma dağılımı, sûre dağılımı.
 
-## 6. Karar kuralları ve dışlamalar
+## 6. Tasarım, karar kuralları ve dışlamalar
 
-- **Motive eden ayetler testten dışlanır:** 3:126, 3:150, 3:173, 4:64, 4:110; ölçüt yazılırken örnek
+**Tasarım (kullanıcı kararı 2026-12-04: "B" — keşif + doğrulama):**
+- **Keşif kümesi:** el kararı bugün var olan sûreler — sûre 2–8 ve 33–114 ('ilahi' 711 token; dışlananlar
+  çıkınca kalanı). Burada betik koşulur, sayılar "KEŞİF" etiketiyle raporlanır, ölçüt gerekirse düzeltilir.
+  Keşif sonuçları doğrulama sayılmaz.
+- **Dondurma:** keşiften sonra ölçüt ve (seçilirse) doğrulayıcı sorular sabitlenir; §9 doldurulur.
+- **Doğrulama kümesi:** sûre 1 ve 9–32 (557 ayette 749 esmâ kelimesi; el kararı henüz yok). El kararları
+  dondurmadan SONRA, kapalı kural listesiyle verilir; ardından betik bir kez koşulur.
+- Bilinen sınır: doğrulama kümesi korpusun bir dilimidir (mushaf sırasıyla 9–32); bütününü temsil ettiği
+  iddia edilmez.
+
+**Dışlamalar ve denetim:**
+- Motive eden ayetler testten dışlanır: 3:126, 3:150, 3:173, 4:64, 4:110; ölçüt yazılırken örnek
   olarak kullanılan 4:1, 4:29, 4:96.
-- Betik, dondurmadan önce yalnız bu dışlanan ayetlerde denenir (sınıfı elle bilinen küme); korpus
-  sayımı dondurmadan sonra bir kez koşulur.
-- Mekanik sınıflamanın el denetimi: dondurmadan sonra rastgele 100 tokenlık örneklemde el etiketiyle
+- Mekanik sınıflamanın el denetimi: doğrulama kümesinden rastgele 100 tokenlık örneklemde el etiketiyle
   uyum raporlanır (κ); κ < 0,80 ise sonuçlar "ölçüt yetersiz" notuyla raporlanır, ölçüt sonradan
   değiştirilmez.
-- Null: konum-eşli permütasyon (flat null kullanılmaz).
+- '?' değerli tokenlar ana sayımda ayrı sınıftır (E+ ya da E0'a katılmaz); duyarlılık kolunda her iki
+  yöne katılarak yeniden raporlanır.
+- Null: konum-eşli permütasyon (düz null kullanılmaz).
 
 ## 7. Bu ön-kaydın yapmadığı şeyler
 
@@ -102,7 +117,14 @@ Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemm
 
 ## 8. Sapmalar
 
-(boş)
+### 8.0 Dondurma öncesi taslak günlüğü
+- 2026-12-04 — betik yalnız dışlanan sekiz ayette denendi (`python3 esma_edim.py 3:126 3:150 3:173 4:64
+  4:110 4:1 4:29 4:96`). İlk sürümde iki sapma görüldü ve tanım düzeltildi: (1) 4:110'da 'yecid' zamirsiz
+  3. tekil olduğu için A = '?' çıkıyordu → ad türünde şart edatı ('men') fail sayıldı; (2) 3:173'te söz
+  morph REM'de kesildiği için A = 0 çıkıyordu → ana tanımda söz sınırı ayet sonu yapıldı, REM'de kesen
+  tanım duyarlılık koluna alındı. Son deneme sonucu: 3:126 (0, 0, 0); 3:150 İ; 3:173 A (dar tanımda 0);
+  4:64 Ş + A; 4:110 Ş + A; 4:1 İ; 4:29 İ; 4:96 (0, 0, 0) — beklenenle eş.
+- A1 / A3 okuma kayıtlarından yararlanma fikri bırakıldı (kümeler arasında eşit bulunmuyor).
 
 ## 9. Dondurma kaydı
 

@@ -44,3 +44,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 | No | Konu | Karar | İşlenecek yer |
 |---|---|---|---|
 | 9 | Esmânın insan edimine bağlanması — üç işaret (şart cevabı, iliştirme, algı / söz nesnesi) | Kullanıcı (aynen): "Ölçüt bu şekilde kalsın ama ayrı sınıflansın" — ölçüt kabul; işaretler ayrı sınıf olarak kaydedilir | `notlar/ONKAYIT_esma_edim.md` (TASLAK; dondurma onayı bekliyor) |
+| 10 | Edim sınıfının sınanma tasarımı | **B — keşif + doğrulama**: keşif kararlı kümede (sûre 2–8, 33–114), dondurma, doğrulama sûre 1 ve 9–32'de (749 kelimenin el kararı dondurmadan sonra) | `notlar/ONKAYIT_esma_edim.md` §6; `betikler/esma_edim.py` |
