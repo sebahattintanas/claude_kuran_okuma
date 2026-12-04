@@ -49,3 +49,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 | 12 | Edim sınıfı ön-kaydının dondurulması | **Onaylandı** ("Evet"): dört işaret (Ş dar, İ, A, G); tek doğrulayıcı soru H-e1 (celâl tonu), ayet düzeyinde, uzunluk bandı içinde permütasyon, yalnız sûre 1 ve 9–32'de | `notlar/ONKAYIT_esma_edim.md` §5, §9 |
 | 13 | 12:76 ''alîm' ('ve fevqa kulli zî 'ilmin 'alîm') ve 25:59 'xabîr' ('fe's'el bihî xabîrâ') | **'degil' kalsın** (ikisi de) | `yamalar/esma_dogrulama/elle_01_14.txt`, `elle_23_32.txt` |
 | 14 | Edim sınıfı: κ = 0,65 sonrası yol | **"2" — bağımsız el etiketlemesi**: hipotezi bilmeyen ayrı ajan 342 tokenı kavramsal tanımla etiketler; test el etiketiyle yeniden (aynı veride; yeniden kullanım notuyla) | `notlar/ONKAYIT_esma_edim_el.md` |
+
+15. **Esmâ ön-kaydı hazırlığı (2026-12-04) — "Onaylı".** İki sapma `ONKAYIT_esma_katmanlari.md` §8.2 ve §8.3'e
+    yazıldı: (a) el turu süzgeçten önce yapıldı — süzgeç yalnız geliştirme kümesiyle yazılır, doğrulama dosyası
+    kod dondurulana kadar açılmaz, 2:1-20'nin 6 kararı geliştirmeden çıkarılır; (b) doğrulama kümesi 794 değil
+    755 token, fark açıklanamadı. Sıra: sapma kaydı → süzgeç + dondurma → 749 kararın işlenmesi + tek
+    doğrulama koşusu → 435 kapısı → H1-H4 betikleri.

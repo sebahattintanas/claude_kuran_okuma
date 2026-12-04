@@ -169,6 +169,19 @@ Hiçbir H testi koşulmadan verildi. Karar sırasında görülen tek veri sûre 
 
 - §9'daki boş commit alanı, depoda bu dosyayı içeren son commit'in kimliğiyle dolduruldu (`git log -- notlar/ONKAYIT_esma_katmanlari.md`). Dondurma sonrası ilk ve tek izinli dokunuş. Tanım, küme, eşik ya da hipotezlerde değişiklik YOK. `esma_listesi.json` ve `esma_ton.json` SHA-256 değerleri yeniden hesaplandı, §9 ile aynı.
 
+### 8.2 Sıra sapması — el turu süzgeçten önce yapıldı (2026-12-04, kullanıcı onayı)
+
+- **Ne oldu:** `ONKAYIT_435_ek.md` §6 sırayı "süzgeç → geriye dönük e_el turu → süzgeç doğrulaması" olarak verir. Geriye dönük el turu (sûre 1, 9-32) edim ek ön-kaydının sınaması için süzgeç yazılmadan ÖNCE yapıldı (`yamalar/esma_dogrulama/`, commit cedc630 / 88ef883).
+- **Etki:** süzgeci yazacak olan, doğrulama kümesinin kararlarını görmüş durumdadır; §4.2'deki "süzgecin görmediği küme" koşulu zayıflamıştır. Geri alınamaz.
+- **Önlem:** süzgeç yalnız §4.2'nin dört konum kuralından ve geliştirme kümesinden (sûre 2:21-8, 33-114) yazılır; doğrulama kararları dosyası süzgeç kodu SHA ile dondurulana kadar açılmaz ve kayıt dosyalarına işlenmez. 2:1-20'nin okuma sırasında verilmiş 6 kararı doğrulama kümesine aittir, geliştirme verisinden çıkarılır. Doğrulama yine tek koşudur; eşikler değişmez.
+- **Raporlama:** doğrulama sonucu bu sapmaya atıfla, "kör değil" notuyla yayımlanır.
+
+### 8.3 Doğrulama kümesi boyutu — 794 değil 755 (2026-12-04, kullanıcı onayı)
+
+- §4.2 doğrulama kümesini "794 token" diye anar. `esma_kayit.py` sayım kuralıyla (yalnız N, 72 lemma, D2 eşlemesi) bugünkü sayım: sûre 1 ve 9-32 için **749**, 2:1-20 için **6**, toplam **755**.
+- 39 tokenlik farkın kaynağı **açıklanamadı**; 794'ün hesabı dondurma günü kayda geçmemiş. Tahminle uzlaştırılmadı.
+- Esas alınan: **755**. Tanım, eşik ve hipotezlerde değişiklik yok.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)
