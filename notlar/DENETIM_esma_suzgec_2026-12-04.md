@@ -21,3 +21,19 @@ yeniden üretildi; "süzgeç eşiği geçemedi → ana tanım `e_el`" hükmü s�
 
 Doğrulanamayanlar: süzgecin yalnız geliştirme kümesiyle yazıldığı; 55 kararın süzgeç çıktısına bakılmadan verildiği; payda
 kararının koşudan önce verildiği; 345 mekanik kararın insan gözünden geçip geçmediği; 804 kararın tamamı tek tek okunmadı.
+
+## Denetim 2 — 211 mekanik 'degil' kararı (kullanıcı kararı md. 20a)
+
+Bağımsız ajan 211 / 211 kaydı ayet metniyle okudu: **yanlış 0 · tartışmalı 1** (10:25:5 'dâru's-selâm' — 6:127 emsaliyle 'degil' kalır).
+
+| kural | n | doğru | yanlış | tartışmalı |
+|---|---|---|---|---|
+| çoğul insan göndergeli | 82 | 82 | 0 | 0 |
+| 'fi'l-âxira' emsali | 61 | 61 | 0 | 0 |
+| esmâ adı esmâ dışı göndergeyle | 53 | 52 | 0 | 1 |
+| olumsuz nekre ehad | 15 | 15 | 0 | 0 |
+
+- Mekanik çoğul kuralı yalnız üç lemmayı yakalıyor (mü'min 66, evliyâ 14, ensâr 2); azamet çoğulu ya da üstünlük tamlaması yok. 804'teki 128 çoğul / ikil tokenin hepsi çoğul ilkesine (md. 20c) uygun: elle 'ilahi' 5 (15:23:6, 21:51:9, 21:81:14, 21:89:11, 23:14:21, 28:58:17 arasından morfolojide çoğul olanlar), elle 'degil' 41, oto 'degil' 82.
+- Değer doğru, kural etiketi yanıltıcı (toplu eşitlemede düzeltilecek): 10:10:8 ve 17:7:11 ('âhir' = son; âhiret değil), 12:4:8 (sayı bileşeni), 19:14:1 ve 19:32:1 (insan sıfatı 'berr'), 16:21:3 (gönderge putlar).
+- **Kapsam sınırı (dondurulmuş liste):** Allah'ı niteleyen bazı çoğul kalıpların lemması 72'lik esmâ setinde yok, bu yüzden sayıma hiç girmiyor: erhamu / hayru'r-râhimîn (12:64, 12:92, 21:83, 23:109, 23:118), hayru / ahkemu'l-hâkimîn (10:109, 11:45, 12:80), hayru'r-râzikîn (22:58, 23:72), le-kâdirûn (23:18, 23:95), hâfizûn (15:9, 21:82), hâsibîn (21:47), fâilîn (21:79, 21:104), münzilîn (23:29), müntekimûn (32:22). Liste SHA ile dondurulduğu için eklenmez; kayıt olarak durur.
+- Yan gözlem: depo kökündeki `esma_kayit.json` bayat (2969 ayet); geçerli olan `tablolar/esma_kayit.json`. JSON'daki lemma dizeleri 35 kayıtta morph.txt ile bayt düzeyinde farklı (Unicode sırası) — birleştirme anahtar (k) üzerinden yapılır, lemma dizesiyle değil.

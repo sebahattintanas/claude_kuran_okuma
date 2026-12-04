@@ -235,6 +235,12 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - **Tartışmalı el kararları:** 25:59:17, 12:76:33 (kullanıcı kararıyla 'degil'; denetçi 25:59 için 35:14:18 emsaliyle tutarsızlık notu düştü), 13:7:15, 10:25:5; azamet / sınıf çoğulu ilkesi (23:14:21, 21:89:11, 37:125:5) karar defterine yazılacak.
 - Not: yanlış kopya `esma_kayit.json` (depo kökü, 2026-11-04) bayattır; geçerli olan `tablolar/esma_kayit.json`.
 
+### 8.10 Denetim 2 — mekanik 'degil' kararları okundu (2026-12-04)
+
+- §8.9'daki açık iş kapandı: 345 mekanik kararın 'ilahi' 134'ü denetim 1'de, 'degil' 211'i denetim 2'de bağımsız ajanca ayet metnine karşı tek tek okundu; **yanlış 0**, tartışmalı 1 (10:25:5, 'degil' kalır). Hiçbir karar değeri değişmedi; `esma_kayit.json` sayıları §8.8'deki gibi.
+- 25:59:17 kullanıcı kararıyla 'degil' kalır, tartışmalı notuyla. Çoğul ilkesi (Allah'ı niteleyen tamlamadaki çoğul → ilahi) karar defteri md. 20c'de; mevcut kararların hepsi ilkeye uygun bulundu.
+- Kapsam sınırı: 72'lik set dondurulmuş olduğundan, lemması sette olmayan ilâhî çoğul kalıplar (râhimîn, hâkimîn, râzikîn …) hiçbir tanımda sayılmaz; liste değişmez.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

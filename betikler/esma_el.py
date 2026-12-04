@@ -2408,7 +2408,7 @@ KARAR = {
     '25:58:3':   'ilahi', # bağımsız ad göndergesi Allah → ilahi
     '25:58:13':  'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi — 'kefâ bi-rabbike' / 'kefâ bihî'
     '25:59:14':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
-    '25:59:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — 'fe's'el bihî xabîrâ' — nekre, gönderge tartışmalı; ONAYA AÇIK
+    '25:59:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — 'fe's'el bihî xabîrâ' — nekre, gönderge tartışmalı; ONAYA AÇIK · TARTIŞMALI (karar defteri md. 13, 20b; 35:14:18 emsaliyle gerilim)
     '25:60:5':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
     '25:60:8':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
     '25:63:2':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
