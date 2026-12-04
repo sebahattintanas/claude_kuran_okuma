@@ -4,6 +4,7 @@
 çıpa tablosu ve esmâ profili. Sayı elle yazılmaz; hepsi okuma_metni.json'dan."""
 import json, subprocess, sys
 S = 8
+BLOK_LISTESI_ELLE = [(1, 4), (5, 8), (9, 11), (12, 14), (15, 17), (18, 19), (20, 23), (24, 26), (27, 29), (30, 32), (33, 35), (36, 38), (39, 40), (41, 42), (43, 44), (45, 47), (48, 49), (50, 52), (53, 54), (55, 58), (59, 60), (61, 63), (64, 66), (67, 69), (70, 71), (72, 73), (74, 75)]
 BL = BLOK_LISTESI_ELLE
 OM = json.load(open('/home/claude/repo/notlar/okuma_metni.json', encoding='utf-8'))
 out = ["# Sûre 8 (Enfâl) — hesaplamalı okuma, 75 ayet (TAM; blok başı kayıt)\n\n",

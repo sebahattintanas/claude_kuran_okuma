@@ -129851,6 +129851,45 @@
   "ton_gecerli_muhur": {},
   "uyari": "KAYIT — ölçüm değil. H1-H4 tam okuma bitince, global Bonferroni ile."
  },
+ "_profil_8": {
+  "bant": "KAPI_KAPALI (§4.4, aday 435)",
+  "esma_token_ilahi": 30,
+  "esma_token_oto": 52,
+  "muhur_43": 30,
+  "muhur_43_gecerli": 19,
+  "muhur_43_yanlis": [
+   1,
+   4,
+   5,
+   19,
+   31,
+   34,
+   38,
+   62,
+   64,
+   73,
+   74
+  ],
+  "sinif_el": {
+   "0": 18,
+   "A": 51,
+   "AR": 1,
+   "R": 5
+  },
+  "sinif_oto": {
+   "0": 14,
+   "A": 51,
+   "AR": 1,
+   "E": 4,
+   "R": 5
+  },
+  "ton_gecerli_muhur": {
+   "celâl": 6,
+   "cemâl": 3,
+   "denge": 10
+  },
+  "uyari": "KAYIT — ölçüm değil. H1-H4 tam okuma bitince, global Bonferroni ile."
+ },
  "_profil_80": {
   "bant": "KAPI_KAPALI (§4.4, aday 435)",
   "esma_token_ilahi": 0,
