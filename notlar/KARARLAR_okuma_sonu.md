@@ -29,3 +29,12 @@ Uygulama notları (karar değil, işleme sırasında gözetilecek):
   türetilebilir (madde 5 kararı gereği ana sınıfta kalır).
 - Sûre 4 dışındaki eş yapılar (sûre 33, 46, 48, 71, 76, 110 emsalleri) aynı alt sınıf etiketini alır;
   tam liste geriye dönük e_el geçişinde çıkarılır.
+
+## 2026-12-04 — Madde 4'e kullanıcı açıklaması (okuma gözlemi; yorum katmanı)
+
+Kullanıcı (aynen): "Bu esnaların gerçekleşmesi varlığın edimine bağlı yani insan ile buluşması."
+(bağlam: 3:126, 3:150, 3:173 ve 'ayrı sınıf' kararı verilen yapılar)
+
+Durum: **gözlem — sayım yapılmadı, test edilmedi.** Ölçülebilir hâle gelmesi için ölçütün sayımdan ÖNCE
+ön-kayıtla yazılması gerekir (aday olarak kayıt; yanlı örneklem kuralı — motive eden ayetler testten dışlanır).
+Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt yazılınca belirlenir.
