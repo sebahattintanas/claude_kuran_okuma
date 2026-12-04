@@ -1747,4 +1747,5 @@ KARAR = {
     '8:53:17': 'ilahi',  # 've enna'llâhe semî'un 'alîm' — 'inne/enne' haberi → ilahi (Allah)
     '8:53:18': 'ilahi',  # 've enna'llâhe semî'un 'alîm' — 'inne/enne' haberi → ilahi (Allah; morph ADJ ile 'semî''in sıfatı)
     # sure 8 blok 55-58
+    # sure 8 blok 59-60
 }

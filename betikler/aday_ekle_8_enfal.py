@@ -77,6 +77,9 @@ BAGLAR = {"AS_enfal": [
  {'bag': '41:52 → 8:55', 'kural': "okuma — ölçüm xref 41:52; harekesiz ''inda'llâhi'; sayım 'say 8:55 4-5'; en uzun ortak lemma dizisi ''ind allâh' (dizi 8 55 4 5)", 'not': 'kalıp eşi (sayım; geniş eşli).'},
  {'bag': '46:10 → 8:55', 'kural': "okuma — ölçüm xref 46:10; harekesiz ''inda'llâhi'; sayım 'say 8:55 4-5'; en uzun ortak lemma dizisi ''ind allâh' (dizi 8 55 4 5)", 'not': 'kalıp eşi (sayım; geniş eşli).'},
  {'bag': '46:10 → 8:58', 'kural': "okuma — sayım eşi (8:55 emsali); harekesiz 'inna'llâhe lâ'; sayım 'say 8:58 10-12'; en uzun ortak lemma dizisi 'inne allâh lâ' (dizi 8 58 10 12)", 'not': 'kalıp eşi (sayım; çapraz bağ).'},
+ # blok 59-60
+ {'bag': '3:178 → 8:59', 'kural': "okuma — sayım eşi; harekesiz 've lâ yahsebenne'llezîne keferû'; sayım 'say 8:59 1-4'; en uzun ortak lemma dizisi 'lâ hasibe ellezî kefera' (dizi 8 59 1 4)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '2:272 → 8:60', 'kural': "okuma — sayım eşi; harekesiz 'yuveffe ileykum ve entum lâ tuzlemûn'; sayım 'say 8:60 29-33'; en uzun ortak lemma dizisi 'veffâ ilâ' (dizi 8 60 29 30); ortak lemma dizisi 'lâ zaleme' (dizi 8 60 32 33)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

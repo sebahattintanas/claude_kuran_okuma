@@ -123743,6 +123743,25 @@
   "ton": null,
   "ton_kismi": false
  },
+ "8:59": {
+  "a": false,
+  "bant": "KAPI_KAPALI",
+  "bekleyen": [],
+  "cift": false,
+  "e_el": false,
+  "e_oto": false,
+  "esma": [],
+  "esma_el": {},
+  "humme": false,
+  "muhur": false,
+  "muhur_lem": [],
+  "r": false,
+  "sinif_el": "0",
+  "sinif_oto": "0",
+  "son3": [],
+  "ton": null,
+  "ton_kismi": false
+ },
  "8:6": {
   "a": false,
   "bant": "KAPI_KAPALI",
@@ -123766,6 +123785,38 @@
    [
     9,
     "مَوْت"
+   ]
+  ],
+  "ton": null,
+  "ton_kismi": false
+ },
+ "8:60": {
+  "a": true,
+  "bant": "KAPI_KAPALI",
+  "bekleyen": [],
+  "cift": false,
+  "e_el": false,
+  "e_oto": false,
+  "esma": [],
+  "esma_el": {},
+  "humme": false,
+  "muhur": false,
+  "muhur_lem": [],
+  "r": false,
+  "sinif_el": "A",
+  "sinif_oto": "A",
+  "son3": [
+   [
+    25,
+    "شَىْء"
+   ],
+   [
+    27,
+    "سَبِيل"
+   ],
+   [
+    28,
+    "اللَّه"
    ]
   ],
   "ton": null,
