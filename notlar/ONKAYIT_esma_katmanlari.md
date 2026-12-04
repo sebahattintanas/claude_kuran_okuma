@@ -241,6 +241,19 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - 25:59:17 kullanıcı kararıyla 'degil' kalır, tartışmalı notuyla. Çoğul ilkesi (Allah'ı niteleyen tamlamadaki çoğul → ilahi) karar defteri md. 20c'de; mevcut kararların hepsi ilkeye uygun bulundu.
 - Kapsam sınırı: 72'lik set dondurulmuş olduğundan, lemması sette olmayan ilâhî çoğul kalıplar (râhimîn, hâkimîn, râzikîn …) hiçbir tanımda sayılmaz; liste değişmez.
 
+### 8.11 §4.4 kapı testinin tanımı sabitlendi (2026-12-04, kullanıcı onayı "Onaylı"; koşudan ÖNCE)
+
+§4.4 "35 kavramlık gradyan, pozisyon-eşli null" der; dört nokta tanımsızdı. Sabitlenen:
+
+- **Kavram kümesi:** §2'nin gösterdiği `bulgular/bulgu_allah_gradyan.json` içindeki 35 ad, aynen (SHA-256 `ecfbd90cbd4fb6fc777e8d2d59642ce24fb452ac1b1cf8c4b47fc197a7446f5e`); bugünkü kavram katmanıyla çözülür. 35 adın hepsi çözülüyor ve geçiş sayıları dosyadakiyle aynı (yalnız sayım yapıldı).
+- **Ölçü:** mushaf akışında (sûre sınırı tanımadan) en yakın Allah lafzına mutlak kelime mesafesi; kavramın medyanı (`dikey_oku` tanımı).
+- **Null:** konum-eşli — korpus D eşit dilime bölünür; null örneği kavramın dilim profilini birebir taklit eden, yerine koymasız rastgele köklü kelimelerdir. **Ana D = 20** (kapı kararını yalnız bu verir); duyarlılık D = 10 ve D = 40. 20 dilim Ağustos'ta sonradan seçilmişti; burada değiştirilmeden alındı.
+- **Permütasyon / tohum:** 10.000; tohum 20261204.
+- **Anlamlılık:** iki yönlü p = 2 × min(p_alt, p_üst), (sayım + 1) / (10.001); Bonferroni eşiği 0,05 / 35 = 0,00143. Bu test kapıdır, §6'daki dört doğrulayıcı testin paydasına girmez.
+- **Betik:** `betikler/aday435_kapi.py` SHA-256 `7b7b217d73dc5cd88719ac9c2942bb7007b1fc93505c33e9d4b98ddc66f45f2e`. Çıktı `ciktilar/aday435_kapi.json`.
+- **Körlük notu:** aynı null 2026-08-06'da 40 kavramlık başka bir listeyle (2000 perm, tek yönlü) koşuldu ve sonucu biliniyor (yakın: hudûd, takvâ, ilim, hidâyet; uzak: Rab, tekzîb, insân); o listenin 16 adı bu 35'le örtüşür. Ayrıca bugün aracın çalıştığını denemek için eski işlevle iki kavram (hudûd, ilim) koşuldu; çıkan sayılar Ağustos kaydıyla aynıydı. Kapı testi bu yüzden kör değildir.
+- Ek A / B / C (`ONKAYIT_435_ek.md`) ikincildir, bu koşuda yoktur; tanrısal 1P turu sonradan.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

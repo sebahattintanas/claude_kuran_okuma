@@ -83,3 +83,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     okuduğu, lemması 72'lik sette olmayan ilâhî çoğullar) · liste_disi_cogul_aday 34 (aynı 9 lemmanın öteki çoğul
     tokenları; gönderge okunmadı) · cogul_ilkesi_ilahi (e_el'de ilâhî sayılan çoğullar) · tartismali 5 ·
     kural_etiketi_yaniltici 6. Etiketler e_el değerini değiştirmez, H1-H4'e girmez.
+
+22. **Aday 435 kapı testinin tanımı (2026-12-04) — "Onaylı".** 35 ad `bulgu_allah_gradyan.json`'dan aynen; konum-eşli
+    null D = 20 (duyarlılık 10, 40); 10.000 perm; iki yönlü p; Bonferroni 0,05 / 35. Ön-kayıt §8.11. Denetçi betiği
+    koşudan önce okur.
