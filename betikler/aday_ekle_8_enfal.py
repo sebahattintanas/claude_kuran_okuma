@@ -71,6 +71,12 @@ BAGLAR = {"AS_enfal": [
  {'bag': '40:22 → 8:52', 'kural': "okuma — ölçüm xref 40:22; harekesiz 'qaviyyun şedîdu'l-'iqâb'; sayım 'say 8:52 15-17'; en uzun ortak lemma dizisi 'qavî şedîd 'iqâb' (dizi 8 52 15 17)", 'not': 'kalıp eşi (sayım; daraltılmış kalıp).'},
  # blok 53-54
  {'bag': '13:11 → 8:53', 'kural': "okuma — ölçüm xref 13:11; önek kesilmiş 'qavmin hattâ yuğayyirû mâ bi-enfusihim'; sayım 'say 8:53 10-14 --on'; en uzun ortak lemma dizisi 'qavm hattâ yuğayyiru mâ nefs' (dizi 8 53 10 14)", 'not': 'kalıp eşi (sayım).'},
+ # blok 55-58
+ {'bag': '4:46 → 8:55', 'kural': "okuma — ölçüm xref 4:46; önek kesilmiş 'lâ yu'minûn'; sayım 'say 8:55 9-10 --on'; en uzun ortak lemma dizisi 'lâ âmene' (dizi 8 55 9 10)", 'not': 'kalıp eşi (sayım; geniş eşli).'},
+ {'bag': '4:155 → 8:55', 'kural': "okuma — ölçüm xref 4:155; önek kesilmiş 'lâ yu'minûn'; sayım 'say 8:55 9-10 --on'; en uzun ortak lemma dizisi 'lâ âmene' (dizi 8 55 9 10)", 'not': 'kalıp eşi (sayım; geniş eşli).'},
+ {'bag': '41:52 → 8:55', 'kural': "okuma — ölçüm xref 41:52; harekesiz ''inda'llâhi'; sayım 'say 8:55 4-5'; en uzun ortak lemma dizisi ''ind allâh' (dizi 8 55 4 5)", 'not': 'kalıp eşi (sayım; geniş eşli).'},
+ {'bag': '46:10 → 8:55', 'kural': "okuma — ölçüm xref 46:10; harekesiz ''inda'llâhi'; sayım 'say 8:55 4-5'; en uzun ortak lemma dizisi ''ind allâh' (dizi 8 55 4 5)", 'not': 'kalıp eşi (sayım; geniş eşli).'},
+ {'bag': '46:10 → 8:58', 'kural': "okuma — sayım eşi (8:55 emsali); harekesiz 'inna'llâhe lâ'; sayım 'say 8:58 10-12'; en uzun ortak lemma dizisi 'inne allâh lâ' (dizi 8 58 10 12)", 'not': 'kalıp eşi (sayım; çapraz bağ).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
