@@ -125,6 +125,25 @@ Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemm
   tanım duyarlılık koluna alındı. Son deneme sonucu: 3:126 (0, 0, 0); 3:150 İ; 3:173 A (dar tanımda 0);
   4:64 Ş + A; 4:110 Ş + A; 4:1 İ; 4:29 İ; 4:96 (0, 0, 0) — beklenenle eş.
 - A1 / A3 okuma kayıtlarından yararlanma fikri bırakıldı (kümeler arasında eşit bulunmuyor).
+- 2026-12-04 — kullanıcı (aynen): "Aslında insan değil varlık ama orada da bence bir ayrım olabilir."
+  → fail tanımı 'Allah dışı varlık' olarak kalır; insan / öteki varlık ayrımı ayrı bir alt soru olarak not
+  edildi (morfolojiden doğrudan okunamıyor; ölçütü yazılmadı).
+- 2026-12-04 — **KEŞİF koşusu** (`python3 esma_edim.py --kume kesif`; çıktı `ciktilar/esma_edim_kesif.json`;
+  doğrulama DEĞİLDİR). Sûre 2–8 ve 33–114, dışlananlar çıkınca 699 'ilahi' token. Ana tanımla: E+ 298,
+  E0 372, '?' 29. İşaretler: Ş 162, İ 76, A 120 (birden çok işaret taşıyan 56).
+  Keşifte görülen iki kusur:
+  (1) **Ş fazla geniş.** "Tokendan önce herhangi bir şart" tanımı, ayet sonunda morph REM ile başlayan
+      bağımsız kapanışları da yakalıyor (ör. 4:100 've kâna'llâhu ğafûran rahîmâ', 5:95 've'llâhu 'azîzun').
+      Şart fiili ile token arasında REM'li kelime varsa Ş saymayan dar tanımla Ş 162 → 81; sınıflar
+      (Ş dar + A dar) E+ 202, E0 475, '?' 22.
+  (2) **Ayet uzunluğu karışıyor.** E+ tokenların ayetleri daha uzun (medyan 21 kelime; E0'da 13; dar
+      tanımla 18 / 14). Uzun ayette tokendan önce şart / söz fiili bulunma olasılığı zaten yüksek; sûre
+      dağılımındaki fark (uzun hüküm ayetli sûrelerde yüksek E+ payı) bu yüzden olduğu gibi yorumlanamaz.
+  Keşifte görülen dağılımlar (yorum yok; ana tanım): ton — E+ denge %44, cemâl %34, celâl %11; E0 denge
+  %34, cemâl %30, celâl %24. Lemma E+ payı — 'azîz %23, kadîr %35, rahmân %36; gafûr %55, basîr %53,
+  alîm %51. Ayet sonu kelimesi olma — E+ %53,7, E0 %47,8.
+  Ölçüt dışında kalan bir yapı: emir + 'inne' gerekçesi (ör. 2:199 've'stağfiru'llâhe inna'llâhe ğafûrun
+  rahîm') üç işaretin hiçbirini taşımıyor, E0'a düşüyor.
 
 ## 9. Dondurma kaydı
 

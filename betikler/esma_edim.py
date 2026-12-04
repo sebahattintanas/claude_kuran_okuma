@@ -97,4 +97,37 @@ if __name__ == '__main__':
                 t = int(key.split(':')[2]); S_, I_, A_, Ad = isaretler(s, a, t)
                 print('%-9s %-10s Ş=%s İ=%s A=%s (A dar=%s)' % (key, ''.join(x[0] for x in W[(s, a)][t]), S_, I_, A_, Ad))
     else:
-        print('küme sayımı dondurmadan sonra etkinleştirilir (ön-kayıt §6)')
+        kume = sys.argv[2]
+        DISLA = {'3:126', '3:150', '3:173', '4:64', '4:110', '4:1', '4:29', '4:96'}
+        KESIF = set(range(2, 9)) | set(range(33, 115)); DOGRU = {1} | set(range(9, 33))
+        if kume == 'dogrulama' and '--dondurma-sonrasi' not in sys.argv:
+            print('doğrulama kümesi dondurmadan sonra, bir kez koşulur (ön-kayıt §6)'); sys.exit()
+        SU = KESIF if kume == 'kesif' else DOGRU
+        TON = json.load(open('esma_ton.json', encoding='utf-8'))
+        rows = []
+        for k, v in E.items():
+            if k.startswith('_') or k in DISLA: continue
+            s, a = map(int, k.split(':'))
+            if s not in SU: continue
+            son = max(W[(s, a)])
+            lem = {w: l for w, l in v['esma']}
+            for key, d in v['esma_el'].items():
+                if d != 'ilahi': continue
+                t_ = int(key.split(':')[2]); S_, I_, A_, Ad = isaretler(s, a, t_)
+                rows.append({'k': key, 'lem': lem.get(t_), 'S': S_, 'I': I_, 'A': A_, 'A_dar': Ad, 'son_kelime': t_ == son, 'son3': t_ >= son - 2})
+        def sinif(r, akey='A'):
+            x = [r['S'], r['I'], r[akey]]
+            return 'E+' if 1 in x else ('?' if '?' in x else 'E0')
+        for r in rows: r['sinif'] = sinif(r); r['sinif_dar'] = sinif(r, 'A_dar')
+        json.dump({'etiket': 'KEŞİF — doğrulama değildir' if kume == 'kesif' else 'DOĞRULAMA', 'kume': kume, 'dislanan': sorted(DISLA), 'token': rows},
+                  open('esma_edim_%s.json' % kume, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        C = collections.Counter(r['sinif'] for r in rows)
+        print('token', len(rows), dict(C), '| dar tanım', dict(collections.Counter(r['sinif_dar'] for r in rows)))
+        print('işaretler (1 / ? / 0): Ş', dict(collections.Counter(str(r['S']) for r in rows)), 'İ', dict(collections.Counter(str(r['I']) for r in rows)), 'A', dict(collections.Counter(str(r['A']) for r in rows)))
+        print('işaret birleşimleri:', dict(collections.Counter(''.join(n for n, kx in (('Ş', 'S'), ('İ', 'I'), ('A', 'A')) if r[kx] == 1) or '-' for r in rows)))
+        for c in ('E+', 'E0', '?'):
+            R = [r for r in rows if r['sinif'] == c]
+            if not R: continue
+            print('==', c, len(R), '| ayet sonu kelimesi', sum(r['son_kelime'] for r in R), '(%.1f%%)' % (100 * sum(r['son_kelime'] for r in R) / len(R)), '| son 3 kelime', sum(r['son3'] for r in R), '(%.1f%%)' % (100 * sum(r['son3'] for r in R) / len(R)))
+            print('   lemma:', collections.Counter(r['lem'] for r in R).most_common(14))
+            su = collections.Counter(int(r['k'].split(':')[0]) for r in R); print('   sûre:', sorted(su.items(), key=lambda x: -x[1])[:12])
