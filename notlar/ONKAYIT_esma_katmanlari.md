@@ -195,6 +195,27 @@ Hiçbir H testi koşulmadan verildi. Karar sırasında görülen tek veri sûre 
 - §4.2 kabul eşiğinin (3) koşulu paydayı tanımlamıyordu. **Esas payda:** son üç içerik lemmasında en az bir esmâ seti lemması bulunan ayetler. Tüm ayetler üzerinden uyum yalnız raporlanır (esmâsız ayetler uyumu kendiliğinden yükseltir).
 - Karar doğrulama koşusundan ÖNCE verildi; eşik (0,90) değişmedi.
 
+### 8.6 Doğrulama kümesi boyutu düzeltmesi — 755 değil 810; 55 eksik el kararı (2026-12-04)
+
+- §8.3'teki 755 sayımı YANLIŞTI: 749 karar, eski defter kayıtlarındaki `esma` alanından listelenmişti; bu alan sûre 9-32'de D2 eşlemesinden (Hayy, Hâdî) ve bazı lemmalardan önceki sürümle yazılmıştı. Ön-kaydın kendi sayım kuralıyla (yalnız N, 72 lemma, D2) sûre 1 ve 9-32'de **804**, 2:1-20'de 6, toplam **810** token var. (Ön-kayıttaki 794 ile fark 16; açıklanamadı.)
+- Eksik 55 token: evvel 33, hayy 12, hâd 4, melik 3, alîm 1, mütekebbir 1, kayyûm 1.
+- **Koşu sırası:** dondurulmuş doğrulama betiği ilk çağrıda, hiçbir karşılaştırma yapmadan, token kümesi bütünlük denetiminde (`assert`) durdu; sonuç üretilmedi, görülmedi. 55 tokenin el kararı bundan SONRA, süzgecin bu tokenlardaki çıktısına bakılmadan verildi (`yamalar/esma_dogrulama/elle_ek55.txt`; ilâhî 5, değil 50). Sonra betik değiştirilmeden bir kez koşuldu.
+- Bu 55 karar, öteki 749'un aksine süzgeç dondurulduktan sonra verildi; kararı veren süzgecin kurallarını biliyordu. Kayda geçer.
+
+### 8.7 Doğrulama sonucu — süzgeç eşiği GEÇEMEDİ; ana tanım `e_el` (2026-12-04, tek koşu)
+
+| ölçü | sonuç | eşik | |
+|---|---|---|---|
+| token κ | 0,805 | 0,80 | geçti |
+| ilâhî duyarlılık | **0,868** | 0,90 | **kaldı** |
+| ilâhî kesinlik | 0,907 | 0,90 | geçti |
+| mühür uyumu (dar payda, 509 ayet) | 0,906 | 0,90 | geçti |
+
+- n = 810: el ilâhî + süzgeç ilâhî 303 · el ilâhî + süzgeç değil 46 · el değil + süzgeç ilâhî 31 · ikisi değil 430. Geniş paydada mühür uyumu 2277/2325 = 0,979 (yalnız rapor).
+- §4.2 kuralı gereği üç koşulun üçü birden sağlanmadı → **`e_el` ana tanımdır**; `e_suzgec` yalnız raporlanır ve §6 duyarlılık kollarına `e_suzgec` eklenir. Süzgeç değiştirilmez, koşu yinelenmez.
+- Karışıklık matrisi ve uyuşmayan 77 token: `ciktilar/esma_suzgec_dogrulama.json` (geliştirme kümesi: `esma_suzgec_gelistirme.json`).
+- Not: doğrulama kör değildi (§8.2).
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

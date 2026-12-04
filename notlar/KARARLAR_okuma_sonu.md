@@ -58,3 +58,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 
 16. **Süzgeç dondurma ve mühür paydası (2026-12-04) — "1 tamam · 2 dar paydayı esas almak".** `esma_suzgec.py`
     donduruldu (SHA ön-kayıt §8.4); mühür uyumunda dar payda esas (§8.5). Sıradaki: tek doğrulama koşusu.
+
+17. **Süzgeç doğrulaması (2026-12-04, tek koşu).** Doğrulama kümesi 810 token (755 sayımı yanlıştı; 55 eksik el
+    kararı tamamlandı — ön-kayıt §8.6). κ 0,805 · duyarlılık 0,868 (eşik 0,90 — KALDI) · kesinlik 0,907 · mühür
+    uyumu 0,906. Hüküm: **ana tanım `e_el`**; `e_suzgec` yalnız duyarlılık kolu (§8.7).

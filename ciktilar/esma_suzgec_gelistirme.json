@@ -1,0 +1,622 @@
+{
+ "kume": "gelistirme",
+ "n": 1387,
+ "matris": {
+  "tp": 670,
+  "fn": 39,
+  "fp": 24,
+  "tn": 654
+ },
+ "kappa": 0.9091549888810222,
+ "duyarlilik": 0.9449929478138223,
+ "kesinlik": 0.9654178674351584,
+ "muhur_dar": [
+  792,
+  823
+ ],
+ "muhur_genis": [
+  3876,
+  3907
+ ],
+ "gecti": true,
+ "uyusmayan_token": [
+  {
+   "k": "2:54:13",
+   "lem": "بارِئ",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_FIIL_muzaf"
+  },
+  {
+   "k": "2:54:20",
+   "lem": "بارِئ",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_AD_muzaf"
+  },
+  {
+   "k": "2:286:45",
+   "lem": "مَوْلَى",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_ZAMIR12_muzaf"
+  },
+  {
+   "k": "3:27:10",
+   "lem": "حَيّ",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bagimsiz_bel_FIIL"
+  },
+  {
+   "k": "3:96:2",
+   "lem": "أَوَّل",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bas_muzaf"
+  },
+  {
+   "k": "4:92:30",
+   "lem": "مُؤْمِن",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "HUVE"
+  },
+  {
+   "k": "4:94:15",
+   "lem": "سَلام",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bagimsiz_bel_FIIL"
+  },
+  {
+   "k": "4:124:10",
+   "lem": "مُؤْمِن",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "HUVE"
+  },
+  {
+   "k": "4:133:12",
+   "lem": "قَدِير",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_DEM_nek"
+  },
+  {
+   "k": "5:16:8",
+   "lem": "سَلام",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "izafet_bel"
+  },
+  {
+   "k": "5:96:12",
+   "lem": "بَرّ",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "izafet_bel"
+  },
+  {
+   "k": "5:117:15",
+   "lem": "شَهِيد",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "ad_RAB"
+  },
+  {
+   "k": "5:117:29",
+   "lem": "شَهِيد",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_ZAMIR12_nek"
+  },
+  {
+   "k": "6:63:6",
+   "lem": "بَرّ",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bagimsiz_bel_FIIL"
+  },
+  {
+   "k": "6:73:19",
+   "lem": "عالِم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_FIIL_muzaf"
+  },
+  {
+   "k": "6:95:7",
+   "lem": "حَيّ",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bagimsiz_bel_FIIL"
+  },
+  {
+   "k": "6:97:10",
+   "lem": "بَرّ",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bagimsiz_bel_FIIL"
+  },
+  {
+   "k": "6:127:3",
+   "lem": "سَلام",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "izafet_bel"
+  },
+  {
+   "k": "7:155:35",
+   "lem": "وَلِيّ",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_ZAMIR12_muzaf"
+  },
+  {
+   "k": "7:157:37",
+   "lem": "نُور",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bagimsiz_bel_FIIL"
+  },
+  {
+   "k": "33:43:13",
+   "lem": "رَحِيم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "zincir"
+  },
+  {
+   "k": "34:3:11",
+   "lem": "عالِم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_FIIL_muzaf"
+  },
+  {
+   "k": "34:41:4",
+   "lem": "وَلِيّ",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_ZAMIR12_muzaf"
+  },
+  {
+   "k": "35:14:18",
+   "lem": "خَبِير",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_AD_nek"
+  },
+  {
+   "k": "36:24:5",
+   "lem": "مُبِين",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "inne_zamir12"
+  },
+  {
+   "k": "36:58:5",
+   "lem": "رَحِيم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "ad_GEN_RAB"
+  },
+  {
+   "k": "37:75:5",
+   "lem": "مُجِيب",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cogul"
+  },
+  {
+   "k": "37:125:5",
+   "lem": "خالِق",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cogul"
+  },
+  {
+   "k": "39:37:10",
+   "lem": "عَزِيز",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_ad"
+  },
+  {
+   "k": "39:46:6",
+   "lem": "عالِم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_AD_muzaf"
+  },
+  {
+   "k": "40:35:22",
+   "lem": "مُتَكَبِّر",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "ad_LAFIZ"
+  },
+  {
+   "k": "40:35:23",
+   "lem": "جَبّار",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "sifat_zincir"
+  },
+  {
+   "k": "40:40:16",
+   "lem": "مُؤْمِن",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "HUVE"
+  },
+  {
+   "k": "40:42:14",
+   "lem": "عَزِيز",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_FIIL_bel"
+  },
+  {
+   "k": "40:42:15",
+   "lem": "غَفّار",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "sifat_zincir"
+  },
+  {
+   "k": "41:2:3",
+   "lem": "رَحْمٰن",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_AD_bel"
+  },
+  {
+   "k": "41:2:4",
+   "lem": "رَحِيم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "sifat_zincir"
+  },
+  {
+   "k": "41:34:16",
+   "lem": "وَلِيّ",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "INNEHU"
+  },
+  {
+   "k": "42:29:16",
+   "lem": "قَدِير",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_FIIL_nek"
+  },
+  {
+   "k": "43:17:6",
+   "lem": "رَحْمٰن",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_ESMA_bel"
+  },
+  {
+   "k": "43:33:10",
+   "lem": "رَحْمٰن",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_FIIL_bel"
+  },
+  {
+   "k": "43:42:7",
+   "lem": "مُقْتَدِر",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cogul"
+  },
+  {
+   "k": "43:81:4",
+   "lem": "رَحْمٰن",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_FIIL_bel"
+  },
+  {
+   "k": "44:49:4",
+   "lem": "عَزِيز",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "bagimsiz_bel_ZAMIR12"
+  },
+  {
+   "k": "44:49:5",
+   "lem": "كَرِيم",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "sifat_zincir"
+  },
+  {
+   "k": "46:8:20",
+   "lem": "شَهِيد",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_FIIL_nek"
+  },
+  {
+   "k": "50:18:7",
+   "lem": "رَقِيب",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "HUVE"
+  },
+  {
+   "k": "50:37:13",
+   "lem": "شَهِيد",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "HUVE"
+  },
+  {
+   "k": "51:58:7",
+   "lem": "مَتِين",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_AD_bel"
+  },
+  {
+   "k": "54:42:6",
+   "lem": "عَزِيز",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_AD_nek"
+  },
+  {
+   "k": "54:42:7",
+   "lem": "مُقْتَدِر",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "zincir"
+  },
+  {
+   "k": "54:55:5",
+   "lem": "مَلِيك",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_BAS_nek"
+  },
+  {
+   "k": "54:55:6",
+   "lem": "مُقْتَدِر",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "zincir"
+  },
+  {
+   "k": "56:59:5",
+   "lem": "خالِق",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cogul"
+  },
+  {
+   "k": "62:1:9",
+   "lem": "مَلِك",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "sifat_baska_ad"
+  },
+  {
+   "k": "62:1:10",
+   "lem": "قُدُّوس",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "sifat_zincir"
+  },
+  {
+   "k": "62:1:11",
+   "lem": "عَزِيز",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "sifat_zincir"
+  },
+  {
+   "k": "62:1:12",
+   "lem": "حَكِيم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "sifat_zincir"
+  },
+  {
+   "k": "62:8:12",
+   "lem": "عالِم",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "cerli_FIIL_muzaf"
+  },
+  {
+   "k": "66:8:29",
+   "lem": "نُور",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "HUVE"
+  },
+  {
+   "k": "72:7:9",
+   "lem": "أَحَد",
+   "el": "degil",
+   "suzgec": "ilahi",
+   "neden": "ad_LAFIZ"
+  },
+  {
+   "k": "73:9:9",
+   "lem": "وَكِيل",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_FIIL_nek"
+  },
+  {
+   "k": "85:15:3",
+   "lem": "مَجِيد",
+   "el": "ilahi",
+   "suzgec": "degil",
+   "neden": "yok_AD_bel"
+  }
+ ],
+ "uyusmayan_muhur": [
+  {
+   "k": "2:286",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "4:124",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "4:133",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "5:96",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "5:117",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "7:155",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "7:157",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "33:43",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "35:14",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "36:24",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "36:58",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "37:75",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "37:125",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "39:37",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "40:35",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "40:42",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "41:2",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "41:34",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "42:29",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "43:42",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "44:49",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "50:18",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "50:37",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "54:42",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "54:55",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "56:59",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "62:1",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "62:8",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "72:7",
+   "el": false,
+   "suzgec": true
+  },
+  {
+   "k": "73:9",
+   "el": true,
+   "suzgec": false
+  },
+  {
+   "k": "85:15",
+   "el": true,
+   "suzgec": false
+  }
+ ]
+}

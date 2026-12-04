@@ -72,6 +72,15 @@
   "not": ""
  },
  {
+  "k": "9:13:11",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "9:13:20",
   "lem": "مُؤْمِن",
   "karar": "degil",
@@ -416,6 +425,15 @@
   "not": ""
  },
  {
+  "k": "9:83:21",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "9:84:4",
   "lem": "أَحَد",
   "karar": "degil",
@@ -512,6 +530,15 @@
   "not": ""
  },
  {
+  "k": "9:100:2",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "9:100:5",
   "lem": "نَصِير",
   "karar": "degil",
@@ -606,6 +633,15 @@
   "kural": "çoğul insan göndergeli",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "9:108:10",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "9:110:14",
@@ -838,6 +874,24 @@
   "kural": "lafzın sıfatı",
   "kaynak": "elle",
   "not": "'ila'llâhi mevlâhumu'l-haqq'"
+ },
+ {
+  "k": "10:31:13",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "10:31:19",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "10:36:15",
@@ -1520,12 +1574,39 @@
   "not": ""
  },
  {
+  "k": "12:43:2",
+  "lem": "مَلِك",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "12:44:8",
   "lem": "عالِم",
   "karar": "degil",
   "kural": "çoğul insan göndergeli",
   "kaynak": "elle",
   "not": ""
+ },
+ {
+  "k": "12:50:2",
+  "lem": "مَلِك",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "12:50:22",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "inne rabbî … 'alîm",
+  "tur": "ek55"
  },
  {
   "k": "12:51:19",
@@ -1760,6 +1841,15 @@
   "not": ""
  },
  {
+  "k": "13:7:15",
+  "lem": "هاد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "13:9:1",
   "lem": "عالِم",
   "karar": "ilahi",
@@ -1854,6 +1944,15 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "elle",
   "not": ""
+ },
+ {
+  "k": "13:33:39",
+  "lem": "هاد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "'fe-mâ lehû min hâd' emsali",
+  "tur": "ek55"
  },
  {
   "k": "13:34:7",
@@ -2072,6 +2171,24 @@
   "not": ""
  },
  {
+  "k": "15:10:7",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "15:13:7",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "15:18:7",
   "lem": "مُبِين",
   "karar": "degil",
@@ -2248,6 +2365,15 @@
   "not": ""
  },
  {
+  "k": "16:21:3",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "16:22:7",
   "lem": "آخِر",
   "karar": "degil",
@@ -2256,12 +2382,30 @@
   "not": ""
  },
  {
+  "k": "16:24:9",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "16:28:16",
   "lem": "عَلِيم",
   "karar": "ilahi",
   "kural": "'inne/enne' haberi",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "16:29:8",
+  "lem": "مُتَكَبِّر",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "16:30:16",
@@ -2560,12 +2704,30 @@
   "not": ""
  },
  {
+  "k": "17:5:4",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "17:7:11",
   "lem": "آخِر",
   "karar": "degil",
   "kural": "'fi'l-âxira' emsali",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "17:7:18",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "17:9:9",
@@ -2728,6 +2890,15 @@
   "not": ""
  },
  {
+  "k": "17:51:13",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "17:51:25",
   "lem": "قَرِيب",
   "karar": "degil",
@@ -2750,6 +2921,15 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "elle",
   "not": ""
+ },
+ {
+  "k": "17:59:10",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "17:60:25",
@@ -3016,6 +3196,15 @@
   "not": ""
  },
  {
+  "k": "18:48:9",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "18:49:27",
   "lem": "أَحَد",
   "karar": "degil",
@@ -3032,12 +3221,30 @@
   "not": ""
  },
  {
+  "k": "18:55:15",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "18:58:2",
   "lem": "غَفُور",
   "karar": "ilahi",
   "kural": "lafzın haberi",
   "kaynak": "elle",
   "not": "'ve rabbuke'l-ğafûru'"
+ },
+ {
+  "k": "18:79:13",
+  "lem": "مَلِك",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "18:80:5",
@@ -3096,6 +3303,15 @@
   "not": ""
  },
  {
+  "k": "19:15:9",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "19:18:4",
   "lem": "رَحْمٰن",
   "karar": "ilahi",
@@ -3120,6 +3336,15 @@
   "not": ""
  },
  {
+  "k": "19:31:11",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "19:32:1",
   "lem": "بَرّ",
   "karar": "degil",
@@ -3142,6 +3367,15 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "19:33:9",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "19:38:11",
@@ -3222,6 +3456,15 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "19:66:8",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "19:69:9",
@@ -3320,6 +3563,15 @@
   "not": ""
  },
  {
+  "k": "20:21:7",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "20:35:4",
   "lem": "بَصِير",
   "karar": "ilahi",
@@ -3334,6 +3586,24 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "20:51:5",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "20:65:9",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "20:71:9",
@@ -3384,6 +3654,24 @@
   "not": ""
  },
  {
+  "k": "20:111:3",
+  "lem": "حَيّ",
+  "karar": "ilahi",
+  "kural": "bağımsız ad göndergesi Allah",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "20:111:4",
+  "lem": "قَيُّوم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad göndergesi Allah",
+  "kaynak": "elle",
+  "not": "el-hayy'ın sıfatı",
+  "tur": "ek55"
+ },
+ {
   "k": "20:112:6",
   "lem": "مُؤْمِن",
   "karar": "degil",
@@ -3416,6 +3704,15 @@
   "not": ""
  },
  {
+  "k": "20:133:13",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "21:4:9",
   "lem": "سَمِيع",
   "karar": "ilahi",
@@ -3432,12 +3729,30 @@
   "not": "zamir; gönderge rabb"
  },
  {
+  "k": "21:5:14",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "21:26:3",
   "lem": "رَحْمٰن",
   "karar": "ilahi",
   "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "21:30:16",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "21:36:15",
@@ -3534,6 +3849,15 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "21:104:9",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "21:109:9",
@@ -3662,6 +3986,15 @@
   "kural": "''ve'llâhu X' kuralı",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "22:54:16",
+  "lem": "هاد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "22:59:6",
@@ -3880,6 +4213,15 @@
   "not": "'fe-tebârake'llâhu ahsenu'l-xâliqîn' — çoğul tamlama (37:125 emsali; sınır vakası)"
  },
  {
+  "k": "23:24:26",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "23:33:9",
   "lem": "آخِر",
   "karar": "degil",
@@ -3912,12 +4254,39 @@
   "not": ""
  },
  {
+  "k": "23:68:10",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "23:74:5",
   "lem": "آخِر",
   "karar": "degil",
   "kural": "'fi'l-âxira' emsali",
   "kaynak": "oto",
   "not": ""
+ },
+ {
+  "k": "23:81:6",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "23:83:12",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "23:92:1",
@@ -4448,6 +4817,15 @@
   "not": ""
  },
  {
+  "k": "25:5:3",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "25:6:11",
   "lem": "غَفُور",
   "karar": "ilahi",
@@ -4534,6 +4912,15 @@
   "kural": "''ve kâna'llâhu X' lafzın haberi",
   "kaynak": "elle",
   "not": "'ve kâne rabbuke' — 'rabb' ile"
+ },
+ {
+  "k": "25:58:3",
+  "lem": "حَيّ",
+  "karar": "ilahi",
+  "kural": "bağımsız ad göndergesi Allah",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "25:58:13",
@@ -4680,6 +5067,15 @@
   "not": ""
  },
  {
+  "k": "26:26:5",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "26:30:5",
   "lem": "مُبِين",
   "karar": "degil",
@@ -4718,6 +5114,15 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "elle",
   "not": ""
+ },
+ {
+  "k": "26:51:10",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "26:51:11",
@@ -4872,6 +5277,15 @@
   "not": ""
  },
  {
+  "k": "26:137:5",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "26:139:10",
   "lem": "مُؤْمِن",
   "karar": "degil",
@@ -4944,6 +5358,15 @@
   "not": ""
  },
  {
+  "k": "26:184:5",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "26:190:8",
   "lem": "مُؤْمِن",
   "karar": "degil",
@@ -4974,6 +5397,15 @@
   "kural": "esmâ adı esmâ dışı göndergeyle",
   "kaynak": "elle",
   "not": ""
+ },
+ {
+  "k": "26:196:4",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "26:197:7",
@@ -5248,6 +5680,15 @@
   "not": ""
  },
  {
+  "k": "27:68:12",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "27:75:10",
   "lem": "مُبِين",
   "karar": "degil",
@@ -5384,6 +5825,24 @@
   "not": ""
  },
  {
+  "k": "28:36:17",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "28:43:10",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "28:47:18",
   "lem": "مُؤْمِن",
   "karar": "degil",
@@ -5406,6 +5865,15 @@
   "kural": "lafzın haberi",
   "kaynak": "elle",
   "not": "'kunnâ nahnu'l-vârisîn' — azamet çoğulu (sınır vakası)"
+ },
+ {
+  "k": "28:70:10",
+  "lem": "أَوَّل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
  },
  {
   "k": "28:70:11",
@@ -5696,6 +6164,24 @@
   "not": ""
  },
  {
+  "k": "30:19:2",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
+  "k": "30:19:8",
+  "lem": "حَيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "",
+  "tur": "ek55"
+ },
+ {
   "k": "30:22:13",
   "lem": "عالِم",
   "karar": "degil",
@@ -5742,6 +6228,15 @@
   "kural": "lafzın haberi",
   "kaynak": "elle",
   "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "30:53:3",
+  "lem": "هاد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuz; muhatap elçi",
+  "tur": "ek55"
  },
  {
   "k": "30:54:23",
