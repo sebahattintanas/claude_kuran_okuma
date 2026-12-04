@@ -90,3 +90,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 
 23. **Aday 435 kapı testi koşuldu (2026-12-04, tek koşu; denetçi ön onayı "KOŞULABİLİR").** 5 / 35 kavram anlamlı:
     hüküm (merkez), ilim, hidâyet, 'abd kökü (orta), Rab (çeper). **Kapı AÇIK**; H3 test edilebilir. Ön-kayıt §8.12.
+
+24. **Denetçi sırası (2026-12-05) — "Denetçi sırasıyla ilerleyelim".** Sıra sapmaları `ONKAYIT_435_ek.md` §8.1 ve
+    `ONKAYIT_esma_katmanlari.md` §8.13'e yazıldı. Sıra: tanım kararları → 1P protokolü → betikler tek commit'te
+    dondurma + ön okuma → Ek A (K0) + Ek C → H1-H4 (yerel rapor) → 1P turu → Ek B → toplu test.

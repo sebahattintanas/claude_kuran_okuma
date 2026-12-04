@@ -272,6 +272,13 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - Denetçinin koşu öncesi yöntem notları (hüküm: KOŞULABİLİR): ayrık medyanda iki yönlü p tutucudur; null tokenları bağımsız çeker, pasaj içinde kümelenen kavramlarda p iyimser olabilir (ölçülmedi); lafız tokenları (mesafe 0) havuzdadır, 'yakın' yönünde tutucu, 'uzak' yönünde biraz cömert; köksüz kelimeler havuz dışıdır. Ayrıntı: `notlar/DENETIM_esma_suzgec_2026-12-04.md`, Denetim 3.
 - Ek A / B / C koşulmadı. H1-H4 koşulmadı.
 
+### 8.13 Sıra sapmaları ve koşu düzeni (2026-12-05; denetim 4, kullanıcı onayı)
+
+- Kapı testinin eklerden ve 1P turundan önce koşulması `ONKAYIT_435_ek.md` §6'dan sapmadır; orada §8.1'e yazıldı.
+- **"Tur sonu toplu testle birlikte" ifadesinden ayrılma:** H1-H4 toplu test aşaması beklenmeden koşulabilir; bu durumda sonuç yalnız **"yerel, α = 0,0125; nihai hüküm global paydayı bekliyor"** diye raporlanır, 'desteklendi / doğrulandı' denmez. `TAM_OKUMA_SONU_LISTESI` sırası (K → O → E → T) bu test için öne alınmış olur; O2 (Yûsuf'ta 'rabb' = efendi) onarımı beklemededir — `r` bayrağı ön-kayıtta LEM ile tanımlı olduğundan tanım değişmez, sınır olarak raporlanır.
+- **Koşu düzeni (denetçi önerisi):** tanımsız noktalar kullanıcı kararıyla §8.14'te sabitlenir → 1P protokolü yazılır → H1-H4, Ek A (K0), Ek C betikleri tek commit'te dondurulur, denetçi koşudan önce okur → koşu: önce Ek A + Ek C, sonra H1-H4 → 1P turu → Ek B K1-K3 → toplu testte nihai hüküm.
+- Bayat notlar (düzeltme değil, işaret): belge başlığındaki "Durum: TASLAK" ve §5 H2'deki "(listede 2 isim var)" notu dondurma öncesinden kalmadır; geçerli olan §9 (donduruldu) ve §4.3.1'dir (celâl 14 lemma).
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

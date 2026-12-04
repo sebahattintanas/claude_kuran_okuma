@@ -34,4 +34,10 @@ Tam okuma biter → süzgeç → geriye dönük e_el turu → süzgeç doğrulam
 Bu belgenin commit hash'i: **0793015** (2026-10-09 11:15 +0300; içerik o commit'teki hâliyle birebir aynı — yalnız bu satır sonradan dolduruldu). İçerik bundan sonra değiştirilmez; sapma §8'e.
 
 ## 8. Sapmalar
-(boş)
+### 8.1 Sıra sapmaları (2026-12-05; bağımsız denetim 4'ün bulgusu, kullanıcı onayı "Denetçi sırasıyla ilerleyelim")
+
+- **(i) Birincil test eklerden ve 1P turundan önce koşuldu.** §6 "tanrısal 1P işaret turu → aday 435 yeniden testi: birincil + Ek A/B/C" der. Birincil (kapı) testi 2026-12-04'te tek başına koşuldu (`ONKAYIT_esma_katmanlari.md` §8.11-§8.12; 5 / 35 anlamlı, kapı açık). 1P turu yapılmadı, Ek A / B / C koşulmadı.
+- **(ii) Ek C'nin birincil teste dönük kolu eksik.** §4 "Birincil ve tüm ikincil sonuçlar iki kez verilir: (i) tüm aralıklar, (ii) nakarat sınırlılar hariç" der; birincil yalnız (i) ile yayımlandı. Kapı kararını değiştirmez (§1); (ii) kolu Ek A / C betiğiyle birlikte koşulacak.
+- **(iii) Ek ikiye bölünüyor.** 1P gerektirmeyen Ek A (K0 düzeyi) ve Ek C, H1-H4'ten ÖNCE koşulur; Ek B'nin K1-K3 katmanları 1P turundan sonraya kalır.
+- **Etki ve önlem:** kapı sonucu bilinirken ekler koşulacak. Ekler mekanik ve kilitlidir; betikleri H1-H4 betikleriyle aynı commit'te SHA ile dondurulur ve koşudan önce bağımsız denetçice okunur. 1P turu elle yapıldığı için: kapalı işaret protokolü önceden yazılır, turu test sonuçlarını görmemiş ayrı bir ajan yapar.
+- Tohum ve permütasyon: birincil testle aynı (10.000; 20261204), §1 gereği.
