@@ -216,6 +216,13 @@ Hiçbir H testi koşulmadan verildi. Karar sırasında görülen tek veri sûre 
 - Karışıklık matrisi ve uyuşmayan 77 token: `ciktilar/esma_suzgec_dogrulama.json` (geliştirme kümesi: `esma_suzgec_gelistirme.json`).
 - Not: doğrulama kör değildi (§8.2).
 
+### 8.8 `e_el` bütün korpusta tamamlandı (2026-12-04)
+
+- 804 geriye dönük karar `betikler/esma_el.py`'ye işlendi (`yamalar/esma_el_geriye_donuk_1_9_32.txt`); `esma_kayit.py` sûre 1 ve 9-32 için koşuldu. `tablolar/esma_kayit.json`: **6236 ayet · 2203 esmâ tokeni · ilâhî 1063 · değil 1140 · kararsız 0**.
+- **Okuma döneminden eksik 6 karar bulundu** (4:17:19, 4:17:20, 4:39:15, 4:109:18, 8:40:8, 8:40:10): geliştirme kümesinde karar girilmemiş, `e_el` = ? kalmıştı. Emsalle karara bağlandı (`yamalar/esma_el_eksik6.txt`; ilâhî 5, değil 1). Bu 6 token §8.4'teki geliştirme rakamlarına (1387 token) dahil DEĞİLDİ; doğrulama kümesinde de değildir, §8.7 sonucunu etkilemez.
+- Sayım mutabakatı: geliştirme 1387 + 6 = 1393 · doğrulama 804 + 6 (2:1-20) = 810 · toplam 2203.
+- H1-H4 koşulmadı.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

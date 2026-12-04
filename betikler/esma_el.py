@@ -1777,4 +1777,841 @@ KARAR = {
     '8:74:13': 'degil',  # 'ulâ'ike humu'l-mu'minûne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
     '8:74:18': 'degil',  # 've rizqun kerîm' — esmâ adı esmâ dışı göndergeyle → degil (rızkın sıfatı)
     '8:75:22': 'ilahi',  # 'inna'llâhe bi-kulli şey'in 'alîm' — 'inne/enne' haberi → ilahi (Allah)
+    # geriye dönük tur — sûre 1 ve 9-32 (804 token; ön-kayıt §4.2 doğrulama kümesi, §8.6; kaynak yamalar/esma_dogrulama/)
+    # sure 1 (geriye dönük)
+    '1:1:3':     'ilahi', # lafzın sıfatı → ilahi
+    '1:1:4':     'ilahi', # lafzın sıfatı → ilahi
+    '1:3:1':     'ilahi', # lafzın sıfatı → ilahi — 1:2 lafzının sıfat dizisi
+    '1:3:2':     'ilahi', # lafzın sıfatı → ilahi — 1:2 lafzının sıfat dizisi
+    # sure 9 (geriye dönük)
+    '9:4:13':    'degil', # olumsuz nekre ehad → degil
+    '9:5:25':    'ilahi', # 'inne/enne' haberi → ilahi
+    '9:5:26':    'ilahi', # 'inne/enne' haberi → ilahi
+    '9:6:2':     'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '9:10:4':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '9:13:11':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '9:13:20':   'degil', # çoğul insan göndergeli → degil
+    '9:14:11':   'degil', # çoğul insan göndergeli → degil
+    '9:15:10':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:15:11':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:16:19':   'degil', # çoğul insan göndergeli → degil
+    '9:16:22':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:18:9':    'degil', # 'fi'l-âxira' emsali → degil
+    '9:19:11':   'degil', # 'fi'l-âxira' emsali → degil
+    '9:23:8':    'degil', # çoğul insan göndergeli → degil
+    '9:26:8':    'degil', # çoğul insan göndergeli → degil
+    '9:27:11':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:27:12':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:28:26':   'ilahi', # 'inne/enne' haberi → ilahi
+    '9:28:27':   'ilahi', # 'inne/enne' haberi → ilahi
+    '9:29:8':    'degil', # 'fi'l-âxira' emsali → degil
+    '9:32:4':    'degil', # esmâ adı esmâ dışı göndergeyle → degil — Allah'ın nuru, izafet (61:8 emsali)
+    '9:32:12':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — Allah'ın nuru, izafet (61:8 emsali)
+    '9:38:20':   'degil', # 'fi'l-âxira' emsali → degil
+    '9:38:26':   'degil', # 'fi'l-âxira' emsali → degil
+    '9:39:16':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:40:42':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:40:43':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:42:4':    'degil', # esmâ adı esmâ dışı göndergeyle → degil — yakın kazanç
+    '9:44:7':    'degil', # 'fi'l-âxira' emsali → degil
+    '9:44:13':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:45:8':    'degil', # 'fi'l-âxira' emsali → degil
+    '9:47:16':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:51:10':   'ilahi', # lafzın haberi → ilahi — 'huve mevlânâ'
+    '9:51:14':   'degil', # çoğul insan göndergeli → degil
+    '9:60:21':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:60:22':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:61:15':   'degil', # çoğul insan göndergeli → degil
+    '9:62:12':   'degil', # çoğul insan göndergeli → degil
+    '9:69:29':   'degil', # 'fi'l-âxira' emsali → degil
+    '9:71:1':    'degil', # çoğul insan göndergeli → degil
+    '9:71:4':    'degil', # çoğul insan göndergeli → degil
+    '9:71:23':   'ilahi', # 'inne/enne' haberi → ilahi
+    '9:71:24':   'ilahi', # 'inne/enne' haberi → ilahi
+    '9:72:3':    'degil', # çoğul insan göndergeli → degil
+    '9:74:38':   'degil', # 'fi'l-âxira' emsali → degil
+    '9:74:44':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası (2:107 emsali)
+    '9:74:46':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası (2:107 emsali)
+    '9:79:5':    'degil', # çoğul insan göndergeli → degil
+    '9:83:21':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '9:84:4':    'degil', # olumsuz nekre ehad → degil
+    '9:91:25':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:91:26':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:93:7':    'degil', # çoğul insan göndergeli → degil
+    '9:94:24':   'ilahi', # bağımsız ad, göndergesi Allah → ilahi — ''âlimi'l-ğaybi ve'ş-şehâde'
+    '9:97:15':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:97:16':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:98:15':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:98:16':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:99:7':    'degil', # 'fi'l-âxira' emsali → degil
+    '9:99:26':   'ilahi', # 'inne/enne' haberi → ilahi
+    '9:99:27':   'ilahi', # 'inne/enne' haberi → ilahi
+    '9:100:2':   'degil', # çoğul insan göndergeli → degil
+    '9:100:5':   'degil', # çoğul insan göndergeli → degil
+    '9:102:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    '9:102:17':  'ilahi', # 'inne/enne' haberi → ilahi
+    '9:103:15':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:103:16':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:104:15':  'ilahi', # 'inne/enne' haberi → ilahi
+    '9:104:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    '9:105:7':   'degil', # çoğul insan göndergeli → degil
+    '9:105:10':  'ilahi', # bağımsız ad, göndergesi Allah → ilahi — ''âlimi'l-ğaybi ve'ş-şehâde'
+    '9:106:11':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:106:12':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:107:8':   'degil', # çoğul insan göndergeli → degil
+    '9:108:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '9:110:14':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:110:15':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '9:111:5':   'degil', # çoğul insan göndergeli → degil
+    '9:112:16':  'degil', # çoğul insan göndergeli → degil
+    '9:114:22':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — İbrâhîm
+    '9:115:18':  'ilahi', # 'inne/enne' haberi → ilahi
+    '9:116:15':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası (2:107 emsali)
+    '9:116:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası (2:107 emsali)
+    '9:117:7':   'degil', # çoğul insan göndergeli → degil
+    '9:117:26':  'ilahi', # 'inne/enne' haberi → ilahi — zamir; gönderge 'tâbe'nin faili lafız
+    '9:117:27':  'ilahi', # 'inne/enne' haberi → ilahi — zamir; gönderge 'tâbe'nin faili lafız
+    '9:118:30':  'ilahi', # 'inne/enne' haberi → ilahi
+    '9:118:31':  'ilahi', # 'inne/enne' haberi → ilahi
+    '9:122:3':   'degil', # çoğul insan göndergeli → degil
+    '9:127:12':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '9:128:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — elçinin nitelikleri
+    '9:128:12':  'degil', # çoğul insan göndergeli → degil
+    '9:128:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — elçinin nitelikleri
+    '9:128:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — elçinin nitelikleri
+    # sure 10 (geriye dönük)
+    '10:1:5':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:2:26':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:5:7':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:10:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:10:8':   'degil', # 'fi'l-âxira' emsali → degil
+    '10:22:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:22:41':  'degil', # çoğul insan göndergeli → degil
+    '10:25:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:29:3':   'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi
+    '10:30:10':  'ilahi', # lafzın sıfatı → ilahi — 'ila'llâhi mevlâhumu'l-haqq'
+    '10:31:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:31:19':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:36:15':  'ilahi', # 'inne/enne' haberi → ilahi
+    '10:46:12':  'ilahi', # lafzın haberi → ilahi — 'summe'llâhu şehîdun'
+    '10:57:14':  'degil', # çoğul insan göndergeli → degil
+    '10:61:42':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:62:3':   'degil', # çoğul insan göndergeli → degil
+    '10:64:7':   'degil', # 'fi'l-âxira' emsali → degil
+    '10:65:9':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '10:65:10':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '10:68:7':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '10:76:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:78:16':  'degil', # çoğul insan göndergeli → degil
+    '10:79:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '10:87:16':  'degil', # çoğul insan göndergeli → degil
+    '10:99:15':  'degil', # çoğul insan göndergeli → degil
+    '10:103:10': 'degil', # çoğul insan göndergeli → degil
+    '10:104:26': 'degil', # çoğul insan göndergeli → degil
+    '10:107:23': 'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '10:107:24': 'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '10:108:22': 'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 11 (geriye dönük)
+    '11:1:9':    'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'min ledun hakîmin xabîr'
+    '11:1:10':   'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'min ledun hakîmin xabîr'
+    '11:3:25':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:4:8':    'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '11:5:17':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:6:16':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:7:31':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:11:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:12:27':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '11:16:6':   'degil', # 'fi'l-âxira' emsali → degil
+    '11:19:9':   'degil', # 'fi'l-âxira' emsali → degil
+    '11:20:14':  'degil', # çoğul insan göndergeli → degil
+    '11:22:5':   'degil', # 'fi'l-âxira' emsali → degil
+    '11:24:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:24:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:25:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:41:10':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:41:11':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:48:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:53:15':  'degil', # çoğul insan göndergeli → degil
+    '11:57:21':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:59:11':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:61:26':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:61:27':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:64:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:66:17':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:66:18':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:69:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:69:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:73:13':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:73:14':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:75:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — İbrâhîm
+    '11:81:17':  'degil', # olumsuz nekre ehad → degil
+    '11:81:29':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:84:26':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:86:7':   'degil', # çoğul insan göndergeli → degil
+    '11:86:11':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:87:19':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — Şu'ayb'a söylenen
+    '11:90:8':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:90:9':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:91:18':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:92:15':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:93:19':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — Şu'ayb'ın sözü: 'innî me'akum raqîb'
+    '11:96:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '11:103:8':  'degil', # 'fi'l-âxira' emsali → degil
+    '11:111:10': 'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:112:12': 'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '11:113:14': 'degil', # çoğul insan göndergeli → degil
+    '11:120:17': 'degil', # çoğul insan göndergeli → degil
+    # sure 12 (geriye dönük)
+    '12:1:5':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:4:8':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:5:15':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:6:24':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:6:25':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:8:15':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:17:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:19:14':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '12:30:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:30:18':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:31:32':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:34:9':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:34:10':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:36:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:37:24':  'degil', # 'fi'l-âxira' emsali → degil
+    '12:39:9':   'ilahi', # lafzın sıfatı → ilahi
+    '12:41:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:43:2':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:44:8':   'degil', # çoğul insan göndergeli → degil
+    '12:50:2':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:50:22':  'ilahi', # 'inne/enne' haberi → ilahi — inne rabbî … 'alîm
+    '12:51:19':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:53:14':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:53:15':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:54:2':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:55:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:55:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:57:2':   'degil', # 'fi'l-âxira' emsali → degil
+    '12:66:24':  'ilahi', # lafzın haberi → ilahi — 'Allâhu 'alâ mâ neqûlu vekîl'
+    '12:72:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:76:20':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:76:33':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — 'fevqa kulli zî 'ilmin 'alîm' — nekre, gönderge genel; ONAYA AÇIK
+    '12:78:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:78:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:78:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:80:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:83:17':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:83:18':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:88:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:93:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:96:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '12:98:8':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:98:9':   'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:100:40': 'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:100:45': 'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:100:46': 'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi 'rabb' ya da Allah'a dönen zamir
+    '12:101:14': 'ilahi', # lafzın haberi → ilahi — 'ente veliyyî' — hitap zamiri, gönderge 'fâtıra's-semâvâti ve'l-ard'
+    '12:101:17': 'degil', # 'fi'l-âxira' emsali → degil
+    '12:103:6':  'degil', # çoğul insan göndergeli → degil
+    '12:109:24': 'degil', # 'fi'l-âxira' emsali → degil
+    # sure 13 (geriye dönük)
+    '13:7:15':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '13:9:1':    'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 13:8 lafzının ad dizisi (64:18 emsali)
+    '13:9:4':    'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 13:8 lafzının ad dizisi (64:18 emsali)
+    '13:16:12':  'degil', # çoğul insan göndergeli → degil
+    '13:16:23':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '13:16:28':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '13:16:40':  'ilahi', # lafzın haberi → ilahi
+    '13:16:45':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '13:24:1':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '13:26:14':  'degil', # 'fi'l-âxira' emsali → degil
+    '13:30:17':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '13:31:40':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '13:33:22':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '13:33:39':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — 'fe-mâ lehû min hâd' emsali
+    '13:34:7':   'degil', # 'fi'l-âxira' emsali → degil
+    '13:37:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '13:43:9':   'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi
+    # sure 14 (geriye dönük)
+    '14:1:10':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:1:15':   'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'sırâti'l-'azîzi'l-hamîd'
+    '14:1:16':   'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'sırâti'l-'azîzi'l-hamîd'
+    '14:3:6':    'degil', # 'fi'l-âxira' emsali → degil
+    '14:4:18':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '14:4:19':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '14:5:11':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:5:21':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:8:12':   'ilahi', # 'inne/enne' haberi → ilahi
+    '14:8:13':   'ilahi', # 'inne/enne' haberi → ilahi
+    '14:10:33':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:11:29':  'degil', # çoğul insan göndergeli → degil
+    '14:15:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:20:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:23:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:27:11':  'degil', # 'fi'l-âxira' emsali → degil
+    '14:36:14':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi hitap zamiri / 'rabb'
+    '14:36:15':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi hitap zamiri / 'rabb'
+    '14:39:12':  'ilahi', # 'inne/enne' haberi → ilahi — 'inne' ismi hitap zamiri / 'rabb'
+    '14:41:5':   'degil', # çoğul insan göndergeli → degil
+    '14:44:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '14:47:9':   'ilahi', # 'inne/enne' haberi → ilahi
+    '14:48:10':  'ilahi', # lafzın sıfatı → ilahi
+    # sure 15 (geriye dönük)
+    '15:1:6':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '15:10:7':   'degil', # çoğul insan göndergeli → degil
+    '15:13:7':   'degil', # çoğul insan göndergeli → degil
+    '15:18:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '15:23:6':   'ilahi', # lafzın haberi → ilahi — 'nahnu'l-vârisûn' — azamet çoğulu, konuşan Allah (56:59 emsali; sınır vakası)
+    '15:25:6':   'ilahi', # 'inne/enne' haberi → ilahi
+    '15:25:7':   'ilahi', # 'inne/enne' haberi → ilahi
+    '15:28:6':   'ilahi', # 'inne/enne' haberi → ilahi
+    '15:46:2':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '15:49:5':   'ilahi', # 'inne/enne' haberi → ilahi
+    '15:49:6':   'ilahi', # 'inne/enne' haberi → ilahi
+    '15:52:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '15:53:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '15:65:11':  'degil', # olumsuz nekre ehad → degil
+    '15:77:5':   'degil', # çoğul insan göndergeli → degil
+    '15:79:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '15:86:4':   'ilahi', # 'inne/enne' haberi → ilahi
+    '15:86:5':   'ilahi', # 'inne/enne' haberi → ilahi
+    '15:88:15':  'degil', # çoğul insan göndergeli → degil
+    '15:89:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 16 (geriye dönük)
+    '16:4:8':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:7:13':   'ilahi', # 'inne/enne' haberi → ilahi
+    '16:7:14':   'ilahi', # 'inne/enne' haberi → ilahi
+    '16:18:9':   'ilahi', # 'inne/enne' haberi → ilahi
+    '16:18:10':  'ilahi', # 'inne/enne' haberi → ilahi
+    '16:21:3':   'degil', # çoğul insan göndergeli → degil
+    '16:22:7':   'degil', # 'fi'l-âxira' emsali → degil
+    '16:24:9':   'degil', # çoğul insan göndergeli → degil
+    '16:28:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    '16:29:8':   'degil', # çoğul insan göndergeli → degil
+    '16:30:16':  'degil', # 'fi'l-âxira' emsali → degil
+    '16:32:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:35:32':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:41:14':  'degil', # 'fi'l-âxira' emsali → degil
+    '16:47:7':   'ilahi', # 'inne/enne' haberi → ilahi
+    '16:47:8':   'ilahi', # 'inne/enne' haberi → ilahi
+    '16:58:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:60:4':   'degil', # 'fi'l-âxira' emsali → degil
+    '16:60:11':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '16:60:12':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız
+    '16:63:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:70:19':  'ilahi', # 'inne/enne' haberi → ilahi
+    '16:70:20':  'ilahi', # 'inne/enne' haberi → ilahi
+    '16:76:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:76:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:77:19':  'ilahi', # 'inne/enne' haberi → ilahi
+    '16:82:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:84:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:89:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:89:12':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:97:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:103:16': 'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:107:7':  'degil', # 'fi'l-âxira' emsali → degil
+    '16:109:5':  'degil', # 'fi'l-âxira' emsali → degil
+    '16:110:17': 'ilahi', # 'inne/enne' haberi → ilahi
+    '16:110:18': 'ilahi', # 'inne/enne' haberi → ilahi
+    '16:115:21': 'ilahi', # 'inne/enne' haberi → ilahi
+    '16:115:22': 'ilahi', # 'inne/enne' haberi → ilahi
+    '16:119:18': 'ilahi', # 'inne/enne' haberi → ilahi
+    '16:119:19': 'ilahi', # 'inne/enne' haberi → ilahi
+    '16:121:1':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '16:122:7':  'degil', # 'fi'l-âxira' emsali → degil
+    # sure 17 (geriye dönük)
+    '17:1:20':   'ilahi', # 'inne/enne' haberi → ilahi — zamir; gönderge Allah
+    '17:1:21':   'ilahi', # 'inne/enne' haberi → ilahi — zamir; gönderge Allah
+    '17:2:12':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '17:3:9':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:4:13':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:5:4':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:7:11':   'degil', # 'fi'l-âxira' emsali → degil
+    '17:7:18':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:9:9':    'degil', # çoğul insan göndergeli → degil
+    '17:9:16':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:10:5':   'degil', # 'fi'l-âxira' emsali → degil
+    '17:14:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:17:12':  'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi — 'kefâ bi-rabbike' — 'rabb' ile
+    '17:17:13':  'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi — 'kefâ bi-rabbike' — 'rabb' ile
+    '17:19:3':   'degil', # 'fi'l-âxira' emsali → degil
+    '17:19:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:21:7':   'degil', # 'fi'l-âxira' emsali → degil
+    '17:23:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:23:25':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:25:12':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:30:11':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:30:12':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:31:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:33:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:43:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:44:20':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:44:21':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:45:10':  'degil', # 'fi'l-âxira' emsali → degil
+    '17:51:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:51:25':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:53:16':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:54:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:59:10':  'degil', # çoğul insan göndergeli → degil
+    '17:60:25':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:65:9':   'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi — 'kefâ bi-rabbike' — 'rabb' ile
+    '17:66:14':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:67:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:68:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:68:15':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '17:70:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:72:8':   'degil', # 'fi'l-âxira' emsali → degil
+    '17:75:12':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '17:80:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:82:8':   'degil', # çoğul insan göndergeli → degil
+    '17:86:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '17:87:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '17:96:4':   'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi
+    '17:96:10':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:96:11':  'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '17:97:11':  'degil', # çoğul insan göndergeli → degil
+    '17:104:11': 'degil', # 'fi'l-âxira' emsali → degil
+    '17:110:6':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '17:111:17': 'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    # sure 18 (geriye dönük)
+    '18:2:8':    'degil', # çoğul insan göndergeli → degil
+    '18:17:33':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '18:19:22':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '18:19:38':  'degil', # olumsuz nekre ehad → degil
+    '18:22:28':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '18:22:33':  'degil', # olumsuz nekre ehad → degil
+    '18:26:18':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '18:26:23':  'degil', # olumsuz nekre ehad → degil
+    '18:32:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '18:38:8':   'degil', # olumsuz nekre ehad → degil
+    '18:42:19':  'degil', # olumsuz nekre ehad → degil
+    '18:45:23':  'ilahi', # ''ve kâna'llâhu X' lafzın haberi → ilahi
+    '18:47:11':  'degil', # olumsuz nekre ehad → degil
+    '18:48:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '18:49:27':  'degil', # olumsuz nekre ehad → degil
+    '18:50:18':  'degil', # çoğul insan göndergeli → degil
+    '18:55:15':  'degil', # çoğul insan göndergeli → degil
+    '18:58:2':   'ilahi', # lafzın haberi → ilahi — 've rabbuke'l-ğafûru'
+    '18:79:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '18:80:5':   'degil', # çoğul insan göndergeli → degil
+    '18:102:9':  'degil', # çoğul insan göndergeli → degil
+    '18:110:24': 'degil', # olumsuz nekre ehad → degil
+    # sure 19 (geriye dönük)
+    '19:5:13':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:14:1':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:14:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:15:1':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:15:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:18:4':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:26:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:26:13':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:31:11':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:32:1':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:32:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:33:1':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:33:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:38:11':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:44:8':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:45:8':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:45:11':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:47:2':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:50:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:57:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:58:26':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:61:5':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:62:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:66:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '19:69:9':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:75:8':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:78:6':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:85:5':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:87:8':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:88:3':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:91:3':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:92:3':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:93:9':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:96:8':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '19:98:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 20 (geriye dönük)
+    '20:5:1':    'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '20:21:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:35:4':   'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '20:47:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:51:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:65:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:71:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:75:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:82:2':   'ilahi', # 'inne/enne' haberi → ilahi
+    '20:90:13':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '20:108:9':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '20:109:9':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '20:111:3':  'ilahi', # bağımsız ad göndergesi Allah → ilahi
+    '20:111:4':  'ilahi', # bağımsız ad göndergesi Allah → ilahi — el-hayy'ın sıfatı
+    '20:112:6':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:114:3':  'ilahi', # lafzın sıfatı → ilahi — fe-te'âla'llâhu'l-meliku'l-haqq
+    '20:125:8':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '20:127:10': 'degil', # 'fi'l-âxira' emsali → degil
+    '20:133:13': 'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 21 (geriye dönük)
+    '21:4:9':    'ilahi', # lafzın haberi → ilahi — zamir; gönderge rabb
+    '21:4:10':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge rabb
+    '21:5:14':   'degil', # çoğul insan göndergeli → degil
+    '21:26:3':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '21:30:16':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:36:15':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '21:42:7':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '21:51:9':   'ilahi', # lafzın haberi → ilahi — 'kunnâ … 'âlimîn' — azamet çoğulu, konuşan Allah (sınır vakası)
+    '21:54:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:58:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:63:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:69:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:80:10':  'degil', # çoğul insan göndergeli → degil
+    '21:81:14':  'ilahi', # lafzın haberi → ilahi — 'kunnâ … 'âlimîn' — azamet çoğulu, konuşan Allah (sınır vakası)
+    '21:88:8':   'degil', # çoğul insan göndergeli → degil
+    '21:89:11':  'ilahi', # lafzın haberi → ilahi — 'ente xayru'l-vârisîn' — hitap; çoğul tamlama (37:125 emsali; sınır vakası)
+    '21:94:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:104:9':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:109:9':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '21:112:6':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    # sure 22 (geriye dönük)
+    '22:6:13':   'ilahi', # 'inne/enne' haberi → ilahi
+    '22:11:21':  'degil', # 'fi'l-âxira' emsali → degil
+    '22:11:25':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '22:13:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '22:15:10':  'degil', # 'fi'l-âxira' emsali → degil
+    '22:17:22':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:24:9':   'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'sırâti'l-hamîd'
+    '22:39:10':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:40:34':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:40:35':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:49:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '22:50:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '22:52:26':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '22:52:27':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '22:54:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:59:6':   'ilahi', # 'inne/enne' haberi → ilahi
+    '22:59:7':   'ilahi', # 'inne/enne' haberi → ilahi
+    '22:60:15':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:60:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:61:14':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:61:15':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:62:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:62:17':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:63:14':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:63:15':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:64:11':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:64:12':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:65:26':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:65:27':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:71:18':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '22:74:8':   'ilahi', # 'inne/enne' haberi → ilahi
+    '22:74:9':   'ilahi', # 'inne/enne' haberi → ilahi
+    '22:75:10':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:75:11':  'ilahi', # 'inne/enne' haberi → ilahi
+    '22:78:27':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '22:78:30':  'degil', # çoğul insan göndergeli → degil
+    '22:78:40':  'ilahi', # lafzın haberi → ilahi — 'huve mevlâkum'
+    '22:78:42':  'ilahi', # 'ni'me'nin övüleni → ilahi — 'fe-ni'me'l-mevlâ ve ni'me'n-nasîr' (3:173 emsali; kural adı onaya açık)
+    '22:78:44':  'ilahi', # 'ni'me'nin övüleni → ilahi — 'fe-ni'me'l-mevlâ ve ni'me'n-nasîr' (3:173 emsali; kural adı onaya açık)
+    # sure 23 (geriye dönük)
+    '23:1:3':    'degil', # çoğul insan göndergeli → degil
+    '23:10:3':   'degil', # çoğul insan göndergeli → degil
+    '23:14:21':  'ilahi', # lafzın haberi → ilahi — 'fe-tebârake'llâhu ahsenu'l-xâliqîn' — çoğul tamlama (37:125 emsali; sınır vakası)
+    '23:24:26':  'degil', # çoğul insan göndergeli → degil
+    '23:33:9':   'degil', # 'fi'l-âxira' emsali → degil
+    '23:38:12':  'degil', # çoğul insan göndergeli → degil
+    '23:45:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '23:51:11':  'ilahi', # 'inne/enne' haberi → ilahi
+    '23:68:10':  'degil', # çoğul insan göndergeli → degil
+    '23:74:5':   'degil', # 'fi'l-âxira' emsali → degil
+    '23:81:6':   'degil', # çoğul insan göndergeli → degil
+    '23:83:12':  'degil', # çoğul insan göndergeli → degil
+    '23:92:1':   'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 23:91 lafzının ad dizisi (64:18 emsali)
+    '23:99:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '23:116:3':  'ilahi', # lafzın sıfatı → ilahi — fe-te'âla'llâhu'l-meliku'l-haqq
+    '23:116:11': 'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 24 (geriye dönük)
+    '24:2:21':   'degil', # 'fi'l-âxira' emsali → degil
+    '24:2:26':   'degil', # çoğul insan göndergeli → degil
+    '24:3:18':   'degil', # çoğul insan göndergeli → degil
+    '24:4:8':    'degil', # çoğul insan göndergeli → degil
+    '24:5:10':   'ilahi', # 'inne/enne' haberi → ilahi
+    '24:5:11':   'ilahi', # 'inne/enne' haberi → ilahi
+    '24:6:7':    'degil', # çoğul insan göndergeli → degil
+    '24:6:11':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:10:8':   'ilahi', # 'inne/enne' haberi → ilahi
+    '24:10:9':   'ilahi', # 'inne/enne' haberi → ilahi
+    '24:12:5':   'degil', # çoğul insan göndergeli → degil
+    '24:12:12':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:13:5':   'degil', # çoğul insan göndergeli → degil
+    '24:13:9':   'degil', # çoğul insan göndergeli → degil
+    '24:14:8':   'degil', # 'fi'l-âxira' emsali → degil
+    '24:17:9':   'degil', # çoğul insan göndergeli → degil
+    '24:18:6':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:18:7':   'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:19:15':  'degil', # 'fi'l-âxira' emsali → degil
+    '24:20:8':   'ilahi', # 'inne/enne' haberi → ilahi
+    '24:20:9':   'ilahi', # 'inne/enne' haberi → ilahi
+    '24:21:25':  'degil', # olumsuz nekre ehad → degil
+    '24:21:33':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:21:34':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:22:25':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:22:26':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:23:10':  'degil', # 'fi'l-âxira' emsali → degil
+    '24:25:11':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:26:16':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:28:5':   'degil', # olumsuz nekre ehad → degil
+    '24:28:22':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:30:2':   'degil', # çoğul insan göndergeli → degil
+    '24:30:13':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:31:76':  'degil', # çoğul insan göndergeli → degil
+    '24:32:16':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:32:17':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:33:47':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:33:48':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:35:2':   'ilahi', # lafzın haberi → ilahi — 'Allâhu nûru's-semâvâti ve'l-ard'
+    '24:35:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:35:33':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:35:35':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:35:38':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:35:48':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:40:29':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:40:33':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:41:19':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:45:31':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:47:15':  'degil', # çoğul insan göndergeli → degil
+    '24:51:4':   'degil', # çoğul insan göndergeli → degil
+    '24:53:15':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:54:23':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '24:58:48':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:58:49':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:59:18':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:59:19':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:60:22':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:60:23':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '24:62:2':   'degil', # çoğul insan göndergeli → degil
+    '24:62:38':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:62:39':  'ilahi', # 'inne/enne' haberi → ilahi
+    '24:64:22':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    # sure 25 (geriye dönük)
+    '25:5:3':    'degil', # çoğul insan göndergeli → degil
+    '25:6:11':   'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '25:6:12':   'ilahi', # 'inne/enne' haberi → ilahi — 'kâne' aracılı (alt sınıf)
+    '25:18:12':  'degil', # çoğul insan göndergeli → degil
+    '25:19:15':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '25:20:20':  'ilahi', # ''ve kâna'llâhu X' lafzın haberi → ilahi — 've kâne rabbuke' — 'rabb' ile
+    '25:21:19':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '25:26:4':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '25:31:11':  'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi — 'kefâ bi-rabbike' / 'kefâ bihî'
+    '25:43:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '25:52:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '25:54:12':  'ilahi', # ''ve kâna'llâhu X' lafzın haberi → ilahi — 've kâne rabbuke' — 'rabb' ile
+    '25:58:3':   'ilahi', # bağımsız ad göndergesi Allah → ilahi
+    '25:58:13':  'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi — 'kefâ bi-rabbike' / 'kefâ bihî'
+    '25:59:14':  'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '25:59:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — 'fe's'el bihî xabîrâ' — nekre, gönderge tartışmalı; ONAYA AÇIK
+    '25:60:5':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '25:60:8':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '25:63:2':   'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '25:63:12':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '25:70:15':  'ilahi', # ''ve kâna'llâhu X' lafzın haberi → ilahi
+    '25:70:16':  'ilahi', # ''ve kâna'llâhu X' lafzın haberi → ilahi
+    '25:72:9':   'degil', # çoğul insan göndergeli → degil
+    '25:75:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 26 (geriye dönük)
+    '26:2:4':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:3:6':    'degil', # çoğul insan göndergeli → degil
+    '26:5:6':    'ilahi', # bağımsız ad, göndergesi Allah (aday 1019) → ilahi
+    '26:7:11':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:8:8':    'degil', # çoğul insan göndergeli → degil
+    '26:9:4':    'ilahi', # 'inne/enne' haberi → ilahi
+    '26:9:5':    'ilahi', # 'inne/enne' haberi → ilahi
+    '26:26:5':   'degil', # çoğul insan göndergeli → degil
+    '26:30:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:32:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:34:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:37:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:49:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:51:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:51:11':  'degil', # çoğul insan göndergeli → degil
+    '26:58:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:67:8':   'degil', # çoğul insan göndergeli → degil
+    '26:68:4':   'ilahi', # 'inne/enne' haberi → ilahi
+    '26:68:5':   'ilahi', # 'inne/enne' haberi → ilahi
+    '26:84:6':   'degil', # çoğul insan göndergeli → degil
+    '26:85:3':   'degil', # çoğul insan göndergeli → degil
+    '26:97:6':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:102:7':  'degil', # çoğul insan göndergeli → degil
+    '26:103:8':  'degil', # çoğul insan göndergeli → degil
+    '26:104:4':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:104:5':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:114:4':  'degil', # çoğul insan göndergeli → degil
+    '26:115:5':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:118:9':  'degil', # çoğul insan göndergeli → degil
+    '26:121:8':  'degil', # çoğul insan göndergeli → degil
+    '26:122:4':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:122:5':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:130:4':  'degil', # çoğul insan göndergeli → degil
+    '26:137:5':  'degil', # çoğul insan göndergeli → degil
+    '26:139:10': 'degil', # çoğul insan göndergeli → degil
+    '26:140:4':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:140:5':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:158:10': 'degil', # çoğul insan göndergeli → degil
+    '26:159:4':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:159:5':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:174:8':  'degil', # çoğul insan göndergeli → degil
+    '26:175:4':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:175:5':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:184:5':  'degil', # çoğul insan göndergeli → degil
+    '26:190:8':  'degil', # çoğul insan göndergeli → degil
+    '26:191:4':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:191:5':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:195:3':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '26:196:4':  'degil', # çoğul insan göndergeli → degil
+    '26:197:7':  'degil', # çoğul insan göndergeli → degil
+    '26:199:6':  'degil', # çoğul insan göndergeli → degil
+    '26:215:6':  'degil', # çoğul insan göndergeli → degil
+    '26:217:3':  'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'tevekkel 'ale'l-'azîzi'r-rahîm'
+    '26:217:4':  'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'tevekkel 'ale'l-'azîzi'r-rahîm'
+    '26:220:3':  'ilahi', # 'inne/enne' haberi → ilahi
+    '26:220:4':  'ilahi', # 'inne/enne' haberi → ilahi
+    # sure 27 (geriye dönük)
+    '27:1:6':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:2:3':    'degil', # çoğul insan göndergeli → degil
+    '27:3:7':    'degil', # 'fi'l-âxira' emsali → degil
+    '27:4:5':    'degil', # 'fi'l-âxira' emsali → degil
+    '27:5:8':    'degil', # 'fi'l-âxira' emsali → degil
+    '27:6:6':    'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'min ledun hakîmin 'alîm'
+    '27:6:7':    'ilahi', # bağımsız ad, göndergesi Allah → ilahi — 'min ledun hakîmin 'alîm'
+    '27:9:5':    'ilahi', # lafzın sıfatı → ilahi — ene'llâhu'l-'azîzu'l-hakîm
+    '27:9:6':    'ilahi', # lafzın sıfatı → ilahi — ene'llâhu'l-'azîzu'l-hakîm
+    '27:11:10':  'ilahi', # 'inne/enne' haberi → ilahi
+    '27:11:11':  'ilahi', # 'inne/enne' haberi → ilahi
+    '27:13:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:15:15':  'degil', # çoğul insan göndergeli → degil
+    '27:16:18':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:21:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:29:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:30:7':   'ilahi', # lafzın sıfatı → ilahi
+    '27:30:8':   'ilahi', # lafzın sıfatı → ilahi
+    '27:34:3':   'degil', # çoğul insan göndergeli → degil
+    '27:34:9':   'degil', # çoğul insan göndergeli → degil
+    '27:39:15':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:40:37':  'ilahi', # 'inne/enne' haberi → ilahi
+    '27:40:38':  'ilahi', # 'inne/enne' haberi → ilahi
+    '27:49:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:59:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:63:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:66:5':   'degil', # 'fi'l-âxira' emsali → degil
+    '27:68:12':  'degil', # çoğul insan göndergeli → degil
+    '27:75:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:77:4':   'degil', # çoğul insan göndergeli → degil
+    '27:78:7':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '27:78:8':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '27:79:7':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '27:88:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    # sure 28 (geriye dönük)
+    '28:2:4':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:5:12':   'degil', # çoğul insan göndergeli → degil
+    '28:10:17':  'degil', # çoğul insan göndergeli → degil
+    '28:15:38':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:16:12':  'ilahi', # 'inne/enne' haberi → ilahi
+    '28:16:13':  'ilahi', # 'inne/enne' haberi → ilahi
+    '28:18:16':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:19:24':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:23:27':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:26:9':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:28:15':  'ilahi', # ''ve'llâhu X' kuralı → ilahi
+    '28:36:17':  'degil', # çoğul insan göndergeli → degil
+    '28:43:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:47:18':  'degil', # çoğul insan göndergeli → degil
+    '28:55:11':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:58:17':  'ilahi', # lafzın haberi → ilahi — 'kunnâ nahnu'l-vârisîn' — azamet çoğulu (sınır vakası)
+    '28:70:10':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:70:11':  'degil', # 'fi'l-âxira' emsali → degil
+    '28:75:5':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '28:77:6':   'degil', # 'fi'l-âxira' emsali → degil
+    '28:83:3':   'degil', # 'fi'l-âxira' emsali → degil
+    '28:85:19':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 29 (geriye dönük)
+    '29:5:11':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '29:5:12':   'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '29:6:8':    'ilahi', # 'inne/enne' haberi → ilahi
+    '29:18:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '29:20:13':  'degil', # 'fi'l-âxira' emsali → degil
+    '29:20:19':  'ilahi', # 'inne/enne' haberi → ilahi
+    '29:22:15':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '29:22:17':  'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '29:26:11':  'ilahi', # 'inne/enne' haberi → ilahi
+    '29:26:12':  'ilahi', # 'inne/enne' haberi → ilahi
+    '29:27:16':  'degil', # 'fi'l-âxira' emsali → degil
+    '29:28:12':  'degil', # olumsuz nekre ehad → degil
+    '29:36:11':  'degil', # 'fi'l-âxira' emsali → degil
+    '29:41:7':   'degil', # çoğul insan göndergeli → degil
+    '29:42:11':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '29:42:12':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '29:43:8':   'degil', # çoğul insan göndergeli → degil
+    '29:44:10':  'degil', # çoğul insan göndergeli → degil
+    '29:50:16':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '29:52:6':   'ilahi', # 'kefâ bi'llâhi X' temyizi → ilahi
+    '29:60:11':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '29:60:12':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '29:62:14':  'ilahi', # 'inne/enne' haberi → ilahi
+    '29:64:10':  'degil', # 'fi'l-âxira' emsali → degil
+    '29:65:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # sure 30 (geriye dönük)
+    '30:4:12':   'degil', # çoğul insan göndergeli → degil
+    '30:5:7':    'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '30:5:8':    'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '30:7:2':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '30:7:8':    'degil', # 'fi'l-âxira' emsali → degil
+    '30:16:7':   'degil', # 'fi'l-âxira' emsali → degil
+    '30:19:2':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '30:19:8':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '30:22:13':  'degil', # çoğul insan göndergeli → degil
+    '30:27:17':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '30:27:18':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '30:41:4':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '30:47:18':  'degil', # çoğul insan göndergeli → degil
+    '30:50:19':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '30:53:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuz; muhatap elçi
+    '30:54:23':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '30:54:24':  'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    # sure 31 (geriye dönük)
+    '31:2:4':    'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '31:4:7':    'degil', # 'fi'l-âxira' emsali → degil
+    '31:9:7':    'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '31:9:8':    'ilahi', # lafzın haberi → ilahi — zamir; gönderge lafız / rabb
+    '31:10:27':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '31:11:14':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '31:12:17':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:12:18':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:16:23':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:16:24':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:23:13':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:26:9':   'ilahi', # 'inne/enne' haberi → ilahi
+    '31:26:10':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:27:20':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:27:21':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:28:10':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:28:11':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:29:25':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:30:15':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:30:16':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:31:19':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '31:32:13':  'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    '31:34:26':  'ilahi', # 'inne/enne' haberi → ilahi
+    '31:34:27':  'ilahi', # 'inne/enne' haberi → ilahi
+    # sure 32 (geriye dönük)
+    '32:4:20':   'degil', # esmâ adı esmâ dışı göndergeyle → degil — olumsuzlanan başkası
+    '32:6:2':    'ilahi', # lafzın haberi → ilahi — 'zâlike 'âlimu'l-ğaybi …' — işaret adının haberi, gönderge Allah
+    '32:6:5':    'ilahi', # lafzın haberi → ilahi — 'zâlike 'âlimu'l-ğaybi …' — işaret adının haberi, gönderge Allah
+    '32:6:6':    'ilahi', # lafzın haberi → ilahi — 'zâlike 'âlimu'l-ğaybi …' — işaret adının haberi, gönderge Allah
+    '32:18:3':   'degil', # esmâ adı esmâ dışı göndergeyle → degil
+    # okuma döneminden eksik kalan 6 karar (2026-12-04; tam okuma sonu taramasında bulundu, emsalle)
+    '4:17:19':   'ilahi',  # 've kâna'llâhu 'alîmen hakîmâ' — 've kâna'llâhu X' lafzın haberi → ilahi
+    '4:17:20':   'ilahi',  # aynı terkip — 've kâna'llâhu X' lafzın haberi → ilahi
+    '4:39:15':   'ilahi',  # 've kâna'llâhu bihim 'alîmâ' — 've kâna'llâhu X' lafzın haberi → ilahi
+    '4:109:18':  'degil',  # 'em men yekûnu 'aleyhim vekîlâ' — esmâ adı esmâ dışı göndergeyle → degil (Allah dışı vekil sorusu)
+    '8:40:8':    'ilahi',  # 'ni'me'l-mevlâ' — 'ni'me'nin övüleni → ilahi (3:173 emsali)
+    '8:40:10':   'ilahi',  # 've ni'me'n-nasîr' — 'ni'me'nin övüleni → ilahi (3:173 emsali)
 }

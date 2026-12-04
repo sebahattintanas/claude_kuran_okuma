@@ -62,3 +62,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 17. **Süzgeç doğrulaması (2026-12-04, tek koşu).** Doğrulama kümesi 810 token (755 sayımı yanlıştı; 55 eksik el
     kararı tamamlandı — ön-kayıt §8.6). κ 0,805 · duyarlılık 0,868 (eşik 0,90 — KALDI) · kesinlik 0,907 · mühür
     uyumu 0,906. Hüküm: **ana tanım `e_el`**; `e_suzgec` yalnız duyarlılık kolu (§8.7).
+
+18. **`e_el` tamamlandı (2026-12-04).** 804 geriye dönük karar işlendi; okuma döneminden eksik kalan 6 karar
+    (4:17:19-20, 4:39:15, 4:109:18, 8:40:8, 8:40:10) emsalle girildi — kullanıcı gözden geçirmesine açık.
+    Kayıt: 6236 ayet, 2203 token, ilâhî 1063, değil 1140 (ön-kayıt §8.8). Kullanıcı talimatı: bundan sonraki
+    işlemlerde bağımsız denetçi eşlik eder.

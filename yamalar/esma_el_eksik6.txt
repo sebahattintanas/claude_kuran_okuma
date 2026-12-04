@@ -1,0 +1,7 @@
+    # okuma döneminden eksik kalan 6 karar (2026-12-04; tam okuma sonu taramasında bulundu, emsalle)
+    '4:17:19':   'ilahi',  # 've kâna'llâhu 'alîmen hakîmâ' — 've kâna'llâhu X' lafzın haberi → ilahi
+    '4:17:20':   'ilahi',  # aynı terkip — 've kâna'llâhu X' lafzın haberi → ilahi
+    '4:39:15':   'ilahi',  # 've kâna'llâhu bihim 'alîmâ' — 've kâna'llâhu X' lafzın haberi → ilahi
+    '4:109:18':  'degil',  # 'em men yekûnu 'aleyhim vekîlâ' — esmâ adı esmâ dışı göndergeyle → degil (Allah dışı vekil sorusu)
+    '8:40:8':    'ilahi',  # 'ni'me'l-mevlâ' — 'ni'me'nin övüleni → ilahi (3:173 emsali)
+    '8:40:10':   'ilahi',  # 've ni'me'n-nasîr' — 'ni'me'nin övüleni → ilahi (3:173 emsali)
