@@ -1,0 +1,5994 @@
+[
+ {
+  "k": "1:1:3",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "1:1:4",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "1:3:1",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": "1:2 lafzının sıfat dizisi"
+ },
+ {
+  "k": "1:3:2",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": "1:2 lafzının sıfat dizisi"
+ },
+ {
+  "k": "9:4:13",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:5:25",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:5:26",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:6:2",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:10:4",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:13:20",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:14:11",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:15:10",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:15:11",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:16:19",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:16:22",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:18:9",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:19:11",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:23:8",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:26:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:27:11",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:27:12",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:28:26",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:28:27",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:29:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:32:4",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "Allah'ın nuru, izafet (61:8 emsali)"
+ },
+ {
+  "k": "9:32:12",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "Allah'ın nuru, izafet (61:8 emsali)"
+ },
+ {
+  "k": "9:38:20",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:38:26",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:39:16",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "9:40:42",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:40:43",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:42:4",
+  "lem": "قَرِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "yakın kazanç"
+ },
+ {
+  "k": "9:44:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:44:13",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:45:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:47:16",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:51:10",
+  "lem": "مَوْلَى",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'huve mevlânâ'"
+ },
+ {
+  "k": "9:51:14",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:60:21",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:60:22",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:61:15",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:62:12",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:69:29",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:71:1",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:71:4",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:71:23",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:71:24",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:72:3",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:74:38",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:74:44",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası (2:107 emsali)"
+ },
+ {
+  "k": "9:74:46",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası (2:107 emsali)"
+ },
+ {
+  "k": "9:79:5",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:84:4",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:91:25",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:91:26",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:93:7",
+  "lem": "غَنِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "9:94:24",
+  "lem": "عالِم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "''âlimi'l-ğaybi ve'ş-şehâde'"
+ },
+ {
+  "k": "9:97:15",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:97:16",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:98:15",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:98:16",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:99:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:99:26",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:99:27",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:100:5",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:102:16",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:102:17",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:103:15",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:103:16",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:104:15",
+  "lem": "تَوّاب",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "9:104:16",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "9:105:7",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:105:10",
+  "lem": "عالِم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "''âlimi'l-ğaybi ve'ş-şehâde'"
+ },
+ {
+  "k": "9:106:11",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:106:12",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:107:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:110:14",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:110:15",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:111:5",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:112:16",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:114:22",
+  "lem": "حَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "İbrâhîm"
+ },
+ {
+  "k": "9:115:18",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "9:116:15",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası (2:107 emsali)"
+ },
+ {
+  "k": "9:116:17",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası (2:107 emsali)"
+ },
+ {
+  "k": "9:117:7",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:117:26",
+  "lem": "رَءُوف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge 'tâbe'nin faili lafız"
+ },
+ {
+  "k": "9:117:27",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge 'tâbe'nin faili lafız"
+ },
+ {
+  "k": "9:118:30",
+  "lem": "تَوّاب",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "9:118:31",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "9:122:3",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:127:12",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:128:6",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "elçinin nitelikleri"
+ },
+ {
+  "k": "9:128:12",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "9:128:13",
+  "lem": "رَءُوف",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "elçinin nitelikleri"
+ },
+ {
+  "k": "9:128:14",
+  "lem": "رَحِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "elçinin nitelikleri"
+ },
+ {
+  "k": "10:1:5",
+  "lem": "حَكِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:2:26",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:5:7",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:10:7",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:10:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:22:5",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:22:41",
+  "lem": "شاكِر",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:25:5",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:29:3",
+  "lem": "شَهِيد",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:30:10",
+  "lem": "مَوْلَى",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": "'ila'llâhi mevlâhumu'l-haqq'"
+ },
+ {
+  "k": "10:36:15",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:46:12",
+  "lem": "شَهِيد",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'summe'llâhu şehîdun'"
+ },
+ {
+  "k": "10:57:14",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:61:42",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:62:3",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:64:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:65:9",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "10:65:10",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "10:68:7",
+  "lem": "غَنِيّ",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "10:76:10",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:78:16",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:79:6",
+  "lem": "عَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "10:87:16",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:99:15",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:103:10",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:104:26",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "10:107:23",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "10:107:24",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "10:108:22",
+  "lem": "وَكِيل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:1:9",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'min ledun hakîmin xabîr'"
+ },
+ {
+  "k": "11:1:10",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'min ledun hakîmin xabîr'"
+ },
+ {
+  "k": "11:3:25",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:4:8",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "11:5:17",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:6:16",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:7:31",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:11:10",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:12:27",
+  "lem": "وَكِيل",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:16:6",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:19:9",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:20:14",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:22:5",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:24:5",
+  "lem": "بَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:24:6",
+  "lem": "سَمِيع",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:25:9",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:41:10",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:41:11",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:48:4",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:53:15",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:57:21",
+  "lem": "حَفِيظ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:59:11",
+  "lem": "جَبّار",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:61:26",
+  "lem": "قَرِيب",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:61:27",
+  "lem": "مُجِيب",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:64:17",
+  "lem": "قَرِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:66:17",
+  "lem": "قَوِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:66:18",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:69:7",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:69:9",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:73:13",
+  "lem": "حَمِيد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:73:14",
+  "lem": "مَجِيد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:75:3",
+  "lem": "حَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "İbrâhîm"
+ },
+ {
+  "k": "11:81:17",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:81:29",
+  "lem": "قَرِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:84:26",
+  "lem": "مُحِيط",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:86:7",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:86:11",
+  "lem": "حَفِيظ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:87:19",
+  "lem": "حَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "Şu'ayb'a söylenen"
+ },
+ {
+  "k": "11:90:8",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:90:9",
+  "lem": "وَدُود",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:91:18",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:92:15",
+  "lem": "مُحِيط",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:93:19",
+  "lem": "رَقِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "Şu'ayb'ın sözü: 'innî me'akum raqîb'"
+ },
+ {
+  "k": "11:96:6",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "11:103:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:111:10",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:112:12",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "11:113:14",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "11:120:17",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:1:5",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:4:8",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:5:15",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:6:24",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:6:25",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:8:15",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:17:14",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:19:14",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:30:6",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:30:18",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:31:32",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:34:9",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:34:10",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:36:6",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:37:24",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:39:9",
+  "lem": "قَهّار",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:41:4",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:44:8",
+  "lem": "عالِم",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:51:19",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:53:14",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:53:15",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:54:2",
+  "lem": "مَلِك",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:55:7",
+  "lem": "حَفِيظ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:55:8",
+  "lem": "عَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:57:2",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:66:24",
+  "lem": "وَكِيل",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'Allâhu 'alâ mâ neqûlu vekîl'"
+ },
+ {
+  "k": "12:72:4",
+  "lem": "مَلِك",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:76:20",
+  "lem": "مَلِك",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:76:33",
+  "lem": "عَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "'fevqa kulli zî 'ilmin 'alîm' — nekre, gönderge genel; ONAYA AÇIK"
+ },
+ {
+  "k": "12:78:3",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:78:8",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:78:10",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:80:7",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:83:17",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:83:18",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:88:6",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:93:9",
+  "lem": "بَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:96:9",
+  "lem": "بَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "12:98:8",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:98:9",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:100:40",
+  "lem": "لَطِيف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:100:45",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:100:46",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi 'rabb' ya da Allah'a dönen zamir"
+ },
+ {
+  "k": "12:101:14",
+  "lem": "وَلِيّ",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'ente veliyyî' — hitap zamiri, gönderge 'fâtıra's-semâvâti ve'l-ard'"
+ },
+ {
+  "k": "12:101:17",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:103:6",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "12:109:24",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "13:9:1",
+  "lem": "عالِم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "13:8 lafzının ad dizisi (64:18 emsali)"
+ },
+ {
+  "k": "13:9:4",
+  "lem": "كَبِير",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "13:8 lafzının ad dizisi (64:18 emsali)"
+ },
+ {
+  "k": "13:16:12",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "13:16:23",
+  "lem": "بَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "13:16:28",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "13:16:40",
+  "lem": "خالِق",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "13:16:45",
+  "lem": "قَهّار",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "13:24:1",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "13:26:14",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "13:30:17",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "13:31:40",
+  "lem": "قَرِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "13:33:22",
+  "lem": "ظاهِر",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "13:34:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "13:37:17",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "13:43:9",
+  "lem": "شَهِيد",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:1:10",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:1:15",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'sırâti'l-'azîzi'l-hamîd'"
+ },
+ {
+  "k": "14:1:16",
+  "lem": "حَمِيد",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'sırâti'l-'azîzi'l-hamîd'"
+ },
+ {
+  "k": "14:3:6",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:4:18",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "14:4:19",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "14:5:11",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:5:21",
+  "lem": "شَكُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:8:12",
+  "lem": "غَنِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:8:13",
+  "lem": "حَمِيد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:10:33",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:11:29",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:15:4",
+  "lem": "جَبّار",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:20:5",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:23:17",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:27:11",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:36:14",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi hitap zamiri / 'rabb'"
+ },
+ {
+  "k": "14:36:15",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi hitap zamiri / 'rabb'"
+ },
+ {
+  "k": "14:39:12",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'inne' ismi hitap zamiri / 'rabb'"
+ },
+ {
+  "k": "14:41:5",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:44:13",
+  "lem": "قَرِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "14:47:9",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "14:48:10",
+  "lem": "قَهّار",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:1:6",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:18:7",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:23:6",
+  "lem": "وارِث",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'nahnu'l-vârisûn' — azamet çoğulu, konuşan Allah (56:59 emsali; sınır vakası)"
+ },
+ {
+  "k": "15:25:6",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:25:7",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:28:6",
+  "lem": "خالِق",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:46:2",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "15:49:5",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:49:6",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:52:5",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "15:53:7",
+  "lem": "عَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:65:11",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "15:77:5",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "15:79:5",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:86:4",
+  "lem": "خَلّاق",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:86:5",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "15:88:15",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "15:89:5",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:4:8",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:7:13",
+  "lem": "رَءُوف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:7:14",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:18:9",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:18:10",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:22:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:28:16",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:30:16",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:32:6",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:35:32",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:41:14",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:47:7",
+  "lem": "رَءُوف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:47:8",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:58:3",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:60:4",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:60:11",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "16:60:12",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız"
+ },
+ {
+  "k": "16:63:13",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:70:19",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:70:20",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:76:5",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:76:14",
+  "lem": "مَوْلَى",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:77:19",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:82:6",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:84:6",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:89:6",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:89:12",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:97:9",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:103:16",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:107:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:109:5",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:110:17",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:110:18",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:115:21",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:115:22",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "16:119:18",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:119:19",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:121:1",
+  "lem": "شاكِر",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "16:122:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:1:20",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge Allah"
+ },
+ {
+  "k": "17:1:21",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge Allah"
+ },
+ {
+  "k": "17:2:12",
+  "lem": "وَكِيل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "17:3:9",
+  "lem": "شَكُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:4:13",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:7:11",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:9:9",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:9:16",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:10:5",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:14:7",
+  "lem": "حَسِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:17:12",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": "'kefâ bi-rabbike' — 'rabb' ile"
+ },
+ {
+  "k": "17:17:13",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": "'kefâ bi-rabbike' — 'rabb' ile"
+ },
+ {
+  "k": "17:19:3",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:19:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:21:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:23:13",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:23:25",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:25:12",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:30:11",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:30:12",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:31:13",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:33:14",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:43:6",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:44:20",
+  "lem": "حَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:44:21",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:45:10",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:51:25",
+  "lem": "قَرِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:53:16",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:54:14",
+  "lem": "وَكِيل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:60:25",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:65:9",
+  "lem": "وَكِيل",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": "'kefâ bi-rabbike' — 'rabb' ile"
+ },
+ {
+  "k": "17:66:14",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:67:14",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:68:6",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:68:15",
+  "lem": "وَكِيل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "17:70:7",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:72:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:75:12",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "17:80:14",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:82:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:86:13",
+  "lem": "وَكِيل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "17:87:9",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:96:4",
+  "lem": "شَهِيد",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "17:96:10",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:96:11",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "17:97:11",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:104:11",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:110:6",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "17:111:17",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "18:2:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:17:33",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "18:19:22",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:19:38",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:22:28",
+  "lem": "ظاهِر",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "18:22:33",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:26:18",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "18:26:23",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:32:6",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:38:8",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:42:19",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:45:23",
+  "lem": "مُقْتَدِر",
+  "karar": "ilahi",
+  "kural": "''ve kâna'llâhu X' lafzın haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "18:47:11",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:49:27",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:50:18",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:58:2",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'ve rabbuke'l-ğafûru'"
+ },
+ {
+  "k": "18:80:5",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:102:9",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "18:110:24",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:5:13",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "19:14:1",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:14:5",
+  "lem": "جَبّار",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "19:15:1",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:18:4",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:26:9",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:26:13",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:32:1",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:32:5",
+  "lem": "جَبّار",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "19:33:1",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:38:11",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "19:44:8",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:45:8",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:45:11",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "19:47:2",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:50:9",
+  "lem": "عَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "19:57:3",
+  "lem": "عَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "19:58:26",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:61:5",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:62:6",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:69:9",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:75:8",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:78:6",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:85:5",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:87:8",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:88:3",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:91:3",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:92:3",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:93:9",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:96:8",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "19:98:10",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:5:1",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:35:4",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "20:47:17",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:71:9",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "20:75:3",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:82:2",
+  "lem": "غَفّار",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "20:90:13",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:108:9",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:109:9",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:112:6",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "20:114:3",
+  "lem": "مَلِك",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": "fe-te'âla'llâhu'l-meliku'l-haqq"
+ },
+ {
+  "k": "20:125:8",
+  "lem": "بَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "20:127:10",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "21:4:9",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge rabb"
+ },
+ {
+  "k": "21:4:10",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge rabb"
+ },
+ {
+  "k": "21:26:3",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "21:36:15",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "21:42:7",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "21:51:9",
+  "lem": "عالِم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'kunnâ … 'âlimîn' — azamet çoğulu, konuşan Allah (sınır vakası)"
+ },
+ {
+  "k": "21:54:8",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "21:58:4",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "21:63:4",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "21:69:5",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "21:80:10",
+  "lem": "شاكِر",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "21:81:14",
+  "lem": "عالِم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'kunnâ … 'âlimîn' — azamet çoğulu, konuşan Allah (sınır vakası)"
+ },
+ {
+  "k": "21:88:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "21:89:11",
+  "lem": "وارِث",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'ente xayru'l-vârisîn' — hitap; çoğul tamlama (37:125 emsali; sınır vakası)"
+ },
+ {
+  "k": "21:94:6",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "21:109:9",
+  "lem": "قَرِيب",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "21:112:6",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:6:13",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:11:21",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:11:25",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:13:8",
+  "lem": "مَوْلَى",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:15:10",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:17:22",
+  "lem": "شَهِيد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:24:9",
+  "lem": "حَمِيد",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'sırâti'l-hamîd'"
+ },
+ {
+  "k": "22:39:10",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:40:34",
+  "lem": "قَوِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:40:35",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:49:8",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:50:8",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:52:26",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:52:27",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:59:6",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:59:7",
+  "lem": "حَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:60:15",
+  "lem": "عَفُوّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:60:16",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:61:14",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:61:15",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:62:16",
+  "lem": "عَلِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:62:17",
+  "lem": "كَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:63:14",
+  "lem": "لَطِيف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:63:15",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:64:11",
+  "lem": "غَنِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:64:12",
+  "lem": "حَمِيد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:65:26",
+  "lem": "رَءُوف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:65:27",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:71:18",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "22:74:8",
+  "lem": "قَوِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:74:9",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:75:10",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:75:11",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "22:78:27",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:78:30",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "22:78:40",
+  "lem": "مَوْلَى",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'huve mevlâkum'"
+ },
+ {
+  "k": "22:78:42",
+  "lem": "مَوْلَى",
+  "karar": "ilahi",
+  "kural": "'ni'me'nin övüleni",
+  "kaynak": "elle",
+  "not": "'fe-ni'me'l-mevlâ ve ni'me'n-nasîr' (3:173 emsali; kural adı onaya açık)"
+ },
+ {
+  "k": "22:78:44",
+  "lem": "نَصِير",
+  "karar": "ilahi",
+  "kural": "'ni'me'nin övüleni",
+  "kaynak": "elle",
+  "not": "'fe-ni'me'l-mevlâ ve ni'me'n-nasîr' (3:173 emsali; kural adı onaya açık)"
+ },
+ {
+  "k": "23:1:3",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "23:10:3",
+  "lem": "وارِث",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "23:14:21",
+  "lem": "خالِق",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'fe-tebârake'llâhu ahsenu'l-xâliqîn' — çoğul tamlama (37:125 emsali; sınır vakası)"
+ },
+ {
+  "k": "23:33:9",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "23:38:12",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "23:45:8",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "23:51:11",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "23:74:5",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "23:92:1",
+  "lem": "عالِم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "23:91 lafzının ad dizisi (64:18 emsali)"
+ },
+ {
+  "k": "23:99:4",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "23:116:3",
+  "lem": "مَلِك",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": "fe-te'âla'llâhu'l-meliku'l-haqq"
+ },
+ {
+  "k": "23:116:11",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:2:21",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:2:26",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:3:18",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:4:8",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:5:10",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:5:11",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:6:7",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:6:11",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:10:8",
+  "lem": "تَوّاب",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:10:9",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:12:5",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:12:12",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:13:5",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:13:9",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:14:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:17:9",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:18:6",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:18:7",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:19:15",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:20:8",
+  "lem": "رَءُوف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:20:9",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:21:25",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:21:33",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:21:34",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:22:25",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:22:26",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:23:10",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:25:11",
+  "lem": "مُبِين",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:26:16",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:28:5",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:28:22",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:30:2",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:30:13",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:31:76",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:32:16",
+  "lem": "واسِع",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:32:17",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:33:47",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:33:48",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:35:2",
+  "lem": "نُور",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'Allâhu nûru's-semâvâti ve'l-ard'"
+ },
+ {
+  "k": "24:35:6",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:35:33",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:35:35",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:35:38",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:35:48",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:40:29",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:40:33",
+  "lem": "نُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:41:19",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:45:31",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:47:15",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:51:4",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:53:15",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:54:23",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "24:58:48",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:58:49",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:59:18",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:59:19",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:60:22",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:60:23",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:62:2",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:62:38",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:62:39",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "24:64:22",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:6:11",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "25:6:12",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": "'kâne' aracılı (alt sınıf)"
+ },
+ {
+  "k": "25:18:12",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "25:19:15",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:20:20",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "''ve kâna'llâhu X' lafzın haberi",
+  "kaynak": "elle",
+  "not": "'ve kâne rabbuke' — 'rabb' ile"
+ },
+ {
+  "k": "25:21:19",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:26:4",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "25:31:11",
+  "lem": "نَصِير",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": "'kefâ bi-rabbike' / 'kefâ bihî'"
+ },
+ {
+  "k": "25:43:9",
+  "lem": "وَكِيل",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:52:7",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:54:12",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "''ve kâna'llâhu X' lafzın haberi",
+  "kaynak": "elle",
+  "not": "'ve kâne rabbuke' — 'rabb' ile"
+ },
+ {
+  "k": "25:58:13",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": "'kefâ bi-rabbike' / 'kefâ bihî'"
+ },
+ {
+  "k": "25:59:14",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "25:59:17",
+  "lem": "خَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "'fe's'el bihî xabîrâ' — nekre, gönderge tartışmalı; ONAYA AÇIK"
+ },
+ {
+  "k": "25:60:5",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "25:60:8",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "25:63:2",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "25:63:12",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "25:70:15",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "''ve kâna'llâhu X' lafzın haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:70:16",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "''ve kâna'llâhu X' lafzın haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:72:9",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "25:75:9",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:2:4",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:3:6",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:5:6",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah (aday 1019)",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:7:11",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:8:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:9:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:9:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:30:5",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:32:6",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:34:7",
+  "lem": "عَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:37:4",
+  "lem": "عَلِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:49:9",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:51:11",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:58:3",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:67:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:68:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:68:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:84:6",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:85:3",
+  "lem": "وارِث",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:97:6",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:102:7",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:103:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:104:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:104:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:114:4",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:115:5",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:118:9",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:121:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:122:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:122:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:130:4",
+  "lem": "جَبّار",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:139:10",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:140:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:140:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:158:10",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:159:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:159:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:174:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:175:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:175:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:190:8",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:191:4",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:191:5",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:195:3",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:197:7",
+  "lem": "عَلِيم",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:199:6",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:215:6",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "26:217:3",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'tevekkel 'ale'l-'azîzi'r-rahîm'"
+ },
+ {
+  "k": "26:217:4",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'tevekkel 'ale'l-'azîzi'r-rahîm'"
+ },
+ {
+  "k": "26:220:3",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "26:220:4",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:1:6",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:2:3",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:3:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:4:5",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:5:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:6:6",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'min ledun hakîmin 'alîm'"
+ },
+ {
+  "k": "27:6:7",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "bağımsız ad, göndergesi Allah",
+  "kaynak": "elle",
+  "not": "'min ledun hakîmin 'alîm'"
+ },
+ {
+  "k": "27:9:5",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": "ene'llâhu'l-'azîzu'l-hakîm"
+ },
+ {
+  "k": "27:9:6",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "elle",
+  "not": "ene'llâhu'l-'azîzu'l-hakîm"
+ },
+ {
+  "k": "27:11:10",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:11:11",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:13:8",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:15:15",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:16:18",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:21:9",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:29:8",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:30:7",
+  "lem": "رَحْمٰن",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:30:8",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "lafzın sıfatı",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:34:3",
+  "lem": "مَلِك",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:34:9",
+  "lem": "عَزِيز",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:39:15",
+  "lem": "قَوِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:40:37",
+  "lem": "غَنِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:40:38",
+  "lem": "كَرِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:49:8",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:59:4",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:63:5",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:66:5",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:75:10",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:77:4",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "27:78:7",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "27:78:8",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "27:79:7",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "27:88:16",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:2:4",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:5:12",
+  "lem": "وارِث",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:10:17",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "28:15:38",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:16:12",
+  "lem": "غَفُور",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:16:13",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:18:16",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:19:24",
+  "lem": "جَبّار",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:23:27",
+  "lem": "كَبِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:26:9",
+  "lem": "قَوِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:28:15",
+  "lem": "وَكِيل",
+  "karar": "ilahi",
+  "kural": "''ve'llâhu X' kuralı",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:47:18",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "28:55:11",
+  "lem": "سَلام",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "28:58:17",
+  "lem": "وارِث",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'kunnâ nahnu'l-vârisîn' — azamet çoğulu (sınır vakası)"
+ },
+ {
+  "k": "28:70:11",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "28:75:5",
+  "lem": "شَهِيد",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "28:77:6",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "28:83:3",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "28:85:19",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:5:11",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "29:5:12",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "29:6:8",
+  "lem": "غَنِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:18:13",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:20:13",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:20:19",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:22:15",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "29:22:17",
+  "lem": "نَصِير",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "29:26:11",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:26:12",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:27:16",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:28:12",
+  "lem": "أَحَد",
+  "karar": "degil",
+  "kural": "olumsuz nekre ehad",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:36:11",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:41:7",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:42:11",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "29:42:12",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "29:43:8",
+  "lem": "عالِم",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:44:10",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:50:16",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:52:6",
+  "lem": "شَهِيد",
+  "karar": "ilahi",
+  "kural": "'kefâ bi'llâhi X' temyizi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:60:11",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "29:60:12",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "29:62:14",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "29:64:10",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "29:65:13",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "30:4:12",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "30:5:7",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "30:5:8",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "30:7:2",
+  "lem": "ظاهِر",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "30:7:8",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "30:16:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "30:22:13",
+  "lem": "عالِم",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "30:27:17",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "30:27:18",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "30:41:4",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "30:47:18",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "çoğul insan göndergeli",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "30:50:19",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "30:54:23",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "30:54:24",
+  "lem": "قَدِير",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "31:2:4",
+  "lem": "حَكِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:4:7",
+  "lem": "آخِر",
+  "karar": "degil",
+  "kural": "'fi'l-âxira' emsali",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:9:7",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "31:9:8",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "zamir; gönderge lafız / rabb"
+ },
+ {
+  "k": "31:10:27",
+  "lem": "كَرِيم",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:11:14",
+  "lem": "مُبِين",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:12:17",
+  "lem": "غَنِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:12:18",
+  "lem": "حَمِيد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:16:23",
+  "lem": "لَطِيف",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:16:24",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:23:13",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:26:9",
+  "lem": "غَنِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:26:10",
+  "lem": "حَمِيد",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:27:20",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:27:21",
+  "lem": "حَكِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:28:10",
+  "lem": "سَمِيع",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:28:11",
+  "lem": "بَصِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:29:25",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:30:15",
+  "lem": "عَلِيّ",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:30:16",
+  "lem": "كَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:31:19",
+  "lem": "شَكُور",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": ""
+ },
+ {
+  "k": "31:32:13",
+  "lem": "بَرّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:34:26",
+  "lem": "عَلِيم",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "31:34:27",
+  "lem": "خَبِير",
+  "karar": "ilahi",
+  "kural": "'inne/enne' haberi",
+  "kaynak": "oto",
+  "not": ""
+ },
+ {
+  "k": "32:4:20",
+  "lem": "وَلِيّ",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "elle",
+  "not": "olumsuzlanan başkası"
+ },
+ {
+  "k": "32:6:2",
+  "lem": "عالِم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'zâlike 'âlimu'l-ğaybi …' — işaret adının haberi, gönderge Allah"
+ },
+ {
+  "k": "32:6:5",
+  "lem": "عَزِيز",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'zâlike 'âlimu'l-ğaybi …' — işaret adının haberi, gönderge Allah"
+ },
+ {
+  "k": "32:6:6",
+  "lem": "رَحِيم",
+  "karar": "ilahi",
+  "kural": "lafzın haberi",
+  "kaynak": "elle",
+  "not": "'zâlike 'âlimu'l-ğaybi …' — işaret adının haberi, gönderge Allah"
+ },
+ {
+  "k": "32:18:3",
+  "lem": "مُؤْمِن",
+  "karar": "degil",
+  "kural": "esmâ adı esmâ dışı göndergeyle",
+  "kaynak": "oto",
+  "not": ""
+ }
+]
