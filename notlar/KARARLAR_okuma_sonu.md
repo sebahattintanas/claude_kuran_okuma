@@ -87,3 +87,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 22. **Aday 435 kapı testinin tanımı (2026-12-04) — "Onaylı".** 35 ad `bulgu_allah_gradyan.json`'dan aynen; konum-eşli
     null D = 20 (duyarlılık 10, 40); 10.000 perm; iki yönlü p; Bonferroni 0,05 / 35. Ön-kayıt §8.11. Denetçi betiği
     koşudan önce okur.
+
+23. **Aday 435 kapı testi koşuldu (2026-12-04, tek koşu; denetçi ön onayı "KOŞULABİLİR").** 5 / 35 kavram anlamlı:
+    hüküm (merkez), ilim, hidâyet, 'abd kökü (orta), Rab (çeper). **Kapı AÇIK**; H3 test edilebilir. Ön-kayıt §8.12.

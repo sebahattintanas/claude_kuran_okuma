@@ -37,3 +37,11 @@ Bağımsız ajan 211 / 211 kaydı ayet metniyle okudu: **yanlış 0 · tartışm
 - Değer doğru, kural etiketi yanıltıcı (toplu eşitlemede düzeltilecek): 10:10:8 ve 17:7:11 ('âhir' = son; âhiret değil), 12:4:8 (sayı bileşeni), 19:14:1 ve 19:32:1 (insan sıfatı 'berr'), 16:21:3 (gönderge putlar).
 - **Kapsam sınırı (dondurulmuş liste):** Allah'ı niteleyen bazı çoğul kalıpların lemması 72'lik esmâ setinde yok, bu yüzden sayıma hiç girmiyor: erhamu / hayru'r-râhimîn (12:64, 12:92, 21:83, 23:109, 23:118), hayru / ahkemu'l-hâkimîn (10:109, 11:45, 12:80), hayru'r-râzikîn (22:58, 23:72), le-kâdirûn (23:18, 23:95), hâfizûn (15:9, 21:82), hâsibîn (21:47), fâilîn (21:79, 21:104), münzilîn (23:29), müntekimûn (32:22). Liste SHA ile dondurulduğu için eklenmez; kayıt olarak durur.
 - Yan gözlem: depo kökündeki `esma_kayit.json` bayat (2969 ayet); geçerli olan `tablolar/esma_kayit.json`. JSON'daki lemma dizeleri 35 kayıtta morph.txt ile bayt düzeyinde farklı (Unicode sırası) — birleştirme anahtar (k) üzerinden yapılır, lemma dizesiyle değil.
+
+## Denetim 3 — aday 435 kapı betiği, KOŞUDAN ÖNCE (HEAD 8dd51e1)
+
+Hüküm: **KOŞULABİLİR**. Denetçi gerçek 35 kavramla hiçbir p / null / medyan hesaplamadı (yalnız sayım); sınamalar yapay kümelerle.
+
+- TEMİZ: SHA'lar §8.11 ile aynı; 35 ad aynen çözülüyor, geçiş sayıları eski dosyayla birebir; medyan tanımı, dilim ataması, havuz, iki örnekleme dalı, p yönleri, eşik, kapı ve bant mantığı, tohumlama doğru; eski `anlamlilik_konum_esli` mantığıyla yapay girdide eşdeğer.
+- Yapay yanlış pozitif oranı (200 sahte küme, p ≤ 0,05): 0,010 – 0,050 → nominal düzeyi aşmıyor, tutucu. Yapay güç: lafza yapışık küme 'yakın', uzak küme 'uzak', p tabanda.
+- DÜŞÜK: çıktı cwd'ye yazılıyor (elle `ciktilar/`a taşındı); `null_medyan` ve `yon` alanları np.median kullanıyor (yalnız betimleyici); ayrık medyanda iki yönlü p tutucu; 10.000 permle en küçük p ≈ 0,0002, anlamlılık için ilgili kuyrukta en çok 6 null medyanı; lafız tokenları (2699, mesafe 0) havuzda; köksüz 27.161 kelime havuz dışı; null bağımsız çekim varsayar — kümelenmiş kavramlarda p iyimser olabilir (ölçülmedi); akış sûre sınırı tanımıyor (tanımda yazılı).

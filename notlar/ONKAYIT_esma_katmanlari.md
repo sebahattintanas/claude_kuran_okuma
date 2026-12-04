@@ -254,6 +254,24 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - **Körlük notu:** aynı null 2026-08-06'da 40 kavramlık başka bir listeyle (2000 perm, tek yönlü) koşuldu ve sonucu biliniyor (yakın: hudûd, takvâ, ilim, hidâyet; uzak: Rab, tekzîb, insân); o listenin 16 adı bu 35'le örtüşür. Ayrıca bugün aracın çalıştığını denemek için eski işlevle iki kavram (hudûd, ilim) koşuldu; çıkan sayılar Ağustos kaydıyla aynıydı. Kapı testi bu yüzden kör değildir.
 - Ek A / B / C (`ONKAYIT_435_ek.md`) ikincildir, bu koşuda yoktur; tanrısal 1P turu sonradan.
 
+### 8.12 §4.4 kapı testi sonucu — KAPI AÇIK (2026-12-04, tek koşu; betik koşudan önce bağımsız denetçice okundu)
+
+35 kavramdan **5'i** iki yönlü p ≤ 0,00143 (Bonferroni 0,05 / 35) ile anlamlı kaldı (D = 20, 10.000 perm):
+
+| kavram | n | medyan | null medyanı | yön | p (D=20) | bant | D=10 | D=40 |
+|---|---|---|---|---|---|---|---|---|
+| hüküm | 186 | 4 | 8 | yakın | 0,0002 | merkez | 0,0002 | 0,0002 |
+| ilim | 778 | 6 | 10 | yakın | 0,0002 | orta | 0,0002 | 0,0002 |
+| hidâyet | 307 | 7 | 11 | yakın | 0,0006 | orta | 0,0004 | 0,0004 |
+| عبد (kök) | 275 | 8 | 14 | yakın | 0,0002 | orta | 0,0018 | 0,0002 |
+| Rab | 975 | 23 | 15 | uzak | 0,0002 | çeper | 0,0002 | 0,0002 |
+
+- **Kapı açıktır; H3 test edilebilir.** Bant hesabına yalnız bu 5 kavram girer (§4.4). Çeper bandını tek başına Rab kavramı, merkez bandını tek başına hüküm kavramı taşır — H3 yorumlanırken bu darlık yazılır.
+- Duyarlılık: 'عبد' kökü D = 10'da eşiği geçmez (0,0018) → **kırılgan**; öteki dördü üç dilim sayısında da anlamlı.
+- **Kapıdan geçemeyenler (30):** eşiğe en yakınlar tekzib 0,0020 · غفر 0,0028 · insan 0,0032 · hudûd 0,0052 (n = 14; D = 10'da 0,0002) · âyet 0,018. Düz null ile 'yakın / uzak' etiketi taşıyan öteki kavramlar konum-eşli null altında ayrışmıyor. Tam tablo: `ciktilar/aday435_kapi.json`.
+- Denetçinin koşu öncesi yöntem notları (hüküm: KOŞULABİLİR): ayrık medyanda iki yönlü p tutucudur; null tokenları bağımsız çeker, pasaj içinde kümelenen kavramlarda p iyimser olabilir (ölçülmedi); lafız tokenları (mesafe 0) havuzdadır, 'yakın' yönünde tutucu, 'uzak' yönünde biraz cömert; köksüz kelimeler havuz dışıdır. Ayrıntı: `notlar/DENETIM_esma_suzgec_2026-12-04.md`, Denetim 3.
+- Ek A / B / C koşulmadı. H1-H4 koşulmadı.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)
