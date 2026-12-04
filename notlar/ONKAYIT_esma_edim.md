@@ -1,6 +1,7 @@
 # EK ÖN-KAYIT — Esmânın insan edimine bağlanması (edim sınıfı)
 
-**Durum:** TASLAK. Betik yazıldı ve yalnız dışlanan sekiz ayette denendi; korpus sayımı yapılmadı.
+**Durum:** DONDURULDU (2026-12-04, kullanıcı onayı). Keşif kümesinde iki keşif koşusu yapıldı (§8.0);
+doğrulama kümesi hiç koşulmadı.
 **Yazıldığı an:** 2026-12-04, tam okuma bittikten sonra (6236 / 6236), taban commit 82f580b.
 **İlişki:** `notlar/ONKAYIT_esma_katmanlari.md` (donduruldu; H1-H4) **değişmez**. Bu dosya ona ek bir
 sınıflama eksenidir; kendi dondurma kaydı olur.
@@ -84,15 +85,32 @@ fiil emirdir (morph IMPV) ve emir fiili ile token arasında morph REM önekli ke
 3:126 ('mine'llâhi'l-'azîzi'l-hakîm' — lafzın sıfatı) dört işaretin hiçbirini taşımıyor; bu ölçütle E0'a
 düşer (G işareti eklendikten sonra da). Gözlemi doğuran ayetlerden ölçütün kapsamadığı tek ayet budur.
 
-## 5. Sınanacaklar
+## 5. Doğrulayıcı soru (tek)
 
-Bu taslakta **doğrulayıcı hipotez yok**; aşağıdakiler aday sorulardır, kullanıcı onayıyla doğrulayıcıya
-alınır ve o zaman global Bonferroni paydasına girer:
-- a) E+ ve E0 tokenlarının ayet sonu (mühür) konumunda bulunma oranı farklı mı?
-- b) E+ ve E0 tokenlarının ton dağılımı (cemâl / denge / celâl; `tablolar/esma_ton.json`) farklı mı?
-- c) E+ payı sûreler arasında ayet sayısına göre beklenenden farklı mı dağılıyor?
+**H-e1 — Edime bağlı ayetlerde celâl tonlu esmâ daha seyrek.**
+- **Birim:** ayet. Evren: doğrulama kümesinde (sûre 1 ve 9–32) en az bir 'ilahi' kararlı esmâ tokenı
+  taşıyan, dışlanmamış ayetler.
+- **Ayet sınıfı:** ayetteki 'ilahi' tokenlardan en az biri E+ ise ayet E+; hepsi E0 ise E0; geri kalanı '?'
+  (ana testte dışarıda).
+- **Sonuç değişkeni:** ayetin 'ilahi' tokenlarından en az biri `tablolar/esma_ton.json`'da 'celâl' tonluysa 1,
+  değilse 0.
+- **İstatistik:** T = uzunluk bantları (≤10, 11-20, 21-30, >30 kelime) üzerinden toplanan, E+ ayetler
+  içindeki celâl'li ayet sayısı.
+- **Null:** E+ / E0 etiketleri bant içinde karıştırılır; 10.000 permütasyon; tohum 20261204.
+- **Yön ve eşik:** tek yönlü (gözlenen T, permütasyon dağılımının alt kuyruğunda); α = 0,05. Bu ek
+  ön-kayıt tur sonu toplu testine katılırsa global Bonferroni paydasıyla da raporlanır; iki sonuç birlikte
+  yazılır.
+- **Güç koşulu:** doğrulama kümesinde E+ ayet sayısı 30'un altındaysa sonuç "güç yetersiz" diye raporlanır.
 
-Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemma dağılımı, sûre dağılımı.
+**Duyarlılık kolları (doğrulayıcı değil, birlikte raporlanır):** Ş geniş tanım; A dar tanım; '?' ayetlerin
+önce E+'ya, sonra E0'a katılması; token düzeyinde sayım; ilahi tokenları yalnız ''azîz' + 'hakîm' çifti olan
+ayetler çıkarılarak yeniden koşu (kalıp etkisi denetimi).
+
+**Betimsel (test değil):** sınıf ve işaret başına ayet / token sayısı; lemma ve sûre dağılımı; ayet sonu
+konumu; bant başına E+ payı.
+
+**Keşiften doğrulayıcıya alınmayanlar:** ayet sonu konumu (keşifte fark görülmedi); sûre dağılımı
+(uzunlukla karışık); insan / öteki varlık ayrımı (ölçütü yok).
 
 ## 6. Tasarım, karar kuralları ve dışlamalar
 
@@ -100,7 +118,10 @@ Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemm
 - **Keşif kümesi:** el kararı bugün var olan sûreler — sûre 2–8 ve 33–114 ('ilahi' 711 token; dışlananlar
   çıkınca kalanı). Burada betik koşulur, sayılar "KEŞİF" etiketiyle raporlanır, ölçüt gerekirse düzeltilir.
   Keşif sonuçları doğrulama sayılmaz.
-- **Dondurma:** keşiften sonra ölçüt ve (seçilirse) doğrulayıcı sorular sabitlenir; §9 doldurulur.
+- **Dondurma:** yapıldı (§9).
+- **El kararları:** doğrulama kümesindeki 749 kelimenin 'ilahi' / 'degil' kararı dondurmadan SONRA, kapalı
+  kural listesiyle ve edim sınıfına bakılmadan verilir; `esma_edim.py --kume dogrulama` ancak bütün
+  kararlar bittikten sonra, bir kez koşulur.
 - **Doğrulama kümesi:** sûre 1 ve 9–32 (557 ayette 749 esmâ kelimesi; el kararı henüz yok). El kararları
   dondurmadan SONRA, kapalı kural listesiyle verilir; ardından betik bir kez koşulur.
 - Bilinen sınır: doğrulama kümesi korpusun bir dilimidir (mushaf sırasıyla 9–32); bütününü temsil ettiği
@@ -165,4 +186,9 @@ Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemm
 
 ## 9. Dondurma kaydı
 
-(doldurulmadı — kullanıcı onayı bekleniyor)
+- Tarih: 2026-12-04. Kullanıcı onayı: "Evet" (ölçüt: dört işaretin §4 tanımları; doğrulayıcı soru: H-e1).
+- `betikler/esma_edim.py` SHA-256: `f4c44fb88ffdaba1e6a5bd89e7ec038ae6f14463740ad8c4714b8fbd987977f1`
+- `tablolar/esma_ton.json` SHA-256: `1e01912d59e48990bda16dd7e9e4f850b301033053d080a47798c2dc3bf3c1f0`
+- Dondurma commit'i: (bir sonraki commit'te yazılır)
+- Bu andan sonra §4, §5 ve §6 değişmez; her değişiklik §8'e sapma olarak kaydedilir.
+- Koşulmayanlar: `esma_edim.py --kume dogrulama` (el kararları bitince, bir kez).
