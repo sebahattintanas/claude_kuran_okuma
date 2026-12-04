@@ -49,18 +49,24 @@ def zamir_insan(f):
     return 1 if sayi in ('P', 'D') else '?'
 def birlestir(xs):
     return 1 if 1 in xs else ('?' if '?' in xs else 0)
+def rem_var(ay, w1, w2):
+    """w1 < w <= w2 aralığında morph REM önekli (yeni cümle başı) kelime var mı"""
+    return any(any('REM' in ff.split('|') for _, _, ff in ay.get(w, [])) for w in range(w1 + 1, w2 + 1))
 def isaretler(s, a, t):
+    """döner: {'S','I','A','G'} ana tanımlar + {'S_genis','A_dar'} duyarlılık kolları"""
     ay = W[(s, a)]
-    # ── Ş: şart cevabı ──
-    S_ = 0
+    # ── Ş: şart cevabı (ana: şart fiili ile token arasında REM yok; geniş: REM'e bakılmaz) ──
+    S_ = 0; S_genis = 0
     for c in sorted(ay):
         if c >= t: break
         cs = [(pos, f) for _, pos, f in ay[c] if 'COND' in f.split('|')]
         if not cs: continue
-        vw = next((w for w in sorted(ay) if w >= c and w < t and fiil(ay[w]) and not (w == c and False)), None)
+        vw = next((w for w in sorted(ay) if c <= w < t and fiil(ay[w])), None)
         if vw is None: continue
         fl = fail(ay, vw, cond_ad=(cs[0][0] == 'N'))
-        S_ = birlestir([S_, 1 if fl == 'varlik' else ('?' if fl == '?' else 0)])
+        d = 1 if fl == 'varlik' else ('?' if fl == '?' else 0)
+        S_genis = birlestir([S_genis, d])
+        if not rem_var(ay, vw, t): S_ = birlestir([S_, d])
     # ── İ: iliştirme ──
     g = None
     for w in range(t - 1, max(0, t - 5), -1):
@@ -70,7 +76,7 @@ def isaretler(s, a, t):
             g = w; break
     pencere = list(range(g + 1, t + 1)) if g is not None else [t]
     I_ = birlestir([zamir_insan(f) for w in pencere for _, _, f in ay.get(w, [])])
-    # ── A: algı / söz nesnesi ──
+    # ── A: algı / söz nesnesi (ana: söz ayet sonuna kadar; dar: REM'de kesilir) ──
     A_algi = 0; A_soz = 0; A_soz_dar = 0
     for v in sorted(ay):
         if v >= t: break
@@ -81,29 +87,40 @@ def isaretler(s, a, t):
             fl = fail(ay, v, cond_ad=cond_ad_once(ay, v))
             A_algi = birlestir([A_algi, 1 if fl == 'varlik' else ('?' if fl == '?' else 0)])
         if kok(f) == KOK_SOZ:
-            # söz sınırı: ayet sonu (ana tanım); morph REM'de kesen dar tanım duyarlılık kolu (A dar)
             fl = fail(ay, v, cond_ad=cond_ad_once(ay, v))
             d = 1 if fl == 'varlik' else ('?' if fl == '?' else 0)
             A_soz = birlestir([A_soz, d])
-            if not any(any('REM' in ff.split('|') for _, _, ff in ay[w]) for w in range(v + 1, t + 1)): A_soz_dar = birlestir([A_soz_dar, d])
-    return S_, I_, birlestir([A_algi, A_soz]), birlestir([A_algi, A_soz_dar])
+            if not rem_var(ay, v, t): A_soz_dar = birlestir([A_soz_dar, d])
+    # ── G: emir + gerekçe — tokenı yöneten 'inne' ailesi edatı (en çok 4 kelime geride) ve o edattan önceki en yakın fiil IMPV;
+    #    emir fiili ile token arasında REM yok ──
+    G_ = 0
+    iw = next((w for w in range(t - 1, max(0, t - 5), -1) if any(pos == 'P' and 'ACC' in f.split('|') for _, pos, f in ay.get(w, []))), None)
+    if iw is not None:
+        ew = next((w for w in range(iw - 1, 0, -1) if fiil(ay.get(w, []))), None)
+        if ew is not None and fiil(ay[ew]).split('|')[0] == 'IMPV' and not rem_var(ay, ew, t): G_ = 1
+    return {'S': S_, 'I': I_, 'A': birlestir([A_algi, A_soz]), 'G': G_, 'S_genis': S_genis, 'A_dar': birlestir([A_algi, A_soz_dar])}
 if __name__ == '__main__':
     E = json.load(open('esma_kayit.json', encoding='utf-8'))
+    AD = (('Ş', 'S'), ('İ', 'I'), ('A', 'A'), ('G', 'G'))
+    def sinif(r, keys=('S', 'I', 'A', 'G')):
+        x = [r[k] for k in keys]
+        return 'E+' if 1 in x else ('?' if '?' in x else 'E0')
     if sys.argv[1:] and sys.argv[1] != '--kume':
         for k in sys.argv[1:]:
             s, a = map(int, k.split(':'))
             for key, v in sorted(E[k]['esma_el'].items(), key=lambda x: int(x[0].split(':')[2])):
                 if v != 'ilahi': continue
-                t = int(key.split(':')[2]); S_, I_, A_, Ad = isaretler(s, a, t)
-                print('%-9s %-10s Ş=%s İ=%s A=%s (A dar=%s)' % (key, ''.join(x[0] for x in W[(s, a)][t]), S_, I_, A_, Ad))
+                t = int(key.split(':')[2]); r = isaretler(s, a, t)
+                print('%-9s %-10s %s  (Ş geniş=%s, A dar=%s)  → %s' % (key, ''.join(x[0] for x in W[(s, a)][t]), ' '.join('%s=%s' % (n, r[kx]) for n, kx in AD), r['S_genis'], r['A_dar'], sinif(r)))
     else:
         kume = sys.argv[2]
-        DISLA = {'3:126', '3:150', '3:173', '4:64', '4:110', '4:1', '4:29', '4:96'}
+        # dışlananlar: gözlemi doğuran ayetler + ölçüt yazılırken örnek kullanılan ayetler (ön-kayıt §6)
+        DISLA = {'3:126', '3:150', '3:173', '4:64', '4:110', '4:1', '4:29', '4:96', '2:199', '4:100', '5:95'}
         KESIF = set(range(2, 9)) | set(range(33, 115)); DOGRU = {1} | set(range(9, 33))
         if kume == 'dogrulama' and '--dondurma-sonrasi' not in sys.argv:
             print('doğrulama kümesi dondurmadan sonra, bir kez koşulur (ön-kayıt §6)'); sys.exit()
         SU = KESIF if kume == 'kesif' else DOGRU
-        TON = json.load(open('esma_ton.json', encoding='utf-8'))
+        TON = json.load(open('esma_ton.json', encoding='utf-8'))['tablo']
         rows = []
         for k, v in E.items():
             if k.startswith('_') or k in DISLA: continue
@@ -113,21 +130,28 @@ if __name__ == '__main__':
             lem = {w: l for w, l in v['esma']}
             for key, d in v['esma_el'].items():
                 if d != 'ilahi': continue
-                t_ = int(key.split(':')[2]); S_, I_, A_, Ad = isaretler(s, a, t_)
-                rows.append({'k': key, 'lem': lem.get(t_), 'S': S_, 'I': I_, 'A': A_, 'A_dar': Ad, 'son_kelime': t_ == son, 'son3': t_ >= son - 2})
-        def sinif(r, akey='A'):
-            x = [r['S'], r['I'], r[akey]]
-            return 'E+' if 1 in x else ('?' if '?' in x else 'E0')
-        for r in rows: r['sinif'] = sinif(r); r['sinif_dar'] = sinif(r, 'A_dar')
+                t_ = int(key.split(':')[2]); r = isaretler(s, a, t_)
+                r.update({'k': key, 'lem': lem.get(t_), 'ton': TON.get(lem.get(t_), {}).get('ton', 'tabloda yok'), 'n': son, 'son_kelime': t_ == son})
+                r['sinif'] = sinif(r); r['sinif_genis'] = sinif(r, ('S_genis', 'I', 'A', 'G')); r['sinif_dar'] = sinif(r, ('S', 'I', 'A_dar', 'G'))
+                rows.append(r)
         json.dump({'etiket': 'KEŞİF — doğrulama değildir' if kume == 'kesif' else 'DOĞRULAMA', 'kume': kume, 'dislanan': sorted(DISLA), 'token': rows},
                   open('esma_edim_%s.json' % kume, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-        C = collections.Counter(r['sinif'] for r in rows)
-        print('token', len(rows), dict(C), '| dar tanım', dict(collections.Counter(r['sinif_dar'] for r in rows)))
-        print('işaretler (1 / ? / 0): Ş', dict(collections.Counter(str(r['S']) for r in rows)), 'İ', dict(collections.Counter(str(r['I']) for r in rows)), 'A', dict(collections.Counter(str(r['A']) for r in rows)))
-        print('işaret birleşimleri:', dict(collections.Counter(''.join(n for n, kx in (('Ş', 'S'), ('İ', 'I'), ('A', 'A')) if r[kx] == 1) or '-' for r in rows)))
-        for c in ('E+', 'E0', '?'):
-            R = [r for r in rows if r['sinif'] == c]
-            if not R: continue
-            print('==', c, len(R), '| ayet sonu kelimesi', sum(r['son_kelime'] for r in R), '(%.1f%%)' % (100 * sum(r['son_kelime'] for r in R) / len(R)), '| son 3 kelime', sum(r['son3'] for r in R), '(%.1f%%)' % (100 * sum(r['son3'] for r in R) / len(R)))
-            print('   lemma:', collections.Counter(r['lem'] for r in R).most_common(14))
-            su = collections.Counter(int(r['k'].split(':')[0]) for r in R); print('   sûre:', sorted(su.items(), key=lambda x: -x[1])[:12])
+        C = collections.Counter
+        print('token', len(rows), 'ana', dict(C(r['sinif'] for r in rows)), '| Ş geniş', dict(C(r['sinif_genis'] for r in rows)), '| A dar', dict(C(r['sinif_dar'] for r in rows)))
+        print('işaret sayıları (=1):', {n: sum(1 for r in rows if r[kx] == 1) for n, kx in AD}, '| ?:', {n: sum(1 for r in rows if r[kx] == '?') for n, kx in AD})
+        print('işaret birleşimleri:', dict(C(''.join(n for n, kx in AD if r[kx] == 1) or '-' for r in rows).most_common()))
+        def bant(n): return '≤10' if n <= 10 else ('11-20' if n <= 20 else ('21-30' if n <= 30 else '>30'))
+        print('ayet uzunluğu bandına göre (E+ / E0 / ?):')
+        for b in ('≤10', '11-20', '21-30', '>30'):
+            X = [r for r in rows if bant(r['n']) == b]; c = C(r['sinif'] for r in X)
+            print('  %-6s n=%d  E+ %d (%.0f%%)  E0 %d  ? %d' % (b, len(X), c['E+'], 100 * c['E+'] / max(1, len(X)), c['E0'], c['?']))
+            for cl in ('E+', 'E0'):
+                Y = [r for r in X if r['sinif'] == cl]
+                if Y: print('      %s ton: %s | ayet sonu %.0f%%' % (cl, ', '.join('%s %.0f%%' % (k_, 100 * v_ / len(Y)) for k_, v_ in C(r['ton'] for r in Y).most_common()), 100 * sum(r['son_kelime'] for r in Y) / len(Y)))
+        import statistics as st
+        for cl in ('E+', 'E0'):
+            Y = [r for r in rows if r['sinif'] == cl]
+            print(cl, len(Y), 'ayet uzunluğu medyan', st.median(r['n'] for r in Y), '| ton', dict(C(r['ton'] for r in Y)), '| ayet sonu %.1f%%' % (100 * sum(r['son_kelime'] for r in Y) / len(Y)))
+        L = collections.defaultdict(C)
+        for r in rows: L[r['lem']][r['sinif']] += 1
+        print('lemma E+ payı (n ≥ 12):', ', '.join('%s %d → %.0f%%' % (TON.get(l, {}).get('ad', l), sum(c.values()), 100 * c['E+'] / sum(c.values())) for l, c in sorted(L.items(), key=lambda x: -sum(x[1].values())) if sum(c.values()) >= 12))

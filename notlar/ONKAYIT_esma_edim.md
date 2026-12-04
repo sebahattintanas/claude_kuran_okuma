@@ -48,9 +48,10 @@ doğrulama kümelerinde eşit uygulanabilsin diye). Betik: `betikler/esma_edim.p
 varsa → varlık; geri kalanlar (1. şahıs, zamirsiz 3. tekil) → '?'.
 
 ### 4.1 İşaret Ş — şart cevabı
-Tokendan önce morph COND etiketli bir edat vardır ve onu izleyen fiilin (şart fiili) faili 'varlık'tır.
-Token şart fiilinden sonradır (cevap sınırı ayrıca aranmaz). Fail '?' ise Ş = '?'.
-- Motive eden örnekler: 4:110, 4:64.
+Tokendan önce morph COND etiketli bir edat vardır, onu izleyen fiilin (şart fiili) faili 'varlık'tır ve
+şart fiili ile token arasında morph REM önekli (yeni cümle başı) kelime **yoktur**. Fail '?' ise Ş = '?'.
+REM'e bakmayan geniş tanım duyarlılık kolu olarak ayrıca raporlanır ('Ş geniş').
+- Motive eden örnekler: 4:110, 4:64. Dar tanımın dışarıda bıraktığı örnekler: 4:100, 5:95.
 
 ### 4.2 İşaret İ — iliştirme
 Pencere: tokenın en çok 4 kelime gerisindeki en yakın **yöneten** (lafız; kökü كون / كفي olan fiil; morph ACC
@@ -67,15 +68,21 @@ varsa İ = 1; yalnız 3. tekil zamir varsa İ = '?'.
   (ana tanım). Morph REM etiketinde kesen dar tanım duyarlılık kolu olarak ayrıca raporlanır ('A dar').
 - Motive eden örnekler: 4:64, 4:110 (algı); 3:173 (söz — dar tanımda düşer: 've ni'me' morph REM).
 
+### 4.3b İşaret G — emir + gerekçe (keşiften sonra eklendi; kullanıcı kararı 2026-12-04 "Ekleyip koşalım")
+Tokenı en çok 4 kelime geriden yöneten bir 'inne' ailesi edatı (morph ACC) vardır, o edattan önceki en yakın
+fiil emirdir (morph IMPV) ve emir fiili ile token arasında morph REM önekli kelime yoktur.
+- Motive eden örnek: 2:199 ('ve'stağfiru'llâhe inna'llâhe ğafûrun rahîm').
+- Yasak (nehy) + gerekçe yapısı bu işarete dahil değildir.
+
 ### 4.4 Sınıf adları
-- **E0 — bağımsız:** üç işaretin hiçbiri yok (örnek: 4:96 've kâna'llâhu ğafûran rahîmâ').
-- **EŞ, Eİ, EA:** ilgili işareti taşıyan tokenlar (bir token birden çok sınıfta görünebilir).
-- **E+ — edime bağlı:** Ş ∪ İ ∪ A.
+- **E0 — bağımsız:** dört işaretin hiçbiri yok (örnek: 4:96 've kâna'llâhu ğafûran rahîmâ').
+- **EŞ, Eİ, EA, EG:** ilgili işareti taşıyan tokenlar (bir token birden çok sınıfta görünebilir).
+- **E+ — edime bağlı:** Ş ∪ İ ∪ A ∪ G.
 - Yapı alt sınıfları (KARARLAR madde 6-8) ayrıca etiketlenir: 'kâne' aracılı, temyiz, ikinci nesne.
 
 ### 4.5 Bilinen açık
-3:126 ('mine'llâhi'l-'azîzi'l-hakîm' — lafzın sıfatı) üç işaretin hiçbirini taşımıyor; bu ölçütle E0'a
-düşer. Gözlemin bu ayeti de kapsaması isteniyorsa dördüncü bir işaret gerekir (dondurmadan önce karar).
+3:126 ('mine'llâhi'l-'azîzi'l-hakîm' — lafzın sıfatı) dört işaretin hiçbirini taşımıyor; bu ölçütle E0'a
+düşer (G işareti eklendikten sonra da). Gözlemi doğuran ayetlerden ölçütün kapsamadığı tek ayet budur.
 
 ## 5. Sınanacaklar
 
@@ -101,7 +108,9 @@ Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemm
 
 **Dışlamalar ve denetim:**
 - Motive eden ayetler testten dışlanır: 3:126, 3:150, 3:173, 4:64, 4:110; ölçüt yazılırken örnek
-  olarak kullanılan 4:1, 4:29, 4:96.
+  olarak kullanılan 4:1, 4:29, 4:96, 2:199, 4:100, 5:95 (toplam 11 ayet).
+- Karşılaştırmalar **ayet uzunluğu eşlenerek** yapılır (bantlar: ≤10, 11-20, 21-30, >30 kelime; null
+  permütasyonu bant içinde).
 - Mekanik sınıflamanın el denetimi: doğrulama kümesinden rastgele 100 tokenlık örneklemde el etiketiyle
   uyum raporlanır (κ); κ < 0,80 ise sonuçlar "ölçüt yetersiz" notuyla raporlanır, ölçüt sonradan
   değiştirilmez.
@@ -144,6 +153,15 @@ Betimsel çıktı (her durumda üretilir): sınıf başına token sayısı, lemm
   alîm %51. Ayet sonu kelimesi olma — E+ %53,7, E0 %47,8.
   Ölçüt dışında kalan bir yapı: emir + 'inne' gerekçesi (ör. 2:199 've'stağfiru'llâhe inna'llâhe ğafûrun
   rahîm') üç işaretin hiçbirini taşımıyor, E0'a düşüyor.
+- 2026-12-04 — **2. KEŞİF koşusu** (üç değişiklikle: Ş dar tanım ana tanım; G işareti; uzunluk bantları).
+  Deneme ayetlerinde sonuç beklenenle eş (2:199 G; 4:100 ve 5:95 E0). 694 token: E+ 257, E0 416, '?' 21
+  (Ş geniş kolunda E+ 317; A dar kolunda E+ 226). İşaretler: Ş 81, İ 76, A 120, G 60.
+  Uzunluk bandına göre E+ payı: ≤10 → %20; 11-20 → %33; 21-30 → %53; >30 → %58 (uzunluk etkisi sürüyor —
+  eşleme zorunlu). Bant içinde ton (E+ / E0 celâl payı): %7 / %27; %11 / %22; %10 / %24; %10 / %15.
+  Ayet sonu kelimesi olma bant içinde fark göstermiyor (%53 / %49; %50 / %47; %54 / %55; %58 / %52).
+  Lemma E+ payı: azîz %17, hakîm %23, kadîr %29, alîm %36; gafûr %55, habîr %57, basîr %53, rahîm %52.
+  Uyarı (keşifte görüldü): tokenlar bağımsız değil — ayet sonu çiftleri ('ğafûrun rahîm', ''azîzun hakîm')
+  aynı sınıfa birlikte düşüyor; doğrulama **ayet düzeyinde** (ayet başına bir gözlem) yapılmalı.
 
 ## 9. Dondurma kaydı
 
