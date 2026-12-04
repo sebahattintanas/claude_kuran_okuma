@@ -1,0 +1,544 @@
+{
+ "_meta": {
+  "kaynak": "notlar/DENETIM_esma_suzgec_2026-12-04.md",
+  "uyari": "Ayrı etiket; e_el değerini değiştirmez, H1-H4 e girmez.",
+  "liste_disi_lemma_kok": [
+   "حسب",
+   "حفظ",
+   "حكم",
+   "رحم",
+   "رزق",
+   "فعل",
+   "قدر",
+   "نزل",
+   "نقم"
+  ],
+  "sayim": {
+   "liste_disi_ilahi_cogul": 19,
+   "liste_disi_cogul_aday": 34,
+   "cogul_ilkesi_ilahi": 10,
+   "tartismali": 5,
+   "kural_etiketi_yaniltici": 6
+  }
+ },
+ "etiket": {
+  "12:64:17": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "راحِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "12:92:11": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "راحِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "21:83:10": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "راحِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "23:109:14": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "راحِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "23:118:7": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "راحِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "10:109:11": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "حاكِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "11:45:15": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "حاكِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "12:80:37": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "حاكِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "22:58:18": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "رازِق",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "23:72:9": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "رازِق",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "23:18:13": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "قادِر",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "23:95:7": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "قادِر",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "15:9:7": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "حافِظ",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "21:82:12": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "حافِظ",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "21:47:20": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "حاسِب",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "21:79:14": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "فاعِل",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "21:104:16": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "فاعِل",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "23:29:8": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "مُنزِل",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "32:22:13": [
+   {
+    "etiket": "liste_disi_ilahi_cogul",
+    "lem": "مُنتَقِم",
+    "durum": "denetçi okudu: Allah'ı niteliyor"
+   }
+  ],
+  "5:114:22": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "رازِق",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "6:62:12": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حاسِب",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "7:87:19": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حاكِم",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "7:151:11": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "راحِم",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "9:112:12": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "10:24:26": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "قادِر",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "12:10:16": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "فاعِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "12:12:8": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "12:59:17": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "مُنزِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "12:61:6": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "فاعِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "12:63:16": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "12:81:17": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "15:20:8": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "رازِق",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "15:23:6": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "وارِث",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "15:71:6": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "فاعِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "21:17:11": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "فاعِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "21:51:9": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "عالِم",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "21:68:7": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "فاعِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "21:81:14": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "عالِم",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "21:89:11": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "وارِث",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "23:4:4": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "فاعِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "23:5:4": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "23:14:21": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "خالِق",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "28:58:17": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "وارِث",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "29:34:2": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "مُنزِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "33:35:18": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "34:39:20": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "رازِق",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "36:28:13": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "مُنزِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "37:75:5": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "مُجِيب",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "37:125:5": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "خالِق",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "43:41:6": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "مُنتَقِم",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "43:42:7": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "مُقْتَدِر",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "44:16:6": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "مُنتَقِم",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "56:59:5": [
+   {
+    "etiket": "cogul_ilkesi_ilahi",
+    "lem": "خالِق",
+    "durum": "e_el ilahi (karar defteri md. 20c)"
+   }
+  ],
+  "56:69:7": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "مُنزِل",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "62:11:21": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "رازِق",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "68:25:4": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "قادِر",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "70:29:4": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "70:40:7": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "قادِر",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "75:4:2": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "قادِر",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "77:23:3": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "قادِر",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "82:10:3": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "83:33:4": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حافِظ",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "95:8:4": [
+   {
+    "etiket": "liste_disi_cogul_aday",
+    "lem": "حاكِم",
+    "durum": "karar verilmedi (aynı lemmanın çoğulu; gönderge okunmadı)"
+   }
+  ],
+  "25:59:17": [
+   {
+    "etiket": "tartismali",
+    "karar": "degil",
+    "durum": "kullanıcı kararıyla degil; 35:14:18 emsaliyle gerilim"
+   }
+  ],
+  "12:76:33": [
+   {
+    "etiket": "tartismali",
+    "karar": "degil",
+    "durum": "kullanıcı kararıyla degil"
+   }
+  ],
+  "13:7:15": [
+   {
+    "etiket": "tartismali",
+    "karar": "degil",
+    "durum": "azınlık yorum: hâdî = Allah"
+   }
+  ],
+  "10:25:5": [
+   {
+    "etiket": "tartismali",
+    "karar": "degil",
+    "durum": "6:127 emsali; 'es-Selâm'ın yurdu' yorumu var"
+   }
+  ],
+  "6:127:3": [
+   {
+    "etiket": "tartismali",
+    "karar": "degil",
+    "durum": "kullanıcı kararıyla degil"
+   }
+  ],
+  "10:10:8": [
+   {
+    "etiket": "kural_etiketi_yaniltici",
+    "karar": "degil",
+    "durum": "'âhir' = son (âhiret değil)"
+   }
+  ],
+  "17:7:11": [
+   {
+    "etiket": "kural_etiketi_yaniltici",
+    "karar": "degil",
+    "durum": "'âhir' = iki vaadin sonuncusu"
+   }
+  ],
+  "12:4:8": [
+   {
+    "etiket": "kural_etiketi_yaniltici",
+    "karar": "degil",
+    "durum": "sayı bileşeni"
+   }
+  ],
+  "19:14:1": [
+   {
+    "etiket": "kural_etiketi_yaniltici",
+    "karar": "degil",
+    "durum": "insan sıfatı 'berr'"
+   }
+  ],
+  "19:32:1": [
+   {
+    "etiket": "kural_etiketi_yaniltici",
+    "karar": "degil",
+    "durum": "insan sıfatı 'berr'"
+   }
+  ],
+  "16:21:3": [
+   {
+    "etiket": "kural_etiketi_yaniltici",
+    "karar": "degil",
+    "durum": "gönderge putlar (insan değil)"
+   }
+  ]
+ }
+}

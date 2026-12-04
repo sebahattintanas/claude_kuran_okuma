@@ -77,3 +77,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (35:14:18 emsaliyle gerilim kayıtlı; "tartışmalı bırak"). (c) **Çoğul ilkesi:** Allah'ı niteleyen tamlamadaki
     çoğul esmâ tokeni ('ahsenu'l-xâliqîn', 'xayru'l-vârisîn', azamet çoğulu) **ilahi** sayılır ("ilahi sayılsın");
     insan topluluğunu gösteren çoğul 'degil' kalır.
+
+21. **Denetçi işaretlerine ayrı etiket (2026-12-04) — "Denetçinin dediklerine ayrı etiket atalım".**
+    `tablolar/esma_denetim_etiket.json` (`betikler/esma_denetim_etiket.py`): liste_disi_ilahi_cogul 19 (denetçinin
+    okuduğu, lemması 72'lik sette olmayan ilâhî çoğullar) · liste_disi_cogul_aday 34 (aynı 9 lemmanın öteki çoğul
+    tokenları; gönderge okunmadı) · cogul_ilkesi_ilahi (e_el'de ilâhî sayılan çoğullar) · tartismali 5 ·
+    kural_etiketi_yaniltici 6. Etiketler e_el değerini değiştirmez, H1-H4'e girmez.
