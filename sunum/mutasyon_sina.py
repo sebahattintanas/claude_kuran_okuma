@@ -807,6 +807,17 @@ var8('bolum65_kurallar.py', ['64', '66', '23'], "(5)", "b65 kural 5: isabetsiz",
 # sûre 8 blok 26: bolum55 kural 3 — es_edat başlığı olmayan edatta (ayrı morph etiketleriyle 1 + 1 geçiş) karşılıklar seg kalemlerinde aranır; başlık deseni madde başında
 var8('bolum55_kurallar.py', ['72', '73', '26'], "(3) bölüm içi eş edat 'mâ'", "b26 araç: 'bolum55_kurallar.py' kural 3 başlıksız edat seg karşılığıyla — isabetsiz", True)
 var8('bolum55_kurallar.py', ['67', '69', '24'], "(3) bölüm içi eş edat 'fî'", "b26 araç: 'bolum55_kurallar.py' kural 3 başlık deseni madde başında — isabetsiz", True)
+# sûre 8 bölüm 10 kapanış kuralları (bolum66)
+var8('bolum66_kurallar.py', ['72', '73', '26'], "(1) 8:72 'ellezî' (18. kelime)", "b66 kural 1: karşılıklı ortak notu")
+var8('bolum66_kurallar.py', ['53', '54', '19'], "(1)", "b66 kural 1: isabetsiz", True)
+var8('bolum66_kurallar.py', ['72', '73', '26'], "(2) 8:73 7. kelime morph MOOD:SUBJ", "b66 kural 2: seg kip notu")
+var8('bolum66_kurallar.py', ['74', '75', '27'], "(2)", "b66 kural 2: isabetsiz", True)
+var8('bolum66_kurallar.py', ['74', '75', '27'], "(3) 8:74 / 8:72 eş dizi", "b66 kural 3: eş dizi kesim sınırı")
+var8('bolum66_kurallar.py', ['70', '71', '25'], "(3)", "b66 kural 3: isabetsiz", True)
+var8('bolum66_kurallar.py', ['74', '75', '27'], "(4) 8:75 11. kelime morph çoğul", "b66 kural 4: seg çoğul notu")
+var8('bolum66_kurallar.py', ['72', '73', '26'], "(4)", "b66 kural 4: isabetsiz", True)
+var8('bolum66_kurallar.py', ['72', '73', '26'], "(5) 'say 8:72 6-7' emsal 9:20", "b66 kural 5: emsal kalıp kapsamı")
+var8('bolum66_kurallar.py', ['74', '75', '27'], "(5)", "b66 kural 5: isabetsiz", True)
 # sûre 7 blok 31: 'kes.py' yer tutucu kalıbı çok haneli sıra — '\\d+' bozulunca 10. sıra kalır
 mutp('/home/claude/sunum/kes.py', "(\\d+)\\|(.*?)", "(\\d)\\|(.*?)", 'kes.py', ['--sina'], 'yer tutucu kaldı', "b31 araç: 'kes.py' çok haneli sıra bozulunca yer tutucu kalır")
 var('kes.py', ['--sina'], 'çok haneli sıra çözüldü', "b31 araç: 'kes.py' sağlam kayıtta çözülür")
