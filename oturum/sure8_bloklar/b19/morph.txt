@@ -1,0 +1,35 @@
+8:53:1	ذَٰلِكَ	N|DEM|LEM:ذا|MS + P|DIST|SUFF|LEM:ل + P|ADDR|SUFF|M
+8:53:2	بِأَنَّ	P|P|PREF|LEM:ب + P|ACC|LEM:أَنّ|FAM:إِنّ
+8:53:3	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:53:4	لَمْ	P|NEG|LEM:لَم
+8:53:5	يَكُ	V|IMPF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3MS|MOOD:JUS
+8:53:6	مُغَيِّرًا	N|ACT_PCPL|VF:2|ROOT:غير|LEM:مُغَيِّر|M|INDEF|ACC
+8:53:7	نِّعْمَةً	N|ROOT:نعم|LEM:نِعْمَة|F|INDEF|ACC
+8:53:8	أَنْعَمَهَا	V|PERF|VF:4|ROOT:نعم|LEM:أَنْعَمَ|3MS + N|PRON|SUFF|3FS
+8:53:9	عَلَىٰ	P|P|LEM:عَلَى
+8:53:10	قَوْمٍ	N|ROOT:قوم|LEM:قَوْم|M|INDEF|GEN
+8:53:11	حَتَّىٰ	P|P|LEM:حَتَّى
+8:53:12	يُغَيِّرُوا۟	V|IMPF|VF:2|ROOT:غير|LEM:يُغَيِّرُ|3MP|MOOD:SUBJ + N|PRON|SUFF|3MP
+8:53:13	مَا	N|REL|LEM:ما
+8:53:14	بِأَنفُسِهِمْ	P|P|PREF|LEM:ب + N|ROOT:نفس|LEM:نَفْس|FP|GEN + N|PRON|SUFF|3MP
+8:53:15	وَأَنَّ	P|CONJ|PREF|LEM:و + P|ACC|LEM:أَنّ|FAM:إِنّ
+8:53:16	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:53:17	سَمِيعٌ	N|ROOT:سمع|LEM:سَمِيع|MS|INDEF|NOM
+8:53:18	عَلِيمٌ	N|ROOT:علم|LEM:عَلِيم|MS|INDEF|NOM|ADJ
+8:54:1	كَدَأْبِ	P|P|PREF|LEM:ك + N|ROOT:دأب|LEM:دَأْب|M|GEN
+8:54:2	ءَالِ	N|ROOT:أول|LEM:آل|M|GEN
+8:54:3	فِرْعَوْنَ	N|PN|LEM:فِرْعَوْن|M|GEN
+8:54:4	وَٱلَّذِينَ	P|CONJ|PREF|LEM:و + N|REL|LEM:الَّذِي|MP
+8:54:5	مِن	P|P|LEM:مِن
+8:54:6	قَبْلِهِمْ	N|ROOT:قبل|LEM:قَبْل|GEN + N|PRON|SUFF|3MP
+8:54:7	كَذَّبُوا۟	V|PERF|VF:2|ROOT:كذب|LEM:كَذَّبَ|3MP + N|PRON|SUFF|3MP
+8:54:8	بِـَٔايَٰتِ	P|P|PREF|LEM:ب + N|ROOT:أيي|LEM:آيَة|FP|GEN
+8:54:9	رَبِّهِمْ	N|ROOT:ربب|LEM:رَبّ|M|GEN + N|PRON|SUFF|3MP
+8:54:10	فَأَهْلَكْنَٰهُم	P|CAUS|PREF|LEM:ف + V|PERF|VF:4|ROOT:هلك|LEM:أَهْلَكَ|1P + N|PRON|SUFF|1P + N|PRON|SUFF|3MP
+8:54:11	بِذُنُوبِهِمْ	P|P|PREF|LEM:ب + N|ROOT:ذنب|LEM:ذَنب|MP|GEN + N|PRON|SUFF|3MP
+8:54:12	وَأَغْرَقْنَآ	P|CONJ|PREF|LEM:و + V|PERF|VF:4|ROOT:غرق|LEM:أُغْرِقُ|1P + N|PRON|SUFF|1P
+8:54:13	ءَالَ	N|ROOT:أول|LEM:آل|M|ACC
+8:54:14	فِرْعَوْنَ	N|PN|LEM:فِرْعَوْن|M|GEN
+8:54:15	وَكُلٌّ	P|REM|PREF|LEM:و + N|ROOT:كلل|LEM:كُلّ|M|INDEF|NOM
+8:54:16	كَانُوا۟	V|PERF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|3MP + N|PRON|SUFF|3MP
+8:54:17	ظَٰلِمِينَ	N|ACT_PCPL|VF:1|ROOT:ظلم|LEM:ظالِم|MP|ACC

@@ -20,6 +20,7 @@ for a in range(A, B + 1):
         for p_ in re.split(r"-|(?<=[aeiuâîû])'(?=l-|ll|[a-zçğışöü]-|[bcdfğhklmnqrsştxyz]{2})", t):
             if p_ and not p_.startswith("'") and len(p_) >= 3: NW.add(p_.split("'")[0] if len(p_.split("'")[0]) >= 3 else p_)
 NW -= W
+NW -= {'lem', 'len', 'lev', 'min', 'men', 'hattâ', 'izâ'}  # sûre 8 blok 19: ◇'deki edat ('lem yeku') önceki bloğun ''lemû' üye alıntısının ön eki sayılmasın (yanlış KESME)
 hata = 0
 for ad, txt in [('metin', '\n'.join(M[a] for a in range(A, B + 1))), ('ariza', ar)]:
     for w in sorted(W):

@@ -774,4 +774,12 @@ var8('bolum62_kurallar.py', ['39', '40', '13'], "(5)", "b62 kural 5: isabetsiz",
 # sûre 7 blok 31: 'kes.py' yer tutucu kalıbı çok haneli sıra — '\\d+' bozulunca 10. sıra kalır
 mutp('/home/claude/sunum/kes.py', "(\\d+)\\|(.*?)", "(\\d)\\|(.*?)", 'kes.py', ['--sina'], 'yer tutucu kaldı', "b31 araç: 'kes.py' çok haneli sıra bozulunca yer tutucu kalır")
 var('kes.py', ['--sina'], 'çok haneli sıra çözüldü', "b31 araç: 'kes.py' sağlam kayıtta çözülür")
+# sûre 8 blok 19: ayn_kontrol KESME taramasından ◇ edatları çıkarıldı ('lem' — önceki blok üyesi ''lemû' ön eki sayılmasın)
+_ak = '/home/claude/sunum/ayn_kontrol.py'; _aks = open(_ak, encoding='utf-8').read(); shutil.copy(_ak, '/tmp/mut_yedek')
+assert "NW -= {'lem', 'len', 'lev', 'min', 'men', 'hattâ', 'izâ'}" in _aks
+open(_ak, 'w', encoding='utf-8').write(_aks.replace("NW -= {'lem', 'len', 'lev', 'min', 'men', 'hattâ', 'izâ'}", "NW -= set()"))
+try: _o = subprocess.run(['python3', 'sunum/ayn_kontrol.py', '53', '54'], capture_output=True, text=True, cwd='/home/claude', env=dict(os.environ, SURE='8', SON='999', BKOK='/home/claude/')).stdout
+finally: shutil.copy('/tmp/mut_yedek', _ak)
+SON.append(("b19 araç: 'ayn_kontrol.py' edat çıkarımı bozulunca yanlış KESME döner", 'KESME' in _o))
+var8('ayn_kontrol.py', ['53', '54'], 'ayn_kontrol hata: 0', "b19 araç: 'ayn_kontrol.py' sağlam kayıtta KESME vermez")
 print('mutasyon sınaması: %d / %d' % (sum(ok for _, ok in SON), len(SON)))
