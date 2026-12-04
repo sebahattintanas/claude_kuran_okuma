@@ -85,11 +85,12 @@ if EL and int(NN) in BOLUM:
     o = subprocess.run(['python3', '/home/claude/sunum/es_edat.py'] + bl, capture_output=True, text=True, cwd='/home/claude', stdin=subprocess.DEVNULL).stdout
     T = collections.defaultdict(str)
     if not bl: o = ''
-    for g in re.finditer(r"('(?:[^']|'(?=[a-zâîûçğışöü]))+') \([A-Z]+\) — (.*?)(?=; '(?:[^']|'(?=[a-zâîûçğışöü]))+' \(|; ayrıştırılamayan|$)", o):
+    for g in re.finditer(r"(?:^|(?<=; ))('(?:[^']|'(?=[a-zâîûçğışöü]))+') \([A-Z]+\) — (.*?)(?=; '(?:[^']|'(?=[a-zâîûçğışöü]))+' \(|; ayrıştırılamayan|$)", o):  # sûre 8 blok 26: başlık yalnız madde başında (ROOT etiketli başlıktan sonraki başlığı yutmasın)
         T[BIR.get(g.group(1), g.group(1))] += ' ' + g.group(2)
     TT = bool(T)
     import ast as _a, edat_etiket as E
     _es = open('/home/claude/sunum/es_edat.py', encoding='utf-8').read()
+    SEGK = {}
     TAN = set(E.EDLEM) | set(E.ZAMIR) | set(_a.literal_eval(re.search(r'^EK = (\(.*?\))', _es, re.M).group(1))) | set(BIR) | {"'hu'", "'hum'"}
     for e in ust_bol(EL):
         g = re.match(r"('(?:[^']|'(?=[a-zâîûçğışöü]))+') \((.*?)\) — çakışma değil", e)
@@ -99,6 +100,15 @@ if EL and int(NN) in BOLUM:
         ks = g.group(2).split(' / ')
         if any(re.match(r'[A-Z]+\b', k) for k in ks): continue  # POS ayrımlı el kaydı ('RES', 'SUR: …') araç başlığıyla karşılaştırılmaz
         if not TT or T.get(ed) or len(ks) < 2: continue  # araç yalnız iki ya da daha çok geçişli başlıkları verir: başlık yokken iki karşılık olanaksız
+        # sûre 8 blok 26: edat ayrı morph etiketleriyle birer geçiş yapınca (NEG 'mâ' / REL 'mâ') es_edat başlık vermez; karşılıklar bölüm seg kalemlerinde aranır
+        if ed not in SEGK:
+            SEGK[ed] = set()
+            for k_ in bl:
+                f_ = _BK + 'b%02d/yap/seg.py' % int(k_)
+                if not os.path.exists(f_): continue
+                for g_ in re.finditer(re.escape(g.group(1)) + r" \d+\. kelimede (?:('[^']+') ile|(karşılıksız)|([\wçğıöşüâîû]+ eki) ile)", open(f_, encoding='utf-8').read()):
+                    SEGK[ed].add(g_.group(1) or g_.group(2) or g_.group(3))
+        if SEGK[ed] and all(k.strip() in SEGK[ed] for k in ks): continue
         for k in ks:
             EN['el'] += 1
             ok = ('karşılıksız' in T[ed]) if k == 'karşılıksız' else ((k + ' ile') in T[ed])

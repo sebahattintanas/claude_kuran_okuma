@@ -1,0 +1,2 @@
+M={72:"İman edip hicret eden, mallarıyla ve canlarıyla Allah yolunda cihad edenler ile barındırıp yardım edenler, işte onların kimi kiminin velileridir. İman edip hicret etmeyenlere gelince, hicret edinceye kadar onların velâyetinden size bir şey yoktur. Din konusunda sizden yardım isterlerse yardım size düşer; ancak sizinle aralarında antlaşma bulunan bir kavme karşı değil. Allah yaptıklarınızı görendir.",
+73:"İnkâr edenlerin de kimi kiminin velileridir. Bunu yapmazsanız yeryüzünde bir fitne ve büyük bir bozgun olur."}

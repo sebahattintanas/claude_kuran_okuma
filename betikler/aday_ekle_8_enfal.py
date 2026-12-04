@@ -91,6 +91,10 @@ BAGLAR = {"AS_enfal": [
  # blok 70-71
  {'bag': '33:28 → 8:70', 'kural': "okuma — ölçüm xref 33:28; harekesiz 'yâ eyyuhe'n-nebiyyu qul'; sayım 'say 8:70 1-3'; en uzun ortak lemma dizisi 'eyy nebiyy qâle' (dizi 8 70 1 3)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '57:28 → 8:70', 'kural': "okuma — ölçüm xref 57:28; harekesiz 've yağfir lekum ve'llâhu ğafûrun rahîm'; sayım 'say 8:70 20-24'; en uzun ortak lemma dizisi 'allâh ğafûr rahîm' (dizi 8 70 22 24)", 'not': 'kalıp eşi (sayım).'},
+ # blok 72-73
+ {'bag': '9:20 → 8:72', 'kural': "okuma — ölçüm xref 9:20; harekesiz 'llezîne âmenû ve hâcerû ve câhedû'; sayım 'say 8:72 2-5'; en uzun ortak lemma dizisi 'ellezî âmene hâcera câhede' (dizi 8 72 2 5)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '49:15 → 8:72', 'kural': "okuma — ölçüm xref 49:15; harekesiz 've câhedû bi-emvâlihim ve enfusihim fî sebîli'llâhi'; sayım 'say 8:72 5-10'; en uzun ortak lemma dizisi 'câhede mâl nefs fî sebîl allâh' (dizi 8 72 5 10)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '4:92 → 8:72', 'kural': "okuma — ölçüm xref 4:92; harekesiz 'qavmin beynekum ve beynehum mîsâqun'; sayım 'say 8:72 38-41'; en uzun ortak lemma dizisi 'qavm beyn beyn mîsâq' (dizi 8 72 38 41)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

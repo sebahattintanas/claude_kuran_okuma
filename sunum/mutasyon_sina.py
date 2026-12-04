@@ -804,6 +804,9 @@ var8('bolum65_kurallar.py', ['70', '71', '25'], "(4) bölüm içi eş edat 'fe'"
 var8('bolum65_kurallar.py', ['64', '66', '23'], "(4)", "b65 kural 4: isabetsiz", True)
 var8('bolum65_kurallar.py', ['70', '71', '25'], "(5) 8:70 'yâ eyyuhe'n-nebiyyu'", "b65 kural 5: emsal fark satırı")
 var8('bolum65_kurallar.py', ['64', '66', '23'], "(5)", "b65 kural 5: isabetsiz", True)
+# sûre 8 blok 26: bolum55 kural 3 — es_edat başlığı olmayan edatta (ayrı morph etiketleriyle 1 + 1 geçiş) karşılıklar seg kalemlerinde aranır; başlık deseni madde başında
+var8('bolum55_kurallar.py', ['72', '73', '26'], "(3) bölüm içi eş edat 'mâ'", "b26 araç: 'bolum55_kurallar.py' kural 3 başlıksız edat seg karşılığıyla — isabetsiz", True)
+var8('bolum55_kurallar.py', ['67', '69', '24'], "(3) bölüm içi eş edat 'fî'", "b26 araç: 'bolum55_kurallar.py' kural 3 başlık deseni madde başında — isabetsiz", True)
 # sûre 7 blok 31: 'kes.py' yer tutucu kalıbı çok haneli sıra — '\\d+' bozulunca 10. sıra kalır
 mutp('/home/claude/sunum/kes.py', "(\\d+)\\|(.*?)", "(\\d)\\|(.*?)", 'kes.py', ['--sina'], 'yer tutucu kaldı', "b31 araç: 'kes.py' çok haneli sıra bozulunca yer tutucu kalır")
 var('kes.py', ['--sina'], 'çok haneli sıra çözüldü', "b31 araç: 'kes.py' sağlam kayıtta çözülür")
