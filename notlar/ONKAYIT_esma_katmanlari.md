@@ -182,6 +182,19 @@ Hiçbir H testi koşulmadan verildi. Karar sırasında görülen tek veri sûre 
 - 39 tokenlik farkın kaynağı **açıklanamadı**; 794'ün hesabı dondurma günü kayda geçmemiş. Tahminle uzlaştırılmadı.
 - Esas alınan: **755**. Tanım, eşik ve hipotezlerde değişiklik yok.
 
+### 8.4 Süzgeç donduruldu (2026-12-04, kullanıcı onayı "1 tamam")
+
+- `betikler/esma_suzgec.py` SHA-256: `34cf557dc296ec96a6bf7cef69e37874d9012aafbf25a75d1394330c33d8bc65`
+- `betikler/esma_suzgec_dogrulama.py` SHA-256: `e58e0fbdbd600050d6f457b4cb7cad54153889aa511aaa7429f31f3bb485276a`
+- Süzgeç yalnız morfolojiye bakar (sözdizimi ağacı yok); yalnız geliştirme kümesiyle (sûre 2:21-8, 33-114; 1387 token) yazıldı. Geliştirme kümesinde: κ 0,909 · duyarlılık 0,945 · kesinlik 0,965 · mühür uyumu (dar payda) 0,962. Bu rakamlar ayar kümesindendir, kabul ölçüsü DEĞİLDİR.
+- Bilinen kör noktalar (geliştirme kümesinde görülen): azamet çoğulu çoğul diye dışlanır; insan göndergeli 'huve' ilâhî sayılır; cümle ortasındaki muzâf esmâ kaçar. Düzeltilmedi (aşırı uyum riski).
+- Bu satırdan sonra süzgeç değişmez. Doğrulama tek koşudur.
+
+### 8.5 Mühür uyumunun paydası (2026-12-04, kullanıcı kararı "dar paydayı esas almak")
+
+- §4.2 kabul eşiğinin (3) koşulu paydayı tanımlamıyordu. **Esas payda:** son üç içerik lemmasında en az bir esmâ seti lemması bulunan ayetler. Tüm ayetler üzerinden uyum yalnız raporlanır (esmâsız ayetler uyumu kendiliğinden yükseltir).
+- Karar doğrulama koşusundan ÖNCE verildi; eşik (0,90) değişmedi.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

@@ -55,3 +55,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     kod dondurulana kadar açılmaz, 2:1-20'nin 6 kararı geliştirmeden çıkarılır; (b) doğrulama kümesi 794 değil
     755 token, fark açıklanamadı. Sıra: sapma kaydı → süzgeç + dondurma → 749 kararın işlenmesi + tek
     doğrulama koşusu → 435 kapısı → H1-H4 betikleri.
+
+16. **Süzgeç dondurma ve mühür paydası (2026-12-04) — "1 tamam · 2 dar paydayı esas almak".** `esma_suzgec.py`
+    donduruldu (SHA ön-kayıt §8.4); mühür uyumunda dar payda esas (§8.5). Sıradaki: tek doğrulama koşusu.
