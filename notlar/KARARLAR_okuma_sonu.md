@@ -12,3 +12,20 @@ o zamana kadar kayıtlar değişmez.
 | 2 | Zamirin göndergesi lafız olan haber cümlelerinin kural adı | **Tek ad: 'lafzın haberi'** | esma_el.py'de 'zamirin haberi' notlu 40 satır (sûre 6: 16, sûre 2: 9, sûre 3: 9, sûre 36: 2, sûre 7 / 34 / 35 / 67: 1'er) 'lafzın haberi'ne eşitlenir; gönderge notu parantezde kalır; protokolün kapalı listesinden 'zamirin haberi → ilahi' satırı çıkar |
 | 3 | 've kâna'llâhu X', 'inna'llâhe kâne X', 'kefâ bi'llâhi X', 'vecede'llâhe X' (80 satır) | **Tek tek bakılacak** — açık | — |
 | 4 | 3:126 'lafzın sıfatı', 3:150 'lafzın haberi', 3:173 ''ni'me'nin övüleni' | **Açık.** Kullanıcı notu (aynen): "Aslında bu esmanın varlık ile buluştuğu nokta." — okuma gözlemi (yorum katmanı); sınıflamaya nasıl yansıyacağı sorulacak | — |
+
+## 2026-12-04 — K1 esmâ kural adları (2. tur; madde 3'ün açılımı)
+
+| No | Yapı | Satır | Karar | İşlenecek yer |
+|---|---|---|---|---|
+| 5 | 've kâna'llâhu X' (lafız 'kâne'nin ismi, esmâ haberi) | 34 | **İlahi — onaylandı**; kural adı ''ve kâna'llâhu X' lafzın haberi → ilahi' kapalı listeye girer | esma_el.py notları 'onaylı'; protokol kapalı listesi |
+| 6 | 'inna'llâhe kâne X' ('inne' haberi olan 'kâne' cümlesinde esmâ) | 33 | **İlahi, ayrı sınıf** — değer 'ilahi' kalır; 'kâne' aracılı olanlar testte ayrı izlenir | esma_el.py notları; alt sınıf etiketi |
+| 7 | 'kefâ bi'llâhi X' (esmâ temyiz) | 9 | **İlahi, ayrı sınıf** — temyiz konumu haber konumundan ayrı izlenir | esma_el.py notları; alt sınıf etiketi |
+| 8 | 'vecede'llâhe X' (esmâ 'bulmak' fiilinin ikinci nesnesi) | 4 | **İlahi, ayrı sınıf** — kulun bulmasına bağlı niteleme ayrı izlenir | esma_el.py notları; alt sınıf etiketi |
+
+Uygulama notları (karar değil, işleme sırasında gözetilecek):
+- Alt sınıflar esmâ ön-kaydının (`notlar/ONKAYIT_esma_katmanlari.md`, donduruldu) H1-H4 tanımlarını
+  değiştirmez; testlerden **önce** yazılacak bir ek ön-kayıtla duyarlılık kolu olarak tanımlanır.
+- Madde 5 ve 6'nın ikisi de 'kâne' aracılı; ek ön-kayıtta 'kâne' bayrağı her iki yapı için de
+  türetilebilir (madde 5 kararı gereği ana sınıfta kalır).
+- Sûre 4 dışındaki eş yapılar (sûre 33, 46, 48, 71, 76, 110 emsalleri) aynı alt sınıf etiketini alır;
+  tam liste geriye dönük e_el geçişinde çıkarılır.
