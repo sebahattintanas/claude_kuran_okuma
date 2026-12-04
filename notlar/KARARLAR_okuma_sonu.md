@@ -71,3 +71,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 19. **Denetim 1 (2026-12-04).** Bağımsız denetçi raporu `notlar/DENETIM_esma_suzgec_2026-12-04.md`; ön-kayıt §8.9.
     Kritik bulgu yok. Açık kalan kullanıcı kararları: (a) 345 mekanik el kararının gözden geçirilmesi;
     (b) 25:59:17 ↔ 35:14:18 emsal tutarlılığı; (c) azamet / sınıf çoğulu ilkesinin yazılması.
+
+20. **Denetim 1 sonrası kullanıcı kararları (2026-12-04).** (a) 345 mekanik el kararından 'degil' çıkan 211'i
+    bağımsız denetçi okur ("denetçi okusun"). (b) 25:59:17 'xabîr' → 'degil' kalır, **tartışmalı** notuyla
+    (35:14:18 emsaliyle gerilim kayıtlı; "tartışmalı bırak"). (c) **Çoğul ilkesi:** Allah'ı niteleyen tamlamadaki
+    çoğul esmâ tokeni ('ahsenu'l-xâliqîn', 'xayru'l-vârisîn', azamet çoğulu) **ilahi** sayılır ("ilahi sayılsın");
+    insan topluluğunu gösteren çoğul 'degil' kalır.
