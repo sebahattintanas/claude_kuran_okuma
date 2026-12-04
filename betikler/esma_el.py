@@ -1773,4 +1773,8 @@ KARAR = {
     '8:72:45': 'ilahi',  # 've'llâhu bi-mâ ta'melûne basîr' — 've'llâhu X' kuralı → ilahi (Allah)
     '8:73:4': 'degil',  # 'ba'duhum evliyâ'u ba'din' — esmâ adı esmâ dışı göndergeyle → degil (inkâr edenlerin velileri)
     '8:73:13': 'degil',  # 've fesâdun kebîr' — esmâ adı esmâ dışı göndergeyle → degil (bozgunun sıfatı)
+    # sure 8 blok 74-75
+    '8:74:13': 'degil',  # 'ulâ'ike humu'l-mu'minûne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
+    '8:74:18': 'degil',  # 've rizqun kerîm' — esmâ adı esmâ dışı göndergeyle → degil (rızkın sıfatı)
+    '8:75:22': 'ilahi',  # 'inna'llâhe bi-kulli şey'in 'alîm' — 'inne/enne' haberi → ilahi (Allah)
 }

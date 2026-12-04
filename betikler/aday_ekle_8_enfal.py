@@ -95,6 +95,9 @@ BAGLAR = {"AS_enfal": [
  {'bag': '9:20 → 8:72', 'kural': "okuma — ölçüm xref 9:20; harekesiz 'llezîne âmenû ve hâcerû ve câhedû'; sayım 'say 8:72 2-5'; en uzun ortak lemma dizisi 'ellezî âmene hâcera câhede' (dizi 8 72 2 5)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '49:15 → 8:72', 'kural': "okuma — ölçüm xref 49:15; harekesiz 've câhedû bi-emvâlihim ve enfusihim fî sebîli'llâhi'; sayım 'say 8:72 5-10'; en uzun ortak lemma dizisi 'câhede mâl nefs fî sebîl allâh' (dizi 8 72 5 10)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '4:92 → 8:72', 'kural': "okuma — ölçüm xref 4:92; harekesiz 'qavmin beynekum ve beynehum mîsâqun'; sayım 'say 8:72 38-41'; en uzun ortak lemma dizisi 'qavm beyn beyn mîsâq' (dizi 8 72 38 41)", 'not': 'kalıp eşi (sayım).'},
+ # blok 74-75
+ {'bag': '22:50 → 8:74', 'kural': "okuma — harekesiz 'lehum mağfiretun ve rizqun kerîm'; sayım 'say 8:74 15-18'; en uzun ortak lemma dizisi 'mağfire rizq kerîm' (dizi 8 74 16 18; 15. kelime önek lemmalı — dizi 8 74 15 18 eş listeli)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '33:6 → 8:75', 'kural': "okuma — ölçüm xref 33:6; harekesiz 've ulû'l-erhâmi ba'duhum evlâ bi-ba'din fî kitâbi'llâhi'; sayım 'say 8:75 10-17'; en uzun ortak lemma dizisi 'zû erhâm ba'd evlâ ba'd fî kitâb allâh' (dizi 8 75 10 17)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'
