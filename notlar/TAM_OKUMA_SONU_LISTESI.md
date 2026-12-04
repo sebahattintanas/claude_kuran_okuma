@@ -94,6 +94,8 @@ kabul edilmez.
 - **T1. Esmâ katmanları** — `notlar/ONKAYIT_esma_katmanlari.md` (H1-H4; donduruldu). Önce geriye dönük
   e_el geçişi; otomatik konum süzgecinin kabul eşikleri: κ ≥ 0,80, anma ve kesinlik ≥ 0,90, mühür
   uyumu ≥ 0,90.
+- **T1b. Esmâ edim sınıfı** — `notlar/ONKAYIT_esma_edim.md` (ek ön-kayıt, TASLAK 2026-12-04; H1-H4'ü
+  değiştirmez). Kararlar: `notlar/KARARLAR_okuma_sonu.md`.
 - **T2. Aday havuzu** — `bulgular/aday_bulgular.json`: 1056 kayıt, numara 1–1042. Toplu test Bonferroni
   düzeltmesiyle; motive eden gözlem kendi testinden dışlanır. Sûre 2–8 yeniden okumasında yeni numara
   açılmadı (AX_* setleri boş).

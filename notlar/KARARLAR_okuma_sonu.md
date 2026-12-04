@@ -38,3 +38,9 @@ Kullanıcı (aynen): "Bu esnaların gerçekleşmesi varlığın edimine bağlı 
 Durum: **gözlem — sayım yapılmadı, test edilmedi.** Ölçülebilir hâle gelmesi için ölçütün sayımdan ÖNCE
 ön-kayıtla yazılması gerekir (aday olarak kayıt; yanlı örneklem kuralı — motive eden ayetler testten dışlanır).
 Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt yazılınca belirlenir.
+
+## 2026-12-04 — Edim sınıfı ölçütü
+
+| No | Konu | Karar | İşlenecek yer |
+|---|---|---|---|
+| 9 | Esmânın insan edimine bağlanması — üç işaret (şart cevabı, iliştirme, algı / söz nesnesi) | Kullanıcı (aynen): "Ölçüt bu şekilde kalsın ama ayrı sınıflansın" — ölçüt kabul; işaretler ayrı sınıf olarak kaydedilir | `notlar/ONKAYIT_esma_edim.md` (TASLAK; dondurma onayı bekliyor) |
