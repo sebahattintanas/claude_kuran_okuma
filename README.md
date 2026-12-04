@@ -5,22 +5,22 @@ tutan ve her iddiayı ön-kayıtlı istatistiksel testle sınayan bir okuma proj
 
 ## Durum
 
-**2021 ayet okundu** — korpusun %32.4'ü.
-Sûre 1 (7), 2 (286), 3 (200), 4 (176), 5 (120), 6 (165), 7 (206), 8 (75),
-9 (129), 10 (109), 11 (123), 12 (111), 13 (43), 14 (52), 69-74 (219).
-
-**Devam noktası: 15:1 (Hicr).**
+**Okuma tamamlandı: 6236 / 6236 ayet** (sûre 1–114; son sûre kapanışı 2026-12-04, sûre 8 Enfâl).
+Okuma sırasında hiçbir hipotez test edilmedi; adaylar toplu test için bekliyor.
 
 | katman | dosya | durum |
 |---|---|---|
-| ölçüm | `ciktilar/defter.json` | 6236 ayet, 39 alan — betiklerden üretilir |
-| okuma | `notlar/okuma_metni.json` | sûre 1-14 (9-14 tam kipte) |
-| mercek | `notlar/mercek_kayit.json` | 900+ satır |
-| bağlar | `notlar/okuma_baglantilari.json` | 250+ çift + kök seyirleri |
-| adaylar | `bulgular/aday_bulgular.json` | **257 aday**, hiçbiri test edilmedi |
-| borçlar | `notlar/YAPILACAKLAR.md` | P0'da üç ölçüm borcu |
+| ölçüm | `ciktilar/defter.json` | 6236 ayet — betiklerden üretilir |
+| okuma | `notlar/okuma_metni.json` | sûre 1–114, blok başı kayıt |
+| mercek | `notlar/mercek_kayit.json` | ◇ ve ek mercek satırları |
+| bağlar | `notlar/okuma_baglantilari.json` | 118 öbek |
+| esmâ | `tablolar/esma_kayit.json` | 3934 ayet kaydı, 1393 el kararı |
+| kökler | `tablolar/kok_turkce.json` | 1651 kök |
+| adaylar | `bulgular/aday_bulgular.json` | **1056 kayıt (no 1–1042)**, toplu test yapılmadı |
+| sûre okumaları | `notlar/sureNN_<ad>_okuma.md` | sûre başına tek dosya |
 
-Son oturum kapanışı: [`notlar/OTURUM_2026-08-17_KAPANIS.md`](notlar/OTURUM_2026-08-17_KAPANIS.md)
+**Sıradaki evre:** [`notlar/TAM_OKUMA_SONU_LISTESI.md`](notlar/TAM_OKUMA_SONU_LISTESI.md) — okuma boyunca
+ertelenen kullanıcı kararları, ölçüm onarımları, toplu eşitlemeler ve ön-kayıtlı testler.
 
 ## Okuma standardı
 

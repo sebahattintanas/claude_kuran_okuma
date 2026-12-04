@@ -1,0 +1,164 @@
+# Tam okuma sonu listesi
+
+Derlendi: 2026-12-04, sûre 8 kapanışından sonra (taban commit 61d2594). Okuma 6236 / 6236.
+
+Bu dosya bir **dizindir**: okuma sırasında "tam okuma sonu" diye ertelenen her şeyi türüne göre tek yerde
+toplar ve kaynağını gösterir. Ayrıntı kaynak dosyadadır; burada yeniden yazılmadı, hiçbir kayıt değiştirilmedi.
+Sayılar derleme anında kayıtlardan koşuldu.
+
+Türler: **K** kullanıcı kararı · **O** ölçüm / araç onarımı · **T** ön-kayıtlı test · **E** toplu eşitleme
+(kayıt düzeltmesi) · **D** denetim bulgusu dizini · **A** altyapı.
+
+Önerilen sıra: A1 → K → O → E → T. Gerekçe: testler (T) onarılmış ölçümlere (O) dayanır; onarımların
+bir kısmı karara (K) bağlıdır.
+
+---
+
+## K — Kullanıcı kararı bekleyenler
+
+### K1. Esmâ kural adları (onaya açık)
+`betikler/esma_el.py`'de 'onaya açık' notlu 88 satır var. Kapalı listeye alınıp alınmayacakları sorulacak:
+
+| Kural adı | Kaynak |
+|---|---|
+| ''inne/enne' haberi → ilahi' — 'inne + lafız + kâne + haber' yapısına uygulama ('kâne' aracılı) | sûre 4 oturum 1; devir_4_28 md. 2 |
+| ''kefâ bi'llâhi X' temyizi → ilahi' | sûre 4 oturum 1; devir_4_152 md. 2 |
+| ''ve kâna'llâhu X' lafzın haberi → ilahi' — protokol §1 / §2 çelişkisi; 4:17 kararsız bırakılmıştı | devir_4_28 md. 2; devir_4_176 md. 2 |
+| ''vecede'llâhe X' mef'ûlü → ilahi' — kullanıcı onaylı, etiket 'onaylı'ya çevrilecek | devir_4_70 md. 2 |
+| 'lafzın sıfatı' (3:126), 'lafzın haberi' (3:150), ''ni'me'nin övüleni' (3:173) | devir_3_179 md. 1 |
+| 'zamirin haberi' — kapalı liste satırları çelişkili; sûre 5'te 'lafzın haberi' adıyla kayıtlı | devir_5_120 md. 2 |
+| ''ve'llâhu X' kuralının morph CONJ 've' ile kullanımı (3:156, 3:189) | devir_3_179 md. 2; devir_3_200 md. 5 |
+| Esmâ sınır vakası 100:7 | OKU_BENI_OTURUM 'Bekleyenler' |
+
+### K2. Çıpa
+- 48:29 ve 57:20 (L4 adayı, teşbih içinde) — OKU_BENI_OTURUM 'Bekleyenler'.
+- 32:5 eski çıpa kaydı (L4, olgu evet) ↔ 70:4 (olgu=False) tutarsızlığı — aynı yer.
+- 3:185 ölüm bildirimi kademesi L0 / L1 (olgu=False yazıldı) — devir_3_200 md. 4.
+- 4:28 çıpa L0, olgu=True (insanın zayıf yaratılması) — devir_4_28 md. 3.
+- Çıpa sınıflama ayrışması 56:4 / 89:21 (sûre 99'da kayda yazıldı) — OKU_BENI_OTURUM.
+- Çıpa ölçütü ve tarayıcı (v4'te donduruldu) — bkz. O6.
+
+### K3. Mercek, gloss, okuma
+- ◈K tetik فلك kesinlik düzeltmesi (S2) — `notlar/ONKAYIT_mercekler.md`.
+- مأي gloss ('ne zaman' → yüz).
+- gloss_gecis özel ad iskeleti çakışması (sûre 59; sûre 71 put adları; sûre 91 لهم).
+- 6:165 söz sınırı — kayıt 'söz dışı' (karar 2026-11-24) — devir_6_165 md. 2.
+- A1'de mecrur ilgi zamiri ('bi'llezîne' / 'li'llezîne') yazılır mı — devir_3_179 md. 3.
+- A4 kapalı listesinde 'sûre kapanışı' etiketi (sûre 8'de kullanıldı; eski sûre sonlarına işlenmedi) — devir_3_200 md. 8.
+- Yakın okuma incelemeleri: `yamalar/inceleme_4_34_darb`, `yamalar/inceleme_4_36_dizi` — devir_4_70 md. 5.
+- 4:171 'elqâ' karşılığı, 've kelimetuhû' morph REM / NOM gerilimi; 'zebûr' özel ad / cins isim; 'esbât',
+  'mutevaffîke' okumaları — devir_4_176 md. 4-5; devir_3_179 md. 8.
+- Morph ikil etiketlerinin (2D / 3FD / 3D) mealde çoğul verilmesi — devir_4_176 md. 6.
+
+### K4. Depo ve dosya
+- oturum_* yardımcı betiklerinin depoda kalması.
+- `notlar/okuma_metni.json` (≈ 41 MB) bölünsün mü ("şimdilik devam" denmişti).
+- GitHub'da elle silinecekler: `SILINECEKLER.txt`; kökteki `esma_kayit.json` / `kok_turkce.json` kopyaları.
+- Kontrol korpusu (Kur'an dışı Arapça) kurulacak mı, testlerden önce mi — README 'En büyük eksik'.
+
+---
+
+## O — Ölçüm ve araç onarımları (araç geliştirme okuma boyunca donduruldu)
+
+Kaynak: `notlar/YAPILACAKLAR.md` (P0 ve sonraki ekler). Onarım kuralı: eski alan korunur, yenisi yeni adla
+yazılır (`betikler/onarim/README_ONARIM.md`); onarım, eskisinin yakaladığı her şeyi yakaladığı gösterilmeden
+kabul edilmez.
+
+- **O1. Esmâ tespiti bağlama taşınacak.** Lemma eşleştirmesi bağlam ayırmıyor; şüpheli lemma payı
+  898 / 2077 (%43). El kararları hazır: esma_kayit'te 3934 ayet kaydı, 'ilahi' 711, 'degil' 682 karar.
+  Mühür: profili olan 89 sûrede 832 işaretli, 426 geçerli, 406 yanlış ('degil' adların mühüre sayılması —
+  devir_3_200 md. 7). Sûre 1 ve 9–32 için sûre profili yok (geriye dönük e_el geçişi, bkz. T1).
+  Ardından `bulgu_allah_ekseni_dikey.json`'daki "esmâ katmanı eksen-nötr" bulgusu yeniden ölçülür.
+- **O2. Eksen adı 'rabb' bağlamı.** Yûsuf'ta 'efendi' anlamı eksen geçişi sayılıyor (12:23, 41, 42, 50);
+  aday 181 / 206 / 211 karşılaştırmaları yeniden ölçülür. 'rabâ'ib' Rab sayımı (devir_4_28 md. 5).
+- **O3. Yıldız formülü.** Kozmolojik içerik yıldız almıyor, mercek tetiği yıldıza bağlı; iki otomatik ★★★
+  tetikleyici; kısa ayet yanlılığı (aday 583); kafiye kırığı bileşeni (aday 1001).
+- **O4. Konum-eşli null.** Düz null ile alınmış Allah-mesafesi ölçümleri yeniden test edilir (aday 435;
+  `notlar/ONKAYIT_435_ek.md`).
+- **O5. Alan onarımları.** `esit` eşik türleri (ve 'kalıp yankısı' türü); `adsiz2` envanteri; lemma katmanı
+  (b) kısmı — (kök, lemma) başına Türkçe karşılık; `varlik_katalog.json` 'zaman' alanı; nakarat düzeltmesi
+  öncesi sayı taşıyan adaylar (700 / 739 / 771 / 779 / 781).
+- **O6. Çıpa tarayıcısı.** Söz edimi belirteci varsayımı sûre 30'da tutmadı; ölçüt ve tarayıcı kararı
+  okuma sonuna bırakıldı. Her sûre kapanışında anma / kesinlik kaydı var (`_cipa_tablosu_N`).
+- **O7. Morph ve ölçüm araç farkları (R5 kayıtları).** NEG / PRO etiketi ('lâ yahsebenne'); 'linte' PASS;
+  'in' muhaffefe COND; 'em' ve 'keyfe' etiketleri; م fâsılasında kırılma ölçütü; harekesiz sayımın
+  'qâtilû' / 'qutilû' ayrımı; söz içi emrin ayet edimine sayılması; mecrur özel adların aktör sayılması;
+  nakarat3 ↔ harekesiz sayım farkı — devir_3_179 md. 7; devir_3_200 md. 6; devir_4_28 md. 5; devir_4_70 md. 6.
+- **O8. Kardeş proje.** `kuran_veri.json`'daki besmele bulaşmış alanlar (harf, fHz, sesli, ebced, mod19,
+  bits) Kuran Fonetik Analiz tarafında denetlenecek; `dis_sinav.py` ve `genelleme.py` temiz alanla yeniden.
+
+---
+
+## T — Ön-kayıtlı testler (okuma sırasında koşulmadı)
+
+- **T1. Esmâ katmanları** — `notlar/ONKAYIT_esma_katmanlari.md` (H1-H4; donduruldu). Önce geriye dönük
+  e_el geçişi; otomatik konum süzgecinin kabul eşikleri: κ ≥ 0,80, anma ve kesinlik ≥ 0,90, mühür
+  uyumu ≥ 0,90.
+- **T2. Aday havuzu** — `bulgular/aday_bulgular.json`: 1056 kayıt, numara 1–1042. Toplu test Bonferroni
+  düzeltmesiyle; motive eden gözlem kendi testinden dışlanır. Sûre 2–8 yeniden okumasında yeni numara
+  açılmadı (AX_* setleri boş).
+- **T3. Okuma boyunca veri toplanan açık adaylar:** 1039 (karşıt çift — ölçüm kolu H0 reddedilmedi, okuma
+  kolu açık), 1040 (ardışık sûre / bölüm sınırı), 1041 (Allah ve insan için eş sözcük; bölüm içi ortak
+  kök listeleri), 1042 (kısa pencerede fâsıla sınıfı çeşitliliği).
+- **T4. Aday 435 ek ön-kaydı** — `notlar/ONKAYIT_435_ek.md` (1027 / 1025 / 1032).
+- **T5. Öbür ön-kayıt dosyaları** — `notlar/ON_KAYIT_*.md` ve `notlar/ONKAYIT_*.md` (20 dosya): dikey
+  okuma, mercekler, yön testi, nakarat, insan üçlüsü, sıfat istisnası vb.
+- **T6. Eski takip testleri** (YAPILACAKLAR 'ÖN-KAYITLI TAKİP TESTLERİ'): kip ayrımı; esmâ-mühür düzeni;
+  sıfat zinciri halka sırası; fraktal kuyruk sınıflaması; tohum araması; hudûd kutupları (Mekkî / Medenî);
+  rahmân / rahîm ayrımı; kıssa bölge tanımları; koridor genellemesi; خزن yeniden ölçümü.
+- **T7. "KAPATILAMAZ" notlu okuma gözlemleri** — tam sayımla sınanacak (yanlı örneklem kuralı).
+
+---
+
+## E — Toplu eşitlemeler (kayıtlar geriye dönük yeniden yazılmadı)
+
+- **E1. Transliterasyon.** ث → 's' toplu eşitlemesi (eski kayıtlarda 'th'); öbür harflerin (ذ ظ ص ض ط ح خ ع)
+  korpus genelinde tutarlılık testi — devir_3_179 md. 4. Sûre 8'de ek vaka: 'ma'a' / 'me'a' yazımı.
+- **E2. Meal karşılık çakışmaları.** 'çakışma — tam okuma sonu' kararlı lemmalar (blok arşivlerindeki
+  `yap/karar_meal.py`): sûre 5 → 64, sûre 6 → 85, sûre 7 → 91, sûre 8 → 26 lemma. Sûre 3-4 için liste
+  devir_4_152 md. 3 ve devir_4_176 md. 3'te (söz, yol, bırak-, erkek, göster-, iste-, söyle- / de-).
+  Emsal satırlarındaki 'çakışma — tam okuma sonu' farkları da buraya girer.
+- **E3. Kök karşılıkları.** جبت, ظلل, شجر, أدي (devir_4_70 md. 3); زبر, كلل (devir_4_176 md. 4, 7); önceki
+  liste: أول, بغي, خيل ve ötekiler (protokol §8); sistematik gloss denetimi ertelenmişti.
+- **E4. Meal düzeltmeleri.** tevellev şahsı; R2 'min' / 'inne' meali; 'karşılık seçimi tam okuma sonu'
+  notlu maddeler — devir_3_179 md. 8; devir_4_70 md. 4.
+- **E5. Eski kayıt katmanları.** Aralık anahtarlı eski mercek notları (4:13-14, 4:17-18, 4:26-28);
+  `_eski_ozet` ve `_sikistirilmis_eski` arşivleri; sûre 8'de eski `_kapanis` anahtarı.
+- **E6. Yasaklı tarama.** Blok 49 (sûre 7) metnindeki deyim için IZIN kaydı; `sunum/yasakli.sh` dosya
+  bağımsız değişkeni olmadan koşunca dosya taramıyor; yasaklı sözcük taşıyan emsal alıntıları —
+  devir_7_206 md. 2; bekleyen_ariza_8_b25.
+
+---
+
+## D — Bölüm denetimi bulguları (dizin)
+
+Bölüm sonlarında okumayı görmemiş ayrı bir ajanın doğruladığı, geriye dönük düzeltilmeyen bulgular:
+
+| Sûre | Bekleyen dosyası | Son geriye dönük koşu (isabet satırı) |
+|---|---|---|
+| 3 | 8 (`yamalar/bekleyen_ariza_3_*.txt`) | — |
+| 4 | 16 | — |
+| 5 | 16 | `geriye_donuk_5_hazirlik6.txt` — 2810 |
+| 6 | 19 | `geriye_donuk_6_b40k.txt` — 2013 |
+| 7 | 21 | `geriye_donuk_7_b54k.txt` — 1905 |
+| 8 | 10 | `geriye_donuk_8_b27k.txt` — 652 |
+
+Bu bulgular üç sınıfa ayrılacak: (a) betikle toplu düzeltilebilir biçim farkı, (b) okuma kararı gerektiren,
+(c) morph / araç düzeltmesi gerektiren. Sûre 2 ve sûre 9–114 bu denetim düzeninden önce okundu; onlar için
+bekleyen dosyası yok.
+
+Araç kuralları arası bilinen çatışmalar (bekleyen_ariza_8_b25, _b27 'elle kalanlar'):
+bolum14 kuralı 3 ↔ bolum22 kuralı 1 (yalnız lemma dizisiyle bulunan emsal); bolum62 kuralı 5 ↔ kuralı 2
+(A2 öbeği); bolum52 kuralı 3 ↔ en uzun ortak dizi (önek lemmalı kelime); kelime biçimi / lemma adı seçimi.
+bolum55 kuralı 3 ↔ bolum58 kuralı 3 çatışması blok 26'da giderildi.
+
+---
+
+## A — Altyapı
+
+- **A1. Giriş belgeleri.** README durumu bu derlemeyle güncellendi. `notlar/ACILIS_PROMPTU.md` sûre 40
+  dönemine ait (2026-10-11); `OKU_BENI.md` 2026-09-04 paket notu; `OKU_BENI_OTURUM.md` okuma oturumu
+  kurulumunu anlatıyor — okuma sonrası evre için yeni açılış notu yazılacak.
+- **A2. Sûre 31 tur sonu** atlanmıştı, sonradan tamamlandı (kayıtlı); ayrıca açık borç yok.
+- **A3. Ses / anlatım kolu** (Türkçe meal anlatımı, ses sentezi) — P1, kapsamı çizildi, ertelendi.
+- **A4. Arayüz** (`kuran_okuma.html`): fizikçi mercek metinleri kayıp; rozet kapsamı — YAPILACAKLAR P2.
