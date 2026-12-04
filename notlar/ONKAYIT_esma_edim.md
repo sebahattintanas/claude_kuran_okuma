@@ -189,6 +189,6 @@ konumu; bant başına E+ payı.
 - Tarih: 2026-12-04. Kullanıcı onayı: "Evet" (ölçüt: dört işaretin §4 tanımları; doğrulayıcı soru: H-e1).
 - `betikler/esma_edim.py` SHA-256: `f4c44fb88ffdaba1e6a5bd89e7ec038ae6f14463740ad8c4714b8fbd987977f1`
 - `tablolar/esma_ton.json` SHA-256: `1e01912d59e48990bda16dd7e9e4f850b301033053d080a47798c2dc3bf3c1f0`
-- Dondurma commit'i: (bir sonraki commit'te yazılır)
+- Dondurma commit'i: `0a72b45`
 - Bu andan sonra §4, §5 ve §6 değişmez; her değişiklik §8'e sapma olarak kaydedilir.
 - Koşulmayanlar: `esma_edim.py --kume dogrulama` (el kararları bitince, bir kez).
