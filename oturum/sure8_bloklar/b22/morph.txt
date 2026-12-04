@@ -1,0 +1,44 @@
+8:61:1	وَإِن	P|REM|PREF|LEM:و + P|COND|LEM:إِن
+8:61:2	جَنَحُوا۟	V|PERF|VF:1|ROOT:جنح|LEM:جَنَحُ|3MP + N|PRON|SUFF|3MP
+8:61:3	لِلسَّلْمِ	P|P|PREF|LEM:ل + P|DET|PREF|LEM:ال + N|ROOT:سلم|LEM:سَلْم|M|GEN
+8:61:4	فَٱجْنَحْ	P|RSLT|PREF|LEM:ف + V|IMPV|VF:1|ROOT:جنح|LEM:جَنَحُ|2MS
+8:61:5	لَهَا	P|P|PREF|LEM:ل + N|PRON|3FS
+8:61:6	وَتَوَكَّلْ	P|CONJ|PREF|LEM:و + V|IMPV|VF:5|ROOT:وكل|LEM:تَوَكَّلْ|2MS
+8:61:7	عَلَى	P|P|LEM:عَلَى
+8:61:8	ٱللَّهِ	N|PN|ROOT:أله|LEM:اللَّه|GEN
+8:61:9	إِنَّهُۥ	P|ACC|LEM:إِنّ|FAM:إِنّ + N|PRON|SUFF|3MS
+8:61:10	هُوَ	N|PRON|3MS
+8:61:11	ٱلسَّمِيعُ	P|DET|PREF|LEM:ال + N|ROOT:سمع|LEM:سَمِيع|MS|NOM
+8:61:12	ٱلْعَلِيمُ	P|DET|PREF|LEM:ال + N|ROOT:علم|LEM:عَلِيم|MS|NOM|ADJ
+8:62:1	وَإِن	P|CONJ|PREF|LEM:و + P|COND|LEM:إِن
+8:62:2	يُرِيدُوٓا۟	V|IMPF|VF:4|ROOT:رود|LEM:أَرادَ|3MP|MOOD:JUS + N|PRON|SUFF|3MP
+8:62:3	أَن	P|SUB|LEM:أَن
+8:62:4	يَخْدَعُوكَ	V|IMPF|VF:1|ROOT:خدع|LEM:يَخْدَعُ|3MP|MOOD:SUBJ + N|PRON|SUFF|3MP + N|PRON|SUFF|2MS
+8:62:5	فَإِنَّ	P|RSLT|PREF|LEM:ف + P|ACC|LEM:إِنّ|FAM:إِنّ
+8:62:6	حَسْبَكَ	N|ROOT:حسب|LEM:حَسْب|M|ACC + N|PRON|SUFF|2MS
+8:62:7	ٱللَّهُ	N|PN|ROOT:أله|LEM:اللَّه|NOM
+8:62:8	هُوَ	N|PRON|3MS
+8:62:9	ٱلَّذِىٓ	N|REL|LEM:الَّذِي|MS
+8:62:10	أَيَّدَكَ	V|PERF|VF:2|ROOT:أيد|LEM:أَيَّدَ|3MS + N|PRON|SUFF|2MS
+8:62:11	بِنَصْرِهِۦ	P|P|PREF|LEM:ب + N|ROOT:نصر|LEM:نَصْر|M|GEN + N|PRON|SUFF|3MS
+8:62:12	وَبِٱلْمُؤْمِنِينَ	P|CONJ|PREF|LEM:و + P|P|PREF|LEM:ب + P|DET|PREF|LEM:ال + N|ACT_PCPL|VF:4|ROOT:أمن|LEM:مُؤْمِن|MP|GEN
+8:63:1	وَأَلَّفَ	P|CONJ|PREF|LEM:و + V|PERF|VF:2|ROOT:ألف|LEM:أَلَّفَ|3MS
+8:63:2	بَيْنَ	N|LOC|ROOT:بين|LEM:بَيْن|ACC
+8:63:3	قُلُوبِهِمْ	N|ROOT:قلب|LEM:قَلْب|FP|GEN + N|PRON|SUFF|3MP
+8:63:4	لَوْ	P|COND|LEM:لَو
+8:63:5	أَنفَقْتَ	V|PERF|VF:4|ROOT:نفق|LEM:أَنفَقَ|2MS + N|PRON|SUFF|2MS
+8:63:6	مَا	N|REL|LEM:ما
+8:63:7	فِى	P|P|LEM:فِي
+8:63:8	ٱلْأَرْضِ	P|DET|PREF|LEM:ال + N|ROOT:أرض|LEM:أَرْض|F|GEN
+8:63:9	جَمِيعًا	N|ROOT:جمع|LEM:جَمِيع|M|INDEF|ACC
+8:63:10	مَّآ	P|NEG|LEM:ما
+8:63:11	أَلَّفْتَ	V|PERF|VF:2|ROOT:ألف|LEM:أَلَّفَ|2MS + N|PRON|SUFF|2MS
+8:63:12	بَيْنَ	N|LOC|ROOT:بين|LEM:بَيْن|ACC
+8:63:13	قُلُوبِهِمْ	N|ROOT:قلب|LEM:قَلْب|FP|GEN + N|PRON|SUFF|3MP
+8:63:14	وَلَٰكِنَّ	P|REM|PREF|LEM:و + P|ACC|LEM:لٰكِنّ|FAM:إِنّ
+8:63:15	ٱللَّهَ	N|PN|ROOT:أله|LEM:اللَّه|ACC
+8:63:16	أَلَّفَ	V|PERF|VF:2|ROOT:ألف|LEM:أَلَّفَ|3MS
+8:63:17	بَيْنَهُمْ	N|LOC|ROOT:بين|LEM:بَيْن|ACC + N|PRON|SUFF|3MP
+8:63:18	إِنَّهُۥ	P|ACC|LEM:إِنّ|FAM:إِنّ + N|PRON|SUFF|3MS
+8:63:19	عَزِيزٌ	N|ROOT:عزز|LEM:عَزِيز|MS|INDEF|NOM
+8:63:20	حَكِيمٌ	N|ROOT:حكم|LEM:حَكِيم|MS|INDEF|NOM|ADJ
