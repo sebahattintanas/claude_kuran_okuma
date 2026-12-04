@@ -1763,4 +1763,9 @@ KARAR = {
     '8:67:20': 'ilahi',  # 've'llâhu 'azîzun hakîm' — 've'llâhu X' kuralı → ilahi (Allah; morph ADJ ile ''azîz'in sıfatı)
     '8:69:10': 'ilahi',  # 'inna'llâhe ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Allah)
     '8:69:11': 'ilahi',  # 'inna'llâhe ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Allah; morph ADJ ile 'ğafûr'un sıfatı)
+    # sure 8 blok 70-71
+    '8:70:23': 'ilahi',  # 've'llâhu ğafûrun rahîm' — 've'llâhu X' kuralı → ilahi (Allah)
+    '8:70:24': 'ilahi',  # 've'llâhu ğafûrun rahîm' — 've'llâhu X' kuralı → ilahi (Allah; morph ADJ ile 'ğafûr'un sıfatı)
+    '8:71:12': 'ilahi',  # 've'llâhu 'alîmun hakîm' — 've'llâhu X' kuralı → ilahi (Allah)
+    '8:71:13': 'ilahi',  # 've'llâhu 'alîmun hakîm' — 've'llâhu X' kuralı → ilahi (Allah; morph ADJ ile ''alîm'in sıfatı)
 }

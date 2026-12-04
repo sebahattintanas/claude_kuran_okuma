@@ -88,6 +88,9 @@ BAGLAR = {"AS_enfal": [
  {'bag': '59:13 → 8:65', 'kural': "okuma — harekesiz 'bi-ennehum qavmun lâ yefqahûn'; sayım 'say 8:65 23-26'; en uzun ortak lemma dizisi 'enne qavm lâ yefqahu' (dizi 8 65 23 26)", 'not': 'kalıp eşi (sayım).'},
  {'bag': '2:249 → 8:66', 'kural': "okuma — ölçüm xref 2:249; harekesiz 'bi-izni'llâhi ve'llâhu ma'a's-sâbirîn'; sayım 'say 8:66 22-26'; en uzun ortak lemma dizisi 'izn allâh allâh ma'a sâbir' (dizi 8 66 22 26)", 'not': 'kalıp eşi (sayım).'},
  # blok 67-69
+ # blok 70-71
+ {'bag': '33:28 → 8:70', 'kural': "okuma — ölçüm xref 33:28; harekesiz 'yâ eyyuhe'n-nebiyyu qul'; sayım 'say 8:70 1-3'; en uzun ortak lemma dizisi 'eyy nebiyy qâle' (dizi 8 70 1 3)", 'not': 'kalıp eşi (sayım).'},
+ {'bag': '57:28 → 8:70', 'kural': "okuma — ölçüm xref 57:28; harekesiz 've yağfir lekum ve'llâhu ğafûrun rahîm'; sayım 'say 8:70 20-24'; en uzun ortak lemma dizisi 'allâh ğafûr rahîm' (dizi 8 70 22 24)", 'not': 'kalıp eşi (sayım).'},
 ]}
 
 pa = '/home/claude/repo/bulgular/aday_bulgular.json'

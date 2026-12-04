@@ -1,0 +1,1206 @@
+### say 8:70 1-2
+kalıp: يأيها النبى | mod: tam
+ayet: 13
+liste: 8:64, 8:65, 8:70†, 9:73, 33:1, 33:28, 33:45, 33:50, 33:59, 60:12, 65:1, 66:1, 66:9
+sûre içi (8): 8:64, 8:65, 8:70
+
+13 {'bu': ['8:70'], 'basilan': ['8:64', '8:65', '33:28'], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 1-2 --on
+kalıp: يأيها النبى | mod: on 
+ayet: 13
+liste: 8:64, 8:65, 8:70†, 9:73, 33:1, 33:28, 33:45, 33:50, 33:59, 60:12, 65:1, 66:1, 66:9
+sûre içi (8): 8:64, 8:65, 8:70
+
+13 {'bu': ['8:70'], 'basilan': ['8:64', '8:65', '33:28'], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-8
+kalıp: قل لمن فى أيديكم من الأسرى | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-8 --on
+kalıp: قل لمن فى أيديكم من الأسرى | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-4
+kalıp: قل لمن | mod: tam
+ayet: 3
+liste: 6:12, 8:70†, 23:84
+sûre içi (8): 8:70
+
+3 {'bu': ['8:70'], 'basilan': ['6:12'], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-4 --on
+kalıp: قل لمن | mod: on 
+ayet: 3
+liste: 6:12, 8:70†, 23:84
+sûre içi (8): 8:70
+
+3 {'bu': ['8:70'], 'basilan': ['6:12'], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-5
+kalıp: قل لمن فى | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-5 --on
+kalıp: قل لمن فى | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-6
+kalıp: قل لمن فى أيديكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 3-6 --on
+kalıp: قل لمن فى أيديكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 4-5
+kalıp: لمن فى | mod: tam
+ayet: 2
+liste: 8:70†, 42:5
+sûre içi (8): 8:70
+
+2 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 4-5 --on
+kalıp: لمن فى | mod: on 
+ayet: 2
+liste: 8:70†, 42:5
+sûre içi (8): 8:70
+
+2 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 4-6
+kalıp: لمن فى أيديكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 4-6 --on
+kalıp: لمن فى أيديكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 4-7
+kalıp: لمن فى أيديكم من | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 4-7 --on
+kalıp: لمن فى أيديكم من | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 5-6
+kalıp: فى أيديكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 5-6 --on
+kalıp: فى أيديكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 5-7
+kalıp: فى أيديكم من | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 5-7 --on
+kalıp: فى أيديكم من | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 5-8
+kalıp: فى أيديكم من الأسرى | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 5-8 --on
+kalıp: فى أيديكم من الأسرى | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 6-7
+kalıp: أيديكم من | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 6-7 --on
+kalıp: أيديكم من | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 6-8
+kalıp: أيديكم من الأسرى | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 6-8 --on
+kalıp: أيديكم من الأسرى | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 7-8
+kalıp: من الأسرى | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 7-8 --on
+kalıp: من الأسرى | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-14
+kalıp: إن يعلم الله فى قلوبكم خيرا | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-14 --on
+kalıp: إن يعلم الله فى قلوبكم خيرا | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-10
+kalıp: إن يعلم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-10 --on
+kalıp: إن يعلم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-11
+kalıp: إن يعلم الله | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-11 --on
+kalıp: إن يعلم الله | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-12
+kalıp: إن يعلم الله فى | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 9-12 --on
+kalıp: إن يعلم الله فى | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 10-11
+kalıp: يعلم الله | mod: tam
+ayet: 6
+liste: 3:142, 4:63, 8:70†, 9:16, 24:63, 33:18
+sûre içi (8): 8:70
+
+6 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 10-11 --on
+kalıp: يعلم الله | mod: on 
+ayet: 9
+liste: 3:140, 3:142, 4:63, 5:94, 8:70†, 9:16, 24:63, 33:18, 57:25
+sûre içi (8): 8:70
+
+9 {'bu': ['8:70'], 'basilan': ['5:94'], 'eski': 0, 'okunmus': 7, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 10-12
+kalıp: يعلم الله فى | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 10-12 --on
+kalıp: يعلم الله فى | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 10-13
+kalıp: يعلم الله فى قلوبكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 10-13 --on
+kalıp: يعلم الله فى قلوبكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 11-12
+kalıp: الله فى | mod: tam
+ayet: 18
+liste: 2:203, 2:210, 2:228, 3:28, 4:11, 6:3, 8:43, 8:70†, 9:25, 9:99, 10:6, 22:15, 22:28, 33:38, 33:57, 33:62, 48:25, 72:12
+sûre içi (8): 8:43, 8:70
+
+18 {'bu': ['8:70'], 'basilan': ['6:3', '8:43', '48:25'], 'eski': 0, 'okunmus': 14, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 11-12 --on
+kalıp: الله فى | mod: on 
+ayet: 18
+liste: 2:203, 2:210, 2:228, 3:28, 4:11, 6:3, 8:43, 8:70†, 9:25, 9:99, 10:6, 22:15, 22:28, 33:38, 33:57, 33:62, 48:25, 72:12
+sûre içi (8): 8:43, 8:70
+
+18 {'bu': ['8:70'], 'basilan': ['6:3', '8:43', '48:25'], 'eski': 0, 'okunmus': 14, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 11-13
+kalıp: الله فى قلوبكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 11-13 --on
+kalıp: الله فى قلوبكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 11-14
+kalıp: الله فى قلوبكم خيرا | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 11-14 --on
+kalıp: الله فى قلوبكم خيرا | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 12-13
+kalıp: فى قلوبكم | mod: tam
+ayet: 6
+liste: 3:154, 8:70†, 33:51, 48:12, 49:7, 49:14
+sûre içi (8): 8:70
+
+6 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 12-13 --on
+kalıp: فى قلوبكم | mod: on 
+ayet: 6
+liste: 3:154, 8:70†, 33:51, 48:12, 49:7, 49:14
+sûre içi (8): 8:70
+
+6 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 5, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 12-14
+kalıp: فى قلوبكم خيرا | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 12-14 --on
+kalıp: فى قلوبكم خيرا | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 13-14
+kalıp: قلوبكم خيرا | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 13-14 --on
+kalıp: قلوبكم خيرا | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-19
+kalıp: يؤتكم خيرا ممءا أخذ منكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-19 --on
+kalıp: يؤتكم خيرا ممءا أخذ منكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-16
+kalıp: يؤتكم خيرا | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-16 --on
+kalıp: يؤتكم خيرا | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-17
+kalıp: يؤتكم خيرا ممءا | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-17 --on
+kalıp: يؤتكم خيرا ممءا | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-18
+kalıp: يؤتكم خيرا ممءا أخذ | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-18 --on
+kalıp: يؤتكم خيرا ممءا أخذ | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-17
+kalıp: خيرا ممءا | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-17 --on
+kalıp: خيرا ممءا | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-18
+kalıp: خيرا ممءا أخذ | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-18 --on
+kalıp: خيرا ممءا أخذ | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-19
+kalıp: خيرا ممءا أخذ منكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-19 --on
+kalıp: خيرا ممءا أخذ منكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-18
+kalıp: ممءا أخذ | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-18 --on
+kalıp: ممءا أخذ | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-19
+kalıp: ممءا أخذ منكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-19 --on
+kalıp: ممءا أخذ منكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 18-19
+kalıp: أخذ منكم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 18-19 --on
+kalıp: أخذ منكم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 20-21
+kalıp: ويغفر لكم | mod: tam
+ayet: 6
+liste: 3:31, 8:29, 8:70†, 33:71, 57:28, 64:17
+sûre içi (8): 8:29, 8:70
+
+6 {'bu': ['8:70'], 'basilan': ['8:29', '57:28'], 'eski': 0, 'okunmus': 3, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 20-21 --on
+kalıp: ويغفر لكم | mod: on 
+ayet: 6
+liste: 3:31, 8:29, 8:70†, 33:71, 57:28, 64:17
+sûre içi (8): 8:29, 8:70
+
+6 {'bu': ['8:70'], 'basilan': ['8:29', '57:28'], 'eski': 0, 'okunmus': 3, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 22-23
+kalıp: والله غفور | mod: tam
+ayet: 15
+liste: 2:218, 2:225, 3:31, 3:129, 4:25, 5:74, 5:101, 8:70†, 9:27, 9:91, 24:22, 49:5, 57:28, 60:7, 66:1
+sûre içi (8): 8:70
+
+15 {'bu': ['8:70'], 'basilan': ['2:225', '5:74', '5:101', '57:28'], 'eski': 0, 'okunmus': 10, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 22-23 --on
+kalıp: والله غفور | mod: on 
+ayet: 15
+liste: 2:218, 2:225, 3:31, 3:129, 4:25, 5:74, 5:101, 8:70†, 9:27, 9:91, 24:22, 49:5, 57:28, 60:7, 66:1
+sûre içi (8): 8:70
+
+15 {'bu': ['8:70'], 'basilan': ['2:225', '5:74', '5:101', '57:28'], 'eski': 0, 'okunmus': 10, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 22-24
+kalıp: والله غفور رحيم | mod: tam
+ayet: 13
+liste: 2:218, 3:31, 3:129, 4:25, 5:74, 8:70†, 9:27, 9:91, 24:22, 49:5, 57:28, 60:7, 66:1
+sûre içi (8): 8:70
+
+13 {'bu': ['8:70'], 'basilan': ['5:74', '57:28'], 'eski': 0, 'okunmus': 10, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 22-24 --on
+kalıp: والله غفور رحيم | mod: on 
+ayet: 13
+liste: 2:218, 3:31, 3:129, 4:25, 5:74, 8:70†, 9:27, 9:91, 24:22, 49:5, 57:28, 60:7, 66:1
+sûre içi (8): 8:70
+
+13 {'bu': ['8:70'], 'basilan': ['5:74', '57:28'], 'eski': 0, 'okunmus': 10, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 23-24
+kalıp: غفور رحيم | mod: tam
+ayet: 42
+liste: 2:173, 2:182, 2:192, 2:199, 2:218, 2:226, 3:31, 3:89, 3:129, 4:25, 5:3, 5:34, 5:39, 5:74, 5:98, 6:54, 6:145, 8:69, 8:70†, 9:5, 9:27, 9:91, 9:99, 9:102, 12:53, 14:36, 16:115, 24:5, 24:22, 24:33, 24:62, 27:11, 41:32, 49:5, 49:14, 57:28, 58:12, 60:7, 60:12, 64:14, 66:1, 73:20
+sûre içi (8): 8:69, 8:70
+
+42 {'bu': ['8:70'], 'basilan': ['2:173', '5:74', '5:98', '6:54', '6:145', '8:69', '16:115', '57:28'], 'eski': 0, 'okunmus': 33, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 23-24 --on
+kalıp: غفور رحيم | mod: on 
+ayet: 49
+liste: 2:173, 2:182, 2:192, 2:199, 2:218, 2:226, 3:31, 3:89, 3:129, 4:25, 5:3, 5:34, 5:39, 5:74, 5:98, 6:54, 6:145, 6:165, 7:153, 7:167, 8:69, 8:70†, 9:5, 9:27, 9:91, 9:99, 9:102, 11:41, 12:53, 14:36, 16:18, 16:110, 16:115, 16:119, 24:5, 24:22, 24:33, 24:62, 27:11, 41:32, 49:5, 49:14, 57:28, 58:12, 60:7, 60:12, 64:14, 66:1, 73:20
+sûre içi (8): 8:69, 8:70
+
+49 {'bu': ['8:70'], 'basilan': ['2:173', '5:74', '5:98', '6:54', '6:145', '6:165', '7:153', '7:167', '8:69', '16:110', '16:115', '16:119', '57:28'], 'eski': 0, 'okunmus': 35, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 1-2
+kalıp: وإن يريدوا | mod: tam
+ayet: 2
+liste: 8:62, 8:71†
+sûre içi (8): 8:62, 8:71
+
+2 {'bu': ['8:71'], 'basilan': ['8:62'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 1-2 --on
+kalıp: وإن يريدوا | mod: on 
+ayet: 2
+liste: 8:62, 8:71†
+sûre içi (8): 8:62, 8:71
+
+2 {'bu': ['8:71'], 'basilan': ['8:62'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 1-3
+kalıp: وإن يريدوا خيانتك | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 1-3 --on
+kalıp: وإن يريدوا خيانتك | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 2-3
+kalıp: يريدوا خيانتك | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 2-3 --on
+kalıp: يريدوا خيانتك | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-8
+kalıp: فقد خانوا الله من قبل | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-8 --on
+kalıp: فقد خانوا الله من قبل | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-5
+kalıp: فقد خانوا | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-5 --on
+kalıp: فقد خانوا | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-6
+kalıp: فقد خانوا الله | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-6 --on
+kalıp: فقد خانوا الله | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-7
+kalıp: فقد خانوا الله من | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 4-7 --on
+kalıp: فقد خانوا الله من | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 5-6
+kalıp: خانوا الله | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 5-6 --on
+kalıp: خانوا الله | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 5-7
+kalıp: خانوا الله من | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 5-7 --on
+kalıp: خانوا الله من | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 5-8
+kalıp: خانوا الله من قبل | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 5-8 --on
+kalıp: خانوا الله من قبل | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 6-7
+kalıp: الله من | mod: tam
+ayet: 69
+liste: 2:27, 2:90, 2:91, 2:107, 2:120, 2:164, 2:174, 2:211, 3:99, 3:170, 3:180, 4:32, 4:37, 4:54, 5:16, 5:27, 5:60, 5:94, 5:103, 7:86, 7:185, 8:71†, 9:18, 9:27, 9:28, 9:59, 9:94, 9:116, 10:27, 11:20, 11:101, 11:113, 12:67, 12:68, 13:25, 13:34, 13:37, 14:4, 14:21, 14:38, 16:38, 16:41, 16:48, 18:17, 22:40, 23:91, 24:32, 24:33, 28:27, 29:22, 29:24, 33:6, 33:15, 35:28, 37:102, 40:21, 40:33, 40:34, 42:15, 42:16, 42:31, 45:5, 46:5, 48:15, 57:25, 59:2, 60:4, 67:9, 74:31
+sûre içi (8): 8:71
+
+69 {'bu': ['8:71'], 'basilan': ['2:120', '3:99', '5:60', '5:94', '5:103', '7:86', '7:185', '18:17', '29:24', '40:21'], 'eski': 0, 'okunmus': 58, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 6-7 --on
+kalıp: الله من | mod: on 
+ayet: 73
+liste: 2:27, 2:90, 2:91, 2:107, 2:120, 2:164, 2:174, 2:211, 3:99, 3:170, 3:180, 4:32, 4:37, 4:54, 5:16, 5:27, 5:60, 5:94, 5:103, 7:86, 7:185, 8:71†, 9:18, 9:27, 9:28, 9:59, 9:94, 9:116, 10:27, 11:20, 11:101, 11:113, 12:38, 12:67, 12:68, 13:25, 13:34, 13:37, 14:4, 14:21, 14:38, 16:38, 16:41, 16:48, 16:98, 16:106, 18:17, 22:40, 23:91, 24:32, 24:33, 28:27, 29:22, 29:24, 33:6, 33:15, 35:28, 37:102, 40:21, 40:33, 40:34, 42:15, 42:16, 42:31, 45:5, 46:5, 48:15, 57:25, 59:2, 60:4, 67:9, 74:31, 85:20
+sûre içi (8): 8:71
+
+73 {'bu': ['8:71'], 'basilan': ['2:120', '3:99', '5:60', '5:94', '5:103', '7:86', '7:185', '18:17', '29:24', '40:21'], 'eski': 0, 'okunmus': 62, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 6-8
+kalıp: الله من قبل | mod: tam
+ayet: 4
+liste: 2:91, 8:71†, 33:15, 48:15
+sûre içi (8): 8:71
+
+4 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 3, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 6-8 --on
+kalıp: الله من قبل | mod: on 
+ayet: 4
+liste: 2:91, 8:71†, 33:15, 48:15
+sûre içi (8): 8:71
+
+4 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 3, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 7-8
+kalıp: من قبل | mod: tam
+ayet: 92
+liste: 2:25, 2:89, 2:91, 2:108, 2:237, 2:254, 3:4, 3:93, 3:143, 3:164, 4:47, 4:94, 4:136, 4:164, 5:34, 5:59, 5:77, 6:28, 6:84, 6:158, 7:53, 7:101, 7:129, 7:155, 7:173, 8:71†, 9:30, 9:48, 9:50, 9:107, 10:74, 11:49, 11:109, 12:6, 12:26, 12:64, 12:77, 12:100, 14:22, 14:31, 14:44, 15:27, 16:118, 19:7, 19:9, 19:67, 20:90, 20:114, 20:115, 20:134, 21:51, 21:76, 22:78, 23:83, 24:58, 27:68, 28:12, 28:48, 30:4, 30:42, 30:43, 30:49, 33:15, 33:38, 33:49, 33:62, 34:53, 34:54, 39:8, 39:54, 39:55, 40:34, 40:67, 40:74, 41:48, 42:47, 46:4, 48:15, 48:16, 48:23, 51:46, 52:28, 53:52, 57:10, 57:16, 57:22, 58:3, 58:4, 62:2, 63:10, 64:5, 71:1
+sûre içi (8): 8:71
+
+92 {'bu': ['8:71'], 'basilan': ['3:4', '5:77', '6:28', '6:84', '6:158', '7:53', '7:101', '7:129', '7:155', '7:173', '10:74', '22:78', '28:48', '40:74', '57:10'], 'eski': 0, 'okunmus': 76, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 7-8 --on
+kalıp: من قبل | mod: on 
+ayet: 94
+liste: 2:25, 2:89, 2:91, 2:108, 2:237, 2:254, 3:4, 3:93, 3:143, 3:164, 4:47, 4:94, 4:136, 4:164, 5:34, 5:59, 5:77, 6:28, 6:84, 6:158, 7:53, 7:101, 7:129, 7:155, 7:173, 8:71†, 9:30, 9:48, 9:50, 9:107, 10:74, 11:49, 11:78, 11:109, 12:6, 12:26, 12:64, 12:77, 12:80, 12:100, 14:22, 14:31, 14:44, 15:27, 16:118, 19:7, 19:9, 19:67, 20:90, 20:114, 20:115, 20:134, 21:51, 21:76, 22:78, 23:83, 24:58, 27:68, 28:12, 28:48, 30:4, 30:42, 30:43, 30:49, 33:15, 33:38, 33:49, 33:62, 34:53, 34:54, 39:8, 39:54, 39:55, 40:34, 40:67, 40:74, 41:48, 42:47, 46:4, 48:15, 48:16, 48:23, 51:46, 52:28, 53:52, 57:10, 57:16, 57:22, 58:3, 58:4, 62:2, 63:10, 64:5, 71:1
+sûre içi (8): 8:71
+
+94 {'bu': ['8:71'], 'basilan': ['3:4', '5:77', '6:28', '6:84', '6:158', '7:53', '7:101', '7:129', '7:155', '7:173', '10:74', '22:78', '28:48', '40:74', '57:10'], 'eski': 0, 'okunmus': 78, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 9-10
+kalıp: فأمكن منهم | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 9-10 --on
+kalıp: فأمكن منهم | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 11-12
+kalıp: والله عليم | mod: tam
+ayet: 24
+liste: 2:95, 2:246, 3:115, 3:154, 4:12, 4:26, 8:71†, 9:15, 9:44, 9:47, 9:60, 9:97, 9:106, 9:110, 12:19, 22:52, 24:18, 24:41, 24:58, 24:59, 49:8, 60:10, 62:7, 64:4
+sûre içi (8): 8:71
+
+24 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 23, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 11-12 --on
+kalıp: والله عليم | mod: on 
+ayet: 24
+liste: 2:95, 2:246, 3:115, 3:154, 4:12, 4:26, 8:71†, 9:15, 9:44, 9:47, 9:60, 9:97, 9:106, 9:110, 12:19, 22:52, 24:18, 24:41, 24:58, 24:59, 49:8, 60:10, 62:7, 64:4
+sûre içi (8): 8:71
+
+24 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 23, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 11-13
+kalıp: والله عليم حكيم | mod: tam
+ayet: 13
+liste: 4:26, 8:71†, 9:15, 9:60, 9:97, 9:106, 9:110, 22:52, 24:18, 24:58, 24:59, 49:8, 60:10
+sûre içi (8): 8:71
+
+13 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 12, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 11-13 --on
+kalıp: والله عليم حكيم | mod: on 
+ayet: 13
+liste: 4:26, 8:71†, 9:15, 9:60, 9:97, 9:106, 9:110, 22:52, 24:18, 24:58, 24:59, 49:8, 60:10
+sûre içi (8): 8:71
+
+13 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 12, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 12-13
+kalıp: عليم حكيم | mod: tam
+ayet: 15
+liste: 4:26, 8:71†, 9:15, 9:28, 9:60, 9:97, 9:106, 9:110, 12:6, 22:52, 24:18, 24:58, 24:59, 49:8, 60:10
+sûre içi (8): 8:71
+
+15 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 14, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 12-13 --on
+kalıp: عليم حكيم | mod: on 
+ayet: 15
+liste: 4:26, 8:71†, 9:15, 9:28, 9:60, 9:97, 9:106, 9:110, 12:6, 22:52, 24:18, 24:58, 24:59, 49:8, 60:10
+sûre içi (8): 8:71
+
+15 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 14, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 1-24
+kalıp: يأيها النبى قل لمن فى أيديكم من الأسرى إن يعلم الله فى قلوبكم خيرا يؤتكم خيرا ممءا أخذ منكم ويغفر لكم والله غفور رحيم | mod: tam
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 1-24 --on
+kalıp: يأيها النبى قل لمن فى أيديكم من الأسرى إن يعلم الله فى قلوبكم خيرا يؤتكم خيرا ممءا أخذ منكم ويغفر لكم والله غفور رحيم | mod: on 
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 1-13
+kalıp: وإن يريدوا خيانتك فقد خانوا الله من قبل فأمكن منهم والله عليم حكيم | mod: tam
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:71 1-13 --on
+kalıp: وإن يريدوا خيانتك فقد خانوا الله من قبل فأمكن منهم والله عليم حكيم | mod: on 
+ayet: 1
+liste: 8:71†
+sûre içi (8): 8:71
+
+1 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 1-3
+kalıp: يأيها النبى قل | mod: tam
+ayet: 3
+liste: 8:70†, 33:28, 33:59
+sûre içi (8): 8:70
+
+3 {'bu': ['8:70'], 'basilan': ['33:28'], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 1-3 --on
+kalıp: يأيها النبى قل | mod: on 
+ayet: 3
+liste: 8:70†, 33:28, 33:59
+sûre içi (8): 8:70
+
+3 {'bu': ['8:70'], 'basilan': ['33:28'], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 20-22
+kalıp: ويغفر لكم والله | mod: tam
+ayet: 4
+liste: 8:29, 8:70†, 57:28, 64:17
+sûre içi (8): 8:29, 8:70
+
+4 {'bu': ['8:70'], 'basilan': ['8:29', '57:28'], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 20-22 --on
+kalıp: ويغفر لكم والله | mod: on 
+ayet: 4
+liste: 8:29, 8:70†, 57:28, 64:17
+sûre içi (8): 8:29, 8:70
+
+4 {'bu': ['8:70'], 'basilan': ['8:29', '57:28'], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 20-24
+kalıp: ويغفر لكم والله غفور رحيم | mod: tam
+ayet: 2
+liste: 8:70†, 57:28
+sûre içi (8): 8:70
+
+2 {'bu': ['8:70'], 'basilan': ['57:28'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 20-24 --on
+kalıp: ويغفر لكم والله غفور رحيم | mod: on 
+ayet: 2
+liste: 8:70†, 57:28
+sûre içi (8): 8:70
+
+2 {'bu': ['8:70'], 'basilan': ['57:28'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 70 1 2
+lemma dizisi [('أَيّ',), ('نَبِيّ',)] | ayet 13
+8:64, 8:65, 8:70†, 9:73, 33:1, 33:28, 33:45, 33:50, 33:59, 60:12, 65:1, 66:1, 66:9
+
+13 {'bu': ['8:70'], 'basilan': ['8:64', '8:65', '33:28'], 'eski': 0, 'okunmus': 9, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 70 1 3
+lemma dizisi [('أَيّ',), ('نَبِيّ',), ('قالَ',)] | ayet 3
+8:70†, 33:28, 33:59
+
+3 {'bu': ['8:70'], 'basilan': ['33:28'], 'eski': 0, 'okunmus': 1, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 70 20 22
+lemma dizisi [('غَفَرَ',), (), ('اللَّه',)] | ayet 5
+8:29, 8:70†, 48:2, 57:28, 64:17
+
+5 {'bu': ['8:70'], 'basilan': ['8:29', '57:28'], 'eski': 0, 'okunmus': 2, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 70 20 24
+lemma dizisi [('غَفَرَ',), (), ('اللَّه',), ('غَفُور',), ('رَحِيم',)] | ayet 2
+8:70†, 57:28
+
+2 {'bu': ['8:70'], 'basilan': ['57:28'], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 70 22 24
+lemma dizisi [('اللَّه',), ('غَفُور',), ('رَحِيم',)] | ayet 46
+2:173, 2:182, 2:192, 2:199, 2:218, 2:226, 3:31, 3:89, 3:129, 4:25, 4:96, 4:100, 4:110, 4:152, 5:3, 5:34, 5:39, 5:74, 5:98, 8:69, 8:70†, 9:5, 9:27, 9:91, 9:99, 9:102, 16:18, 16:115, 24:5, 24:22, 24:62, 25:70, 33:5, 33:50, 33:59, 33:73, 48:14, 49:5, 49:14, 57:28, 58:12, 60:7, 60:12, 64:14, 66:1, 73:20
+
+46 {'bu': ['8:70'], 'basilan': ['2:173', '5:74', '5:98', '8:69', '16:115', '57:28'], 'eski': 0, 'okunmus': 39, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 70 23 24
+lemma dizisi [('غَفُور',), ('رَحِيم',)] | ayet 71
+2:173, 2:182, 2:192, 2:199, 2:218, 2:226, 3:31, 3:89, 3:129, 4:23, 4:25, 4:96, 4:100, 4:106, 4:110, 4:129, 4:152, 5:3, 5:34, 5:39, 5:74, 5:98, 6:54, 6:145, 6:165, 7:153, 7:167, 8:69, 8:70†, 9:5, 9:27, 9:91, 9:99, 9:102, 10:107, 11:41, 12:53, 12:98, 14:36, 15:49, 16:18, 16:110, 16:115, 16:119, 24:5, 24:22, 24:33, 24:62, 25:6, 25:70, 27:11, 28:16, 33:5, 33:24, 33:50, 33:59, 33:73, 39:53, 41:32, 42:5, 46:8, 48:14, 49:5, 49:14, 57:28, 58:12, 60:7, 60:12, 64:14, 66:1, 73:20
+
+71 {'bu': ['8:70'], 'basilan': ['2:173', '5:74', '5:98', '6:54', '6:145', '6:165', '7:153', '7:167', '8:69', '10:107', '16:110', '16:115', '16:119', '57:28'], 'eski': 0, 'okunmus': 56, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 71 11 13
+lemma dizisi [('اللَّه',), ('عَلِيم',), ('حَكِيم',)] | ayet 20
+4:17, 4:26, 4:92, 4:104, 4:111, 4:170, 8:71†, 9:15, 9:28, 9:60, 9:97, 9:106, 9:110, 22:52, 24:18, 24:58, 24:59, 48:4, 49:8, 60:10
+
+20 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 19, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 71 12 13
+lemma dizisi [('عَلِيم',), ('حَكِيم',)] | ayet 29
+2:32, 4:11, 4:17, 4:24, 4:26, 4:92, 4:104, 4:111, 4:170, 8:71†, 9:15, 9:28, 9:60, 9:97, 9:106, 9:110, 12:6, 12:83, 12:100, 22:52, 24:18, 24:58, 24:59, 33:1, 48:4, 49:8, 60:10, 66:2, 76:30
+
+29 {'bu': ['8:71'], 'basilan': [], 'eski': 0, 'okunmus': 28, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### dizi 8 71 1 2
+lemma dizisi [('إِن',), ('أَرادَ',)] | ayet 20
+2:228, 2:233, 4:20, 4:35, 4:62, 5:17, 8:62, 8:71†, 9:107, 10:107, 11:34, 11:88, 24:33, 28:19, 33:13, 33:17, 33:50, 36:23, 39:38, 48:11
+
+20 {'bu': ['8:71'], 'basilan': ['5:17', '8:62', '10:107'], 'eski': 0, 'okunmus': 16, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-19 --medde
+kalıp: يؤتكم خيرا مما أخذ منكم | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-19 --on --medde
+kalıp: يؤتكم خيرا مما أخذ منكم | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-17 --medde
+kalıp: يؤتكم خيرا مما | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-17 --on --medde
+kalıp: يؤتكم خيرا مما | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-18 --medde
+kalıp: يؤتكم خيرا مما أخذ | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 15-18 --on --medde
+kalıp: يؤتكم خيرا مما أخذ | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-17 --medde
+kalıp: خيرا مما | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-17 --on --medde
+kalıp: خيرا مما | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-18 --medde
+kalıp: خيرا مما أخذ | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-18 --on --medde
+kalıp: خيرا مما أخذ | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-19 --medde
+kalıp: خيرا مما أخذ منكم | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 16-19 --on --medde
+kalıp: خيرا مما أخذ منكم | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-18 --medde
+kalıp: مما أخذ | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-18 --on --medde
+kalıp: مما أخذ | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-19 --medde
+kalıp: مما أخذ منكم | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 17-19 --on --medde
+kalıp: مما أخذ منكم | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 1-24 --medde
+kalıp: يأيها النبى قل لمن فى أيديكم من الأسرى إن يعلم الله فى قلوبكم خيرا يؤتكم خيرا مما أخذ منكم ويغفر لكم والله غفور رحيم | mod: tam medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
+### say 8:70 1-24 --on --medde
+kalıp: يأيها النبى قل لمن فى أيديكم من الأسرى إن يعلم الله فى قلوبكم خيرا يؤتكم خيرا مما أخذ منكم ويغفر لكم والله غفور رحيم | mod: on  medde
+ayet: 1
+liste: 8:70†
+sûre içi (8): 8:70
+
+1 {'bu': ['8:70'], 'basilan': [], 'eski': 0, 'okunmus': 0, 'okunmus_si': 0, 'henuz': 0, 'henuz_si': 0}
+
