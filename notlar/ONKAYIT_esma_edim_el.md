@@ -59,3 +59,39 @@ sonraki tümleç, 'rabbeke' yapısı). Soru ölçüm aracından bağımsız olar
 - p < 0,05 ama ''azîz + hakîm' kolu p ≥ 0,05: "desteklendi; kalıp etkisi ayrılamıyor".
 - p ≥ 0,05: "el etiketiyle desteklenmedi" — H-e1'in mekanik sonucu da bu notla birlikte okunur.
 - Sonuç ne olursa olsun kayda geçer; ölçüt ve etiketler sonuçtan sonra değiştirilmez.
+
+## 7. Sonuç kaydı (2026-12-04)
+
+Etiketleme: bağımsız ajan, yalnız `etiket_girdi.txt` ve §3 tanımıyla; 342 token — E+ 148, E0 194, '?' 0
+(işaretler: İ 85, A 79, Ş 19, G 14). Çıktı `yamalar/esma_dogrulama/ajan_etiket.json`. Test bir kez koşuldu
+(`betikler/esma_edim_el_test.py`; çıktı `ciktilar/esma_edim_el_test.json`; ilk koşuda yalnız çıktı dosyasının
+yazımı hata verdi, sayılar değişmeden yeniden yazdırıldı).
+
+**Ana test (ayet düzeyi):** E+ 101 ayet, celâl'li 18 (%17,8); E0 119 ayet, celâl'li 30 (%25,2).
+T = 18; null beklenen 22,1; tek yönlü **p = 0,121**.
+**Karar (§6): el etiketiyle DESTEKLENMEDİ.** H-e1'in mekanik sonucu (p = 0,021) bu notla birlikte okunur.
+
+| Bant | E+ ayet | celâl | E0 ayet | celâl |
+|---|---|---|---|---|
+| ≤10 | 29 | 11 | 37 | 9 |
+| 11-20 | 50 | 6 | 52 | 14 |
+| 21-30 | 16 | 0 | 23 | 4 |
+| >30 | 6 | 1 | 7 | 3 |
+
+**Duyarlılık kolları:** token düzeyi p = 0,130; ''azîz + hakîm' çiftli ayetler çıkarılmış p = 0,423
+('?' etiketi yok; o iki kol ana testle eş).
+
+**Uyum ölçüleri:** ajan ↔ önceki 100 tokenlık el örneklemi: uyum %95, κ = 0,90 (kavramsal tanım iki
+etiketleyici arasında tutarlı). Ajan ↔ mekanik sınıf (315 token): uyum %78,7, κ = 0,55.
+
+**Farkın kaynağı (betimsel; sonradan bakıldı, test değil):** el etiketiyle E+ ve celâl'li 18 ayetin 8'i
+sûre 26'nın nakaratı ('ve inne rabbeke le-huve'l-'azîzu'r-rahîm': 26:9, 68, 104, 122, 140, 159, 175, 191).
+El etiketi bunları 'rabbeke' yüzünden iliştirme (E+) sayıyor; mekanik sınıflayıcı en yakın yöneteni 'huve'
+aldığı için E0 saymıştı. ≤10 bandında yön bu yüzden tersine dönüyor (E+ 11 / 29, E0 9 / 37). Yani mekanik
+sonucun bir kısmı, bu sekiz eş ayetin hangi sınıfa düştüğüne bağlıydı. Nakarat ayetleri bağımsız gözlem
+değildir (proje kaydı: nakaratlar ölçüleri şişirir); nakaratı tek gözlem sayan bir çözümleme ön-kayıtlı
+değildi ve burada YAPILMADI.
+
+**Genel durum:** keşif (p = 0,0001; ölçüt orada geliştirildi), mekanik doğrulama (p = 0,021; κ = 0,65 —
+ölçüt yetersiz), bağımsız el etiketi (p = 0,121). Yön üçünde de aynı; ancak ölçüm aracından bağımsız
+sınamada eşik geçilmedi. Kayıt: **aday — doğrulanmadı.**

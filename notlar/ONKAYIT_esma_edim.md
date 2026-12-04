@@ -265,3 +265,8 @@ Kaçırma nedenleri (kayıt; düzeltme yapılmadı):
 Yön notu: hatalar çoğunlukla E+'yı E0'a düşürüyor; bu tür sınıflama gürültüsü farkı büyütmez, küçültür —
 ama bu bir çıkarım, ölçüm değil. Örneklemde el etiketiyle celâl tonu: E+ 42 tokenda 3, E0 58 tokenda 11
 (betimsel; test değil).
+
+### 10.2 Bağımsız el etiketiyle yeniden sınama (2026-12-04)
+`notlar/ONKAYIT_esma_edim_el.md` §7: el etiketiyle E+ 101 ayet (celâl %17,8), E0 119 ayet (celâl %25,2);
+p = 0,121 — **desteklenmedi**. Mekanik sonucun bir kısmı sûre 26 nakaratının (8 eş ayet) E0 sayılmasına
+bağlıydı. H-e1 kaydı: **aday — doğrulanmadı.**
