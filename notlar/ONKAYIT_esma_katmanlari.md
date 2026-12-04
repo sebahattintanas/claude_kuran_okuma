@@ -223,6 +223,18 @@ Hiçbir H testi koşulmadan verildi. Karar sırasında görülen tek veri sûre 
 - Sayım mutabakatı: geliştirme 1387 + 6 = 1393 · doğrulama 804 + 6 (2:1-20) = 810 · toplam 2203.
 - H1-H4 koşulmadı.
 
+### 8.9 Bağımsız denetim (2026-12-04, HEAD 9e7de13 üzerinde; kullanıcı talimatı) — kayda geçen düzeltme ve açıklamalar
+
+Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 sayıları bağımsız olarak aynen üretildi; hüküm sınanan her senaryoda aynı.
+
+- **Açıklama (denetim 6a) — el kararlarının kaynağı:** 804 geriye dönük kararın **345'i (%43) tek tek elle değil, `yamalar/esma_dogrulama/karar.py` içindeki mekanik kuralla** (lemma temelli dışlama, lafza bitişiklik) üretildi; 459'u elle. Bu §8.2 / §8.6-8.8'de yazılmamıştı. Alt küme uyumu: mekanik 345 token κ 0,852 · elle 404 token (ek 55 hariç) **κ 0,777**. Yani §8.7'deki κ'nın 0,80'i geçmesi mekanik kısma bağlıdır; duyarlılık her alt kümede 0,90'ın altında, hüküm değişmez. `e_el` ana tanım olduğu için 345 mekanik kararın gözden geçirilmesi açık iştir.
+- **Düzeltme (denetim 10) — 794:** §8.3 ve §8.6'daki "fark açıklanamadı" ifadesi düzeltilir: 794 = 810 − 16; 16, D2 eşlemeli iki lemmanın (hayy 12, hâd 4) doğrulama kümesindeki tokenleridir. 794, D2 uygulanmadan 70 lemmayla yapılmış sayımla aritmetik olarak tam örtüşür (o günkü hesabın kaydı yok).
+- **Ek kör nokta (denetim 3b):** süzgeç harf-i cerli her adı dışlar ('bi'r-rahmân', 'li'l-hayyi'l-kayyûm'); 46 yanlış negatifin en büyük kümesi. §8.4 listesinde yoktu. Süzgeç ayrıca §4.2'yi genişletir (Rab çapa sayılır; 3. tekil ve inne'ye bitişik 1./2. şahıs zamiri gönderge denetimi olmadan ilâhî; belirlilik ilâhîliğin vekili). Duyarlılık kolu raporlanırken bu notla verilir.
+- **Uyarı (denetim 8):** `esma_kayit.json`'daki `muhur` / `cift` / `ton` alanları lemma temellidir (`e_oto`); `muhur=True` 1336 ayetin 700'ünde `e_el`'e göre mühür yoktur. H2 / H3 betikleri bu alanları doğrudan KULLANMAZ; mühür ana tanımdan (`e_el`) yeniden hesaplanır.
+- **Doğrulanamayan (denetim 6b):** "55 karar süzgeç çıktısına bakılmadan verildi" ve "payda kararı koşudan önce" iddiaları yalnız beyana dayanır; commit zamanları (dondurma → sonuç 71 sn) bağımsız kanıt olamaz. 55 token çıkarılınca: κ 0,815 · duyarlılık 0,875 · kesinlik 0,921 · mühür 0,904 — hüküm aynı.
+- **Tartışmalı el kararları:** 25:59:17, 12:76:33 (kullanıcı kararıyla 'degil'; denetçi 25:59 için 35:14:18 emsaliyle tutarsızlık notu düştü), 13:7:15, 10:25:5; azamet / sınıf çoğulu ilkesi (23:14:21, 21:89:11, 37:125:5) karar defterine yazılacak.
+- Not: yanlış kopya `esma_kayit.json` (depo kökü, 2026-11-04) bayattır; geçerli olan `tablolar/esma_kayit.json`.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

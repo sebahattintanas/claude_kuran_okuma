@@ -67,3 +67,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (4:17:19-20, 4:39:15, 4:109:18, 8:40:8, 8:40:10) emsalle girildi — kullanıcı gözden geçirmesine açık.
     Kayıt: 6236 ayet, 2203 token, ilâhî 1063, değil 1140 (ön-kayıt §8.8). Kullanıcı talimatı: bundan sonraki
     işlemlerde bağımsız denetçi eşlik eder.
+
+19. **Denetim 1 (2026-12-04).** Bağımsız denetçi raporu `notlar/DENETIM_esma_suzgec_2026-12-04.md`; ön-kayıt §8.9.
+    Kritik bulgu yok. Açık kalan kullanıcı kararları: (a) 345 mekanik el kararının gözden geçirilmesi;
+    (b) 25:59:17 ↔ 35:14:18 emsal tutarlılığı; (c) azamet / sınıf çoğulu ilkesinin yazılması.
