@@ -1,0 +1,15 @@
+KARAR.update({
+ 'KÖK al-': "KÖK 'al-' ← 'al-' (أخذ; 'exaztum'), 'canını al-' (وفي; 'yeteveffe'), 'ganimet olarak al-' (غنم; 'ğanimtum'), 'ibret al-' (ذكر; 'yezzekkerûn'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK bağışla-': "KÖK 'bağışla-' ← 'bağışla-' (غفر; 'yağfir'), 'bağışlayan' (غفر; 'ğafûr'): farklı lemma, bir kök (غفر) — çakışma — tam okuma sonu",
+ 'KÖK et-': "KÖK 'et-' ← 'azap et-' (عذب; 'yu'azzibe'), 'helâk et-' (هلك; 'ehleknâ'), 'hıyanet et-' (خون; 'texûnu', 'texûnû'), 'icabet et-' (جوب; 'stecîbû'), 'iman eden' (أمن; 'mu'min'), 'iman et-' (أمن; 'âmentum', 'âmenû'), 'infak et-' (نفق; 'tunfiqû', 'yunfiqûn'), 'inkâr et-' (كفر; 'keferu', 'keferû', 'tekfurûn'), 'itaat et-' (طوع; 'atî'u', 'atî'û'), 'merhamet eden' (رحم; 'rahîm'), 'sebat et-' (ثبت; 'sbutû'), 'teşvik et-' (حرض; 'harridi'), 'vaat et-' (وعد; 'ye'idu'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK geç-': "KÖK 'geç-' ← 'geç-' (سلف; 'selef'), 'öne geç-' (سبق; 'sebeqa', 'sebeqû'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK iste-': "KÖK 'iste-' ← 'fetih iste-' (فتح; 'testeftihû'), 'iste-' (رود, ودد; 'teveddûne', 'turîdûne', 'yurîdu', 'yurîdû'), 'yardım iste-' (غوث; 'testeğîsûne'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK mal-': "KÖK 'mal-' ← 'geçici mal' (عرض; ''arad'), 'mal' (مول; 'mâl'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK ol-': "KÖK 'ol-' ← 'helâk ol-' (هلك; 'yehlike'), 'helâk olan' (هلك; 'heleke'), 'ol-' (كون; 'kuntum', 'kâne', 'kânû', 'tekûnu', 'tekûnû', 'yeku', 'yekun', 'yekûne'), 'yakınlığı olan' (; 'zû'), 'çok ol-' (كثر; 'kesuret'): farklı lemma ve kök — çakışma — tam okuma sonu",
+ 'KÖK sakın-': "KÖK 'sakın-' ← 'sakın-' (وقي; 'tettequ', 'ttequ', 'tteqû', 'yetteqûn'), 'sakınan' (وقي; 'muttaqî'): farklı lemma (kök وقي ortak) — çakışma — tam okuma sonu",
+ 'dokun-': "'dokun-' ← 'messekum', 'tusîbenne': farklı lemma ve kök (صوب, مسس) — çakışma — tam okuma sonu",
+ 'iste-': "'iste-' ← 'teveddûne', 'turîdûne', 'yurîdu', 'yurîdû': farklı lemma ve kök (رود, ودد) — çakışma — tam okuma sonu",
+ 'ol-': "'ol-' ← 'kuntum', 'kâne', 'kânû', 'tekûnu', 'tekûnû', 'yeku', 'yekun', 'yekûne': bir lemma ('kâne'; morph LEM eşit) — çakışma değil",
+ 'sakın-': "'sakın-' ← 'tettequ', 'ttequ', 'tteqû', 'yetteqûn': bir lemma ('ittaqâ'; morph LEM eşit) — çakışma değil",
+ 'öne geç-': "'öne geç-' ← 'sebeqa', 'sebeqû': bir lemma ('sebeqa'; morph LEM eşit) — çakışma değil",
+})

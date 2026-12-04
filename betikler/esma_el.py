@@ -1757,4 +1757,10 @@ KARAR = {
     # sure 8 blok 64-66
     '8:64:8': 'degil',  # 'mine'l-mu'minîn' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
     '8:65:4': 'degil',  # 'harridi'l-mu'minîne' — esmâ adı esmâ dışı göndergeyle → degil (iman edenler)
+    # sure 8 blok 67-69
+    '8:67:17': 'degil',  # 'l-âxirate' — esmâ adı esmâ dışı göndergeyle → degil (âhiret)
+    '8:67:19': 'ilahi',  # 've'llâhu 'azîzun hakîm' — 've'llâhu X' kuralı → ilahi (Allah)
+    '8:67:20': 'ilahi',  # 've'llâhu 'azîzun hakîm' — 've'llâhu X' kuralı → ilahi (Allah; morph ADJ ile ''azîz'in sıfatı)
+    '8:69:10': 'ilahi',  # 'inna'llâhe ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Allah)
+    '8:69:11': 'ilahi',  # 'inna'llâhe ğafûrun rahîm' — 'inne/enne' haberi → ilahi (Allah; morph ADJ ile 'ğafûr'un sıfatı)
 }
