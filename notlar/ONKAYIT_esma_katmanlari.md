@@ -279,6 +279,17 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - **Koşu düzeni (denetçi önerisi):** tanımsız noktalar kullanıcı kararıyla §8.14'te sabitlenir → 1P protokolü yazılır → H1-H4, Ek A (K0), Ek C betikleri tek commit'te dondurulur, denetçi koşudan önce okur → koşu: önce Ek A + Ek C, sonra H1-H4 → 1P turu → Ek B K1-K3 → toplu testte nihai hüküm.
 - Bayat notlar (düzeltme değil, işaret): belge başlığındaki "Durum: TASLAK" ve §5 H2'deki "(listede 2 isim var)" notu dondurma öncesinden kalmadır; geçerli olan §9 (donduruldu) ve §4.3.1'dir (celâl 14 lemma).
 
+### 8.14 Tanımsız noktaların sabitlenmesi (H1-H4 betiklerinden ÖNCE; kullanıcı kararlarıyla, madde madde)
+
+**8.14-1 Nakarat tekilleştirme kuralı (2026-12-05; kullanıcı: "nakaratlar ayrı bir kategori" · "önce denetçinin dediğini yapalım"; denetim 5, seçenek S1).** §3 "nakarat3 ile tekilleştirilmiş veri" der, kuralı yazmaz. Sabitlenen:
+
+- **Nakarat ayrı kategoridir; hiçbir ayet silinmez.** Her ayete bayrak ve öbek kimliği yazılır: `tablolar/nakarat_katmani.json` (`betikler/nakarat_katmani.py`).
+- **Ayet nakaratı** = defterin `nakarat3` alanında türü **'tam'** olan kalıp (kalıp ayetin tamamı). Öbek = (sûre, kalıp), en az iki 'tam' ayet. 'ic' türü (ayet içi kalıp) tekilleştirmeye GİRMEZ — girerse mühürün kendisini siler (denetim 5: 1480 ayet / 268 mühürlü).
+- **Ana analiz:** öbek tek birim sayılır; **temsilci = öbeğin sûredeki ilk 'tam' ayeti**, ötekiler çıkar. Sayım: 32 öbek · 131 ayet · **99 ayet çıkar** · bunların 7'si mühürlü (hepsi Şuarâ 'azîz + rahîm') · sûre başına: Rahmân 30, Şuarâ 28, Sâffât 12, Mürselât 9, Kamer 5. (Denetçinin sayımı 103: kalıbın ayet içi önceki geçişini de 'ilk geçiş' saymıştı; burada temsilci tam ayet olmak zorunda.)
+- **Duyarlılık kolları:** (a) tekrarlar dahil (tekilleştirilmemiş); (b) `nakarat2` alanıyla aynı kural (28 öbek · 123 ayet · 95 çıkar · 7 mühürlü); (c) **son geçiş temsilci** — ilk geçişi tutmak kalan ayetleri sûre başına yığar (denetim 5: tutulan ilk geçişler baş / orta / son 14 / 10 / 4), H1 null'ı konum dilimiyle tabakalı olduğundan bu kol not olarak raporlanır.
+- **Nakarat sayılmayanlar (veride kalır, ayrı betimleme):** mühür formüllerinin yinelenmesi — `tablolar/muhur_formulleri.json`: 636 mühürlü ayet · 103 formül · aynı sûrede en az iki kez geçen formül 306 ayet; yakın tekrarlar (bir iki kelimesi değişen), ayet başı kalıpları, sûreler arası tekrarlar (ön-kaydın 'sûre içi' tanımının dışında; 178 ayet, esmâlı 7).
+- Betimleme notu: gerçek ayet nakaratında ilâhî esmâ yalnız Şuarâ'dadır (8 ayet, 16 token); Rahmân nakaratı mühürü değil Rab sayımını şişirir (35 Rab'lı ayetin 31'i).
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

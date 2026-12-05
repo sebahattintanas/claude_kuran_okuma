@@ -94,3 +94,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 24. **Denetçi sırası (2026-12-05) — "Denetçi sırasıyla ilerleyelim".** Sıra sapmaları `ONKAYIT_435_ek.md` §8.1 ve
     `ONKAYIT_esma_katmanlari.md` §8.13'e yazıldı. Sıra: tanım kararları → 1P protokolü → betikler tek commit'te
     dondurma + ön okuma → Ek A (K0) + Ek C → H1-H4 (yerel rapor) → 1P turu → Ek B → toplu test.
+
+25. **Nakarat ayrı kategori (2026-12-05) — "nakaratlar ayrı bir kategori" · "Önce denetçinin dediğini yapalım".**
+    Denetim 5 seçenek S1: ayet nakaratı = `nakarat3` türü 'tam'; hiçbir ayet silinmez, bayrak + öbek kimliği
+    (`tablolar/nakarat_katmani.json`); ana analizde öbek tek birim, temsilci ilk tam ayet (99 ayet çıkar, 7'si
+    mühürlü); duyarlılık: tekrarlar dahil, nakarat2, son geçiş temsilci. Mühür formülleri nakarat sayılmaz
+    (`tablolar/muhur_formulleri.json`: 103 formül, 636 ayet). Ön-kayıt §8.14-1. Kalan 15 tanım kararı açık.
