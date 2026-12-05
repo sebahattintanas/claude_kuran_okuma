@@ -476,3 +476,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Ek A mühür duyarlılığında dışlanan — kullanıcı: "A".** Yalnız mühür tokenleri: mühür penceresinde e_el = ilâhî olan VE bir
       kavrama ait tokenler dışlanır; aynı kelimeler null havuzundan da çıkar. Mühür tanımının esmâ ön-kaydı §8.14-4 / -17l olması
       ayrıca soruldu (aşağıda).
+    - **(d) Ek C'nin nakarat tanımı — kullanıcı: "A + C", açıklama istenince "X".** Okunuş: tür (a) yalnız `nakarat3` 'tam' (H1-H4'ün
+      103 kuralıyla tutarlı; 'ic' 42c'de ayrı aday); düzey (x) kelime düzeyi — iki sınır lafız tokeninin kendisi aynı kalıbın kelimeleri
+      içinde. ("C" bu soruda seçenek değildi; kullanıcı düzeltmesi "X" olarak alındı.)
