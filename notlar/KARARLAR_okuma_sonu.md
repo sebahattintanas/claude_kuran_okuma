@@ -123,3 +123,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       mühürlü sayılır, elenen yok — "Birinciyle ilerleyelim".
     - (5) Allâhümme lafız SAYILMAZ (a bayrağına girmez); 5 token `allahumme` etiketiyle ayrıca raporlanır; etkilenen
       dört ayet: 3:26 (E), 5:114 (R), 8:32 (0), 39:46 (E) — "1".
+    - (7) H2 null ve yön: yalnız tabloya giren ayetler sûre içinde karıştırılır; hipotez yönünde TEK yönlü p ana
+      sonuç, iki yönlü p yanında; etkin örneklem (karıştırmanın bir şey değiştirebildiği sûre / ayet) raporlanır;
+      güç kuralı: dört hücreden biri < 5 ya da etkin örneklem < 10 sûre ise "test edilemedi (güç yetersiz)" — "1".
+    - (9) H3 kavram tokeni: (a) çözücü = kapı testindeki kavram katmanı; (b) çoğunluk = en çok token alan bant,
+      eşitlikte merkeze yakın olan; (c) esmâ tokenleri ana analizde kavram tokeni SAYILIR (yazıldığı gibi); döngüsellik
+      md. 26 (10) ek koluyla ölçülür; sonuç cümlesinde "154 merkez ayetin 83'ü bandını yalnız 'hakîm'den alıyor"
+      olgusu yer alır — "A ve b tamam; C esmâ tokenleri kavram olarak da sayılır".
