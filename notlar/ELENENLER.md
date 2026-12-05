@@ -22,6 +22,7 @@ H1-H4 betikleri dondurulurken her etiketin ayet / token listesi `tablolar/elenen
 | `allahumme` | vokatif Allâhümme | 5 token (4 ayetin sınıfını etkiler) | a bayrağı ve K0 çapası | §4.1; 435_ek §5 |
 | `tartismali` | kullanıcı kararıyla 'degil' kalan tartışmalı tokenlar | 5 token | e_el ilâhî kümesi | md. 13, 20b |
 | `suzgec` | otomatik konum süzgeci (eşiği geçemedi) | 77 uyuşmayan token | ana tanım (duyarlılık kolunda kalır) | §8.7 |
+| `kisa_sure_h4` | 10 ayet ve altındaki sûreler | 19 sûre | H4 duyarlılık kolu (ana analizde kalır) | md. 27 (11) |
 | `edim_hipotezi` | edim ek ön-kaydı H-e1 | aday — doğrulanmadı | doğrulanmış bulgular | `ONKAYIT_esma_edim*.md` |
 
 Kapanan: `kisa_ayet_muhur` — üçten az içerik kelimesi olan 27 mühürlü ayet ELENMEDİ (madde 4c: 'varsa en çok son üç'); mühürlü sayılır.

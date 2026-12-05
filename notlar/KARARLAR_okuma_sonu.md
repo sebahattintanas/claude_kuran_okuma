@@ -134,3 +134,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       karıştırılır. Koşudan önce yazılan iki yorum notu: "H4, H1'den bağımsız kanıt değildir; siluet sürekli bir
       yelpazede de yükselir" ve "kontrol korpusu olmadan H1 ve H4'ün olumlu sonucu yalnız sûreler arası
       değişkenlik olarak okunur" — "Evet".
+    - (11) H4 profil ve kümeleme: 12 bileşen (5 sınıf payı, mühürlü payı, 3 ton payı, 3 bant payı); paydalar —
+      sınıf ve mühürlü: sûrenin bütün ayetleri; ton: mühürlü ayetler; bant: bantlı ayetler; dönüşüm
+      log((k+1)/(n−k+1)); bileşen bazında z-puanı; sıfır varyanslı bileşen atılır; Öklid + Ward; k = 2…6; siluet
+      ortalamasında 5 ayetten kısa sûre ağırlığı = ayet sayısı / 5. EK duyarlılık kolu: 10 ayet ve altındaki 19 sûre
+      kümeleme dışında (`kisa_sure_h4` etiketi). Sınırlar raporda: 12 bileşen iki üç eksene iner; 39 sûrede mühür,
+      9 sûrede bantlı ayet yok — "2".
+    - (13) Tohum 20261205, her test × kol için ayrı akış; p = (sayım + 1) / (perm + 1); dört test de hipotez yönünde
+      tek yönlü. Permütasyon: H1-H3 için 100.000, H4 için 10.000 (ön-kayıttaki 10.000 / 1.000'den ARTIŞ yönünde
+      sapma; gerekçe: global eşiğin çözünürlüğü); global payda 500'ü aşarsa permütasyon, eşiğin en az 20'de birine
+      inecek kadar artırılıp yeniden koşulur (kural şimdiden yazılı). Kullanıcı yanıtı "E" — önerilen 3. seçeneğe
+      "Evet" olarak okundu; yanlışsa düzeltilir.
