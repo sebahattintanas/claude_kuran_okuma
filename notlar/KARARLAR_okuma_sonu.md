@@ -189,3 +189,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       bir sonuç, ön-kayıtlı kollardan (tekrarlar dahil, nakarat2, e_oto, belirsiz → denge, e_suzgec) birinde eşiği
       geçemiyorsa ya da etkinin işareti dönüyorsa 'kırılgan' etiketi alır; ana analizde geçemeyip bir kolda geçen
       sonuç da aynı etiketi alır. md. 27 (14b, c) geçerli.
+    - (h) H1 formülü — "Evet": R payı = YALNIZ R sınıfı (AR ayrı); payda = sûrenin ana analizdeki (tekilleştirilmiş)
+      ayet sayısı; istatistik = ayet sayısıyla AĞIRLIKLI sûreler arası varyans, Σ n_s (p_s − p̄)² / Σ n_s. Sonuç
+      cümlesinde zayıf null notu yer alır (md. 27 (12)).
