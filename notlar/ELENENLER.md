@@ -18,7 +18,7 @@ H1-H4 betikleri dondurulurken her etiketin ayet / token listesi `tablolar/elenen
 | `bantsiz` | beş kapı kavramından hiçbirini taşımayan ayetler | ≈4307 ayet (%70; 103 kuralıyla, betik yeniden üretecek) | H3 istatistiği ve null'ı | §4.4; md. 26 (8) |
 | `kapi_disi_kavram` | kapı testinde anlamlı kalmayan kavramlar | 30 kavram (eşiğe en yakın: tekzib, mağfiret kökü, insan, hudûd) | bant hesabı | §8.12; `ciktilar/aday435_kapi.json` |
 | `liste_disi_ilahi_cogul` | lemması 72'lik sette olmayan ilâhî çoğullar | 19 token (+34 okunmamış aday) | esmâ sayımı (bütün tanımlar) | md. 21; `tablolar/esma_denetim_etiket.json` |
-| `set_disi_esma` | esmâ setinde olmayan ilâhî adlar ('azîm 56:74/96, zü'l-celâl 55:27/78 …) | sayılmadı | esmâ sayımı | §4.2 "bilinen eksik"; denetim 5 |
+| `set_disi_esma` | esmâ setinde olmayan ilâhî adlar ('azîm 56:74/96, zü'l-celâl 55:27/78, 'hâdiyen' 25:31:10 …) | sayılmadı | esmâ sayımı | §4.2 "bilinen eksik"; denetim 5 |
 | `allahumme` | vokatif Allâhümme | 5 token (4 ayetin sınıfını etkiler) | a bayrağı ve K0 çapası | §4.1; 435_ek §5 |
 | `tartismali` | kullanıcı kararıyla 'degil' kalan tartışmalı tokenlar | 5 token | e_el ilâhî kümesi | md. 13, 20b |
 | `suzgec` | otomatik konum süzgeci (eşiği geçemedi) | 77 uyuşmayan token | ana tanım (duyarlılık kolunda kalır) | §8.7 |
@@ -29,7 +29,7 @@ Kapanan: `kisa_ayet_muhur` — üçten az içerik kelimesi olan 27 mühürlü ay
 
 ## Ek (2026-12-05, bağımsız denetim 7 bulgu 16-17): paydalar ve eksik satırlar
 
-Payda notu: yukarıdaki tabloda `muhur_eoto_fazla` 700 = TAM korpus; `karma` 40, `sinif_AR_E_0` 193 / 134 / 3563 ve `bantsiz` 4311 = TEKİL veri
+Payda notu: yukarıdaki tabloda `muhur_eoto_fazla` 700 = TAM korpus; `karma` 40, `sinif_AR_E_0` 193 / 134 / 3559 ve `bantsiz` ≈4307 = TEKİL veri (103 kuralıyla; bantsız sayısını betik üretir)
 (tam korpusta karma 47, 0 sınıfı 3608, bantsız 4360). `suzgec` 77 yalnız doğrulama kümesidir; bütün korpusta e_suzgec ≠ e_el 141 / 2203 token.
 `tartismali` 5 tokenin 3'ü kullanıcı kararıdır (25:59:17, 12:76:33, 6:127:3); 13:7:15 ve 10:25:5 denetçi işaretidir. `nakarat_yakin` 96 eşiğe
 bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_token` = 15 token / 14 ayet (tam korpus; 6 ayette ton değişir).
@@ -52,10 +52,10 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 | `gelistirme_disi_6` | 2:1-20'nin okuma sırasında verilmiş 6 kararı | 6 token | süzgecin geliştirme kümesi | §8.2 |
 | `edim_mekanik_kol` | edim testinin mekanik ölçütlü sonucu (p = 0,021; κ 0,65) | 1 sonuç | doğrulanmış bulgular | `ONKAYIT_esma_edim.md` |
 | `payda_disi_test` | global paydaya girmeyen testler: kapı, süzgeç doğrulaması, 435 ekleri | 3 tür | global payda | §8.14-12 |
-| `geri_alinan_karar` | geri alınan ara tanım kararları | 6 | geçerli tanımlar | §8.14-16 |
-| `h3_dogrulayici_statu` | H3'ün doğrulayıcı kanıt statüsü | 1 hipotez | doğrulayıcı sonuçlar (test yine koşulur) | §8.14-8, §8.14-13 |
-
-`sinif_AR_E_0` satırındaki "mühürlü olanları" sayısı mühür × sınıf tablosu olduğu için ŞİMDİ sayılmaz; dondurulmuş betik üretir.
+| `geri_alinan_karar` | geri alınan ara tanım kararları | 10 (§8.14-16 a-f; §8.14-17p g-i; §8.14-18c) | geçerli tanımlar | §8.14-16 |
 | `h2_tek_oran` | H2'nin tek oranlı okumaları (cemâl ↔ celâl + denge) | 2 tanım | H2 (geçerli: H2a, H2b) | §8.14-17a |
 | `alt_sinif` | inne + kâne, temyiz, vecede alt sınıflarının tokenları | 90 token | alt sınıf kolunda 'degil' sayılır (ana analizde ilâhî) | §8.14-17m; `tablolar/esma_alt_sinif.json` |
 | `h4_ton_disi_muhur` | H4 ton payının payına girmeyen karma ve belirsiz mühürler | 47 + 6 (tam korpus) | H4 ton bileşenleri (paydada kalır) | §8.14-9 |
+| `h3_dogrulayici_statu` | H3'ün doğrulayıcı kanıt statüsü | 1 hipotez | doğrulayıcı sonuçlar (test yine koşulur) | §8.14-8, §8.14-13 |
+
+`sinif_AR_E_0` satırındaki "mühürlü olanları" sayısı mühür × sınıf tablosu olduğu için ŞİMDİ sayılmaz; dondurulmuş betik üretir.

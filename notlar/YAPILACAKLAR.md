@@ -5468,7 +5468,7 @@ Aday adayları: tarayıcı v4 sûre 31'de anma 0/3 ve kesinlik 0/7 · hapaks tet
 Dosya: `notlar/ONKAYIT_esma_katmanlari.md` — **depoya kondu** (durumu TASLAK, henüz dondurulmadı).
 
 - **Kapsam:** üç eksen (isim katmanı a/r/e · mühür tonu · Allah-mesafesi bandı), sure profilleri, dört doğrulayıcı hipotez (H1 isim ayrışması · H2 ton × sınıf · H3 mühür × bant · H4 küme yapısı).
-- **Uygulama zamanı:** TAM OKUMA bittikten sonra, tur sonu toplu testle. Dört test global Bonferroni paydasına eklenir; yerel taban α = 0,0125.
+- **Uygulama zamanı:** TAM OKUMA bittikten sonra, tur sonu toplu testle. Dört test global Bonferroni paydasına eklenir; yerel taban α = 0,0125. [2026-12-05 güncelleme: beş test (H2 → H2a, H2b), yerel eşik 0,01, global payda 1040 — bkz. ONKAYIT_esma_katmanlari.md §8.14-17 / -18.]
 - **H3 kapı koşulu:** 35 kavramlık gradyan önce pozisyon-eşli null ile yeniden test edilecek (aday 435 borcu). Kapı açılmazsa H3 "test edilemedi" kalır.
 - Tanımlar, kümeler ve tahminler kendi dosyasındadır; buraya KOPYALANMAZ.
 

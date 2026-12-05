@@ -263,3 +263,18 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       commit'te dondurulur; denetçi 90 tokeni metne karşı okur.
     - (o) H3 statüsü ön-kayıttan SAPMA (tutucu yönde) olarak işaretlenir; H3 hüküm almasa da test sayısındaki (5) ve
       global paydadaki (1040) yeri korunur — "Evet".
+
+30. **Denetim 9 sonrası kararlar (2026-12-05).** Denetim 9: alt sınıf listesi dondurulabilir (90 token metne karşı
+    okundu; yanlış 0, kaçan 0); §8.14 için dört karar eksikti.
+    - (K1) **H2'nin hükmü → "İkisi de geçerse"**: 'H2 desteklendi' yalnız H2a VE H2b'nin ikisi de eşiği geçerse kurulur;
+      yalnız biri geçerse "kısmen: yalnız celâl (ya da denge) kolu" yazılır. H2a ve H2b ayrıca tek tek raporlanır.
+    - (K2) **§5 Notu → "Ana analiz belirler"**: hücre sayısına yalnız ANA analizin gözlenen tablosunda (tekil veri,
+      0,5 eklenmeden) bakılır; H2a ya da H2b'nin bir hücresi < 5 ise ana analiz ve BÜTÜN kollar birleşik tek oranla
+      (celâl + denge ↔ cemâl) koşulur; değilse hepsi H2a / H2b ile. Bir kolda hücre < 5 olursa kol aynı biçimde
+      koşulur, "küçük hücre" notu düşülür.
+    - (K3) **H2 null'ı → "Üç ton birlikte"**: tabloya giren bütün mühürlerin tonu (cemâl, denge, celâl) sûre içinde
+      birlikte karıştırılır; H2a ve H2b AYNI karıştırmadan hesaplanır. §8.14-17a'daki "o tabloya giren ayetler
+      arasında" okuması GEÇERSİZ (ana oturum kullanıcıya göstermeden yazmıştı).
+    - (K4) **H4 ağırlığı → "Onaylı"**: ağırlık yalnız siluet ortalamasında (w = min(1, ayet sayısı / 5)); kümeleme
+      ağırlıksız; mühürü ya da bantlı ayeti olmayan sûrede o bileşenler dönüşümde 0 olur.
+    - Yazım tamamlamaları (karar değil) ön-kayıt §8.14-18'e yazılır.

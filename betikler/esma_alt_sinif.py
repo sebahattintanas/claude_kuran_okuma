@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""esma_alt_sinif.py — KARARLAR md. 5-8'deki üç alt sınıfın KAPALI token listesi (ön-kayıt §8.14-11 alt sınıf kolu).
+"""esma_alt_sinif.py — KARARLAR md. 5-8'deki üç alt sınıfın KAPALI token listesi (ön-kayıt §8.14-11 alt sınıf kolu; kural metni §8.14-18i).
 Yalnız e_el = 'ilahi' tokenlar sınıflanır. Kural mekaniktir (morph.txt); lemma sabiti yok, kök anmaları korpus kök biçiminde.
 Sınıflar: 'temyiz' (kefâ + bi-X + T) · 'vecede' (vecede + lafız / Rab + T) · 'inne_kane' (inne … kâne … T) · yoksa None.
 've kâna'llâhu T' (lafız kâne'den SONRA, yalın) alt sınıf DEĞİLDİR (md. 5: ana sınıf). cwd = calisma. Çıktı: esma_alt_sinif.json"""
