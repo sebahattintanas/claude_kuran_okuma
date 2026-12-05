@@ -202,3 +202,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       raporlanır. (d) doğrulayıcı olmayan üç örtüşme kolu: ilâhî esmâ tokenleri çıkarılarak; Rab çıkarılarak; 'abd kökü
       çıkarılarak; 'kaybolma' = birinci kolda p > 0,05 ya da işaret değişimi (md. 26 (10)).
       (e) H3'ün statüsü (doğrulayıcı mı, tanımsal örtüşme ölçümü mü) — YANIT VERİLMEDİ, yeniden sorulacak.
+    - (k) **H3'ün statüsü — "1": H3 koşulur ama DOĞRULAYICI KANIT SAYILMAZ.** Test yazıldığı gibi koşulur, p ve etki
+      büyüklüğü raporlanır, global paydadaki yeri değişmez; sonuç "körlük bozuk: H3'ün gözlenen yönü tanım
+      kararlarından önce biliniyordu" notuyla verilir ve 'desteklendi' hükmü kurulmaz; H3 tanımsal örtüşmenin
+      ölçümü olarak raporlanır. Asıl bilgi birinci örtüşme kolundandır (ilâhî esmâ tokenleri çıkarılınca etki kalıyor
+      mu); kalırsa yeni bir ön-kayıtla sınanacak ADAY olur (denetim 7, bulgu 6).
