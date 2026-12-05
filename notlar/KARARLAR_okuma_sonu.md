@@ -470,3 +470,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     konusunu tamamlayacağız").**
     - **(a) Ek A'nın kavram kümesi ve dilim sayısı — kullanıcı: "A ve D=20".** Kapı testindeki 35 kavramın TAMAMI (kapı sonucuna göre
       seçim yok; `bulgu_allah_gradyan.json`, SHA ecfbd90c…); yalnız ana D = 20; D = 10 / 40 kolları Ek A'da koşulmaz.
+    - **(b) Ek A null'ında yönlü mesafesi tanımsız kelimeler — kullanıcı: "A".** Null havuzu YÖNE GÖRE süzülür: o yönde (sûre içi geri /
+      ileri) mesafesi tanımlı köklü kelimeler; n = kavramın o yöndeki geçerli token sayısı; dilim profili geçerli tokenlerden. Betimleme
+      (kavram düzeyi değil): lafız dışı köklü 47.569 kelimenin geri yönde 6.624'ü, ileri yönde 4.374'ü tanımsız; lafızsız sûre 29.
