@@ -8,6 +8,10 @@ tutan ve her iddiayı ön-kayıtlı istatistiksel testle sınayan bir okuma proj
 **Okuma tamamlandı: 6236 / 6236 ayet** (sûre 1–114; son sûre kapanışı 2026-12-04, sûre 8 Enfâl).
 Okuma sırasında hiçbir hipotez test edilmedi; adaylar toplu test için bekliyor.
 
+Esmâ ön-kaydı H1-H4 2026-12-05'te tek koşuyla yapıldı: H1 desteklendi (yalnız sûreler arası değişkenlik olarak
+okunur), H4 desteklenmedi, H2a/H2b/H3 hükümsüz — `notlar/ONKAYIT_esma_katmanlari.md` §8.15, §8.15a. H1 sonrası keşif
+ve bekleyen kontrol sorusu: `notlar/KESIF_h1_sonrasi.md`. Oturum kapanışı: `notlar/OTURUM_2026-12-05_KAPANIS.md`.
+
 | katman | dosya | durum |
 |---|---|---|
 | ölçüm | `ciktilar/defter.json` | 6236 ayet — betiklerden üretilir |
@@ -16,7 +20,7 @@ Okuma sırasında hiçbir hipotez test edilmedi; adaylar toplu test için bekliy
 | bağlar | `notlar/okuma_baglantilari.json` | 118 öbek |
 | esmâ | `tablolar/esma_kayit.json` | 6236 ayet kaydı, 2203 el kararı (ilâhî 1063, değil 1140) |
 | kökler | `tablolar/kok_turkce.json` | 1651 kök |
-| adaylar | `bulgular/aday_bulgular.json` | **1056 kayıt (no 1–1042)**, toplu test yapılmadı |
+| adaylar | `bulgular/aday_bulgular.json` | **1042 kayıt (1034 numaralı)**, toplu test yapılmadı |
 | sûre okumaları | `notlar/sureNN_<ad>_okuma.md` | sûre başına tek dosya |
 
 **Sıradaki evre:** [`notlar/TAM_OKUMA_SONU_LISTESI.md`](notlar/TAM_OKUMA_SONU_LISTESI.md) — okuma boyunca

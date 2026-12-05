@@ -180,3 +180,10 @@ Hüküm: **koşu GEÇERLİ; sonuç kaydı şu düzeltmelerle geçerli** (KRİTİ
 - ORTA (C1): H2b iki kolda yerel eşiğin altında (e_oto 0,0035; belirsiz → denge 0,0098) — "her iki testte de geçmiyor" yalnız ana analiz için doğru. ORTA (D1): H3'ün zorunlu körlük cümlesi §8.15'te eksikti.
 - DÜŞÜK: H2b ana p = 0,0102 sınırda (MC aralığı 0,0099 – 0,0105); H3 iki yönlü p ve özdeş kollar yazılmamıştı; "ibarettir" → "açıklanır"; H2'de "gösterilemedi" tonu (48 sûrede karıştırma etkisiz); ELENENLER.md'de doldurulabilecek satırlar; bayat kayıtlar (README, TAM_OKUMA_SONU_LISTESI T1, ön-kayıt başlığı).
 - H1 betimleyici ayrıştırma (ön-kayıtlı değil): etki yaygın; 10 sûre çıkınca 1,69 (p = 0,0001); Mekkî / Medenî sabitlenince 1,57; Rahmân ya da kısa sûrelerden gelmiyor.
+
+## Denetim 14 — H1 sonrası keşif adımı (2026-12-05)
+- Hüküm: DÜZELTME GEREKİR; kritik yok. Dondurma bozulmamış; commit 1272e48 yalnız üç dosyaya dokunuyor; aday defteri ve payda (1040) değişmemiş; kontrol sorusu koşulmamış.
+- Yeniden üretim TEMİZ: yedi göstergenin ayet sayısı, payı, gözlenen değeri ve 27 sûre sayısı birebir; R satırı ana koşudaki H1 ile özdeş.
+- ORTA: (1) keşif betiği ve meta kaydedilmemiş; (2) "R'yi ayırmıyor" vargısının gerekçesi oran sıralamasına dayanıyordu (E'nin %42'si iki sûre); (3) göstergelerin bağımlılığı yazılmamıştı — '0' ile A sûre payları r = −0,94; (4) H1 hükmüyle ilişki açık değildi.
+- KÜÇÜK: "uzun Medenî sûreler", "kısmen tanımsaldı", "görece düzgün" ifadeleri; p gösterimi; md. 36 sınır cümlesi; bayat kayıtlar (README, YAPILACAKLAR, ön-kayıt §9).
+- Hepsi `notlar/KESIF_h1_sonrasi.md` §4 ve ilgili dosyalara ek olarak işlendi. Kontrol testi koşulursa "körlük kısmen bozuk" etiketi taşır.

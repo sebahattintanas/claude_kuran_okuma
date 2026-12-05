@@ -46,3 +46,54 @@ En çok katkı veren sûreler (sınıf ayeti / tekil ayet):
 
 Sınır: oranlar sınıflar arasında doğrudan karşılaştırılamaz (pay ve ayet sayısı farklı; varyans ölçeği paya
 bağlı). Bu tablo §1'deki kontrol sorusunun yerini tutmaz, yalnız onu daha gerekli kılar.
+
+## 4. Denetim 14 sonrası ekler ve düzeltmeler (2026-12-05; üstteki metin değiştirilmedi, bu bölüm onu düzeltir)
+
+Bağımsız denetim tabloyu kendi tohumuyla yeniden üretti: ayet sayıları, paylar, gözlenen değerler ve 27 sûre sayısı
+birebir; null ortalaması ve oranlar üçüncü anlamlı hanede aynı (AR için p 0,0008; MC hatası içinde). Dondurulmuş
+betik ve TANIM değişmemiş. Hüküm: kritik yok; dört orta, altı küçük düzeltme — aşağıda.
+
+**H1 hükmüyle ilişki.** Bu keşif §8.15'teki H1 hükmünü ('desteklendi', global eşik; zorunlu yorum sınırıyla) ne
+güçlendirir ne zayıflatır ne de geriye dönük değiştirir. H1'in ön-kayıtlı okuması zaten 'yalnız sûreler arası
+değişkenlik'tir; bu tablo o sınırla uyumludur.
+
+**İzlenebilirlik.** Özgün keşif betiği kaydedilmemişti (eksik). Koşu bilgisi: tohum `default_rng([777, i])`,
+P = 20.000, `esma_h14.py` SHA f94a41aa…, 2026-12-05. Denetçinin yeniden üretim betiği:
+`betikler/denetim/kesif_h1_siniflar_denetim.py`. Tablodaki "≤0,00005" = taban (0 / 20.000).
+
+**§3 md. 1 yerine:** Sûreler arası fazla-yayılım beş sınıf göstergesinin beşinde de null'un üstünde (AR'de
+p ≈ 0,001, ötekilerde P = 20.000'in tabanı). Dolayısıyla bu ölçünün R'de anlamlı çıkması R'ye özgü değildir.
+Oranların büyüklük sırası (E 3,69 · A 2,94 · R 2,62 · 0 1,84 · AR 1,42) yorumlanmaz: pay ve ayet sayısı farklıdır;
+E'nin değerinin %42'si iki sûreden (Mülk 8/30, Meryem 15/98) gelir.
+
+**§3 md. 2 yerine:** A'nın yayılımına en çok katkı Nisâ, Tevbe, Mâide, Bakara, Âl-i İmrân'dan gelir (toplam %31;
+hepsinde A payı yüksek); alt uçta Şuarâ 6/199. ("Uzun Medenî sûreler" ifadesi geri alındı: Mücâdele 22, Nûr 64
+ayettir; Mekkî/Medenî bu tabloda ölçülmedi.)
+
+**§3 md. 3 yerine:** R tanımı lafzı dışlar; 'Rab var' (R+AR) ile bakınca oran 2,62 → 2,10. Nisâ 6/176,
+Tevbe 3/129, Nûr 0/64 yine alt uçta: bu sûrelerdeki düşüklük tanımdan kaynaklanmıyor. ("Kısmen tanımsaldı"
+ifadesi geri alındı.)
+
+**§3 md. 4 yerine:** AR'de oran en küçük (1,42; p ≈ 0,001); 193 ayetle ölçünün gücü düşüktür, 'düzgün dağılım'
+sonucu çıkarılamaz.
+
+**§3 md. 5 (yeni):** Beş gösterge her ayette 1'e toplanır; sonuçlar birbirinden bağımsız değildir. '0' sınıfının
+yayılımı büyük ölçüde A'nın aynasıdır (sûre payları arasında ağırlıklı r = −0,94; '0' varyansının ≈ %87'si).
+R ile A payları da negatif bağlıdır (r ≈ −0,37). 'Beşinde de var' beş ayrı bulgu sayılmaz; baskın tek eksen lafzın
+(A) sûreler arası dağılımıdır.
+
+**§1'e ek (tam söz: KARARLAR md. 36).** Kontrol sorusu ön-kayıtla koşulacaksa koşudan önce yazılması gerekenler
+(denetçi önerisi; hiçbiri kararlaştırılmadı):
+1. Kelime kümesi elle değil mekanik kuralla (ör. ayet-varlık sayısı 629'a ya da 822'ye en yakın K lemma/kök);
+   kavm/kitap/yevm ancak kural seçerse girer.
+2. Birim: lemma mı kök mü; aynı tekil 6133 ayet, aynı 15 tabaka.
+3. Hedef: R mi (lafız dışlamalı), 'Rab var' mı; kontrol kelimelerine lafız dışlaması uygulanacak mı.
+4. İstatistik: oran kullanılamaz; R'nin kontrol dağılımındaki sırası ya da standartlaştırılmış ölçü — tek birincil.
+5. Karar kuralı, eşik ve iki yön için okuma cümleleri önceden.
+6. Çoklu test paydasına (1040) eklenecek mi, betimleyici mi kalacak.
+7. Kontrol kelimeleri A payına göre koşullanacak mı.
+8. Koşu düzeni: betik + SHA dondurma, yapay veride deneme, tek koşu, bağımsız denetim.
+
+**Körlük kaybı (kayda geçer).** Bu tablo görüldüğü için: bütün sınıflarda fazla-yayılım olduğu, R'nin gözlenen
+değeri ve katkı sûreleri, A/0 aynası artık biliniyor; kavm/kitap/yevm anıldı ve bu kelimelerin sûre dağılımı
+okumadan tanınıyor. Kontrol testi koşulursa **"körlük kısmen bozuk"** etiketiyle ön-kaydedilir.

@@ -455,6 +455,8 @@ Denetim hükmü: **koşu GEÇERLİ; sonuç kaydı şu eklerle geçerli.** Betik 
 - **H1 — betimleyici ayrıştırma (ÖN-KAYITLI DEĞİL; denetçinin kendi koduyla, P = 20.000):** etki yaygındır, birkaç sûreye dayanmaz. En çok katkı yapan 1 / 3 / 5 / 10 / 20 sûre çıkarılınca gözlenen / null 2,51 / 2,35 / 2,09 / 1,69 / 1,30 (p: taban, taban, taban, 0,0001, 0,026). Tabakaya Mekkî / Medenî eklenince 1,57 (p taban); yalnız Mekkî 1,71; yalnız Medenî 2,20 (p = 0,0027). Sûre boyuna göre: ≤ 20 ayet 1,08 (p = 0,32) · 21-60 ayet 2,03 · > 60 ayet 4,56. İlk on katkı (R / n): İsrâ 28/111, Kehf 26/109, A'râf 41/205, Nisâ 2/176, Secde 9/30, Tevbe 1/129, Hûd 24/123, Sebe 13/54, Cin 8/28, Nûr 0/64 (toplam %47); varyansın %58'i R'si yüksek, %42'si R'si düşük sûrelerden. Rahmân'ın katkısı yoktur (tekilde 5/47 ≈ p̄); tekilleştirme tutucu yöndedir. Mekkî / Medenî farkı varyansın %16,5'idir. **Bu bakış §8.15'teki sınırı kaldırmaz:** null zayıftır; kontrol korpusu olmadan sonuç yalnız sûreler arası değişkenliktir.
 - `tablolar/elenenler.json` tutarlı (bantsız 4307).
 
+- *(Denetim 14 eki, 2026-12-05)* H1 sonrası sınıf bazında keşif tablosu (ön-kayıtlı değil; hükmü değiştirmez): `notlar/KESIF_h1_sonrasi.md`; kontrol sorusu BEKLİYOR (KARARLAR md. 36).
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)
@@ -463,5 +465,5 @@ Denetim hükmü: **koşu GEÇERLİ; sonuç kaydı şu eklerle geçerli.** Betik 
 - `esma_ton.json` SHA-256: `1e01912d59e48990bda16dd7e9e4f850b301033053d080a47798c2dc3bf3c1f0`
 - doğrulanmış esmâ seti boyutu / düşen girdiler: **72 / 0** (D2 eşlemesi: `هادٍ`→`هاد`, `حَىّ`→`حَيّ`; yalnız N)
 - ana tanımlar: nakarat `nakarat3` (D1) · ton `esma_ton.json` (D3) · esmâ bayrağı `e_suzgec`, eşiği geçemezse `e_el` (D4)
-- testler: H1-H4 **koşulmadı**; tam okuma bitince, global Bonferroni paydasıyla
+- testler: H1-H4 **koşulmadı** *(dondurma anı kaydı; koşu 2026-12-05, §8.15)*; tam okuma bitince, global Bonferroni paydasıyla
 - bundan sonraki her değişiklik §8'e tarih, gerekçe ve etkiyle yazılır

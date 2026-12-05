@@ -5525,7 +5525,7 @@ Yeni yardımcılar: `blok_bilanco.py` (TAM SAYIM, elle sayı yok) · `ahzab_kayi
 3. Ton kapsamı (986/993).
 4. §4.3 mühür, çift, ton ve sınıf e_oto'dan mı e_el'den mi tanımlanır (985)? Sûre 33 kaydı ikisini de tutuyor.
 5. Kök glossu retroaktif turu yapılsın mı (987)?
-Sûre 33 profili: `esma_kayit.json → _profil_33`, `okuma_metni['33']['_esma_profil_33']` (aday 996). H1-H4 KOŞULMADI.
+Sûre 33 profili: `esma_kayit.json → _profil_33`, `okuma_metni['33']['_esma_profil_33']` (aday 996). H1-H4 KOŞULMADI. *(tarihsel; bu ve aşağıdaki sûre profili başlıklarındaki aynı ibare için sonuç: 2026-12-05, ön-kayıt §8.15)*
 
 ### Devam
 Sûre 34 (Sebe'). Blok başı kayıt için `uret_blok_34.py`'yi `uret_blok_33.py`'den S=34 ile türet; `sebe_metin_1.py`, `sebe_kayit.py`, `aday_ekle_34_sebe.py`, `kok_ekle_34.py`, `yama_retroaktif_gloss_34.py` aynı şablonla.

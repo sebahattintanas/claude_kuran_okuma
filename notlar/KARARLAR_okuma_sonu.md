@@ -321,3 +321,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     var mı; H1 Rab'a özgü mü) `notlar/KESIF_h1_sonrasi.md` §1'e **BEKLİYOR** olarak işlendi; koşulmadı. (b) H1 ölçüsü
     A, AR, E, 0 ve birleşik bayraklara keşif olarak uygulandı (ön-kayıtlı değil, hükümsüz): fazla-yayılım beş sınıfın
     hepsinde var (oran R 2,62 · A 2,94 · AR 1,42 · E 3,69 · 0 1,84); ayrıntı aynı notun §2-§3'ünde.
+    *Ek (Denetim 14):* oranlar sınıflar arasında karşılaştırılamaz; göstergeler bağımlıdır ('0' yayılımı büyük ölçüde
+    A'nın aynası) — notun §4'ü. Keşif H1 hükmünü değiştirmez. Özgün keşif betiği kaydedilmemişti; yeniden üretim
+    betiği `betikler/denetim/kesif_h1_siniflar_denetim.py`.
