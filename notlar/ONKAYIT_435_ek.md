@@ -41,3 +41,9 @@ Bu belgenin commit hash'i: **0793015** (2026-10-09 11:15 +0300; içerik o commit
 - **(iii) Ek ikiye bölünüyor.** 1P gerektirmeyen Ek A (K0 düzeyi) ve Ek C, H1-H4'ten ÖNCE koşulur; Ek B'nin K1-K3 katmanları 1P turundan sonraya kalır.
 - **Etki ve önlem:** kapı sonucu bilinirken ekler koşulacak. Ekler mekanik ve kilitlidir; betikleri H1-H4 betikleriyle aynı commit'te SHA ile dondurulur ve koşudan önce bağımsız denetçice okunur. 1P turu elle yapıldığı için: kapalı işaret protokolü önceden yazılır, turu test sonuçlarını görmemiş ayrı bir ajan yapar.
 - Tohum ve permütasyon: birincil testle aynı (10.000; 20261204), §1 gereği.
+
+### 8.2 Eklerin H1-H4'ten sonraya bırakılması (2026-12-05; kullanıcı kararı "Ekler sonraya; önce H1-H4", karar defteri md. 31c)
+
+- §8.1 (iii) "Ek A (K0) ve Ek C, H1-H4'ten ÖNCE koşulur" diyordu. Bağımsız denetim 10: §2 ve §4 betik yazmaya yetecek kadar tanımlı değil. Tanımsız noktalar: kavram kümesi (35 mi, kapıdan geçen 5 mi; D = 10 / 40 kolları); Ek A null'ında yönlü sûre içi mesafede lafzı olmayan kelimeler ve n eşlemesi; mühür dışlamasının kapsamı ve mühür tanımı (esmâ ön-kaydı §8.14-4 / -17l mi); Ek C'de `nakarat3` türü (yalnız 'tam' mı, 'ic' dahil mi) ve "kalıbın içinde"nin düzeyi (kelime / ayet); "nakarat sınırlılar hariç" kolunda tokenların nasıl düştüğü; ikincil testlerin Bonferroni ailesi; tohum indeksleri.
+- **Karar:** ekler H1-H4'ten SONRA, bu noktalar kullanıcı kararıyla bu bölüme yazıldıktan sonra koşulur. Ekler ikincildir; kapıyı ve bantları değiştiremez (§1).
+- **Bulaşma notu:** ekler H1-H4 sonuçları bilinirken tanımlanacak ve koşulacak; raporda böyle yazılır. H3 hüküm almadığı için (esmâ ön-kaydı §8.14-17d) eklerin H3 yorumuna katkısı yalnız betimleyicidir.

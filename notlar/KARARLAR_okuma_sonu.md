@@ -278,3 +278,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - (K4) **H4 ağırlığı → "Onaylı"**: ağırlık yalnız siluet ortalamasında (w = min(1, ayet sayısı / 5)); kümeleme
       ağırlıksız; mühürü ya da bantlı ayeti olmayan sûrede o bileşenler dönüşümde 0 olur.
     - Yazım tamamlamaları (karar değil) ön-kayıt §8.14-18'e yazılır.
+
+31. **Denetim 10 sonrası kararlar (2026-12-05).** Denetim 10: "şu düzeltmelerle hazır".
+    - (a) **H2'nin hükmü → "Zayıf olanın düzeyi"**: ikisi de global eşiği geçerse 'desteklendi'; ikisi de en az yerel
+      eşiği geçerse 'yerel düzeyde'; yalnız biri en az yerel geçerse 'kısmen'; hiçbiri geçmezse 'desteklenmedi'.
+    - (b) **H4 tek üyeli küme → "Evet, sıfır"**: tek sûreden oluşan kümede sûrenin siluet değeri 0 (§8.14-18d'de
+      kullanıcı onayı olmadan yazılmıştı; şimdi onaylandı).
+    - (c) **Aday 435 ekleri → "Ekler sonraya; önce H1-H4"**: Ek A ve Ek C'nin tanımsız noktaları ayrı bir turda
+      karara bağlanır; H1-H4 betikleri şimdi yazılıp dondurulur. md. 24'teki "önce Ek A + Ek C, sonra H1-H4"
+      sırasından SAPMA; `ONKAYIT_435_ek.md` §8.2.
+    - Yazım: tek parça birleşik tanım `notlar/TANIM_esma_h14.md` (yeni karar içermez); ön-kayıt §8.14-19.

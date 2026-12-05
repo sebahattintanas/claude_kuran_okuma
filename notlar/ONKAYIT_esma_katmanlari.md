@@ -373,6 +373,14 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 
 *Geçerli değerler özeti (betik yazarı için tek bakış):* veri = nakarat3 kuralıyla tekil 6133 ayet · beş bant (≤27 … ≥100) · konum ceil(3i/n) · mühür = e_el, varsa en çok son üç içerik bölütü (yedi etiket dışı) · testler H1, H2a, H2b, H3 (hükümsüz), H4 · tek yönlü p = (#{null ≥ gözlenen} + 1) / (perm + 1) · ana analiz 420.000, kollar 20.000 permütasyon · yerel eşik 0,01 · global eşik 0,05 / 1040 · 'kırılgan' = sıkı okuma, tetikleyiciler: tekrarlar dahil, nakarat2, e_oto, belirsiz → denge (mühür düzeyi), e_suzgec.
 
+**8.14-19 Denetim 10 sonrası (2026-12-05; md. 31) ve birleşik tanım.**
+
+- **(a) H2'nin hükmü** = H2a ve H2b'den ZAYIF olanın düzeyi: ikisi de global → 'desteklendi'; ikisi de en az yerel → 'yerel düzeyde'; yalnız biri en az yerel → 'kısmen'; hiçbiri → 'desteklenmedi'.
+- **(b) Tek üyeli kümenin silueti 0** — kullanıcı onayı şimdi alındı (8.14-18d'de onaysız yazılmıştı).
+- **(c) Aday 435 ekleri H1-H4'ten SONRAYA bırakıldı** (8.14-13'ten önceki §8.13 koşu düzeninden SAPMA; `ONKAYIT_435_ek.md` §8.2). Gerekçe: Ek A / Ek C betik yazmaya yetecek kadar tanımlı değil (denetim 10); H3 artık hüküm almıyor ve kendi örtüşme kolları var.
+- **(d) Düzeltmeler (yazım):** 8.14-17h'deki beklenen listede 'belirsiz → denge' kolu H2a'yı da etkiler (üç ton birlikte karıştırıldığı için) — doğrusu H2a, H2b, H4. 'Özdeş' saptaması test başına girdi yapılarının eşitliğiyle yapılır (H1: ayet kümesi, R göstergesi, tabaka; H2: havuz; H3: bantlı küme, mühür, bant, tabaka; H4: ayet kümesi, dört etiket, tabaka). H2 karıştırma havuzu = saf tonlu VE A / R sınıfı mühürlü ayetler. H3 tabakasında 'lafız var' = `a` bayrağı (Allâhümme 'yok' tarafında). H1 null'ı tekil ayetler arasındadır. Hükümsüz H3 'kırılgan' etiketi almaz; H1, H2a, H2b, H4 için iki ölçüt (eşik ve işaret) uygulanır.
+- **(e) BİRLEŞİK TANIM:** geçerli son değerlerin tamamı `notlar/TANIM_esma_h14.md` belgesindedir (kaynak SHA'larıyla). 8.14-18'in sonundaki "geçerli değerler özeti" kısmidir; 8.14-7, -10, -11, -12 ve -17a / h'nin gövdelerindeki eski ifadeler tek başına okunmamalıdır. Betikler birleşik tanıma karşı yazılır; denetçi betikleri ona karşı okur. Birleşik tanım yeni karar içermez; çelişki olursa karar defteri esastır.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

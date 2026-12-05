@@ -46,7 +46,7 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 | `eel_degil` | el kararıyla 'degil' sayılan esmâ tokenleri | 1140 token | ilâhî kümesi (e_oto kolunda geri gelir) | §8.8 |
 | `icerik_kelimesiz` | içerik kelimesi olmayan ayetler (mühür alamaz) | 183 ayet | mühür tanımı | §8.14-4 |
 | `r_disi_lemma` | Rab lemması dışındaki akraba lemmalar; O2 (Yûsuf'ta 'rabb' = efendi) onarımı bekliyor | sayılmadı | r bayrağı | §4.1; §8.13 |
-| `h2_etkisiz_sure` | H2a / H2b'de tek ton grubu YA DA tek sınıf taşıyan sûreler (karıştırma etkisiz) | betik sayacak | H2 etkin örneklemi | §8.14-7 |
+| `h2_etkisiz_sure` | H2 havuzunda en az iki farklı ton VE iki sınıf taşımayan sûreler (karıştırma etkisiz) | betik sayacak | H2 etkin örneklemi | §8.14-18c |
 | `h3_etkisiz_tabaka` | H3'te karıştırmanın etkisiz kaldığı küçük tabakalar | betik sayacak | H3 null'ı | §8.14-8 |
 | `h4_sabit_bilesen` | H4'te sıfır varyanslı çıkıp atılan profil bileşenleri | betik sayacak | H4 profili | §8.14-9 |
 | `gelistirme_disi_6` | 2:1-20'nin okuma sırasında verilmiş 6 kararı | 6 token | süzgecin geliştirme kümesi | §8.2 |
@@ -54,8 +54,10 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 | `payda_disi_test` | global paydaya girmeyen testler: kapı, süzgeç doğrulaması, 435 ekleri | 3 tür | global payda | §8.14-12 |
 | `geri_alinan_karar` | geri alınan ara tanım kararları | 10 (§8.14-16 a-f; §8.14-17p g-i; §8.14-18c) | geçerli tanımlar | §8.14-16 |
 | `h2_tek_oran` | H2'nin tek oranlı okumaları (cemâl ↔ celâl + denge) | 2 tanım | H2 (geçerli: H2a, H2b) | §8.14-17a |
-| `alt_sinif` | inne + kâne, temyiz, vecede alt sınıflarının tokenları | 90 token | alt sınıf kolunda 'degil' sayılır (ana analizde ilâhî) | §8.14-17m; `tablolar/esma_alt_sinif.json` |
+| `alt_sinif` | inne + kâne, temyiz, vecede alt sınıflarının tokenları | 90 token | alt sınıf kolunda 'degil' sayılır (ana analizde ilâhî) | §8.14-18i; `tablolar/esma_alt_sinif.json` |
 | `h4_ton_disi_muhur` | H4 ton payının payına girmeyen karma ve belirsiz mühürler | 47 + 6 (tam korpus) | H4 ton bileşenleri (paydada kalır) | §8.14-9 |
 | `h3_dogrulayici_statu` | H3'ün doğrulayıcı kanıt statüsü | 1 hipotez | doğrulayıcı sonuçlar (test yine koşulur) | §8.14-8, §8.14-13 |
 
 `sinif_AR_E_0` satırındaki "mühürlü olanları" sayısı mühür × sınıf tablosu olduğu için ŞİMDİ sayılmaz; dondurulmuş betik üretir.
+
+Ek (md. 31c): `aday435_ekleri` — Ek A, Ek B, Ek C ve tanrısal 1P turu H1-H4'ten sonraya bırakıldı (kol; `ONKAYIT_435_ek.md` §8.2).
