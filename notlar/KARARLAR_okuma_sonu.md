@@ -151,3 +151,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       eklenen kollar (son geçiş temsilci, alt sınıflar, H3 örtüşme kolları, kısa sûreler) yalnız raporlanır;
       (c) kollar tek etkenlidir, çaprazlanmaz. e_oto kolunun büyük oynatması (mühür 636 → 1336) raporda belirtilir —
       "Onaylı; b için 1".
+    - (15) Alt sınıf kolu: inne + kâne, temyiz ('kefâ bi-rabbike / bihî' dahil), vecede alt sınıfları TEK duyarlılık
+      kolunda 'degil' sayılır; kapalı token listesi mekanik kuralla çıkarılır, betiklerle aynı commit'te dondurulur,
+      denetçi metne karşı okur — "1".
+    - (16) Global payda ŞİMDİ SABİTLENİR (tek sayı olarak, H1-H4 koşulmadan önce): aday havuzundaki açık kayıtlardan
+      toplu testte sınanacak doğrulayıcı testler ayıklanır — "3". Ayıklama ayrı bir iştir; denetçi eşlik eder.
