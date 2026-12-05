@@ -130,3 +130,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       eşitlikte merkeze yakın olan; (c) esmâ tokenleri ana analizde kavram tokeni SAYILIR (yazıldığı gibi); döngüsellik
       md. 26 (10) ek koluyla ölçülür; sonuç cümlesinde "154 merkez ayetin 83'ü bandını yalnız 'hakîm'den alıyor"
       olgusu yer alır — "A ve b tamam; C esmâ tokenleri kavram olarak da sayılır".
+    - (12) H4 null: ayetin dört etiketi (sınıf, mühür, ton, bant) BİRLİKTE, H1 tabakaları içinde sûreler arasında
+      karıştırılır. Koşudan önce yazılan iki yorum notu: "H4, H1'den bağımsız kanıt değildir; siluet sürekli bir
+      yelpazede de yükselir" ve "kontrol korpusu olmadan H1 ve H4'ün olumlu sonucu yalnız sûreler arası
+      değişkenlik olarak okunur" — "Evet".
