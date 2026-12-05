@@ -357,3 +357,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         birini-dışarıda-bırak artığı. — "Üçü de onay (Önerilen)".
     Denetçinin önerilen (8–13) düzeltmeleri ön-kayda işlendi: bölüt düzeyinde süzgeç; lemma sabitleri `z.ALLAH`/`z.RAB`/`z.SET`;
     eşitlik toleransı 1e-9; ρ̂ gürültü sınırı ve z tanılaması; yapay kipte ekilmiş ρ doğrulaması; ρ̂ ölçek sabiti c (sırayı değiştirmez).
+
+39. **H1 kontrol ön-kaydı — denetim 16 sonrası kararlar (2026-12-05 akşam).** Denetim 16 (sürüm 2): kritik yok, md. 37–38'e
+    sadık, kullanıcı kararı olmadan eklenmiş hüküm kuralı yok; "şu düzeltmelerle hazır" (O1–O4, K1–K8). Kullanıcı seçimleri:
+    (a) Kısmen dışlanan lemmalar (bazı bölütleri süzgeçten dönen) `elenenler_h1_kontrol.json`'da ayrı alt alanda, dışlanan bölüt
+        sayısı ve nedeniyle listelenir; `kontrol_disi_lemma` yalnız hiç bölütü geçmeyen lemmalara verilir. — "Ayrı alt alanda yazılsın (Önerilen)".
+    (b) Yapay kipte ekilmiş ρ doğrulaması: ρ ∈ {0; 0,01; 0,03; 0,1} × p̄ ∈ {0,01; 0,05; 0,10}, her biri 200 tekrar, beta-binom
+        üretim; ölçüt ρ > 0 için ρ̂/c ortalaması ekilenin ±%20'si içinde, ρ = 0 için ortalama 0'dan 2 standart hatadan uzak değil;
+        tutmazsa betik dondurulmaz, kullanıcıya dönülür. — "Öneri gibi (Önerilen)".
+    (c) K < 19 durması yalnız gerçek koşuda (`--kos`); yapay kip K'yı ne hesaplar ne basar. — "Yalnız gerçek koşuda (Önerilen)".
+    Denetçinin öteki düzeltmeleri (kolların `veri()` karşılığı, JSON şeması, yapay kipte permütasyonun yeri, regresyon kolunun p'si,
+    tolerans, dosya yolu, seçenek çakışması, ELENENLER.md satır zamanı, kol 3'ün boşluğu) ön-kayda sürüm 3 olarak işlendi.

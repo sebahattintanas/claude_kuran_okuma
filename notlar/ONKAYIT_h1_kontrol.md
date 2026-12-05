@@ -1,10 +1,10 @@
 # Ön-kayıt — H1 yorum kontrolü: sûre-düzeyi yayılım Rab'a özgü mü?
 
-**Durum:** TASLAK, sürüm 2 (2026-12-05). Ölçüm yapılmadı. Betik yazılmadı; dondurulmadı.
-Sürüm 1 → 2: denetim 15 ve kullanıcı kararları (KARARLAR md. 38).
+**Durum:** TASLAK, sürüm 3 (2026-12-05). Ölçüm yapılmadı. Betik yazılmadı; dondurulmadı.
+Sürüm 1 → 2: denetim 15 ve KARARLAR md. 38. Sürüm 2 → 3: denetim 16 ve KARARLAR md. 39.
 **Etiket:** H1 YORUM KONTROLÜ — çoklu test paydasına (1040) GİRMEZ; H1 hükmünü (`ONKAYIT_esma_katmanlari.md` §8.15) değiştirmez.
 **Körlük:** KISMEN BOZUK (bkz. §7).
-**Kararlar:** `KARARLAR_okuma_sonu.md` md. 37 (a–l), md. 38 (a–g). Kaynak soru: `KESIF_h1_sonrasi.md` §1, §4.
+**Kararlar:** `KARARLAR_okuma_sonu.md` md. 37 (a–l), md. 38 (a–g), md. 39 (a–c). Kaynak soru: `KESIF_h1_sonrasi.md` §1, §4.
 
 ## 1. Soru
 H1, R sınıfı (Rab var, lafız yok) ayet payının sûreler arası ağırlıklı varyansının 15 tabakalı null'u aştığını gösterdi.
@@ -14,7 +14,7 @@ bir bulgu olarak okunamaz.
 ## 2. Veri (md. 37 i, l)
 - Ayetler: `esma_h14.py`'nin ana verisi `veri(tekil='ilk')` aynen — tekil 6133 ayet (TEKRAR['ilk'] 103 ayeti çıkarır),
   aynı sûre sırası, aynı 15 tabaka (`V['tab15']`).
-- Morfoloji: `veri/morph.txt` (SHA-256 742bfac59941…); bölütün `LEM:` değeri, NFC, tam dizge eşitliği; hareke
+- Morfoloji: `morph.txt` (depoda `veri/morph.txt`; betik cwd = calisma'daki kopyayı okur, aynı dosya: SHA-256 742bfac59941…); bölütün `LEM:` değeri, NFC, tam dizge eşitliği; hareke
   varyantları birleştirilmez.
 - Lafız bayrağı: `esma_h14.py`'deki `A_VAR` aynen (Allâhümme dışarıda; ELENENLER `allahumme`).
 - Lemma sabitleri elle yazılmaz: `z.ALLAH`, `z.RAB`, `z.SET` (`esma_suzgec.py`) kullanılır.
@@ -30,10 +30,13 @@ bir bulgu olarak okunamaz.
   y_X = X_VAR ∧ ¬A_VAR.
 - **Havuz kuralı:** Σ y_X (6133 tekil ayet) ≥ 50 olan BÜTÜN lemmalar. K koşuda kesinleşir; kelime elle seçilmez,
   kavm/kitap/yevm ancak kural seçerse girer.
-- **K < 19** (en küçük p > 0,05) çıkarsa betik ρ̂ hesaplamadan durur; durum kaydedilir, kullanıcıya sorulur.
-- Dışlananlar `tablolar/elenenler_h1_kontrol.json`'a betik çıktısı olarak yazılır: kategori süzgecinden dönen lemmalar
-  `kontrol_disi_lemma`, süzgeçten geçip eşik altında kalanlar `kontrol_esik_alti`. H1-H4'ün `tablolar/elenenler.json`'u
-  değişmez; `ELENENLER.md`'ye iki satır eklenir.
+- **K < 19** (en küçük p > 0,05) çıkarsa betik ρ̂ hesaplamadan durur; durum kaydedilir, kullanıcıya sorulur. Bu durma yalnız
+  gerçek koşuda (`--kos`) uygulanır; yapay kip K'yı ne hesaplar ne basar (md. 39c).
+- Dışlananlar `tablolar/elenenler_h1_kontrol.json`'a betik çıktısı olarak yazılır (`elenenler.json` emsali:
+  {etiket: {tur, sayi, liste, kaynak}}): hiç bölütü süzgeçten geçmeyen N lemmaları `kontrol_disi_lemma` (dışlama
+  nedeniyle); bazı bölütleri dönen ama en az biri geçen lemmalar aynı etiketin `kismi` alt alanında (dönen bölüt sayısı
+  ve nedeni; md. 39a); süzgeçten geçip Σy < 50 kalanlar `kontrol_esik_alti`. H1-H4'ün `tablolar/elenenler.json`'u
+  değişmez; `ELENENLER.md`'ye iki satır dondurmadan ÖNCE eklenir (sayı sütunu "koşuda" yazılır).
 
 ## 4. Ölçü (md. 37 e, h; md. 38 g)
 Her gösterge (R ve her X) için:
@@ -46,8 +49,8 @@ Her gösterge (R ve her X) için:
 - Tohum: `default_rng([20261205, 5, kol, j])`; kol: ana 0, tekrarlar dahil 1, nakarat2 2, 'Rab var' 4, 30 tabaka 30;
   j = 0 R için, kontroller 1…K Python `sorted()` ile NFC kod noktası sırasıyla.
 
-**Birincil istatistik:** p_sıra = (#{X : ρ̂_X ≥ ρ̂_R} + 1) / (K + 1); eşitlik 1e-9 göreli toleransla (`esma_h14.p_hesap`
-emsali). En küçük ulaşılabilir p = 1/(K + 1).
+**Birincil istatistik:** p_sıra = (#{X : ρ̂_X ≥ ρ̂_R − tol} + 1) / (K + 1); tol = 1e-9 · max(1, |ρ̂_R|) (`esma_h14.p_hesap`
+emsali; ρ̂ < 1 olduğundan fiilen 1e-9 mutlak). En küçük ulaşılabilir p = 1/(K + 1).
 
 ## 5. Karar kuralı (md. 37 g, j)
 Eşik 0,05 (kendi eşiği; global Bonferroni uygulanmaz).
@@ -56,14 +59,17 @@ Eşik 0,05 (kendi eşiği; global Bonferroni uygulanmaz).
   ('Eşdeğer' denmez.)
 
 ## 6. Kollar ve tanılama (hüküm taşımaz; md. 37 a, e, f, i; md. 38 c, e, g)
-Bütün kollarda havuz ana analizden SABİTTİR (aynı K lemma), P = 20.000.
-1. Tekrarlar dahil (tekilleştirme yok) — kol 1.
-2. `nakarat2` — kol 2.
-3. 'Rab var' / 'X var' (lafız dışlamasız: y = R_VAR, y = X_VAR) — kol 4.
-4. 30 tabaka: null tabakası tab15 × A_VAR — kol 30.
+Bütün kollarda havuz ana analizden SABİTTİR (aynı K lemma), P = 20.000. Gösterge vektörleri 6236 ayet üzerinde
+kurulur, sonra kolun `V['ix']`'i ile alt kümeye indirilir. Kol numaraları tohum içindir; 3 bilerek boş bırakıldı
+(H1-H4'teki kol numaralarıyla karışmasın diye ayrılmadı; anlamı yoktur).
+1. Tekrarlar dahil (tekilleştirme yok): `veri(tekil='yok')` — kol 1.
+2. `nakarat2`: `veri(tekil='nakarat2')` — kol 2.
+3. 'Rab var' / 'X var' (lafız dışlamasız): `veri(tekil='ilk')`, y = `V['r']`, y = X_VAR[`V['ix']`] — kol 4.
+4. 30 tabaka: `veri(tekil='ilk')`, null tabakası `V['tab15'] * 2 + V['a']` — kol 30.
 5. Regresyon: log(V/μ₀) ~ log(Σy) doğrusal, ağırlıksız; R hariç kontrollerle kurulur; R'nin artığı tam modelden,
    kontrollerin artığı birini-dışarıda-bırak ile; R'nin artığının kontroller içindeki sırası. Σy tekil, lafız
    dışlamalı toplamdır. Ana analizin V ve μ₀ değerleri kullanılır (yeni permütasyon yok).
+   p_reg = (#{X : artık_X ≥ artık_R − tol} + 1) / (K + 1), aynı tolerans.
 6. Tanılama (yalnız rapor): kontrollerde ρ̂ ile log Σy arasında Spearman; her gösterge için z = (V − μ₀)/sd₀.
 Kol sonuçları birincil hükmü değiştirmez; ayrışma olursa yalnız kaydedilir.
 
@@ -79,13 +85,24 @@ Kol sonuçları birincil hükmü değiştirmez; ayrışma olursa yalnız kaydedi
 ## 8. Koşu düzeni (md. 37 k; md. 38 b)
 1. Bu taslak (sürüm 2) bağımsız denetimden geçer.
 2. Betik `betikler/h1_kontrol.py` yazılır; `esma_h14.py` değiştirilmeden içe aktarılır, aynı `--yapay` / `--kos`
-   bayraklarını taşır; cwd = calisma.
-3. Yapay kip: her göstergenin ayet vektörü en başta tabaka içinde permüte edilir (kelime–sûre ilişkisi yok edilir);
-   ayrıca bilinen ρ ile ekilmiş yapay göstergeler üretilir ve ρ̂'nin onları geri bulduğu yalnız özet olarak raporlanır.
-   Yapay kip gerçek değer, K, kelime adı ya da kelime başına sonuç basmaz.
+   bayraklarını taşır (esma_h14 içe aktarılırken bunları okur); `h1_kontrol.py` `--P` / `--PK` seçeneği TANIMLAMAZ;
+   cwd = calisma.
+3. Yapay kip: R_VAR, A_VAR ve her X_VAR 6236 ayet üzerinde AYRI AYRI tabaka içinde permüte edilir, y'ler sonra
+   türetilir (kelime–sûre ve kelime–lafız ilişkisi yok edilir); betikte `_yapay` koruma assert'i bulunur.
+   Yapay havuz (uygulama ayrıntısı; K hesaplanmasın diye): süzgeçten geçen lemmalar rastgele sıralanır, karıştırılmış
+   göstergesi tekil veride en az 5 olan ilk 40 lemma alınır; eşik 50 uygulanmaz; sayı basılmaz. P yapayda 500.
+   Allâhümme lemması PN assert'i için çapa konumundan (3:26 kelime 2) alınır.
+   Ekilmiş ρ doğrulaması (md. 39b): ρ ∈ {0; 0,01; 0,03; 0,1} × p̄ ∈ {0,01; 0,05; 0,10}, her biri 200 tekrar;
+   p_s ~ Beta(p̄(1−ρ)/ρ, (1−p̄)(1−ρ)/ρ) (ρ = 0'da p_s = p̄), ayetler Bernoulli(p_s), tekil verinin sûre boylarıyla;
+   ölçüt: ρ > 0 için ρ̂/c ortalaması ekilenin ±%20'si içinde, ρ = 0 için ortalama 0'dan 2 standart hatadan uzak değil.
+   Tutmazsa betik dondurulmaz, kullanıcıya dönülür. Yapay kip gerçek değer, K, kelime adı ya da kelime başına sonuç
+   basmaz; yalnız geri bulma özeti basılır.
 4. Betik ve bu ön-kayıt SHA ile dondurulur; bağımsız denetçi okur.
-5. Tek koşu. Ekrana yalnız özet basılır. Çıktılar: `ciktilar/h1_kontrol.json` (lemma başına ρ̂, V, μ₀, sd₀, Σy dahil),
-   `tablolar/elenenler_h1_kontrol.json`.
+5. Tek koşu. Ekrana yalnız özet basılır. Çıktılar:
+   `h1_kontrol.json`: `_meta` (girdi ve betik SHA'ları, tohum şeması, P, K, c, sürümler, körlük notu) ·
+   `ana` {R: {ρ̂, V, μ₀, sd₀, z, Σy, p̄}, lemmalar: {lemma: aynı alanlar}, p_sira, hüküm cümlesi} ·
+   `kollar` {1, 2, 4, 30: aynı yapı} · `regresyon` {katsayılar, R artığı, p_reg} · `tanilama` {spearman};
+   `elenenler_h1_kontrol.json` (§3). Depoda `ciktilar/` ve `tablolar/` altına konur.
 6. Koşu sonrası bağımsız denetim. Sonuç §9'a eklenir; bu metin değiştirilmez, düzeltmeler §9 sapma kaydı olur.
 
 ## 9. Sapma ve sonuç kaydı

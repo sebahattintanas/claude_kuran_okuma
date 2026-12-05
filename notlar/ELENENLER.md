@@ -67,3 +67,11 @@ Ek (md. 33): `h2_dogrulayici_statu` — H2a / H2b hükümsüz (ön-kayıt §8.14
 ## Koşu sonrası doldurulan sayılar (2026-12-05; `tablolar/elenenler.json` ve `ciktilar/esma_h14_*.json`; denetim 13)
 
 `h2_etkisiz_sure` = 48 sûre / 284 ayet (etkin 16 sûre / 169 ayet) · `h3_etkisiz_tabaka` = 13 ayet (kol 1'de 87) · `h4_sabit_bilesen` = 0 · `sinif_AR_E_0` içindeki saf tonlu mühürlüler = AR 25, E 105, 0 sınıfı 0 · `bantsiz` = 4307 (tekil; tam korpusta 4360) · H2 havuzu dışındaki mühürlü ayet 176 (= 629 − 453).
+
+## Ek (2026-12-05 akşam): H1 yorum kontrolü (`ONKAYIT_h1_kontrol.md` §3; KARARLAR md. 37c, 38a/d/f, 39a)
+Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenenler.json`'u değişmez).
+
+| etiket | ne elendi | sayı | nereden elendi | karar / kaynak |
+|---|---|---|---|---|
+| `kontrol_disi_lemma` | hiç bölütü süzgeçten geçmeyen N lemmaları (Rab, 72 esmâ, PN, işlev etiketleri, NV, ADDR); alt alan `kismi`: bazı bölütleri dönen lemmalar | koşuda | kontrol havuzu | md. 37c, 38a/d, 39a |
+| `kontrol_esik_alti` | süzgeçten geçip lafız dışlamalı tekil 6133 ayette 50'den az ayette geçen lemmalar | koşuda | kontrol havuzu | md. 37d |
