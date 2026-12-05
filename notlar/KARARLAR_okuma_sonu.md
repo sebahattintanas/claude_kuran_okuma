@@ -496,3 +496,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(j) Ek C "aralık" — kullanıcı: "10 a".** İki sınır lafzın ARASINDAKİ kelimeler; sınır lafızlar hariç.
     - Bilgi (karar değil): 100.000 permütasyonda kapının örnekleyicisi (her satırda bütün havuzu sıralama) bellek / süre olarak
       taşmaz; yerine koymasız örnek, yinelenen indeksli satırları yeniden çekerek (reddetmeli örnekleme; dağılım kesin aynı) üretilir.
+    - **(k) Denetim 18 sonrası kararlar — Claude'un yedi önerisine kullanıcı: "Onay".**
+      (k-1) Ek C: 'tam' öbeklerin 'ic' geçişleri de, KELİME ARALIĞI kontrolüyle (kalıp `lemma_iskelet.json` üzerinde geçişte aranır; lafız
+      kalıbın kelimeleri içinde olmalı) → 13 aralık / 410 kelime (yalnız 'tam' geçişle 9 / 390). (k-2) Mühür kolunda BÜTÜN 987 mühür
+      tokeni, nakarat kolunda aralığın BÜTÜN kelimeleri hem kavramdan hem havuzdan çıkar (43c'nin "35 kavrama ait" daraltması geri
+      alındı). (k-3) Mühür ve nakarat kolları birlikte uygulanmaz; iki ayrı kol. (k-4) Ek C birincil kolu: tohumda K = 0, yalnız D = 20;
+      kapı kararı korunuyor mu ve bant raporlanır. (k-5) 'korunuyor' = kolda anlamlılık kararı ana kolla aynı; yön değişimi tek başına
+      bozmaz; token yoksa tanımsız. (k-6) Ek C kelime payı paydası bütün akış (77.429). (k-7) Vokatif Allâhümme (§5): her kavram ve
+      yönde, ölçülen aralığın üzerinden vokatif geçen token sayısı raporlanır; çapa değildir.
+      Claude'un teknik düzeltmeleri (karar değil): örnekleyicide reddetmeli yol yalnız n(n−1) ≤ H iken (denetim 18 KRİTİK 1: aksi hâlde
+      takılabiliyordu); girdi SHA assert'leri (kuran_akis, kok_anlam_tablosu, esma_listesi, lafiz_vokatif, lemma_iskelet, kapı çıktısı);
+      JSON'a bulaşma notu; yapay sınama ileri yön ve iki kola genişledi.
