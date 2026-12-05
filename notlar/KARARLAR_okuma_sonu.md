@@ -375,3 +375,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     Dondurulanlar: `betikler/h1_kontrol.py` SHA-256 647308fb741273735b28e989453997f6aa0ad306446e4b4ccc0f7bd47fa733ad ·
     `notlar/ONKAYIT_h1_kontrol.md` SHA-256 0d8964cae6bb40baf0815280763a1b448f96a30d3d1af3d4c5662ec7b085c3f6.
     Tek gerçek koşu (`--kos`) kullanıcı onayı bekliyor.
+    *Kullanıcı (2026-12-05 akşam): "Bekle"* — tek koşu yapılmadı; dondurulmuş hâlde bekliyor. Koşu, dondurulmuş SHA'lar
+    doğrulanarak (`sha256sum betikler/h1_kontrol.py notlar/ONKAYIT_h1_kontrol.md`) `cd calisma && python3 h1_kontrol.py --kos`
+    ile, kullanıcı onayıyla başlatılır; ardından koşu sonrası bağımsız denetim.
