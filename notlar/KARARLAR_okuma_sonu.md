@@ -412,3 +412,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42e `eel_degil` (1140 token / 971 ayet; ilâhî kümesi dışında, e_oto kolunda geri gelir) — kullanıcı: "ii" → (ii) aday.**
       Betimleme: 48 lemma; mü'min 201/202, âhir 154/155, mübîn 118/119 … karışık: velî 73/86, şehîd 37/56, hayy 19/24, vekîl 11/24.
       Kapsam açık: Claude'un örneği "karışık lemmaların ilâhî / değil kullanım bağlamı; aday 1041 ile birleşebilir"di; ön-kayıtta tanımlanır.
+    - **42f `muhur_eoto_fazla` (700 ayet, tam korpus; lemma eşlemesiyle mühürlü görünüp e_el ile mühürsüz) — kullanıcı: "İi" → (ii) aday.**
+      Betimleme: üreten lemmalar mü'min 118, mübîn 117, âhir 93, evvel 61 …; sınıf 0 410 · A 196 · R 67 · AR 22 · E 5.
+      Kapsam açık: Claude'un örneği "42e ile tek kol: esmâ biçimli ama ilâhî olmayan kapanışlar"dı; ön-kayıtta tanımlanır.

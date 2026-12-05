@@ -86,3 +86,4 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 | `nakarat_ic` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42c; örnek: ayet içi kalıplar × mühür formülleri örtüşmesi |
 | `sinif_AR_E_0` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42d; örnek: E 105 / AR 25 saf tonlu mühürlünün ton dağılımı |
 | `eel_degil` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42e; örnek: karışık lemmaların ilâhî / değil bağlamı (aday 1041 ile) |
+| `muhur_eoto_fazla` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42f; örnek: 42e ile tek kol (esmâ biçimli, ilâhî olmayan kapanışlar) |
