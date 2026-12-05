@@ -473,3 +473,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(b) Ek A null'ında yönlü mesafesi tanımsız kelimeler — kullanıcı: "A".** Null havuzu YÖNE GÖRE süzülür: o yönde (sûre içi geri /
       ileri) mesafesi tanımlı köklü kelimeler; n = kavramın o yöndeki geçerli token sayısı; dilim profili geçerli tokenlerden. Betimleme
       (kavram düzeyi değil): lafız dışı köklü 47.569 kelimenin geri yönde 6.624'ü, ileri yönde 4.374'ü tanımsız; lafızsız sûre 29.
+    - **(c) Ek A mühür duyarlılığında dışlanan — kullanıcı: "A".** Yalnız mühür tokenleri: mühür penceresinde e_el = ilâhî olan VE bir
+      kavrama ait tokenler dışlanır; aynı kelimeler null havuzundan da çıkar. Mühür tanımının esmâ ön-kaydı §8.14-4 / -17l olması
+      ayrıca soruldu (aşağıda).
