@@ -294,3 +294,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (ln(OR) ≈ 1,49 ve 1,02; merkez payı farkı ≈ 0,204); gerçek null'a ait p değerleri görülmedi. Bütün tanımlar bu
     olaydan önce yazılmıştı (TANIM, commit 400333b); sonrasında tanım değişmedi. Yapay kip düzeltildi. Ön-kayıt
     §8.14-20. Bundan sonra H2 ile ilgili hiçbir tanım değiştirilemez.
+
+33. **Denetim 11 sonrası kararlar (2026-12-05).** Denetim 11: ihlal gerçek ama sınırlı; betik "şu düzeltmelerle
+    dondurulabilir"; denetçinin H2 için önerisi koşullu hükümdü.
+    - (a) **H2'nin statüsü → "Hükümsüz (H3 gibi)"**: H2a ve H2b koşulur ve raporlanır; 'desteklendi' hükmü kurulmaz;
+      test sayısındaki (5) ve global paydadaki (1040) yerleri korunur; 'kırılgan' etiketi almazlar. Doğrulayıcı hüküm
+      alan testler yalnız **H1 ve H4**. md. 30 K1 ve md. 31a'daki H2 hüküm kuralı yalnız betimleme düzeyi olarak
+      raporlanır. (Kullanıcı, denetçinin önerdiği koşullu hüküm yerine daha temkinli olanı seçti.)
+    - (b) **Ton eşlemesi düzeltmesi → "Evet, denetçinin reçetesiyle"**: ton tablosunun anahtarları esmâ listesiyle aynı
+      kuralla korpus lemmalarına bağlanır (hayy, hâd); ton assert'i 187 / 274 / 122 / 47 / 6, eksik 0.
+    - (c) **H2 kodu → "Bağımsız yeniden yazım"**: denetçi H2'yi TANIM'dan, ana oturumun kodunu kullanmadan yeniden yazar;
+      iki sürüm yapay veride aynı sonucu veriyorsa onaylanır.

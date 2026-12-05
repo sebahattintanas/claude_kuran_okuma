@@ -8,7 +8,7 @@ kullanım:
   python3 esma_h14.py --kos                            TEK GERÇEK KOŞU: P = 420.000, kollar 20.000;
                                                        çıktı esma_h14_ana.json, esma_h14_kollar.json, elenenler.json
 """
-import sys, json, re, math, hashlib, collections, time
+import sys, os, json, re, math, hashlib, collections, time
 from multiprocessing import Pool
 import numpy as np
 import scipy
@@ -32,7 +32,7 @@ SHA = {
  'morph.txt': '742bfac59941b2cb',
  'defter.json': 'b856c3cf6cdb5bc2',
  'esma_el.py': 'de06fda2d83dd1f6',
- 'esma_suzgec.py': '34cf557d',
+ 'esma_suzgec.py': '34cf557dc296ec96',
  'nakarat_katmani.json': 'e77b7c407f5dc31a',
  'esma_alt_sinif.json': 'c3cf06f070ea1a89',
  'dikey_oku.py': 'b4cea95e7d021121',
@@ -40,14 +40,20 @@ SHA = {
  'kok_anlam_tablosu.json': '235af8340951bd00',
  'kok_anlam_istisna.json': 'd0076edad835e1b6',
  'aday435_kapi.json': '683663fe7a46db73',
- 'esma_listesi.json': '19fb1b12',
- 'esma_ton.json': '1e01912d',
+ 'esma_listesi.json': '19fb1b12d6745b1c',
+ 'esma_ton.json': '1e01912d59e48990',
 }
 GIRDI_SHA = {}
 for _f, _s in SHA.items():
     _h = hashlib.sha256(open(_f, 'rb').read()).hexdigest()
     assert _h.startswith(_s), 'SHA uyuşmuyor: %s %s' % (_f, _h[:16])
     GIRDI_SHA[_f] = _h
+
+# OKUNMAZ: esma_kayit.json (muhur / cift / ton / bant / _profil_*) ve /tmp altındaki denetim ara dosyaları — bu betik onları hiçbir yerde açmaz.
+BETIK_SHA = hashlib.sha256(open(__file__, 'rb').read()).hexdigest()
+KORLUK_H2 = ('HÜKÜMSÜZ — körlük bozuk: H2a / H2b nin gözlenen etkisi ve yaklaşık (sûre düzeni karışık) null a göre p si tek koşudan önce görüldü '
+             '(ön-kayıt §8.14-20, -20a; kullanıcı kararı md. 33). Test koşulur ve raporlanır; desteklendi hükmü kurulmaz.')
+KORLUK_H3 = 'HÜKÜMSÜZ — körlük bozuk: yön tanım kararlarından önce biliniyordu; tanımsal örtüşme ölçümü (ön-kayıt §8.14-17d).'
 
 import esma_suzgec as z, esma_el
 import dikey_oku as d
@@ -100,7 +106,15 @@ def ilahi_kumesi(tanim):
     if tanim == 'suzgec': return {t for t in TUM_TOK if z.karar(*t) == 'ilahi'}
     if tanim == 'altsinif': return EL_ILAHI - _ALT
     raise ValueError(tanim)
-_TON = {k: v['ton'] for k, v in json.load(open('esma_ton.json', encoding='utf-8'))['tablo'].items()}
+_TON_HAM = {k: v['ton'] for k, v in json.load(open('esma_ton.json', encoding='utf-8'))['tablo'].items()}
+_TON = {}                                              # ton tablosu anahtarları esma_suzgec'teki kuralla SET'e bağlanır (D2 eşlemesi: denetim 11 bulgu 1)
+for _k, _v in _TON_HAM.items():
+    _n = z.nfc(_k)
+    if _n not in z.SET:
+        _ad = [L for L in z.SET if z.isk(L) == z.isk(_n)]; assert len(_ad) == 1, _k
+        _n = _ad[0]
+    assert _n not in _TON; _TON[_n] = _v
+assert set(_TON) == z.SET
 _TONLAR = sorted(set(_TON.values()))
 assert len(_TONLAR) == 4
 _BEL = next(t for t in _TONLAR if collections.Counter(_TON.values())[t] == 7)            # 'belirsiz' (7 lemma; §4.3.1)
@@ -257,7 +271,10 @@ def h2(V, P, rng, birlesik):
     tg = np.where(T == 1, 1, 2) if birlesik else T
     es = [s for s in np.unique(H['sure']) if len(set(tg[H['sure'] == s])) > 1 and len(set(A[H['sure'] == s])) > 1]
     h = _h2_hucre(T, A)
-    out['_bilgi'] = dict(tablo={('%d%s' % k): int(v) for k, v in h.items()}, ton_kodu='1 cemâl, 2 denge, 3 celâl', havuz_ayet=int(len(T)), havuz_sure=int(len(np.unique(H['sure']))),
+    mm = V['muhur']; saf = np.isin(V['ton'], (1, 2, 3))
+    disi = dict(karma=int((mm & (V['ton'] == 4)).sum()), belirsiz=int((mm & (V['ton'] == 5)).sum()), eksik=int((mm & (V['ton'] == 6)).sum()),
+                AR=int((mm & saf & (V['sinif'] == 2)).sum()), E=int((mm & saf & (V['sinif'] == 3)).sum()), sifir=int((mm & saf & (V['sinif'] == 4)).sum()))
+    out['_bilgi'] = dict(tablo_disi=disi, tablo={('%d%s' % k): int(v) for k, v in h.items()}, ton_kodu='1 cemâl, 2 denge, 3 celâl', havuz_ayet=int(len(T)), havuz_sure=int(len(np.unique(H['sure']))),
                          ton_kismi=int(H['kismi'].sum()), etkin_sure=len(es), etkin_ayet=int(np.isin(H['sure'], es).sum()),
                          kucuk_hucre=bool(min(h.values()) < 5), birlesik=birlesik)
     return out
@@ -317,7 +334,7 @@ def _h4_siluet(C, n_s):
         s = np.where(bk > 1, (b - a) / np.maximum(np.maximum(a, b), 1e-300), 0.0)      # tek üyeli küme: 0
         v = float((w * s).sum() / w.sum())
         if v > en + 1e-12: en, enk = v, kk                     # eşitlikte küçük k
-    return en, enk, int((~tut).sum())
+    return en, enk, [int(i) for i in np.where(~tut)[0]]
 def _h4_is(args):
     Cs, n_s = args
     return [_h4_siluet(C, n_s)[0] for C in Cs]
@@ -339,16 +356,17 @@ def h4(V, P, rng, havuz):
 # ---------------------------------------------------------------- 7. koşu
 def main():
     t0 = time.time()
-    rng0 = np.random.default_rng(1)
     def V_(**kw):
         V = veri(**kw)
-        return yapay_karistir(V, np.random.default_rng(12345)) if YAPAY else V
+        if YAPAY: V = yapay_karistir(V, np.random.default_rng(12345)); V['_yapay'] = True
+        assert KOS or V.get('_yapay'), 'koruma: --yapay kipinde gerçek etiketli veri testlere giremez'
+        return V
     ANA = V_()
     if KOS:                                                    # TANIM §1 assert'leri (gerçek veri)
         assert len(ANA['ix']) == 6133
         assert np.bincount(ANA['sinif'], minlength=5).tolist() == [1618, 629, 193, 134, 3559]
         tam = ANA['_tam']; assert int(tam['muhur'].sum()) == 636 and int(ANA['muhur'].sum()) == 629
-        assert [int((tam['ton'] == t).sum()) for t in (1, 2, 3, 4, 5)] == [187, 274, 122, 47, 6]
+        assert [int((tam['ton'] == t).sum()) for t in (1, 2, 3, 4, 5, 6)] == [187, 274, 122, 47, 6, 0]
     havuz = Pool(2)
     R = lambda T, K: np.random.default_rng([TOHUM, T, K])
     birlesik, tablo0 = h2_not_tetik(ANA)
@@ -360,13 +378,12 @@ def main():
     TESTLER = ['H1'] + (['H2'] if birlesik else ['H2a', 'H2b']) + ['H3', 'H4']
     for t in TESTLER:
         ana[t]['duzey'] = duzey(ana[t]['p'])
-        ana[t]['hukum'] = HUKUM[ana[t]['duzey']] if t != 'H3' else 'HÜKÜMSÜZ (körlük bozuk: yön tanım kararlarından önce biliniyordu; tanımsal örtüşme ölçümü)'
-    if not birlesik:
+        ana[t]['hukum'] = KORLUK_H3 if t == 'H3' else (KORLUK_H2 if t.startswith('H2') else HUKUM[ana[t]['duzey']])
+    ana['H2_hukum'] = KORLUK_H2
+    if not birlesik:                                       # yalnız betimleme: H2 hükümsüzdür (md. 33); düzey 'zayıf olanın düzeyi' kuralıyla raporlanır
         dz = [ana['H2a']['duzey'], ana['H2b']['duzey']]; sira = {'global': 2, 'yerel': 1, 'yok': 0}
-        if min(sira[x] for x in dz) >= 1: h2h = HUKUM[min(dz, key=lambda x: sira[x])]
-        elif max(sira[x] for x in dz) >= 1: h2h = 'kısmen: yalnız %s kolu' % ('celâl (H2a)' if sira[dz[0]] >= 1 else 'denge (H2b)')
-        else: h2h = HUKUM['yok']
-        ana['H2_hukum'] = h2h
+        ana['H2_duzey_betimleme'] = min(dz, key=lambda x: sira[x]) if min(sira[x] for x in dz) >= 1 else ('kismen' if max(sira[x] for x in dz) >= 1 else 'yok')
+    json.dump(dict(_not='ARA KAYIT: ana testler bitti; kollar sürüyor', ana=ana), open(('esma_h14' if KOS else '/tmp/esma_h14_yapay') + '_ara.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # ---- kollar (TANIM §7)
     KOLLAR = [(1, 'tekrarlar dahil', dict(tekil='yok'), True), (2, 'nakarat2', dict(tekil='nakarat2'), True), (3, 'e_oto', dict(ilahi='oto'), True),
               (4, 'e_suzgec', dict(ilahi='suzgec'), True), (5, 'belirsiz -> denge', dict(belirsiz_denge=True), True),
@@ -394,7 +411,7 @@ def main():
     # ---- 'kırılgan' (sıkı okuma; H3 almaz)
     kirilgan = {}
     for t in TESTLER:
-        if t == 'H3': continue
+        if t == 'H3' or t.startswith('H2'): continue          # hükümsüz testler 'kırılgan' etiketi almaz; kol sonuçları yalnız raporlanır
         ned = []
         for K, kol in kollar.items():
             r = kol['test'].get(t)
@@ -410,15 +427,18 @@ def main():
     ix = ANA['ix']
     ana['H3']['merkez_yalniz_ilahi_esma'] = int(((b0[ix] == 1) & (b11[ix] != 1)).sum()) if KOS else None
     meta = dict(tanim='notlar/TANIM_esma_h14.md', mod='KOS' if KOS else 'YAPAY (etiketler baştan karıştırıldı; sonuçlar ANLAMSIZDIR)', P_ana=P_ANA, P_kol=P_KOL, tohum=TOHUM,
-                yerel_esik=YEREL, global_payda=PAYDA, global_esik=GLOBAL, testler=TESTLER, h2_birlesik=birlesik, h2_not_tablosu=tablo0,
+                tohum_semasi='default_rng([20261205, T, K]); T: H1 1, H2 2, H3 3, H4 4; K: ana 0, kollar 1-7, 11-13, 21', betik_sha256=BETIK_SHA,
+                tanim_sha256=(hashlib.sha256(open('TANIM_esma_h14.md', 'rb').read()).hexdigest() if os.path.exists('TANIM_esma_h14.md') else None),
+                dogrulayici_testler=['H1', 'H4'], hukumsuz_testler=['H2a', 'H2b', 'H3'], yerel_esik=YEREL, global_payda=PAYDA, global_esik=GLOBAL, testler=TESTLER, h2_birlesik=birlesik, h2_not_tablosu=tablo0,
                 surumler=dict(numpy=np.__version__, scipy=scipy.__version__, python=sys.version.split()[0]), girdi_sha256=GIRDI_SHA, sure_sn=round(time.time() - t0),
                 dipnot_1_1='Fâtiha 1:1 (besmele) ön-kayıt §3 gereği ayet olarak sayıldı: A sınıfı, mühürlü (rahmân + rahîm). Öteki 112 besmele sayılmadı.',
                 notlar=['H4, H1 den bağımsız kanıt değildir; siluet sürekli bir yelpazede de yükselir.', '12 bileşen gerçekte iki üç eksene iner.',
                         'Kontrol korpusu olmadan H1 ve H4 ün olumlu sonucu yalnız sûreler arası değişkenlik olarak okunur.',
-                        'H2a ve H2b aynı cemâl grubunu kullanır; bağımsız değildir.', 'Merkez ve çeper bantları tek kavramdır (hüküm; Rab).'])
+                        'H2a ve H2b aynı cemâl grubunu kullanır; bağımsız değildir.', 'Merkez ve çeper bantları tek kavramdır (hüküm; Rab).', KORLUK_H2, KORLUK_H3,
+                        'H4 atilan_bilesen: sütun sırası A, R, AR, E, 0, mühürlü, cemâl, denge, celâl, merkez, orta, çeper (0 tabanlı).'])
     on = 'esma_h14' if KOS else '/tmp/esma_h14_yapay'
     json.dump(dict(_meta=meta, ana=ana, kirilgan=kirilgan), open(on + '_ana.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    json.dump(dict(_meta=meta, kollar=kollar), open(on + '_kollar.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(dict(_meta=meta, kollar=kollar, kirilgan=kirilgan), open(on + '_kollar.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if KOS: elenenler(ANA)
     for t in TESTLER: print('%-4s gözlenen %.5f null %.5f p %.7f %s' % (t, ana[t]['gozlenen'], ana[t]['null_ortalama'], ana[t]['p'], ana[t]['hukum']))
     print('süre %.0f sn' % (time.time() - t0))

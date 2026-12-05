@@ -62,3 +62,4 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 
 Ek (md. 31c): `aday435_ekleri` — Ek A, Ek B, Ek C ve tanrısal 1P turu H1-H4'ten sonraya bırakıldı (kol; `ONKAYIT_435_ek.md` §8.2).
 Ek (md. 32): `h2_korluk` — H2a / H2b'nin gözlenen etkisi tek koşudan önce görüldü (ön-kayıt §8.14-20); test koşulur, raporda not düşülür.
+Ek (md. 33): `h2_dogrulayici_statu` — H2a / H2b hükümsüz (ön-kayıt §8.14-21); test koşulur ve raporlanır. Doğrulayıcı hüküm alan testler yalnız H1 ve H4.

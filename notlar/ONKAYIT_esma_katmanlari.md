@@ -397,6 +397,15 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - **Görülen değerler hatalı ton eşlemesinden:** denetim 11 bulgu 1 — betik ton tablosunu D2 eşlemesinden geçirmiyordu (hayy, hâd); 3 mühür etkileniyor. Görülen 1,49 / 1,02 "betiğin o günkü H2'si"dir; TANIM'daki H2'den en çok 3 ayet farklı olabilir.
 - Zaman çizelgesi (denetim 11; commit ve dosya damgaları): TANIM commit'i 15:43:39 → betik dosyası ilk kez 15:48:01 → ihlal koşusunun çıktısı 15:48:25 → düzeltme 15:48:48 → commit 15:49:58. Tanım ihlalden önce yazılmış ve push edilmişti; bağımsız kanıt GitHub push zamanlarıdır.
 
+**8.14-21 H2 HÜKÜMSÜZ — SAPMA (2026-12-05; kullanıcı kararı "Hükümsüz (H3 gibi)", md. 33; bağımsız denetim 11 sonrası).**
+
+- Körlük ihlali (8.14-20, -20a) nedeniyle **H2a ve H2b, H3 gibi hüküm almaz**: testler yazıldığı gibi koşulur; gözlenen, null, p (tek / iki yönlü) ve etki raporlanır; 'desteklendi' hükmü kurulmaz; 'kırılgan' etiketi almazlar (kol sonuçları yalnız raporlanır). Test sayısındaki (5) ve global paydadaki (1040) yerleri KORUNUR; eşikler gevşetilmez. 8.14-17c, -18a ve -19a'daki H2 hüküm kuralı yalnız betimleme düzeyi olarak raporlanır.
+- **Doğrulayıcı hüküm alan testler yalnız H1 ve H4'tür** (§5 "doğrulayıcı hipotezler dört tanedir" cümlesinden SAPMA; tutucu yönde). İkisi için de 8.14-9 / -17g'deki zayıf null notu geçerlidir: kontrol korpusu olmadan olumlu sonuç yalnız sûreler arası değişkenlik olarak okunur.
+- Denetçinin önerisi koşullu hükümdü (damga + dört koşul); kullanıcı daha temkinli olanı seçti.
+- **Betik düzeltmeleri (denetim 11):** ton tablosunun anahtarları D2 kuralıyla korpus lemmalarına bağlandı (hayy, hâd; 3 mühür etkileniyordu; assert 187 / 274 / 122 / 47 / 6, eksik 0) — ihlalden SONRA H2 girdisine dokunan tek değişiklik, denetçinin reçetesiyle; H2 "tablo dışı" sayıları ve körlük damgaları çıktıya eklendi; tam SHA'lar; çıktı `_meta`'sına betik ve tanım SHA'sı; ara kayıt; yapay kipe koruma. Parti boyları değişmedi.
+- H2 kodu dondurmadan sonra bağımsız denetçice tanımdan yeniden yazılıp yapay veride karşılaştırılır.
+- Geçerli tanım: `notlar/TANIM_esma_h14.md` sürüm 2.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

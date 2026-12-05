@@ -1,6 +1,6 @@
-# TANIM — esmâ ön-kaydı H1, H2a, H2b, H3, H4: tek parça birleşik tanım
+# TANIM — esmâ ön-kaydı H1, H2a, H2b, H3, H4: tek parça birleşik tanım (sürüm 2, 2026-12-05)
 
-**Statü.** Bu belge `notlar/ONKAYIT_esma_katmanlari.md` §3-§6 (dondurulmuş, 2026-09-28) ile §8.14-1 … §8.14-19'un (2026-12-05) GEÇERLİ SON DEĞERLERİNİN tek yerde toplanmış hâlidir. Yeni karar içermez; her satırın dayanağı parantez içinde gösterilir (§ = ön-kayıt; md. = `KARARLAR_okuma_sonu.md`). Çelişki olursa kullanıcı kararı (karar defteri) esastır ve bu belge düzeltilir. Betikler bu belgeye karşı yazılır ve bağımsız denetçi betikleri bu belgeye karşı okur. Ön-kayıttan SAPMA olan satırlar **[SAPMA]** ile işaretlidir.
+**Statü.** Bu belge `notlar/ONKAYIT_esma_katmanlari.md` §3-§6 (dondurulmuş, 2026-09-28) ile §8.14-1 … §8.14-21'in (2026-12-05) GEÇERLİ SON DEĞERLERİNİN tek yerde toplanmış hâlidir. Yeni karar içermez; her satırın dayanağı parantez içinde gösterilir (§ = ön-kayıt; md. = `KARARLAR_okuma_sonu.md`). Çelişki olursa kullanıcı kararı (karar defteri) esastır ve bu belge düzeltilir. Betikler bu belgeye karşı yazılır ve bağımsız denetçi betikleri bu belgeye karşı okur. Ön-kayıttan SAPMA olan satırlar **[SAPMA]** ile işaretlidir.
 
 ## 0. Kaynaklar (betik başında SHA-256 assert edilir)
 
@@ -30,7 +30,7 @@ OKUNMAZ (assert): `esma_kayit.json`'ın `muhur`, `cift`, `ton`, `bant`, `_profil
 6. **Bayraklar ve sınıf (§4.1).** a = ayette lemması Allah lafzı olan N bölütü var (Allâhümme lemması a'ya GİRMEZ; §8.14-5); r = lemması Rab olan N bölütü var (yalnız lemma; çoğul dahil); e = ayette en az bir ilâhî esmâ tokeni var. Sınıf: a∧r → AR; a → A; r → R; e → E; yoksa 0. Tekil veride A 1618 · R 629 · AR 193 · E 134 · 0 3559 (assert).
 7. **İçerik bölütü.** POS = N ve (ROOT var ya da PN) ve şu yedi etiketten hiçbiri yok: PRON, DEM, REL, T, LOC, COND, INTG (§8.14-17l).
 8. **Mühür.** Ayetin VARSA EN ÇOK son üç içerik bölütünden en az biri ilâhî esmâ tokeniyse ayet mühürlüdür (§8.14-4). Tam korpusta 636, tekil 629 (assert).
-9. **Mühür tonu (§4.3).** Yalnız penceredeki İLÂHÎ tokenların lemmalarının `esma_ton.json` tonlarından: tek gerçek ton (cemâl / denge / celâl) → o ton; iki farklı gerçek ton → 'karma'; gerçek ton + 'belirsiz' lemma → gerçek ton (`ton_kismi` işareti); yalnız 'belirsiz' lemmalar → 'belirsiz'. Tam korpusta cemâl 187 · denge 274 · celâl 122 · karma 47 · belirsiz 6 (assert).
+9. **Mühür tonu (§4.3).** Yalnız penceredeki İLÂHÎ tokenların lemmalarının `esma_ton.json` tonlarından (ton tablosunun anahtarları, esmâ listesiyle aynı kuralla — NFC, yoksa harekesiz eşitlik; D2 — korpus lemmalarına bağlanır; 72 lemmanın hepsinin tonu vardır, 'eksik' = 0): tek gerçek ton (cemâl / denge / celâl) → o ton; iki farklı gerçek ton → 'karma'; gerçek ton + 'belirsiz' lemma → gerçek ton (`ton_kismi` işareti); yalnız 'belirsiz' lemmalar → 'belirsiz'. Tam korpusta cemâl 187 · denge 274 · celâl 122 · karma 47 · belirsiz 6 (assert).
 10. **Kavram tokenı ve bant (§4.4; §8.12; §8.14-8).** Çözücü kapı testindekiyle aynıdır (`dikey_oku._akis`, `_hedef_indeksler`; ad Arapça ise kök, değilse kavram adı; yalnız `_MESAFE` tanımlı köklü kelimeler). Beş kavram ve bantları `aday435_kapi.json`'dan (`anlamli == true`): hüküm = merkez; ilim, hidâyet, 'abd kökü = orta; Rab = çeper. Ayetin bandı = ayetteki kavram tokenlarının en çok düştüğü bant; eşitlikte merkez > orta > çeper önceliği. Kavram tokeni olmayan ayet BANTSIZ. İlâhî esmâ tokenleri kavram tokeni sayılır (md. 27 (9c)).
 
 ## 2. Ortak kurallar
@@ -42,7 +42,7 @@ OKUNMAZ (assert): `esma_kayit.json`'ın `muhur`, `cift`, `ton`, `bant`, `_profil
 5. **Tohum.** `numpy.random.default_rng([20261205, T, K])`; T: H1 = 1, H2 (H2a + H2b ortak; birleşik H2 de) = 2, H3 = 3, H4 = 4; K: ana = 0, tekrarlar dahil = 1, nakarat2 = 2, e_oto = 3, e_suzgec = 4, belirsiz → denge = 5, son geçiş = 6, alt sınıf = 7, H3 örtüşme kolları = 11 / 12 / 13, H4 kısa sûreler = 21 (§8.14-18f).
 6. **Etki büyüklüğü.** H1 gözlenen / null ortalaması; H2 ln(OR); H3 fark; H4 gözlenen − null ortalaması. Her testte null dağılımının %2,5 ve %97,5'i raporlanır (§8.14-10).
 7. **Etkinin işareti.** H2: ln(OR)'nin işareti; H3: farkın işareti; H1, H4: (gözlenen − null ortalaması)'nın işareti (§8.14-17i).
-8. **Hüküm (§8.14-17c).** Test başına: p ≤ global eşik → 'desteklendi'; global eşik < p ≤ 0,01 → 'yerel düzeyde; global eşiği geçemedi'; p > 0,01 → 'desteklenmedi'. **H2'nin hükmü** = H2a ve H2b'den ZAYIF olanın düzeyi: ikisi de global → 'desteklendi'; ikisi de en az yerel → 'yerel düzeyde'; yalnız biri en az yerel → 'kısmen: yalnız celâl (ya da denge) kolu'; hiçbiri → 'desteklenmedi' (md. 30 K1; md. 31a). H2a ve H2b aynı cemâl grubunu kullanır, bağımsız değildir; ikisi birlikte anlamlı çıksa da iki ayrı kanıt sayılmaz. **H3 hüküm almaz [SAPMA]**: p ve etki raporlanır, 'desteklendi' kurulmaz; test sayısındaki ve paydadaki yeri korunur (§8.14-17d).
+8. **Hüküm (§8.14-17c).** Test başına: p ≤ global eşik → 'desteklendi'; global eşik < p ≤ 0,01 → 'yerel düzeyde; global eşiği geçemedi'; p > 0,01 → 'desteklenmedi'. **H2'nin hükmü** = H2a ve H2b'den ZAYIF olanın düzeyi: ikisi de global → 'desteklendi'; ikisi de en az yerel → 'yerel düzeyde'; yalnız biri en az yerel → 'kısmen: yalnız celâl (ya da denge) kolu'; hiçbiri → 'desteklenmedi' (md. 30 K1; md. 31a). H2a ve H2b aynı cemâl grubunu kullanır, bağımsız değildir; ikisi birlikte anlamlı çıksa da iki ayrı kanıt sayılmaz. **H3 hüküm almaz [SAPMA]**: p ve etki raporlanır, 'desteklendi' kurulmaz; test sayısındaki ve paydadaki yeri korunur (§8.14-17d). **H2a ve H2b de hüküm ALMAZ [SAPMA] (md. 33; §8.14-21):** körlük ihlali (§8.14-20, -20a) nedeniyle H2 koşulur, p ve etki raporlanır, 'desteklendi' kurulmaz; yukarıdaki "H2'nin hükmü" kuralı yalnız betimleme düzeyi olarak raporlanır; test sayısındaki (5) ve paydadaki (1040) yeri korunur. **Doğrulayıcı hüküm alan testler yalnız H1 ve H4'tür.**
 
 ## 3. H1 — R sınıfının sûrelere dağılımı
 
@@ -93,14 +93,16 @@ OKUNMAZ (assert): `esma_kayit.json`'ın `muhur`, `cift`, `ton`, `bant`, `_profil
 
 - K = 3, 4, 7'de e bayrağı, sınıf (E / 0), mühür ve ton o kolun ilâhî tanımından yeniden türetilir; bant değişmez. Kollar tek etkenlidir.
 - **Özdeşlik.** Bir kol bir testin GİRDİSİNİ değiştirmiyorsa o test için koşulmaz, "ana analizle özdeş" yazılır. Girdi tanımları — H1: (ayet kümesi, R göstergesi, tabaka); H2: havuz (ayet kümesi, ton, A / R, sûre); H3: (bantlı ayet kümesi, mühür, bant, 20 tabaka); H4: (ayet kümesi, dört etiket, tabaka). Karşılaştırma betikte bu yapıların eşitliğiyle yapılır (denetim 10).
-- **'Kırılgan' (sıkı okuma; md. 28g).** Tetikleyici kollardan (K = 1-5) birinde: ana analizde p ≤ 0,01 olan test kolda p > 0,01 çıkar ya da etkinin işareti döner; ya da ana analizde p > 0,01 olan test kolda p ≤ 0,01 çıkar. H2a ve H2b ayrı değerlendirilir. H3 hükümsüz olduğundan 'kırılgan' etiketi ALMAZ; kol sonuçları yalnız raporlanır.
+- **'Kırılgan' (sıkı okuma; md. 28g).** Tetikleyici kollardan (K = 1-5) birinde: ana analizde p ≤ 0,01 olan test kolda p > 0,01 çıkar ya da etkinin işareti döner; ya da ana analizde p > 0,01 olan test kolda p ≤ 0,01 çıkar. Hükümsüz testler (H2a, H2b, H3) 'kırılgan' etiketi ALMAZ; kol sonuçları yalnız raporlanır. Etiket yalnız H1 ve H4 için kurulur.
 
 ## 8. Çıktılar
 
 - `betikler/esma_h14.py` → `ciktilar/esma_h14_ana.json`: test başına {gözlenen, null ortalaması, null %2,5 / %97,5, sayım #{null ≥ gözlenen}, P, p (tek / iki yönlü), etki, işaret, hüküm}; H2: 3×2 tablo, tablo dışı sayılar, §5 Notu tetiği, etkin örneklem, H2 birleşik hükmü; H3: bantlı / merkez n, etkisiz ayet sayısı; H4: seçilen k, atılan bileşen; tohumlar; girdi SHA'ları; sürümler (scipy, numpy).
 - `ciktilar/esma_h14_kollar.json`: kol × test {özdeş mi, gözlenen, p, işaret, eşik durumu}; 'kırılgan' hükümleri.
 - `tablolar/elenenler.json`: {etiket: {tur: 'ayet' | 'token' | 'kavram' | 'kol' | 'karar', sayi, liste, kaynak}} (§8.14-14).
-- Koşu tek seferdir; betik ve bu belge koşudan önce SHA ile dondurulur ve bağımsız denetçice okunur.
+- Betik çıktıları cwd'ye (calisma) yazar: `esma_h14_ana.json`, `esma_h14_kollar.json` ('kırılgan' ikisinde de), `esma_h14_ara.json` (ana testler biter bitmez), `elenenler.json`; koşudan sonra değiştirilmeden `ciktilar/` ve `tablolar/` altına kopyalanır. Çıktı `_meta`'sında betiğin ve bu belgenin SHA-256'sı bulunur.
+- **Koşu protokolü:** tek komut (`python3 esma_h14.py --kos`), ekran çıktısı dosyaya alınır. Çökme olursa ham çıktı ve ara dosya saklanır; bağımsız denetçiye bildirilmeden hiçbir şey değiştirilmez. Betik deterministiktir (parti boyları ve paralel parçalama permütasyon akışının parçasıdır; dondurmadan sonra dokunulmaz).
+- Koşu tek seferdir; betik ve bu belge koşudan önce SHA ile dondurulur. H2 kodu dondurmadan sonra bağımsız denetçice tanımdan yeniden yazılır ve yapay veride karşılaştırılır (md. 33).
 
 ## 9. Bu belgenin kapsamı dışında
 
