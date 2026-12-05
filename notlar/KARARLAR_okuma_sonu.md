@@ -378,3 +378,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     *Kullanıcı (2026-12-05 akşam): "Bekle"* — tek koşu yapılmadı; dondurulmuş hâlde bekliyor. Koşu, dondurulmuş SHA'lar
     doğrulanarak (`sha256sum betikler/h1_kontrol.py notlar/ONKAYIT_h1_kontrol.md`) `cd calisma && python3 h1_kontrol.py --kos`
     ile, kullanıcı onayıyla başlatılır; ardından koşu sonrası bağımsız denetim.
+
+41. **H1 kontrolü İPTAL (2026-12-05 akşam) — kullanıcı: "Peki kaldıralım o zaman" → amaç sorusuna "Bu testi tamamen bırak".**
+    Dondurma (md. 40) geri çekildi; `--kos` HİÇ KOŞULMADI; `h1_kontrol.json` / `elenenler_h1_kontrol.json` üretilmedi.
+    Betik ve ön-kayıt depoda kalır (silinmez), durumları "iptal — koşulmadı" (`ONKAYIT_h1_kontrol.md` §9). Körlük iptal anında
+    yerindeydi: kontrol lemmalarının gerçek sıklığı, dağılımı, ρ̂'si ve K hesaplanmadı (yalnız md. 37'deki adsız yapısal sayım).
+    Sonuç: H1 hükmü (§8.15) zorunlu yorum sınırıyla aynen kalır — "yalnız sûreler arası değişkenlik"; Rab'a özgü olup olmadığı
+    SINANMADI. `KESIF_h1_sonrasi.md` §1'deki kontrol sorusu: iptal edildi, bakılmadı. ELENENLER'deki iki `kontrol_*` satırı
+    üretilmeyecek.

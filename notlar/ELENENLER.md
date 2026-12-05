@@ -75,3 +75,5 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 |---|---|---|---|---|
 | `kontrol_disi_lemma` | hiç bölütü süzgeçten geçmeyen N lemmaları (Rab, 72 esmâ, PN, işlev etiketleri, NV, ADDR); alt alan `kismi`: bazı bölütleri dönen lemmalar | koşuda | kontrol havuzu | md. 37c, 38a/d, 39a |
 | `kontrol_esik_alti` | süzgeçten geçip lafız dışlamalı tekil 6133 ayette 50'den az ayette geçen lemmalar | koşuda | kontrol havuzu | md. 37d |
+
+*İptal notu (KARARLAR md. 41):* H1 kontrolü koşulmadan bırakıldı; yukarıdaki iki `kontrol_*` satırı üretilmeyecek, `elenenler_h1_kontrol.json` yok.

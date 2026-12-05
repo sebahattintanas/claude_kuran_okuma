@@ -110,4 +110,7 @@ Kol sonuçları birincil hükmü değiştirmez; ayrışma olursa yalnız kaydedi
 6. Koşu sonrası bağımsız denetim. Sonuç §9'a eklenir; bu metin değiştirilmez, düzeltmeler §9 sapma kaydı olur.
 
 ## 9. Sapma ve sonuç kaydı
-(boş)
+**9.1 İPTAL (2026-12-05 akşam; KARARLAR md. 41).** Kullanıcı kararıyla test bırakıldı; dondurma (md. 40) geri çekildi.
+Tek koşu YAPILMADI; çıktı üretilmedi. Yukarıdaki metin değiştirilmedi. Körlük iptal anında yerindeydi (§7'deki bilgilere
+ek bilgi edinilmedi). H1'in Rab'a özgüllüğü sınanmamış olarak kalır. Bu ön-kayıt ileride yeniden açılırsa yeni bir karar
+maddesi ve yeniden dondurma gerekir; bu metnin SHA'sı (md. 40) iptal öncesine aittir.
