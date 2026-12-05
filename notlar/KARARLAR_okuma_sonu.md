@@ -196,3 +196,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Bilgi (ön-kayıt §4.3'te zaten tanımlı, karar değil): `ton_kismi` mühürler gerçek tonlarıyla tabloya girer
       ('azîz + hakîm' = celâl; 46 ayet) ve sayıları raporlanır; 'belirsiz → denge' kolunda 'azîz + hakîm' celâl + denge
       karmasına dönüşür ve tablodan çıkar — raporda açıkça yazılır.
+    - (j) H3 ayrıntıları — "A, b, d onaylı; C 1": (a) merkez payı = merkez bantlı ayet / bantlı ayet, mühürlü ve
+      mühürsüz için ayrı; istatistik farktır. (b) 'a/r durumu' = (lafız var / yok) × (Rab var / yok), dört birleşim;
+      5 mora bandıyla 20 tabaka. (c) küçük tabakalar BİRLEŞTİRİLMEZ; karıştırmanın etkisiz kaldığı ayet sayısı
+      raporlanır. (d) doğrulayıcı olmayan üç örtüşme kolu: ilâhî esmâ tokenleri çıkarılarak; Rab çıkarılarak; 'abd kökü
+      çıkarılarak; 'kaybolma' = birinci kolda p > 0,05 ya da işaret değişimi (md. 26 (10)).
+      (e) H3'ün statüsü (doğrulayıcı mı, tanımsal örtüşme ölçümü mü) — YANIT VERİLMEDİ, yeniden sorulacak.
