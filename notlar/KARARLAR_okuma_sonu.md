@@ -403,3 +403,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42b `bantsiz` (4307 ayet tekil / 4360 tam; H3 istatistiği ve null'ı dışında) — kullanıcı: "ii" → (ii) aday olarak işaretle.**
       Kapsam açık: Claude'un örneği "bantsız ayetlerin mühür / sınıf profili için ayrı betimleme kolu"ydu; ön-kayıtta tanımlanır.
       Bantsız ayetlerin mühür / sınıf profili HESAPLANMADI.
+    - **42c `nakarat_ic` (4041 kayıt / 2145 ayet; ayet içi kalıplar tekilleştirmeye girmedi) — kullanıcı: "ii" → (ii) aday.**
+      Kapsam açık: Claude'un örneği "ayet içi kalıpların mühür formülleriyle örtüşmesinin betimlemesi"ydi; ön-kayıtta tanımlanır.
+      Kalıp dökümü çıkarılmadı (`defter.json` klonda yok; pipeline koşulmadı).

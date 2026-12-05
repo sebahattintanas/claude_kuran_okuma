@@ -83,3 +83,4 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 |---|---|---|
 | `koksuz_kelime` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42a; kapsam ön-kayıtta tanımlanacak (örnek: köksüz özel adlar, 821 kelime / 62 ad) |
 | `bantsiz` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42b; örnek: bantsız ayetlerin mühür / sınıf profili |
+| `nakarat_ic` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42c; örnek: ayet içi kalıplar × mühür formülleri örtüşmesi |
