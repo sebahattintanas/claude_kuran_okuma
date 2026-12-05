@@ -400,3 +400,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Betimleme (test değil): 136 lemma; P 7673, REL 3339, PRON 3301, NEG 2646, ACC 2290 …; köksüz özel ad 821 kelime / 62 ad
       (Mûsâ 136, Cehennem 77, Fir'avn 74, İbrâhîm 69 …). Adayın kapsamı açık: Claude'un örneği "köksüz özel adların lafza mesafesi
       için ayrı kol"du; ne ölçüleceği ön-kayıt açılırken kullanıcıyla tanımlanır. Köksüz kelimelerin lafız mesafesi HESAPLANMADI.
+    - **42b `bantsiz` (4307 ayet tekil / 4360 tam; H3 istatistiği ve null'ı dışında) — kullanıcı: "ii" → (ii) aday olarak işaretle.**
+      Kapsam açık: Claude'un örneği "bantsız ayetlerin mühür / sınıf profili için ayrı betimleme kolu"ydu; ön-kayıtta tanımlanır.
+      Bantsız ayetlerin mühür / sınıf profili HESAPLANMADI.
