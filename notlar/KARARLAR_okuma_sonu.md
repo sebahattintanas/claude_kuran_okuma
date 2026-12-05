@@ -386,3 +386,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     Sonuç: H1 hükmü (§8.15) zorunlu yorum sınırıyla aynen kalır — "yalnız sûreler arası değişkenlik"; Rab'a özgü olup olmadığı
     SINANMADI. `KESIF_h1_sonrasi.md` §1'deki kontrol sorusu: iptal edildi, bakılmadı. ELENENLER'deki iki `kontrol_*` satırı
     üretilmeyecek.
+
+42. **ELENENLER'in birlikte yeniden okunması — usul (2026-12-05 gece; kapanış notundaki "Bekleyen 2").**
+    - Karar türü — kullanıcı: "Üç seçenek". Her etiket için: (i) **yerinde kalsın**; (ii) **aday olarak işaretle** — ayrı bir
+      kol olarak, yeni ön-kayıtla ve kullanıcı onayıyla açılır; dondurulmuş H1-H4 (`esma_h14.py`, `TANIM_esma_h14.md`) ve
+      sonuçları geriye dönük DEĞİŞMEZ; (iii) **şimdilik ertele**.
+    - Sıra — kullanıcı: "Büyükten küçüğe". En çok birim düşüren etiket önce (birimler farklıdır: kelime, kayıt, ayet, token,
+      kavram, sûre; sayı birimiyle birlikte yazılır); sayılmamış etiketler ("sayılmadı", "betik sayacak" kalanlar) ve kol /
+      statü notları sona.
+    - Okuma sırasında verilen betimleyici sayımlar (bir etiketin içeriğini görmek için) test değildir, "betimleme" etiketi taşır.
+    - Etiket kararları bu maddenin alt maddeleri olarak, kullanıcının sözüyle eklenir (42a, 42b, …).
