@@ -26,3 +26,33 @@ H1-H4 betikleri dondurulurken her etiketin ayet / token listesi `tablolar/elenen
 | `edim_hipotezi` | edim ek ön-kaydı H-e1 | aday — doğrulanmadı | doğrulanmış bulgular | `ONKAYIT_esma_edim*.md` |
 
 Kapanan: `kisa_ayet_muhur` — üçten az içerik kelimesi olan 27 mühürlü ayet ELENMEDİ (madde 4c: 'varsa en çok son üç'); mühürlü sayılır.
+
+## Ek (2026-12-05, bağımsız denetim 7 bulgu 16-17): paydalar ve eksik satırlar
+
+Payda notu: yukarıdaki tabloda `muhur_eoto_fazla` 700 = TAM korpus; `karma` 40, `sinif_AR_E_0` 193 / 134 / 3563 ve `bantsiz` 4311 = TEKİL veri
+(tam korpusta karma 47, 0 sınıfı 3608, bantsız 4360). `suzgec` 77 yalnız doğrulama kümesidir; bütün korpusta e_suzgec ≠ e_el 141 / 2203 token.
+`tartismali` 5 tokenin 3'ü kullanıcı kararıdır (25:59:17, 12:76:33, 6:127:3); 13:7:15 ve 10:25:5 denetçi işaretidir. `nakarat_yakin` 96 eşiğe
+bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_token` = 15 token / 14 ayet (tam korpus; 6 ayette ton değişir).
+
+| etiket | ne elendi | sayı | nereden elendi | karar / kaynak |
+|---|---|---|---|---|
+| `besmele` | sûre başı besmeleleri (1:1 hariç) | 112 | bütün sayımlar | §3; §8.14-15 |
+| `koksuz_kelime` | kökü olmayan kelimeler | 27.161 kelime | kapı testinin null havuzu | §8.11; denetim 3 |
+| `kapi_dilim_kollari` | kapı testinin D = 10 ve D = 40 kolları; 'abd kökü D = 10'da eşiği geçmez | 2 kol | kapı kararı (yalnız D = 20 verir) | §8.11-§8.12 |
+| `nakarat_ic` | ayet içi nakarat kalıpları ('ic' türü) | 4041 kayıt / 2145 ayet | tekilleştirme | §8.14-1 |
+| `ayet_basi_kalibi` | yinelenen ayet başları | 75 öbek / 316 ayet | nakarat sayılmadı | denetim 5 |
+| `kapanis_kalibi_esmasiz` | esmâsız yinelenen kapanışlar | 44 öbek / 180 ayet | nakarat sayılmadı | denetim 5 |
+| `muhur_formulu_yinelenen` | aynı sûrede yinelenen mühür formülleri | 306 ayet | nakarat sayılmadı (veride kalır) | §8.14-1; `tablolar/muhur_formulleri.json` |
+| `eel_degil` | el kararıyla 'degil' sayılan esmâ tokenleri | 1140 token | ilâhî kümesi (e_oto kolunda geri gelir) | §8.8 |
+| `icerik_kelimesiz` | içerik kelimesi olmayan ayetler (mühür alamaz) | 183 ayet | mühür tanımı | §8.14-4 |
+| `r_disi_lemma` | Rab lemması dışındaki akraba lemmalar; O2 (Yûsuf'ta 'rabb' = efendi) onarımı bekliyor | sayılmadı | r bayrağı | §4.1; §8.13 |
+| `h2_etkisiz_sure` | H2'de tek ton grubu taşıyan sûreler (karıştırma etkisiz) | betik sayacak | H2 etkin örneklemi | §8.14-7 |
+| `h3_etkisiz_tabaka` | H3'te karıştırmanın etkisiz kaldığı küçük tabakalar | betik sayacak | H3 null'ı | §8.14-8 |
+| `h4_sabit_bilesen` | H4'te sıfır varyanslı çıkıp atılan profil bileşenleri | betik sayacak | H4 profili | §8.14-9 |
+| `gelistirme_disi_6` | 2:1-20'nin okuma sırasında verilmiş 6 kararı | 6 token | süzgecin geliştirme kümesi | §8.2 |
+| `edim_mekanik_kol` | edim testinin mekanik ölçütlü sonucu (p = 0,021; κ 0,65) | 1 sonuç | doğrulanmış bulgular | `ONKAYIT_esma_edim.md` |
+| `payda_disi_test` | global paydaya girmeyen testler: kapı, süzgeç doğrulaması, 435 ekleri | 3 tür | global payda | §8.14-12 |
+| `geri_alinan_karar` | geri alınan ara tanım kararları | 6 | geçerli tanımlar | §8.14-16 |
+| `h3_dogrulayici_statu` | H3'ün doğrulayıcı kanıt statüsü | 1 hipotez | doğrulayıcı sonuçlar (test yine koşulur) | §8.14-8, §8.14-13 |
+
+`sinif_AR_E_0` satırındaki "mühürlü olanları" sayısı mühür × sınıf tablosu olduğu için ŞİMDİ sayılmaz; dondurulmuş betik üretir.
