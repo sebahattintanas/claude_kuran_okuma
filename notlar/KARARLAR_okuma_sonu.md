@@ -145,3 +145,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       sapma; gerekçe: global eşiğin çözünürlüğü); global payda 500'ü aşarsa permütasyon, eşiğin en az 20'de birine
       inecek kadar artırılıp yeniden koşulur (kural şimdiden yazılı). Kullanıcı yanıtı "E" — önerilen 3. seçeneğe
       "Evet" olarak okundu; yanlışsa düzeltilir.
+    - (14) Duyarlılık kolları: (a) "yön değiştirme" = etki işaretinin değişmesi; p'nin eşiği geçip geçmemesi ayrıca
+      "anlamlılık kolda korunmadı" diye raporlanır; (b) "kırılgan" hükmünü YALNIZ ön-kayıtlı kollar tetikler:
+      tekrarlar dahil, nakarat2, e_oto, belirsiz → denge (§4.3), ve ana tanımın yerine geçen e_suzgec; sonradan
+      eklenen kollar (son geçiş temsilci, alt sınıflar, H3 örtüşme kolları, kısa sûreler) yalnız raporlanır;
+      (c) kollar tek etkenlidir, çaprazlanmaz. e_oto kolunun büyük oynatması (mühür 636 → 1336) raporda belirtilir —
+      "Onaylı; b için 1".
