@@ -247,3 +247,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       "ana analizle özdeş" yazılır; özdeşlik betikte veri karşılaştırılarak saptanır. Beklenen: tekrarlar dahil ve son
       geçiş → beş test; nakarat2 → H1, H4; e_oto, e_suzgec, alt sınıf → H2a, H2b, H3, H4; belirsiz → denge (mühür
       düzeyi) → H2b, H4; H3 örtüşme kolları → H3; kısa sûreler → H4. e_oto / e_suzgec kollarında bant değişmez.
+    - (j) Teknik 5 — "1": H1 ve H4'te 'etkinin işareti' = (gözlenen − null ortalaması) farkının işareti; 'kırılgan'ın
+      iki ölçütü (eşik ve işaret) beş testte de uygulanır.
+    - (k) Teknik 6 — "1": H3 örtüşme kollarında her şey o kolun tanımıyla BAŞTAN kurulur — çıkarılan tokenlar yok
+      sayılarak bant yeniden hesaplanır; kavram tokeni kalmayan ayet o kolda bantsızdır ve analize girmez; mühür yalnız
+      o kolun bantlı ayetleri arasında, aynı 20 tabakayla karıştırılır; her kolda bantlı / merkez ayet sayısı, etki ve p
+      raporlanır. Kol 1'de çıkarılan = hem beş kavramdan birine ait hem `e_el` 'ilahi' tokenlar; kol 2'de çeper bandı
+      kalmaz (soru merkez ↔ orta'ya iner, raporda yazılır).
