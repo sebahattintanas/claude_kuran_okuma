@@ -119,3 +119,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - (4c) kısa ayetler (üçten az içerik kelimesi; 27 mühürlü ayet) — KARAR BEKLİYOR.
     - **Genel kural:** analiz dışı bırakılan her şey etiketiyle kayıtta kalır, silinmez; `notlar/ELENENLER.md`
       (betikler dondurulurken `tablolar/elenenler.json`). Çalışma sonunda liste yeniden okunur.
+    - (4c) Mühür penceresi = VARSA EN ÇOK son üç içerik kelimesi; üçten az içerik kelimesi olan 27 mühürlü ayet
+      mühürlü sayılır, elenen yok — "Birinciyle ilerleyelim".
+    - (5) Allâhümme lafız SAYILMAZ (a bayrağına girmez); 5 token `allahumme` etiketiyle ayrıca raporlanır; etkilenen
+      dört ayet: 3:26 (E), 5:114 (R), 8:32 (0), 39:46 (E) — "1".
