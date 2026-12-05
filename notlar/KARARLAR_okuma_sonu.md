@@ -424,3 +424,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       uygulanırsa KÖR DEĞİLDİR ve doğrulayıcı sayılamaz — ön-kayıtta yazılır.
     - **42i `h2_etkisiz_sure` (48 sûre / 284 ayet; H2'de sûre içi karıştırmanın etkisiz kaldığı sûreler) — kullanıcı: "İi" → (ii) aday.**
       Kapsam açık: Claude'un örneği "H2'nin sûreler arası bileşeni için ayrı kol"du; sonuç bilindiği için KÖR DEĞİL, doğrulayıcı sayılamaz.
+    - **42j `icerik_kelimesiz` (183 ayet; içerik bölütü yok, tanım gereği mühür alamaz) — kullanıcı: "İi" → (ii) aday.**
+      Betimleme: 1:5, 112:3, 109:2, mukattaa (19:1, 20:1, 26:1 …); Şuarâ 15, Sâffât 14, 'Abese 12, Müddessir 10 …
+      Kapsam açık: Claude'un örneği "fiil / zamirle ilâhî gönderge taşıyan içeriksiz ayetlerin betimlemesi"ydi.
