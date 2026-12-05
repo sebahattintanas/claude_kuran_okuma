@@ -1,7 +1,8 @@
 # Ön-kayıt — H1 yorum kontrolü: sûre-düzeyi yayılım Rab'a özgü mü?
 
-**Durum:** TASLAK, sürüm 3 (2026-12-05). Ölçüm yapılmadı. Betik yazılmadı; dondurulmadı.
-Sürüm 1 → 2: denetim 15 ve KARARLAR md. 38. Sürüm 2 → 3: denetim 16 ve KARARLAR md. 39.
+**Durum:** DONDURULDU, sürüm 3 (2026-12-05). Ölçüm yapılmadı. Betik `betikler/h1_kontrol.py` yalnız yapay kipte denendi;
+bu metin ve betik birlikte donduruldu (SHA'lar KARARLAR md. 40'ta). Sonraki değişiklik yalnız §9 sapma kaydı olarak eklenir.
+Sürüm 1 → 2: denetim 15 ve KARARLAR md. 38. Sürüm 2 → 3: denetim 16–17 ve KARARLAR md. 39.
 **Etiket:** H1 YORUM KONTROLÜ — çoklu test paydasına (1040) GİRMEZ; H1 hükmünü (`ONKAYIT_esma_katmanlari.md` §8.15) değiştirmez.
 **Körlük:** KISMEN BOZUK (bkz. §7).
 **Kararlar:** `KARARLAR_okuma_sonu.md` md. 37 (a–l), md. 38 (a–g), md. 39 (a–c). Kaynak soru: `KESIF_h1_sonrasi.md` §1, §4.
@@ -83,14 +84,14 @@ Kol sonuçları birincil hükmü değiştirmez; ayrışma olursa yalnız kaydedi
 - Kontrol korpusu yoktur; sonuç yalnız Kur'an içi karşılaştırmadır.
 
 ## 8. Koşu düzeni (md. 37 k; md. 38 b)
-1. Bu taslak (sürüm 2) bağımsız denetimden geçer.
+1. Bu metin bağımsız denetimden geçer (denetim 15, 16, 17).
 2. Betik `betikler/h1_kontrol.py` yazılır; `esma_h14.py` değiştirilmeden içe aktarılır, aynı `--yapay` / `--kos`
    bayraklarını taşır (esma_h14 içe aktarılırken bunları okur); `h1_kontrol.py` `--P` / `--PK` seçeneği TANIMLAMAZ;
    cwd = calisma.
 3. Yapay kip: R_VAR, A_VAR ve her X_VAR 6236 ayet üzerinde AYRI AYRI tabaka içinde permüte edilir, y'ler sonra
    türetilir (kelime–sûre ve kelime–lafız ilişkisi yok edilir); betikte `_yapay` koruma assert'i bulunur.
    Yapay havuz (uygulama ayrıntısı; K hesaplanmasın diye): süzgeçten geçen lemmalar rastgele sıralanır, karıştırılmış
-   göstergesi tekil veride en az 5 olan ilk 40 lemma alınır; eşik 50 uygulanmaz; sayı basılmaz. P yapayda 500.
+   göstergesi (lafız dışlamalı y_X) tekil veride en az 5 olan ilk 40 lemma alınır; eşik 50 uygulanmaz; sayı basılmaz. P yapayda 500.
    Allâhümme lemması PN assert'i için çapa konumundan (3:26 kelime 2) alınır.
    Ekilmiş ρ doğrulaması (md. 39b): ρ ∈ {0; 0,01; 0,03; 0,1} × p̄ ∈ {0,01; 0,05; 0,10}, her biri 200 tekrar;
    p_s ~ Beta(p̄(1−ρ)/ρ, (1−p̄)(1−ρ)/ρ) (ρ = 0'da p_s = p̄), ayetler Bernoulli(p_s), tekil verinin sûre boylarıyla;
@@ -102,7 +103,10 @@ Kol sonuçları birincil hükmü değiştirmez; ayrışma olursa yalnız kaydedi
    `h1_kontrol.json`: `_meta` (girdi ve betik SHA'ları, tohum şeması, P, K, c, sürümler, körlük notu) ·
    `ana` {R: {ρ̂, V, μ₀, sd₀, z, Σy, p̄}, lemmalar: {lemma: aynı alanlar}, p_sira, hüküm cümlesi} ·
    `kollar` {1, 2, 4, 30: aynı yapı} · `regresyon` {katsayılar, R artığı, p_reg} · `tanilama` {spearman};
-   `elenenler_h1_kontrol.json` (§3). Depoda `ciktilar/` ve `tablolar/` altına konur.
+   `elenenler_h1_kontrol.json` (§3). Betik bunları cwd'ye (calisma) yazar; ana sonuç ekrana basılmadan önce ve her koldan
+   sonra `h1_kontrol_ara.json` yazılır; çıktılardan biri zaten varsa `--kos` durur. Koşudan sonra `h1_kontrol.json` ve
+   `h1_kontrol_ara.json` depoda `ciktilar/`, `elenenler_h1_kontrol.json` `tablolar/` altına kopyalanır (cmp ile).
+   Yapay kip kolları da P = 500 ile koşar (yalnız özet).
 6. Koşu sonrası bağımsız denetim. Sonuç §9'a eklenir; bu metin değiştirilmez, düzeltmeler §9 sapma kaydı olur.
 
 ## 9. Sapma ve sonuç kaydı

@@ -368,3 +368,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (c) K < 19 durması yalnız gerçek koşuda (`--kos`); yapay kip K'yı ne hesaplar ne basar. — "Yalnız gerçek koşuda (Önerilen)".
     Denetçinin öteki düzeltmeleri (kolların `veri()` karşılığı, JSON şeması, yapay kipte permütasyonun yeri, regresyon kolunun p'si,
     tolerans, dosya yolu, seçenek çakışması, ELENENLER.md satır zamanı, kol 3'ün boşluğu) ön-kayda sürüm 3 olarak işlendi.
+
+40. **H1 kontrol — DONDURMA (2026-12-05 akşam).** Denetim 17: betik ön-kaydı doğru uyguluyor, kritik yok; ORTA 2 (yapay koruma
+    işlevsizdi; tek koşu kayba açıktı) ve KÜÇÜK 6 düzeltildi; düzeltme doğrulaması: "DONDURULABİLİR". Yapay kip (kollar dahil,
+    P = 500) yeniden koşuldu; ekilmiş ρ doğrulaması 12 / 12 geçti; gerçek değer, K, kelime adı basılmadı.
+    Dondurulanlar: `betikler/h1_kontrol.py` SHA-256 647308fb741273735b28e989453997f6aa0ad306446e4b4ccc0f7bd47fa733ad ·
+    `notlar/ONKAYIT_h1_kontrol.md` SHA-256 0d8964cae6bb40baf0815280763a1b448f96a30d3d1af3d4c5662ec7b085c3f6.
+    Tek gerçek koşu (`--kos`) kullanıcı onayı bekliyor.

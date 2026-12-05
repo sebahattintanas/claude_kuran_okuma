@@ -10,8 +10,8 @@ kullanım:
   python3 h1_kontrol.py --kos     TEK GERÇEK KOŞU: P = 20.000; çıktı h1_kontrol.json, elenenler_h1_kontrol.json; ekrana yalnız özet.
 Bu betik --P / --PK seçeneği TANIMLAMAZ (esma_h14 bunları okur; burada P sabittir).
 """
-import sys, json, hashlib, time
-import numpy as np
+import sys, os, json, hashlib, time, platform
+import numpy as np, scipy
 from scipy.stats import spearmanr
 
 assert '--P' not in sys.argv and '--PK' not in sys.argv, 'h1_kontrol.py --P / --PK almaz'
@@ -76,7 +76,8 @@ def _bas_ns(sr):
 
 def olc(y, sr, tab, rng):
     """y: tekil verideki gösterge; dönen V, μ₀, sd₀, ρ̂, z, Σy, p̄ (H1 istatistiği ve tabakali_perm aynen)."""
-    y = y.astype(float); bas, n_s = _bas_ns(sr); pbar = y.sum() / len(y)
+    y = y.astype(float); assert 0 < y.sum() < len(y), 'gösterge boş ya da dolu'
+    bas, n_s = _bas_ns(sr); pbar = y.sum() / len(y)
     V = float(h._h1_stat(y, bas, n_s, pbar)); nul = []
     for b in h.parti(P_ETKIN, 1000):
         taban, Pm = h.tabakali_perm(tab, b, rng)
@@ -158,20 +159,30 @@ def main():
             if (v[V0['ix']] & ~A_VAR[V0['ix']]).sum() >= 5: XV[GECEN[k]] = v
             if len(XV) == 40: break
         assert len(XV) == 40
-        _yapay = True; assert _yapay and not KOS
+        assert not KOS and not np.array_equal(R_VAR, h.R_VAR) and not np.array_equal(A_VAR, h.A_VAR)          # _yapay koruması
+        assert all(not np.array_equal(XV[L], X_VAR[L]) for L in XV)
         R, XS = kos_kol(0, V0, R_VAR, A_VAR, XV)
         reg, _ = regresyon(R, list(XS.values()))
         ps = p_sira(R['rho'], [d['rho'] for d in XS.values()])
+        kol_p = {}
+        for kol in (1, 2, 4, 30):                       # kollar da yapay veride koşulur (yalnız özet)
+            V = kol_verisi(kol); Rk, XSk = kos_kol(kol, V, R_VAR, A_VAR, XV)
+            kol_p[str(kol)] = p_sira(Rk['rho'], [d['rho'] for d in XSk.values()])
+        sp = spearmanr([d['rho'] for d in XS.values()], np.log([d['sy'] for d in XS.values()]))
         ek = ekilmis_dogrulama(sr0, V0['tab15'])
-        out = dict(_meta=dict(kip='yapay', betik_sha=BETIK_SHA, P=P_ETKIN, c=c), p_sira_yapay=ps, regresyon=reg, ekilmis=ek)
+        out = dict(_meta=dict(kip='yapay', betik_sha=BETIK_SHA, P=P_ETKIN, c=c, surumler=SURUM), p_sira_yapay=ps, regresyon=reg,
+                   kollar_p_yapay=kol_p, spearman_yapay=float(sp[0]), ekilmis=ek)
         json.dump(out, open('/tmp/h1_kontrol_yapay.json', 'w'), ensure_ascii=False, indent=1)
         print('YAPAY: boru hattı tamam; p_sıra (yapay, anlamsız) = %.3f; p_reg (yapay) = %.3f' % (ps, reg['p_reg']))
+        print('kollar (yapay) p_sıra: %s · Spearman (yapay) = %.3f' % (', '.join('%s=%.3f' % kv for kv in kol_p.items()), sp[0]))
         print('c = %.5f' % c)
         for e in ek: print('ekilmiş ρ=%.2f p̄=%.2f  ρ̂/c ort=%.4f  se=%.4f  %s' % (e['rho'], e['pbar'], e['ort'], e['se'], 'GEÇTİ' if e['gecti'] else 'KALDI'))
         print('ekilmiş doğrulama: %s' % ('HEPSİ GEÇTİ' if all(e['gecti'] for e in ek) else 'KALAN VAR — dondurulmaz'))
         print('süre %.0f sn' % (time.time() - t0))
         return
     # ------------------------------------------------ GERÇEK KOŞU
+    for f in ('h1_kontrol.json', 'elenenler_h1_kontrol.json', 'h1_kontrol_ara.json'):
+        assert not os.path.exists(f), 'çıktı zaten var (tek koşu): %s' % f
     P_ETKIN = P
     ix0 = V0['ix']
     SY = {L: int((X_VAR[L][ix0] & ~h.A_VAR[ix0]).sum()) for L in GECEN}
@@ -183,11 +194,12 @@ def main():
                                    kaynak='ONKAYIT_h1_kontrol §3; KARARLAR md. 37c, 38a/d, 39a'),
         'kontrol_esik_alti': dict(tur='lemma', sayi=len(ESIK_ALTI), liste=[dict(lemma=L, sy=SY[L]) for L in ESIK_ALTI],
                                   kaynak='ONKAYIT_h1_kontrol §3; KARARLAR md. 37d'),
-        '_lemmasiz_N_bolut': LEMMASIZ}
+        '_meta': dict(lemmasiz_N_bolut=LEMMASIZ, betik_sha=BETIK_SHA)}
     json.dump(elen, open('elenenler_h1_kontrol.json', 'w'), ensure_ascii=False, indent=1)
     meta = dict(kip='kos', betik_sha=BETIK_SHA, esma_h14_sha=h.BETIK_SHA, girdi_sha=h.GIRDI_SHA, tohum='default_rng([20261205, 5, kol, j])',
                 P=P, K=K, c=c, esik_sy=ESIK_SY, esik_p=ESIK_P, onkayit='notlar/ONKAYIT_h1_kontrol.md sürüm 3',
-                korluk='KISMEN BOZUK (ön-kayıt §7)', baslangic=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
+                onkayit_sha=hashlib.sha256(open(ONKAYIT, 'rb').read()).hexdigest() if os.path.exists(ONKAYIT) else None,
+                surumler=SURUM, korluk='KISMEN BOZUK (ön-kayıt §7)', baslangic=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
     if K < K_MIN:
         json.dump(dict(_meta=meta, durum='K < 19 — test koşulmadı (ön-kayıt §3); kullanıcıya sorulacak'), open('h1_kontrol.json', 'w'), ensure_ascii=False, indent=1)
         print('DURDU: K < %d (ön-kayıt §3). Kullanıcıya sorulacak.' % K_MIN); return
@@ -198,16 +210,20 @@ def main():
     sp = spearmanr([XS[L]['rho'] for L in HAVUZ], np.log([XS[L]['sy'] for L in HAVUZ]))
     out = dict(_meta=meta, ana=dict(R=R, lemmalar=XS, p_sira=ps, hukum=CUMLE[karar]),
                regresyon=dict(reg, loo_artik=dict(zip(HAVUZ, loo))), tanilama=dict(spearman_rho_logsy=float(sp[0]), spearman_p=float(sp[1])), kollar={})
+    json.dump(out, open('h1_kontrol_ara.json', 'w'), ensure_ascii=False, indent=1)          # ana sonuç ekrana basılmadan önce diske
     print('ANA: K = %d · p_sıra = %.4f · %s' % (K, ps, CUMLE[karar]), flush=True)
     for kol in (1, 2, 4, 30):
         V = kol_verisi(kol); Rk, XSk = kos_kol(kol, V, h.R_VAR, h.A_VAR, XV)
         out['kollar'][str(kol)] = dict(ad=KOLLAR[kol], R=Rk, lemmalar=XSk, p_sira=p_sira(Rk['rho'], [XSk[L]['rho'] for L in HAVUZ]))
+        json.dump(out, open('h1_kontrol_ara.json', 'w'), ensure_ascii=False, indent=1)
         print('kol %d (%s): p_sıra = %.4f' % (kol, KOLLAR[kol], out['kollar'][str(kol)]['p_sira']), flush=True)
     out['_meta']['bitis'] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); out['_meta']['sure_sn'] = round(time.time() - t0)
     json.dump(out, open('h1_kontrol.json', 'w'), ensure_ascii=False, indent=1)
     print('regresyon kolu: p_reg = %.4f · tanılama Spearman(ρ̂, log Σy) = %.3f' % (reg['p_reg'], sp[0]))
     print('süre %.0f sn' % (time.time() - t0))
 
+SURUM = dict(python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__)
+ONKAYIT = 'ONKAYIT_h1_kontrol.md'                       # dondurma sırasında calisma'ya kopyalanır; SHA _meta'ya yazılır
 P_ETKIN = P
 if __name__ == '__main__':
     main()
