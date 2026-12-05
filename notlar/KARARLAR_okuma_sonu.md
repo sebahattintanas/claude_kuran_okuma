@@ -111,3 +111,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - (2) Mora bandı: BEŞ bant, sınırlar ≤27, 28-47, 48-67, 68-99, ≥100; H1, H3, H4'te aynı; üst bandın genişliği
       (100-707) raporda sınır olarak yazılır — "1".
     - (3) Konum dilimi: sûre içi MUSHAF numarasıyla ceil(3i/n) → baş / orta / son; tekilleştirmeden etkilenmez — "1".
+
+27. **Mühür (madde 4a, 4b) ve ELENENLER kuralı (2026-12-05) — "A ve b diyelim, ama tüm elediklerimiz ayrı bir
+    etiketle çalışma sonunda kalsın ve tekrar bakalım".**
+    - (4a) Mühür el kararlarından (e_el) sıfırdan hesaplanır; kayıttaki lemma temelli alan kullanılmaz.
+    - (4b) Ton yalnız mühür penceresindeki ilâhî tokenlardan alınır.
+    - (4c) kısa ayetler (üçten az içerik kelimesi; 27 mühürlü ayet) — KARAR BEKLİYOR.
+    - **Genel kural:** analiz dışı bırakılan her şey etiketiyle kayıtta kalır, silinmez; `notlar/ELENENLER.md`
+      (betikler dondurulurken `tablolar/elenenler.json`). Çalışma sonunda liste yeniden okunur.
