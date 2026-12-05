@@ -427,3 +427,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42j `icerik_kelimesiz` (183 ayet; içerik bölütü yok, tanım gereği mühür alamaz) — kullanıcı: "İi" → (ii) aday.**
       Betimleme: 1:5, 112:3, 109:2, mukattaa (19:1, 20:1, 26:1 …); Şuarâ 15, Sâffât 14, 'Abese 12, Müddessir 10 …
       Kapsam açık: Claude'un örneği "fiil / zamirle ilâhî gönderge taşıyan içeriksiz ayetlerin betimlemesi"ydi.
+    - **42k `kapanis_kalibi_esmasiz` (44 öbek / 180 ayet; nakarat sayılmadı, veride) — kullanıcı: "İi" → (ii) aday.**
+      Kapsam açık: Claude'un örneği "42f ve 42g ile tek kol: bütün kapanış formülleri içinde mühürün payı"ydı. Döküm çıkarılmadı;
+      denetim 5'e göre öbek sayısı "en uzun kapanışa atama" yüzünden şişik olabilir.
