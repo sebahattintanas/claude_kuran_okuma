@@ -483,3 +483,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ölçümden, aynı kelimeler null havuzundan çıkar; kalan mesafeler yeniden hesaplanmaz.
     - **(c') Mühür tanımı teyidi — kullanıcı: "diğer sorunun cevabı evet".** Ek A'nın mühür duyarlılığında mühür = esmâ ön-kaydı §8.14-4 /
       -17l (son en çok üç içerik bölütü, yedi etiket dışlaması, e_el = ilâhî; 636 mühürlü ayet).
+    - **(f) İkincil testlerin Bonferroni ailesi — kullanıcı: "A", sonuç gösterilince "A2".** TEK aile: Ek A (K0) 70 + Ek B K1-K3 210 = 280
+      test; eşik 0,05 / 280 = 0,000179. 10.000 permütasyonla ulaşılamaz (en küçük iki yönlü p 2 / 10.001) olduğu için ikincil testlerde
+      permütasyon **100.000** — §1'den ("birincil testle aynı permütasyon") SAPMA, artış yönünde (emsal md. 27 (13)). Duyarlılık kolları
+      (mühür hariç, nakarat hariç) paydaya girmez, "korunuyor mu" diye raporlanır; global paydaya girmez (§8.14-12).
