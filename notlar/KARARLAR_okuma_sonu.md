@@ -216,3 +216,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - Düzeltme (denetim 7, bulgu 13): md. 27 (16)'daki "aday havuzunun kendi kuralı" ifadesi yanlıştır; "numaralı her
       aday 1 sayılır" havuzun `kural` METNİNDE yazmaz, 2026-08-20 `_sayim_notu` UYGULAMASINDAN ana oturumun çıkarımıdır.
       Karar (payda 1039) değişmez.
+
+29. **Denetim 8 sonrası kararlar (2026-12-05).** Denetim 8: §8.14 betik yazımına hazır değil; md. 28e okuması kullanıcıya
+    gösterilmeden kesin karar gibi yazılmıştı. Yeniden soruldu.
+    - (a) **H2 istatistiği → "İki ayrı oran"**: celâl ↔ cemâl ve denge ↔ cemâl, her biri A ↔ R sınıfıyla ayrı log-odds
+      oranı. md. 28e'deki okuma ve §8.14-7'deki "tek oran, cemâl ↔ (celâl + denge)" GEÇERSİZ. Bu ön-kayıttan SAPMADIR
+      (§5 H2 tek istatistik sayar): test sayısı 4'ten 5'e çıkar; yerel eşik, global payda ve §5'teki "hücre < 5 ise
+      birleştir" notunun uygulanışı buna göre yeniden yazılmalı — kullanıcıya gösterilecek, onaysız yazılmaz.
+    - (b) **'Belirsiz → denge' kolu → "Mühür düzeyi"**: yalnız tümüyle belirsiz tonlu mühürler (6) denge sayılır;
+      'azîz + hakîm' celâl kalır. md. 28i ve §8.14-11'deki lemma düzeyi okuma GEÇERSİZ.
+    - (c) **Nihai hüküm → "Evet, hüküm verilir"**: payda sabit olduğundan global eşiği geçen sonuç 'desteklendi';
+      yalnız yerel eşiği geçen 'yerel düzeyde; global eşiği geçemedi'; hiçbirini geçemeyen 'desteklenmedi'; H3 her
+      durumda hükümsüz. §8.13'teki "nihai hüküm bekliyor; 'desteklendi' denmez" ifadesi bununla değişir.
+    - (d) Sekiz teknik ayrıntı ve H3 statüsünün sapma işareti → **"Tek tek bakalım"**; sırayla sorulacak.
