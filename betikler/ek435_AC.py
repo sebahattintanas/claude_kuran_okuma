@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """ek435_AC.py — aday 435 ekleri: Ek A (iki yönlü mesafe, K0 katmanı) + Ek C (nakarat sınırlı aralık işareti).
-Tanım: notlar/ONKAYIT_435_ek.md §2, §4, §8.3 (karar defteri md. 43 a-j). Ek B (K1-K3) bu betikte YOK (1P turundan sonra).
+Tanım: notlar/ONKAYIT_435_ek.md §2, §4, §8.3 (karar defteri md. 43 a-k). Ek B (K1-K3) bu betikte YOK (1P turundan sonra).
 
 Özet tanım
 - Kavramlar: bulgu_allah_gradyan.json'daki 35 ad, aynen (kapıyla aynı çözücü: dikey_oku._hedef_indeksler); yalnız köklü,
@@ -11,12 +11,13 @@ Tanım: notlar/ONKAYIT_435_ek.md §2, §4, §8.3 (karar defteri md. 43 a-j). Ek 
   geçerli tokenlerinden; dilim başına yerine koymasız örnek; istatistik medyan (dikey_oku tanımı: sıralı dizinin len//2'nci elemanı).
 - Kollar (aynı akış, aynı permütasyon): 'ana'; 'muhur' (43c, 43k-2: BÜTÜN mühür tokenleri — mühür penceresinde e_el = ilâhî —
   hem kavramdan hem havuzdan çıkar; mühür = esmâ ön-kaydı §8.14-4 / -17l); 'nakarat' (43d, 43e, 43j, 43k-1: iki sınır lafız tokeni
-  aynı nakarat3 'tam' öbeğinin bir geçişinin KELİMELERİ içinde — 'tam' ya da 'ic' geçiş — olan ardışık lafız aralıklarının
+  aynı nakarat3 'tam' öbeğinin (aynı ya da FARKLI) geçişlerinin KELİMELERİ içinde — 'tam' ya da 'ic' geçiş — olan ardışık lafız aralıklarının
   İÇİNDEKİ bütün kelimeler, sınırlar hariç, hem kavramdan hem havuzdan çıkar). İki kol birlikte uygulanmaz (43k-3).
   'korunuyor' = kolda anlamlılık kararı ana kolla aynı; token yoksa None (43k-5). Vokatif Allâhümme (§5; 43k-7): her kavram ve
   yönde, ölçülen aralığın üzerinden vokatif geçen token sayısı raporlanır; çapa değildir.
 - p (43h): iki yönlü, p = min(1, 2·min(p_alt, p_üst)), p_x = (sayım + 1) / (P + 1). Ek A: P = 100.000 (43f).
   Bonferroni ailesi (43f): 280 ikincil test (Ek A K0 70 + Ek B K1-K3 210); eşik 0,05 / 280. Kollar paydaya girmez.
+  Vokatif yalnız Ek A ana kolunda raporlanır (Ek C birincil kolunda yok; denetim 19/4).
 - Ek C'nin birincil teste dönük kolu (§8.1 (ii); 43g): kapının ölçüsü (en yakın lafza mutlak mesafe, `dikey_oku._MESAFE`, kapının
   havuzu — lafız dahil), D = 20, P = 10.000, nakarat işaretli aralıkların içindeki kelimeler düşer; Bonferroni 0,05 / 35 (kapı);
   kapı kararı korunuyor mu ve bant raporlanır (43k-4). Ek C kelime payı paydası bütün akış (43k-6).
@@ -47,6 +48,9 @@ assert sha(GRADYAN).startswith('ecfbd90c'), 'gradyan dosyası değişmiş'
 for _f, _o in (('kuran_akis.py', 'afcc699d'), ('lemma_iskelet.json', '4b45b8d5'), ('kok_anlam_tablosu.json', '235af834'), ('esma_listesi.json', '19fb1b12'),
                ('lafiz_vokatif.json', '3c8a58a6')):                     # denetim 18/4: sessiz boş tablo olmasın
     assert sha(_f).startswith(_o), 'girdi değişmiş: ' + _f
+GIRDI_SHA = {f: sha(f) for f in (GRADYAN, 'nakarat_katmani.json', 'morph.txt', 'esma_el.py', 'esma_suzgec.py', 'dikey_oku.py',
+                                 'kuran_akis.py', 'kok_anlam_tablosu.json', 'esma_listesi.json', 'lafiz_vokatif.json', 'lemma_iskelet.json',
+                                 'ciktilar/aday435_kapi.json')}               # denetim 19/3: koşu başında
 BULASMA = ('Ekler kapı (2026-12-04) ve H1-H4 (2026-12-05) sonuçları bilinirken tanımlandı ve koşuldu (ONKAYIT_435_ek §8.2 bulaşma notu); '
            'ikincildir, kapıyı ve bantları değiştiremez (§1).')
 
@@ -123,7 +127,10 @@ for j in range(len(ALLAH) - 1):
     if ortak:
         isaretli += 1; isaretli_kelime += b - a - 1; NAK_IX[a + 1:b] = True      # 43j: sınırlar hariç
         if not (NKT.get(ak[a]['key'], set()) & NKT.get(ak[b]['key'], set()) & ortak): ic_katkili += 1
-EKC_META = dict(ic_gecis=ic_gecis, ic_katkili_aralik=ic_katkili, sure_ici_aralik=aralik_say, isaretli_aralik=isaretli, isaretli_kelime=isaretli_kelime,
+assert (isaretli, isaretli_kelime, len(MUHUR_TOK)) == (13, 410, 987), 'dondurulmuş yapısal sayımlar değişmiş'   # denetim 19/3
+ayni_gecis = sum(1 for j in range(len(ALLAH) - 1) if SURE[ALLAH[j]] == SURE[ALLAH[j + 1]] and ak[ALLAH[j]]['key'] == ak[ALLAH[j + 1]]['key']
+                 and NAK_IX[ALLAH[j] + 1:ALLAH[j + 1]].any())
+EKC_META = dict(ayni_ayet_aralik=ayni_gecis, ic_gecis=ic_gecis, ic_katkili_aralik=ic_katkili, sure_ici_aralik=aralik_say, isaretli_aralik=isaretli, isaretli_kelime=isaretli_kelime,
                 kelime_payi=round(isaretli_kelime / N, 6))
 
 # ------------------------------------------------------------ 4. örnekleyici ve test
@@ -241,11 +248,11 @@ for k, ad in enumerate(adlar):
         gec = [t for t in kav_tum if M[t] >= 0]                 # md. 43k-7: ölçülen aralığın üzerinden vokatif Allâhümme geçen token
         r['ekA'][y]['vokatif_komsulugu'] = sum(1 for t in gec for v in VOK if (t - M[t] < v < t if y == 'geri' else t < v < t + M[t]))
     kb = np.array([t for t in ix if KAPI_HAVUZ[t]], dtype=np.int64); kbn = kb[~NAK_IX[kb]]
-    r['ekC_birincil_nakarat_haric'] = test(kbn, KAPI_HAVUZ & ~NAK_IX, MES_ARR, P_C, np.random.default_rng([TOHUM, 3, 0, k, 2]))
-    r['ekC_birincil_nakarat_haric']['dislanan'] = int(len(kb) - len(kbn))
-    r['ekC_birincil_nakarat_haric']['anlamli'] = bool(r['ekC_birincil_nakarat_haric']['p_iki_yonlu'] <= ESIK_C)
-    c = r['ekC_birincil_nakarat_haric']; kp = KAPI[ad]
-    c['kapi_anlamli'] = kp['anlamli']; c['kapi_korunuyor'] = c['anlamli'] == kp['anlamli']
+    c = (test(kbn, KAPI_HAVUZ & ~NAK_IX, MES_ARR, P_C, np.random.default_rng([TOHUM, 3, 0, k, 2])) if len(kbn)
+         else dict(n=0, not_='token kalmadı'))                                 # denetim 19/2
+    r['ekC_birincil_nakarat_haric'] = c; c['dislanan'] = int(len(kb) - len(kbn)); kp = KAPI[ad]
+    c['anlamli'] = bool(c['p_iki_yonlu'] <= ESIK_C) if len(kbn) else None
+    c['kapi_anlamli'] = kp['anlamli']; c['kapi_korunuyor'] = None if c['anlamli'] is None else c['anlamli'] == kp['anlamli']
     c['bant'] = (None if not c['anlamli'] else 'merkez' if c['gozlenen_medyan'] <= 5 else 'orta' if c['gozlenen_medyan'] <= 20 else 'ceper')
     c['kapi_bant'] = kp['bant']
     sonuc.append(r)
@@ -254,8 +261,7 @@ for k, ad in enumerate(adlar):
         ad, g.get('n', 0), g.get('gozlenen_medyan'), g.get('null_medyan', -1), g.get('p_iki_yonlu', 1), '*' if g['anlamli'] else '-',
         i_.get('n', 0), i_.get('gozlenen_medyan'), i_.get('null_medyan', -1), i_.get('p_iki_yonlu', 1), '*' if i_['anlamli'] else '-', time.time() - t0))
 json.dump(dict(tanim='ONKAYIT_435_ek.md §2, §4, §8.3; KARARLAR md. 43', betik_sha=BETIK_SHA, bulasma_notu=BULASMA,
-               girdi_sha={f: sha(f) for f in (GRADYAN, 'nakarat_katmani.json', 'morph.txt', 'esma_el.py', 'esma_suzgec.py', 'dikey_oku.py',
-                                               'kuran_akis.py', 'kok_anlam_tablosu.json', 'esma_listesi.json', 'lafiz_vokatif.json', 'lemma_iskelet.json', 'ciktilar/aday435_kapi.json')},
+               girdi_sha=GIRDI_SHA,
                perm_ekA=P_A, perm_ekC=P_C, tohum=TOHUM, D=D, aile=AILE, esik_ekA=ESIK_A, esik_ekC_birincil=ESIK_C,
                muhurlu_ayet=len(muhurlu), muhur_tokeni=len(MUHUR_TOK), kavram_muhur_tokeni=int(sum(MUHUR_IX[t] for t in KAV_TOK)), ekC=EKC_META,
                sure_sn=round(time.time() - t0, 1), sonuc=sonuc),
