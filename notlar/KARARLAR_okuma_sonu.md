@@ -163,3 +163,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Kapı testi, süzgeç doğrulaması ve 435 ekleri paydaya girmez.
     - (13, güncelleme) Artırma kuralı gereği permütasyon sayısı dört testte de **420.000** (ulaşılabilir en küçük p
       ≈ 0,0000024 ≤ eşiğin 20'de biri). Sonuç iki eşikle raporlanır: yerel 0,0125 ve global 0,0000481.
+
+28. **Denetim 7 sonrası teyitler (2026-12-05).** Denetçi dört yanıtın kayda belirsiz geçtiğini bildirdi; yeniden soruldu.
+    - (a) md. 27 (13) "E" yanıtı → teyit: **"Doğru, 420.000 kalsın"**.
+    - (b) md. 25 nakarat kuralı → **"103: denetçinin okuması"**: 'tam' kalıbı sûrede daha önce herhangi bir türde
+      geçmiş ayet tekrardır. md. 25'teki "temsilci ilk tam ayet / 99 ayet" GEÇERSİZ; ön-kayıt §8.14-1a. Nakarat2 kolu 99,
+      son geçiş kolu 111 ayet çıkarır.
+    - (c) md. 27 elenenler kuralı → **"Sonunda yeniden okuruz"**: liste kayıtta kalır, çalışma bitince birlikte gözden
+      geçirilir; yeni analiz ayrı karar gerektirir.
+    - (d) md. 26 (6) H2 tablosu → **"Ön-kayıttaki gibi olsun"**: md. 26 (6) GERİ ALINDI. Önce ton (cemâl, denge, celâl) ×
+      sınıf (A, R) tablosu kurulur; yalnız bir hücre 5'in altındaysa celâl ile denge birleştirilir; BÜTÜN karmalar (40)
+      dışarıda. Sapma yok. Açık kalan: 3×2 tabloda "log-odds oranı"nın tanımı (ön-kayıt tek bir oran der) — sorulacak.
+    - Denetim 7'nin öteki bulguları (körlük notları, md. 27 (7) ve (14a)'nın niteliği, kalan tanım boşlukları, ELENENLER
+      eksikleri, bayat ifadeler) sırayla ele alınacak.

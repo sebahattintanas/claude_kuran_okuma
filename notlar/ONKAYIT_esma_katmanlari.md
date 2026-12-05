@@ -290,6 +290,14 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - **Nakarat sayılmayanlar (veride kalır, ayrı betimleme):** mühür formüllerinin yinelenmesi — `tablolar/muhur_formulleri.json`: 636 mühürlü ayet · 103 formül · aynı sûrede en az iki kez geçen formül 306 ayet; yakın tekrarlar (bir iki kelimesi değişen), ayet başı kalıpları, sûreler arası tekrarlar (ön-kaydın 'sûre içi' tanımının dışında; 178 ayet, esmâlı 7).
 - Betimleme notu: gerçek ayet nakaratında ilâhî esmâ yalnız Şuarâ'dadır (8 ayet, 16 token); Rahmân nakaratı mühürü değil Rab sayımını şişirir (35 Rab'lı ayetin 31'i).
 
+**8.14-1a Nakarat kuralında düzeltme (2026-12-05; denetim 7 sonrası kullanıcı teyidi: "103: denetçinin okuması").** 8.14-1'deki "temsilci = öbeğin ilk 'tam' ayeti · 99 ayet çıkar" ifadesi ana oturumun inceltmesiydi; kullanıcı denetçinin okumasını seçti. GEÇERLİ KURAL:
+
+- `nakarat3` alanında türü 'tam' olan kalıbı **sûrede daha önce herhangi bir türde ('ic' dahil) geçmiş** olan ayet tekrardır ve ana analizden çıkar. Temsilci = kalıbın sûredeki ilk geçtiği ayet (kalıp orada ayetin yalnız bir parçası olabilir).
+- Sayım: **103 ayet çıkar** · 7'si mühürlü (hepsi Şuarâ) · Rahmân 31, Şuarâ 28, Sâffât 13, Mürselât 9, Kamer 6 · çıkanların konum dilimi baş / orta / son = 11 / 44 / 48. 99'luk kurala göre ek dört ayet: 37:110, 38:40, 54:39, 55:74 (kalıpları daha önce bir ayetin içinde geçiyor).
+- Duyarlılık kolları aynı kuralla: nakarat2 → 99 ayet çıkar; son geçiş kolu ('tam' kalıbı sûrede daha SONRA geçen ayet çıkar) → 111 ayet.
+- 8.14-1'deki "tutulan ilk geçişler baş / orta / son 14 / 10 / 4" sayısı benimsenen kuralın sayısı değildi (denetim 7, bulgu 15); geçerli dağılım yukarıdadır. Konum dilimi tam sûre uzunluğuyla hesaplandığı için temsilciler sûre başına yığılır; bu bilinen bir yan etkidir.
+- `tablolar/nakarat_katmani.json` bu kuralla yeniden üretildi.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

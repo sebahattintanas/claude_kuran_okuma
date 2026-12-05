@@ -7,12 +7,12 @@ H1-H4 betikleri dondurulurken her etiketin ayet / token listesi `tablolar/elenen
 
 | etiket | ne elendi | sayı | nereden elendi | karar / kaynak |
 |---|---|---|---|---|
-| `nakarat_tekrar` | ayet nakaratının ilk geçiş dışındaki ayetleri | 99 ayet (7'si mühürlü, hepsi Şuarâ) | ana analiz (duyarlılık kolunda geri gelir) | §8.14-1; `tablolar/nakarat_katmani.json` |
+| `nakarat_tekrar` | 'tam' kalıbı sûrede daha önce geçmiş ayetler (md. 28b) | 103 ayet (7'si mühürlü, hepsi Şuarâ) | ana analiz (duyarlılık kolunda geri gelir) | §8.14-1; `tablolar/nakarat_katmani.json` |
 | `nakarat_yakin` | bir iki kelimesi değişen yakın tekrarlar | 96 ayet | nakarat sayılmadı (veride kalır) | denetim 5 |
 | `nakarat_sureler_arasi` | sûreler arası birebir yinelenen ayetler | 178 ayet (esmâlı 7) | ön-kaydın 'sûre içi' tanımının dışında | denetim 5 |
 | `muhur_eoto_fazla` | lemma eşleşmesiyle mühürlü görünen ama el kararıyla ilâhî olmayan kapanışlar | 700 ayet | mühür tanımı (e_el) | §8.9; md. 27a |
 | `ton_disi_token` | mühür penceresindeki ilâhî OLMAYAN esmâ lemmaları | sayılacak | ton hesabı | md. 27b |
-| `karma_cemal` | cemâl içeren karma tonlu mühürler | 25 ayet | H2 tablosu | md. 26 (6) |
+| `karma` | karma tonlu mühürlerin tamamı (celâl+denge 15, celâl+cemâl 14, cemâl+denge 11; tekil veri) | 40 ayet | H2 tablosu | §4.3; md. 28d (md. 26 (6) geri alındı) |
 | `ton_belirsiz` | belirsiz tonlu mühürler | 6 ayet | H2 tablosu (duyarlılıkta dengeye katılır) | §4.3 |
 | `sinif_AR_E_0` | H2 tablosuna girmeyen sınıflar (AR, E, 0) | AR 193 · E 134 · 0 3563 ayet (mühürlü olanları sayılacak) | H2 tablosu | §5 H2; md. 26 (6) |
 | `bantsiz` | beş kapı kavramından hiçbirini taşımayan ayetler | 4311 ayet (%70) | H3 istatistiği ve null'ı | §4.4; md. 26 (8) |
