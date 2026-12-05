@@ -89,3 +89,4 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 | `muhur_eoto_fazla` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42f; örnek: 42e ile tek kol (esmâ biçimli, ilâhî olmayan kapanışlar) |
 | `ayet_basi_kalibi` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42g; örnek: ayet başı + kapanış kalıpları birlikte |
 | `muhur_formulu_yinelenen` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42h; örnek: formül tekilleştirilmiş kol (kör değil) |
+| `h2_etkisiz_sure` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42i; örnek: H2'nin sûreler arası bileşeni (kör değil) |

@@ -422,3 +422,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Betimleme: ğafûr+rahîm 70/55, 'alîm 55/41, 'azîz+hakîm 46/31, rahmân 32/29 (Meryem 14) …
       Kapsam açık: Claude'un örneği "formül başına bir sayılan duyarlılık kolu"ydu. Not: H1-H4 sonuçları biliniyor; bu kol H testlerine
       uygulanırsa KÖR DEĞİLDİR ve doğrulayıcı sayılamaz — ön-kayıtta yazılır.
+    - **42i `h2_etkisiz_sure` (48 sûre / 284 ayet; H2'de sûre içi karıştırmanın etkisiz kaldığı sûreler) — kullanıcı: "İi" → (ii) aday.**
+      Kapsam açık: Claude'un örneği "H2'nin sûreler arası bileşeni için ayrı kol"du; sonuç bilindiği için KÖR DEĞİL, doğrulayıcı sayılamaz.
