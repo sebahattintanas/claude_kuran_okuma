@@ -238,3 +238,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kullanır, bağımsız değildir; ikisi birlikte anlamlı çıksa da "iki ayrı kanıt" sayılmaz — raporda yazılır.
       'Kırılgan' ve duyarlılık kolları H2a ve H2b için ayrı uygulanır. Körlük notuna eklenir: H2 tanımı ton marjinali
       görüldükten sonra dört kez değişti (md. 26 (6) → 28d → 28e → 29a).
+    - (f) Teknik 1 — p kuyruğu — "Evet": p = (#{null ≥ gözlenen} + 1) / (permütasyon + 1); beş test de 'büyük' yönünde
+      (H1 varyans; H2a / H2b ln(OR) > 0; H3 merkez payı farkı > 0; H4 siluet); eşitlik karşılaştırması 1e-9 göreli
+      toleransla; H2a, H2b ve H3 için iki yönlü p = min(1, 2·min) ayrıca raporlanır.
+    - (g) Teknik 2 — +0,5: H2a ve H2b'nin dört hücresine (md. 29e ile kapandı; ayrı karar yok).
+    - (h) Teknik 3 — H1'de p̄ = ayet sayısıyla ağırlıklı ortalama (toplam R ayeti / toplam ayet; permütasyonda sabit) — "1".
+    - (i) Teknik 4 — kol × test — "1": bir kol bir testin girdi verisini değiştirmiyorsa o test için KOŞULMAZ, raporda
+      "ana analizle özdeş" yazılır; özdeşlik betikte veri karşılaştırılarak saptanır. Beklenen: tekrarlar dahil ve son
+      geçiş → beş test; nakarat2 → H1, H4; e_oto, e_suzgec, alt sınıf → H2a, H2b, H3, H4; belirsiz → denge (mühür
+      düzeyi) → H2b, H4; H3 örtüşme kolları → H3; kısa sûreler → H4. e_oto / e_suzgec kollarında bant değişmez.
