@@ -41,6 +41,11 @@ BETIK_SHA = hashlib.sha256(open(__file__, 'rb').read()).hexdigest()
 def sha(p): return hashlib.sha256(open(p, 'rb').read()).hexdigest()
 GRADYAN = 'bulgu_allah_gradyan.json' if __import__('os').path.exists('bulgu_allah_gradyan.json') else 'bulgular/bulgu_allah_gradyan.json'
 assert sha(GRADYAN).startswith('ecfbd90c'), 'gradyan dosyası değişmiş'
+for _f, _o in (('kuran_akis.py', 'afcc699d'), ('kok_anlam_tablosu.json', '235af834'), ('esma_listesi.json', '19fb1b12'),
+               ('lafiz_vokatif.json', '3c8a58a6')):                     # denetim 18/4: sessiz boş tablo olmasın
+    assert sha(_f).startswith(_o), 'girdi değişmiş: ' + _f
+BULASMA = ('Ekler kapı (2026-12-04) ve H1-H4 (2026-12-05) sonuçları bilinirken tanımlandı ve koşuldu (ONKAYIT_435_ek §8.2 bulaşma notu); '
+           'ikincildir, kapıyı ve bantları değiştiremez (§1).')
 
 # ------------------------------------------------------------ 1. akış, lafız, sûre içi yönlü mesafe
 ak, ALLAH = d._akis(); N = len(ak)
@@ -100,7 +105,7 @@ def medyan(v):
 def ornek(havuz, n, m, rng):
     """m satır, her satır havuzdan yerine koymasız n eleman (değerler)."""
     H = len(havuz); assert n <= H
-    if n * 4 >= H:
+    if n * 4 >= H or n * (n - 1) > H:                   # denetim 18/1: reddetmeli yol yalnız satır kabul olasılığı ≳ e^-0,5 iken
         sec = np.argpartition(rng.random((m, H)), n - 1, axis=1)[:, :n] if n < H else np.tile(np.arange(H), (m, 1))
         return havuz[sec]
     sec = rng.integers(0, H, size=(m, n))
@@ -159,6 +164,18 @@ if KIP == '--yapay':
         kav = rng0.choice(havuz, int(rng0.integers(30, 400)), replace=False)
         ps.append(test(kav, TABAN & (GERI >= 0), GERI, PY, np.random.default_rng([1, r]))['p_iki_yonlu'])
     ps = np.array(ps); print('null-doğru 30 yapay kavram (P=%d): p<0,05 %d/30 · medyan p %.3f' % (PY, (ps < 0.05).sum(), np.median(ps)))
+    for y, kol, cik in ((1, 'ana', np.zeros(N, bool)), (0, 'muhur', MUHUR_IX), (1, 'nakarat', NAK_IX)):
+        M = YON[y]; g = TABAN & (M >= 0) & ~cik; hv = np.where(g)[0]; ps2 = []
+        for r in range(20):
+            kav = rng0.choice(hv, int(rng0.integers(30, 400)), replace=False)
+            ps2.append(test(kav, g, M, PY, np.random.default_rng([3, y, r]))['p_iki_yonlu'])
+        print('null-doğru 20 yapay kavram, yön %d kol %s: p<0,05 %d/20' % (y, kol, (np.array(ps2) < 0.05).sum()))
+    uzak = np.where(TABAN & (ILERI >= 60))[0]
+    r = test(rng0.choice(uzak, 100, replace=False), TABAN & (ILERI >= 0), ILERI, PY, np.random.default_rng([4]))
+    print('ekili uzak (ileri ≥ 60) n=100: medyan %d null %.1f p2 %.5f %s' % (r['gozlenen_medyan'], r['null_medyan'], r['p_iki_yonlu'], r['yon']))
+    t0 = time.time(); H0 = np.where(TABAN & (GERI >= 0) & (DIL == 0))[0]
+    r = test(rng0.choice(H0, 400, replace=False), TABAN & (GERI >= 0), GERI, 20000, np.random.default_rng(6))
+    print('dar dilim sınaması (dilim 0, havuz %d, n=400, P=20.000): %.1f sn' % (len(H0), time.time() - t0))
     yakin = np.where(TABAN & (GERI >= 1) & (GERI <= 3))[0]
     for n in (20, 60, 200):
         kav = rng0.choice(yakin, n, replace=False)
@@ -199,8 +216,9 @@ for k, ad in enumerate(adlar):
     print('%-12s geri n=%4d med %4s null %6.1f p2=%.5f %s | ileri n=%4d med %4s null %6.1f p2=%.5f %s | %.0f sn' % (
         ad, g.get('n', 0), g.get('gozlenen_medyan'), g.get('null_medyan', -1), g.get('p_iki_yonlu', 1), '*' if g['anlamli'] else '-',
         i_.get('n', 0), i_.get('gozlenen_medyan'), i_.get('null_medyan', -1), i_.get('p_iki_yonlu', 1), '*' if i_['anlamli'] else '-', time.time() - t0))
-json.dump(dict(tanim='ONKAYIT_435_ek.md §2, §4, §8.3; KARARLAR md. 43', betik_sha=BETIK_SHA,
-               girdi_sha={f: sha(f) for f in (GRADYAN, 'nakarat_katmani.json', 'morph.txt', 'esma_el.py', 'esma_suzgec.py', 'dikey_oku.py')},
+json.dump(dict(tanim='ONKAYIT_435_ek.md §2, §4, §8.3; KARARLAR md. 43', betik_sha=BETIK_SHA, bulasma_notu=BULASMA,
+               girdi_sha={f: sha(f) for f in (GRADYAN, 'nakarat_katmani.json', 'morph.txt', 'esma_el.py', 'esma_suzgec.py', 'dikey_oku.py',
+                                               'kuran_akis.py', 'kok_anlam_tablosu.json', 'esma_listesi.json', 'lafiz_vokatif.json')},
                perm_ekA=P_A, perm_ekC=P_C, tohum=TOHUM, D=D, aile=AILE, esik_ekA=ESIK_A, esik_ekC_birincil=ESIK_C,
                muhurlu_ayet=len(muhurlu), muhur_tokeni=len(MUHUR_TOK), kavram_muhur_tokeni=int(DIS_MUHUR.sum()), ekC=EKC_META,
                sure_sn=round(time.time() - t0, 1), sonuc=sonuc),
