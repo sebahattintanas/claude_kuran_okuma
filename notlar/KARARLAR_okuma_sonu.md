@@ -207,3 +207,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kararlarından önce biliniyordu" notuyla verilir ve 'desteklendi' hükmü kurulmaz; H3 tanımsal örtüşmenin
       ölçümü olarak raporlanır. Asıl bilgi birinci örtüşme kolundandır (ilâhî esmâ tokenleri çıkarılınca etki kalıyor
       mu); kalırsa yeni bir ön-kayıtla sınanacak ADAY olur (denetim 7, bulgu 6).
+    - (l) Beş teknik nokta — "Evet": (1) etki büyüklüğü: H1 gözlenen varyans / null ortalaması; H2 log-odds oranı; H3
+      merkez payı farkı; H4 gözlenen siluet − null ortalaması; aralık = null dağılımının %2,5-%97,5'i. (2) H4: standart
+      kütüphane (sürümü raporda); en iyi k eşitse küçük olan; her permütasyonda yeniden standartlaştırma ve k seçimi.
+      (3) duyarlılık kollarında 20.000 permütasyon (yalnız yerel eşikle karşılaştırılır); ana analiz 420.000. (4) e_oto
+      ve e_suzgec kollarında sınıf, mühür ve ton o kolun tanımından yeniden türetilir. (5) 1:1 analizde kalır, raporda
+      dipnotla işaretlenir; öteki 112 besmele sayılmaz (ELENENLER). Üç körlük notu ön-kayda yazılır.
+    - Düzeltme (denetim 7, bulgu 13): md. 27 (16)'daki "aday havuzunun kendi kuralı" ifadesi yanlıştır; "numaralı her
+      aday 1 sayılır" havuzun `kural` METNİNDE yazmaz, 2026-08-20 `_sayim_notu` UYGULAMASINDAN ana oturumun çıkarımıdır.
+      Karar (payda 1039) değişmez.

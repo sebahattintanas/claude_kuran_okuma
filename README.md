@@ -14,7 +14,7 @@ Okuma sırasında hiçbir hipotez test edilmedi; adaylar toplu test için bekliy
 | okuma | `notlar/okuma_metni.json` | sûre 1–114, blok başı kayıt |
 | mercek | `notlar/mercek_kayit.json` | ◇ ve ek mercek satırları |
 | bağlar | `notlar/okuma_baglantilari.json` | 118 öbek |
-| esmâ | `tablolar/esma_kayit.json` | 3934 ayet kaydı, 1393 el kararı |
+| esmâ | `tablolar/esma_kayit.json` | 6236 ayet kaydı, 2203 el kararı (ilâhî 1063, değil 1140) |
 | kökler | `tablolar/kok_turkce.json` | 1651 kök |
 | adaylar | `bulgular/aday_bulgular.json` | **1056 kayıt (no 1–1042)**, toplu test yapılmadı |
 | sûre okumaları | `notlar/sureNN_<ad>_okuma.md` | sûre başına tek dosya |

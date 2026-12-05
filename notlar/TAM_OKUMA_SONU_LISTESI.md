@@ -96,9 +96,9 @@ kabul edilmez.
   uyumu ≥ 0,90.
 - **T1b. Esmâ edim sınıfı** — `notlar/ONKAYIT_esma_edim.md` ve `notlar/ONKAYIT_esma_edim_el.md` (2026-12-04;
   H1-H4'ü değiştirmez). SONUÇ: mekanik ölçütle p = 0,021 (κ = 0,65, ölçüt yetersiz); bağımsız el etiketiyle
-  p = 0,121 — **aday, doğrulanmadı**. Yan ürün: sûre 1 ve 9–32'nin 749 esmâ el kararı
-  (`yamalar/esma_dogrulama/`; esma_kayit'e işlenmeyi bekliyor). Kararlar: `notlar/KARARLAR_okuma_sonu.md`.
-- **T2. Aday havuzu** — `bulgular/aday_bulgular.json`: 1056 kayıt, numara 1–1042. Toplu test Bonferroni
+  p = 0,121 — **aday, doğrulanmadı**. Yan ürün: sûre 1 ve 9–32'nin 804 esmâ el kararı
+  (`yamalar/esma_dogrulama/`; 2026-12-04'te `esma_kayit.json`'a işlendi — ön-kayıt §8.8). Kararlar: `notlar/KARARLAR_okuma_sonu.md`.
+- **T2. Aday havuzu** — `bulgular/aday_bulgular.json`: 1042 kayıt (1034 numaralı, numara 1–1042; 8 numarasız). Toplu test Bonferroni
   düzeltmesiyle; motive eden gözlem kendi testinden dışlanır. Sûre 2–8 yeniden okumasında yeni numara
   açılmadı (AX_* setleri boş).
 - **T3. Okuma boyunca veri toplanan açık adaylar:** 1039 (karşıt çift — ölçüm kolu H0 reddedilmedi, okuma
