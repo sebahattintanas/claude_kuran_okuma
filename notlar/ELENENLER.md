@@ -61,3 +61,4 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 `sinif_AR_E_0` satırındaki "mühürlü olanları" sayısı mühür × sınıf tablosu olduğu için ŞİMDİ sayılmaz; dondurulmuş betik üretir.
 
 Ek (md. 31c): `aday435_ekleri` — Ek A, Ek B, Ek C ve tanrısal 1P turu H1-H4'ten sonraya bırakıldı (kol; `ONKAYIT_435_ek.md` §8.2).
+Ek (md. 32): `h2_korluk` — H2a / H2b'nin gözlenen etkisi tek koşudan önce görüldü (ön-kayıt §8.14-20); test koşulur, raporda not düşülür.

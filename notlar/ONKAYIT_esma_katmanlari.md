@@ -381,6 +381,13 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - **(d) Düzeltmeler (yazım):** 8.14-17h'deki beklenen listede 'belirsiz → denge' kolu H2a'yı da etkiler (üç ton birlikte karıştırıldığı için) — doğrusu H2a, H2b, H4. 'Özdeş' saptaması test başına girdi yapılarının eşitliğiyle yapılır (H1: ayet kümesi, R göstergesi, tabaka; H2: havuz; H3: bantlı küme, mühür, bant, tabaka; H4: ayet kümesi, dört etiket, tabaka). H2 karıştırma havuzu = saf tonlu VE A / R sınıfı mühürlü ayetler. H3 tabakasında 'lafız var' = `a` bayrağı (Allâhümme 'yok' tarafında). H1 null'ı tekil ayetler arasındadır. Hükümsüz H3 'kırılgan' etiketi almaz; H1, H2a, H2b, H4 için iki ölçüt (eşik ve işaret) uygulanır.
 - **(e) BİRLEŞİK TANIM:** geçerli son değerlerin tamamı `notlar/TANIM_esma_h14.md` belgesindedir (kaynak SHA'larıyla). 8.14-18'in sonundaki "geçerli değerler özeti" kısmidir; 8.14-7, -10, -11, -12 ve -17a / h'nin gövdelerindeki eski ifadeler tek başına okunmamalıdır. Betikler birleşik tanıma karşı yazılır; denetçi betikleri ona karşı okur. Birleşik tanım yeni karar içermez; çelişki olursa karar defteri esastır.
 
+**8.14-20 KÖRLÜK İHLALİ — yapay deneme koşusunda H2a, H2b ve H3'ün gerçek gözlenen değerleri göründü (2026-12-05; ana oturumun hatası).**
+
+- **Ne oldu:** `esma_h14.py` betiğinin ilk yapay deneme kipi, ayetlerin (sınıf, mühür, ton, bant) etiket beşlisini BİRLİKTE karıştırıyordu. Beşli bozulmadığı için ton × sınıf ve mühür × bant ilişkisi korundu; H2a, H2b ve H3'ün GÖZLENEN istatistikleri (havuz düzeyinde hesaplandıkları için sûre atamasından bağımsızdır) gerçek değerleriyle ekrana geldi: **H2a ln(OR) ≈ 1,49 · H2b ln(OR) ≈ 1,02 · H3 merkez payı farkı ≈ 0,204**. O koşudaki p değerleri gerçek null'a ait DEĞİLDİR (beşlilerin sûre ataması karışmıştı; P = 2.000); H1 ve H4'ün gözlenen değerleri sûre atamasına bağlı olduğundan görünmedi.
+- **Sıra:** birleşik tanım (`notlar/TANIM_esma_h14.md`, commit 400333b) ve bütün kullanıcı kararları bu olaydan ÖNCE yazılmıştı. Olaydan sonra hiçbir tanım değiştirilmedi.
+- **Düzeltme:** yapay kip artık sınıf, mühür, ton ve bant etiketlerini birbirinden BAĞIMSIZ karıştırıyor (yalnız marjinaller kalıyor); düzeltilmiş kipte beş testin p'leri 0,19 – 0,71 (P = 2.000).
+- **Sonuç:** H2a ve H2b'nin yönü ve kabaca büyüklüğü, H3 gibi, tek gerçek koşudan önce bilinmektedir. H3 zaten hükümsüzdür. H2a / H2b için: bu noktadan sonra H2 ile ilgili HİÇBİR tanım, eşik, kol ya da hüküm kuralı değiştirilemez; değiştirilirse sonuç doğrulayıcı sayılmaz. Tek koşunun p değerleri (gerçek sûre içi null) henüz görülmedi. Raporda H2'nin yanına "gözlenen etki koşudan önce görüldü (§8.14-20)" notu düşülür.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

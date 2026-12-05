@@ -288,3 +288,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       karara bağlanır; H1-H4 betikleri şimdi yazılıp dondurulur. md. 24'teki "önce Ek A + Ek C, sonra H1-H4"
       sırasından SAPMA; `ONKAYIT_435_ek.md` §8.2.
     - Yazım: tek parça birleşik tanım `notlar/TANIM_esma_h14.md` (yeni karar içermez); ön-kayıt §8.14-19.
+
+32. **KÖRLÜK İHLALİ kaydı (2026-12-05; ana oturumun hatası; kullanıcıya bildirildi).** `esma_h14.py`'nin ilk yapay
+    deneme kipi etiket beşlisini birlikte karıştırdığı için H2a, H2b ve H3'ün gerçek GÖZLENEN değerleri göründü
+    (ln(OR) ≈ 1,49 ve 1,02; merkez payı farkı ≈ 0,204); gerçek null'a ait p değerleri görülmedi. Bütün tanımlar bu
+    olaydan önce yazılmıştı (TANIM, commit 400333b); sonrasında tanım değişmedi. Yapay kip düzeltildi. Ön-kayıt
+    §8.14-20. Bundan sonra H2 ile ilgili hiçbir tanım değiştirilemez.
