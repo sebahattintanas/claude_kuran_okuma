@@ -176,3 +176,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       dışarıda. Sapma yok. Açık kalan: 3×2 tabloda "log-odds oranı"nın tanımı (ön-kayıt tek bir oran der) — sorulacak.
     - Denetim 7'nin öteki bulguları (körlük notları, md. 27 (7) ve (14a)'nın niteliği, kalan tanım boşlukları, ELENENLER
       eksikleri, bayat ifadeler) sırayla ele alınacak.
+    - (e) H2 istatistiği (3×2 tabloda tek log-odds oranı tanımsız) → kullanıcı: **"Değiştirme, mevcut kalsın, devam
+      edelim"**. OKUMA (ana oturum): ön-kayıt değiştirilmez; istatistik ön-kayıtta yazıldığı gibi TEK log-odds oranıdır
+      ve hipotez cümlesindeki karşıtlıktan hesaplanır — cemâl ↔ (celâl ve denge), A ↔ R; tablo 3×2 olarak kurulup
+      raporlanır; "hücre < 5 ise birleştir" notu raporlanan tabloya uygulanır; 40 karma dışarıda. İki ayrı oran ya da
+      ki-kare (sapma olurdu) SEÇİLMEDİ. Yanıt kısa olduğu için bu okuma §8.14 yazılırken kullanıcıya gösterilecek.
