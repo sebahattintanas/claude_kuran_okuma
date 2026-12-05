@@ -254,3 +254,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       o kolun bantlı ayetleri arasında, aynı 20 tabakayla karıştırılır; her kolda bantlı / merkez ayet sayısı, etki ve p
       raporlanır. Kol 1'de çıkarılan = hem beş kavramdan birine ait hem `e_el` 'ilahi' tokenlar; kol 2'de çeper bandı
       kalmaz (soru merkez ↔ orta'ya iner, raporda yazılır).
+    - (l) Teknik 7 — "1": H4 kısa sûre kolunda ÖNCE 19 sûre çıkarılır, SONRA etiketler kalan ayetler arasında karıştırılır.
+    - (m) Teknik 8 — "1": içerik kelimesi = BÖLÜT; isim türü (N; ADJ / PN dahil) ve (kökü var ya da PN) ve şu YEDİ
+      etiketten hiçbiri değil: PRON, DEM, REL, T, LOC, COND, INTG. §8.14-4'teki beş etiketli metin yazım hatasıydı;
+      636 ve bütün mühür sayıları yedi etiketli tanımla üretildi, değişmez.
