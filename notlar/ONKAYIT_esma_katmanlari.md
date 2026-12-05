@@ -419,6 +419,30 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - Not: md. 33c'deki bağımsız yeniden yazım bu SHA üzerinde, dondurma kaydından hemen önce yapıldı; SHA değişmediği sürece geçerlidir.
 - Bu satırdan sonra betik ve tanım DEĞİŞMEZ. Koşu tektir; zamanı kullanıcı kararıdır. Çökme olursa ham çıktı saklanır ve bağımsız denetçiye bildirilmeden hiçbir şey değiştirilmez.
 
+### 8.15 SONUÇ — H1, H2a, H2b, H3, H4 (2026-12-05, TEK KOŞU; 14:16:31Z – 14:39:07Z; 1352 sn)
+
+Betik `esma_h14.py` (f94a41aa…) ve tanım `TANIM_esma_h14.md` sürüm 2 (0d950981…) dondurulmuş hâlleriyle; çıktı `_meta`'sındaki SHA'lar aynı. Çökme yok; yeniden koşu yok. Çıktılar değiştirilmeden: `ciktilar/esma_h14_ana.json`, `esma_h14_kollar.json`, `esma_h14_ara.json`, `esma_h14_kosu.txt`; `tablolar/elenenler.json`. Eşikler: yerel 0,01 · global 0,05 / 1040 = 0,0000481. P = 420.000 (kollar 20.000).
+
+| test | gözlenen | null ortalaması [%2,5 – %97,5] | #{null ≥ gözlenen} | p (tek yönlü) | statü / hüküm |
+|---|---|---|---|---|---|
+| **H1** R payının sûreler arası ağırlıklı varyansı | 0,004854 | 0,001855 [0,001449 – 0,002328] | 0 | 0,0000024 | doğrulayıcı — **desteklendi** (global eşik) |
+| H2a celâl ↔ cemâl, ln(OR) | 1,4918 | 0,9375 [0,4204 – 1,5350] | 13.814 | 0,0329 (iki yönlü 0,0658) | HÜKÜMSÜZ (körlük bozuk) — yerel eşiği geçmiyor |
+| H2b denge ↔ cemâl, ln(OR) | 1,0215 | 0,6184 [0,2925 – 0,9482] | 4.298 | 0,0102 (iki yönlü 0,0205) | HÜKÜMSÜZ (körlük bozuk) — yerel eşiği geçmiyor |
+| H3 merkez payı farkı | 0,2036 | 0,0437 [0,0094 – 0,0788] | 0 | 0,0000024 | HÜKÜMSÜZ — **kol 1'de etki kayboldu: tanımsal örtüşme; bağımsız destek yok** |
+| **H4** en iyi ağırlıklı siluet (k = 2) | 0,2180 | 0,2183 [0,1831 – 0,2508] | 218.040 | 0,519 | doğrulayıcı — **desteklenmedi** |
+
+**H1.** 6133 ayet, 114 sûre, R sınıfı 629 ayet (p̄ = 0,1026); gözlenen / null = 2,62. Kollar: tekrarlar dahil 0,00636 (p = 0,00005 — 20.000 permütasyonun tabanı), nakarat2 0,00485 (p = 0,00005), son geçiş 0,00487 (p = 0,00005); e_oto, e_suzgec, belirsiz → denge, alt sınıf kollarında girdi özdeş. **'Kırılgan' değil.** *Zorunlu yorum sınırı (koşudan önce yazıldı; §8.14-9, -17g, -21):* bu null ayetleri sûreler arasında değiştirilebilir sayar; kontrol korpusu olmadan bu sonuç yalnız **"R sınıfı ayetlerin payı sûreden sûreye rastlantıdan fazla değişiyor"** diye okunur — Rab kullanımına özgü bir düzenin kanıtı değildir.
+
+**H4.** Seçilen k = 2; atılan bileşen yok; gözlenen siluet null ortalamasının hafifçe altında (işaret −). Kollar: tekrarlar dahil p = 0,571 · nakarat2 0,516 · e_oto 0,868 · e_suzgec 0,714 · belirsiz → denge 0,902 · son geçiş 0,533 · alt sınıf 0,239 · kısa sûreler dışarıda (6023 ayet) 0,171. Hiçbir kolda yerel eşik geçilmedi; **'kırılgan' değil.** Sûre profilleri, tabakalı karıştırmadan beklenenden daha belirgin kümelenmiyor.
+
+**H2 (hükümsüz; betimleme).** Havuz 453 ayet / 64 sûre; tablo (ton × sınıf): cemâl A 98 · R 35 | denge A 196 · R 25 | celâl A 92 · R 7. §5 Notu tetiklenmedi (en küçük hücre 7). Tablo dışı: karma 40, belirsiz 6, eksik 0, AR 25, E 105. `ton_kismi` 79 mühür. **Etkin örneklem yalnız 16 sûre / 169 ayet.** Sûre içi null'ın ortalaması sıfırdan uzak (0,94 ve 0,62): havuz düzeyindeki ilişkinin büyük kısmı sûreler arası yığılmadan gelir; sûre içinde kalan fark her iki testte de yerel eşiği (0,01) geçmiyor. Betimleme düzeyi: 'yok'. Kollar (p): e_oto H2a 0,164 · H2b 0,0035; e_suzgec 0,025 · 0,018; belirsiz → denge 0,032 · 0,0098; son geçiş 0,032 · 0,010; alt sınıf 0,043 · 0,019; tekrarlar dahil ve nakarat2 özdeş. İşaret bütün kollarda artı. (Koşudan önce görülen gözlenen değerler — 1,49178 ve 1,02146 — gerçek koşuyla aynı çıktı: ton eşlemesi düzeltmesi H2 havuzunu değiştirmemiş.)
+
+**H3 (hükümsüz; tanımsal örtüşme ölçümü).** Bantlı 1826 ayet (merkez 154, orta 1016, çeper 656), mühürlü 359, 20 tabaka, etkisiz 13 ayet. 154 merkez ayetin **83'ü** bandını yalnız ilâhî esmâ tokeninden alıyor. Örtüşme kolları: **kol 1 (ilâhî esmâ tokenleri çıkarılınca): bantlı 1668, merkez 72, fark −0,0153, p = 0,919 → etki kayboldu**; kol 2 (Rab çıkarılınca; çeper yok) fark 0,234, p = 0,00005; kol 3 ('abd çıkarılınca) fark 0,210, p = 0,00005. Öteki kollar: tekrarlar dahil 0,200; e_oto 0,137; e_suzgec 0,206; son geçiş 0,201; alt sınıf 0,204 (hepsi p = 0,00005). Sonuç, koşudan önce yazılan kurala göre: mühürlü ayetlerin merkeze kayması, mühürü üreten tokenin ('hakîm') aynı zamanda merkez bandını üretmesinden ibarettir; **mühür ile lafza yakın kavramlar arasında bağımsız bir ilişki gösterilemedi.** Merkez ve çeper bantları tek kavramdır (hüküm; Rab).
+
+**Özet.** Beş testten hüküm alan ikisi: H1 desteklendi (zayıf null sınırıyla), H4 desteklenmedi. H2a, H2b ve H3 hükümsüzdür; H2'de sûre içi etki yerel eşiği geçmedi, H3'ün etkisi tanımsal örtüşmedir. Global payda 1040; test sayısı 5.
+
+Dipnot: Fâtiha 1:1 (besmele) ön-kayıt §3 gereği ayet olarak sayıldı: A sınıfı, mühürlü (rahmân + rahîm). Öteki 112 besmele sayılmadı.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)

@@ -1,0 +1,200 @@
+{
+ "_meta": {
+  "tanim": "notlar/TANIM_esma_h14.md",
+  "mod": "KOS",
+  "P_ana": 420000,
+  "P_kol": 20000,
+  "tohum": 20261205,
+  "tohum_semasi": "default_rng([20261205, T, K]); T: H1 1, H2 2, H3 3, H4 4; K: ana 0, kollar 1-7, 11-13, 21",
+  "betik_sha256": "f94a41aa4c9d90c34dc9bcde10052362a513420733a52b5f657aac597f077b7b",
+  "tanim_sha256": "0d95098118e3ef9fe9f3c2573526eb27c62b2729a3b5270a36774327585b59de",
+  "dogrulayici_testler": [
+   "H1",
+   "H4"
+  ],
+  "hukumsuz_testler": [
+   "H2a",
+   "H2b",
+   "H3"
+  ],
+  "yerel_esik": 0.01,
+  "global_payda": 1040,
+  "global_esik": 4.807692307692308e-05,
+  "testler": [
+   "H1",
+   "H2a",
+   "H2b",
+   "H3",
+   "H4"
+  ],
+  "h2_birlesik": false,
+  "h2_not_tablosu": {
+   "1A": 98,
+   "1R": 35,
+   "2A": 196,
+   "2R": 25,
+   "3A": 92,
+   "3R": 7
+  },
+  "surumler": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python": "3.13.18"
+  },
+  "girdi_sha256": {
+   "morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
+   "defter.json": "b856c3cf6cdb5bc2b469975ac941ae8133ea3ef5c9bb810509794884a830d910",
+   "esma_el.py": "de06fda2d83dd1f6e6be1c118ad774bff7174b6cd29d9c6fb7f00e035fa111c4",
+   "esma_suzgec.py": "34cf557dc296ec96a6bf7cef69e37874d9012aafbf25a75d1394330c33d8bc65",
+   "nakarat_katmani.json": "e77b7c407f5dc31a16b55f17b23a5a9adbd177e1df075fbf02dd32572acbd1f2",
+   "esma_alt_sinif.json": "c3cf06f070ea1a89c20b931e74da0bb96d06bcfdd7f6ea62f6b09090d780adcd",
+   "dikey_oku.py": "b4cea95e7d02112136ebd223f4467fb02e730d9fb93f7262f8f490be86b3c323",
+   "kuran_akis.py": "afcc699d603d57f48394d573419c5f1883effc1a32c1691ec9857b72460f3683",
+   "kok_anlam_tablosu.json": "235af8340951bd00e65a5ad608d457368e70a388123f5962053eca897767512f",
+   "kok_anlam_istisna.json": "d0076edad835e1b6085d119c3695881bc6600e3c890ae66c0f46588b4342a7bc",
+   "aday435_kapi.json": "683663fe7a46db730bdbb19a11dd3d1f2dcb468af70ed053dbeb3f300de8e521",
+   "esma_listesi.json": "19fb1b12d6745b1c75c14d3411e4c2037b9fac84bc9794885c1b4dfd7e2aca1e",
+   "esma_ton.json": "1e01912d59e48990bda16dd7e9e4f850b301033053d080a47798c2dc3bf3c1f0"
+  },
+  "sure_sn": 1352,
+  "dipnot_1_1": "Fâtiha 1:1 (besmele) ön-kayıt §3 gereği ayet olarak sayıldı: A sınıfı, mühürlü (rahmân + rahîm). Öteki 112 besmele sayılmadı.",
+  "notlar": [
+   "H4, H1 den bağımsız kanıt değildir; siluet sürekli bir yelpazede de yükselir.",
+   "12 bileşen gerçekte iki üç eksene iner.",
+   "Kontrol korpusu olmadan H1 ve H4 ün olumlu sonucu yalnız sûreler arası değişkenlik olarak okunur.",
+   "H2a ve H2b aynı cemâl grubunu kullanır; bağımsız değildir.",
+   "Merkez ve çeper bantları tek kavramdır (hüküm; Rab).",
+   "HÜKÜMSÜZ — körlük bozuk: H2a / H2b nin gözlenen etkisi ve yaklaşık (sûre düzeni karışık) null a göre p si tek koşudan önce görüldü (ön-kayıt §8.14-20, -20a; kullanıcı kararı md. 33). Test koşulur ve raporlanır; desteklendi hükmü kurulmaz.",
+   "HÜKÜMSÜZ — körlük bozuk: yön tanım kararlarından önce biliniyordu; tanımsal örtüşme ölçümü (ön-kayıt §8.14-17d).",
+   "H4 atilan_bilesen: sütun sırası A, R, AR, E, 0, mühürlü, cemâl, denge, celâl, merkez, orta, çeper (0 tabanlı)."
+  ]
+ },
+ "ana": {
+  "H1": {
+   "gozlenen": 0.0048536874267647925,
+   "null_ortalama": 0.0018546011657964584,
+   "null_2_5": 0.0014492951731047208,
+   "null_97_5": 0.0023275341449098654,
+   "sayim_buyuk_esit": 0,
+   "P": 420000,
+   "p": 2.380946712031638e-06,
+   "p_iki_yonlu": 4.761893424063276e-06,
+   "etki": 2.617105777931708,
+   "isaret": 1,
+   "n_ayet": 6133,
+   "n_sure": 114,
+   "R_ayet": 629,
+   "p_bar": 0.1025599217348769,
+   "duzey": "global",
+   "hukum": "desteklendi"
+  },
+  "H2a": {
+   "gozlenen": 1.4917817722794415,
+   "null_ortalama": 0.9375149789121963,
+   "null_2_5": 0.4204087460392316,
+   "null_97_5": 1.5350448766197555,
+   "sayim_buyuk_esit": 13814,
+   "P": 420000,
+   "p": 0.03289277882671708,
+   "p_iki_yonlu": 0.06578555765343416,
+   "etki": 1.4917817722794415,
+   "isaret": 1,
+   "duzey": "yok",
+   "hukum": "HÜKÜMSÜZ — körlük bozuk: H2a / H2b nin gözlenen etkisi ve yaklaşık (sûre düzeni karışık) null a göre p si tek koşudan önce görüldü (ön-kayıt §8.14-20, -20a; kullanıcı kararı md. 33). Test koşulur ve raporlanır; desteklendi hükmü kurulmaz."
+  },
+  "H2b": {
+   "gozlenen": 1.0214601274482624,
+   "null_ortalama": 0.6183738431554876,
+   "null_2_5": 0.2924734067976105,
+   "null_97_5": 0.9482467576443451,
+   "sayim_buyuk_esit": 4298,
+   "P": 420000,
+   "p": 0.010235689915024012,
+   "p_iki_yonlu": 0.020471379830048025,
+   "etki": 1.0214601274482624,
+   "isaret": 1,
+   "duzey": "yok",
+   "hukum": "HÜKÜMSÜZ — körlük bozuk: H2a / H2b nin gözlenen etkisi ve yaklaşık (sûre düzeni karışık) null a göre p si tek koşudan önce görüldü (ön-kayıt §8.14-20, -20a; kullanıcı kararı md. 33). Test koşulur ve raporlanır; desteklendi hükmü kurulmaz."
+  },
+  "_bilgi": {
+   "tablo_disi": {
+    "karma": 40,
+    "belirsiz": 6,
+    "eksik": 0,
+    "AR": 25,
+    "E": 105,
+    "sifir": 0
+   },
+   "tablo": {
+    "1A": 98,
+    "1R": 35,
+    "2A": 196,
+    "2R": 25,
+    "3A": 92,
+    "3R": 7
+   },
+   "ton_kodu": "1 cemâl, 2 denge, 3 celâl",
+   "havuz_ayet": 453,
+   "havuz_sure": 64,
+   "ton_kismi": 79,
+   "etkin_sure": 16,
+   "etkin_ayet": 169,
+   "kucuk_hucre": false,
+   "birlesik": false
+  },
+  "H3": {
+   "gozlenen": 0.20360275171697495,
+   "null_ortalama": 0.04372977709276904,
+   "null_2_5": 0.009440751310635279,
+   "null_97_5": 0.078784322884328,
+   "sayim_buyuk_esit": 0,
+   "P": 420000,
+   "p": 2.380946712031638e-06,
+   "p_iki_yonlu": 4.761893424063276e-06,
+   "etki": 0.20360275171697495,
+   "isaret": 1,
+   "bantli": 1826,
+   "merkez": 154,
+   "orta": 1016,
+   "ceper": 656,
+   "muhurlu": 359,
+   "tabaka": 20,
+   "etkisiz_ayet": 13,
+   "duzey": "global",
+   "hukum": "HÜKÜMSÜZ — körlük bozuk: yön tanım kararlarından önce biliniyordu; tanımsal örtüşme ölçümü (ön-kayıt §8.14-17d).",
+   "kol1_kaybolma": true,
+   "kol1_yorum": "tanımsal örtüşme; bağımsız destek yok",
+   "merkez_yalniz_ilahi_esma": 83
+  },
+  "H4": {
+   "gozlenen": 0.2180054252823327,
+   "null_ortalama": 0.21833102264749762,
+   "null_2_5": 0.18308873324493513,
+   "null_97_5": 0.250802407922806,
+   "sayim_buyuk_esit": 218040,
+   "P": 420000,
+   "p": 0.5191440020380904,
+   "p_iki_yonlu": 0.9617167578172433,
+   "etki": -0.00032559736516493687,
+   "isaret": -1,
+   "secilen_k": 2,
+   "atilan_bilesen": [],
+   "n_sure": 114,
+   "n_ayet": 6133,
+   "duzey": "yok",
+   "hukum": "desteklenmedi"
+  },
+  "H2_hukum": "HÜKÜMSÜZ — körlük bozuk: H2a / H2b nin gözlenen etkisi ve yaklaşık (sûre düzeni karışık) null a göre p si tek koşudan önce görüldü (ön-kayıt §8.14-20, -20a; kullanıcı kararı md. 33). Test koşulur ve raporlanır; desteklendi hükmü kurulmaz.",
+  "H2_duzey_betimleme": "yok"
+ },
+ "kirilgan": {
+  "H1": {
+   "kirilgan": false,
+   "nedenler": []
+  },
+  "H4": {
+   "kirilgan": false,
+   "nedenler": []
+  }
+ }
+}

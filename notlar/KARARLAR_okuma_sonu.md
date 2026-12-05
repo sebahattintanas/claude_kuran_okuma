@@ -309,3 +309,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 34. **Dondurma (2026-12-05).** Bağımsız denetim 12: "DONDURULABİLİR"; H2'nin bağımsız yeniden yazımı ana betikle
     yapay veride her noktada uyuştu. `betikler/esma_h14.py` (f94a41aa…) ve `notlar/TANIM_esma_h14.md` sürüm 2
     (0d950981…) commit 8db50a3 üzerinde donduruldu; ön-kayıt §8.14-22. Koşu zamanı kullanıcı kararıdır.
+
+35. **H1-H4 tek koşu (2026-12-05; kullanıcı "Devam").** Sonuç ön-kayıt §8.15: **H1 desteklendi** (p = 0,0000024; global
+    eşik; 'kırılgan' değil; zayıf null sınırıyla — yalnız "R payı sûreden sûreye rastlantıdan fazla değişiyor"),
+    **H4 desteklenmedi** (p = 0,519). Hükümsüzler: H2a p = 0,033, H2b p = 0,0102 (ikisi de yerel eşiğin üstünde);
+    H3 ana analizde p = 0,0000024 ama esmâ tokenleri çıkarılınca etki kayboldu (fark −0,015; p = 0,92) → tanımsal
+    örtüşme. Çıktılar `ciktilar/esma_h14_*.json`, `tablolar/elenenler.json`. Koşu sonrası bağımsız denetim yapılacak.

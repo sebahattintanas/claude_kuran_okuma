@@ -1,0 +1,826 @@
+{
+ "_meta": {
+  "tanim": "notlar/TANIM_esma_h14.md",
+  "mod": "KOS",
+  "P_ana": 420000,
+  "P_kol": 20000,
+  "tohum": 20261205,
+  "tohum_semasi": "default_rng([20261205, T, K]); T: H1 1, H2 2, H3 3, H4 4; K: ana 0, kollar 1-7, 11-13, 21",
+  "betik_sha256": "f94a41aa4c9d90c34dc9bcde10052362a513420733a52b5f657aac597f077b7b",
+  "tanim_sha256": "0d95098118e3ef9fe9f3c2573526eb27c62b2729a3b5270a36774327585b59de",
+  "dogrulayici_testler": [
+   "H1",
+   "H4"
+  ],
+  "hukumsuz_testler": [
+   "H2a",
+   "H2b",
+   "H3"
+  ],
+  "yerel_esik": 0.01,
+  "global_payda": 1040,
+  "global_esik": 4.807692307692308e-05,
+  "testler": [
+   "H1",
+   "H2a",
+   "H2b",
+   "H3",
+   "H4"
+  ],
+  "h2_birlesik": false,
+  "h2_not_tablosu": {
+   "1A": 98,
+   "1R": 35,
+   "2A": 196,
+   "2R": 25,
+   "3A": 92,
+   "3R": 7
+  },
+  "surumler": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python": "3.13.18"
+  },
+  "girdi_sha256": {
+   "morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
+   "defter.json": "b856c3cf6cdb5bc2b469975ac941ae8133ea3ef5c9bb810509794884a830d910",
+   "esma_el.py": "de06fda2d83dd1f6e6be1c118ad774bff7174b6cd29d9c6fb7f00e035fa111c4",
+   "esma_suzgec.py": "34cf557dc296ec96a6bf7cef69e37874d9012aafbf25a75d1394330c33d8bc65",
+   "nakarat_katmani.json": "e77b7c407f5dc31a16b55f17b23a5a9adbd177e1df075fbf02dd32572acbd1f2",
+   "esma_alt_sinif.json": "c3cf06f070ea1a89c20b931e74da0bb96d06bcfdd7f6ea62f6b09090d780adcd",
+   "dikey_oku.py": "b4cea95e7d02112136ebd223f4467fb02e730d9fb93f7262f8f490be86b3c323",
+   "kuran_akis.py": "afcc699d603d57f48394d573419c5f1883effc1a32c1691ec9857b72460f3683",
+   "kok_anlam_tablosu.json": "235af8340951bd00e65a5ad608d457368e70a388123f5962053eca897767512f",
+   "kok_anlam_istisna.json": "d0076edad835e1b6085d119c3695881bc6600e3c890ae66c0f46588b4342a7bc",
+   "aday435_kapi.json": "683663fe7a46db730bdbb19a11dd3d1f2dcb468af70ed053dbeb3f300de8e521",
+   "esma_listesi.json": "19fb1b12d6745b1c75c14d3411e4c2037b9fac84bc9794885c1b4dfd7e2aca1e",
+   "esma_ton.json": "1e01912d59e48990bda16dd7e9e4f850b301033053d080a47798c2dc3bf3c1f0"
+  },
+  "sure_sn": 1352,
+  "dipnot_1_1": "Fâtiha 1:1 (besmele) ön-kayıt §3 gereği ayet olarak sayıldı: A sınıfı, mühürlü (rahmân + rahîm). Öteki 112 besmele sayılmadı.",
+  "notlar": [
+   "H4, H1 den bağımsız kanıt değildir; siluet sürekli bir yelpazede de yükselir.",
+   "12 bileşen gerçekte iki üç eksene iner.",
+   "Kontrol korpusu olmadan H1 ve H4 ün olumlu sonucu yalnız sûreler arası değişkenlik olarak okunur.",
+   "H2a ve H2b aynı cemâl grubunu kullanır; bağımsız değildir.",
+   "Merkez ve çeper bantları tek kavramdır (hüküm; Rab).",
+   "HÜKÜMSÜZ — körlük bozuk: H2a / H2b nin gözlenen etkisi ve yaklaşık (sûre düzeni karışık) null a göre p si tek koşudan önce görüldü (ön-kayıt §8.14-20, -20a; kullanıcı kararı md. 33). Test koşulur ve raporlanır; desteklendi hükmü kurulmaz.",
+   "HÜKÜMSÜZ — körlük bozuk: yön tanım kararlarından önce biliniyordu; tanımsal örtüşme ölçümü (ön-kayıt §8.14-17d).",
+   "H4 atilan_bilesen: sütun sırası A, R, AR, E, 0, mühürlü, cemâl, denge, celâl, merkez, orta, çeper (0 tabanlı)."
+  ]
+ },
+ "kollar": {
+  "1": {
+   "ad": "tekrarlar dahil",
+   "tetikleyici": true,
+   "n_ayet": 6236,
+   "test": {
+    "H1": {
+     "gozlenen": 0.006362312853644427,
+     "null_ortalama": 0.0018994759401584054,
+     "null_2_5": 0.0014822135992710365,
+     "null_97_5": 0.002386209371409583,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 3.3495095774226264,
+     "isaret": 1,
+     "n_ayet": 6236,
+     "n_sure": 114,
+     "R_ayet": 673,
+     "p_bar": 0.10792174470814625,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H2a": {
+     "ozdes": true
+    },
+    "H2b": {
+     "ozdes": true
+    },
+    "H3": {
+     "gozlenen": 0.20012304129120978,
+     "null_ortalama": 0.04388594180870698,
+     "null_2_5": 0.013425976187891292,
+     "null_97_5": 0.07792132595085585,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 0.20012304129120978,
+     "isaret": 1,
+     "bantli": 1876,
+     "merkez": 154,
+     "orta": 1022,
+     "ceper": 700,
+     "muhurlu": 366,
+     "tabaka": 20,
+     "etkisiz_ayet": 16,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H4": {
+     "gozlenen": 0.21252687846733478,
+     "null_ortalama": 0.2149780390724824,
+     "null_2_5": 0.18000230949483312,
+     "null_97_5": 0.24741919849984073,
+     "sayim_buyuk_esit": 11429,
+     "P": 20000,
+     "p": 0.5714714264286785,
+     "p_iki_yonlu": 0.8571571421428928,
+     "etki": -0.0024511606051476065,
+     "isaret": -1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 114,
+     "n_ayet": 6236,
+     "ozdes": false,
+     "duzey": "yok"
+    }
+   }
+  },
+  "2": {
+   "ad": "nakarat2",
+   "tetikleyici": true,
+   "n_ayet": 6137,
+   "test": {
+    "H1": {
+     "gozlenen": 0.004847767963433794,
+     "null_ortalama": 0.0018521501103509568,
+     "null_2_5": 0.00145029784461479,
+     "null_97_5": 0.0023218058989223837,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 2.6173731472095474,
+     "isaret": 1,
+     "n_ayet": 6137,
+     "n_sure": 114,
+     "R_ayet": 629,
+     "p_bar": 0.10249307479224377,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H2a": {
+     "ozdes": true
+    },
+    "H2b": {
+     "ozdes": true
+    },
+    "H3": {
+     "ozdes": true
+    },
+    "H4": {
+     "gozlenen": 0.21799401330484613,
+     "null_ortalama": 0.21818343279240343,
+     "null_2_5": 0.18305968071278453,
+     "null_97_5": 0.25080175509459596,
+     "sayim_buyuk_esit": 10322,
+     "P": 20000,
+     "p": 0.5161241937903105,
+     "p_iki_yonlu": 0.9678516074196291,
+     "etki": -0.00018941948755729632,
+     "isaret": -1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 114,
+     "n_ayet": 6137,
+     "ozdes": false,
+     "duzey": "yok"
+    }
+   }
+  },
+  "3": {
+   "ad": "e_oto",
+   "tetikleyici": true,
+   "n_ayet": 6133,
+   "test": {
+    "H1": {
+     "ozdes": true
+    },
+    "H2a": {
+     "gozlenen": 0.6285526824848577,
+     "null_ortalama": 0.4043002488304628,
+     "null_2_5": -0.04077247958972509,
+     "null_97_5": 0.9011948160990526,
+     "sayim_buyuk_esit": 3287,
+     "P": 20000,
+     "p": 0.16439178041097946,
+     "p_iki_yonlu": 0.3287835608219589,
+     "etki": 0.6285526824848577,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H2b": {
+     "gozlenen": 0.4960933904263494,
+     "null_ortalama": 0.07137980575760335,
+     "null_2_5": -0.23608324617196264,
+     "null_97_5": 0.363131108600834,
+     "sayim_buyuk_esit": 69,
+     "P": 20000,
+     "p": 0.0034998250087495625,
+     "p_iki_yonlu": 0.006999650017499125,
+     "etki": 0.4960933904263494,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H3": {
+     "gozlenen": 0.13698002215516253,
+     "null_ortalama": 0.02858364238794736,
+     "null_2_5": 6.224949882080444e-05,
+     "null_97_5": 0.05689604192220793,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 0.13698002215516253,
+     "isaret": 1,
+     "bantli": 1826,
+     "merkez": 154,
+     "orta": 1016,
+     "ceper": 656,
+     "muhurlu": 557,
+     "tabaka": 20,
+     "etkisiz_ayet": 8,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H4": {
+     "gozlenen": 0.18502902870556828,
+     "null_ortalama": 0.20489054801243115,
+     "null_2_5": 0.16897147534696996,
+     "null_97_5": 0.2386861195085426,
+     "sayim_buyuk_esit": 17366,
+     "P": 20000,
+     "p": 0.8683065846707665,
+     "p_iki_yonlu": 0.26348682565871706,
+     "etki": -0.019861519306862863,
+     "isaret": -1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 114,
+     "n_ayet": 6133,
+     "ozdes": false,
+     "duzey": "yok"
+    }
+   },
+   "bilgi": {
+    "H2": {
+     "tablo_disi": {
+      "karma": 54,
+      "belirsiz": 40,
+      "eksik": 0,
+      "AR": 47,
+      "E": 475,
+      "sifir": 0
+     },
+     "tablo": {
+      "1A": 198,
+      "1R": 60,
+      "2A": 277,
+      "2R": 51,
+      "3A": 101,
+      "3R": 16
+     },
+     "ton_kodu": "1 cemâl, 2 denge, 3 celâl",
+     "havuz_ayet": 703,
+     "havuz_sure": 72,
+     "ton_kismi": 81,
+     "etkin_sure": 33,
+     "etkin_ayet": 470,
+     "kucuk_hucre": false,
+     "birlesik": false
+    }
+   }
+  },
+  "4": {
+   "ad": "e_suzgec",
+   "tetikleyici": true,
+   "n_ayet": 6133,
+   "test": {
+    "H1": {
+     "ozdes": true
+    },
+    "H2a": {
+     "gozlenen": 1.341265770071668,
+     "null_ortalama": 0.7198154878765158,
+     "null_2_5": 0.20518887791457263,
+     "null_97_5": 1.341265770071668,
+     "sayim_buyuk_esit": 508,
+     "P": 20000,
+     "p": 0.02544872756362182,
+     "p_iki_yonlu": 0.05089745512724364,
+     "etki": 1.341265770071668,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H2b": {
+     "gozlenen": 0.8012041930853517,
+     "null_ortalama": 0.41938858068774687,
+     "null_2_5": 0.07466619539438989,
+     "null_97_5": 0.7580451630844507,
+     "sayim_buyuk_esit": 359,
+     "P": 20000,
+     "p": 0.01799910004499775,
+     "p_iki_yonlu": 0.0359982000899955,
+     "etki": 0.8012041930853517,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H3": {
+     "gozlenen": 0.20563988587821755,
+     "null_ortalama": 0.04484508066550022,
+     "null_2_5": 0.011357008874387217,
+     "null_97_5": 0.07971579893129048,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 0.20563988587821755,
+     "isaret": 1,
+     "bantli": 1826,
+     "merkez": 154,
+     "orta": 1016,
+     "ceper": 656,
+     "muhurlu": 342,
+     "tabaka": 20,
+     "etkisiz_ayet": 13,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H4": {
+     "gozlenen": 0.2088995634730518,
+     "null_ortalama": 0.21817292594187385,
+     "null_2_5": 0.18311878666714812,
+     "null_97_5": 0.25064130457018546,
+     "sayim_buyuk_esit": 14280,
+     "P": 20000,
+     "p": 0.7140142992850358,
+     "p_iki_yonlu": 0.5720713964301785,
+     "etki": -0.009273362468822044,
+     "isaret": -1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 114,
+     "n_ayet": 6133,
+     "ozdes": false,
+     "duzey": "yok"
+    }
+   },
+   "bilgi": {
+    "H2": {
+     "tablo_disi": {
+      "karma": 34,
+      "belirsiz": 7,
+      "eksik": 0,
+      "AR": 23,
+      "E": 88,
+      "sifir": 0
+     },
+     "tablo": {
+      "1A": 100,
+      "1R": 31,
+      "2A": 195,
+      "2R": 27,
+      "3A": 91,
+      "3R": 7
+     },
+     "ton_kodu": "1 cemâl, 2 denge, 3 celâl",
+     "havuz_ayet": 451,
+     "havuz_sure": 63,
+     "ton_kismi": 80,
+     "etkin_sure": 18,
+     "etkin_ayet": 171,
+     "kucuk_hucre": false,
+     "birlesik": false
+    }
+   }
+  },
+  "5": {
+   "ad": "belirsiz -> denge",
+   "tetikleyici": true,
+   "n_ayet": 6133,
+   "test": {
+    "H1": {
+     "ozdes": true
+    },
+    "H2a": {
+     "gozlenen": 1.4917817722794415,
+     "null_ortalama": 0.9374305060717019,
+     "null_2_5": 0.4204087460392316,
+     "null_97_5": 1.5273405502468995,
+     "sayim_buyuk_esit": 632,
+     "P": 20000,
+     "p": 0.03164841757912104,
+     "p_iki_yonlu": 0.06329683515824208,
+     "etki": 1.4917817722794415,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H2b": {
+     "gozlenen": 1.046587077525684,
+     "null_ortalama": 0.6394581203441868,
+     "null_2_5": 0.30566035282268195,
+     "null_97_5": 0.9684986405542475,
+     "sayim_buyuk_esit": 194,
+     "P": 20000,
+     "p": 0.00974951252437378,
+     "p_iki_yonlu": 0.01949902504874756,
+     "etki": 1.046587077525684,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H3": {
+     "ozdes": true
+    },
+    "H4": {
+     "gozlenen": 0.19547564763068426,
+     "null_ortalama": 0.21845299551096023,
+     "null_2_5": 0.18281374539321935,
+     "null_97_5": 0.2512845499875695,
+     "sayim_buyuk_esit": 18041,
+     "P": 20000,
+     "p": 0.9020548972551372,
+     "p_iki_yonlu": 0.1959902004899755,
+     "etki": -0.022977347880275972,
+     "isaret": -1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 114,
+     "n_ayet": 6133,
+     "ozdes": false,
+     "duzey": "yok"
+    }
+   },
+   "bilgi": {
+    "H2": {
+     "tablo_disi": {
+      "karma": 40,
+      "belirsiz": 0,
+      "eksik": 0,
+      "AR": 26,
+      "E": 105,
+      "sifir": 0
+     },
+     "tablo": {
+      "1A": 98,
+      "1R": 35,
+      "2A": 201,
+      "2R": 25,
+      "3A": 92,
+      "3R": 7
+     },
+     "ton_kodu": "1 cemâl, 2 denge, 3 celâl",
+     "havuz_ayet": 458,
+     "havuz_sure": 65,
+     "ton_kismi": 79,
+     "etkin_sure": 16,
+     "etkin_ayet": 170,
+     "kucuk_hucre": false,
+     "birlesik": false
+    }
+   }
+  },
+  "6": {
+   "ad": "son geçiş temsilci",
+   "tetikleyici": false,
+   "n_ayet": 6125,
+   "test": {
+    "H1": {
+     "gozlenen": 0.004874027566677749,
+     "null_ortalama": 0.0018554082589202089,
+     "null_2_5": 0.0014538480987169508,
+     "null_97_5": 0.002329818340436844,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 2.626929972551855,
+     "isaret": 1,
+     "n_ayet": 6125,
+     "n_sure": 114,
+     "R_ayet": 629,
+     "p_bar": 0.10269387755102041,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H2a": {
+     "gozlenen": 1.5019859424536834,
+     "null_ortalama": 0.9442772831659798,
+     "null_2_5": 0.4298427782725903,
+     "null_97_5": 1.5372416212296112,
+     "sayim_buyuk_esit": 647,
+     "P": 20000,
+     "p": 0.03239838008099595,
+     "p_iki_yonlu": 0.0647967601619919,
+     "etki": 1.5019859424536834,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H2b": {
+     "gozlenen": 1.0265622457386085,
+     "null_ortalama": 0.6210831821222927,
+     "null_2_5": 0.2964716628892529,
+     "null_97_5": 0.9482697219275137,
+     "sayim_buyuk_esit": 203,
+     "P": 20000,
+     "p": 0.010199490025498725,
+     "p_iki_yonlu": 0.02039898005099745,
+     "etki": 1.0265622457386085,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H3": {
+     "gozlenen": 0.20144145518332793,
+     "null_ortalama": 0.042810006387400616,
+     "null_2_5": 0.01026750815108586,
+     "null_97_5": 0.07630941712586041,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 0.20144145518332793,
+     "isaret": 1,
+     "bantli": 1823,
+     "merkez": 153,
+     "orta": 1014,
+     "ceper": 656,
+     "muhurlu": 358,
+     "tabaka": 20,
+     "etkisiz_ayet": 13,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H4": {
+     "gozlenen": 0.21858587528810305,
+     "null_ortalama": 0.21930790380512064,
+     "null_2_5": 0.18405429445143703,
+     "null_97_5": 0.2520440735754922,
+     "sayim_buyuk_esit": 10656,
+     "P": 20000,
+     "p": 0.5328233588320584,
+     "p_iki_yonlu": 0.9344532773361331,
+     "etki": -0.0007220285170175811,
+     "isaret": -1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 114,
+     "n_ayet": 6125,
+     "ozdes": false,
+     "duzey": "yok"
+    }
+   },
+   "bilgi": {
+    "H2": {
+     "tablo_disi": {
+      "karma": 40,
+      "belirsiz": 6,
+      "eksik": 0,
+      "AR": 25,
+      "E": 105,
+      "sifir": 0
+     },
+     "tablo": {
+      "1A": 97,
+      "1R": 35,
+      "2A": 195,
+      "2R": 25,
+      "3A": 92,
+      "3R": 7
+     },
+     "ton_kodu": "1 cemâl, 2 denge, 3 celâl",
+     "havuz_ayet": 451,
+     "havuz_sure": 64,
+     "ton_kismi": 78,
+     "etkin_sure": 16,
+     "etkin_ayet": 169,
+     "kucuk_hucre": false,
+     "birlesik": false
+    }
+   }
+  },
+  "7": {
+   "ad": "alt sınıflar 'degil'",
+   "tetikleyici": false,
+   "n_ayet": 6133,
+   "test": {
+    "H1": {
+     "ozdes": true
+    },
+    "H2a": {
+     "gozlenen": 1.4162794043102682,
+     "null_ortalama": 0.8525006014734423,
+     "null_2_5": 0.31952267830743963,
+     "null_97_5": 1.505161098579182,
+     "sayim_buyuk_esit": 867,
+     "P": 20000,
+     "p": 0.04339783010849457,
+     "p_iki_yonlu": 0.08679566021698915,
+     "etki": 1.4162794043102682,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H2b": {
+     "gozlenen": 1.0022059216655037,
+     "null_ortalama": 0.5850318764388894,
+     "null_2_5": 0.2238212877007074,
+     "null_97_5": 0.9595414352386757,
+     "sayim_buyuk_esit": 376,
+     "P": 20000,
+     "p": 0.018849057547122645,
+     "p_iki_yonlu": 0.03769811509424529,
+     "etki": 1.0022059216655037,
+     "isaret": 1,
+     "ozdes": false,
+     "duzey": "yok"
+    },
+    "H3": {
+     "gozlenen": 0.20353374233128835,
+     "null_ortalama": 0.04271672740286299,
+     "null_2_5": 0.009357873210633944,
+     "null_97_5": 0.07657259713701432,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 0.20353374233128835,
+     "isaret": 1,
+     "bantli": 1826,
+     "merkez": 154,
+     "orta": 1016,
+     "ceper": 656,
+     "muhurlu": 326,
+     "tabaka": 20,
+     "etkisiz_ayet": 13,
+     "ozdes": false,
+     "duzey": "yerel"
+    },
+    "H4": {
+     "gozlenen": 0.22868552885687427,
+     "null_ortalama": 0.2163418844086783,
+     "null_2_5": 0.1810217896630119,
+     "null_97_5": 0.24877022883705685,
+     "sayim_buyuk_esit": 4771,
+     "P": 20000,
+     "p": 0.23858807059647016,
+     "p_iki_yonlu": 0.47717614119294033,
+     "etki": 0.012343644448195967,
+     "isaret": 1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 114,
+     "n_ayet": 6133,
+     "ozdes": false,
+     "duzey": "yok"
+    }
+   },
+   "bilgi": {
+    "H2": {
+     "tablo_disi": {
+      "karma": 37,
+      "belirsiz": 6,
+      "eksik": 0,
+      "AR": 23,
+      "E": 101,
+      "sifir": 0
+     },
+     "tablo": {
+      "1A": 83,
+      "1R": 29,
+      "2A": 173,
+      "2R": 22,
+      "3A": 87,
+      "3R": 7
+     },
+     "ton_kodu": "1 cemâl, 2 denge, 3 celâl",
+     "havuz_ayet": 401,
+     "havuz_sure": 58,
+     "ton_kismi": 73,
+     "etkin_sure": 15,
+     "etkin_ayet": 162,
+     "kucuk_hucre": false,
+     "birlesik": false
+    }
+   }
+  },
+  "11": {
+   "ad": "H3 örtüşme kolu 1",
+   "tetikleyici": false,
+   "test": {
+    "H3": {
+     "gozlenen": -0.015317493550173575,
+     "null_ortalama": 0.002581293477233126,
+     "null_2_5": -0.02658274012940175,
+     "null_97_5": 0.03537611605635325,
+     "sayim_buyuk_esit": 18388,
+     "P": 20000,
+     "p": 0.9194040297985101,
+     "p_iki_yonlu": 0.31738413079346034,
+     "etki": -0.015317493550173575,
+     "isaret": -1,
+     "bantli": 1668,
+     "merkez": 72,
+     "orta": 924,
+     "ceper": 672,
+     "muhurlu": 202,
+     "tabaka": 20,
+     "etkisiz_ayet": 87
+    }
+   }
+  },
+  "12": {
+   "ad": "H3 örtüşme kolu 2",
+   "tetikleyici": false,
+   "test": {
+    "H3": {
+     "gozlenen": 0.23395598847741517,
+     "null_ortalama": 0.02686601765509459,
+     "null_2_5": -0.01425474415703977,
+     "null_97_5": 0.06995961155822172,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 0.23395598847741517,
+     "isaret": 1,
+     "bantli": 1194,
+     "merkez": 159,
+     "orta": 1035,
+     "ceper": 0,
+     "muhurlu": 302,
+     "tabaka": 19,
+     "etkisiz_ayet": 10
+    }
+   }
+  },
+  "13": {
+   "ad": "H3 örtüşme kolu 3",
+   "tetikleyici": false,
+   "test": {
+    "H3": {
+     "gozlenen": 0.21014507361192303,
+     "null_ortalama": 0.06013742952943469,
+     "null_2_5": 0.024687376109554432,
+     "null_97_5": 0.0951613011604545,
+     "sayim_buyuk_esit": 0,
+     "P": 20000,
+     "p": 4.999750012499375e-05,
+     "p_iki_yonlu": 9.99950002499875e-05,
+     "etki": 0.21014507361192303,
+     "isaret": 1,
+     "bantli": 1656,
+     "merkez": 158,
+     "orta": 806,
+     "ceper": 692,
+     "muhurlu": 339,
+     "tabaka": 20,
+     "etkisiz_ayet": 10
+    }
+   }
+  },
+  "21": {
+   "ad": "H4 kısa sûreler dışarıda",
+   "tetikleyici": false,
+   "n_ayet": 6023,
+   "test": {
+    "H4": {
+     "gozlenen": 0.24232212938985156,
+     "null_ortalama": 0.22415153740735833,
+     "null_2_5": 0.18229305423078654,
+     "null_97_5": 0.2587696979031348,
+     "sayim_buyuk_esit": 3428,
+     "P": 20000,
+     "p": 0.17144142792860356,
+     "p_iki_yonlu": 0.3428828558572071,
+     "etki": 0.01817059198249324,
+     "isaret": 1,
+     "secilen_k": 2,
+     "atilan_bilesen": [],
+     "n_sure": 95,
+     "n_ayet": 6023
+    }
+   }
+  }
+ },
+ "kirilgan": {
+  "H1": {
+   "kirilgan": false,
+   "nedenler": []
+  },
+  "H4": {
+   "kirilgan": false,
+   "nedenler": []
+  }
+ }
+}
