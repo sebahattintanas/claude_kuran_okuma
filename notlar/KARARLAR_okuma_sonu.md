@@ -447,3 +447,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42n `karma` (40 ayet tekil / 47 tam; H2 tablosu dışında) — kullanıcı: "İi" → (ii) aday.**
       Betimleme: 40 karmanın 22'sinde 'azîz (çifti rahîm / ğaffâr / ğafûr / 'alîm …). Kapsam açık: Claude'un örneği "karma mühürlerde ad
       eşleşmesi; 'azîz'in çifti"ydi. `h4_ton_disi_muhur` (42l'de i) H4 için yerinde kalır; bu aday ayrı koldur.
+    - **42o `liste_disi_ilahi_cogul` (19 token; +34 göndergesi okunmamış `liste_disi_cogul_aday`) — kullanıcı: "İi" → (ii) aday.**
+      Betimleme: râhim 5, hâkim 3, râzık 2, kâdir 2, hâfız 2, fâ'il 2, hâsib 1, münzil 1, müntekim 1. Kapsam açık: Claude'un örneği
+      "önce 34 tokenin el okuması, sonra çoğul / ism-i tafdîl kapanışlar kolu"ydu. e_el değişmez.
