@@ -100,3 +100,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (`tablolar/nakarat_katmani.json`); ana analizde öbek tek birim, temsilci ilk tam ayet (99 ayet çıkar, 7'si
     mühürlü); duyarlılık: tekrarlar dahil, nakarat2, son geçiş temsilci. Mühür formülleri nakarat sayılmaz
     (`tablolar/muhur_formulleri.json`: 103 formül, 636 ayet). Ön-kayıt §8.14-1. Kalan 15 tanım kararı açık.
+
+26. **H1-H4 tanım kararları, tur 1 (2026-12-05; denetim 6 sonrası).** Ön-kayda §8.14'e toplu yazılacak.
+    - (6) H2 tablosu: celâl + denge KOŞULSUZ birleşir (2×2; ön-kayıttaki Not'un yorumu); iki ismi de celâl / denge
+      tarafında olan 15 karma mühür tabloya girer, cemâl içeren 25 karma dışarıda kalır — "Celâl+denge tarafına".
+    - (8) H3 null: mühür etiketi yalnız BANTLI ayetler arasında karıştırılır — "Yalnız bantlı ayetler".
+    - (10) H3 örtüşme kolunda 'kaybolma' = kolda tek yönlü p > 0,05 YA DA farkın işaret değiştirmesi; n ve etki
+      büyüklüğü raporlanır — "p > 0,05 ya da işaret değişimi".
+    - Yedi 'uygun' madde (2, 3, 4, 5, 7, 9, 12): kullanıcı "Tek tek bakalım" dedi; sırayla karara bağlanacak.
