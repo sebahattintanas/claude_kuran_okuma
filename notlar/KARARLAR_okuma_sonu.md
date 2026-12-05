@@ -450,3 +450,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42o `liste_disi_ilahi_cogul` (19 token; +34 göndergesi okunmamış `liste_disi_cogul_aday`) — kullanıcı: "İi" → (ii) aday.**
       Betimleme: râhim 5, hâkim 3, râzık 2, kâdir 2, hâfız 2, fâ'il 2, hâsib 1, münzil 1, müntekim 1. Kapsam açık: Claude'un örneği
       "önce 34 tokenin el okuması, sonra çoğul / ism-i tafdîl kapanışlar kolu"ydu. e_el değişmez.
+    - **42p `tartismali` (5 token; 3 kullanıcı kararı 25:59:17, 12:76:33, 6:127:3; 2 denetçi işareti 13:7:15 hâd, 10:25:5 selâm) — kullanıcı:
+      "İi" → (ii) aday.** Kapsam açık: Claude'un örneği "yorum ikiliği taşıyan esmâ tokenlerinin tek listede yeniden okunması"ydı;
+      25:59 (habîr, değil) ↔ 35:14 (habîr, ilâhî) gerilimi listeye girer. e_el ŞİMDİ DEĞİŞMEZ; değişirse yeni sürüm + sapma kaydı.

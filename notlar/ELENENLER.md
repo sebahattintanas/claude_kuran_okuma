@@ -119,3 +119,4 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 | `nakarat_sureler_arasi` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42m; örnek: sûreler arası tekrar ağı (aday 1040 ile) |
 | `karma` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42n; örnek: karma mühürlerde ad eşleşmesi ('azîz 22/40) |
 | `liste_disi_ilahi_cogul` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42o; önce 34 okunmamış token, sonra çoğul kapanışlar |
+| `tartismali` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42p; yorum ikiliği listesi (25:59 ↔ 35:14 dahil); e_el değişmez |
