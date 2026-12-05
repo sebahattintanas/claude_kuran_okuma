@@ -341,3 +341,19 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (k) **Koşu düzeni (nokta 8):** TANIM + betik SHA dondurma; yapay kip kelime–sûre ilişkisini baştan karıştırır, gerçek değer göstermez (md. 32 emsali); betik kelime başına sonuç basmaz; bağımsız denetçi → tek koşu → koşu sonrası denetim. — "Öneri gibi (Önerilen)".
     (l) **Nokta 11, 14, 15:** lemma kaynağı `morph.txt`, ilk LEM, NFC, tam dizge eşitliği, hareke varyantı birleştirilmez; Rab'daki 'efendi' anlamı (Yûsuf) kontrollerde de süzülmez, eşlik kabul edilir; ön-kayıt "körlük kısmen bozuk" etiketini taşır, kavm/kitap/yevm'in önceden anıldığı kaydedilir. — "Üçü de böyle (Önerilen)".
     Sonraki adım: ön-kayıt taslağı `notlar/ONKAYIT_h1_kontrol.md` → bağımsız denetim → betik + yapay kip → dondurma → tek koşu.
+
+38. **H1 kontrol ön-kaydı — denetim 15 sonrası kararlar (2026-12-05 akşam).** Denetim 15 (`ONKAYIT_h1_kontrol.md` taslağı):
+    "şu düzeltmelerle hazır"; KRİTİK: taslağa kullanıcı kararı olmadan `r_disi_lemma` dışlaması eklenmişti (ana oturumun hatası),
+    kolların tohum / P / havuzu tanımsızdı. Kullanıcı seçimleri:
+    (a) `r_disi_lemma` dışlaması çıkarılır; md. 37c listesine sadık kalınır. — "Çıkarılsın (Önerilen)".
+    (b) Gerçek koşuda lemma başına ρ̂ yalnız JSON'a yazılır (ekrana basılmaz). — "JSON'a yazılsın (Önerilen)".
+    (c) 'Rab var' / 'X var' (lafız dışlamasız) hüküm taşımayan kol olarak koşulur. — "Kol olarak koşulsun (Önerilen)".
+    (d) NV ve ADDR etiketli bölütler de dışlanır. — "İkisi de dışlansın (Önerilen)".
+    (e) Kollarda havuz ana analizden sabit. — "Ana analizden sabit (Önerilen)".
+    (f) Dışlanan lemmalar ayrı dosyaya: `tablolar/elenenler_h1_kontrol.json`, etiketler `kontrol_disi_lemma` ve `kontrol_esik_alti`;
+        H1-H4'ün dondurulmuş `tablolar/elenenler.json`'u değişmez. — "Ayrı dosya (Önerilen)".
+    (g) Üç ana oturum önerisi onaylandı: K < 19 → betik durur, kullanıcıya sorulur; j = Python `sorted()` NFC kod noktası sırası,
+        kol tohumu `default_rng([20261205, 5, kol, j])`, P = 20.000; regresyon kolu ağırlıksız, R hariç, kontrollerde
+        birini-dışarıda-bırak artığı. — "Üçü de onay (Önerilen)".
+    Denetçinin önerilen (8–13) düzeltmeleri ön-kayda işlendi: bölüt düzeyinde süzgeç; lemma sabitleri `z.ALLAH`/`z.RAB`/`z.SET`;
+    eşitlik toleransı 1e-9; ρ̂ gürültü sınırı ve z tanılaması; yapay kipte ekilmiş ρ doğrulaması; ρ̂ ölçek sabiti c (sırayı değiştirmez).
