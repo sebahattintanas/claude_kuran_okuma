@@ -305,3 +305,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kuralla korpus lemmalarına bağlanır (hayy, hâd); ton assert'i 187 / 274 / 122 / 47 / 6, eksik 0.
     - (c) **H2 kodu → "Bağımsız yeniden yazım"**: denetçi H2'yi TANIM'dan, ana oturumun kodunu kullanmadan yeniden yazar;
       iki sürüm yapay veride aynı sonucu veriyorsa onaylanır.
+
+34. **Dondurma (2026-12-05).** Bağımsız denetim 12: "DONDURULABİLİR"; H2'nin bağımsız yeniden yazımı ana betikle
+    yapay veride her noktada uyuştu. `betikler/esma_h14.py` (f94a41aa…) ve `notlar/TANIM_esma_h14.md` sürüm 2
+    (0d950981…) commit 8db50a3 üzerinde donduruldu; ön-kayıt §8.14-22. Koşu zamanı kullanıcı kararıdır.

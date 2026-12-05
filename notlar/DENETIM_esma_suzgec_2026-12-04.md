@@ -163,3 +163,11 @@ Denetçi gerçek etiketlerle hiçbir test koşmadı; yalnız `--yapay` kipi ve k
 - AYNI çıkanlar: 13 SHA; veri, mora sınırları, konum, bayraklar (Allâhümme a'ya girmiyor), sınıf, içerik bölütü, mühür, ton kuralı (bulgu 1 dışında), bant ve kol 11-13; p formülü, tohumlar, eşikler, hüküm kuralları; `tabakali_perm` / `uygula` (tabaka içi korunum, sızma yok, düzgünlük ki-kare ile); H1, H2 (üç OR formülü), H3, H4 (siluet sklearn ile 1e-16 farkla aynı); kollar, 'özdeş', 'kırılgan'.
 - KOS'ta ilk kez çalışacak yollar sınandı (kopyada zorlanarak): assert bloğu (düzeltmeyle geçer), `elenenler()`, birleşik H2, 'kırılgan' dalları.
 - Süre tahmini (2 çekirdek): toplam ≈ 20-25 dk; bellek < 1 GB.
+
+## Denetim 12 — dondurma adayı ve H2'nin bağımsız yeniden yazımı (HEAD 8db50a3; 2026-12-05)
+
+Hüküm: **DONDURULABİLİR.** KRİTİK ya da ORTA bulgu yok. Denetçi gerçek etiketlerle hiçbir test istatistiği üretmedi (zorlanmış KOS denemesinde `elenenler()` yan ürünü üç betimleyici sayım ekrana geldi: 700, 183, bantsız 4284).
+- Fark denetimi: dayanağı olmayan değişiklik yok; H2 hesabına ton eşlemesi dışında dokunulmamış; 690 ortak sayısal çıktı yaprağı yapay kipte birebir aynı.
+- Denetim 11 bulguları: 1, 2, 3, 5, 6, 7, 8 KAPANDI; 4 ("okunmaz" assert'i yalnız yorum), 9 (ara JSON H4'ten sonra), yapay koruma KISMEN; 10 bilerek AÇIK.
+- Bağımsız H2 (`betikler/denetim/h2_bagimsiz.py`): deterministik büyüklükler birebir; aynı permütasyon indeksleriyle birebir; bağımsız akışlarla dağılımca aynı (21 karşılaştırma, |z| ≤ 2,0); tam sayımla uyum; kenar durumları aynı. Tek görünür fark (ham KS p ≈ 0) 1 ulp'lik `np.log` ↔ `math.log` farkından; 1e-9 toleransla kaybolur.
+- TANIM'daki yazım kusurları ön-kayıt §8.14-22'de kayıtlı; dosyalara dokunulmadı.

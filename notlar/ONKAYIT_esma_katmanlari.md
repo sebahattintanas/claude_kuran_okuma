@@ -406,6 +406,19 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - H2 kodu dondurmadan sonra bağımsız denetçice tanımdan yeniden yazılıp yapay veride karşılaştırılır.
 - Geçerli tanım: `notlar/TANIM_esma_h14.md` sürüm 2.
 
+**8.14-22 DONDURMA — H1-H4 betiği ve birleşik tanım (2026-12-05; bağımsız denetim 12: "DONDURULABİLİR").**
+
+- Dondurulan commit: `8db50a3c6a2f94cdf68703cbf6f815a2226e2f6d`.
+- `betikler/esma_h14.py` SHA-256: `f94a41aa4c9d90c34dc9bcde10052362a513420733a52b5f657aac597f077b7b`
+- `notlar/TANIM_esma_h14.md` (sürüm 2) SHA-256: `0d95098118e3ef9fe9f3c2573526eb27c62b2729a3b5270a36774327585b59de`
+- Bağımsız H2 uygulaması (denetçinin yazdığı; md. 33c): `betikler/denetim/h2_bagimsiz.py` SHA-256 `13fda4f1c8cfdfefaec6418bdf17e908a65f4cf8901ca2645d472028f80695e3`. Yapay veride ana betikle karşılaştırma: havuz, 3×2 tablo, gözlenen ln(OR)'ler, §5 Notu tetiği, etkin örneklem, tablo dışı sayılar BİREBİR; aynı permütasyon indeksleriyle (gerçek koşu tohumu [20261205, 2, 0], parti 4000) sayım ve p'ler BİREBİR; bağımsız akışlarla null dağılımı dağılımca aynı; kenar durumlarının hepsinde uyum. Uyuşmazlık yok.
+- Fark denetimi (428a37e → 8db50a3): dayanağı olmayan değişiklik yok; H2 hesabına ton eşlemesi dışında dokunulmamış; H1 / H3 / H4 hesapları, parti boyları, tohum şeması, P değişmemiş (ortak 690 sayısal çıktı yaprağı yapay kipte birebir aynı). Ton eşlemesi reçeteyle birebir; ton 187 / 274 / 122 / 47 / 6 / 0, mühür 636 / 629.
+- Ortam: python 3.13.18 · numpy 2.5.3 · scipy 1.18.1 · 2 çekirdek. Süre tahmini 15-25 dk.
+- **Koşu komutu** (cwd = calisma; önce iki SHA doğrulanır ve `esma_h14_*.json`, `elenenler.json` dosyalarının bulunmadığı görülür): `sha256sum esma_h14.py TANIM_esma_h14.md && python3 esma_h14.py --kos 2>&1 | tee esma_h14_kosu.txt`
+- **Bilinen yazım kusurları (dosyalara dokunulmadan kayda geçer; hesabı etkilemez; denetim 12):** TANIM §4 Null'daki "(tablo toplamı permütasyona göre değişir)" olgusal olarak yanlıştır — sûre içi karıştırma ton sayılarını korur, H2a tablosunun toplamı sabittir; değişen tabloya giren ayet kümesi ve A / R sütun toplamlarıdır. TANIM §4'te "hüküm tek test üzerinden" ve §8'de "H2 birleşik hükmü" ifadeleri eski statüden kalmadır (H2 hükümsüz; §2.8 geçerli). TANIM §0'daki "(assert)" betikte yorum satırıdır (betik `esma_kayit.json`'ı hiçbir yerde açmaz). Betikte: `_meta.hukumsuz_testler` birleşik kipte de H2a / H2b yazar; kol 11-13 ve 21 kayıtlarında `ozdes` / `duzey` alanı yok; ara JSON dört ana test bittikten sonra yazılır (H4 sırasında çökülürse H1-H3 dosyada olmaz); yapay kip koruması modülün içe alınıp `veri()`'nin doğrudan test işlevlerine verilmesini engellemez; `tabakali_perm`'deki kuramsal yuvarlama (≈ 1e-28) bilerek bırakıldı.
+- Not: md. 33c'deki bağımsız yeniden yazım bu SHA üzerinde, dondurma kaydından hemen önce yapıldı; SHA değişmediği sürece geçerlidir.
+- Bu satırdan sonra betik ve tanım DEĞİŞMEZ. Koşu tektir; zamanı kullanıcı kararıdır. Çökme olursa ham çıktı saklanır ve bağımsız denetçiye bildirilmeden hiçbir şey değiştirilmez.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)
