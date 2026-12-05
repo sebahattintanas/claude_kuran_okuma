@@ -453,3 +453,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42p `tartismali` (5 token; 3 kullanıcı kararı 25:59:17, 12:76:33, 6:127:3; 2 denetçi işareti 13:7:15 hâd, 10:25:5 selâm) — kullanıcı:
       "İi" → (ii) aday.** Kapsam açık: Claude'un örneği "yorum ikiliği taşıyan esmâ tokenlerinin tek listede yeniden okunması"ydı;
       25:59 (habîr, değil) ↔ 35:14 (habîr, ilâhî) gerilimi listeye girer. e_el ŞİMDİ DEĞİŞMEZ; değişirse yeni sürüm + sapma kaydı.
+    - **42q `set_disi_esma` (sayılmadı; 'azîm 56:74/96, zü'l-celâl 55:27/78, hâdî 25:31 …) — kullanıcı: "İi" → (ii) aday.**
+      Kapsam açık: Claude'un örneği "önce tanım ve sayım; 42o ile birlikte '72 set dışı ilâhî adlar' kolu"ydu. Gözlem: üç örnekte ad ayet
+      sonunda (mühür konumu) ve Rab'la. Sayım yapılmadı.
