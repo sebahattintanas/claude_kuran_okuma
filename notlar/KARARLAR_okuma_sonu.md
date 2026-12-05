@@ -181,3 +181,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ve hipotez cümlesindeki karşıtlıktan hesaplanır — cemâl ↔ (celâl ve denge), A ↔ R; tablo 3×2 olarak kurulup
       raporlanır; "hücre < 5 ise birleştir" notu raporlanan tabloya uygulanır; 40 karma dışarıda. İki ayrı oran ya da
       ki-kare (sapma olurdu) SEÇİLMEDİ. Yanıt kısa olduğu için bu okuma §8.14 yazılırken kullanıcıya gösterilecek.
+    - (f) H2 güç kuralı (md. 27 (7)'deki "hücre < 5 ya da etkin örneklem < 10 sûre → test edilemedi") **KALDIRILDI** —
+      "1". H2 her durumda koşulur, p ve etki büyüklüğüyle raporlanır; küçük hücre için yalnız ön-kayıttaki birleştirme
+      uygulanır; etkin örneklem bilgi olarak verilir. md. 27 (7)'nin geri kalanı (yalnız tabloya girenler sûre içinde
+      karıştırılır; tek yönlü ana sonuç, iki yönlü yanında) geçerli.
+    - (g) "Kırılgan" tanımı SIKI okumaya çevrildi — "1": md. 27 (14a) GEÇERSİZ. Ana analizde yerel eşiği (0,0125) geçen
+      bir sonuç, ön-kayıtlı kollardan (tekrarlar dahil, nakarat2, e_oto, belirsiz → denge, e_suzgec) birinde eşiği
+      geçemiyorsa ya da etkinin işareti dönüyorsa 'kırılgan' etiketi alır; ana analizde geçemeyip bir kolda geçen
+      sonuç da aynı etiketi alır. md. 27 (14b, c) geçerli.
