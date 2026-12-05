@@ -192,3 +192,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - (h) H1 formülü — "Evet": R payı = YALNIZ R sınıfı (AR ayrı); payda = sûrenin ana analizdeki (tekilleştirilmiş)
       ayet sayısı; istatistik = ayet sayısıyla AĞIRLIKLI sûreler arası varyans, Σ n_s (p_s − p̄)² / Σ n_s. Sonuç
       cümlesinde zayıf null notu yer alır (md. 27 (12)).
+    - (i) H2 ayrıntıları — "1": log-odds oranında HER hücreye 0,5 eklenir, her zaman (gerçek tablo ve her permütasyon).
+      Bilgi (ön-kayıt §4.3'te zaten tanımlı, karar değil): `ton_kismi` mühürler gerçek tonlarıyla tabloya girer
+      ('azîz + hakîm' = celâl; 46 ayet) ve sayıları raporlanır; 'belirsiz → denge' kolunda 'azîz + hakîm' celâl + denge
+      karmasına dönüşür ve tablodan çıkar — raporda açıkça yazılır.
