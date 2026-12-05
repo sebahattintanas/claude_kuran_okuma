@@ -57,3 +57,19 @@ Soru: "Şimdi H1-H4 betikleri; 435 ekleri ve tanrısal 1P turu sonraya" önerisi
 5. **H3'te yapısal örtüşme:** çeper bandı = Rab kavramı = `r` bayrağı (975 token), H3 null'ı mühürü "aynı a/r durumu içinde" karıştırdığı için çeper bağımsız bilgi taşımaz. Merkez bandı = hüküm kavramı ⊃ 'hakîm' lemması (97 / 186), tipik mühür kapanışı; orta bantta ilim ⊃ ''alîm' (163 / 778), hidâyet ⊃ 'hâd'. Mühür bayrağını üreten token ayetin bandını da üretiyor → H3 totoloji riski taşır, tek başına yorumlanamaz. Öneri: yazıldığı gibi koş; koşudan önce örtüşme notu, doğrulayıcı olmayan ek kollar (esmâ / mühür tokenleri bant hesabından çıkarılarak; Rab çıkarılarak; 'abd çıkarılarak) ve yorum kuralı ilan edilsin.
 6. **Denetçinin önerdiği sıra:** sapma kayıtları → kullanıcı kararları (madde 3-5) → 1P protokolü → bütün betikler tek commit'te dondurma + ön okuma → koşu: önce Ek A (K0) + Ek C, sonra H1-H4 → yerel raporlama → 1P turu → Ek B K1-K3 → toplu testte nihai hüküm.
 7. Not: "≈2277 ayet" (1P eki taşıyan ayet) sayısı denetçinin kaba sayımıyla 1628; teyit edilecek.
+
+## Denetim 5 — nakarat envanteri ve tekilleştirme önerisi (HEAD 85ee3a0; 2026-12-05; yalnız sayım ve okuma)
+
+Hüküm: envanterin esmâ sonucu sağlam — **gerçek ayet nakaratında ilâhî esmâ yalnız Şuarâ'da** (26:9 … 191; 8 ayet, 16 token, 'azîz + rahîm). Betikte temsil hatası bulundu ve düzeltildi.
+
+- **H1 (düzeltildi):** `kel()` lemmasız bölütte biçim yerine POS etiketini kullanıyor, zamirleri ve mukattaayı tek etikete çökertiyordu. Düzeltilmiş sayılar: tam tekrar **28 öbek / 123 ayet / 95 ikinci-ve-sonraki geçiş** (önce 30 / 129 / 99); yakın tekrar 37 / 96; kapanış kalıbı 70 / 260 (esmâlı 26 / 80). Sahte öbekler: 42:1-2, 21:75/86, 37:119, 37:122.
+- **H2:** "en uzun kapanışa atama" öbekleri parçalıyor (öbek sayısı şişik, ayet sayısı doğru). **H3:** ayet başı ve / fe tam tekrarı bozuyor (37:27/50, 37:174/178, 94:5/6 kaçıyor). **H4:** 0,75 eşiği kısa ayette çalışmıyor, kırılgan (0,80 → 53 ayet; 0,60 → 223).
+- **Mühür formülleri:** 636 mühürlü ayet, 103 formül (ilâhî lemma dizisi). Aynı sûrede en az iki kez geçen formül: **306 ayet** (envanterin "83 / 80" sayısı eşik ürünü bir alt sınırdır). En sık: gafûr+rahîm 70 ayet / 30 sûre · alîm 55 / 27 · azîz+hakîm 46 / 26 · kadîr 38 / 25 · semî+alîm 32 / 17 · rahmân 32 / 10 · alîm+hakîm 27 / 12.
+- **Kaçanlar:** tek kelimesi değişen nakaratlar 92 ayet (Şuarâ 26:139, 158; Kamer 54:18; Sâffât 'selâmun alâ …' 37:79, 109, 120, 130) — ilâhî esmâ 1 (114:2). Ayet başı kalıpları 75 öbek / 316 ayet (esmâ kalıpta değil). **Sûreler arası tam ayet tekrarı 76 öbek / 178 ayet** — ön-kaydın ve nakarat3'ün 'sûre içi' tanımı bunları hiç görmüyor; ilâhî esmâ taşıyan 3 öbek / 7 ayet (39:1 = 45:2 = 46:2; 3:89 = 24:5; 59:1 = 61:1). Mukattaa sûre içinde yinelenmiyor.
+- **Rahmân nakaratı mühürü değil Rab sayımını şişiriyor:** sûredeki 35 Rab'lı ayetin 31'i nakarat. 56:74/96 'azîm' ve 55:27/78 'zü'l-celâl' set dışı.
+- **nakarat3 alanı:** yalnız sûre içi; tür 'tam' (kalıp ayetin tamamı, 146 ayet) ve 'ic' (4041 kayıt). 'ic' içeren her tekilleştirme okuması mühürü siler (1480 ayet / 268 mühürlü … 143 / 44).
+- **Seçenekler** (üçünde esmâ etkisi özdeş: çıkan mühürlü 7, hepsi Şuarâ; Rahmân 30 ayet):
+  S1 nakarat3 tür = 'tam' ve kalıbın sûredeki ilk geçişi değil → 103 ayet (ana oturumun sayımı 99; fark 'ilk geçiş' ayrıntısı, betikte sabitlenecek) — denetçinin tercihi: ön-kaydın andığı dondurulmuş alana dayanır, nakarat2 kolunun birebir karşılığı var.
+  S2 kelime dizisi birebir aynı ayetler → 95 ayet. S3 = S2 + en az 3 geçiş → 80 ayet.
+- **İlk geçişi tutma yanlılığı:** tutulan 28 ilk geçiş baş / orta / son = 14 / 10 / 4; çıkan 95 ayet 9 / 44 / 42. Öneri: temsilci kuralı önceden yazılsın; "son geçiş tutulur" duyarlılık notu.
+- Doğrulanamayan: geri çekilen 'son üç içerik lemması' kuralı denetçide 215 / 122, ana oturumda 206 / 116.

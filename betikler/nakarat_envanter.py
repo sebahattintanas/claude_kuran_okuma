@@ -2,13 +2,14 @@
 import json, collections, difflib
 import sys; sys.path.insert(0, "."); import esma_suzgec as z, esma_el
 ZAM = {'PRON','DEM','REL','T','LOC','COND','INTG'}
-def kel(s, a):                                    # ayetin kelime dizisi: kelime = bölüt lemmaları (lemma yoksa biçim)
-    return tuple('+'.join(z.lem(f) or p for p, f in g) for w, g in sorted(z.W[(s, a)].items()))
-F = {}
+F = {}; B = {}
 for l in open('morph.txt', encoding='utf-8'):
     p = l.rstrip('\n').split('\t')
     if len(p) >= 4:
-        k = tuple(map(int, p[0].split(':')[:3])); F[k] = F.get(k, '') + p[1]
+        k = tuple(map(int, p[0].split(':')[:3])); F[k] = F.get(k, '') + p[1]; B.setdefault(k, []).append(p[1])
+def kel(s, a):                                    # ayetin kelime dizisi: kelime = bölüt lemmaları; lemmasız bölütte harekesiz BİÇİM
+    # (denetim 5 H1 düzeltmesi: önceki sürüm lemmasız bölütte POS etiketini kullanıyor, zamirleri ve mukattaayı çökertiyordu)
+    return tuple('+'.join(z.lem(f) or z.isk(B[(s, a, w)][i]) for i, (p, f) in enumerate(g)) for w, g in sorted(z.W[(s, a)].items()))
 def metin(s, a, bas=None, son=None):
     ws = sorted(z.W[(s, a)]); ws = ws[bas:son]; return ' '.join(F[(s, a, w)] for w in ws)
 def ilahi(s, a): return [(w, L) for w, L in z.tokenlar(s, a) if esma_el.KARAR.get('%d:%d:%d' % (s, a, w)) == 'ilahi']
