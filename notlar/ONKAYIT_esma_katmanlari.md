@@ -388,6 +388,15 @@ Tam rapor: `notlar/DENETIM_esma_suzgec_2026-12-04.md`. Kritik bulgu yok; §8.7 s
 - **Düzeltme:** yapay kip artık sınıf, mühür, ton ve bant etiketlerini birbirinden BAĞIMSIZ karıştırıyor (yalnız marjinaller kalıyor); düzeltilmiş kipte beş testin p'leri 0,19 – 0,71 (P = 2.000).
 - **Sonuç:** H2a ve H2b'nin yönü ve kabaca büyüklüğü, H3 gibi, tek gerçek koşudan önce bilinmektedir. H3 zaten hükümsüzdür. H2a / H2b için: bu noktadan sonra H2 ile ilgili HİÇBİR tanım, eşik, kol ya da hüküm kuralı değiştirilemez; değiştirilirse sonuç doğrulayıcı sayılmaz. Tek koşunun p değerleri (gerçek sûre içi null) henüz görülmedi. Raporda H2'nin yanına "gözlenen etki koşudan önce görüldü (§8.14-20)" notu düşülür.
 
+**8.14-20a İhlal kaydına ekler (2026-12-05; bağımsız denetim 11'in istediği yazılı beyan — ana oturum).**
+
+- **Ekranda görülen satırların tamamı** (ihlal koşusu; `--yapay --P 2000 --PK 300`; beşli birlikte karışmış): H1 gözlenen 0,00176 · null 0,00168 · p 0,3378 (bilgisiz: sûre ataması karışık) — H2a gözlenen 1,49178 · null ortalaması 0,24916 · p 0,0004998 — H2b gözlenen 1,02146 · null ortalaması 0,31872 · p 0,0044978 — H3 gözlenen 0,20360 · null ortalaması −0,00028 · p 0,0004998 — H4 gözlenen 0,19837 · null 0,21910 · p 0,7221 (bilgisiz). Yani §8.14-20'de yazılanın ötesinde, H2a / H2b / H3 için **karışık sûre atamalı (yaklaşık global) null'a göre p'ler de görüldü**; 0,0004998 = P = 2.000'deki taban değerdir (1 / 2001). Bunlar ön-kayıtlı sûre içi null'ın p'leri değildir.
+- **§5 Notu:** ekrana H2a ve H2b satırlarının ayrı gelmesi, gerçek veride altı hücrenin de ≥ 5 olduğunu (birleştirmenin tetiklenmediğini) gösterdi.
+- **JSON dosyaları:** o koşunun `/tmp/esma_h14_yapay_ana.json` ve `_kollar.json` dosyaları (gerçek 3×2 tablo, havuz boyu, etkin örneklem, kolların gözlenen H2 değerleri) ana oturumca AÇILMADI, okunmadı; düzeltilmiş koşu üzerlerine yazdı.
+- **15:49:18'deki modül import'u:** düzeltilmiş yapay kipte H2 null ortalamasının neden sıfırdan farklı çıktığını anlamak için yapılan hata ayıklamadır; `yapay_karistir` (düzeltilmiş) uygulanmış veride hücre sayıları ve sûre içi korunum yazdırıldı (yapay tablo: 45 / 26 / 85 / 29 / 38 / 10; havuz 233). Gerçek etiketli veri hiçbir `h*` işlevine verilmedi.
+- **Görülen değerler hatalı ton eşlemesinden:** denetim 11 bulgu 1 — betik ton tablosunu D2 eşlemesinden geçirmiyordu (hayy, hâd); 3 mühür etkileniyor. Görülen 1,49 / 1,02 "betiğin o günkü H2'si"dir; TANIM'daki H2'den en çok 3 ayet farklı olabilir.
+- Zaman çizelgesi (denetim 11; commit ve dosya damgaları): TANIM commit'i 15:43:39 → betik dosyası ilk kez 15:48:01 → ihlal koşusunun çıktısı 15:48:25 → düzeltme 15:48:48 → commit 15:49:58. Tanım ihlalden önce yazılmış ve push edilmişti; bağımsız kanıt GitHub push zamanlarıdır.
+
 ## 9. Dondurma kaydı
 
 - dondurma tarihi: **2026-09-28** (sûre 33 tur sonu; okunan 2398 / 6236 ayet)
