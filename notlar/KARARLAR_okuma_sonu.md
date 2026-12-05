@@ -444,3 +444,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42m `nakarat_sureler_arasi` (76 öbek / 178 ayet; esmâlı 3 öbek / 7 ayet) — kullanıcı: "İi" → (ii) aday.**
       Kapsam açık: Claude'un örneği "sûreler arası tam tekrar ağı; aday 1040 ile birleşebilir"di. Döküm çıkarılmadı.
       Yan not: çalışma mealinde 39:1 ile 45:2 / 46:2 aynı Arapçaya farklı çeviri (tutarsızlık; düzeltme yapılmadı).
+    - **42n `karma` (40 ayet tekil / 47 tam; H2 tablosu dışında) — kullanıcı: "İi" → (ii) aday.**
+      Betimleme: 40 karmanın 22'sinde 'azîz (çifti rahîm / ğaffâr / ğafûr / 'alîm …). Kapsam açık: Claude'un örneği "karma mühürlerde ad
+      eşleşmesi; 'azîz'in çifti"ydi. `h4_ton_disi_muhur` (42l'de i) H4 için yerinde kalır; bu aday ayrı koldur.
