@@ -406,3 +406,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42c `nakarat_ic` (4041 kayıt / 2145 ayet; ayet içi kalıplar tekilleştirmeye girmedi) — kullanıcı: "ii" → (ii) aday.**
       Kapsam açık: Claude'un örneği "ayet içi kalıpların mühür formülleriyle örtüşmesinin betimlemesi"ydi; ön-kayıtta tanımlanır.
       Kalıp dökümü çıkarılmadı (`defter.json` klonda yok; pipeline koşulmadı).
+    - **42d `sinif_AR_E_0` (tekil AR 193 · E 134 · 0 3559; H2 tablosu dışında) — kullanıcı: "ii" → (ii) aday.**
+      Kapsam açık: Claude'un örneği "E (105 saf tonlu mühürlü) ve AR (25) mühürlülerinin ton dağılımı için ayrı kol"du; ön-kayıtta
+      tanımlanır. Bu ayetlerin ton dağılımı HESAPLANMADI (yalnız koşu çıktısındaki marjinal sayılar okundu).
