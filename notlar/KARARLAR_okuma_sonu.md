@@ -490,3 +490,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(g) Tohum ve akışlar — kullanıcı: "Uygun".** `numpy.random.default_rng([20261204, E, K, k, y])`; E: Ek A = 1, Ek B = 2, Ek C'nin
       birincil teste dönük kolu = 3; K: katman K0-K3 = 0-3; k: kavramın 35'lik dosyadaki sırası 0-34; y: geri 0, ileri 1, birincil ölçü 2.
       Duyarlılık kolları aynı akışı kullanır. Ek C'nin birincil kolu (§8.1 (ii)) kapıyla aynı 10.000 permütasyonla.
+    - **(h) Ek A test yönü — kullanıcı: "İki yönlü".** Kapı gibi p = 2 × min(p_alt, p_üst), (sayım + 1) / (P + 1); geri ve ileri ayrı p.

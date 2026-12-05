@@ -57,4 +57,5 @@ H1-H4 sonuçları bilinirken tanımlandı (§8.2 bulaşma notu geçerli). Sekiz 
 - **Ek C nakarat tanımı (43d):** yalnız `nakarat3` 'tam'; kelime düzeyi — iki sınır lafız tokeninin kendisi aynı kalıbın kelimeleri içinde.
 - **"Nakarat sınırlılar hariç" kolu (43e):** işaretli aralığın içindeki kavram tokenleri ölçümden, aynı kelimeler null havuzundan çıkar; kalan mesafeler yeniden hesaplanmaz.
 - **Bonferroni ailesi (43f) — SAPMA:** ikincil testler TEK aile, 280 test (Ek A K0 70 + Ek B K1-K3 210); eşik 0,05 / 280. Bu eşik 10.000 permütasyonla ulaşılamaz olduğundan ikincil testlerde permütasyon **100.000** (§1'den artış yönünde sapma). Duyarlılık kolları paydaya girmez; global paydaya girmez.
+- **Test yönü (43h):** iki yönlü, kapı gibi; geri ve ileri ayrı p.
 - **Tohum (43g):** `default_rng([20261204, E, K, k, y])` (E: A 1, B 2, C-birincil 3; K: 0-3; k: 0-34; y: geri 0, ileri 1, birincil 2). Ek C'nin birincil kolu kapıyla aynı 10.000 permütasyonla.
