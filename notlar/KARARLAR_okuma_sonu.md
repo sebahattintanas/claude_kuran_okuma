@@ -430,3 +430,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42k `kapanis_kalibi_esmasiz` (44 öbek / 180 ayet; nakarat sayılmadı, veride) — kullanıcı: "İi" → (ii) aday.**
       Kapsam açık: Claude'un örneği "42f ve 42g ile tek kol: bütün kapanış formülleri içinde mühürün payı"ydı. Döküm çıkarılmadı;
       denetim 5'e göre öbek sayısı "en uzun kapanışa atama" yüzünden şişik olabilir.
+    - **42 usul eki (22:04) — kullanıcı: "Bunları örnek ayet meal ve Arapça ile sor seni kararsız bırakanlar ile".** Kalan etiketlerde
+      Claude açık gördüklerine öneri yazar (kullanıcı toplu onaylar ya da değiştirir); kararsız kaldıklarını tek tek, örnek ayetin
+      Arapçası ve meali ile sorar. Meal kaynağı `notlar/okuma_metni.json` (Claude'un çalışma çevirisi; Diyanet DEĞİL); Arapça
+      `veri/kuran_veri.json` (x:1'e eklenmiş besmele gösterimde atılır).
