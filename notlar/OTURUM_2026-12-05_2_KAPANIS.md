@@ -43,3 +43,8 @@
   `KARARLAR_okuma_sonu.md`'ye (**sıradaki madde 42**); ön-kayıtsız her bakış "keşif" etiketi taşır.
 - İlk okunacaklar: bu dosya → `OTURUM_2026-12-05_KAPANIS.md` → `KARARLAR_okuma_sonu.md` md. 35–41 → `ELENENLER.md` →
   `TAM_OKUMA_SONU_LISTESI.md`.
+
+## Ek (2026-12-05 21:45) — depo durumu güncellendi
+Kullanıcının isteğiyle depo oturuma itme yetkisiyle eklendi ve commit'ler doğrudan `main`'e itildi (a93a947 → 35509e6,
+ileri sarma). Yukarıdaki "Depo durumu" bölümü artık geçersiz: zip'in elle yüklenmesi GEREKMEZ. Yeni oturum taze klonda bu
+dosyayı ve `KARARLAR_okuma_sonu.md` md. 41'i doğrudan bulur.
