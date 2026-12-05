@@ -121,3 +121,6 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 | `liste_disi_ilahi_cogul` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42o; önce 34 okunmamış token, sonra çoğul kapanışlar |
 | `tartismali` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42p; yorum ikiliği listesi (25:59 ↔ 35:14 dahil); e_el değişmez |
 | `set_disi_esma` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42q; 42o ile '72 set dışı ilâhî adlar' kolu; önce tanım + sayım |
+| `r_disi_lemma` | (i) yerinde kalsın (a) · O2 (b) → (ii) aday | 42r; sahte Rab taraması ('efendi' rabb: 12:41, 12:42, 12:23?) |
+
+**Yeniden okuma tamam (42 sonucu):** (i) 24 · (ii) 17 · (iii) 1. Adaylar yalnız işaret; açılmaları kullanıcı kararıyla, yeni ön-kayıtla.

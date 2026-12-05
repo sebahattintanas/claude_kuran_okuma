@@ -456,3 +456,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42q `set_disi_esma` (sayılmadı; 'azîm 56:74/96, zü'l-celâl 55:27/78, hâdî 25:31 …) — kullanıcı: "İi" → (ii) aday.**
       Kapsam açık: Claude'un örneği "önce tanım ve sayım; 42o ile birlikte '72 set dışı ilâhî adlar' kolu"ydu. Gözlem: üç örnekte ad ayet
       sonunda (mühür konumu) ve Rab'la. Sayım yapılmadı.
+    - **42r `r_disi_lemma` + O2 — kullanıcı: "A için i , b için ii".**
+      (a) Rab lemması dışındaki akraba lemmalar (rabbâniyyûn 3, ribbiyyûn 1, rabâib 1; hiçbiri Allah'ı göstermez) → (i) yerinde kalsın.
+      (b) O2 — Rab lemması içindeki 'efendi' anlamlı rabb (12:41 R, 12:42 R, 12:23 AR tartışmalı; 12:50 ikisini de taşır, R doğru) →
+      (ii) aday: sahte Rab'ların bütün korpusta taranması. Dondurulmuş r tanımı (LEM) DEĞİŞMEZ; O2 onarımı `TAM_OKUMA_SONU_LISTESI`'nde
+      ayrıca durur.
+    - **42 sonucu (ELENENLER yeniden okuması TAMAM, 22:17).** 41 kayıt: (i) 24 · (ii) aday 17 · (iii) 1. Adaylar yalnız işarettir;
+      hiçbiri açılmadı, hiçbir veri / e_el / dondurulmuş dosya değişmedi. Aday aileleri (Claude'un gruplaması, kullanıcı onayı yok):
+      kapanış formülleri (42e, f, g, h, k, n) · esmâ tanımının sınırı (42o, p, q) · sûreler arası (42i, m) · yapısal profiller
+      (42b, c, d, j) · köksüz kelimeler (42a) · sahte Rab (42r-b).
