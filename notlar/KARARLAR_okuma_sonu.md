@@ -515,3 +515,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     düzeltildi). Dondurulan: `betikler/ek435_AC.py` SHA-256 1b188044757ea4a859a20231e57bfd5d9b3b364fc52e4303ed8af1ba62bae8af; `notlar/ONKAYIT_435_ek.md` (bu madde yazılmadan önceki hâli)
     SHA-256 161febae1a6947dce2e89a56488aa0a674148ece21053f5ac5cbac600c39589b. Koşu: `cd calisma && python3 ek435_AC.py --kos` (tek koşu; P = 100.000 Ek A, 10.000 Ek C birincil). Ek B (K1-K3)
     1P turundan sonra. Koşudan sonra bağımsız denetim.
+    - Koşu yapıldı (2026-12-05 20:12–20:17Z, 308 sn); sonuç `ONKAYIT_435_ek.md` §8.4; koşu sonrası bağımsız denetim (20) bekliyor.
