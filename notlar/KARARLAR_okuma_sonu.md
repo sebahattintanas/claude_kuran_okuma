@@ -315,3 +315,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     **H4 desteklenmedi** (p = 0,519). Hükümsüzler: H2a p = 0,033, H2b p = 0,0102 (ikisi de yerel eşiğin üstünde);
     H3 ana analizde p = 0,0000024 ama esmâ tokenleri çıkarılınca etki kayboldu (fark −0,015; p = 0,92) → tanımsal
     örtüşme. Çıktılar `ciktilar/esma_h14_*.json`, `tablolar/elenenler.json`. Koşu sonrası bağımsız denetim yapılacak.
+
+36. **H1 sonrası keşif ve işaretli kontrol sorusu (2026-12-05).** Kullanıcı: "Kontrol sorusunu işaretle bakacağız ama
+    önce ; AR ve A içinde baksak mı". (a) Kontrol sorusu (aynı dengesizlik kavm, kitap, yevm gibi sık kelimelerde de
+    var mı; H1 Rab'a özgü mü) `notlar/KESIF_h1_sonrasi.md` §1'e **BEKLİYOR** olarak işlendi; koşulmadı. (b) H1 ölçüsü
+    A, AR, E, 0 ve birleşik bayraklara keşif olarak uygulandı (ön-kayıtlı değil, hükümsüz): fazla-yayılım beş sınıfın
+    hepsinde var (oran R 2,62 · A 2,94 · AR 1,42 · E 3,69 · 0 1,84); ayrıntı aynı notun §2-§3'ünde.
