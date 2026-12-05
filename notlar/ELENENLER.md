@@ -92,3 +92,27 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 | `h2_etkisiz_sure` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42i; örnek: H2'nin sûreler arası bileşeni (kör değil) |
 | `icerik_kelimesiz` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42j; örnek: fiil / zamirle ilâhî gönderge |
 | `kapanis_kalibi_esmasiz` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42k; örnek: 42f + 42g ile kapanış formülleri ailesi |
+| `besmele` | (i) yerinde kalsın | 42l toplu onay |
+| `nakarat_tekrar` | (i) yerinde kalsın | 42l toplu onay |
+| `nakarat_yakin` | (i) yerinde kalsın | 42l toplu onay |
+| `alt_sinif` | (i) yerinde kalsın | 42l toplu onay |
+| `suzgec` | (i) yerinde kalsın | 42l toplu onay |
+| `kisa_sure_h4` | (i) yerinde kalsın | 42l toplu onay |
+| `ton_belirsiz` | (i) yerinde kalsın | 42l toplu onay |
+| `h4_ton_disi_muhur` | (i) yerinde kalsın | 42l toplu onay |
+| `kapi_disi_kavram` | (i) yerinde kalsın | 42l toplu onay |
+| `ton_disi_token` | (i) yerinde kalsın | 42l toplu onay |
+| `h3_etkisiz_tabaka` | (i) yerinde kalsın | 42l toplu onay |
+| `geri_alinan_karar` | (i) yerinde kalsın | 42l toplu onay |
+| `gelistirme_disi_6` | (i) yerinde kalsın | 42l toplu onay |
+| `payda_disi_test` | (i) yerinde kalsın | 42l toplu onay |
+| `kapi_dilim_kollari` | (i) yerinde kalsın | 42l toplu onay |
+| `h2_tek_oran` | (i) yerinde kalsın | 42l toplu onay |
+| `h3_dogrulayici_statu` | (i) yerinde kalsın | 42l toplu onay |
+| `h4_sabit_bilesen` | (i) yerinde kalsın | 42l toplu onay |
+| `h2_korluk` | (i) yerinde kalsın | 42l toplu onay |
+| `h2_dogrulayici_statu` | (i) yerinde kalsın | 42l toplu onay |
+| `allahumme` | (i) yerinde kalsın | 42l toplu onay |
+| `edim_mekanik_kol` | (i) yerinde kalsın | 42l toplu onay |
+| `edim_hipotezi` | (i) yerinde kalsın | 42l toplu onay |
+| `aday435_ekleri` | (iii) ertele | 42l; Bekleyen 3 |

@@ -434,3 +434,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Claude açık gördüklerine öneri yazar (kullanıcı toplu onaylar ya da değiştirir); kararsız kaldıklarını tek tek, örnek ayetin
       Arapçası ve meali ile sorar. Meal kaynağı `notlar/okuma_metni.json` (Claude'un çalışma çevirisi; Diyanet DEĞİL); Arapça
       `veri/kuran_veri.json` (x:1'e eklenmiş besmele gösterimde atılır).
+    - **42l Toplu onay — Claude'un öneri listesine kullanıcı: "Evet".**
+      (i) yerinde kalsın: `besmele`, `nakarat_tekrar`, `nakarat_yakin`, `alt_sinif`, `suzgec`, `kisa_sure_h4`, `ton_belirsiz`,
+      `h4_ton_disi_muhur` (karma kararına bağlı), `kapi_disi_kavram`, `ton_disi_token`, `h3_etkisiz_tabaka`, `geri_alinan_karar`,
+      `gelistirme_disi_6`, `payda_disi_test`, `kapi_dilim_kollari`, `h2_tek_oran`, `h3_dogrulayici_statu`, `h4_sabit_bilesen`,
+      `h2_korluk`, `h2_dogrulayici_statu`, `allahumme`, `edim_mekanik_kol`, `edim_hipotezi` (ikisi zaten aday statüsünde).
+      (iii) ertele: `aday435_ekleri` (Bekleyen 3).
+      Kararsız (tek tek sorulacak): `nakarat_sureler_arasi`, `karma`, `liste_disi_ilahi_cogul`, `tartismali`, `set_disi_esma`, `r_disi_lemma`.
