@@ -98,6 +98,7 @@ kabul edilmez.
   H1-H4'ü değiştirmez). SONUÇ: mekanik ölçütle p = 0,021 (κ = 0,65, ölçüt yetersiz); bağımsız el etiketiyle
   p = 0,121 — **aday, doğrulanmadı**. Yan ürün: sûre 1 ve 9–32'nin 804 esmâ el kararı
   (`yamalar/esma_dogrulama/`; 2026-12-04'te `esma_kayit.json`'a işlendi — ön-kayıt §8.8). Kararlar: `notlar/KARARLAR_okuma_sonu.md`.
+  **T1 SONUÇ (2026-12-05, tek koşu; `ONKAYIT_esma_katmanlari.md` §8.15, §8.15a):** H1 desteklendi (p = 0,0000024; yalnız sûreler arası değişkenlik olarak okunur), H4 desteklenmedi (p = 0,52); H2a (p = 0,033), H2b (p = 0,0102) ve H3 hükümsüz — H3'ün etkisi tanımsal örtüşme. Aday 435 ekleri ve tanrısal 1P turu açık.
 - **T2. Aday havuzu** — `bulgular/aday_bulgular.json`: 1042 kayıt (1034 numaralı, numara 1–1042; 8 numarasız). Toplu test Bonferroni
   düzeltmesiyle; motive eden gözlem kendi testinden dışlanır. Sûre 2–8 yeniden okumasında yeni numara
   açılmadı (AX_* setleri boş).

@@ -171,3 +171,12 @@ Hüküm: **DONDURULABİLİR.** KRİTİK ya da ORTA bulgu yok. Denetçi gerçek e
 - Denetim 11 bulguları: 1, 2, 3, 5, 6, 7, 8 KAPANDI; 4 ("okunmaz" assert'i yalnız yorum), 9 (ara JSON H4'ten sonra), yapay koruma KISMEN; 10 bilerek AÇIK.
 - Bağımsız H2 (`betikler/denetim/h2_bagimsiz.py`): deterministik büyüklükler birebir; aynı permütasyon indeksleriyle birebir; bağımsız akışlarla dağılımca aynı (21 karşılaştırma, |z| ≤ 2,0); tam sayımla uyum; kenar durumları aynı. Tek görünür fark (ham KS p ≈ 0) 1 ulp'lik `np.log` ↔ `math.log` farkından; 1e-9 toleransla kaybolur.
 - TANIM'daki yazım kusurları ön-kayıt §8.14-22'de kayıtlı; dosyalara dokunulmadı.
+
+## Denetim 13 — koşu sonrası (HEAD 88f8ff0; 2026-12-05)
+
+Hüküm: **koşu GEÇERLİ; sonuç kaydı şu düzeltmelerle geçerli** (KRİTİK yok; ORTA iki — ikisi de §8.15'e eklenecek cümle; sayı ve hüküm değişmez). Ayrıntı ön-kayıt §8.15a.
+- Bütünlük TEMİZ: betik / tanım SHA'ları, `_meta`, 13 girdi SHA'sı, çıktıların bayt eşitliği; tek koşu (17:16:31 → 17:39:07 +03); ikinci gerçek koşu izi yok.
+- Yeniden üretim TEMİZ: bağımsız tam koşu 155 + 628 sayısal yaprağı birebir üretti; H1-H4 ayrıca denetçinin kendi koduyla doğrulandı.
+- ORTA (C1): H2b iki kolda yerel eşiğin altında (e_oto 0,0035; belirsiz → denge 0,0098) — "her iki testte de geçmiyor" yalnız ana analiz için doğru. ORTA (D1): H3'ün zorunlu körlük cümlesi §8.15'te eksikti.
+- DÜŞÜK: H2b ana p = 0,0102 sınırda (MC aralığı 0,0099 – 0,0105); H3 iki yönlü p ve özdeş kollar yazılmamıştı; "ibarettir" → "açıklanır"; H2'de "gösterilemedi" tonu (48 sûrede karıştırma etkisiz); ELENENLER.md'de doldurulabilecek satırlar; bayat kayıtlar (README, TAM_OKUMA_SONU_LISTESI T1, ön-kayıt başlığı).
+- H1 betimleyici ayrıştırma (ön-kayıtlı değil): etki yaygın; 10 sûre çıkınca 1,69 (p = 0,0001); Mekkî / Medenî sabitlenince 1,57; Rahmân ya da kısa sûrelerden gelmiyor.

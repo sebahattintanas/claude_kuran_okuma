@@ -1,6 +1,6 @@
 # ÖN-KAYIT — Esmâ katmanlarına göre dikey sınıflandırma
 
-**Durum:** TASLAK. Ölçüm yapılmadı.
+**Durum:** TASLAK. Ölçüm yapılmadı. *(Bu satır dondurma öncesinden kalmadır. Güncel durum, 2026-12-05: donduruldu (§9); H1-H4 tek koşuyla yapıldı — sonuç §8.15 ve §8.15a.)*
 **Yazıldığı an:** okuma 2.325 / 6.236 ayet (%37,3), Secde (32) tamam.
 **Uygulama zamanı:** Tam okuma bittikten sonra. Tur sonu toplu testle birlikte yapılır.
 **Dondurma:** İlk çalıştırmada repo commit hash'i ve `esma_listesi.json` SHA-256'sı bu dosyanın sonuna yazılır. O andan sonra tanım, eşik ve hipotez değişmez. Her değişiklik §8'e sapma olarak kaydedilir.
@@ -442,6 +442,18 @@ Betik `esma_h14.py` (f94a41aa…) ve tanım `TANIM_esma_h14.md` sürüm 2 (0d950
 **Özet.** Beş testten hüküm alan ikisi: H1 desteklendi (zayıf null sınırıyla), H4 desteklenmedi. H2a, H2b ve H3 hükümsüzdür; H2'de sûre içi etki yerel eşiği geçmedi, H3'ün etkisi tanımsal örtüşmedir. Global payda 1040; test sayısı 5.
 
 Dipnot: Fâtiha 1:1 (besmele) ön-kayıt §3 gereği ayet olarak sayıldı: A sınıfı, mühürlü (rahmân + rahîm). Öteki 112 besmele sayılmadı.
+
+### 8.15a Koşu sonrası bağımsız denetim (denetim 13) ve §8.15'e ekler (2026-12-05)
+
+Denetim hükmü: **koşu GEÇERLİ; sonuç kaydı şu eklerle geçerli.** Betik ve tanım dondurma commit'inden beri değişmemiş; çıktı `_meta`'sı, 13 girdi SHA'sı ve çıktı dosyaları tutarlı; tek koşunun izi var, ikinci gerçek koşu yok. Denetçi dondurulmuş betiği kendi kopyasında tam koştu: ana çıktının 155, kol çıktısının 628 sayısal yaprağı (süre alanı dışında) BİREBİR aynı. Bağımsız hesaplar: H1 gözlenen değeri betik kullanılmadan son haneye kadar aynı (kendi 40.000 permütasyonunda null'ın en büyüğü 0,002918 < gözlenen 0,004854); H2 `h2_bagimsiz.py` ile tablo, ln(OR)'ler ve p'ler aynı (0,0339 / 0,0102); H3 ve kolları aynı; H4 silueti sklearn ile aynı (0,2180054; kümeler 77 / 37). Hükümler kurallara uygun. Hiçbir sayı ya da hüküm değişmez; aşağıdakiler §8.15'e EKLENİR:
+
+- **H3 zorunlu körlük cümlesi (TANIM §5; §8.15'te eksikti):** H3'ün gözlenen yönü tanım kararlarından önce biliniyordu; koşudan önce görülen fark (0,204; §8.14-20) gerçek koşuyla aynı çıktı (0,20360). H3'ün iki yönlü p'si 0,0000048. H3'te nakarat2 ve belirsiz → denge kolları ana analizle özdeştir. Kol 1'de karıştırmanın etkisiz kaldığı ayet 87 / 1668.
+- **H2b'nin sunumu (düzeltme):** "her iki testte de yerel eşiği geçmiyor" yalnız ANA analiz için doğrudur. H2b ana p = 0,0102 eşiğin **hemen üstündedir** (sayım 4.298; eşik için ≤ 4.199 gerekirdi; Monte Carlo %95 aralığı ≈ 0,0099 – 0,0105; özgün §6 eşiği 0,0125 ile geçerdi — 0,01'e sıkılaştırma koşudan önce yazılmıştı, §8.14-17b). İki kolda H2b eşiğin ALTINDADIR: e_oto p = 0,0035; belirsiz → denge p = 0,0098. **H2 hüküm alsaydı H2b 'kırılgan' etiketi alırdı.** H2a hiçbir kolda eşiği geçmez.
+- **H2'nin yorumu (ton düzeltmesi):** havuzdaki 64 sûrenin 48'inde (284 ayet) karıştırma etkisizdir, 33 sûre yalnız A sınıfı taşır; sûre içi null'ın yüksek ortalaması kısmen mekaniktir. Etkin 16 sûrede ham ln(OR) 1,58 / 1,35'tir. Doğru ifade "sûre içinde ilişki yok" değil, **"16 sûre / 169 ayetlik güçle gösterilemedi"**dir. H2a ve H2b aynı cemâl grubunu kullanır; bağımsız değildir.
+- **H3'ün yorumu:** §8.15'teki "… üretmesinden ibarettir" ifadesi yerine "… üretmesiyle açıklanır" okunur. Kol 1'in null aralığı [−0,027; +0,035]: ≈ 0,04 üstü bir fark görülürdü; kayıp güç kaybından değil (merkez ∧ mühürlü ayet 89'dan 6'ya düşer).
+- **H4 yorum notları** (§8.14-9) H4 desteklenmediği için hükümsüz kalır.
+- **H1 — betimleyici ayrıştırma (ÖN-KAYITLI DEĞİL; denetçinin kendi koduyla, P = 20.000):** etki yaygındır, birkaç sûreye dayanmaz. En çok katkı yapan 1 / 3 / 5 / 10 / 20 sûre çıkarılınca gözlenen / null 2,51 / 2,35 / 2,09 / 1,69 / 1,30 (p: taban, taban, taban, 0,0001, 0,026). Tabakaya Mekkî / Medenî eklenince 1,57 (p taban); yalnız Mekkî 1,71; yalnız Medenî 2,20 (p = 0,0027). Sûre boyuna göre: ≤ 20 ayet 1,08 (p = 0,32) · 21-60 ayet 2,03 · > 60 ayet 4,56. İlk on katkı (R / n): İsrâ 28/111, Kehf 26/109, A'râf 41/205, Nisâ 2/176, Secde 9/30, Tevbe 1/129, Hûd 24/123, Sebe 13/54, Cin 8/28, Nûr 0/64 (toplam %47); varyansın %58'i R'si yüksek, %42'si R'si düşük sûrelerden. Rahmân'ın katkısı yoktur (tekilde 5/47 ≈ p̄); tekilleştirme tutucu yöndedir. Mekkî / Medenî farkı varyansın %16,5'idir. **Bu bakış §8.15'teki sınırı kaldırmaz:** null zayıftır; kontrol korpusu olmadan sonuç yalnız sûreler arası değişkenliktir.
+- `tablolar/elenenler.json` tutarlı (bantsız 4307).
 
 ## 9. Dondurma kaydı
 

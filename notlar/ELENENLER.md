@@ -63,3 +63,7 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 Ek (md. 31c): `aday435_ekleri` — Ek A, Ek B, Ek C ve tanrısal 1P turu H1-H4'ten sonraya bırakıldı (kol; `ONKAYIT_435_ek.md` §8.2).
 Ek (md. 32): `h2_korluk` — H2a / H2b'nin gözlenen etkisi tek koşudan önce görüldü (ön-kayıt §8.14-20); test koşulur, raporda not düşülür.
 Ek (md. 33): `h2_dogrulayici_statu` — H2a / H2b hükümsüz (ön-kayıt §8.14-21); test koşulur ve raporlanır. Doğrulayıcı hüküm alan testler yalnız H1 ve H4.
+
+## Koşu sonrası doldurulan sayılar (2026-12-05; `tablolar/elenenler.json` ve `ciktilar/esma_h14_*.json`; denetim 13)
+
+`h2_etkisiz_sure` = 48 sûre / 284 ayet (etkin 16 sûre / 169 ayet) · `h3_etkisiz_tabaka` = 13 ayet (kol 1'de 87) · `h4_sabit_bilesen` = 0 · `sinif_AR_E_0` içindeki saf tonlu mühürlüler = AR 25, E 105, 0 sınıfı 0 · `bantsiz` = 4307 (tekil; tam korpusta 4360) · H2 havuzu dışındaki mühürlü ayet 176 (= 629 − 453).
