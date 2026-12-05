@@ -415,3 +415,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42f `muhur_eoto_fazla` (700 ayet, tam korpus; lemma eşlemesiyle mühürlü görünüp e_el ile mühürsüz) — kullanıcı: "İi" → (ii) aday.**
       Betimleme: üreten lemmalar mü'min 118, mübîn 117, âhir 93, evvel 61 …; sınıf 0 410 · A 196 · R 67 · AR 22 · E 5.
       Kapsam açık: Claude'un örneği "42e ile tek kol: esmâ biçimli ama ilâhî olmayan kapanışlar"dı; ön-kayıtta tanımlanır.
+    - **42g `ayet_basi_kalibi` (75 öbek / 316 ayet; nakarat sayılmadı, veride) — kullanıcı: "İi" → (ii) aday.**
+      Kapsam açık: Claude'un örneği "ayet başı ve kapanış kalıplarının birlikte betimlemesi; `kapanis_kalibi_esmasiz` ile birleşebilir"di.
+      Kalıp dökümü çıkarılmadı.
