@@ -324,3 +324,20 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     *Ek (Denetim 14):* oranlar sınıflar arasında karşılaştırılamaz; göstergeler bağımlıdır ('0' yayılımı büyük ölçüde
     A'nın aynası) — notun §4'ü. Keşif H1 hükmünü değiştirmez. Özgün keşif betiği kaydedilmemişti; yeniden üretim
     betiği `betikler/denetim/kesif_h1_siniflar_denetim.py`.
+
+37. **H1 kontrol sorusu — tanım kararları, tur 1 (2026-12-05 akşam; denetçi okuması önce, kullanıcı seçimi sonra).**
+    Denetçi `KESIF_h1_sonrasi.md` §4'teki 8 noktaya 7 ek nokta (9–15) ekledi; kelime dağılımına bakılmadı (körlük korunuyor).
+    (a) **Hedef (nokta 3):** R (Rab var, lafız yok); kontrol kelimelerine aynı dışlama: 'X var, lafız yok'. 'Rab var' / 'X var' ikincil kol olabilir. — kullanıcı seçimi "R + aynı dışlama (Önerilen)".
+    (b) **Birim (nokta 2):** lemma, yalnız isim (N) bölütleri — H1'deki `r` tanımıyla eşlik. — "Lemma, yalnız isim (Önerilen)".
+    (c) **Özel adlar (nokta 10):** PN kontrol havuzundan dışlanır. Her durumda dışlananlar: Rab, lafız, Allâhümme, 72 esmâ lemması, işlev kelimeleri; hepsi ELENENLER'e `kontrol_disi_lemma` etiketiyle betik çıktısı olarak yazılacak. — "PN dışlansın (Önerilen)".
+    *Yapısal sayım (ana oturum, kelime adı ve dağılım yok; ham morph N, PN-dışı, ilk LEM NFC, lafız dışlaması ve tekilleştirme uygulanmadan):* 3164 lemma; ayet-varlık ≥600: 5 · ≥300: 13 · ≥200: 24 · ≥100: 52 · ≥50: 113. R'nin 629'una yakın sıklıkta isim neredeyse yok; denetçi 1/9/4'ü buna göre yeniden değerlendirdi.
+    (d) **Havuz ve K (nokta 1, 9):** aynı tanımla (N, PN-dışı, Rab/esmâ/lafız/işlev dışı, lafız dışlamalı, tekil 6133 ayet) en az 50 ayette geçen BÜTÜN lemmalar; K kurala bağlı, koşuda kesinleşir; en küçük p = 1/(K+1). — "50+ ayetin hepsi (Önerilen)".
+    (e) **Birincil ölçü (nokta 4):** ρ̂ = (V_gözlenen − null ort.) / (p̄(1−p̄)) (beta-binom altında sûre içi korelasyon tahmini); p_sıra = (#{kontrol ρ̂ ≥ ρ̂_R} + 1) / (K + 1). Kol: log oran ~ log sıklık regresyon artığının sırası. Tanılama (yalnız rapor): ρ̂ ile log sıklık Spearman. — "ρ̂ sırası (Önerilen)".
+    (f) **A koşullaması (nokta 7):** lafız dışlaması yeter; ana analiz H1'in 15 tabakasıyla; lafız bayrağıyla 30 tabakalı null yalnız duyarlılık kolu. — "Dışlama yeter, ek kol (Önerilen)".
+    (g) **Karar kuralı (nokta 5):** p_sıra ≤ 0,05 → "Rab, sıklığı karşılaştırılabilir isimlerden daha fazla sûre-yığılması gösteriyor"; değilse → "H1'in yayılımı Rab'a özgü olarak ayırt edilemedi; sûrelerin söz dağarcığı farkıyla uyumlu" ('eşdeğer' denmez). — "0,05 ve bu iki cümle (Önerilen)".
+    (h) **P ve tohum (nokta 13):** kelime başına P = 20.000; R aynı P ile yeniden hesaplanır (H1'in değeri kullanılmaz); tohum `default_rng([20261205, 5, j])`, j = kelime sırası. — "Öneri gibi (Önerilen)".
+    (i) **Veri ve kollar (nokta 12):** tekil 6133 ayet, aynı 15 tabaka; varlık ayet düzeyinde (çok geçiş tek); kollar 'tekrarlar dahil' ve 'nakarat2'. — "Öneri gibi (Önerilen)".
+    (j) **Payda (nokta 6):** 1040'a eklenmez; "H1 yorum kontrolü" etiketiyle kendi 0,05 eşiğiyle; H1 hükmünü değiştirmez. — "Ayrı yorum kontrolü (Önerilen)".
+    (k) **Koşu düzeni (nokta 8):** TANIM + betik SHA dondurma; yapay kip kelime–sûre ilişkisini baştan karıştırır, gerçek değer göstermez (md. 32 emsali); betik kelime başına sonuç basmaz; bağımsız denetçi → tek koşu → koşu sonrası denetim. — "Öneri gibi (Önerilen)".
+    (l) **Nokta 11, 14, 15:** lemma kaynağı `morph.txt`, ilk LEM, NFC, tam dizge eşitliği, hareke varyantı birleştirilmez; Rab'daki 'efendi' anlamı (Yûsuf) kontrollerde de süzülmez, eşlik kabul edilir; ön-kayıt "körlük kısmen bozuk" etiketini taşır, kavm/kitap/yevm'in önceden anıldığı kaydedilir. — "Üçü de böyle (Önerilen)".
+    Sonraki adım: ön-kayıt taslağı `notlar/ONKAYIT_h1_kontrol.md` → bağımsız denetim → betik + yapay kip → dondurma → tek koşu.
