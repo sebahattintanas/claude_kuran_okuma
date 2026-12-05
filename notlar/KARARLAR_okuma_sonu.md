@@ -409,3 +409,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42d `sinif_AR_E_0` (tekil AR 193 · E 134 · 0 3559; H2 tablosu dışında) — kullanıcı: "ii" → (ii) aday.**
       Kapsam açık: Claude'un örneği "E (105 saf tonlu mühürlü) ve AR (25) mühürlülerinin ton dağılımı için ayrı kol"du; ön-kayıtta
       tanımlanır. Bu ayetlerin ton dağılımı HESAPLANMADI (yalnız koşu çıktısındaki marjinal sayılar okundu).
+    - **42e `eel_degil` (1140 token / 971 ayet; ilâhî kümesi dışında, e_oto kolunda geri gelir) — kullanıcı: "ii" → (ii) aday.**
+      Betimleme: 48 lemma; mü'min 201/202, âhir 154/155, mübîn 118/119 … karışık: velî 73/86, şehîd 37/56, hayy 19/24, vekîl 11/24.
+      Kapsam açık: Claude'un örneği "karışık lemmaların ilâhî / değil kullanım bağlamı; aday 1041 ile birleşebilir"di; ön-kayıtta tanımlanır.
