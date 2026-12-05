@@ -507,3 +507,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Claude'un teknik düzeltmeleri (karar değil): örnekleyicide reddetmeli yol yalnız n(n−1) ≤ H iken (denetim 18 KRİTİK 1: aksi hâlde
       takılabiliyordu); girdi SHA assert'leri (kuran_akis, kok_anlam_tablosu, esma_listesi, lafiz_vokatif, lemma_iskelet, kapı çıktısı);
       JSON'a bulaşma notu; yapay sınama ileri yön ve iki kola genişledi.
+    - **(l) Ek C okunuşu teyidi (denetim 19/1) — kullanıcı: "A".** Aynı 'tam' öbeğin aynı ya da FARKLI geçişleri arasındaki aralıklar
+      işaretlenir: 13 aralık / 410 kelime (aynı ayet içi 5 / 8; geçişler arası 8 / 402 — Şuarâ kıssa gövdeleri, 24:58→59).
+
+44. **Ek A (K0) + Ek C — DONDURMA ve tek koşu onayı (2026-12-05 23:11) — kullanıcı: "A dondurup koşalım".**
+    Denetim 18 (DÜZELTME GEREKİR → 43k ile giderildi) ve denetim 19 (hesap uygun; docstring, boş kavram koruması, yapısal assert
+    düzeltildi). Dondurulan: `betikler/ek435_AC.py` SHA-256 1b188044757ea4a859a20231e57bfd5d9b3b364fc52e4303ed8af1ba62bae8af; `notlar/ONKAYIT_435_ek.md` (bu madde yazılmadan önceki hâli)
+    SHA-256 161febae1a6947dce2e89a56488aa0a674148ece21053f5ac5cbac600c39589b. Koşu: `cd calisma && python3 ek435_AC.py --kos` (tek koşu; P = 100.000 Ek A, 10.000 Ek C birincil). Ek B (K1-K3)
+    1P turundan sonra. Koşudan sonra bağımsız denetim.
