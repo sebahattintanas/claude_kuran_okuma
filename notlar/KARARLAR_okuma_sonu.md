@@ -396,3 +396,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       statü notları sona.
     - Okuma sırasında verilen betimleyici sayımlar (bir etiketin içeriğini görmek için) test değildir, "betimleme" etiketi taşır.
     - Etiket kararları bu maddenin alt maddeleri olarak, kullanıcının sözüyle eklenir (42a, 42b, …).
+    - **42a `koksuz_kelime` (27.161 kelime; kapı testinin null havuzu dışında) — kullanıcı: "İi" → (ii) aday olarak işaretle.**
+      Betimleme (test değil): 136 lemma; P 7673, REL 3339, PRON 3301, NEG 2646, ACC 2290 …; köksüz özel ad 821 kelime / 62 ad
+      (Mûsâ 136, Cehennem 77, Fir'avn 74, İbrâhîm 69 …). Adayın kapsamı açık: Claude'un örneği "köksüz özel adların lafza mesafesi
+      için ayrı kol"du; ne ölçüleceği ön-kayıt açılırken kullanıcıyla tanımlanır. Köksüz kelimelerin lafız mesafesi HESAPLANMADI.

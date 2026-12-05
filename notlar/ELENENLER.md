@@ -77,3 +77,8 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 | `kontrol_esik_alti` | süzgeçten geçip lafız dışlamalı tekil 6133 ayette 50'den az ayette geçen lemmalar | koşuda | kontrol havuzu | md. 37d |
 
 *İptal notu (KARARLAR md. 41):* H1 kontrolü koşulmadan bırakıldı; yukarıdaki iki `kontrol_*` satırı üretilmeyecek, `elenenler_h1_kontrol.json` yok.
+
+## Yeniden okuma kararları (KARARLAR md. 42; 2026-12-05 gece; büyükten küçüğe)
+| etiket | karar | not |
+|---|---|---|
+| `koksuz_kelime` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42a; kapsam ön-kayıtta tanımlanacak (örnek: köksüz özel adlar, 821 kelime / 62 ad) |
