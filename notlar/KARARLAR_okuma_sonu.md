@@ -465,3 +465,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       hiçbiri açılmadı, hiçbir veri / e_el / dondurulmuş dosya değişmedi. Aday aileleri (Claude'un gruplaması, kullanıcı onayı yok):
       kapanış formülleri (42e, f, g, h, k, n) · esmâ tanımının sınırı (42o, p, q) · sûreler arası (42i, m) · yapısal profiller
       (42b, c, d, j) · köksüz kelimeler (42a) · sahte Rab (42r-b).
+
+43. **Aday 435 ekleri — tanımsız noktalar, tur 1 (2026-12-05 gece; `ONKAYIT_435_ek.md` §8.2'deki sekiz nokta; kullanıcı: "Esma
+    konusunu tamamlayacağız").**
+    - **(a) Ek A'nın kavram kümesi ve dilim sayısı — kullanıcı: "A ve D=20".** Kapı testindeki 35 kavramın TAMAMI (kapı sonucuna göre
+      seçim yok; `bulgu_allah_gradyan.json`, SHA ecfbd90c…); yalnız ana D = 20; D = 10 / 40 kolları Ek A'da koşulmaz.
