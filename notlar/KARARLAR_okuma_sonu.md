@@ -441,3 +441,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       `h2_korluk`, `h2_dogrulayici_statu`, `allahumme`, `edim_mekanik_kol`, `edim_hipotezi` (ikisi zaten aday statüsünde).
       (iii) ertele: `aday435_ekleri` (Bekleyen 3).
       Kararsız (tek tek sorulacak): `nakarat_sureler_arasi`, `karma`, `liste_disi_ilahi_cogul`, `tartismali`, `set_disi_esma`, `r_disi_lemma`.
+    - **42m `nakarat_sureler_arasi` (76 öbek / 178 ayet; esmâlı 3 öbek / 7 ayet) — kullanıcı: "İi" → (ii) aday.**
+      Kapsam açık: Claude'un örneği "sûreler arası tam tekrar ağı; aday 1040 ile birleşebilir"di. Döküm çıkarılmadı.
+      Yan not: çalışma mealinde 39:1 ile 45:2 / 46:2 aynı Arapçaya farklı çeviri (tutarsızlık; düzeltme yapılmadı).

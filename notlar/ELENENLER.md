@@ -116,3 +116,4 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 | `edim_mekanik_kol` | (i) yerinde kalsın | 42l toplu onay |
 | `edim_hipotezi` | (i) yerinde kalsın | 42l toplu onay |
 | `aday435_ekleri` | (iii) ertele | 42l; Bekleyen 3 |
+| `nakarat_sureler_arasi` | (ii) aday — ayrı kol, yeni ön-kayıtla | 42m; örnek: sûreler arası tekrar ağı (aday 1040 ile) |
