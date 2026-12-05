@@ -491,3 +491,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       birincil teste dönük kolu = 3; K: katman K0-K3 = 0-3; k: kavramın 35'lik dosyadaki sırası 0-34; y: geri 0, ileri 1, birincil ölçü 2.
       Duyarlılık kolları aynı akışı kullanır. Ek C'nin birincil kolu (§8.1 (ii)) kapıyla aynı 10.000 permütasyonla.
     - **(h) Ek A test yönü — kullanıcı: "İki yönlü".** Kapı gibi p = 2 × min(p_alt, p_üst), (sayım + 1) / (P + 1); geri ve ileri ayrı p.
+    - **(i) Lafız tokenleri null havuzunda — kullanıcı: "9 b".** Ek A'da lafız tokenleri null havuzundan ÇIKAR (kavram tokenleri lafız
+      değildir); kapının havuzundan (2.699 lafız tokeni, mesafe 0) SAPMA.
+    - **(j) Ek C "aralık" — kullanıcı: "10 a".** İki sınır lafzın ARASINDAKİ kelimeler; sınır lafızlar hariç.
+    - Bilgi (karar değil): 100.000 permütasyonda kapının örnekleyicisi (her satırda bütün havuzu sıralama) bellek / süre olarak
+      taşmaz; yerine koymasız örnek, yinelenen indeksli satırları yeniden çekerek (reddetmeli örnekleme; dağılım kesin aynı) üretilir.
