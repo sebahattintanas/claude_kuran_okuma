@@ -73,3 +73,24 @@ Hüküm: envanterin esmâ sonucu sağlam — **gerçek ayet nakaratında ilâhî
   S2 kelime dizisi birebir aynı ayetler → 95 ayet. S3 = S2 + en az 3 geçiş → 80 ayet.
 - **İlk geçişi tutma yanlılığı:** tutulan 28 ilk geçiş baş / orta / son = 14 / 10 / 4; çıkan 95 ayet 9 / 44 / 42. Öneri: temsilci kuralı önceden yazılsın; "son geçiş tutulur" duyarlılık notu.
 - Doğrulanamayan: geri çekilen 'son üç içerik lemması' kuralı denetçide 215 / 122, ana oturumda 206 / 116.
+
+## Denetim 6 — H1-H4 tanım önerileri, kullanıcı kararından ÖNCE (HEAD 844ff8e; 2026-12-05; yalnız okuma ve tek değişkenli sayım)
+
+Genel hüküm: 15 önerinin hiçbiri ön-kaydı gizlice değiştirmiyor; 7'si olduğu gibi uygun (2, 3, 4, 5, 7, 9, 12), 8'i değişiklikle uygun (6, 8, 10, 11, 13, 14, 15, 16). Hipotez testi ve H1-H4'e yakın çapraz tablo üretilmedi.
+
+- **2 mora bandı** UYGUN: sınırlar sayı olarak yazılsın (≤27, 28-47, 48-67, 68-99, ≥100); bant boyutları 1248 / 1321 / 1196 / 1240 / 1231; üst bant 100-707.
+- **3 konum dilimi** UYGUN: en kısa sûre 3 ayet; 15 tabaka (mora × konum) tekil veride 375-453 ayet, boş / tek üyeli tabaka yok.
+- **4 mühür** UYGUN: e_el'den 636 mühürlü (tekil 629); ton cemâl 187, denge 274, celâl 122, karma 47, belirsiz 6; celâl mühürlerinin %38'i tonunu yalnız 'azîz'den alan azîz + hakîm. "Son üç içerik lemması = varsa en çok son üç içerik tokeni" yazılsın (1916 ayette üçten az; 27 mühürlü).
+- **5 Allâhümme** UYGUN: 5 token; yalnız 4 ayetin sınıfını etkiler.
+- **6 H2 tablosu** DEĞİŞİKLİKLE: koşulsuz celâl + denge birleştirmesi "Not'un yorumu" diye yazılsın; 40 karmanın 15'i yalnız celâl + denge bileşimli (2×2'de karışık değil) — girip girmediği, +0,5 düzeltme, ton_kismi ve güç kuralı önceden yazılsın. Marjinal (tekil): cemâl 187, celâl + denge 396; sınıf A 1618, R 629, AR 193, E 134, 0 3563.
+- **7 H2 null** UYGUN: iki ton grubunu birden taşıyan en çok 44 sûre; etkin N raporlansın.
+- **8 H3 istatistiği** DEĞİŞİKLİKLE: bantlı ayet 1876 (tekil 1826): merkez 154, orta 1016, çeper 656; bantsız %70. Mühür yalnız bantlı ayetler arasında mı karıştırılacak; 'a/r durumu' = (a, r) dört birleşimi; 2-5 ayetlik tabakalar. 154 merkez ayetin 83'ü bandını yalnız 'hakîm' sayesinde alıyor.
+- **9 kavram tokeni** UYGUN: Rab kavramlı ayetler = r bayraklı ayetler (866 / 866); ilâhî esmâ olan kavram tokeni 259 (hüküm 91 / 186, ilim 167 / 778).
+- **10 H3 örtüşme kolları** DEĞİŞİKLİKLE: "kaybolma" sayısal tanımlansın; kol 1'de merkez 154 → 72 (güç kaybı), kol 2'de çeper kalmıyor.
+- **11 H4 profil** DEĞİŞİKLİKLE: formül log((k+1)/(n−k+1)) ve paydalar yazılsın (ton payı mühürlüler içinde, bant payı bantlılar içinde; z-puanı; sıfır varyanslı sütun atılır). 12 bileşen gerçekte iki üç eksene iner; 39 sûrede mühür, 9 sûrede bantlı ayet yok; ağırlık yalnız 5 sûreyi etkiler.
+- **12 H4 null** UYGUN; yorum notu: H4, H1'den bağımsız kanıt değildir.
+- **13 tohum / p / yön** DEĞİŞİKLİKLE: her test ve kol için ayrı akış; global eşik çözünürlüğün altına düşerse permütasyon artışı şimdi ilan edilsin (payda > 50 ise H4, > 500 ise H1-H3 eşiği geçemez).
+- **14 duyarlılık kolları** DEĞİŞİKLİKLE: §4.3'teki 'belirsiz → denge' kolu eksik; "yön" = etki işareti; "kırılgan"ı hangi kolların tetiklediği yazılsın.
+- **15 alt sınıf kolu** DEĞİŞİKLİKLE: şu an koşulamaz — alt sınıf etiketi kayıtta yapılı alan değil (açık etiket yalnız 11 token; yorumdan sayım: inne + kâne ≈ 52, temyiz 23, vecede 4; 29 ayrımsız). Kapalı token listesi dondurulmalı.
+- **16 global payda** DEĞİŞİKLİKLE: ucu açık. Envanter: 22 ön-kayıt dosyası; koşulmamış doğrulayıcı yalnız H1-H4; aday havuzu 1042 kayıt (373 açık). Öneri: taban liste H1-H4 + H-e1 = 5; toplu testte koşulan her aday testi paydaya 1 ekler; payda yerel sonuçlardan sonra küçültülemez.
+- **Listede olmayanlar:** H1 formülü (R = yalnız R sınıfı; payda tekil ayet; Σ n_s (p_s − p̄)² / Σ n_s); H3 null kapsamı; etki büyüklüğü ve %95 aralık tanımları; H4 yazılım ayrıntısı; bayat alanlar (esma_kayit `bant` / `muhur` / `ton`, `_profil_*`) okunmamalı; 1:1 işareti; **körlük notu** (ton marjinali ve formül sayıları tanım kararlarından önce görüldü); **zayıf null** — H1 ve H4 null'ı ayetleri sûreler arası değiştirilebilir sayar; kontrol korpusu (K4) olmadan olumlu sonuç yalnız "Rab kullanımı sûreden sûreye değişiyor" demektir.
