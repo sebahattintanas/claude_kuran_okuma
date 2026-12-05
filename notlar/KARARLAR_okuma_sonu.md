@@ -418,3 +418,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **42g `ayet_basi_kalibi` (75 öbek / 316 ayet; nakarat sayılmadı, veride) — kullanıcı: "İi" → (ii) aday.**
       Kapsam açık: Claude'un örneği "ayet başı ve kapanış kalıplarının birlikte betimlemesi; `kapanis_kalibi_esmasiz` ile birleşebilir"di.
       Kalıp dökümü çıkarılmadı.
+    - **42h `muhur_formulu_yinelenen` (306 ayet; 103 formülün 29'u sûre içi yinelenir; tekilleştirilmedi) — kullanıcı: "İi" → (ii) aday.**
+      Betimleme: ğafûr+rahîm 70/55, 'alîm 55/41, 'azîz+hakîm 46/31, rahmân 32/29 (Meryem 14) …
+      Kapsam açık: Claude'un örneği "formül başına bir sayılan duyarlılık kolu"ydu. Not: H1-H4 sonuçları biliniyor; bu kol H testlerine
+      uygulanırsa KÖR DEĞİLDİR ve doğrulayıcı sayılamaz — ön-kayıtta yazılır.
