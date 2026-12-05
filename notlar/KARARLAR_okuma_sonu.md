@@ -229,3 +229,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       yalnız yerel eşiği geçen 'yerel düzeyde; global eşiği geçemedi'; hiçbirini geçemeyen 'desteklenmedi'; H3 her
       durumda hükümsüz. §8.13'teki "nihai hüküm bekliyor; 'desteklendi' denmez" ifadesi bununla değişir.
     - (d) Sekiz teknik ayrıntı ve H3 statüsünün sapma işareti → **"Tek tek bakalım"**; sırayla sorulacak.
+    - (e) "İki ayrı oran" kararının sonuçları — **"Evet"**: H2a = celâl ↔ cemâl, H2b = denge ↔ cemâl (her biri A ↔ R,
+      2×2, dört hücreye +0,5, ln(OR), tek yönlü ana / iki yönlü yanında, ton sûre içinde karıştırılır). (1) Doğrulayıcı
+      test sayısı 5 (H1, H2a, H2b, H3, H4); **yerel eşik 0,05 / 5 = 0,01** (0,0125 GEÇERSİZ). (2) **Global payda 1040**
+      (1034 + H1 + H2a + H2b + H3 + H4 + H-e1); global eşik 0,05 / 1040 = 0,0000481; 420.000 permütasyon yeterli
+      (gereken ≥ 416.000). (3) §5 Notu: iki tablodan birinde bir hücre < 5 ise celâl ile denge birleştirilir ve H2 tek
+      oranla (celâl + denge ↔ cemâl) koşulur; eşikler yine 5 teste göre kalır. (4) H2a ve H2b aynı cemâl grubunu
+      kullanır, bağımsız değildir; ikisi birlikte anlamlı çıksa da "iki ayrı kanıt" sayılmaz — raporda yazılır.
+      'Kırılgan' ve duyarlılık kolları H2a ve H2b için ayrı uygulanır. Körlük notuna eklenir: H2 tanımı ton marjinali
+      görüldükten sonra dört kez değişti (md. 26 (6) → 28d → 28e → 29a).
