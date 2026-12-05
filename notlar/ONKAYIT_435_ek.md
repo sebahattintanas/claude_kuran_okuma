@@ -47,3 +47,14 @@ Bu belgenin commit hash'i: **0793015** (2026-10-09 11:15 +0300; içerik o commit
 - §8.1 (iii) "Ek A (K0) ve Ek C, H1-H4'ten ÖNCE koşulur" diyordu. Bağımsız denetim 10: §2 ve §4 betik yazmaya yetecek kadar tanımlı değil. Tanımsız noktalar: kavram kümesi (35 mi, kapıdan geçen 5 mi; D = 10 / 40 kolları); Ek A null'ında yönlü sûre içi mesafede lafzı olmayan kelimeler ve n eşlemesi; mühür dışlamasının kapsamı ve mühür tanımı (esmâ ön-kaydı §8.14-4 / -17l mi); Ek C'de `nakarat3` türü (yalnız 'tam' mı, 'ic' dahil mi) ve "kalıbın içinde"nin düzeyi (kelime / ayet); "nakarat sınırlılar hariç" kolunda tokenların nasıl düştüğü; ikincil testlerin Bonferroni ailesi; tohum indeksleri.
 - **Karar:** ekler H1-H4'ten SONRA, bu noktalar kullanıcı kararıyla bu bölüme yazıldıktan sonra koşulur. Ekler ikincildir; kapıyı ve bantları değiştiremez (§1).
 - **Bulaşma notu:** ekler H1-H4 sonuçları bilinirken tanımlanacak ve koşulacak; raporda böyle yazılır. H3 hüküm almadığı için (esmâ ön-kaydı §8.14-17d) eklerin H3 yorumuna katkısı yalnız betimleyicidir.
+
+### 8.3 Tanımsız noktaların sabitlenmesi (2026-12-05 gece; kullanıcı kararları, karar defteri md. 43 a-g; ekler BETİKTEN ÖNCE)
+
+H1-H4 sonuçları bilinirken tanımlandı (§8.2 bulaşma notu geçerli). Sekiz nokta:
+- **Kavram kümesi ve dilim (43a):** kapıdaki 35 kavramın TAMAMI (`bulgular/bulgu_allah_gradyan.json`, SHA-256 ecfbd90c…); yalnız D = 20; D = 10 / 40 kolları eklerde koşulmaz.
+- **Ek A null'ı (43b):** null havuzu yöne göre süzülür — o yönde sûre içi mesafesi tanımlı köklü kelimeler; n = kavramın o yöndeki geçerli token sayısı; dilim profili geçerli tokenlerden.
+- **Mühür duyarlılığı (43c, teyit):** mühür = `ONKAYIT_esma_katmanlari.md` §8.14-4 / -17l; dışlanan = mühür penceresinde e_el = ilâhî olan VE bir kavrama ait tokenler; aynı kelimeler null havuzundan da çıkar.
+- **Ek C nakarat tanımı (43d):** yalnız `nakarat3` 'tam'; kelime düzeyi — iki sınır lafız tokeninin kendisi aynı kalıbın kelimeleri içinde.
+- **"Nakarat sınırlılar hariç" kolu (43e):** işaretli aralığın içindeki kavram tokenleri ölçümden, aynı kelimeler null havuzundan çıkar; kalan mesafeler yeniden hesaplanmaz.
+- **Bonferroni ailesi (43f) — SAPMA:** ikincil testler TEK aile, 280 test (Ek A K0 70 + Ek B K1-K3 210); eşik 0,05 / 280. Bu eşik 10.000 permütasyonla ulaşılamaz olduğundan ikincil testlerde permütasyon **100.000** (§1'den artış yönünde sapma). Duyarlılık kolları paydaya girmez; global paydaya girmez.
+- **Tohum (43g):** `default_rng([20261204, E, K, k, y])` (E: A 1, B 2, C-birincil 3; K: 0-3; k: 0-34; y: geri 0, ileri 1, birincil 2). Ek C'nin birincil kolu kapıyla aynı 10.000 permütasyonla.

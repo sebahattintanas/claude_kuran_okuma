@@ -487,3 +487,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       test; eşik 0,05 / 280 = 0,000179. 10.000 permütasyonla ulaşılamaz (en küçük iki yönlü p 2 / 10.001) olduğu için ikincil testlerde
       permütasyon **100.000** — §1'den ("birincil testle aynı permütasyon") SAPMA, artış yönünde (emsal md. 27 (13)). Duyarlılık kolları
       (mühür hariç, nakarat hariç) paydaya girmez, "korunuyor mu" diye raporlanır; global paydaya girmez (§8.14-12).
+    - **(g) Tohum ve akışlar — kullanıcı: "Uygun".** `numpy.random.default_rng([20261204, E, K, k, y])`; E: Ek A = 1, Ek B = 2, Ek C'nin
+      birincil teste dönük kolu = 3; K: katman K0-K3 = 0-3; k: kavramın 35'lik dosyadaki sırası 0-34; y: geri 0, ileri 1, birincil ölçü 2.
+      Duyarlılık kolları aynı akışı kullanır. Ek C'nin birincil kolu (§8.1 (ii)) kapıyla aynı 10.000 permütasyonla.
