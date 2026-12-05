@@ -7,15 +7,15 @@ H1-H4 betikleri dondurulurken her etiketin ayet / token listesi `tablolar/elenen
 
 | etiket | ne elendi | sayı | nereden elendi | karar / kaynak |
 |---|---|---|---|---|
-| `nakarat_tekrar` | 'tam' kalıbı sûrede daha önce geçmiş ayetler (md. 28b) | 103 ayet (7'si mühürlü, hepsi Şuarâ) | ana analiz (duyarlılık kolunda geri gelir) | §8.14-1; `tablolar/nakarat_katmani.json` |
+| `nakarat_tekrar` | 'tam' kalıbı sûrede daha önce geçmiş ayetler (md. 28b) | 103 ayet (7'si mühürlü, hepsi Şuarâ) | ana analiz (duyarlılık kolunda geri gelir) | §8.14-1a; `tablolar/nakarat_katmani.json` |
 | `nakarat_yakin` | bir iki kelimesi değişen yakın tekrarlar | 96 ayet | nakarat sayılmadı (veride kalır) | denetim 5 |
 | `nakarat_sureler_arasi` | sûreler arası birebir yinelenen ayetler | 178 ayet (esmâlı 7) | ön-kaydın 'sûre içi' tanımının dışında | denetim 5 |
 | `muhur_eoto_fazla` | lemma eşleşmesiyle mühürlü görünen ama el kararıyla ilâhî olmayan kapanışlar | 700 ayet | mühür tanımı (e_el) | §8.9; md. 27a |
 | `ton_disi_token` | mühür penceresindeki ilâhî OLMAYAN esmâ lemmaları | sayılacak | ton hesabı | md. 27b |
 | `karma` | karma tonlu mühürlerin tamamı (celâl+denge 15, celâl+cemâl 14, cemâl+denge 11; tekil veri) | 40 ayet | H2 tablosu | §4.3; md. 28d (md. 26 (6) geri alındı) |
 | `ton_belirsiz` | belirsiz tonlu mühürler | 6 ayet | H2 tablosu (duyarlılıkta dengeye katılır) | §4.3 |
-| `sinif_AR_E_0` | H2 tablosuna girmeyen sınıflar (AR, E, 0) | AR 193 · E 134 · 0 3563 ayet (mühürlü olanları sayılacak) | H2 tablosu | §5 H2; md. 26 (6) |
-| `bantsiz` | beş kapı kavramından hiçbirini taşımayan ayetler | 4311 ayet (%70) | H3 istatistiği ve null'ı | §4.4; md. 26 (8) |
+| `sinif_AR_E_0` | H2 tablosuna girmeyen sınıflar (AR, E, 0) | AR 193 · E 134 · 0 3559 ayet (tekil; 103 kuralıyla) (mühürlü olanları sayılacak) | H2 tablosu | §5 H2; md. 26 (6) |
+| `bantsiz` | beş kapı kavramından hiçbirini taşımayan ayetler | ≈4307 ayet (%70; 103 kuralıyla, betik yeniden üretecek) | H3 istatistiği ve null'ı | §4.4; md. 26 (8) |
 | `kapi_disi_kavram` | kapı testinde anlamlı kalmayan kavramlar | 30 kavram (eşiğe en yakın: tekzib, mağfiret kökü, insan, hudûd) | bant hesabı | §8.12; `ciktilar/aday435_kapi.json` |
 | `liste_disi_ilahi_cogul` | lemması 72'lik sette olmayan ilâhî çoğullar | 19 token (+34 okunmamış aday) | esmâ sayımı (bütün tanımlar) | md. 21; `tablolar/esma_denetim_etiket.json` |
 | `set_disi_esma` | esmâ setinde olmayan ilâhî adlar ('azîm 56:74/96, zü'l-celâl 55:27/78 …) | sayılmadı | esmâ sayımı | §4.2 "bilinen eksik"; denetim 5 |
@@ -46,7 +46,7 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 | `eel_degil` | el kararıyla 'degil' sayılan esmâ tokenleri | 1140 token | ilâhî kümesi (e_oto kolunda geri gelir) | §8.8 |
 | `icerik_kelimesiz` | içerik kelimesi olmayan ayetler (mühür alamaz) | 183 ayet | mühür tanımı | §8.14-4 |
 | `r_disi_lemma` | Rab lemması dışındaki akraba lemmalar; O2 (Yûsuf'ta 'rabb' = efendi) onarımı bekliyor | sayılmadı | r bayrağı | §4.1; §8.13 |
-| `h2_etkisiz_sure` | H2'de tek ton grubu taşıyan sûreler (karıştırma etkisiz) | betik sayacak | H2 etkin örneklemi | §8.14-7 |
+| `h2_etkisiz_sure` | H2a / H2b'de tek ton grubu YA DA tek sınıf taşıyan sûreler (karıştırma etkisiz) | betik sayacak | H2 etkin örneklemi | §8.14-7 |
 | `h3_etkisiz_tabaka` | H3'te karıştırmanın etkisiz kaldığı küçük tabakalar | betik sayacak | H3 null'ı | §8.14-8 |
 | `h4_sabit_bilesen` | H4'te sıfır varyanslı çıkıp atılan profil bileşenleri | betik sayacak | H4 profili | §8.14-9 |
 | `gelistirme_disi_6` | 2:1-20'nin okuma sırasında verilmiş 6 kararı | 6 token | süzgecin geliştirme kümesi | §8.2 |
@@ -56,3 +56,6 @@ bağlı bir sayıdır (tek kelimesi değişen çiftlerle 92 ayet). `ton_disi_tok
 | `h3_dogrulayici_statu` | H3'ün doğrulayıcı kanıt statüsü | 1 hipotez | doğrulayıcı sonuçlar (test yine koşulur) | §8.14-8, §8.14-13 |
 
 `sinif_AR_E_0` satırındaki "mühürlü olanları" sayısı mühür × sınıf tablosu olduğu için ŞİMDİ sayılmaz; dondurulmuş betik üretir.
+| `h2_tek_oran` | H2'nin tek oranlı okumaları (cemâl ↔ celâl + denge) | 2 tanım | H2 (geçerli: H2a, H2b) | §8.14-17a |
+| `alt_sinif` | inne + kâne, temyiz, vecede alt sınıflarının tokenları | 90 token | alt sınıf kolunda 'degil' sayılır (ana analizde ilâhî) | §8.14-17m; `tablolar/esma_alt_sinif.json` |
+| `h4_ton_disi_muhur` | H4 ton payının payına girmeyen karma ve belirsiz mühürler | 47 + 6 (tam korpus) | H4 ton bileşenleri (paydada kalır) | §8.14-9 |

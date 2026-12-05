@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
 """nakarat_katmani.py — nakarat AYRI KATEGORİ (kullanıcı kararı md. 25; ön-kayıt §8.14-1; denetim 5 seçenek S1).
 Hiçbir ayet silinmez: her ayete bayrak + öbek kimliği yazılır. cwd = calisma.
-S1: defter `nakarat3` (ya da `nakarat2`) alanında türü 'tam' olan kalıp = ayet nakaratı. Öbek = (sûre, kalıp).
-Temsilci = öbeğin sûredeki İLK 'tam' ayeti; ötekiler 'tekrar' (ana analizde çıkar). 'son geçiş temsilci' duyarlılık için ayrıca yazılır.
+S1, denetçi okuması (ön-kayıt §8.14-1a; md. 28b): defter `nakarat3` (ya da `nakarat2`) alanında 'tam' türü kalıbı sûrede
+DAHA ÖNCE herhangi bir türde ('ic' dahil) geçmiş ayet = tekrar (ana analizde çıkar). Öbek = (sûre, kalıp). Temsilci = kalıbın
+sûredeki ilk geçtiği ayet. Son geçiş kolu: 'tam' kalıbı sûrede daha SONRA geçen ayet çıkar.
 Çıktılar: nakarat_katmani.json, muhur_formulleri.json (betimleme)."""
 import json, collections, sys
 sys.path.insert(0, '.')

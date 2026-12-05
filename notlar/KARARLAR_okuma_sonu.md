@@ -258,3 +258,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - (m) Teknik 8 — "1": içerik kelimesi = BÖLÜT; isim türü (N; ADJ / PN dahil) ve (kökü var ya da PN) ve şu YEDİ
       etiketten hiçbiri değil: PRON, DEM, REL, T, LOC, COND, INTG. §8.14-4'teki beş etiketli metin yazım hatasıydı;
       636 ve bütün mühür sayıları yedi etiketli tanımla üretildi, değişmez.
+    - (n) Alt sınıf kolunun mekanik kuralı ve 90 tokenlik liste (temyiz 23, vecede 4, inne + kâne 63;
+      `betikler/esma_alt_sinif.py`, `tablolar/esma_alt_sinif.json`) dondurulmaya uygun — "Evet". Liste betiklerle aynı
+      commit'te dondurulur; denetçi 90 tokeni metne karşı okur.
+    - (o) H3 statüsü ön-kayıttan SAPMA (tutucu yönde) olarak işaretlenir; H3 hüküm almasa da test sayısındaki (5) ve
+      global paydadaki (1040) yeri korunur — "Evet".
