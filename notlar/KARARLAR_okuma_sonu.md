@@ -156,3 +156,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       denetçi metne karşı okur — "1".
     - (16) Global payda ŞİMDİ SABİTLENİR (tek sayı olarak, H1-H4 koşulmadan önce): aday havuzundaki açık kayıtlardan
       toplu testte sınanacak doğrulayıcı testler ayıklanır — "3". Ayıklama ayrı bir iştir; denetçi eşlik eder.
+    - (16, sonuç) **Global payda = 1039** — "A". Aday havuzunun kendi kuralı (`bulgular/aday_bulgular.json` 'kural' ve
+      2026-08-20 '_sayim_notu.bonferroni_paydasi' uygulaması: numaralı her aday 1 sayılır): 1034 numaralı aday
+      (numara 1-1042, tekil) + H1-H4 + H-e1. Global eşik 0,05 / 1039 = 0,0000481. Payda H1-H4 koşulmadan önce
+      sabitlendi; küçültülemez. İleride ayıklama yapılırsa yalnız "ek, daha gevşek okuma" olarak raporlanır.
+      Kapı testi, süzgeç doğrulaması ve 435 ekleri paydaya girmez.
+    - (13, güncelleme) Artırma kuralı gereği permütasyon sayısı dört testte de **420.000** (ulaşılabilir en küçük p
+      ≈ 0,0000024 ≤ eşiğin 20'de biri). Sonuç iki eşikle raporlanır: yerel 0,0125 ve global 0,0000481.
