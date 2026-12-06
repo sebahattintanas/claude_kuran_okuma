@@ -1218,3 +1218,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ağırlık); 1018 ortak null altında geçişli sûre sayısı (ikili gösterge; mid-p 0,5'e yığılır). 1042: ana istatistik m ≥ 4 pencere oranı;
       en uzun "her ayet farklı" koşusu betimleme; uygun sûre n ≥ 4 ve ≥ 4 sınıf (kol başına); kayıttaki "uzunluk eşli sûrelerle
       karşılaştırma" yalnız betimleme.
+    - **(o) 1042 — Bakara'nın dışlanması — kullanıcı: "a".** (Açık nokta 9.) Seçenekler: (a) md. 66a ilkesi: sûre 2 ana kol dışında;
+      duyarlılıkta içeride ama 2:196–203'ü içeren pencereler sayılmaz · (b) sûre 2 ana kolda, yalnız o pencereler maskelenir · (c) sekiz ayet
+      diziden çıkarılır. Karar (a). k = 3 / 5 betimleme (66e emsali), eşik m = k.
