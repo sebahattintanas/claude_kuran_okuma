@@ -528,3 +528,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(d) Hem çapa hem kavram tokeni olan kelimeler — kullanıcı: "A".** K1-K3'te çapa olan her kelime (lafız, Rab, tanrısal birinci
       şahıs, K2 edilgen, K3 ilâhî esmâ) kavram tokenlerinden ve null havuzundan çıkar (43i'nin genişlemesi). Rab'ın K1-K3 testleri
       tanımsız ("token yok"); Bonferroni paydası 280'de kalır (koşulamayan test paydayı küçültmez).
+    - **(e) Ölçüt — kullanıcı: "A".** GÖNDERGE: birinci şahıs kelimesi Tanrı'yı gösteriyorsa çapa (39:53 'ibâdî → Tanrı); ön-kayıttaki
+      "konuşanı Tanrı olan" ifadesinden SAPMA. Claude'un altı maddelik kural listesinin (kıssa içi tanrısal söz T; qul altında
+      Peygamber'in kendisi D; melek / insan / cin / şeytan / ahiret konuşanları D; dua '‑nâ' D; tartışmalı gönderge B; tek satır gerekçe)
+      onayı ayrıca soruldu.
