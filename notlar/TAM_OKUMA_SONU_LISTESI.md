@@ -53,10 +53,11 @@ bir kısmı karara (K) bağlıdır.
 - ~~Morph ikil etiketlerinin mealde çoğul verilmesi~~ → E4 (md. 52n).
 
 ### K4. Depo ve dosya
+> Açık kalan yok — K4 TAMAM (md. 53a–d).
 - ~~oturum_* yardımcı betiklerinin depoda kalması~~ onaylandı, yerinde (md. 53a).
 - ~~`okuma_metni.json` bölünsün mü~~ tek dosya kalır; `boyut_denetim.py` (md. 53b).
 - ~~GitHub'da elle silinecekler~~ silindi (md. 53c).
-- Kontrol korpusu (Kur'an dışı Arapça) kurulacak mı, testlerden önce mi — README 'En büyük eksik'.
+- ~~Kontrol korpusu~~ T'den sonra, ayrı ön-kayıtla; 'Kur'an'a özgü' iddia şartı (md. 53d).
 
 ---
 

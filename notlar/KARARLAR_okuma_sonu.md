@@ -735,4 +735,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) GitHub'da elle silinecekler — kullanıcı: "A".** `git rm` ile silindi: iki 1 baytlık bozuk adlı 'betikler/onarım' kopyası ve
       ASCII eşiyle aynı hash'li Arapça adlı `dikey_kisi` kopyası. Kök `esma_kayit.json` / `kok_turkce.json` zaten yoktu.
       `SILINECEKLER.txt` TAMAMLANDI notuyla kapandı. Veri kaybı yok (boş ya da birebir kopya; geçmişte duruyor).
+    - **(d) Kontrol korpusu — kullanıcı: "B".** Kurulur, T testlerinden SONRA, kendi ön-kaydıyla ayrı aşama. T sonuçları açıkça
+      'Kur'an içi' etiketlenir. Herhangi bir 'Kur'an'a özgü' iddiadan önce kontrol korpusu aşaması tamamlanmış olmalı (şart).
+      Bilinen engeller: morfoloji etiket uyumu (otomatik etiketleme ayrı hata kaynağı), kaynak erişimi (GitHub ya da kullanıcı eki).
+    - K4 TAMAM (2026-12-06).
 

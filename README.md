@@ -97,3 +97,6 @@ Kur'an sayılarının asallığı) ve altı ölçüm hatası kaydedildi.
 **Kontrol korpusu yok.** Hiçbir bulgu şu an "bu Kur'an'a mı Arapça'ya mı ait"
 sorusunu cevaplayamaz. Kur'an dışı Arapça bir karşılaştırma korpusu
 projenin öncelikli ihtiyacıdır.
+
+**Karar (2026-12-06, KARARLAR md. 53d):** kontrol korpusu ön-kayıtlı T testlerinden sonra, kendi ön-kaydıyla ayrı
+aşama olarak kurulur. O zamana dek bütün sonuçlar 'Kur'an içi' iddiadır; 'Kur'an'a özgü' iddia bu aşama tamamlanmadan yapılmaz.
