@@ -76,7 +76,7 @@ kabul edilmez.
   aday 181 / 206 / 211 karşılaştırmaları yeniden ölçülür. 'rabâ'ib' Rab sayımı (devir_4_28 md. 5).
 - **O3. Yıldız formülü.** Kozmolojik içerik yıldız almıyor, mercek tetiği yıldıza bağlı; iki otomatik ★★★
   tetikleyici; kısa ayet yanlılığı (aday 583); kafiye kırığı bileşeni (aday 1001).
-- **O4. Konum-eşli null.** Düz null ile alınmış Allah-mesafesi ölçümleri yeniden test edilir (aday 435;
+- **O4. Konum-eşli null.** — TAMAM (Ek A/B/C + kalanlar keşif olarak, md. 54a; `ciktilar/o4_kalan_konum_esli.json`). Düz null ile alınmış Allah-mesafesi ölçümleri yeniden test edilir (aday 435;
   `notlar/ONKAYIT_435_ek.md`).
 - **O5. Alan onarımları.** `esit` eşik türleri (ve 'kalıp yankısı' türü); `adsiz2` envanteri; lemma katmanı
   (b) kısmı — (kök, lemma) başına Türkçe karşılık; `varlik_katalog.json` 'zaman' alanı; nakarat düzeltmesi

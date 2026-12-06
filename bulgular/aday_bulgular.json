@@ -2360,7 +2360,30 @@
     "null_ref": 11,
     "yildiz": "★★★ z_hapaks=3.38"
    },
-   "test": "Hapaks köklerin Allah-mesafesi dağılımı, KONUM-EŞLİ null ile (düz null geçersiz — P0). 358 hapaks içeren ayet üzerinden."
+   "test": "Hapaks köklerin Allah-mesafesi dağılımı, KONUM-EŞLİ null ile (düz null geçersiz — P0). 358 hapaks içeren ayet üzerinden.",
+   "O4_konum_esli_2026_12_06": {
+    "not": "O4 yeniden ölçümü (2026-12-06, KARARLAR md. 54a): konum-eşli null, keşif/bulaşmalı. Ayrıntı ciktilar/o4_kalan_konum_esli.json.",
+    "sonuc": {
+     "لقح": {
+      "medyan": 178,
+      "p": 0.032,
+      "yon": "uzak",
+      "anlamli": true,
+      "gecis": 1,
+      "null_medyan_medyani": 10
+     },
+     "hapaks_tumu": {
+      "medyan": 25,
+      "p": 0.0,
+      "yon": "uzak",
+      "anlamli": true,
+      "gecis": 399,
+      "null_medyan_medyani": 17,
+      "tanim": "akışta tek tokenli kökler (399 kök)"
+     }
+    },
+    "ozet": "لقح tek token: p .032 (n=1, anlamsız ölçek). Aday testi — bütün hapaks kökleri (399) birlikte: medyan 25, konum-eşli null 17, p < .0005 UZAK."
+   }
   },
   {
    "no": 269,
@@ -5461,7 +5484,29 @@
     }
    },
    "test": "YÜKSEK ARTEFAKT RİSKİ — test edilmeden önce şu ayrıştırılacak: فري *(uydurma)* kökünün yakınlığı muhtemelen SÖZDİZİMSEL ZORUNLULUKTUR, semantik değil: افترى على الله kalıbında lafız fiilin mecrûrudur, yani bitişik olmak zorundadır. Aynı şey كذب *(yalanlama)* için geçerli değil (med=21) — bu fark ölçülecek. Ölçüt: her kök için, Allah lafzının o kökle aynı SÖZDİZİMSEL ÖBEKTE bulunma oranı; öbek-içi geçişler dışlanarak mesafe yeniden hesaplanacak. Ve konum-eşli null zorunlu. Bu yapılmadan 'iftira Allah'a yakın' demek, geri çekilen namaz-yakınlığı bulgusunun tekrarı olur.",
-   "uyari": "DÜZ NULL çıktısı. Sözdizimsel öbek düzeltmesi ve konum-eşli null yapılmadan iddia kurulamaz."
+   "uyari": "DÜZ NULL çıktısı. Sözdizimsel öbek düzeltmesi ve konum-eşli null yapılmadan iddia kurulamaz.",
+   "O4_konum_esli_2026_12_06": {
+    "not": "O4 yeniden ölçümü (2026-12-06, KARARLAR md. 54a): konum-eşli null, keşif/bulaşmalı. Ayrıntı ciktilar/o4_kalan_konum_esli.json.",
+    "sonuc": {
+     "سحر": {
+      "medyan": 51,
+      "p": 0.0,
+      "yon": "uzak",
+      "anlamli": true,
+      "gecis": 63,
+      "null_medyan_medyani": 22
+     },
+     "فري": {
+      "medyan": 5,
+      "p": 0.0005,
+      "yon": "yakin",
+      "anlamli": true,
+      "gecis": 60,
+      "null_medyan_medyani": 13
+     }
+    },
+    "ozet": "سحر uzak (51 vs null 22; p < .0005), فري yakın (5 vs 13; p .0005) — iki yön de konum-eşli null ile duruyor."
+   }
   },
   {
    "no": 416,
@@ -5517,7 +5562,37 @@
     }
    },
    "test": "BU BİR BULGU DEĞİL, ARTEFAKT ADAYI. En az üç karışıklık var: (1) n=2..4, örneklem yok denecek kadar küçük; (2) bu kökler ağırlıklı olarak sûre 7 ve 20'nin Allah-SESSİZLİĞİ bölütlerinde geçiyor — mesafe, kökün kendisiyle değil bulunduğu bölütün lafız yoğunluğuyla belirleniyor; (3) düz null kullanıldı. Tur sonunda: konum-eşli null + bölüt-içi normalleştirme (aynı Allah-sessizliği içindeki köklerin mesafeleri kendi bölütlerine göre standartlaştırılacak). Bu üç düzeltme yapılmadan tek kelime iddia kurulmaz.",
-   "uyari": "n<15 üçü de. GERİ ÇEKİLEN namaz-yakınlığı ve Allah-gradyanı bulgularıyla AYNI hata sınıfında; azami dikkat."
+   "uyari": "n<15 üçü de. GERİ ÇEKİLEN namaz-yakınlığı ve Allah-gradyanı bulgularıyla AYNI hata sınıfında; azami dikkat.",
+   "O4_konum_esli_2026_12_06": {
+    "not": "O4 yeniden ölçümü (2026-12-06, KARARLAR md. 54a): konum-eşli null, keşif/bulaşmalı. Ayrıntı ciktilar/o4_kalan_konum_esli.json.",
+    "sonuc": {
+     "خور": {
+      "medyan": 182,
+      "p": 0.1765,
+      "yon": "uzak",
+      "anlamli": false,
+      "gecis": 2,
+      "null_medyan_medyani": 86
+     },
+     "سمر": {
+      "medyan": 131,
+      "p": 0.211,
+      "yon": "uzak",
+      "anlamli": false,
+      "gecis": 4,
+      "null_medyan_medyani": 77
+     },
+     "جسد": {
+      "medyan": 125,
+      "p": 0.129,
+      "yon": "uzak",
+      "anlamli": false,
+      "gecis": 4,
+      "null_medyan_medyani": 54
+     }
+    },
+    "ozet": "خور/سمر/جسد anlamsız (p .18 / .21 / .13; n=2–4) — 'artefakt adayı' notu doğrulandı."
+   }
   },
   {
    "no": 418,

@@ -56,5 +56,83 @@
    "gramatik_baglanti": "nâs 'Ey insanlar!' (yâ eyyuhe'n-nâs) hitabında = atıfla tanımlı (yakın), hudûd/şirk gibi. insân 'insan nankördür' tasvirinde = bağımsız (uzak). Yakınlık yine gramatik-bağımlılıkla açıklanıyor."
   }
  },
- "GECERLILIK_UYARISI_2026_08_26": "⚠ GEÇERLİLİK UYARISI (2026-08-26, aday 435): bu dosyadaki Allah-mesafesi sayıları ve/veya yakın-uzak sıralamaları DÜZ NULL ile üretilmiştir. bulgu_konum_esli_null.json (2026-08-05) düzeltmeyi zaten kural olarak yazmıştı, ancak dikey_oku.py ONARILMADI ve ölçümler düz null ile sürdü. 2026-08-26'da büyüklük ölçüldü: korpus 20 dilime bölündüğünde taban medyanı 5 ile 72 arasında değişiyor (14.4 kat); n>=15 olan 469 kökün 154'ünün (%32.8) etiketi konum-eşli null ile DEĞİŞİYOR, 11'i yön değiştiriyor. Bu dosyadaki ETİKETLER ve SIRALAMALAR onarım yapılmadan alıntılanamaz. Ham mesafe sayıları geçerlidir. Not: bulgu_konum_esli_null 'sıralama tutarlılığı 0.834' ölçmüştü — yani sıralama büyük ölçüde ayakta, kırılan şey EŞİK ETİKETLERİ."
+ "GECERLILIK_UYARISI_2026_08_26": "⚠ GEÇERLİLİK UYARISI (2026-08-26, aday 435): bu dosyadaki Allah-mesafesi sayıları ve/veya yakın-uzak sıralamaları DÜZ NULL ile üretilmiştir. bulgu_konum_esli_null.json (2026-08-05) düzeltmeyi zaten kural olarak yazmıştı, ancak dikey_oku.py ONARILMADI ve ölçümler düz null ile sürdü. 2026-08-26'da büyüklük ölçüldü: korpus 20 dilime bölündüğünde taban medyanı 5 ile 72 arasında değişiyor (14.4 kat); n>=15 olan 469 kökün 154'ünün (%32.8) etiketi konum-eşli null ile DEĞİŞİYOR, 11'i yön değiştiriyor. Bu dosyadaki ETİKETLER ve SIRALAMALAR onarım yapılmadan alıntılanamaz. Ham mesafe sayıları geçerlidir. Not: bulgu_konum_esli_null 'sıralama tutarlılığı 0.834' ölçmüştü — yani sıralama büyük ölçüde ayakta, kırılan şey EŞİK ETİKETLERİ.",
+ "O4_KONUM_ESLI_2026_12_06": {
+  "not": "O4 yeniden ölçümü (2026-12-06, KARARLAR md. 54a): konum-eşli null, keşif/bulaşmalı. Ayrıntı ciktilar/o4_kalan_konum_esli.json.",
+  "kavramlar": {
+   "hudûd": {
+    "medyan": 1,
+    "p": 0.001,
+    "yon": "yakin",
+    "anlamli": true,
+    "gecis": 14,
+    "null_medyan_medyani": 6,
+    "eski_duz_medyan": 1
+   },
+   "kizb": {
+    "medyan": 14,
+    "p": 0.425,
+    "yon": "uzak",
+    "anlamli": false,
+    "gecis": 40,
+    "null_medyan_medyani": 13,
+    "eski_duz_medyan": 14
+   },
+   "nâs": {
+    "medyan": 8,
+    "p": 0.219,
+    "yon": "yakin",
+    "anlamli": false,
+    "gecis": 241,
+    "null_medyan_medyani": 9,
+    "eski_duz_medyan": 8
+   },
+   "namaz": {
+    "medyan": 10,
+    "p": 0.395,
+    "yon": "uzak",
+    "anlamli": false,
+    "gecis": 99,
+    "null_medyan_medyani": 9,
+    "eski_duz_medyan": 10
+   },
+   "tekzîb": {
+    "medyan": 23,
+    "p": 0.001,
+    "yon": "uzak",
+    "anlamli": true,
+    "gecis": 242,
+    "null_medyan_medyani": 15,
+    "eski_duz_medyan": 22
+   },
+   "beşer": {
+    "medyan": 29,
+    "p": 0.0655,
+    "yon": "uzak",
+    "anlamli": false,
+    "gecis": 37,
+    "null_medyan_medyani": 17,
+    "eski_duz_medyan": 29
+   },
+   "insân": {
+    "medyan": 43,
+    "p": 0.001,
+    "yon": "uzak",
+    "anlamli": true,
+    "gecis": 71,
+    "null_medyan_medyani": 21,
+    "eski_duz_medyan": 43
+   },
+   "tuğyân": {
+    "medyan": 42,
+    "p": 0.0245,
+    "yon": "uzak",
+    "anlamli": true,
+    "gecis": 31,
+    "null_medyan_medyani": 20,
+    "eski_duz_medyan": 42
+   }
+  },
+  "ozet": "Medyanlar aynı (ham sayılar geçerliydi). Konum-eşli null ile anlamlı kalan: hudûd yakın (1; p .001), tekzîb uzak (23; .001), insân uzak (43; .001), tuğyân uzak (42; .0245). Anlamlılık yok: kizb, nâs (8 vs null 9; p .219), namaz (10 vs 9), beşer (29; p .0655). 'Topluluk (nâs) yakın / birey (insân) uzak' okumasının 'nâs yakın' ayağı konum-eşli null ile desteklenmiyor; 'insân uzak' ayağı duruyor. Bonferroni uygulanmadı (keşif)."
+ }
 }

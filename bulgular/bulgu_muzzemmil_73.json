@@ -76,5 +76,6 @@
     "20. ayetin Allah-yoğunluğu konum-eşleşmeli nullde ayakta kalıyor mu?",
     "Ruhsat/muafiyet ayetleri korpus genelinde hangi eksene yakın?",
     "Fiil+mastar (mef'ûl-i mutlak) figürünün sûre-bazlı dağılımı — 73 uçta mı?"
-  ]
+  ],
+  "O4_KONUM_ESLI_2026_12_06": {"not": "Poisson; beklenen = her kelimenin dilimindeki lafız oranı toplamı (düz null: korpus ortalaması)", "ayet_1_19": {"kelime": 121, "lafiz": 0, "beklenen_konum_esli": 1.66, "p_sifir": 0.19077, "p_en_az_gozlenen": 1}, "ayet_20": {"kelime": 78, "lafiz": 7, "beklenen_konum_esli": 1.07, "p_sifir": 0.34372, "p_en_az_gozlenen": 0.00012}, "ozet": "Konum-eşli beklenen 73:1-19 için 1,66 (düz 4,2): sıfır lafız p = 0,19 — düz null'daki p = 0,0137 anlamlılığı DÜŞTÜ (sûre geç dilimde, lafız yoğunluğu düşük). 73:20'deki 7 lafız (beklenen 1,07) p = 0,00012 — tek ayet, sonradan seçilmiş."}
 }

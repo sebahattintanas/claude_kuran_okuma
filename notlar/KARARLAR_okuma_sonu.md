@@ -740,3 +740,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Bilinen engeller: morfoloji etiket uyumu (otomatik etiketleme ayrı hata kaynağı), kaynak erişimi (GitHub ya da kullanıcı eki).
     - K4 TAMAM (2026-12-06).
 
+54. **O — ölçüm ve araç onarımları (2026-12-06; sırayla).**
+    - **(0) O4 kapsamı — kullanıcı: "B" (taransın).** Tarama: Ek A/B/C yalnız 35 kavramlık gradyanı kapsıyordu; kalan düz null
+      Allah-mesafesi ölçümleri: bulgu_allah_ekseni_dikey, bulgu_muzzemmil_73, aday 268 / 415 / 417 (allah_gradyan, karsi_kutup v2,
+      hudud_ekseni, kevser_koridoru, dikey 'Allah med' ham alanları kapsam dışı — gerekçe çıktıda).
+    - **(a) Kalanların yeniden ölçümü — kullanıcı: "A".** Konum-eşli null (dikey_oku.anlamlilik_konum_esli, 20 dilim, 2000 deneme,
+      seed 0), KEŞİF / BULAŞMALI, ön-kayıt yok. `betikler/o4_kalan_konum_esli.py` → `ciktilar/o4_kalan_konum_esli.json`; sonuçlar eski
+      dosyaların yanına yeni alan olarak (eski etiketler korundu). Özet: allah_ekseni_dikey — hudûd yakın, tekzîb / insân / tuğyân uzak
+      duruyor; nâs, namaz, kizb, beşer anlamsız ('nâs yakın' ayağı desteklenmiyor). Müzzemmil 73:1-19 lafız yokluğu düştü (p .0137 →
+      .19). Aday 415 iki yön duruyor; 417 anlamsız (artefakt notu doğrulandı); 268 hapaks kümesi uzak (25 vs 17). O4 TAMAM.
+

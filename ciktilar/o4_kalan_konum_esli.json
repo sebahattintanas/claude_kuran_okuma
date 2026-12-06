@@ -1,0 +1,171 @@
+{
+ "tarih": "2026-12-06",
+ "karar": "KARARLAR md. 54a",
+ "statu": "keşif / bulaşmalı — ön-kayıtlı değil",
+ "arac": "dikey_oku.anlamlilik_konum_esli, 20 dilim, 2000 deneme, seed 0",
+ "akis_kelime": 77429,
+ "lafiz_token": 2699,
+ "allah_ekseni_dikey": {
+  "hudûd": {
+   "medyan": 1,
+   "p": 0.001,
+   "yon": "yakin",
+   "anlamli": true,
+   "gecis": 14,
+   "null_medyan_medyani": 6,
+   "eski_duz_medyan": 1
+  },
+  "kizb": {
+   "medyan": 14,
+   "p": 0.425,
+   "yon": "uzak",
+   "anlamli": false,
+   "gecis": 40,
+   "null_medyan_medyani": 13,
+   "eski_duz_medyan": 14
+  },
+  "nâs": {
+   "medyan": 8,
+   "p": 0.219,
+   "yon": "yakin",
+   "anlamli": false,
+   "gecis": 241,
+   "null_medyan_medyani": 9,
+   "eski_duz_medyan": 8
+  },
+  "namaz": {
+   "medyan": 10,
+   "p": 0.395,
+   "yon": "uzak",
+   "anlamli": false,
+   "gecis": 99,
+   "null_medyan_medyani": 9,
+   "eski_duz_medyan": 10
+  },
+  "tekzîb": {
+   "medyan": 23,
+   "p": 0.001,
+   "yon": "uzak",
+   "anlamli": true,
+   "gecis": 242,
+   "null_medyan_medyani": 15,
+   "eski_duz_medyan": 22
+  },
+  "beşer": {
+   "medyan": 29,
+   "p": 0.0655,
+   "yon": "uzak",
+   "anlamli": false,
+   "gecis": 37,
+   "null_medyan_medyani": 17,
+   "eski_duz_medyan": 29
+  },
+  "insân": {
+   "medyan": 43,
+   "p": 0.001,
+   "yon": "uzak",
+   "anlamli": true,
+   "gecis": 71,
+   "null_medyan_medyani": 21,
+   "eski_duz_medyan": 43
+  },
+  "tuğyân": {
+   "medyan": 42,
+   "p": 0.0245,
+   "yon": "uzak",
+   "anlamli": true,
+   "gecis": 31,
+   "null_medyan_medyani": 20,
+   "eski_duz_medyan": 42
+  }
+ },
+ "adaylar": {
+  "415": {
+   "سحر": {
+    "medyan": 51,
+    "p": 0.0,
+    "yon": "uzak",
+    "anlamli": true,
+    "gecis": 63,
+    "null_medyan_medyani": 22
+   },
+   "فري": {
+    "medyan": 5,
+    "p": 0.0005,
+    "yon": "yakin",
+    "anlamli": true,
+    "gecis": 60,
+    "null_medyan_medyani": 13
+   }
+  },
+  "417": {
+   "خور": {
+    "medyan": 182,
+    "p": 0.1765,
+    "yon": "uzak",
+    "anlamli": false,
+    "gecis": 2,
+    "null_medyan_medyani": 86
+   },
+   "سمر": {
+    "medyan": 131,
+    "p": 0.211,
+    "yon": "uzak",
+    "anlamli": false,
+    "gecis": 4,
+    "null_medyan_medyani": 77
+   },
+   "جسد": {
+    "medyan": 125,
+    "p": 0.129,
+    "yon": "uzak",
+    "anlamli": false,
+    "gecis": 4,
+    "null_medyan_medyani": 54
+   }
+  },
+  "268": {
+   "لقح": {
+    "medyan": 178,
+    "p": 0.032,
+    "yon": "uzak",
+    "anlamli": true,
+    "gecis": 1,
+    "null_medyan_medyani": 10
+   },
+   "hapaks_tumu": {
+    "medyan": 25,
+    "p": 0.0,
+    "yon": "uzak",
+    "anlamli": true,
+    "gecis": 399,
+    "null_medyan_medyani": 17,
+    "tanim": "akışta tek tokenli kökler (399 kök)"
+   }
+  }
+ },
+ "muzzemmil_73": {
+  "ayet_1_19": {
+   "kelime": 121,
+   "lafiz": 0,
+   "beklenen_konum_esli": 1.66,
+   "p_sifir": 0.19077,
+   "p_en_az_gozlenen": 1
+  },
+  "ayet_20": {
+   "kelime": 78,
+   "lafiz": 7,
+   "beklenen_konum_esli": 1.07,
+   "p_sifir": 0.34372,
+   "p_en_az_gozlenen": 0.00012
+  },
+  "not": "Poisson; beklenen = her kelimenin dilimindeki lafız oranı toplamı (düz null: korpus ortalaması)"
+ },
+ "kapsam_disi": {
+  "bulgu_allah_gradyan": "35 kavram — ONKAYIT_435_ek birincil + Ek A/B/C (konum-eşli, ön-kayıtlı) ve bulgu_gradyan_cetveli v2 ile yeniden ölçüldü.",
+  "bulgu_karsi_kutup_mesafe": "v2_konum_esli_denetim alanı (2026-08-06) zaten konum-eşli.",
+  "bulgu_hudud_ekseni": "Allah bitişikliği ham sayı (12/14 d=1, izafet); pencere zenginleşmesi ve makro kutuplar Allah-mesafesi null'u kullanmıyor.",
+  "bulgu_kevser_koridoru": "Ham kalan-mesafe dökümü; null'a dayalı etiket yok.",
+  "dikey_satirlari_allah_med": "Ham medyan, etiket verilmemiş — geçerli; onarım gerekmez."
+ }
+}
