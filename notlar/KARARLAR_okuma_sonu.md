@@ -710,4 +710,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(i) 4:171 've kelimetuhû' REM / CONJ — kullanıcı: "A"** (önce "B" yazıp kesti, "A" ile düzeltti). Morph farkı sayılır, O7'ye
       eklendi (CONJ okunur; 've rûhun' CONJ ile tutarlı, klasik i'râb 'rasûl'e atıf). Okuma satırı ve meal değişmez; 've' türüne dayanan
       sayımlar onarım sonrası etiketle.
+    - **(j) زبر karşılığı — kullanıcı: "A".** 'yazılı parça, Zebûr' → 'parça, kütle (zuber); yazılı parça, sayfalar (zubur); Zebûr'
+      (18:96 'zubera'l-hadîd' kapsanmıyordu; 11 geçiş: zubur 7, zebûr 3, zuber 1). Eski değer `kok_gloss_duzeltme.json`'da.
 
