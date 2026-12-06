@@ -705,4 +705,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(g) Yakın okuma incelemeleri 4:34 ضرب / 4:36 dizi — kullanıcı: "B".** Aynı kurallarla tam korpusta yeniden koşuldu (`*_tam.py`
       → `cikti_tam.txt`); eski çıktılar korundu. ضرب: 58 geçiş / 54 ayet, sınıf sayıları aynı (A 31 · B 6 · C 6 · D 6 · E 1 · F 1 · G 1 ·
       H 6). Dizi: okunmamış satır 8:41 olarak açıldı, 9 ayet aynı. Sayım dışı; bulgu iddiası yok (ölçüt sonradan konmuş sınıflama).
+    - **(h) 4:171 'elqâ' — لقي karşılığı — kullanıcı: "A".** 'karşılaşma, kavuşma; atma' → '…; bırakma, iletme (ilkâ)' (73:5 'sennulqî
+      'aleyke qavlen', 50:37 'elqa's-sem'a' emsali); eski değer `kok_gloss_duzeltme.json`'da. Meal ('bıraktığı') değişmez.
 
