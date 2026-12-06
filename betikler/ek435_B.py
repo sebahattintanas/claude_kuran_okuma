@@ -211,6 +211,7 @@ def katman(K, kavramlar, P, yapay=False):
             a = e['ana']; a['anlamli'] = bool(a['p_iki_yonlu'] <= ESIK) if a.get('n') else None
             for kol in ('muhur', 'nakarat'):
                 b = e[kol]; b['korunuyor'] = None if not a.get('n') or not b.get('n') else bool(b['p_iki_yonlu'] <= ESIK) == a['anlamli']
+                if kol == 'muhur' and MUHUR_IX[C].sum() == MUHUR_IX.sum(): b['korunuyor'] = 'ozdes'      # md. 48g: bütün mühür tokenleri çapa
             e['vokatif_komsulugu'] = int(sum(1 for t in kav for v in VOK if (t - M[t] < v < t if y == 0 else t < v < t + M[t])))
             r['geri' if y == 0 else 'ileri'] = e
         out.append(r)

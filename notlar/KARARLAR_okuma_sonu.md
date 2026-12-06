@@ -629,3 +629,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(f) Denetim 23 — sahte PASS (tek tek soruldu) — kullanıcı: "A".** Aday 1037 türünden 4 sahte PASS (etken fiil, edilgen etiketli:
       3:159:5 'linte', 17:35:4 'kiltum', 26:21:4 'xiftukum', 39:73:18 'tıbtum') da K2/K3 çapasından DIŞLANIR (§3'ten SAPMA; PASS çapa
       1.141). Üç 'zidnâ' (16:88, 17:97, 18:13) aynı hatayı taşır ama T1P olarak zaten çapa; etkisiz.
+    - **(g) K3 mühür kolu — kullanıcı: "A".** Bütün mühür tokenleri katmanın çapasındaysa (K3) mühür kolu koşulur ama 'korunuyor'
+      alanına 'ozdes' (bilgi taşımaz) yazılır.
