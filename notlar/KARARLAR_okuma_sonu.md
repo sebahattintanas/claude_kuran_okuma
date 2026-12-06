@@ -881,3 +881,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       `notlar/ESKI_KATMANLAR.md`. Aralık anahtarlı 24 mercek notu (sûre 2–8; 58 ayet) için `tablolar/mercek_aralik_indeks.json`
       (`betikler/e5_aralik_indeks.py`; kaynak `mercek_kayit.json` değişmedi). Sûre 8 `_kapanis` = ölçüm özeti, `_bilanco_sure`'nin eski
       adlı eşi; sûre 9–25'te kapanış yalnız `_kapanis`'ta. `_sikistirilmis_eski` okuma metninde yok (eski iskele betikleri). E5 TAMAM.
+    - **(m) E6 yasaklı tarama — kullanıcı: "B".** (1) 'adım adım' izinli ikilemeler listesine (`IKI`) eklendi; `yasakli_test.txt`'e
+      OLUMSUZ satırı. (2) `sunum/yasakli.sh` dosya verilmezse hata verip çıkıyor (çıkış 2; önce sessiz geçiyordu). Yan onarım:
+      `sunum/yasakli_sina.sh` sabit `cd /home/claude` yerine depo köküne geçiyor. Sınama: 19/19, olumsuz 0. (3) Emsal alıntısında
+      yasaklı sözcük (sûre 8 blok 25; bekleyen_ariza_8_b25) — bilinen sınır, kural eklenmedi; kontrol korpusunda (md. 53d) yeniden
+      ele alınır. E6 TAMAM; E bölümü TAMAM. Kayıt notu: bu madde commit 8e1513c'de zincirlenmiş komutun yarıda kesilmesiyle yazılmadı;
+      bağımsız denetim (dilim 4) yakaladı, 7d33bb1'den sonra eklendi.

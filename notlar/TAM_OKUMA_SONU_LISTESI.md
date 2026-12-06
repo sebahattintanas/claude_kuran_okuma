@@ -151,7 +151,7 @@ kabul edilmez.
   Not (md. 52n): ikil etiketli 527 token — ikilliğin mealde kaybolup göndergeyi belirsizleştirdiği yerler.
 - **E5. Eski kayıt katmanları.** — TAMAM (md. 55l; `notlar/ESKI_KATMANLAR.md`, `tablolar/mercek_aralik_indeks.json`). Aralık anahtarlı eski mercek notları (4:13-14, 4:17-18, 4:26-28);
   `_eski_ozet` ve `_sikistirilmis_eski` arşivleri; sûre 8'de eski `_kapanis` anahtarı.
-- **E6. Yasaklı tarama.** Blok 49 (sûre 7) metnindeki deyim için IZIN kaydı; `sunum/yasakli.sh` dosya
+- **E6. Yasaklı tarama.** — TAMAM (md. 55m; madde 3 bilinen sınır, kontrol korpusunda). Blok 49 (sûre 7) metnindeki deyim için IZIN kaydı; `sunum/yasakli.sh` dosya
   bağımsız değişkeni olmadan koşunca dosya taramıyor; yasaklı sözcük taşıyan emsal alıntıları —
   devir_7_206 md. 2; bekleyen_ariza_8_b25.
 
