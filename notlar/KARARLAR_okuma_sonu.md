@@ -683,3 +683,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       raporlanır (51b 'gaybî ölçü' ile aynı mantık). 56:4 'L1 · olgu evet', 89:21 'olgu değil', 99:1 'L1' kayıtları toplu eşitlemede
       bu etikete eşitlenir. Kıyamet/âhiret sahnelerindeki öteki doğa anmaları için genel kural olarak eşitleme evresinde taranır.
     - K2 TAMAM (2026-12-06).
+
+52. **K3 — mercek, gloss, okuma (2026-12-06; tek tek).**
+    - **(a) ◈K tetik فلك (S2) — kullanıcı: "B".** S2 ön-kayda yazıldı (`notlar/ONKAYIT_mercekler.md` §8 S2): yalnız felek lemması
+      tetikler; yazılmış satırlar değişmez; sayım/analiz evresinde fulk kaynaklı ◈K tetikleri dışlanır (2:164, 7:64, 36:41, 37:140,
+      40:80, 43:12, 45:12).
+

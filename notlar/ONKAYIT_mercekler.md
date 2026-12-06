@@ -71,3 +71,12 @@ Bu belgenin commit hash'i: **a7e9628** (2026-10-04 21:32 +0300; içerik o commit
 **Uygulanmayanlar (ayrı karar ister):** duyarlılık genişletmeleri — ◈K ışık/karanlık/gölge/sıcaklık (نور ظلم ظلل حرر ضوأ), ◈B besin/ürün ve beden eylemi alt sınıfları. Bunlar yeni tetik sınıfıdır, düzeltme değil.
 **Uygulama:** 37:31'den itibaren, yalnız ileriye. 36:21–37:30 satırları DEĞİŞMEZ (§7). Sayım (morph.txt): okunmuş mercekli aralıkta düzeltilen köklerden yalnız سمو/gök lemması ×4 (36:28, 36:81, 37:5, 37:6) ve نعم/davar lemması ×1 (36:71) geçiyor — hepsi düzeltilmiş tetikle de aynı sonucu veriyor; ölü köklerin (روح/رِيح, سوع) ve سنو'nun hiçbir tokeni yok. Yani düzeltme önceki satırların hiçbirini değiştirmezdi.
 **Not:** `anahtar_denetim.py` .md dosyalarını taramıyor; bu bölümdeki lemma dizgeleri elle yazılmadı, `morph.txt`'ten token sayısıyla seçilerek kopyalandı.
+
+### S2 — ◈K tetik فلك kesinlik düzeltmesi (2026-12-06, okuma sonu; kullanıcı kararı "B" — KARARLAR md. 52a)
+**Gerekçe:** فلك kökü korpusta 25 token: lemma فُلْك (gemi) 23, فَلَك (yörünge) 2 (21:33, 36:40; morph.txt). Tetik, kozmik öğe
+için konmuştu; gemi okuması S1'deki türden kesinlik sorunu. Karar sonuçlara bakılmadan, yalnız tetiğin neyi yakaladığına göre verildi.
+**Değişiklik (yalnız kesinlik; yeni tetik sınıfı EKLENMEDİ):** ◈K `فلك` → yalnız lemma فَلَك (2 token); فُلْك tetiklemez.
+**Uygulama:** Yazılmış mercek satırları DEĞİŞMEZ (§7 ve S1 kuralı). Sayım/analiz evresinde ◈K tetiği fulk kaynaklı olan satırlar
+dışlanır: fulk tetiği taşıyan mercekli ayetler 2:164, 7:64, 36:41, 37:140, 40:80, 43:12, 45:12 (hepsi satırda 'gemi, kozmik öğe değil'
+notlu ya da yalnız adlandırma). 7:64'te başka ◈K tetiği yok → sayımda ◈K boş sayılır; ötekilerde yalnız fulk öğesi düşer.
+
