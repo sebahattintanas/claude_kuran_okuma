@@ -1132,3 +1132,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **Sapma kaydı:** md. 57(1)'deki "ana tanım `kafiye()` aynen" kararından sapmadır; gerekçe yukarıdaki araç açığı. Ön-kayıtta ayrıca yazılır.
     - Genel kısa sûre eşiği yok; ölçü alt sınırları (matematikçi kartı): 114 n ≥ 7, 1042 n ≥ 4, 509 ≥ 3 sınıf; 7 / 427 / 466 duyarlılıkta n ≥ 10.
       P0 'harf' (besmele) borcu `kafiye()`'yi etkilemez (son kelimeye bakar).
+
+66. **U08 aday özel kararlar (2026-12-06 gece; md. 57 ve 65'in devamı).**
+    - **(a) Aday 7 — keşif sûreleri — kullanıcı: "c".** Taslaktaki dışlanan 2, 69, 70, 74 gerekçesiz değil: adayın keşif verisi
+      (`bulgular/aday_bulgular.json` no 7 "olculen": 69 51/52, 70 38/44, 74 54/56 (5 blok), 2 246/286 tek sınıf — blok yapısı yok).
+      Seçenekler: (a) 114 sûre · (b) keşif sûreleri dışarıda, 110 sûre · (c) ana kol 110 sûre, 114 sûre duyarlılık kolu, ikisi ayrı raporlanır.
+      Karar (c): ana kol 110 sûre (gerekçe ön-kayda: "hipotezi doğuran gözlemler"); 114 sûre duyarlılık kolu. Ölçü ve null md. 57(2)–(3),
+      sınıf md. 65.
