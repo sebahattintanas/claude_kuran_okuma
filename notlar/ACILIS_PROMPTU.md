@@ -1,3 +1,4 @@
+<!-- TARİHÎ: okuma evresinin açılış notu. Okuma sonrası evre için notlar/ACILIS_OKUMA_SONRASI.md (2026-12-06). -->
 <!-- Güncellendi 2026-10-11 (sûre 39 tur sonu; taban commit de1a347). Önceki sürüm sûre 21 dönemindendi (2026-08). -->
 Kur'an hesaplamalı okuma projesine devam ediyoruz.
 Depo: github.com/sebahattintanas/claude_kuran_okuma — taban commit de1a347 (fark zip'leri buna göre).

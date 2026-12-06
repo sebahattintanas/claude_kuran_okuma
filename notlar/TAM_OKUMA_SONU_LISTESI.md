@@ -166,6 +166,7 @@ bolum55 kuralı 3 ↔ bolum58 kuralı 3 çatışması blok 26'da giderildi.
 - **A1. Giriş belgeleri.** README durumu bu derlemeyle güncellendi. `notlar/ACILIS_PROMPTU.md` sûre 40
   dönemine ait (2026-10-11); `OKU_BENI.md` 2026-09-04 paket notu; `OKU_BENI_OTURUM.md` okuma oturumu
   kurulumunu anlatıyor — okuma sonrası evre için yeni açılış notu yazılacak.
+  **A1 TAMAM (2026-12-06):** `notlar/ACILIS_OKUMA_SONRASI.md`; `ACILIS_PROMPTU.md` tarihî diye işaretlendi.
 - **A2. Sûre 31 tur sonu** atlanmıştı, sonradan tamamlandı (kayıtlı); ayrıca açık borç yok.
 - **A3. Ses / anlatım kolu** (Türkçe meal anlatımı, ses sentezi) — P1, kapsamı çizildi, ertelendi.
 - **A4. Arayüz** (`kuran_okuma.html`): fizikçi mercek metinleri kayıp; rozet kapsamı — YAPILACAKLAR P2.
