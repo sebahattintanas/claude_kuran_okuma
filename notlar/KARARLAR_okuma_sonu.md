@@ -1007,6 +1007,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(g) T3 (1039–1042) — kullanıcı: "a".** 1040 → U02 (mushaf komşuluğu; Hâ-Mîm aile etkisi ayrılır), 1042 → U08 (fâsıla dizisi;
       2:196-203 dışlanır), 1041 → U23 (yalnız kök konumu; gönderge ayrımı el etiketiyle). 1039: ölçüm kolu kapalı (H0 reddedilmedi,
       2026-10-11), okuma kolu "koşulmadı". `tablolar/t2_t3_ekleri.json`; `kume/U.json` ve `aday_bulgular.json` değişmedi. Payda 1040 aynı.
+    - **(h) T2 girdi dosyalarının parmak izi (2026-12-06 19:5x; denetçi bulgusu: U.json SHA kayıtta yoktu — kullanıcı iletti).** İlk T2
+      koşusundan önce bu dosyalar değişmez; değişirse yeni dosya + sapma kaydı. SHA-256:
+      `tablolar/t2_tur/kume/U.json` 340f3681b001c08947c2d95781ba00128924024d81dfa703ee2a94979345f6b0
+      `tablolar/t2_tur/kume/K1.json` 33b7ecde99fe71b4efcc0d230fe44420e7b5cdac7f2d69f261ed27408b4d14ab
+      `tablolar/t2_tur/kume/K2.json` 97f5e3d7748b0054d92f8be1b82033275de967a8801418ef6c9e0f58eec1b6ad
+      `tablolar/t2_tur/kaynak/m_adaylar.json` 80d8c8f527ffac610668e22a590a4dc5ed7efa31e84430173a98749568ef5db3
+      `tablolar/t2_triyaj.json` 46fc99eb96ac406eb83b8782ed277889e451f76367dfd230d77979208742ecea
+      `tablolar/t2_t3_ekleri.json` a430a68690ab9fb040e8543af478b5c2fbdd9f6a5820f385fd444a48572c4f4a
+      `bulgular/aday_bulgular.json` b8ef10d32e29fda15570d5ffee00c63f1ec23895768b1575786f49501b60c02b
 
 57. **T2 aile tanım kararları (2026-12-06 akşam; md. 56e usulü — aile aile, ortak kararlar bir kez).** Aile tanımları
     `tablolar/t2_tur/kume/U.json` (değişmez); kararlar burada, ön-kayıt aile dosyasına taşınır.
