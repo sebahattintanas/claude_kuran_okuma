@@ -130,3 +130,11 @@ maddesi ve yeniden dondurma gerekir; bu metnin SHA'sı (md. 40) iptal öncesine 
 5. `python3 h1_kontrol.py --kos 2>&1 | tee h1_kontrol_kosu.txt`; çıktılar §8 adım 5'e göre depoya kopyalanır (`cmp`).
 Bu metnin bu sürümü (§9.3 dahil) md. 59'da SHA ile dondurulur; koşu sonucu §9.4'e eklenir.
 
+**9.4 Tek koşu (2026-12-06 akşam; md. 59).** `--kos` bir kez koşuldu (`PYTHONHASHSEED=0`; süre 740 sn; çıkış 0). Çıktılar:
+`ciktilar/h1_kontrol.json`, `ciktilar/h1_kontrol_ara.json`, `ciktilar/h1_kontrol_kosu.txt`, `tablolar/elenenler_h1_kontrol.json`
+(cmp ile doğrulandı). **K = 38** (md. 37'deki ≈113 ham yapısal sayımdan küçük; süzgeç §3). En küçük ulaşılabilir p = 1/39 ≈ 0,0256.
+**Ana: p_sıra = 0,0513 → §5 hükmü: "H1'in yayılımı Rab'a özgü olarak ayırt edilemedi; sûrelerin söz dağarcığı farkıyla uyumlu."**
+Kollar (hüküm taşımaz): kol 1 0,0513 · kol 2 0,0513 · kol 4 0,1282 · kol 30 0,1538 · regresyon p_reg 0,1795 · Spearman(ρ̂, log Σy) 0,116.
+Betimleme (hüküm değil): R ρ̂ = 0,0326, z = 13,4, Σy 629; R 39 göstergede 2. sırada; tek üstteki kontrol ناس (ρ̂ 0,0467).
+Koşu sonrası bağımsız denetim: bekliyor.
+

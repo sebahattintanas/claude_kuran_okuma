@@ -1,0 +1,8 @@
+ANA: K = 38 · p_sıra = 0.0513 · H1'in yayılımı Rab'a özgü olarak ayırt edilemedi; sûrelerin söz dağarcığı farkıyla uyumlu.
+kol 1 (tekrarlar dahil): p_sıra = 0.0513
+kol 2 (nakarat2): p_sıra = 0.0513
+kol 4 ('Rab var' / 'X var' (lafız dışlamasız)): p_sıra = 0.1282
+kol 30 (30 tabaka (tab15 × lafız)): p_sıra = 0.1538
+regresyon kolu: p_reg = 0.1795 · tanılama Spearman(ρ̂, log Σy) = 0.116
+süre 740 sn
+CIKIS 0
