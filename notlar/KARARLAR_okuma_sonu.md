@@ -1091,3 +1091,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     Geçmiş testlere etkisi: kapı testindeki 'iman' kavramının 828 geçişi (âmene 537 + mü'min 202 + mü'mine 28 + îmân 45 + âmin 16) bu 16
     kelimeyi içeriyor görünüyor; o test donmuş ve sonucu (null, p 0,250) değişmez — bilinen sınır olarak not edildi, yeniden koşu yok.
 
+62. **أَعْلام token karşılığı (2026-12-06 akşam; aday 1021 ile ilişkili) — kullanıcı: "a".** Sorun: `kok_lemma_turkce.json` 'علم|أَعْلام'
+    karşılığı 'alâmet' (kaynak kavram_tablosu); öneri meal iki ayette 'dağlar' — 42:32 كَٱلْأَعْلَٰمِ "dağlar gibi akıp gidenler",
+    55:24 "dağlar gibi yükseltilmiş … gemiler". Seçenekler: (a) 'dağlar', (b) 'yüksek nişanlar (dağlar)', (c) aday 1021'de bekle.
+    Uygulama (md. 55o / 61 usulü): `karsilik2` = 'dağlar' (`karsilik` 'alâmet' kalır); `o10_gloss2_v2.py` yeniden koşuldu (sınamalar geçti);
+    `gloss2_v2.json`'da yalnız bu 2 token değişti (diff ile doğrulandı). Geçmiş testler ve okuma metni değişmez; aday 1021 kaydı değiştirilmedi
+    (token karşılığı düzeldi; aday ayrıca T2 sürecinde ele alınır).
+
