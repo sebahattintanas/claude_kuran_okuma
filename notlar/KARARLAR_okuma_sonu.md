@@ -554,3 +554,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         kayıtlarından gösterilir; kural düzeltilir, sapma yazılır, tur yeniden). Kullanıcı: "Evet".
       - Örneklemdeki anlaşmazlıklar — kullanıcı: "A" → belirsiz sayılır (ayet 45c'ye göre K1'den çıkar); örneklem dışında tek
         işaretçinin kararı geçerli.
+    - **(h) Ajanın girdileri.**
+      - İçerik — parti başına betikle hazırlanan girdi dosyası: ayet başına Arapça, meal (çalışma çevirisi), ◇ ve ◈A (mercek alanı),
+        birinci şahıs kelime listesi (kelime no, Arapça biçim, morfoloji etiketi), önceki ve sonraki 3 ayetin Arapçası ve meali.
+        Verilmez: ölçüm satırı (›), dikey tablo, çıpa ve esmâ alanları. Kullanıcı: "Evet".
