@@ -818,3 +818,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       (harfcer: tekil 23, çoğul 154; izafet (yaklaşık): tekil 26, çoğul 45). Sınama: 3:15, 2:257 geçti. İzafet örneklemi 15'te 2 gönderge
       insan değil (vaat edilen şey; ~%13). A1 değişmedi; aktör sayımları iki sürümle. O11 TAMAM. **O bölümü TAMAM (O1–O11).**
 
+55. **E — toplu eşitlemeler (2026-12-06; sırayla).** Yöntem (53b): okuma_metni.json doğrudan, tek yazımla; her madde betik + günlük;
+    eski metin git geçmişinde.
+    - **(a) E1 ث → 's' — kullanıcı: "C".** Yalnız 'thumme' / 'thumma' → 'summe' / 'summa' (282 anma; `betikler/e1_thumme.py`,
+      `ciktilar/e1_gunluk.json`). Öteki 'th' biçimleri (themûd, methel, unthâ …) değişmedi: t+h birleşimleriyle (câ'ethum, feth) ayırt
+      etmek elle doğrulama ister. Kural: arama / sayımda ث için 'th' ile 's' eşdeğer.
+
