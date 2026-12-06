@@ -587,3 +587,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         ayetin kendisini de içerdiği; Kural 0'daki "Kural 5'e gider" → 45i'deki "Kural 5 ile B olabilir"; süzgeçte sıra sayısı
         noktasında bölme ve ◈ satır işaretinin silinmesi giderildi (3:175 ◈A geri geldi). Kural 0'daki "mercekte 'konuşan 1P (adsız)'
         yazması tek başına belirsizlik sayılmaz" cümlesi Claude'un 45i'ye EKLEMESİDİR (kullanıcının "A" kararının amacına dayanır).
+
+46. **Tanrısal 1P işaret turu — başlatma onayı (2026-12-06 10:06) — kullanıcı: "Evet".** 25 işaretçi ajan (`/home/claude/p1_tur/parti_01…25`)
+    ve 4 uyum ajanı (`ornek_1…4`) aynı anda başlatılır; girdi betiği `betikler/p1_girdi.py` (son hâl f579b2b), protokol
+    `notlar/PROTOKOL_1P_isaret.md`. Sonra: birleştirme, eksik kayıt kontrolü, erişim / sızıntı denetimi, κ.
