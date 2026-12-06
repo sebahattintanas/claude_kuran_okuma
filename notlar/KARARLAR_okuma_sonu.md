@@ -1213,3 +1213,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(m) 1018 "son blok" tanımı (66f eki) — kullanıcı: "a".** (Açık nokta 10.) "Son k ayet" okumasıyla keşfin kendisi başarısız
       (35:43–45'in öncesinde 35:39–42 yine ا). Seçenekler: (a) son blok = sûre sonundaki maksimal koşu, L ≥ 3; önceki kısım = ilk n − L ayet;
       gösterge = koşunun sınıfı önceki kısımda hiç yoksa 1; uygunluk sabit: n ≥ 6, koşul sağlanmazsa 0 · (b) son tam k = 3 ayet. Karar (a).
+    - **(n) Sûreler arası birleştirme: 114, 1018, 1042 — kullanıcı: "c".** (Açık nokta 8.) Seçenekler: (a) üçünde md. 66h · (b) üçünde sûre
+      değerlerinin toplamı ortak null altında · (c) karma. Karar (c): 114 ve 1042 md. 66h (ortak null + sûre başına mid-p ortalaması, eşit
+      ağırlık); 1018 ortak null altında geçişli sûre sayısı (ikili gösterge; mid-p 0,5'e yığılır). 1042: ana istatistik m ≥ 4 pencere oranı;
+      en uzun "her ayet farklı" koşusu betimleme; uygun sûre n ≥ 4 ve ≥ 4 sınıf (kol başına); kayıttaki "uzunluk eşli sûrelerle
+      karşılaştırma" yalnız betimleme.
