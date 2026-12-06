@@ -841,4 +841,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(d) E3 kök karşılıkları — kullanıcı: "A".** O9 sonrası kalan 4 kök: جبت (değer yükü kaldırıldı), شجر (+ 'anlaşmazlık çıkması'), أدي
       (karşılığa karışmış token sayısı çıkarıldı), كلل (+ 'kelâle'). Eski değerler kok_gloss_duzeltme'de. ظلل, زبر, بغي, خيل O9 / 52j'de;
       أول, سحر, خصص ve 'ötekiler' O9'un sistematik taramasında (380 kök) ele alındı. E3 TAMAM.
+    - **(e) E4 meal düzeltmeleri — kullanıcı: "B" (ayıkla, sayıyı göster), sonra "B" (yalnız 'bir lemma, iki karşılık' 157 madde ajan turuna;
+      166 tersine grup 'Türkçe ayrım gerektirmez' diye kapandı — lemma katmanı ayrımı taşıyor).** Ayıklama: `ciktilar/e4_ayiklama.json`
+      (2.114 'tam okuma sonu' satırı; 364 'meal karşılık farkı kararları' E2'de çözülmüştü). Tur: 8 parti + 2 uyum (`tablolar/e4_tur/`).
+      Kararlar: meşru 138 · birleştir 16 · ayır 3. **Uyum zayıf: n=40, %67,5, κ = 0,188.** Neden (Claude hatası): ayıklamada madde metni
+      'tam okuma sonu' çevresinde 160 karakterle kesildi; 157 maddenin 128'inde ayet numarası yok, ajanlar çakışmanın ne olduğunu
+      göremedi. Bu yüzden yalnız E2'de kurulmuş birleştirmeye (inan- → iman et-) uyan 7 değişiklik uygulandı (4:51 ×2, 4:55, 4:60, 4:71,
+      4:76, 4:94); öteki 11 öneri çıkarıldı (4:56 'yaslayacağız' yanlış Türkçe; 4:101 anlam kaydırıyor; büyük harf / üslup). Kesik 128
+      madde fiilen incelenmedi sayılır.
 

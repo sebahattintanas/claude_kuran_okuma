@@ -1,0 +1,1251 @@
+{
+ "_meta": {
+  "karar": "KARARLAR md. 55e",
+  "oge": 157,
+  "dagilim": {
+   "meşru": 138,
+   "birlestir": 16,
+   "ayir": 3
+  },
+  "kabul_degisiklik": 7,
+  "ret": {
+   "emin_degil": 1,
+   "yinelenen": 3,
+   "claude_cikardi": 11,
+   "ortusme_kisa_dustu": 1
+  }
+ },
+ "E4-001": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Harf-i cerler ('alâ/bi/ilâ) fiilin istediği Türkçe hal ekiyle konumuna göre verilmiş; edatın bağlama göre farklı ek alması meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-002": {
+  "karar": "birlestir",
+  "secim": "bilgi",
+  "gerekce": "'ilm' iki ayette aynı anlam (bilgi); 'bilgi'/'ilim' eşanlamlı ama okur ayrı kavram sanabilir. Tek karşılık 'bilgi'.",
+  "degisiklik": [
+   {
+    "ayet": "4:162",
+    "eski": "ilimde derinleşenler",
+    "yeni": "bilgide derinleşenler"
+   }
+  ],
+  "emin": true
+ },
+ "E4-003": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ibtiğâ' düşman topluluk bağlamında takip/peşine düşme anlamında; 'izle-' bağlamdan geliyor, 'ara-' burada yanıltır.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-004": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'axz' özne/nesneye göre: yıldırımın 'yakalaması' ile ahit/ribâ 'almak' Türkçede ayrı fiil ister; anlam doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-005": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'cemî'' 4:139'da izzetin tamamı (bütünüyle), 4:140'ta toplananların hepsi (hep birlikte); bağlamsal zarf seçimi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-006": {
+  "karar": "birlestir",
+  "secim": "ödül",
+  "gerekce": "Aynı 'ecr' (ecran azîmâ) kalıbı 4:74/48:10'da 'ödül', 4:162'de 'ecir'; okur iki ayrı kavram sanabilir. Çoğunluk ve Türkçe karşılık 'ödül'.",
+  "degisiklik": [
+   {
+    "ayet": "4:162",
+    "eski": "büyük bir ecir",
+    "yeni": "büyük bir ödül"
+   }
+  ],
+  "emin": true
+ },
+ "E4-007": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt 'li' ve 'men'in blokta bulunmadığını söylüyor; çakışma yok, karar gerektiren karşılık farkı yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-008": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ma'a' 4:69'da tek karşılık 'birlikte'; çakışma yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-009": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt metni kesik; 'kâne'nin 'ol-' yerine bağlama göre ('bulun-', ek-fiil) verilmesi ve 'fî'nin konumuna göre ek alması talimattaki meşru örnekle uyumlu. Lemma tam teyit edilemedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-010": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'qavl' isim olarak 'söz'; mastar-fiil olarak doğrudan alıntı öncesi 'de-', isim nesneyle ('iftira') 'söyle-'. Türkçe sözdizimi gereği; anlam tek.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-011": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "E4-010 ile aynı çakışma (4:157 'demeleri' de doğrudan alıntı); aynı gerekçe, değişiklik yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-012": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'el-cehr bi's-sû'i mine'l-qavl' Türkçede sıfat okumasıyla 'kötü söz'; 4:149'da bağımsız isim 'kötülük'. Aynı kavram, dilbilgisel uyarlama.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-013": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Mef'ûl-i mutlak (teklîmen) pekiştirme işlevi 'gerçekten' ile karşılanmış; yerleşik çeviri tekniği.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-014": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:103 'kitâben mevkûten': 'kitâb' burada yazılı/farz kılınmış hüküm; 'farz' bağlamsal anlamı doğru veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-015": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı 'âmene' fiili 'inan-' ve 'iman et-' ile verilmiş (talimattaki birlestir örneği). Tek karşılık 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:51",
+    "eski": "tâğûta inanıyorlar",
+    "yeni": "tâğûta iman ediyorlar"
+   },
+   {
+    "ayet": "4:51",
+    "eski": "inananlardan",
+    "yeni": "iman edenlerden"
+   },
+   {
+    "ayet": "4:55",
+    "eski": "ona inandı",
+    "yeni": "ona iman etti"
+   },
+   {
+    "ayet": "4:60",
+    "eski": "inandıklarını iddia",
+    "yeni": "iman ettiklerini iddia"
+   }
+  ],
+  "emin": true
+ },
+ "E4-016": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt metni kesik, hangi lemmanın iki karşılık aldığı belirlenemiyor; değişiklik önerilmedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-017": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt metni kesik, hangi edat/lemma olduğu belirlenemiyor; değişiklik önerilmedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-018": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt metni kesik, lemma belirlenemiyor; değişiklik önerilmedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-019": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt metni kesik, lemma belirlenemiyor; değişiklik önerilmedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-020": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'-dır/-dir' aynı ek-fiilin ünlü uyumu varyantı (kâne + sıfat kalıbı); karşılık farkı değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-021": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ṭabaʿa: 16:108 'mühürle-', 4:155 'mühür vur-'; ikisi de 'mühür' kavramı, okur tek kavram görür.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-022": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "lâ yuẓlamûn: 'haksızlığa uğramazlar' / 'haksızlık edilmez' / 'haksızlığa uğratılmazlar' aynı 'haksızlık' kelimesiyle, kip farkı bağlamdan. fetîl 'kıl', naqîr 'çekirdek oyuğu' ayrımı da tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-023": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "qaddamat aydîhim 4:62 ve 28:47'de aynı deyimle 'kendi elleriyle yaptıkları'; tutarlı, deyimsel karşılık.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-024": {
+  "karar": "birlestir",
+  "secim": "arındırılmış (azwâj muṭahhara)",
+  "gerekce": "Aynı kalıp 2:25'te 'arındırılmış eşler', 4:57'de 'temizlenmiş eşler'; formül tek karşılıkla verilmeli.",
+  "degisiklik": [
+   {
+    "ayet": "4:57",
+    "eski": "temizlenmiş eşler",
+    "yeni": "arındırılmış eşler"
+   }
+  ],
+  "emin": true
+ },
+ "E4-025": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "qawl → 'de-' (demeleri) mastar yapısında doğal; ğulf 'perdeli' tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-026": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ar-râsiḫûna fi'l-ʿilm → 'ilimde derinleşenler' yerleşik terim; karşılaştırılacak çakışan meal yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-027": {
+  "karar": "birlestir",
+  "secim": "ödül (ajr)",
+  "gerekce": "ajr ʿaẓîm 4:67, 4:74, 4:95, 48:10'da 'büyük ödül', 4:162'de 'büyük bir ecir'; okur iki kavram sanabilir.",
+  "degisiklik": [
+   {
+    "ayet": "4:162",
+    "eski": "büyük bir ecir",
+    "yeni": "büyük bir ödül"
+   }
+  ],
+  "emin": true
+ },
+ "E4-028": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "kuffû aydiyakum → 'ellerinizi çekin' deyimsel; kaff bağlama göre 'çek-'/'durdur-' meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-029": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:138-141 bağlama göre karşılıklar (müjdele ironik, awliyâ 'dost edin-', sabîl 'yol') okura doğru anlam veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-030": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "wa antum ḥurum: ḥâl vâvı 'iken' ile verilmiş; bağlamsal edat karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-031": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "5:3 sayım vâvı 've' / virgül; edat karşılığı bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-032": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:61-64 edat/lemma farkları bağlamsal. Not: ṣadda (4:61) ve aʿraḍa (4:63) ikisi de 'yüz çevir'; ayrım istenirse aʿraḍa için 'aldırma' düşünülebilir, şimdilik değişiklik yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-033": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:122-126: walî 'dost' / ḫalîl 'candan dost' ayrımı korunmuş; ṣâliḥât 'iyi işler' / muḥsin 'iyilik eden' ayrı; 'inanıp' / 'mü'min olarak' biçim farkı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-034": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:33-35: qânitât 'gönülden itaat eden' / aṭâʿa 'itaat et-' 'gönülden' ile ayrışıyor; waʿaẓa 'öğüt ver', ḫâfa 'kork-' tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-035": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ṣadda ʿanhu 4:55 'ondan yüz çevirdi'; 4:61 ile tutarlı, 'alıkoy-' okuması da mümkün ama mevcut karşılık doğru anlam veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-036": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "lâ yajidû fî anfusihim ḥarajan → 'sıkıntı duymadan' Türkçe deyim gereği; diğer yerlerde wajada 'bul-'.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-037": {
+  "karar": "ayir",
+  "secim": "addâ → 'edâ et-'; aslama/sallama → 'teslim'",
+  "gerekce": "4:58 'teslim etmenizi' (addâ) 4:65 'teslim ol-' (sallama) ve 4:125 'Allah'a teslim eden' (aslama) ile aynı kelimeye düşüyor; islâm kökü çağrışımı ayrılmalı.",
+  "degisiklik": [
+   {
+    "ayet": "4:58",
+    "eski": "ehline teslim etmenizi",
+    "yeni": "ehline edâ etmenizi"
+   }
+  ],
+  "emin": false
+ },
+ "E4-038": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "lâ yastawî → 'bir olmaz' doğal ve doğru. (Kapsam dışı not: 4:94 'Ey inananlar' / 4:59, 5:1 'Ey iman edenler' ayrı ele alınmalı.)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-039": {
+  "karar": "ayir",
+  "secim": "fatana → 'fitneye düşür-'; sû'/sayyi'a → 'kötülük'",
+  "gerekce": "4:101 'an yaftinakum' 'kötülük etmesinden' verilmiş; 'kötülük' 4:79, 4:123'te sayyi'a/sû' karşılığı, fitne kavramı kayboluyor.",
+  "degisiklik": [
+   {
+    "ayet": "4:101",
+    "eski": "size kötülük etmesinden",
+    "yeni": "sizi fitneye düşürmesinden"
+   }
+  ],
+  "emin": true
+ },
+ "E4-040": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "radda ilâ → 4:59 ve 4:83'te aynı 'götür-' ile tutarlı; 'geri döndür-' gerekmez.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-041": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "radd (4:59 ruddûhu, 4:83 raddûhu) iki yerde de 'götür-'; anlaşmazlığı mercie havale bağlamında doğru, tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-042": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "itma'nentum (4:103) korku namazı bağlamında 'güvene kavuş-' doğru; 'huzura er-' bağlamı kaçırır.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-043": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ulu'l-emr kalıp terim 'emir sahipleri'; 'iş' okuması mümkün ama kalıp ifadede yerleşik karşılık okuru yanıltmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-044": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:83 'emrun mine'l-emn' haber/mesele bağlamı ('bir haber'), 'ulu'l-emr' kalıp terim; farklılık bağlamdan.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-045": {
+  "karar": "birlestir",
+  "secim": "hakem (ḥ-k-m: hükmet- / hakem kıl- / hakemliğine başvur-)",
+  "gerekce": "4:60 yatahâkemû 'başvur-' ile verilince 4:58 'hükmet-' ve 4:65 'hakem kıl-' ile kök bağı ve yargı anlamı kayboluyor.",
+  "degisiklik": [
+   {
+    "ayet": "4:60",
+    "eski": "Tâğûta başvurmak istiyorlar",
+    "yeni": "Tâğûtun hakemliğine başvurmak istiyorlar"
+   }
+  ],
+  "emin": true
+ },
+ "E4-046": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "naṣîb 'pay', kifl 'yük' — ayrı lemmalar ayrı karşılık; 4:85'te iyi/kötü karşıtlığını doğru veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-047": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:100 waqa'a 'Allah'a düşmüştür' Türkçe deyim olarak 'sabit/üzerine kalmış' anlamını veriyor; ecr tutarlı 'ödül' (4:67, 4:95).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-048": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:92 yaṣṣaddaqû diyet bağlamında 'bağışla-' doğru anlamı veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-049": {
+  "karar": "ayir",
+  "secim": "ṣ-l-y (nuṣlî) → 'yasla-'; d-kh-l (nudkhil) → 'sok-'",
+  "gerekce": "4:56 nuṣlîhim ile 4:57 nudkhiluhum ikisi de 'sokacağız' — ateşe yaslama/yakma ile cennete sokma iki ayrı fiil, ardışık ayetlerde okur aynı fiil sanıyor.",
+  "degisiklik": [
+   {
+    "ayet": "4:56",
+    "eski": "bir ateşe sokacağız",
+    "yeni": "bir ateşe yaslayacağız"
+   }
+  ],
+  "emin": true
+ },
+ "E4-050": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ḍarabtum fi'l-arḍ / fî sebîli'llah 4:94 ve 4:101'de tutarlı 'sefere çık-'; bağlama uygun.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-051": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:98 lâ yahtedûne sebîlen 'bir yol bulamayan' bağlamda çıkış yolu anlamını doğru veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-052": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:95 uli'ḍ-ḍarar bağlamda özür/engel; 'engel sahibi' doğru, 'zarar' yanıltır.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-053": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ğayra musma'in iki yönlü (beddua / hakaret) okunabilir; 'dinletilmeyesice' bu çift anlamı koruyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-054": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:85 dünyevi aracılık bağlamı ('güzel/kötü aracılık'); 'aracılık' doğru, terim 'şefaat' ahiret bağlamına kalabilir.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-055": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "şuhedâ 4:69'da 'şahitler', 4:79 şehîd 'şahit' ile tutarlı; 'şehit' teknik anlamı metne erken yükler.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-056": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "tevfîk 11:88'de 'başarı' bağlama uygun; 4:62/4:35 meali girdide yok, karşılaştırma yapılamadı — değişiklik yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-057": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ekhaḏa 4:71 ve 4:102'de tutarlı 'al-'; sorun yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-058": {
+  "karar": "birlestir",
+  "secim": "ihtiyat tedbiri",
+  "gerekce": "ḥiḏr 4:102'de iki kez 'ihtiyat tedbiri', 4:71'de 'korunma tedbiri' — aynı lemma; tek karşılık.",
+  "degisiklik": [
+   {
+    "ayet": "4:71",
+    "eski": "korunma tedbirinizi alın",
+    "yeni": "ihtiyat tedbirinizi alın"
+   }
+  ],
+  "emin": true
+ },
+ "E4-059": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ja'ala 4:75'te 'kıl-' doğru ve tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-060": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:83 radd 'götür-', 4:59 ile tutarlı (E4-041 ile aynı karar).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-061": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "es-sâhib bi'l-cenb (4:36) 'yanınızdaki arkadaş', qarîn (4:38) 'yoldaş': ayrı lemmalar ayrı karşılık almış; cenb 'yan' bağlamsal ve doğru. Not: rafîq (4:69) de 'arkadaş' — o meal bu öğede yok, değişiklik yazılmadı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-062": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "kesîr 4:100 'çok yer'; 4:82'deki 'birçok' ile fark Türkçe doğal söz dizimi (sayılabilir isim önünde 'birçok'); okur iki kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-063": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:72 'şehîd' burada 'hazır bulunan' anlamında; 'tanık' emsalinden sapma bağlamdan gelir. Not: 4:79 'şahit' / 4:135 'tanık' tutarlılığı ayrıca bakılmalı (meal bu öğede yalnız 4:72).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-064": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "velî 'dost' (4:123), halîl 'candan dost' (4:125): ayrım 'candan' ile korunmuş; nasîr 'yardımcı' tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-065": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "iftarâ 'uydur-' (4:48, 4:50), ism 'günah', nasîr 'yardımcı', zekkâ 'arındır-' blok içinde tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-066": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'alâ 4:80 'onların üzerine (bekçi)': edat karşılığı bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-067": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'alâ 4:102-103'te 'üzerinize', 'size (günah yoktur)', 'yanlarınız üzerine', 'mü'minlere (farz)': Türkçe fiil yönetimine göre bağlamsal. Not (bu öğenin konusu dışında): hizr 4:102 'ihtiyat tedbiri', 4:71 'korunma tedbiri' — ayrıca birleştirme adayı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-068": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'-sine' iyelik/fiil yönetimi takdiri dilbilgisel; lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-069": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ta'dilû 'adaletli davran-' (fiil) ile qist 'adalet' (isim) ayrı biçim/lemma; açılım bağlamda doğru anlam veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-070": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "beyne 4:65 'aralarında' standart edat karşılığı; çakışma yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-071": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'bile' vurgu takdiri (4:53 naqîr) Türkçe olumsuzluk gereği; lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-072": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'alîm 'bilen' (4:147, 4:70) tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-073": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'bir' belirsizlik takdiri (nekre) Türkçe gereği; lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-074": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'bir' belirsizlik takdiri (nekre) Türkçe gereği; lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-075": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'bir' belirsizlik takdiri (nekre) Türkçe gereği; lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-076": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'bir' belirsizlik takdiri (nekre) Türkçe gereği; lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-077": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "kesîr 4:82 'birçok çelişki'; 4:100 'çok' ile fark yalnız Türkçe söz dizimi, anlam aynı ve okuru yanıltmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-078": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'azîm 'büyük' (4:67 ve blok/sûre içi 'büyük bir ödül') tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-079": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "yeqûlu/yeqûlûne 'de-' (4:72-73 'der', 4:75 'diyorlar') tutarlı; zaman eki bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-080": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ellezîne ilgi cümlesi Türkçede '-en/-anlar' sıfat-fiiliyle veriliyor (4:56, 4:57); yapısal, lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-081": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "rasûl 4:112-115 mealinde tek karşılık 'Elçi' (4:115); görünen meallerde çakışma yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-082": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "rasûl 4:61-64'te hep 'elçi'; büyük harf belirli Elçi (er-rasûl), küçük harf genel 'her elçi' (min rasûl) - bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-083": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'en' bağlaç/edat; Türkçede yapıya göre farklı eklerle karşılanması zorunlu.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-084": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'enne' bağlaç; cümle yapısına göre farklı karşılık doğal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-085": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ev' (ya/veya) görünen meallerde 'ya da' ile tutarlı; varyasyon bağlaç düzeyinde, kavram karışıklığı yaratmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-086": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ev' 4:128'de 'ya da'; bağlaç düzeyinde varyasyon okuru yanıltmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-087": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ezâ 4:102'de 'eziyet' (yağmurdan gelen sıkıntı) bağlama uygun; 4:104'teki 'acı çek-' ayrı lemma (elem), çakışma değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-088": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'fî' edat; 'içinde/hakkında/-de' bağlama göre değişmesi zorunlu.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-089": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'fî' edat; 'Allah yolunda' / 'uğrunda' bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-090": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "sadr 4:90'da 'göğüsleri daralarak' - deyimsel, doğru anlam.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-091": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "esîm 4:107'de 'günahkâr'; ism/hatîe ayrı lemmalar ve bu öğede çakışma görünmüyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-092": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hum' zamir; Türkçede ek/zamir olarak bağlama göre karşılanır.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-093": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hum' zamir; bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-094": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hum' zamir; bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-095": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hâ' zamir eki; bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-096": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hî' zamir eki; bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-097": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hû' zamir eki; bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-098": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ilâ' edat; '-e / -e kadar' bağlama göre değişir.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-099": {
+  "karar": "birlestir",
+  "secim": "mü'min",
+  "gerekce": "mu'min 4:84'te 'inananlar', 4:103/4:115'te 'mü'minler'; ayrıca 'inananlar' ellezîne âmenû için de kullanılıyor (4:71). Sıfat-isim mu'min için 'mü'min' tek karşılık.",
+  "degisiklik": [
+   {
+    "ayet": "4:84",
+    "eski": "İnananları teşvik et",
+    "yeni": "Mü'minleri teşvik et"
+   }
+  ],
+  "emin": true
+ },
+ "E4-100": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'kum' zamir eki; bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-101": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'leste' olumsuzluk edatı; 4:94'te 'değilsin' bağlama uygun, ayrı kavram algısı yaratmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-102": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'lev' şart edatı; 4:90'da '-seydi/-ırdı' yapısıyla verilmiş, edatın bağlama göre değişen karşılığı doğal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-103": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'lâ' olumsuzluk/nehiy edatı; Türkçede fiil eki (-ma/-me, 'yok') olarak bağlamla değişir; kavram karışıklığı yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-104": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'men' ilgi/şart/soru zamiri; 'kim/kimi/... -anlar' bağlama göre değişir, meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-105": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'min' harf-i cerri; ayırma/kaynak/açıklama işlevine göre '-den', 'katından' vb. alır, meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-106": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'salât' bloktaki meallerde (4:102-103) tutarlı biçimde 'namaz'; fiil kalıbı 'namaz kıl-/kıldır-' bağlamsal, değişiklik gerekmez.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-107": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'olarak' Arapça hâl/temyiz yapısının Türkçe takdiri (4:79 'elçi olarak', 'Şahit olarak'); dilbilgisel ek, lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-108": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'olarak' hâl/temyiz takdiri (4:80 'bekçi olarak', 4:81 'Vekil olarak'); dilbilgisel ek, lemma çakışması değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-109": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'qad' tahkik edatı; Türkçede ayrı kelimeyle değil fiil kipiyle/zaman ekiyle karşılanır, bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-110": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'tesbît' 4:66'da tek yerde 'sağlamlaştırma bakımından' temyiz açılımı; başka karşılıkla çakışma görülmedi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-111": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'sen' fiil çekiminden gelen zamir takdiri (4:84); vurgu için açık yazım, kavram çakışması yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-112": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt kesik; 'tum' (muhtemelen 'entum/-tum' 2. çoğul şahıs) çekim ekiyle karşılanıyor, meallerde tutarsızlık görülmedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-113": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'uğrunda' 4:75'te 'fî sebîlillâh' ile atfedilen 'mustaz'afîn' için takdir; 'yol' kelimesinin tekrarını önleyen bağlamsal açılım.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-114": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ve' atıf edatı; 've', virgül, 'oysa', '-ip' gibi bağlamsal karşılıklar doğal, okura ayrı kavram izlenimi vermez.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-115": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ve' atıf edatı; bağlama göre 've', virgül, cümle başı 'Ve' (4:68) ile verilmiş, meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-116": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ve' atıf/hâl vavı; 'oysa' (4:113 hâl vavı) gibi bağlamsal karşılıklar doğru anlam veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-117": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ve' atıf edatı; 've', 'ya da' dışı virgül/bağlaç kullanımları bağlamsal, meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-118": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ve' atıf edatı; 'de', 'o da', virgül gibi bağlamsal karşılıklar doğal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-119": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'qarîb' 4:77'de 'yakın (bir süre)'; görülen meallerde tek karşılık, çakışma yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-120": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'zâlim' 4:75'te 'zalim'; görülen meallerde tek karşılık, çakışma yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-121": {
+  "karar": "birlestir",
+  "secim": "Kitap (el-kitâb, belirli)",
+  "gerekce": "Kayıt kesik ('ûne' 1), ayet içi karşılıklar tutarlı. Belirli 'el-kitâb' 4:127'de 'Kitap'ta' iken 4:105'te 'kitabı' (küçük harf) — aynı gönderge, tek yazım.",
+  "degisiklik": [
+   {
+    "ayet": "4:105",
+    "eski": "sana kitabı",
+    "yeni": "sana Kitab'ı"
+   }
+  ],
+  "emin": true
+ },
+ "E4-122": {
+  "karar": "birlestir",
+  "secim": "dışında (mâ dûne zâlike)",
+  "gerekce": "4:116 ile 4:48 Arapçada birebir aynı ifade ('ve yağfiru mâ dûne zâlike'); 4:48 'bunun dışındakini', 4:116 'bundan başkasını'. Paralel ayette tek karşılık.",
+  "degisiklik": [
+   {
+    "ayet": "4:116",
+    "eski": "bundan başkasını",
+    "yeni": "bunun dışındakini"
+   }
+  ],
+  "emin": true
+ },
+ "E4-123": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt kesik ('ûne' 22); 4:127-129 meallerinde aynı lemmaya farklı karşılık bulunmadı. (qist 'adaleti ayakta tut-' / 'adl 'adaletli davran-' ayrı lemmalar; ikisi de 'adalet' — ayrım için korpus genelinde karar gerekir.)",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-124": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt kesik ('ûne' 5); 4:105-111 meallerinde çakışma yok (4:105 düzeltmesi E4-121'de).",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-125": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:94",
+    "eski": "Ey inananlar",
+    "yeni": "Ey iman edenler"
+   }
+  ],
+  "emin": true
+ },
+ "E4-126": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:76",
+    "eski": "İnananlar Allah yolunda",
+    "yeni": "İman edenler Allah yolunda"
+   }
+  ],
+  "emin": true
+ },
+ "E4-127": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu ('li-meni'ttaqâ' öne); 'sakınan için' 4:128 'sakınırsanız' ile tutarlı. 4:76 değişikliği E4-126'da.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-128": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu ('mutlaka edin-' sona); karşılık sorunu değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-129": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu (fail öne, fiil sona); karşılık sorunu değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-130": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu (fiil sona); karşılık sorunu değil. 4:116 değişikliği E4-122'de.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-131": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:71",
+    "eski": "Ey inananlar",
+    "yeni": "Ey iman edenler"
+   }
+  ],
+  "emin": true
+ },
+ "E4-132": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu (mef'ûl öne) — meşru. Not: 'yüz çevir-' üç lemmaya verilmiş (sadde 4:61, a'raḍa 4:63/4:81/4:128, tevellâ 4:80); 'ayir' adayı ama korpus geneli seçimi görülmeden değişiklik önerilmedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-133": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:60",
+    "eski": "inandıklarını iddia",
+    "yeni": "iman ettiklerini iddia"
+   }
+  ],
+  "emin": true
+ },
+ "E4-134": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "''alâ' → '-da' (5:6 'yolculukta'), 4:43 ile aynı; bağlamsal ek karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-135": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'. (Kayıttaki karşılıksız 've' tespit edilemedi.)",
+  "degisiklik": [
+   {
+    "ayet": "4:51",
+    "eski": "tâğûta inanıyorlar",
+    "yeni": "tâğûta iman ediyorlar"
+   },
+   {
+    "ayet": "4:51",
+    "eski": "inananlardan daha",
+    "yeni": "iman edenlerden daha"
+   }
+  ],
+  "emin": true
+ },
+ "E4-136": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Edat '-a' ile verilmiş; 'hakkında'/'karşı' okunabilir — bağlamsal, okuru yanıltmıyor. 4:51 değişikliği E4-135'te.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-137": {
+  "karar": "birlestir",
+  "secim": "Elçi (er-resûl, belirli)",
+  "gerekce": "'ayak yolu' (ğâ'it, kinaye) 5:6 ile tutarlı — meşru. Ayrıca belirli 'er-resûl' 4:42'de 'elçiye' (küçük harf), diğer ayetlerde 'Elçi'ye' — tek yazım.",
+  "degisiklik": [
+   {
+    "ayet": "4:42",
+    "eski": "elçiye isyan",
+    "yeni": "Elçi'ye isyan"
+   }
+  ],
+  "emin": true
+ },
+ "E4-138": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'-mayın' — 'meyledip … bırakmayın': nehiy bağlamsal karşılık.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-139": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'etâ'a' → 'itaat et-' tutarlı (4:59, 4:64, 4:80); '-miş olur' bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-140": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'fî enfusihim' → 'kendileri hakkında' ('içlerine' de okunabilir) bağlamsal; 'nefs' → 'kendi' meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-141": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:65 'fe-lâ ve rabbike' başındaki 'lâ' pekiştirme/ret edatı; 'Hayır' bağlama uygun, 've' yemin vavı 'andolsun' ile karşılanmış.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-142": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:76'da karşıtlık bildiren 've' 'ise' ile verilmiş; iki grubun kıyası için doğal Türkçe, anlam kaybı yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-143": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:51 'li-llezîne keferû' söyleme fiiliyle 'hakkında' anlamında; Türkçede 'X için ... diyorlar' bu anlamı veriyor, 4:48/4:52'deki 'için' de bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-144": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:69 'fe-ulâ'ike' cevap fa'sı + işaret 'işte onlar'; kalıp karşılık, tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-145": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:92 'illâ en yassaddeqû' istisnaî şart; 'meğer ki' tam karşılık, aynı ayetteki 'illâ hata'en' 'dışında' ile farklı yapı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-146": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:162 'el-mu'minûn' isim olarak 'mü'minler', 'el-mu'minûne bi-' fiilî ortaç olarak 'iman edenler'; yapı farkı karşılık farkını haklı kılıyor, kök tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-147": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'iðen' 4:67 'o zaman', 4:53 'o takdirde'; ikisi eşanlamlı sonuç edatı, okur ayrı kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-148": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'fe' bağlaç: 4:46 'artık', 4:55 karşılıksız, başka yerde 'peki'; işlev bağlama göre değişiyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-149": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:43 'ev' sıralamada 'ya da'; 'lâmestum' 'dokunduysanız' lafzî tutulmuş, kinaye okura açık; değişiklik gerekmez.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-150": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:90'da iki 'ev' 'ya da' / 'veya'; eşanlamlı, tekrarı önleyen üslup tercihi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-151": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'bi-mâ' / sebep bildiren yapı 'yüzünden'; 4:54 bağlamında doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-152": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:72 'iz lem ekun' gerekçe bildiren 'iz' 'çünkü' ile; bağlama uygun.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-153": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Zâid (pekiştirme) edat Türkçede karşılıksız bırakılmış; meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-154": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:123 've lâ emâniyyi' olumsuzluğu önceki 'leyse' ile ortak; '... de değildir' doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-155": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:157 'yaqînen' masdar pekiştirmesi 'kesin olarak' ile verilmiş, sona alınması Türkçe sıraya uygun.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-156": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:61 'yesuddûne ... sudûdan' mef'ûl-i mutlak 'büsbütün yüz çevir-' ile pekiştirilmiş; uygun.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-157": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "4:34 'bi-mâ' iki kez 'sebebiyle', 'ricâl' 'erkekler', 'qavvâm' 'koruyup kollayan'; tutarlı ve bağlama uygun, değişiklik gerekmez.",
+  "degisiklik": [],
+  "emin": true
+ }
+}

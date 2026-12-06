@@ -1,0 +1,195 @@
+{
+ "E4-121": {
+  "karar": "birlestir",
+  "secim": "Kitap (el-kitâb, belirli)",
+  "gerekce": "Kayıt kesik ('ûne' 1), ayet içi karşılıklar tutarlı. Belirli 'el-kitâb' 4:127'de 'Kitap'ta' iken 4:105'te 'kitabı' (küçük harf) — aynı gönderge, tek yazım.",
+  "degisiklik": [
+   {
+    "ayet": "4:105",
+    "eski": "sana kitabı",
+    "yeni": "sana Kitab'ı"
+   }
+  ],
+  "emin": true
+ },
+ "E4-122": {
+  "karar": "birlestir",
+  "secim": "dışında (mâ dûne zâlike)",
+  "gerekce": "4:116 ile 4:48 Arapçada birebir aynı ifade ('ve yağfiru mâ dûne zâlike'); 4:48 'bunun dışındakini', 4:116 'bundan başkasını'. Paralel ayette tek karşılık.",
+  "degisiklik": [
+   {
+    "ayet": "4:116",
+    "eski": "bundan başkasını",
+    "yeni": "bunun dışındakini"
+   }
+  ],
+  "emin": true
+ },
+ "E4-123": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt kesik ('ûne' 22); 4:127-129 meallerinde aynı lemmaya farklı karşılık bulunmadı. (qist 'adaleti ayakta tut-' / 'adl 'adaletli davran-' ayrı lemmalar; ikisi de 'adalet' — ayrım için korpus genelinde karar gerekir.)",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-124": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt kesik ('ûne' 5); 4:105-111 meallerinde çakışma yok (4:105 düzeltmesi E4-121'de).",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-125": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:94",
+    "eski": "Ey inananlar",
+    "yeni": "Ey iman edenler"
+   }
+  ],
+  "emin": true
+ },
+ "E4-126": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:76",
+    "eski": "İnananlar Allah yolunda",
+    "yeni": "İman edenler Allah yolunda"
+   }
+  ],
+  "emin": true
+ },
+ "E4-127": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu ('li-meni'ttaqâ' öne); 'sakınan için' 4:128 'sakınırsanız' ile tutarlı. 4:76 değişikliği E4-126'da.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-128": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu ('mutlaka edin-' sona); karşılık sorunu değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-129": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu (fail öne, fiil sona); karşılık sorunu değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-130": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu (fiil sona); karşılık sorunu değil. 4:116 değişikliği E4-122'de.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-131": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:71",
+    "eski": "Ey inananlar",
+    "yeni": "Ey iman edenler"
+   }
+  ],
+  "emin": true
+ },
+ "E4-132": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Sıralama notu (mef'ûl öne) — meşru. Not: 'yüz çevir-' üç lemmaya verilmiş (sadde 4:61, a'raḍa 4:63/4:81/4:128, tevellâ 4:80); 'ayir' adayı ama korpus geneli seçimi görülmeden değişiklik önerilmedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4-133": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'.",
+  "degisiklik": [
+   {
+    "ayet": "4:60",
+    "eski": "inandıklarını iddia",
+    "yeni": "iman ettiklerini iddia"
+   }
+  ],
+  "emin": true
+ },
+ "E4-134": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "''alâ' → '-da' (5:6 'yolculukta'), 4:43 ile aynı; bağlamsal ek karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-135": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Kayıt metni kesik; meallerde 'âmenû' (ve yu'minûna) bir yerde 'iman et-', bir yerde 'inan-' ile verilmiş (4:43, 4:59, 5:6 'Ey iman edenler'). Tek karşılık: 'iman et-'. (Kayıttaki karşılıksız 've' tespit edilemedi.)",
+  "degisiklik": [
+   {
+    "ayet": "4:51",
+    "eski": "tâğûta inanıyorlar",
+    "yeni": "tâğûta iman ediyorlar"
+   },
+   {
+    "ayet": "4:51",
+    "eski": "inananlardan daha",
+    "yeni": "iman edenlerden daha"
+   }
+  ],
+  "emin": true
+ },
+ "E4-136": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Edat '-a' ile verilmiş; 'hakkında'/'karşı' okunabilir — bağlamsal, okuru yanıltmıyor. 4:51 değişikliği E4-135'te.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-137": {
+  "karar": "birlestir",
+  "secim": "Elçi (er-resûl, belirli)",
+  "gerekce": "'ayak yolu' (ğâ'it, kinaye) 5:6 ile tutarlı — meşru. Ayrıca belirli 'er-resûl' 4:42'de 'elçiye' (küçük harf), diğer ayetlerde 'Elçi'ye' — tek yazım.",
+  "degisiklik": [
+   {
+    "ayet": "4:42",
+    "eski": "elçiye isyan",
+    "yeni": "Elçi'ye isyan"
+   }
+  ],
+  "emin": true
+ },
+ "E4-138": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'-mayın' — 'meyledip … bırakmayın': nehiy bağlamsal karşılık.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-139": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'etâ'a' → 'itaat et-' tutarlı (4:59, 4:64, 4:80); '-miş olur' bağlamsal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4-140": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'fî enfusihim' → 'kendileri hakkında' ('içlerine' de okunabilir) bağlamsal; 'nefs' → 'kendi' meşru.",
+  "degisiklik": [],
+  "emin": true
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "n": 40,
+ "uyum": 0.675,
+ "kappa": 0.188,
+ "karisiklik": {
+  "meşru→meşru": 24,
+  "birlestir→birlestir": 2,
+  "meşru→birlestir": 3,
+  "meşru→ayir": 1,
+  "ayir→ayir": 1,
+  "ayir→birlestir": 1,
+  "birlestir→meşru": 8
+ }
+}
