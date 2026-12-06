@@ -540,3 +540,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         14:22 'va'adtukum', 'li'; 2:30 meleklerin 'nahnu'). Kullanıcı: "Evet".
       - Kural 4 — dualarda kulların kendini anışı ('rabbenâ' ‑nâ, 'rabbî' ‑î, ‑nâ'lı fiiller) → değil (örn. 2:286 sonu); 'rabb'
         kelimesi K1'de Rab katmanından zaten çapa. Kullanıcı: "Evet".
+      - Kural 5 — göndergenin Tanrı mı Tanrı dışı mı olduğu metinden, ◈A'dan, ◇'den karara bağlanamıyorsa → belirsiz (ayet 45c'ye göre
+        K1'den çıkar); yalnız Tanrı / Tanrı dışı arasındaki kararsızlık belirsizdir (19:64 melek / Cebrâil tartışması → değil, Kural 3);
+        ajan kesin olmadığı her durumda belirsizi seçer. Kullanıcı: "Evet".
