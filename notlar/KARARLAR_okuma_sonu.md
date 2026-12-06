@@ -538,3 +538,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         altında Tanrı'yı gösteren kelime Tanrı (39:53 'ibâdî). Kullanıcı: "Evet".
       - Kural 3 — melek, peygamber, insan, cin, şeytan ve ahiret sahnesi konuşanlarının birinci şahsı → değil (örn. 37:164 'minnâ',
         14:22 'va'adtukum', 'li'; 2:30 meleklerin 'nahnu'). Kullanıcı: "Evet".
+      - Kural 4 — dualarda kulların kendini anışı ('rabbenâ' ‑nâ, 'rabbî' ‑î, ‑nâ'lı fiiller) → değil (örn. 2:286 sonu); 'rabb'
+        kelimesi K1'de Rab katmanından zaten çapa. Kullanıcı: "Evet".
