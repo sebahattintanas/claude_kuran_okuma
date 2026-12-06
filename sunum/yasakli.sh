@@ -2,6 +2,8 @@
 # yasaklı sözcük ve Latin dışı harf taraması (bölüm 7 kuralı 11 + bölüm 8 kuralları 2 ve 8); ölçüm alıntısı 'xref üçü de boş' izinli
 # sınama: bash sunum/yasakli.sh sunum/yasakli_test.txt — 'OLUMLU' satırlarının hepsi isabet, 'OLUMSUZ' satırları 0 vermeli (sunum/yasakli_sina.sh)
 # kullanım: bash sunum/yasakli.sh yamalar/{metin,ariza,bag,cipa,esma_el}_4_A_B.txt
+# E6 (KARARLAR md. 55m): dosya bağımsız değişkeni yoksa sessiz geçiş yerine hata ver
+if [ "$#" -eq 0 ]; then echo "yasakli.sh: taranacak dosya verilmedi (kullanım: bash sunum/yasakli.sh DOSYA...)" >&2; exit 2; fi
 python3 - "$@" <<'PY0'
 # blok 33: 'beşi' sayı + iyelik dalı 'beşik' adını dışlar (yanlış pozitif; sunum/yasakli_test.txt OLUMSUZ satırı)
 # bölüm 3 (sûre 5) denetimi kuralı 1: kelime sınırı Türkçe harf sınıfıyla (-w 'ğ' / 'ş' gibi harfleri sınır sayıyordu: 'anlamında değil' yanlış pozitifi)
@@ -34,7 +36,7 @@ for f in sys.argv[1:]:
     va = [m.group(0) for m in _re.finditer(r"(?<![a-zâîûçğışöüA-Z])va'[a-zâîûçğışöü-]+", t) if not t.startswith("' — wasl", m.end())]  # denetim bulgusunun alıntısı izinli
     if va: print(f, "wasl 'va'' yazımı:", sorted(set(va))[:8])
     # bölüm 8 kuralı 16: art arda eş sözcük (yer tutucu + sabit metin çiftlemesi, örn. 'sapma sapma'); tırnaklı karşılık eşleri ('kâfir' 'kâfir') ve Türkçe ikilemeler izinli
-    IKI = {'ayet ayet', 'grup grup', 'parça parça', 'şaşkın şaşkın', 'kalıp kalıp', 'blok blok', 'türlü türlü', 'bile bile', 'bölük bölük'}
+    IKI = {'ayet ayet', 'grup grup', 'parça parça', 'şaşkın şaşkın', 'kalıp kalıp', 'blok blok', 'türlü türlü', 'bile bile', 'bölük bölük', 'adım adım'}
     for m in _re.finditer(r"(?<![a-zçğıöşüâîûA-ZÇĞİÖŞÜ'])([a-zçğıöşüâîûA-ZÇĞİÖŞÜ]{2,}) \1(?![a-zçğıöşüâîûA-ZÇĞİÖŞÜ'])", t):
         _sat = t.splitlines()[t.count('\n', 0, m.start())] if t else ''
         if _re.search(r"bölüm (?:denetimi \(|\d+ denetiminden)", _sat): continue  # bekleyen denetim bulgusu aynen taşınır (alıntılanan yapıntı izinli)
