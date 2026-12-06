@@ -931,7 +931,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       önce); 2 parti × 20, ikisi de ikinci kodlayıcıya (tam çift kodlama). Ham girdi / çıktı `tablolar/e2c_tur/kaynak/`. Uyum: 33/40,
       κ 0,658. Karar ayrışan 7 öğe (kâfir, evvel, verisu, qîle lehum, ğıll [birleştir / ayır — değişiklik aynı], söz, yol; son ikisinde iki
       taraf da emin değil) → değişiklik yok, 'meşru' kalır (ğıll'ın 7:157 değişikliği iki tarafta ortak olduğu için uygulandı).
-      Uygulanan: iki kodlayıcının aynı ayette önerdiği 20 değişiklik (`betikler/e2c_tur_uygula.py`, `tablolar/e2c_meal_kararlari.json`):
+      Uygulanan: iki kodlayıcının aynı ayette önerdiği 21 değişiklik (kullanıcıya '20' diye sunulan listenin tamamı; sayım hatası — 6:65'te iki ayrı değişiklik var) (`betikler/e2c_tur_uygula.py`, `tablolar/e2c_meal_kararlari.json`):
       Beyt (Kâbe) 2:125, 2:127, 2:158, 3:97 ('evimi' 2:125 Allah sözü olarak kalır); 6:60 ecel; 7:51 'günleriyle karşılaşma' (gün →
       karşılaşma, Allah → kavuşma); 2:252 'elçilerdensin'; 10:83 'aşırı gidenlerdendi'; 7:145 'sıkıca tut'; 6:65, 36:81 qâdir 'gücü
       yeten'; 7:126 'vefat ettir' (fail Allah); 7:128, 35:32, 19:63 'miras kıl-'; 2:40, 2:47 'hatırlayın' (nimet nesnesi); 7:157 'demir
