@@ -650,3 +650,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(a) "inne + lafız + kâne + haber" → ilâhî ('kâne' aracılı 'inne/enne' haberi; 33 token, çoğu sûre 4; örn. 4:1 'inna'llâhe kâne
       'aleykum raqîbâ') — kullanıcı: "A" → ONAYLANDI.**
     - **(b) "kefâ bi'llâhi X" temyizi → ilâhî (9 token; örn. 4:6 've kefâ bi'llâhi hasîbâ') — kullanıcı: "A" → ONAYLANDI.**
+    - **(c) "ve kâna'llâhu X" lafzın haberi → ilâhî (42 token, 34'ü 'onaya açık'; 4:17 dahil; örn. 4:85 've kâna'llâhu 'alâ kulli şey'in
+      muqîtâ') — kullanıcı: "A" → ONAYLANDI, kapalı listeye alındı (okumadaki "her geçişte sorulsun" uygulaması sona erdi).**
