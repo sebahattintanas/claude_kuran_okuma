@@ -1179,3 +1179,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Betimleme (payda dışı): sûre başına mid-p, Σz ve NPC-Fisher, runs, bağımsız permütasyon kolu, 59 sûre kolu, ham `kafiye()` kolu,
       ن / م ayrı kolu, sûre 24 tek başına ("hipotezi doğuran gözlem").
     - **U08 tanım kararları TAMAM** (md. 57, 65, 66a–h). Sıradaki: `notlar/ONKAYIT_U08.md` → denetçi → dondurma (Seviye 3) → tek koşu (Seviye 3).
+    - **(i) Adaylar 427 ve 466 — ana test — kullanıcı: "a".** (`ONKAYIT_U08.md` sürüm 0 §11 açık nokta 3, 5, 6.) Gerekçe (matematikçi):
+      keşif kayıtları korpus taramasının tam listesini taşıyor (427: tek sınıflı 20+ ayetlik on sûre; 466: 50+ ayetlik altı sûre, "ARANARAK
+      BULUNDU"), keşif sûrelerini çıkarmak körlüğü geri getirmez; md. 57(3) sûre etiketi permütasyonu "çeşitlilik uzunluktan bağımsız"
+      null'unu sınar (zayıf null); 466'nın yönü 7'ninkine ters. Seçenekler: (a) 427 ve 466 ana testsiz, yalnız betimleme; doğrulama yeri
+      kontrol korpusu (md. 53d); raporda "koşulmadı" · (b) md. 66a ilkesiyle ana test (427: 20, 21, 23; 466: 21, 23 dışarıda) · (c) 466
+      Markov null'uyla ana test (md. 57(3)'ten sapma), 427 betimleme. Karar (a). Sonuç: 427'nin ikincil Mekkî/Medenî ölçüsü (açık nokta 21)
+      ve 427 ↔ 413 birlikte test önerisi (açık nokta 4) düşer; 413 triyajdaki Y sınıfında kalır. U08 ana testleri: 7, 114, 509, 1018, 1042.
+    - *Matematikçi taslağı yazarken md. 66(c) bendini istemeden gördü (taslak §0'da kayıtlı); 509 bölümü md. 66b, d, g, h'den aktarıldı.
+      Dondurmadan önce denetçi 509 bölümünü md. 66 ile satır satır karşılaştırır.*
