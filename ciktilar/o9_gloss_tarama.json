@@ -1,0 +1,1909 @@
+{
+ "_meta": {
+  "karar": "KARARLAR md. 54m",
+  "tanim": "kok_turkce ile kok_adlar arasında 3+ harfli kelime ortaklığı sıfır",
+  "not": "Çoğu eşanlamlı yazım; ilk 60'ta gerçek eksik ≈ 6 (جنح cünâh, بني ibn, أني âniye, بهم behîme, بول bâl, أتي âtâ). Okunmadı — (a) turu adayı."
+ },
+ "kokler": [
+  {
+   "kok": "أبد",
+   "kok_turkce": "ebedîlik",
+   "kok_adlar": "ebed/sonsuzluk"
+  },
+  {
+   "kok": "أتي",
+   "kok_turkce": "gelme, getirme",
+   "kok_adlar": "verme"
+  },
+  {
+   "kok": "أثر",
+   "kok_turkce": "tercih etme, üstün tutma",
+   "kok_adlar": "iz"
+  },
+  {
+   "kok": "أخر",
+   "kok_turkce": "geciktirme, sonraya bırakma",
+   "kok_adlar": "son"
+  },
+  {
+   "kok": "أدي",
+   "kok_turkce": "teslim etme, edâ (yu'eddî; 6 token)",
+   "kok_adlar": "ödeme/yerine verme"
+  },
+  {
+   "kok": "أرك",
+   "kok_turkce": "süslü koltuklar, tahtlar (erâik)",
+   "kok_adlar": "koltuk/taht (erîke)"
+  },
+  {
+   "kok": "أزر",
+   "kok_turkce": "bel, sırt gücü",
+   "kok_adlar": "güç/destek (pazu)"
+  },
+  {
+   "kok": "أزز",
+   "kok_turkce": "kışkırtma, dürtükleme",
+   "kok_adlar": "kışkırtıp dürtme"
+  },
+  {
+   "kok": "أزف",
+   "kok_turkce": "yaklaşma, âzife",
+   "kok_adlar": "yaklaşan (kıyamet)"
+  },
+  {
+   "kok": "أسو",
+   "kok_turkce": "örnek (üsve); kederlenme (te'se)",
+   "kok_adlar": "üzülme"
+  },
+  {
+   "kok": "أشر",
+   "kok_turkce": "şımarma, azgınlık",
+   "kok_adlar": "şımarık küstah"
+  },
+  {
+   "kok": "أصل",
+   "kok_turkce": "kök, asıl; akşamüstü (asîl)",
+   "kok_adlar": "akşam-vakti"
+  },
+  {
+   "kok": "أفف",
+   "kok_turkce": "öf (usanç ünlemi)",
+   "kok_adlar": "öf deme/bıkkınlık"
+  },
+  {
+   "kok": "أفل",
+   "kok_turkce": "batma (ay)",
+   "kok_adlar": "batıp kaybolma/ufûl"
+  },
+  {
+   "kok": "أله",
+   "kok_turkce": "ilâh; lafza-i celâl",
+   "kok_adlar": "Allah"
+  },
+  {
+   "kok": "أمو",
+   "kok_turkce": "câriye, hizmetçi kadın (eme)",
+   "kok_adlar": "cariye"
+  },
+  {
+   "kok": "أنس",
+   "kok_turkce": "insan",
+   "kok_adlar": "nas"
+  },
+  {
+   "kok": "أني",
+   "kok_turkce": "vakit, ân",
+   "kok_adlar": "kap"
+  },
+  {
+   "kok": "أوي",
+   "kok_turkce": "sığınma",
+   "kok_adlar": "barınma/sığınak"
+  },
+  {
+   "kok": "أيم",
+   "kok_turkce": "eşsiz, dul ya da bekâr (eyyim)",
+   "kok_adlar": "bekârlar/eşsizler"
+  },
+  {
+   "kok": "بأس",
+   "kok_turkce": "şiddet, azap; savaş gücü",
+   "kok_adlar": "ne-kötü"
+  },
+  {
+   "kok": "بخس",
+   "kok_turkce": "eksiltme, değerini düşürme",
+   "kok_adlar": "eksik verme"
+  },
+  {
+   "kok": "بدر",
+   "kok_turkce": "acele etme, davranma ('bidâr'); 1 ayet",
+   "kok_adlar": "tez elden savurma (bidâr)"
+  },
+  {
+   "kok": "برأ",
+   "kok_turkce": "uzak durma, berî olma; yaratma",
+   "kok_adlar": "berâet"
+  },
+  {
+   "kok": "برم",
+   "kok_turkce": "yıpranma, bezginlik",
+   "kok_adlar": "kesin karar bağlama/ibrâm"
+  },
+  {
+   "kok": "بزغ",
+   "kok_turkce": "doğma (yıldız)",
+   "kok_adlar": "doğup yükselme"
+  },
+  {
+   "kok": "بسس",
+   "kok_turkce": "yayılma, ufalanma",
+   "kok_adlar": "un ufak savrulma"
+  },
+  {
+   "kok": "بسق",
+   "kok_turkce": "yükseklik, boylu olma (bâsiqa; 1 token)",
+   "kok_adlar": "boy atmış yüksek (hurmalar)/bâsikāt"
+  },
+  {
+   "kok": "بصر",
+   "kok_turkce": "görme",
+   "kok_adlar": "görmek/basîret"
+  },
+  {
+   "kok": "بطر",
+   "kok_turkce": "şımarma, nimeti hafife alma (batar)",
+   "kok_adlar": "nimet şımarıklığı/taşkınlık"
+  },
+  {
+   "kok": "بغل",
+   "kok_turkce": "katır",
+   "kok_adlar": "katırlar (biğâl)"
+  },
+  {
+   "kok": "بغي",
+   "kok_turkce": "iffetsizlik; azgınlık; yakışma, uygun olma (inbiğâ)",
+   "kok_adlar": "arama"
+  },
+  {
+   "kok": "بلس",
+   "kok_turkce": "ümidini kesme",
+   "kok_adlar": "ümitsizce susma/iblâs"
+  },
+  {
+   "kok": "بني",
+   "kok_turkce": "bina, yapma",
+   "kok_adlar": "evlat"
+  },
+  {
+   "kok": "بهل",
+   "kok_turkce": "lanetleşme, içtenlikle yakarma ('ibtihâl'); 1 ayet",
+   "kok_adlar": "lânetleşmeye çağırma (mübâhele)"
+  },
+  {
+   "kok": "بهم",
+   "kok_turkce": "dilsizlik, belirsizlik",
+   "kok_adlar": "davar/hayvan (behîme)"
+  },
+  {
+   "kok": "بول",
+   "kok_turkce": "hâl, durum",
+   "kok_adlar": "akıl/hatıra (bâl)"
+  },
+  {
+   "kok": "بيت",
+   "kok_turkce": "ev, mesken",
+   "kok_adlar": "ev"
+  },
+  {
+   "kok": "بيض",
+   "kok_turkce": "beyazlık",
+   "kok_adlar": "beyaz"
+  },
+  {
+   "kok": "بين",
+   "kok_turkce": "arası; açıklama",
+   "kok_adlar": "ara"
+  },
+  {
+   "kok": "تبع",
+   "kok_turkce": "uyma, ardından gitme",
+   "kok_adlar": "uymak/tâbi olmak"
+  },
+  {
+   "kok": "توب",
+   "kok_turkce": "tevbe, dönüş",
+   "kok_adlar": "tövbe"
+  },
+  {
+   "kok": "ثبي",
+   "kok_turkce": "bölük, ayrı küme ('subât'); 1 ayet",
+   "kok_adlar": "küçük birlikler halinde (sübât)"
+  },
+  {
+   "kok": "ثلث",
+   "kok_turkce": "üç; üçte bir",
+   "kok_adlar": "üç"
+  },
+  {
+   "kok": "ثلل",
+   "kok_turkce": "tepe, öbek",
+   "kok_adlar": "cemaat/topluluk (sülle)"
+  },
+  {
+   "kok": "ثوب",
+   "kok_turkce": "elbise; karşılık",
+   "kok_adlar": "sevap"
+  },
+  {
+   "kok": "ثوي",
+   "kok_turkce": "ikamet etme",
+   "kok_adlar": "barınak/kalma yeri"
+  },
+  {
+   "kok": "جذذ",
+   "kok_turkce": "parça parça etme, kırıp dökme",
+   "kok_adlar": "kesintisiz/kopmaz"
+  },
+  {
+   "kok": "جذع",
+   "kok_turkce": "hurma kütüğü",
+   "kok_adlar": "gövde/kütük"
+  },
+  {
+   "kok": "جرز",
+   "kok_turkce": "kurak, bitkisiz (yer)",
+   "kok_adlar": "kupkuru çorak"
+  },
+  {
+   "kok": "جرع",
+   "kok_turkce": "yudumlama (yetecerra'u)",
+   "kok_adlar": "yudum yudum zorla yutma (yetecerrau)"
+  },
+  {
+   "kok": "جعل",
+   "kok_turkce": "kılma, var etme",
+   "kok_adlar": "kılmak/yapmak"
+  },
+  {
+   "kok": "جلب",
+   "kok_turkce": "toplayıp sürme (ecleb); dış örtü (cilbâb)",
+   "kok_adlar": "cilbab"
+  },
+  {
+   "kok": "جلس",
+   "kok_turkce": "oturma; meclis, oturulan yer (mecâlis; 1 ayet)",
+   "kok_adlar": "meclisler"
+  },
+  {
+   "kok": "جلو",
+   "kok_turkce": "yurttan sürülme (celâ'); açığa çıkma, tecelli (tecellâ / cellâ; 5 ayet)",
+   "kok_adlar": "tecellî"
+  },
+  {
+   "kok": "جنح",
+   "kok_turkce": "kanat; yan taraf",
+   "kok_adlar": "vebal"
+  },
+  {
+   "kok": "جنف",
+   "kok_turkce": "haktan sapma, meyletme",
+   "kok_adlar": "haksızlığa kayma"
+  },
+  {
+   "kok": "جهر",
+   "kok_turkce": "açığa vurma, sesi yükseltme",
+   "kok_adlar": "açıktan söyleme/cehr"
+  },
+  {
+   "kok": "جهل",
+   "kok_turkce": "cehalet",
+   "kok_adlar": "cahillik"
+  },
+  {
+   "kok": "جوس",
+   "kok_turkce": "aralarına girme",
+   "kok_adlar": "evleri arayıp tarama"
+  },
+  {
+   "kok": "جيأ",
+   "kok_turkce": "gelme",
+   "kok_adlar": "gelmek"
+  },
+  {
+   "kok": "حبر",
+   "kok_turkce": "sevindirme, neşelendirme; bilgin (ahbâr)",
+   "kok_adlar": "haham"
+  },
+  {
+   "kok": "حبك",
+   "kok_turkce": "örgü, yollar (hubuk; 1 token)",
+   "kok_adlar": "yollarla örülü (gök)/hubük"
+  },
+  {
+   "kok": "حبل",
+   "kok_turkce": "ip, halat",
+   "kok_adlar": "ip/bağ"
+  },
+  {
+   "kok": "حدب",
+   "kok_turkce": "tepe, yüksek yer",
+   "kok_adlar": "her tepeden (akın)/hadeb"
+  },
+  {
+   "kok": "حدد",
+   "kok_turkce": "demir; sınır koyma",
+   "kok_adlar": "hudûd"
+  },
+  {
+   "kok": "حرس",
+   "kok_turkce": "bekçi, muhafız (haras; 1 ayet)",
+   "kok_adlar": "bekçiler"
+  },
+  {
+   "kok": "حرف",
+   "kok_turkce": "kenar, uç; harf",
+   "kok_adlar": "tahrif"
+  },
+  {
+   "kok": "حرك",
+   "kok_turkce": "hareket ettirme, kımıldatma (tuharrik; 1 ayet)",
+   "kok_adlar": "dilini kıpırdatma (tahrîk)"
+  },
+  {
+   "kok": "حري",
+   "kok_turkce": "yönelme, arayıp seçme (teharrâ; 1 ayet)",
+   "kok_adlar": "doğruyu arama (taharrî)"
+  },
+  {
+   "kok": "حسر",
+   "kok_turkce": "yorgunluk, bitkinlik",
+   "kok_adlar": "hasret"
+  },
+  {
+   "kok": "حصب",
+   "kok_turkce": "çakıl; ateş yakıtı",
+   "kok_adlar": "taş-kasırgası"
+  },
+  {
+   "kok": "حصد",
+   "kok_turkce": "biçilmiş ekin",
+   "kok_adlar": "biçme/hasat"
+  },
+  {
+   "kok": "حصي",
+   "kok_turkce": "sayıp kuşatma",
+   "kok_adlar": "sayma/kuşatıcı bilme"
+  },
+  {
+   "kok": "حطط",
+   "kok_turkce": "indirme, bırakma; 'hitta' (bağışla, yükümüzü indir; 2 ayet)",
+   "kok_adlar": "bağışlanma dileği (hıtta)"
+  },
+  {
+   "kok": "حطم",
+   "kok_turkce": "ezme, kırma",
+   "kok_adlar": "kırıp dökme/enkaz"
+  },
+  {
+   "kok": "حظر",
+   "kok_turkce": "yasaklanmış, engellenmiş (mahzûr); ağıl yapan (muhtezir)",
+   "kok_adlar": "kısıtlı"
+  },
+  {
+   "kok": "حفد",
+   "kok_turkce": "torun",
+   "kok_adlar": "torunlar (hafede)"
+  },
+  {
+   "kok": "حفو",
+   "kok_turkce": "ihata etme, çevreleme",
+   "kok_adlar": "lütufkâr/ısrarla sorma"
+  },
+  {
+   "kok": "حنك",
+   "kok_turkce": "boyunduruk altına alma",
+   "kok_adlar": "peşine takıp yönetme (ahtenike)"
+  },
+  {
+   "kok": "حور",
+   "kok_turkce": "havari (havâriyy); ahu gözlü (hûr); karşılıklı konuşma (yuhâviru, tehâvür); dönme (yehûra)",
+   "kok_adlar": "havârî"
+  },
+  {
+   "kok": "حول",
+   "kok_turkce": "çevirme, değiştirme",
+   "kok_adlar": "çevre"
+  },
+  {
+   "kok": "حوي",
+   "kok_turkce": "koyu, esmer (ahvâ); bağırsaklar (havâyâ) — iki lemma, 2 ayet",
+   "kok_adlar": "kararmış-çöp"
+  },
+  {
+   "kok": "حيد",
+   "kok_turkce": "kaçma, sapma (tahîdu; 1 token)",
+   "kok_adlar": "kaçıp yan çizme"
+  },
+  {
+   "kok": "حيق",
+   "kok_turkce": "kuşatma, başına gelme",
+   "kok_adlar": "kuşatıp çarpma"
+  },
+  {
+   "kok": "خبو",
+   "kok_turkce": "sönme",
+   "kok_adlar": "ateşin yavaşlaması/sönmeye yüz tutma"
+  },
+  {
+   "kok": "ختر",
+   "kok_turkce": "gaddarlık, ahde vefasızlık",
+   "kok_adlar": "gaddar dönek (hattâr)"
+  },
+  {
+   "kok": "خرج",
+   "kok_turkce": "çıkma, çıkarma",
+   "kok_adlar": "çıkış"
+  },
+  {
+   "kok": "خصص",
+   "kok_turkce": "yoksulluk, darlık (hasâsa); seçip ayırma, has kılma (yahtessu / hâssaten; 4 ayet)",
+   "kok_adlar": "tahsis"
+  },
+  {
+   "kok": "خضر",
+   "kok_turkce": "yeşillik",
+   "kok_adlar": "yeşil"
+  },
+  {
+   "kok": "خلد",
+   "kok_turkce": "ebedî kalma",
+   "kok_adlar": "kalıcılık/huld"
+  },
+  {
+   "kok": "خلص",
+   "kok_turkce": "arıtma, hâlis kılma (ihlâs)",
+   "kok_adlar": "ihlas"
+  },
+  {
+   "kok": "خلف",
+   "kok_turkce": "ayrılığa düşme; ardından gelme",
+   "kok_adlar": "arka"
+  },
+  {
+   "kok": "خنق",
+   "kok_turkce": "boğulma, boğma ('el-munxaniqa' — boğularak ölmüş); 1 ayet",
+   "kok_adlar": "boğulmuş hayvan (münhanika)"
+  },
+  {
+   "kok": "خوي",
+   "kok_turkce": "ıssız, boş",
+   "kok_adlar": "bomboş çökme"
+  },
+  {
+   "kok": "خيل",
+   "kok_turkce": "hayal, gözde canlanma",
+   "kok_adlar": "at"
+  },
+  {
+   "kok": "خيم",
+   "kok_turkce": "çadır (hiyâm; 1 token)",
+   "kok_adlar": "çadırlar (hıyâm)"
+  },
+  {
+   "kok": "دحر",
+   "kok_turkce": "kovulmuş, itilmiş (medhûr); kovma (duhûr)",
+   "kok_adlar": "kovulup uzaklaştırma"
+  },
+  {
+   "kok": "دخل",
+   "kok_turkce": "girme",
+   "kok_adlar": "girmek"
+  },
+  {
+   "kok": "درهم",
+   "kok_turkce": "dirhemler, gümüş paralar (derâhim)",
+   "kok_adlar": "dirhem"
+  },
+  {
+   "kok": "دسر",
+   "kok_turkce": "çivi, mıh (dusur; 1 token)",
+   "kok_adlar": "gemi çivileri/perçin"
+  },
+  {
+   "kok": "دفق",
+   "kok_turkce": "fışkırma, atılarak akma (dâfiq; 1 ayet)",
+   "kok_adlar": "atılıp fışkıran (su)/dâfik"
+  },
+  {
+   "kok": "دمدم",
+   "kok_turkce": "helâk üstüne helâk yağdırma (demdeme; 1 ayet)",
+   "kok_adlar": "kökünden kırıp geçirme"
+  },
+  {
+   "kok": "دمغ",
+   "kok_turkce": "beyni parçalama, ezip geçme",
+   "kok_adlar": "beynini dağıtıp ezme (hakkın bâtılı)"
+  },
+  {
+   "kok": "دهق",
+   "kok_turkce": "dopdolu (dihâq; 1 ayet)",
+   "kok_adlar": "dolup taşan (kadeh)"
+  },
+  {
+   "kok": "دهن",
+   "kok_turkce": "yağ; yağ gibi yumuşama, müdâhene",
+   "kok_adlar": "taviz-yağcılık"
+  },
+  {
+   "kok": "دوم",
+   "kok_turkce": "sürekli olma",
+   "kok_adlar": "süreklilik/devam"
+  },
+  {
+   "kok": "دون",
+   "kok_turkce": "beriki, başkası",
+   "kok_adlar": "başka/aşağı (dûn)"
+  },
+  {
+   "kok": "ذبذب",
+   "kok_turkce": "iki yan arasında sallanma, bocalama ('muzebzebîne'); 1 ayet",
+   "kok_adlar": "ikircikli bocalayan (müzebzeb)"
+  },
+  {
+   "kok": "ذرع",
+   "kok_turkce": "kol, arşın; sıkılma (zerʿ)",
+   "kok_adlar": "güç-daralması"
+  },
+  {
+   "kok": "ذقن",
+   "kok_turkce": "çeneler (ezkân)",
+   "kok_adlar": "çene"
+  },
+  {
+   "kok": "ذهب",
+   "kok_turkce": "gitme, götürme",
+   "kok_adlar": "gitmek"
+  },
+  {
+   "kok": "ربص",
+   "kok_turkce": "bekleyip gözetme",
+   "kok_adlar": "bekleme/gözetleme"
+  },
+  {
+   "kok": "ربو",
+   "kok_turkce": "artma, kabarma; ribâ",
+   "kok_adlar": "faiz"
+  },
+  {
+   "kok": "رتع",
+   "kok_turkce": "gezip eğlenme, otlanma (yerta')",
+   "kok_adlar": "gönlünce yiyip gezme"
+  },
+  {
+   "kok": "رجع",
+   "kok_turkce": "dönme, geri döndürme",
+   "kok_adlar": "dönmek/rücû"
+  },
+  {
+   "kok": "رحق",
+   "kok_turkce": "saf, katışıksız içki (rahîq; 1 ayet)",
+   "kok_adlar": "mühürlü hâlis içecek (rahîk)"
+  },
+  {
+   "kok": "رحل",
+   "kok_turkce": "göç, yolculuk",
+   "kok_adlar": "yük/eşya"
+  },
+  {
+   "kok": "ردي",
+   "kok_turkce": "helâk olma, yıkıma düşme",
+   "kok_adlar": "helâke düşürme"
+  },
+  {
+   "kok": "رذل",
+   "kok_turkce": "rezil, aşağılık",
+   "kok_adlar": "en düşkün/erzel"
+  },
+  {
+   "kok": "رسخ",
+   "kok_turkce": "sağlamlaşma, râsih",
+   "kok_adlar": "ilimde derinleşme/kökleşme"
+  },
+  {
+   "kok": "رشد",
+   "kok_turkce": "doğruyu bulma",
+   "kok_adlar": "doğru yol/rüşd"
+  },
+  {
+   "kok": "رعي",
+   "kok_turkce": "otlatma, güdme",
+   "kok_adlar": "gözetme/çobanlık"
+  },
+  {
+   "kok": "رفد",
+   "kok_turkce": "yardım, bağış (rifd); verilen (merfûd)",
+   "kok_adlar": "destek/armağan"
+  },
+  {
+   "kok": "رفق",
+   "kok_turkce": "dayanak, yaslanılacak yer (murtafak); arkadaş (refîk); dirsek (mirfak)",
+   "kok_adlar": "kolaylık"
+  },
+  {
+   "kok": "رقب",
+   "kok_turkce": "gözetme, kollama",
+   "kok_adlar": "gözetleme"
+  },
+  {
+   "kok": "رقد",
+   "kok_turkce": "uyku, uykudakiler (rukûd); uyku yeri (merqad)",
+   "kok_adlar": "uyuyanlar/uykuda"
+  },
+  {
+   "kok": "رقم",
+   "kok_turkce": "yazılmış, işaretlenmiş (merkûm); yazıt, kitabe (rakîm)",
+   "kok_adlar": "yazılı"
+  },
+  {
+   "kok": "رمح",
+   "kok_turkce": "mızrak",
+   "kok_adlar": "mızraklar (rimâh)"
+  },
+  {
+   "kok": "رهط",
+   "kok_turkce": "grup, takım (reht)",
+   "kok_adlar": "küçük topluluk/oymak"
+  },
+  {
+   "kok": "رهق",
+   "kok_turkce": "yük bindirme, sürükleme",
+   "kok_adlar": "bürüme/zorlama"
+  },
+  {
+   "kok": "رود",
+   "kok_turkce": "isteme, dileme",
+   "kok_adlar": "irade"
+  },
+  {
+   "kok": "زبر",
+   "kok_turkce": "parça, kütle (zuber); yazılı parça, sayfalar (zubur); Zebûr",
+   "kok_adlar": "sahifeler"
+  },
+  {
+   "kok": "زبن",
+   "kok_turkce": "itip sürenler, zebânîler (zebâniye; 1 ayet)",
+   "kok_adlar": "zebâniler"
+  },
+  {
+   "kok": "زجر",
+   "kok_turkce": "azarlama",
+   "kok_adlar": "haykırışla sürme/zecr"
+  },
+  {
+   "kok": "زحزح",
+   "kok_turkce": "uzaklaştırma, kurtarma (zahzaha; 'bi-muzahzihihî'; 2 ayet)",
+   "kok_adlar": "uzaklaştırılma"
+  },
+  {
+   "kok": "زرب",
+   "kok_turkce": "halı, döşeme (zerâbiyy; 1 ayet)",
+   "kok_adlar": "serili saçaklı halılar (zerâbî)"
+  },
+  {
+   "kok": "زفر",
+   "kok_turkce": "derin soluk, inleme",
+   "kok_adlar": "inleyip soluma"
+  },
+  {
+   "kok": "زكو",
+   "kok_turkce": "arınma, temizlik",
+   "kok_adlar": "zekât"
+  },
+  {
+   "kok": "زهر",
+   "kok_turkce": "parlaklık, göz alıcılık",
+   "kok_adlar": "dünya süsü/çiçeği (zehre)"
+  },
+  {
+   "kok": "سأل",
+   "kok_turkce": "isteme, dileme",
+   "kok_adlar": "sormak/istemek"
+  },
+  {
+   "kok": "سجر",
+   "kok_turkce": "tutuşturma (yuscerûn); dolup taşma, kabarma (mescûr, succiret)",
+   "kok_adlar": "kaynatıp doldurma"
+  },
+  {
+   "kok": "سجل",
+   "kok_turkce": "tomar, dürülmüş sayfa",
+   "kok_adlar": "siccîl-taş"
+  },
+  {
+   "kok": "سحت",
+   "kok_turkce": "kökünü kazıma, helâk etme",
+   "kok_adlar": "haram-kazanç"
+  },
+  {
+   "kok": "سحق",
+   "kok_turkce": "uzaklık; ezip un etme",
+   "kok_adlar": "uzak/derin (yer)"
+  },
+  {
+   "kok": "سخر",
+   "kok_turkce": "boyun eğdirme",
+   "kok_adlar": "musahhar"
+  },
+  {
+   "kok": "سرب",
+   "kok_turkce": "yol alma; serap; yeraltı geçidi",
+   "kok_adlar": "akıp-gitme"
+  },
+  {
+   "kok": "سربل",
+   "kok_turkce": "giysi, zırh",
+   "kok_adlar": "gömlekler/zırhlar"
+  },
+  {
+   "kok": "سردق",
+   "kok_turkce": "çadır, perde",
+   "kok_adlar": "kuşatan ateş duvarı/otağ (surâdık)"
+  },
+  {
+   "kok": "سطر",
+   "kok_turkce": "satır, yazma; esâtîr (masallar)",
+   "kok_adlar": "masal"
+  },
+  {
+   "kok": "سطو",
+   "kok_turkce": "saldırma, üzerine yürüme",
+   "kok_adlar": "saldırıp çullanma (yestûne)"
+  },
+  {
+   "kok": "سعر",
+   "kok_turkce": "alevlenme, saîr",
+   "kok_adlar": "alev"
+  },
+  {
+   "kok": "سعي",
+   "kok_turkce": "çaba",
+   "kok_adlar": "çalışma/koşma"
+  },
+  {
+   "kok": "سفح",
+   "kok_turkce": "dökme, akıtma ('mesfûh'); iffetsizce ilişki kuran ('musâfih'); 4 ayet",
+   "kok_adlar": "zina"
+  },
+  {
+   "kok": "سفه",
+   "kok_turkce": "beyinsiz, akılsız (sefîh); beyinsizlik (sefâhe, sefeh)",
+   "kok_adlar": "akılsızlık/sefihlik"
+  },
+  {
+   "kok": "سكن",
+   "kok_turkce": "sükûn; mesken, konut",
+   "kok_adlar": "miskin"
+  },
+  {
+   "kok": "سلط",
+   "kok_turkce": "yetki, delil (sultan)",
+   "kok_adlar": "güç/sultân"
+  },
+  {
+   "kok": "سلل",
+   "kok_turkce": "süzülüp çıkan öz, sülâle",
+   "kok_adlar": "öz-süzme"
+  },
+  {
+   "kok": "سلم",
+   "kok_turkce": "esenlik; teslim olma",
+   "kok_adlar": "İslam"
+  },
+  {
+   "kok": "سمع",
+   "kok_turkce": "işitme",
+   "kok_adlar": "işitmek"
+  },
+  {
+   "kok": "سمم",
+   "kok_turkce": "zehirli sıcak rüzgâr (semûm); iğne deliği (semm)",
+   "kok_adlar": "kavurucu"
+  },
+  {
+   "kok": "سند",
+   "kok_turkce": "dayandırılmış, yaslanmış (musennede; 1 ayet)",
+   "kok_adlar": "dayalı kütükler (müsennede)"
+  },
+  {
+   "kok": "سهر",
+   "kok_turkce": "uykusuz kalma; yeryüzü, düz ova (sâhira; 1 ayet)",
+   "kok_adlar": "dümdüz uyanıklık yeri/mahşer (sâhire)"
+  },
+  {
+   "kok": "سهل",
+   "kok_turkce": "düzlük, ova (sehl)",
+   "kok_adlar": "ovalar (sühûl)"
+  },
+  {
+   "kok": "سود",
+   "kok_turkce": "efendi, ulu (seyyid); siyahlık (esved)",
+   "kok_adlar": "kara"
+  },
+  {
+   "kok": "سول",
+   "kok_turkce": "süsleyip çekici kılma",
+   "kok_adlar": "süslü gösterme/nefsin aldatması"
+  },
+  {
+   "kok": "سوي",
+   "kok_turkce": "düzenleme, denk kılma",
+   "kok_adlar": "istivâ"
+  },
+  {
+   "kok": "سيب",
+   "kok_turkce": "başıboş salıverme (sâ'ibe)",
+   "kok_adlar": "salıverilmiş deve (sâibe)"
+  },
+  {
+   "kok": "سير",
+   "kok_turkce": "gidiş, hâl",
+   "kok_adlar": "yürüme"
+  },
+  {
+   "kok": "شتت",
+   "kok_turkce": "dağınıklık, türlü türlü olma",
+   "kok_adlar": "darmadağın/çeşit çeşit"
+  },
+  {
+   "kok": "شحم",
+   "kok_turkce": "iç yağ (şahm)",
+   "kok_adlar": "iç yağları (şuhûm)"
+  },
+  {
+   "kok": "شحن",
+   "kok_turkce": "yükleme, doldurma",
+   "kok_adlar": "dolu yüklü"
+  },
+  {
+   "kok": "شخص",
+   "kok_turkce": "dikilip kalma (bakış)",
+   "kok_adlar": "gözlerin donup kalması"
+  },
+  {
+   "kok": "شرد",
+   "kok_turkce": "dağıtma, ürkütüp kaçırma (şerrid, korpusta 1 kelime)",
+   "kok_adlar": "darmadağın edip ürkütme"
+  },
+  {
+   "kok": "شعب",
+   "kok_turkce": "halk, büyük topluluk (şu'ûb; 1 token); kol, dal (şu'ab; 1)",
+   "kok_adlar": "kollar"
+  },
+  {
+   "kok": "شعر",
+   "kok_turkce": "şair; farkında olma",
+   "kok_adlar": "farkındalık"
+  },
+  {
+   "kok": "شعل",
+   "kok_turkce": "tutuşma",
+   "kok_adlar": "başın aklarla tutuşması (iştiâl)"
+  },
+  {
+   "kok": "شفو",
+   "kok_turkce": "kenar, uç (şefâ)",
+   "kok_adlar": "uçurum kenarı/kıyı"
+  },
+  {
+   "kok": "شمخ",
+   "kok_turkce": "yüksek, ulu (şâmix; 1 ayet)",
+   "kok_adlar": "yüce/başı dik (dağlar)"
+  },
+  {
+   "kok": "شمز",
+   "kok_turkce": "tiksinme, daralma (işmeezzet)",
+   "kok_adlar": "tiksinip ürperme (iştimâzz)"
+  },
+  {
+   "kok": "شهر",
+   "kok_turkce": "ay, şehir",
+   "kok_adlar": "ay (takvim)"
+  },
+  {
+   "kok": "شهق",
+   "kok_turkce": "hıçkırık, inleme (şehîk)",
+   "kok_adlar": "hıçkırıklı feryat/nefes çekişi"
+  },
+  {
+   "kok": "صبو",
+   "kok_turkce": "çocuk",
+   "kok_adlar": "meyletme"
+  },
+  {
+   "kok": "صحب",
+   "kok_turkce": "arkadaşlık; ehli",
+   "kok_adlar": "arkadaş/ashâb"
+  },
+  {
+   "kok": "صدر",
+   "kok_turkce": "göğüs",
+   "kok_adlar": "çıkış"
+  },
+  {
+   "kok": "صدع",
+   "kok_turkce": "yarma, bölünme",
+   "kok_adlar": "yarılma"
+  },
+  {
+   "kok": "صفح",
+   "kok_turkce": "hoşgörü, bağışlama",
+   "kok_adlar": "hoşgörüp geçme/safh"
+  },
+  {
+   "kok": "صفد",
+   "kok_turkce": "zincirler, bukağılar (asfâd)",
+   "kok_adlar": "pranga/zincir"
+  },
+  {
+   "kok": "صفر",
+   "kok_turkce": "sarılık",
+   "kok_adlar": "sararma"
+  },
+  {
+   "kok": "صلح",
+   "kok_turkce": "iyi, elverişli olma; ıslah",
+   "kok_adlar": "salâh"
+  },
+  {
+   "kok": "صمت",
+   "kok_turkce": "susma (sâmitûn; korpusta 1 kelime)",
+   "kok_adlar": "suskun (sâmit)"
+  },
+  {
+   "kok": "صمع",
+   "kok_turkce": "manastır, savmaa",
+   "kok_adlar": "manastırlar (savâmi)"
+  },
+  {
+   "kok": "صوف",
+   "kok_turkce": "yün",
+   "kok_adlar": "yünler (asvâf)"
+  },
+  {
+   "kok": "صيد",
+   "kok_turkce": "av",
+   "kok_adlar": "av"
+  },
+  {
+   "kok": "ضرع",
+   "kok_turkce": "yalvarma, tazarru",
+   "kok_adlar": "yakarış"
+  },
+  {
+   "kok": "ضمر",
+   "kok_turkce": "zayıflamış (deve)",
+   "kok_adlar": "yorgun zayıf binekler (dâmir)"
+  },
+  {
+   "kok": "ضنك",
+   "kok_turkce": "darlık, sıkıntı",
+   "kok_adlar": "dar/sıkıntılı geçim (dank)"
+  },
+  {
+   "kok": "ضهأ",
+   "kok_turkce": "benzetme, taklit etme (yudâhi')",
+   "kok_adlar": "öncekilerin sözüne özenme (mudâhât)"
+  },
+  {
+   "kok": "ضيف",
+   "kok_turkce": "konuk",
+   "kok_adlar": "misafir"
+  },
+  {
+   "kok": "طحو",
+   "kok_turkce": "yayma, döşeme (tahâ; 1 ayet)",
+   "kok_adlar": "yerin yayılıp döşenmesi (tahâhâ)"
+  },
+  {
+   "kok": "طرف",
+   "kok_turkce": "uç, kenar",
+   "kok_adlar": "göz ucu/bakış"
+  },
+  {
+   "kok": "طفف",
+   "kok_turkce": "ölçü ve tartıda eksik yapma (mutaffif; 1 ayet)",
+   "kok_adlar": "ölçüde hile yapanlar (mutaffifîn)"
+  },
+  {
+   "kok": "طلق",
+   "kok_turkce": "salıverme, boşama",
+   "kok_adlar": "talâk"
+  },
+  {
+   "kok": "طوف",
+   "kok_turkce": "dolaşma, tavaf",
+   "kok_adlar": "taife"
+  },
+  {
+   "kok": "ظلل",
+   "kok_turkce": "sürüp gitme, olmayı sürdürme",
+   "kok_adlar": "gölge"
+  },
+  {
+   "kok": "ظمأ",
+   "kok_turkce": "susama",
+   "kok_adlar": "susuzluk"
+  },
+  {
+   "kok": "عتب",
+   "kok_turkce": "hoşnutluk arama (isti’tâb)",
+   "kok_adlar": "özür dileme/hoşnut etme"
+  },
+  {
+   "kok": "عتو",
+   "kok_turkce": "aşırı gitme, son sınır",
+   "kok_adlar": "azgınlık/haddini aşma"
+  },
+  {
+   "kok": "عثو",
+   "kok_turkce": "azgınlık, taşkınlık",
+   "kok_adlar": "bozgunculukta azma"
+  },
+  {
+   "kok": "عرف",
+   "kok_turkce": "tanıma",
+   "kok_adlar": "maruf"
+  },
+  {
+   "kok": "عري",
+   "kok_turkce": "çıplaklık",
+   "kok_adlar": "çıplak açık yer"
+  },
+  {
+   "kok": "عزر",
+   "kok_turkce": "kuvvetlendirme, tazim",
+   "kok_adlar": "destekleyip saygı gösterme"
+  },
+  {
+   "kok": "عزل",
+   "kok_turkce": "ayırma, tecrit",
+   "kok_adlar": "ayrılma/uzlet"
+  },
+  {
+   "kok": "عسي",
+   "kok_turkce": "umma, olabilme",
+   "kok_adlar": "umulur ki"
+  },
+  {
+   "kok": "عشر",
+   "kok_turkce": "on",
+   "kok_adlar": "on"
+  },
+  {
+   "kok": "عصي",
+   "kok_turkce": "isyan",
+   "kok_adlar": "asa"
+  },
+  {
+   "kok": "عضو",
+   "kok_turkce": "parçalara ayırma",
+   "kok_adlar": "parça parça bölme (ıdîn)"
+  },
+  {
+   "kok": "عفر",
+   "kok_turkce": "ifrît (güçlü cin)",
+   "kok_adlar": "ifrit (cinlerden)"
+  },
+  {
+   "kok": "عفف",
+   "kok_turkce": "iffet, sakınma",
+   "kok_adlar": "iffetli davranma"
+  },
+  {
+   "kok": "عفو",
+   "kok_turkce": "af",
+   "kok_adlar": "af"
+  },
+  {
+   "kok": "علق",
+   "kok_turkce": "ilişme, alaka; kan pıhtısı",
+   "kok_adlar": "alak/asılı pıhtı"
+  },
+  {
+   "kok": "علم",
+   "kok_turkce": "bilme",
+   "kok_adlar": "ilim"
+  },
+  {
+   "kok": "عمق",
+   "kok_turkce": "derinlik, uzaklık",
+   "kok_adlar": "derin uzak (yol)/amîk"
+  },
+  {
+   "kok": "عمم",
+   "kok_turkce": "amca; genel",
+   "kok_adlar": "hala"
+  },
+  {
+   "kok": "عمه",
+   "kok_turkce": "körlük, şaşkınlık",
+   "kok_adlar": "şaşkın bocalama"
+  },
+  {
+   "kok": "عنت",
+   "kok_turkce": "sıkıntı, meşakkat (anet); zorlama (a'nete)",
+   "kok_adlar": "boyun-eğme"
+  },
+  {
+   "kok": "عند",
+   "kok_turkce": "kat, yan",
+   "kok_adlar": "ind"
+  },
+  {
+   "kok": "عوق",
+   "kok_turkce": "engelleme, alıkoyma",
+   "kok_adlar": "alıkoyup engelleyen (muavvikîn)"
+  },
+  {
+   "kok": "عوم",
+   "kok_turkce": "yüzme",
+   "kok_adlar": "yıl"
+  },
+  {
+   "kok": "غبن",
+   "kok_turkce": "aldanma, mağbûn",
+   "kok_adlar": "aldanışın ortaya çıktığı gün (teğâbün)"
+  },
+  {
+   "kok": "غرب",
+   "kok_turkce": "batma (güneş)",
+   "kok_adlar": "batı"
+  },
+  {
+   "kok": "غرر",
+   "kok_turkce": "aldanış, gurur",
+   "kok_adlar": "aldatma/gurûr"
+  },
+  {
+   "kok": "غرو",
+   "kok_turkce": "kışkırtma, üzerine salma (iğrâ)",
+   "kok_adlar": "salıverme/aralarına düşürme"
+  },
+  {
+   "kok": "غسق",
+   "kok_turkce": "gecenin karanlığı (gasak, gâsik); irin, soğuk ve kokuşmuş su (gassâk)",
+   "kok_adlar": "karanlık"
+  },
+  {
+   "kok": "غصص",
+   "kok_turkce": "boğazda takılma (ğussa; 1 ayet)",
+   "kok_adlar": "boğaza duran (yiyecek)/gussa"
+  },
+  {
+   "kok": "غلو",
+   "kok_turkce": "aşırı gitme, sınırı aşma (ğuluvv; 'lâ teğlû'); 2 ayet",
+   "kok_adlar": "aşırıya kaçma/ğulüv"
+  },
+  {
+   "kok": "غمر",
+   "kok_turkce": "gaflet dalgası; batıp örtülme",
+   "kok_adlar": "dalgınlık/gömülme"
+  },
+  {
+   "kok": "غمم",
+   "kok_turkce": "gam, boğucu tasa",
+   "kok_adlar": "bulut"
+  },
+  {
+   "kok": "غنم",
+   "kok_turkce": "davar, koyun sürüsü",
+   "kok_adlar": "ganimet"
+  },
+  {
+   "kok": "غور",
+   "kok_turkce": "yere çekilmiş su (gavr); mağara (gâr, meğâre)",
+   "kok_adlar": "suyun-çekilmesi"
+  },
+  {
+   "kok": "فأي",
+   "kok_turkce": "bakma, yönelme",
+   "kok_adlar": "topluluk/fırka"
+  },
+  {
+   "kok": "فتل",
+   "kok_turkce": "bükme, ip",
+   "kok_adlar": "çekirdek zarı/kıl payı"
+  },
+  {
+   "kok": "فجو",
+   "kok_turkce": "geniş boşluk",
+   "kok_adlar": "mağara boşluğu/açıklık (fecve)"
+  },
+  {
+   "kok": "فرث",
+   "kok_turkce": "fışkı",
+   "kok_adlar": "işkembe içi/fers"
+  },
+  {
+   "kok": "فرج",
+   "kok_turkce": "ırz; yarık, aralık",
+   "kok_adlar": "yarılma"
+  },
+  {
+   "kok": "فرط",
+   "kok_turkce": "ifrât, aşırıya gitme",
+   "kok_adlar": "tefrît-ihmal"
+  },
+  {
+   "kok": "فرغ",
+   "kok_turkce": "boşalma, bitirme",
+   "kok_adlar": "boşaltma/dökme"
+  },
+  {
+   "kok": "فره",
+   "kok_turkce": "ustalık, mahirlik; şımarıklık",
+   "kok_adlar": "ustalıkla şımarıkça (ev yontma)"
+  },
+  {
+   "kok": "فسق",
+   "kok_turkce": "fâsıklık",
+   "kok_adlar": "fısk/yoldan çıkma"
+  },
+  {
+   "kok": "فضو",
+   "kok_turkce": "varma, ulaşma; birbirine geçip kaynaşma ('efdâ'); 1 ayet",
+   "kok_adlar": "başbaşa kalma (efdâ)"
+  },
+  {
+   "kok": "فطر",
+   "kok_turkce": "yarma, ilk yaratma",
+   "kok_adlar": "yarılma"
+  },
+  {
+   "kok": "فعل",
+   "kok_turkce": "yapma, işleme",
+   "kok_adlar": "yapmak/fiil"
+  },
+  {
+   "kok": "فكك",
+   "kok_turkce": "çözme, ayırma (fekk; 2 ayet)",
+   "kok_adlar": "ayrılma"
+  },
+  {
+   "kok": "فلن",
+   "kok_turkce": "falan, filan kimse",
+   "kok_adlar": "falanca (fülân)"
+  },
+  {
+   "kok": "فوض",
+   "kok_turkce": "havale etme, ısmarlama (ufevvidu)",
+   "kok_adlar": "işini Allah'a bırakma/tefvîz"
+  },
+  {
+   "kok": "قبح",
+   "kok_turkce": "çirkinleşme, iğrenç kılınma (makbûh)",
+   "kok_adlar": "çirkin kılınmışlar (makbûhîn)"
+  },
+  {
+   "kok": "قبض",
+   "kok_turkce": "avuçlama, kabzetme",
+   "kok_adlar": "tutma/kabz"
+  },
+  {
+   "kok": "قتر",
+   "kok_turkce": "kısma, sıkı tutma (katr)",
+   "kok_adlar": "cimrilik"
+  },
+  {
+   "kok": "قتل",
+   "kok_turkce": "öldürme",
+   "kok_adlar": "öldürmek"
+  },
+  {
+   "kok": "قثأ",
+   "kok_turkce": "acur, hıyar (qiththâ'; 1 ayet)",
+   "kok_adlar": "salatalık (kıssâ)"
+  },
+  {
+   "kok": "قدد",
+   "kok_turkce": "yırtma, yarma (qudde); farklı yollar, gruplar (qıded)",
+   "kok_adlar": "yırtılma"
+  },
+  {
+   "kok": "قدم",
+   "kok_turkce": "öne geçme",
+   "kok_adlar": "takdim"
+  },
+  {
+   "kok": "قدو",
+   "kok_turkce": "izinden gitme, uyma (iqtidâ; muqtedûn)",
+   "kok_adlar": "örnek alma/iktidâ"
+  },
+  {
+   "kok": "قرأ",
+   "kok_turkce": "okuma",
+   "kok_adlar": "Kurân"
+  },
+  {
+   "kok": "قرع",
+   "kok_turkce": "kapıyı çalan felaket, kıyamet (kâria)",
+   "kok_adlar": "çarpan/kāria"
+  },
+  {
+   "kok": "قرن",
+   "kok_turkce": "nesil, çağ; birbirine bağlama (mukarren)",
+   "kok_adlar": "güç-yetirme"
+  },
+  {
+   "kok": "قسس",
+   "kok_turkce": "keşiş, rahip; kıssîs",
+   "kok_adlar": "keşişler (kıssîsîn)"
+  },
+  {
+   "kok": "قشعر",
+   "kok_turkce": "ürperme (taqşairru)",
+   "kok_adlar": "ürperip titreme"
+  },
+  {
+   "kok": "قصف",
+   "kok_turkce": "kırıp geçirme",
+   "kok_adlar": "kasıp kavuran fırtına"
+  },
+  {
+   "kok": "قصم",
+   "kok_turkce": "belini kırma, paramparça etme",
+   "kok_adlar": "kırıp geçirme"
+  },
+  {
+   "kok": "قضب",
+   "kok_turkce": "yaş yem, yonca, biçilip yeniden biten ot (qadb; 1 ayet)",
+   "kok_adlar": "yoncalık/taze ot (kadb)"
+  },
+  {
+   "kok": "قضض",
+   "kok_turkce": "yıkılma",
+   "kok_adlar": "yıkılmaya yüz tutma (yenkadd)"
+  },
+  {
+   "kok": "قضي",
+   "kok_turkce": "hükmetme, bitirme",
+   "kok_adlar": "hüküm/kazâ"
+  },
+  {
+   "kok": "قطف",
+   "kok_turkce": "devşirilecek meyve salkımları (qutûf; 2 ayet)",
+   "kok_adlar": "devşirilen salkım"
+  },
+  {
+   "kok": "قفو",
+   "kok_turkce": "izinden gitme",
+   "kok_adlar": "ardınca gönderme/izleme"
+  },
+  {
+   "kok": "قلع",
+   "kok_turkce": "durma, vazgeçme — yağmur (akli'î)",
+   "kok_adlar": "suyunu tutma (gök)/akli'"
+  },
+  {
+   "kok": "قلي",
+   "kok_turkce": "öfkelenme, hoşlanmama (kâlî)",
+   "kok_adlar": "darılıp terk etme"
+  },
+  {
+   "kok": "قمر",
+   "kok_turkce": "ay",
+   "kok_adlar": "ay (gök cismi)"
+  },
+  {
+   "kok": "قمطر",
+   "kok_turkce": "çok çetin, yüzü buruşturan (qamterîr; 1 ayet)",
+   "kok_adlar": "zorlu kara (gün)/kamtarîr"
+  },
+  {
+   "kok": "قنع",
+   "kok_turkce": "kanaat etme; el açma",
+   "kok_adlar": "baş-dikme"
+  },
+  {
+   "kok": "قنو",
+   "kok_turkce": "salkım (qinvân)",
+   "kok_adlar": "hurma salkımları (kınvân)"
+  },
+  {
+   "kok": "قهر",
+   "kok_turkce": "kahretme, üstün gelme",
+   "kok_adlar": "kahır/ezici güç"
+  },
+  {
+   "kok": "قوت",
+   "kok_turkce": "azık, gıda (akvât); gözetip besleyen (muqît)",
+   "kok_adlar": "gözetici"
+  },
+  {
+   "kok": "قوع",
+   "kok_turkce": "düz arazi, çukursuz yer",
+   "kok_adlar": "dümdüz boş ova"
+  },
+  {
+   "kok": "كبكب",
+   "kok_turkce": "tepetaklak atma",
+   "kok_adlar": "yüzüstü atılma (kübkibû)"
+  },
+  {
+   "kok": "كذب",
+   "kok_turkce": "yalan; yalanlama",
+   "kok_adlar": "tekzib"
+  },
+  {
+   "kok": "كرس",
+   "kok_turkce": "taht, kürsü (kursî)",
+   "kok_adlar": "kürsî"
+  },
+  {
+   "kok": "كسل",
+   "kok_turkce": "tembeller, üşenerek (kusâlâ)",
+   "kok_adlar": "üşengeçlik"
+  },
+  {
+   "kok": "كشط",
+   "kok_turkce": "sıyırıp kaldırma, açma (kuşitat; 1 ayet)",
+   "kok_adlar": "göğün sıyrılıp açılması (küşitat)"
+  },
+  {
+   "kok": "كظم",
+   "kok_turkce": "öfkesini yutan, kederle dolu (kezîm, kâzım, mekzûm)",
+   "kok_adlar": "öfke yutma/kezm"
+  },
+  {
+   "kok": "كفر",
+   "kok_turkce": "inkâr, nankörlük",
+   "kok_adlar": "küfür"
+  },
+  {
+   "kok": "كلح",
+   "kok_turkce": "dişleri sırıtacak biçimde yüzün buruşması",
+   "kok_adlar": "dudakları çekilip sırıtan (kâlih)"
+  },
+  {
+   "kok": "كلف",
+   "kok_turkce": "yükümlülük, külfet",
+   "kok_adlar": "yükümlü kılma/teklif"
+  },
+  {
+   "kok": "كلل",
+   "kok_turkce": "hep, bütün",
+   "kok_adlar": "hepsi"
+  },
+  {
+   "kok": "كمه",
+   "kok_turkce": "körlük (doğuştan)",
+   "kok_adlar": "anadan doğma kör"
+  },
+  {
+   "kok": "كنس",
+   "kok_turkce": "yuvaya çekilip gizlenme (kunnes; 1 ayet)",
+   "kok_adlar": "yuvasına sinen yıldızlar (künnes)"
+  },
+  {
+   "kok": "كنن",
+   "kok_turkce": "gizleme, örtme (kinn)",
+   "kok_adlar": "gizli-örtü"
+  },
+  {
+   "kok": "لحد",
+   "kok_turkce": "sapma, ilhâd; lahit",
+   "kok_adlar": "sığınak"
+  },
+  {
+   "kok": "لحف",
+   "kok_turkce": "ısrarla, yapışarak isteme ('ilhâfen'; 1 ayet)",
+   "kok_adlar": "yüzsüzlük edip ısrar (ilhâf)"
+  },
+  {
+   "kok": "لحم",
+   "kok_turkce": "et",
+   "kok_adlar": "et"
+  },
+  {
+   "kok": "لفف",
+   "kok_turkce": "sarma, dürme",
+   "kok_adlar": "derleyip toplama/karışık"
+  },
+  {
+   "kok": "لقح",
+   "kok_turkce": "aşılama",
+   "kok_adlar": "aşılayıcı (rüzgârlar)/levâkıh"
+  },
+  {
+   "kok": "لمم",
+   "kok_turkce": "toplama; küçük kusur (lemem, lemm)",
+   "kok_adlar": "toptan"
+  },
+  {
+   "kok": "مجس",
+   "kok_turkce": "Mecûsî",
+   "kok_adlar": "Mecûsîler"
+  },
+  {
+   "kok": "محص",
+   "kok_turkce": "sınayarak arındırma, ayıklama ('yumahhisa'); 2 ayet",
+   "kok_adlar": "arındırıp temizleme/temhîs"
+  },
+  {
+   "kok": "مرج",
+   "kok_turkce": "salıverme, birbirine katma; karışıklık",
+   "kok_adlar": "alev"
+  },
+  {
+   "kok": "مرح",
+   "kok_turkce": "şımarma, kibirli yürüme",
+   "kok_adlar": "kibirle böbürlenme"
+  },
+  {
+   "kok": "مرد",
+   "kok_turkce": "azgınlık, merîd",
+   "kok_adlar": "azgın"
+  },
+  {
+   "kok": "مزج",
+   "kok_turkce": "karıştırma, mizaç",
+   "kok_adlar": "karışım/katkı"
+  },
+  {
+   "kok": "مزق",
+   "kok_turkce": "parçalama",
+   "kok_adlar": "paramparça etme"
+  },
+  {
+   "kok": "مضغ",
+   "kok_turkce": "çiğnenmiş et",
+   "kok_adlar": "çiğnem et parçası/mudga"
+  },
+  {
+   "kok": "مطو",
+   "kok_turkce": "uzatma, mühlet",
+   "kok_adlar": "çalım satarak yürüme (temettâ)"
+  },
+  {
+   "kok": "مقت",
+   "kok_turkce": "öfke, gazap",
+   "kok_adlar": "nefret/gazapla kınama"
+  },
+  {
+   "kok": "مهد",
+   "kok_turkce": "beşik, döşek",
+   "kok_adlar": "hazırlama"
+  },
+  {
+   "kok": "مهن",
+   "kok_turkce": "hor görülme, değersizlik",
+   "kok_adlar": "aşağılık/değersiz"
+  },
+  {
+   "kok": "موه",
+   "kok_turkce": "su",
+   "kok_adlar": "su"
+  },
+  {
+   "kok": "نبأ",
+   "kok_turkce": "haber",
+   "kok_adlar": "nebî"
+  },
+  {
+   "kok": "نثر",
+   "kok_turkce": "saçma, dağıtma",
+   "kok_adlar": "saçılma"
+  },
+  {
+   "kok": "نجس",
+   "kok_turkce": "pislik, necis (necas)",
+   "kok_adlar": "pis (neces)"
+  },
+  {
+   "kok": "نجو",
+   "kok_turkce": "kurtulma, kurtarma",
+   "kok_adlar": "kurtuluş"
+  },
+  {
+   "kok": "ندي",
+   "kok_turkce": "seslenme; meclis, toplantı yeri",
+   "kok_adlar": "nidâ"
+  },
+  {
+   "kok": "نذر",
+   "kok_turkce": "uyarma; adak",
+   "kok_adlar": "uyarı"
+  },
+  {
+   "kok": "نزف",
+   "kok_turkce": "aklı gitme, sarhoş olma (yunzefu)",
+   "kok_adlar": "başı dönme/tükenme"
+  },
+  {
+   "kok": "نسخ",
+   "kok_turkce": "silme, nesih; nüsha",
+   "kok_adlar": "nesh/hükmü kaldırma"
+  },
+  {
+   "kok": "نسك",
+   "kok_turkce": "kurban ibadeti, nüsük",
+   "kok_adlar": "ibadet/mensek"
+  },
+  {
+   "kok": "نشط",
+   "kok_turkce": "canlanma, neşât",
+   "kok_adlar": "düğümü çözercesine çıkarma/usulca çekme"
+  },
+  {
+   "kok": "نصف",
+   "kok_turkce": "yarı (nısf; 7 ayet)",
+   "kok_adlar": "yarım"
+  },
+  {
+   "kok": "نضج",
+   "kok_turkce": "pişme, olgunlaşma ('nadicet'); 1 ayet",
+   "kok_adlar": "derilerin pişip olması (nadicet)"
+  },
+  {
+   "kok": "نضخ",
+   "kok_turkce": "fışkırma (naddâhatân; 1 token)",
+   "kok_adlar": "fışkıran (iki pınar)/naddâha"
+  },
+  {
+   "kok": "نضد",
+   "kok_turkce": "dizi dizi, üst üste (mendûd, nadîd)",
+   "kok_adlar": "dizili/istifli"
+  },
+  {
+   "kok": "نظر",
+   "kok_turkce": "bakma; mühlet verme",
+   "kok_adlar": "bakmak"
+  },
+  {
+   "kok": "نعل",
+   "kok_turkce": "ayakkabı, nalın",
+   "kok_adlar": "ayakkabılar (na'leyk)"
+  },
+  {
+   "kok": "نفس",
+   "kok_turkce": "nefis, can",
+   "kok_adlar": "nefs"
+  },
+  {
+   "kok": "نفل",
+   "kok_turkce": "fazladan verilen, nafile",
+   "kok_adlar": "ganimet"
+  },
+  {
+   "kok": "نقر",
+   "kok_turkce": "vurup çalma, boruya üflenme (nuqira / nâqûr); çekirdek oyuğu (naqîr) (3 ayet)",
+   "kok_adlar": "zerre-çukurcuk"
+  },
+  {
+   "kok": "نكب",
+   "kok_turkce": "sapma, yoldan çıkma; omuz",
+   "kok_adlar": "omuzlar"
+  },
+  {
+   "kok": "نكر",
+   "kok_turkce": "tanımama, inkâr; çirkin",
+   "kok_adlar": "münker/yadırganan"
+  },
+  {
+   "kok": "نكف",
+   "kok_turkce": "çekinip geri durma, büyüklenerek kaçınma (istinkâf; 'yestenkife'); 2 ayet",
+   "kok_adlar": "büyüklenip çekinme"
+  },
+  {
+   "kok": "نمرق",
+   "kok_turkce": "yastık (nemâriq; 1 ayet)",
+   "kok_adlar": "sıra sıra yastıklar (nemârık)"
+  },
+  {
+   "kok": "نهر",
+   "kok_turkce": "ırmak",
+   "kok_adlar": "gündüz"
+  },
+  {
+   "kok": "نوأ",
+   "kok_turkce": "ağırlığıyla zor gelme (nev’)",
+   "kok_adlar": "ağır gelip bel büktürme (anahtarlar)"
+  },
+  {
+   "kok": "هدم",
+   "kok_turkce": "yıkma",
+   "kok_adlar": "yıkılma"
+  },
+  {
+   "kok": "هدهد",
+   "kok_turkce": "hüdhüd (ibibik)",
+   "kok_adlar": "hüthüt kuşu"
+  },
+  {
+   "kok": "هدي",
+   "kok_turkce": "yol gösterme",
+   "kok_adlar": "hidâyet"
+  },
+  {
+   "kok": "هرع",
+   "kok_turkce": "koşturulma, ardından seğirtme (yuhra'u)",
+   "kok_adlar": "koşuşturarak gelme"
+  },
+  {
+   "kok": "هزز",
+   "kok_turkce": "sarsılma, kıpırdanma",
+   "kok_adlar": "silkeleme/titretme"
+  },
+  {
+   "kok": "هلل",
+   "kok_turkce": "adı anılarak kesilme (uhille); hilaller, yeni aylar (ehille)",
+   "kok_adlar": "adak-kesim"
+  },
+  {
+   "kok": "هلم",
+   "kok_turkce": "haydi, gel",
+   "kok_adlar": "gelin buraya"
+  },
+  {
+   "kok": "همر",
+   "kok_turkce": "boşanma, sağanak (munhemir; 1 token)",
+   "kok_adlar": "bardaktan boşanırcasına"
+  },
+  {
+   "kok": "همس",
+   "kok_turkce": "fısıltı",
+   "kok_adlar": "ayak fısıltısı/hışırtı (hems)"
+  },
+  {
+   "kok": "همن",
+   "kok_turkce": "gözetip koruyan, hâkim (muheymin; 2 ayet)",
+   "kok_adlar": "gözetici/müheymin"
+  },
+  {
+   "kok": "هنأ",
+   "kok_turkce": "âfiyet, huzur",
+   "kok_adlar": "afiyetle/kutlu olsun"
+  },
+  {
+   "kok": "هور",
+   "kok_turkce": "yıkılmak üzere (hâr); çöküp yıkılma (inhâra)",
+   "kok_adlar": "göçmeye yüz tutmuş/uçurum kenarı"
+  },
+  {
+   "kok": "هون",
+   "kok_turkce": "kolaylık; aşağılık",
+   "kok_adlar": "aşağılama"
+  },
+  {
+   "kok": "هوي",
+   "kok_turkce": "heves, arzu; düşme",
+   "kok_adlar": "hevâ"
+  },
+  {
+   "kok": "وأل",
+   "kok_turkce": "sığınak",
+   "kok_adlar": "sığınılacak yer/mev'il"
+  },
+  {
+   "kok": "وتر",
+   "kok_turkce": "ard arda gelme; tek sayı, vitir",
+   "kok_adlar": "ardarda"
+  },
+  {
+   "kok": "وثق",
+   "kok_turkce": "sağlam bağ, güven; ahit",
+   "kok_adlar": "misak"
+  },
+  {
+   "kok": "وجب",
+   "kok_turkce": "düşüp yere yıkılma; gerekli olma",
+   "kok_adlar": "yanı üzerine düşme (vecebet)"
+  },
+  {
+   "kok": "وجد",
+   "kok_turkce": "bulma",
+   "kok_adlar": "bulmak"
+  },
+  {
+   "kok": "وجس",
+   "kok_turkce": "içinde duyma, hissetme",
+   "kok_adlar": "içine korku düşme"
+  },
+  {
+   "kok": "وحش",
+   "kok_turkce": "vahşi hayvan (vuhûş; 1 ayet)",
+   "kok_adlar": "yaban hayvanları"
+  },
+  {
+   "kok": "ودد",
+   "kok_turkce": "sevgi, meveddet",
+   "kok_adlar": "temenni"
+  },
+  {
+   "kok": "ودي",
+   "kok_turkce": "vâdi",
+   "kok_adlar": "vadi"
+  },
+  {
+   "kok": "وزع",
+   "kok_turkce": "dizip düzenleme; ilham verme",
+   "kok_adlar": "dizilme"
+  },
+  {
+   "kok": "وسق",
+   "kok_turkce": "toplama, bir araya getirme; tamamlanma (vesaqa / ittesaqa; 2 ayet)",
+   "kok_adlar": "derleyip bürüme"
+  },
+  {
+   "kok": "وسم",
+   "kok_turkce": "feraset sahibi, işaretlerden anlayan (mutevessim); damgalama (nesimu)",
+   "kok_adlar": "iz süren/ferasetli"
+  },
+  {
+   "kok": "وشي",
+   "kok_turkce": "alaca, leke (renk için 'şiye'; 1 ayet)",
+   "kok_adlar": "alacasız/lekesiz (şiye)"
+  },
+  {
+   "kok": "وضن",
+   "kok_turkce": "örülmüş, işlenmiş (mevdûne; 1 ayet)",
+   "kok_adlar": "sırma işlemeli örgülü (tahtlar)"
+  },
+  {
+   "kok": "وطر",
+   "kok_turkce": "ihtiyaç, hâcet",
+   "kok_adlar": "dilek/iş bitirme"
+  },
+  {
+   "kok": "وفض",
+   "kok_turkce": "koşuşma, hızla yönelme (yûfidûn; 1 ayet)",
+   "kok_adlar": "koşup seğirtme (îfâd)"
+  },
+  {
+   "kok": "وفق",
+   "kok_turkce": "uyum, muvaffakiyet",
+   "kok_adlar": "başarı/tevfîk"
+  },
+  {
+   "kok": "وفي",
+   "kok_turkce": "tam verme, vefa; vefat ettirme; tam alma (teveffî — ölümde ve uykuda)",
+   "kok_adlar": "ifa"
+  },
+  {
+   "kok": "وقر",
+   "kok_turkce": "ağırlık (kulakta), yük; vakar",
+   "kok_adlar": "kulak-ağırlığı"
+  },
+  {
+   "kok": "وقي",
+   "kok_turkce": "sakınma, koruma",
+   "kok_adlar": "takvâ"
+  },
+  {
+   "kok": "ولي",
+   "kok_turkce": "dost, veli; velâyet; yüz ya da arka çevirme (tevellî)",
+   "kok_adlar": "velî"
+  },
+  {
+   "kok": "وني",
+   "kok_turkce": "gevşeme, ağırdan alma",
+   "kok_adlar": "gevşeklik gösterme (teniyâ)"
+  },
+  {
+   "kok": "يأس",
+   "kok_turkce": "ümit kesme, yeis",
+   "kok_adlar": "ümitsizlik"
+  },
+  {
+   "kok": "يدي",
+   "kok_turkce": "el",
+   "kok_adlar": "el"
+  },
+  {
+   "kok": "يقظ",
+   "kok_turkce": "uyanıklık",
+   "kok_adlar": "uyanıklar (eykāz)"
+  }
+ ]
+}

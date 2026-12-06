@@ -794,4 +794,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(l) O8 kardeş proje — kullanıcı: "A".** Devredildi: `notlar/DEVIR_KARDES_PROJE_O8.md` (kirli 6 alan, temiz karşılıklar harf3 / isaret,
       dis_sinav / genelleme 'kirli alanla koşuldu — geçersiz', yeniden koşum kâri mp3'leri ister). Bu depoda kural: 6 alan kullanılmaz.
       O8 TAMAM.
+    - **(m) O9 toplu gloss + lemma katmanı — kullanıcı: "B ana sonra a ya gerek var mı bakalım".** `betikler/o9_kok_lemma_turkce.py` →
+      `tablolar/kok_lemma_turkce.json` (4.635 çift; kok_turkce değişmedi): kavram tablosundan 2.185 lemma (29.962 token), el karşılığı 158 sık
+      lemma (10.489 token; `tablolar/girdi/o9_lemma_el_karsilik.txt`, Claude), tek lemmalı kök 724 (4.542 token), kök mirası 1.568 lemma
+      (5.276 token, %10,5; 'lemma_karsiligi_yok'). Kök düzeyi tarama (`ciktilar/o9_gloss_tarama.json`): 380 kökte kok_turkce ↔ kok_adlar
+      kelime ortaklığı yok; çoğu eşanlamlı yazım, ilk 60'ta ≈ 6 gerçek eksik. (a) ajan turu kararı kullanıcıda.
 

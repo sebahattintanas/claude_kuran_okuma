@@ -89,7 +89,7 @@ kabul edilmez.
   Ek (2026-12-06, md. 52i): 4:171:20 've kelimetuhû' morph REM → CONJ okunur.
 - **O8. Kardeş proje.** — TAMAM: devredildi (`notlar/DEVIR_KARDES_PROJE_O8.md`, md. 54l). `kuran_veri.json`'daki besmele bulaşmış alanlar (harf, fHz, sesli, ebced, mod19,
   bits) Kuran Fonetik Analiz tarafında denetlenecek; `dis_sinav.py` ve `genelleme.py` temiz alanla yeniden.
-- **O9. Toplu gloss taraması** (karar 2026-12-06, md. 52b). `kok_turkce.json` (1.651 kök) `kok_adlar.json` ve lemma envanteriyle
+- **O9. Toplu gloss taraması** — (b) TAMAM (md. 54m, `tablolar/kok_lemma_turkce.json`); (a) ajan turu kararı açık. (karar 2026-12-06, md. 52b). `kok_turkce.json` (1.651 kök) `kok_adlar.json` ve lemma envanteriyle
   karşılaştırılır; مأي türünden (karşılık hiçbir lemmayı karşılamıyor) hatalar listelenir, düzeltmeler `kok_gloss_duzeltme.json`'a.
   Birim (kök, lemma) — O5/3 ile birleşti (md. 54g): yeni `kok_lemma_turkce.json`, 4.635 çift; aday 906 sınama kümesi.
 - **O10. gloss_gecis token tabanlı onarım** (karar 2026-12-06, md. 52c). Harekesiz iskelet eşleşmesi yerine morph token konumu;
