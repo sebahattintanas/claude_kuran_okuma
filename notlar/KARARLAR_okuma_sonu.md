@@ -522,3 +522,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(a) "1P" kapsamı — kullanıcı: "A".** Birinci şahıs, tekil VE çoğul (ben / biz; bağımsız zamir, bitişik zamir, fiil şahıs eki).
     - **(b) Karar birimi — kullanıcı: "A".** KELİME düzeyi: ajan ayeti okur, birinci şahıs işaretli her kelimeye ayrı karar verir
       (Tanrı / değil / belirsiz). Ön-kayıttaki "konuşanı Tanrı olan ayetlerdeki" ifadesinden SAPMA (karışık konuşanlı ayetler, örn. 2:30).
+    - **(c) "Belirsiz" kelimelerin akıbeti — kullanıcı: "C".** Bir ayette en az bir birinci şahıs kelimesi belirsizse ayet K1 (ve üstüne
+      kurulan K2, K3) ölçümünden çıkar: kelimeleri kavram tokenlerinden ve null havuzundan düşer; birinci şahıs kelimeleri çapa olmaz;
+      ayetteki lafız ve Rab çapa olarak kalır. Belirsiz kelime ve dışlanan ayet sayıları raporlanır.
