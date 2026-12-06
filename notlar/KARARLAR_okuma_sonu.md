@@ -626,3 +626,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       tohum [20261204, 2, K, k, y] (K1 = 1, K2 = 2, K3 = 3); Bonferroni 280 (eşik 0,000179; tanımsız testler paydayı küçültmez);
       'korunuyor' katmanın kendi ana koluna göre; vokatif her katmanda; süreç: yapay kip → bağımsız denetim → SHA dondurma →
       kullanıcı onayıyla tek koşu → koşu sonrası denetim.
+    - **(f) Denetim 23 — sahte PASS (tek tek soruldu) — kullanıcı: "A".** Aday 1037 türünden 4 sahte PASS (etken fiil, edilgen etiketli:
+      3:159:5 'linte', 17:35:4 'kiltum', 26:21:4 'xiftukum', 39:73:18 'tıbtum') da K2/K3 çapasından DIŞLANIR (§3'ten SAPMA; PASS çapa
+      1.141). Üç 'zidnâ' (16:88, 17:97, 18:13) aynı hatayı taşır ama T1P olarak zaten çapa; etkisiz.

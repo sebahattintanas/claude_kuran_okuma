@@ -3,7 +3,7 @@
 karar defteri md. 43 (a-l), 45-48. Ek A (K0) ve Ek C `ek435_AC.py` ile koşuldu (§8.4).
 
 - Çapalar: K1 = lafız + rabb lemması (975) + tanrısal birinci şahıs (tablolar/p1_isaret.json → tanrisal_1p_capa); K2 = K1 + PASS fiil
-  kelimeleri (aday 1037'nin 6 'mâte' tokeni hariç); K3 = K2 + e_el = ilâhî esmâ tokenleri.
+  kelimeleri (aday 1037'nin 6 'mâte' tokeni ve md. 48f'nin 4 sahte PASS'ı hariç: 1.141); K3 = K2 + e_el = ilâhî esmâ tokenleri.
 - Ölçüm dışı 17 ayet (p1_isaret.json → ayet_disi): kelimeleri kavram tokenlerinden ve havuzdan çıkar; birinci şahısları çapa olmaz,
   öteki çapaları kalır (45c, 48d).
 - Her katmanda: sûre içi geri / ileri mesafe = en yakın önceki / sonraki ÇAPAYA kelime farkı; çapa kelimeleri kavram tokenlerinden
@@ -105,7 +105,9 @@ MATE = {(23, 35), (23, 82), (37, 16), (37, 53), (50, 3), (56, 47)}              
 PAS_HAM = np.array([any('PASS' in F for F in SEG[w]) for w in WID]); assert PAS_HAM.sum() == 1151, PAS_HAM.sum()
 mate_ix = [i for i in range(N) if PAS_HAM[i] and WID[i][:2] in MATE and any('LEM:ماتَ' in x for F in SEG[WID[i]] for x in F)]
 assert len(mate_ix) == 6, [WID[i] for i in mate_ix]
-PAS = PAS_HAM.copy(); PAS[mate_ix] = False
+SAHTE_PAS = [(3, 159, 5), (17, 35, 4), (26, 21, 4), (39, 73, 18)]                   # md. 48f (denetim 23/3): etken fiil, PASS etiketli
+assert all(PAS_HAM[WIX[w]] for w in SAHTE_PAS)
+PAS = PAS_HAM.copy(); PAS[mate_ix] = False; PAS[[WIX[w] for w in SAHTE_PAS]] = False; assert PAS.sum() == 1141
 ESM = np.array([esma_el.KARAR.get('%d:%d:%d' % w) == 'ilahi' for w in WID]); assert ESM.sum() == 1063, ESM.sum()
 CAPA = {1: LAF | RAB | T1P}; CAPA[2] = CAPA[1] | PAS; CAPA[3] = CAPA[2] | ESM
 DIS = np.array([w[:2] in DIS_AYET for w in WID])
@@ -215,7 +217,7 @@ def katman(K, kavramlar, P, yapay=False):
     return meta, out
 
 if KIP == '--yapay':
-    print('çapa: lafız %d · Rab %d · T1P %d · PASS %d (ham %d, mâte −6) · esmâ ilâhî %d · ölçüm dışı kelime %d' % (
+    print('çapa: lafız %d · Rab %d · T1P %d · PASS %d (ham %d, mâte −6, sahte −4) · esmâ ilâhî %d · ölçüm dışı kelime %d' % (
         LAF.sum(), RAB.sum(), T1P.sum(), PAS.sum(), PAS_HAM.sum(), ESM.sum(), DIS.sum()))
     rng0 = np.random.default_rng(77)
     for K in (1, 2, 3):
