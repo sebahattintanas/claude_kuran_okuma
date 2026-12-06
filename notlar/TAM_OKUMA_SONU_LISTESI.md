@@ -79,7 +79,7 @@ kabul edilmez.
 - **O4. Konum-eşli null.** — TAMAM (Ek A/B/C + kalanlar keşif olarak, md. 54a; `ciktilar/o4_kalan_konum_esli.json`). Düz null ile alınmış Allah-mesafesi ölçümleri yeniden test edilir (aday 435;
   `notlar/ONKAYIT_435_ek.md`).
 - **O5. Alan onarımları.** ~~`esit` eşik türleri~~ (md. 54e, `tablolar/esit2_tur.json`); ~~`adsiz2` envanteri~~ (md. 54f, `tablolar/adsiz3.json`); ~~lemma katmanı (b)~~ → O9'a birleşti (md. 54g); ~~`varlik_katalog.json` 'zaman' alanı~~ (md. 54h: katalog2 onarıldı; zaman sınıflayıcısı %40 hata → kanıt değil); ~~nakarat düzeltmesi öncesi sayı taşıyan adaylar~~ (md. 54i). — O5 TAMAM.
-- **O6. Çıpa tarayıcısı.** Söz edimi belirteci varsayımı sûre 30'da tutmadı; ölçüt ve tarayıcı kararı
+- **O6. Çıpa tarayıcısı.** — TAMAM: tarayıcı emekli (kesinlik 2/298), el kayıtları tek kaynak, 89 sûre kapsamı (md. 54j). Söz edimi belirteci varsayımı sûre 30'da tutmadı; ölçüt ve tarayıcı kararı
   okuma sonuna bırakıldı. Her sûre kapanışında anma / kesinlik kaydı var (`_cipa_tablosu_N`).
 - **O7. Morph ve ölçüm araç farkları (R5 kayıtları).** NEG / PRO etiketi ('lâ yahsebenne'); 'linte' PASS;
   'in' muhaffefe COND; 'em' ve 'keyfe' etiketleri; م fâsılasında kırılma ölçütü; harekesiz sayımın

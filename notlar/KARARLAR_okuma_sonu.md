@@ -783,4 +783,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       `ciktilar/o5_nakarat_adaylar.json`; adaylara yeni alan. 700 doğrulandı (26:8 tipinde e_el ilâhî 0); 739 aynı (34 ayet, 6 küme);
       771 e_el mührüyle 11 ayet, üç biçim (+رَحْمٰن); 779 sûre 26: esmâ 21 (ham 51), esit2 61 (eski 44), mühür 11; 781 sûre 27: nakarat3 0,
       esit2 12, mühür 7. Yıldız sayıları kanıt değil. O5 TAMAM.
+    - **(j) O6 çıpa tarayıcısı — kullanıcı: "A".** Toplam (89 sûrenin `_cipa_tablosu_N`'si): tarayıcı v4 298 aday, 2 doğru (kesinlik %0,7),
+      anma 2/3 → tarayıcı emekli, çıktıları tarihî. Çıpanın tek kaynağı el kayıtları. Kapsam boşluğu: sûre 1 ve 9–32 (25 sûre) çıpa kaydı
+      yok — çıpa sayımları '89 sûre' diye raporlanır. Özet: `ciktilar/o6_cipa_ozet.json`. O6 TAMAM.
 
