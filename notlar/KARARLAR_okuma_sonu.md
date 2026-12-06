@@ -642,3 +642,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     Dondurulan: `betikler/ek435_B.py` SHA-256 59dadc467f5693dd86b0b4dd503def0363b7f668204d33dd364eb2d70b86bfee; `notlar/ONKAYIT_435_ek.md` (bu madde yazılmadan önce) SHA-256 4fdd9e42bd05ce3c96ae1859b8590ed68a50c4ea8184ab4fbed8fe76df3b2271.
     Koşu: `cd calisma && python3 ek435_B.py --kos` (tek koşu; P = 100.000).
     - Koşu yapıldı (07:36:58Z – 07:48:00Z, 660 sn); sonuç `ONKAYIT_435_ek.md` §8.6. Denetim 24: KOŞU GEÇERLİ (yeniden üretim birebir); §8.6a düzeltmeleri.
+
+50. **TAM_OKUMA_SONU_LISTESI — sırayla (2026-12-06; kullanıcı: "Sırayla gidelim").** A1 tamam (`notlar/ACILIS_OKUMA_SONRASI.md`).
+    **K1 — esmâ kural adları** (`esma_el.py`'de 'onaya açık' notlu 90 karar). Onay e_el kararını DEĞİŞTİRMEZ; `esma_el.py` dondurulmuş
+    testlerin girdisi olduğu için (SHA'sı H1-H4 ve ek çıktılarında kayıtlı) dosyadaki notlar değiştirilmez — onaylar bu maddede ve
+    `tablolar/esma_kural_onay.json`'da tutulur.
+    - **(a) "inne + lafız + kâne + haber" → ilâhî ('kâne' aracılı 'inne/enne' haberi; 33 token, çoğu sûre 4; örn. 4:1 'inna'llâhe kâne
+      'aleykum raqîbâ') — kullanıcı: "A" → ONAYLANDI.**
