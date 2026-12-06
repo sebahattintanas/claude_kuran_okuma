@@ -674,3 +674,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(b) 32:5 ↔ 70:4 tutarsızlığı — kullanıcı: "C".** İkisi de (ve 22:47 'yevmen 'inde rabbike ke-elfi sene') ayrı etiket 'gaybî ölçü'
       alır: çıpa merdivenine girmez ama sayılır ve raporlanır; 32:5'in eski 'L4 · olgu evet' ve 70:4'ün 'olgu değil' kayıtları bu
       etikete eşitlenir (toplu eşitleme evresinde).
+    - **(c) 3:185 'kullu nefsin zâ'iqatu'l-mevt' — kullanıcı: "B".** L0, olgu = evet (ölüm olgu, yalnız adlandırılmış). Aynı ifadenin
+      öteki iki geçişinde (21:35, 29:57) çıpa kaydı yok (eski okuma düzeni); toplu eşitlemede aynı kademe (L0) önerilir — ayrıca sorulacak.
