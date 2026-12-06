@@ -41,7 +41,8 @@ for it in items:
     if len(cur)>=80 and it['kok']!=curk: parti.append(cur); cur=[]
     cur.append(it); curk=it['kok']
 if cur: parti.append(cur)
-base = os.environ.get('TUR_DIZIN') or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'o9_tur')  # md. 55o: depo kardeşi dizin; os.makedirs(base,exist_ok=True)
+base = os.environ.get('TUR_DIZIN') or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'o9_tur')  # md. 55o: depo kardeşi dizin
+os.makedirs(base,exist_ok=True)
 for i,p in enumerate(parti,1):
     d=f'{base}/parti_{i:02d}'; os.makedirs(d,exist_ok=True)
     json.dump(p,open(f'{d}/girdi.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)

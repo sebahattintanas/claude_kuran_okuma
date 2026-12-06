@@ -920,3 +920,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
          dizine yazar; `o5_nakarat_adaylar.py` REPO ve modül yolu betikten (cwd koşulu sürüyor: modüller morph.txt'yi cwd'den okur;
          çıktı birebir aynı). Kayıp: E4 ilk turun girdi üreticisi (160 karakter kesiği) hiçbir yerde yok — 55e'nin kesik girdileri
          aynada duruyor.
+      5. Yeniden denetim (`notlar/denetim_okuma_sonu/rapor_yeniden.md`; 55n–55o doğrulandı, yüksek bulgu yok) sonrası: 26:123
+         'Âd de' → 'Âd da' (55g öncesinden; iki yönlü ünlü uyumu ve mu/mü taraması başka hata vermedi); `o6_cipa_ozet.json` notu
+         geri çekildi (2321 doğru; fark aralık kayıtları); üç girdi betiğinde yoruma düşen `os.makedirs(base)` satıra alındı; liste O7
+         sayısı. E2 notu (açık bulgu, karar 55p'de): κ 0,827 yalnız karar etiketinin uyumu; iki ajanın da 'birleştir' dediği ögelerde
+         önerilen meal değişikliklerinin ortaklığı Jaccard ≈ 0,44. 55l'deki "sûre 9–25 yalnız `_kapanis`" ve "`_sikistirilmis_eski`
+         okuma metninde yok (eski iskele betikleri)" cümleleri 3. bentteki ESKI_KATMANLAR düzeltmesiyle daraltılmış sayılır.
