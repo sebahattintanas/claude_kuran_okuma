@@ -138,3 +138,8 @@ Kollar (hüküm taşımaz): kol 1 0,0513 · kol 2 0,0513 · kol 4 0,1282 · kol 
 Betimleme (hüküm değil): R ρ̂ = 0,0326, z = 13,4, Σy 629; R 39 göstergede 2. sırada; tek üstteki kontrol ناس (ρ̂ 0,0467).
 Koşu sonrası bağımsız denetim: bekliyor.
 
+**9.4a Düzeltme eki (2026-12-06; koşu sonrası denetim GEÇER; temsilci onayı md. 58c).** §9.4'teki "K = 38 (… süzgeç §3)" ifadesi
+eksik: döküm 113 (md. 37 ham yapısal sayım) → 86 (bölüt süzgeci: Rab, esmâ, işlev etiketleri) → 38 (lafız dışlamalı Σy ≥ 50);
+tekilleştirmenin bu eşikte etkisi yok. Sayılar denetçinin morph.txt'den bağımsız yeniden sayımıyla doğrulandı. Hüküm değişmez.
+Koşu sonrası denetim: GEÇER (SHA'lar, K ve Σy yeniden sayım, ρ̂ bit düzeyinde yeniden üretim, p_sıra, kollar, PYTHONHASHSEED duyarsız).
+

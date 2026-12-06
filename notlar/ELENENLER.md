@@ -73,10 +73,10 @@ Liste `tablolar/elenenler_h1_kontrol.json` (betik çıktısı; H1-H4'ün `elenen
 
 | etiket | ne elendi | sayı | nereden elendi | karar / kaynak |
 |---|---|---|---|---|
-| `kontrol_disi_lemma` | hiç bölütü süzgeçten geçmeyen N lemmaları (Rab, 72 esmâ, PN, işlev etiketleri, NV, ADDR); alt alan `kismi`: bazı bölütleri dönen lemmalar | koşuda | kontrol havuzu | md. 37c, 38a/d, 39a |
-| `kontrol_esik_alti` | süzgeçten geçip lafız dışlamalı tekil 6133 ayette 50'den az ayette geçen lemmalar | koşuda | kontrol havuzu | md. 37d |
+| `kontrol_disi_lemma` | hiç bölütü süzgeçten geçmeyen N lemmaları (Rab, 72 esmâ, PN, işlev etiketleri, NV, ADDR); alt alan `kismi`: bazı bölütleri dönen lemmalar | 200 lemma (`kismi` 58) | kontrol havuzu | md. 37c, 38a/d, 39a |
+| `kontrol_esik_alti` | süzgeçten geçip lafız dışlamalı tekil 6133 ayette 50'den az ayette geçen lemmalar | 3020 lemma | kontrol havuzu | md. 37d |
 
-*İptal notu (KARARLAR md. 41):* H1 kontrolü koşulmadan bırakıldı; yukarıdaki iki `kontrol_*` satırı üretilmeyecek, `elenenler_h1_kontrol.json` yok.
+*İptal notu (KARARLAR md. 41):* H1 kontrolü koşulmadan bırakıldı; yukarıdaki iki `kontrol_*` satırı üretilmeyecek, `elenenler_h1_kontrol.json` yok. **md. 58d / 59 ile kalktı:** test yeniden açıldı ve koşuldu (2026-12-06); dosya `tablolar/elenenler_h1_kontrol.json`.
 
 ## Yeniden okuma kararları (KARARLAR md. 42; 2026-12-05 gece; büyükten küçüğe)
 | etiket | karar | not |

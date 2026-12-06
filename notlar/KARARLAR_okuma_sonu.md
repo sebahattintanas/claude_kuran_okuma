@@ -1062,4 +1062,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     Dondurulanlar: `betikler/h1_kontrol.py` SHA-256 647308fb741273735b28e989453997f6aa0ad306446e4b4ccc0f7bd47fa733ad (md. 40 ile aynı) · `notlar/ONKAYIT_h1_kontrol.md` (§9.3 dahil) SHA-256 3d4e434f985b3d2e96c4e9219f73d9e326b8ab09e73509a1d5b4c7a5c0e4deba.
     Seçilmeyen yollar "Denenen yollar"a yazıldı (sıklık-eşli tasarım: seçilmedi; lafız ön-kaydı: bekliyor, R sonucu bilinerek yazılacak —
     körlük notu zorunlu). Tek koşu bu kararla onaylı (oturum kotası: 1 koşu). Koşu sonrası bağımsız denetim.
+    - *Temsilci onayları (md. 58c yetkisiyle; öneren: denetçi, denetçi: GEÇER; itiraz yok):*
+      (i) `ONKAYIT_h1_kontrol.md` §9.4a K dökümü düzeltme eki; (ii) `ELENENLER.md` h1 kontrol satırlarına üretilen sayılar + iptal notuna
+      "md. 58d / 59 ile kalktı"; (iii) `YAPILACAKLAR.md`'ye anahtar_denetim 4 BOZUK borç kaydı (onarımsız).
+      Temsilcinin yükselttikleri (kullanıcı kararı bekliyor): lafız dışlaması betimleme notu (ناس %56 / R ~%27; kol 4'te R 5. sırada)
+      nereye ve nasıl yazılacak; H1 sonucunun KARARLAR'a kapanış maddesi (md. 60).
 

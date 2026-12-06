@@ -12,6 +12,11 @@
       eski sürümleri döndürüp karışıklık yaratıyor. Karar: TEK DOĞRU KAYNAK = GitHub deposu; oturum başı
       `git clone`. Proje klasörü ya deponun güncel aynası yapılmalı ya da yalnız README+işaretçi bırakılmalı.
 
+## AÇIK BORÇ — anahtar_denetim (2026-12-06, H1 koşu sonrası denetimde bulundu; temsilci onayıyla kayıt)
+- [ ] `anahtar_denetim.py` taban (`ciktilar/anahtar_denetim_raporu_tohum0.txt`, 051d40f) ile diff 0 değil: 4 yeni BOZUK —
+      `betikler/e4c_yayilim.py` sat. 20 ve 26, `betikler/o11_mecrur_ilgi.py` sat. 22, `betikler/p1_girdi.py` sat. 47 (dosyalar tabandan
+      sonra değişmiş). H1 koşusuyla ilgisiz. Onarım ayrı iş; seviyesi onarımın ölçüm sonucuna dokunup dokunmadığına göre belirlenir.
+
 ## ÖN-KAYITLI TAKİP TESTLERİ (2026-08-04 oturumundan, kurtarıldı)
 - [x] **İplik tam taraması TAMAMLANDI (2026-08-06)** → bulgu_iplik_haritasi.json (+ham liste):
       113 kök, konum-eşli kapı (Bonf 0.000442) + d≤2 hâl imzası. 9 hakikî-yakın / 4 hakikî-uzak.
