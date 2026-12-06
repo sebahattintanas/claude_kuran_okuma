@@ -616,3 +616,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     37:16, 37:53, 50:3, 56:47) onarılmadığı için DIŞLANIR (§3). Edilgen fiil = morfolojide PASS etiketli fiil kelimesi (1.151; −6).
     - **(a) K1'deki Rab — kullanıcı: "A".** Dondurulmuş tanım: rabb lemmasının bütün tokenleri (975), Yûsuf'taki 'efendi' kullanımları
       dahil (42r-b sahte Rab taraması ayrı aday).
+    - **(b) Duyarlılık kolları — kullanıcı: "A".** K1, K2, K3'ün her birinde üç kol: ana, mühür hariç (987 mühür tokeni), nakarat hariç.
