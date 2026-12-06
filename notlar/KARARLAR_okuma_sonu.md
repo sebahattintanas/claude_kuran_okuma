@@ -1146,3 +1146,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       aday kaydındaki "10 ayetlik kuşak" iddiası (a) tanımıyla 5 + 4'e iner.
     - *Çapraz bağ (md. 65):* medde açığı okuma sırasında görülmüştü — aday 924 ve 1001 (`betikler/abese_kayit.py` 66: "80:2 kafiye kırılması
       sahte, 80:1 medde artefaktından").
+    - **(c) Körlük ihlali (yönetici; 2026-12-06 21:48) — aday 509.** Sonraki soruya hazırlık betiğinde ≥3 sınıflı sûre sayısı (yapısal: 59;
+      sınıf md. 65 tanımıyla, mukattaa hariç) ile birlikte her sûrenin en uzun azınlık koşusu (509'un test istatistiğinin ham değeri) hesaplandı
+      ve ilk 12'si görüldü: 38 → 33 · 40 → 33 · 69 → 20 · 11 → 17 · 75 → 15 · 81 → 15 · 74 → 14 · 77 → 14 · 13 → 12 · 31 → 12 · 70 → 12 · 3 → 11.
+      p ve null hesaplanmadı. Kullanıcıya bildirildi. 509 ön-kaydına zorunlu körlük notu (bu sayılarla); 509'un kalan tanım kararları
+      (birleştirme) gerekçesini bu sayılardan almaz. Öteki U08 adaylarının (7, 114, 427, 466, 1018, 1042) istatistikleri hesaplanmadı.
+    - **(d) Aday 509 — sûre 24 — kullanıcı: "a".** Seçenekler: (a) md. 66a ilkesi: ana kol sûre 24 dışarıda (58 sûre), duyarlılık 59 sûre;
+      sûreler arası birleştirme körlük notundan sonra matematikçi kartıyla ayrıca sorulur · (b) her iki kolda 24 içeride · (c) 509 T2'den
+      çıkar (yalnız kontrol korpusu / yeni ön-kayıt). Karar (a).
