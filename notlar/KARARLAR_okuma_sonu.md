@@ -1117,3 +1117,18 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     ('tartismali' 2; iki yönlü duyarlılık sürer); kullanıcının "bunlar efendi" okuması yalnız md. 63'teki token karşılığında uygulanmıştır.
     "Şimdilik": T2 ön-kaydı dondurulmadan önce yeniden sorulabilir.
 
+
+65. **U08 (4) — kısa sûreler ve araç açığı (2026-12-06 gece; md. 57'nin devamı, T2 oturumuna dönüş) — kullanıcı: "c".**
+    Sorun: `betikler/defter.py` `kafiye()` (satır 51–52) U+0653 (medde "ٓ") işaretini silmiyor; `ciktilar/defter.json` `fs` alanında
+    "ٓ" sınıfı 76 ayet: 19 mukattaa ayeti (2:1, 3:1, 7:1, 19:1, 26:1, 28:1, 29:1, 30:1, 31:1, 32:1, 36:1, 40:1–46:1, 42:2) + 57 gerçek ayet
+    sonu (55 → A, çoğu ىٓ; 2 → H: 75:16 بِهِۦٓ, 80:24 طَعَامِهِۦٓ). Yoğunlaştığı sûreler A kafiyeli kısa Mekkî sûreler: 96 %37 (7/19), 53 %21
+    (13/62), 92 %14, 79 %13, 87 %11, 20 %10 (13/135), 75 %10; ayrıca 80, 91, 93, 19, 47, 70. Örnek: 80:1 عَبَسَ وَتَوَلَّىٰٓ "ٓ" sınıfı (A olmalı).
+    Seçenekler: (a) önce onarım, sonra koşu · (b) matematikçi önerisi: ana kol `kafiye()` aynen, duyarlılık kolunda U+0653 silinir +
+    mukattaa dışlanır · (c) ana kolda U+0653 silinir + mukattaa dışlanır, ham `kafiye()` duyarlılık kolu · (d) genel kısa sûre eşiği.
+    Yönetici eğilimi (c) (bilinen araç açığı ana kolda kanıt olmasın).
+    - **Uygulama:** ana kol sınıfı = `kafiye()` + U+0653 silme (yeni alan / yeni tablo; `defter.py`, `defter.json` ve okuma kayıtları
+      değişmez); mukattaa ayetleri (yukarıdaki 19) ana kolda dışlanır. Duyarlılık kolları: ham `kafiye()` (md. 57(1) tanımı) ve
+      md. 57(1)'deki ن / م ayrı kolu.
+    - **Sapma kaydı:** md. 57(1)'deki "ana tanım `kafiye()` aynen" kararından sapmadır; gerekçe yukarıdaki araç açığı. Ön-kayıtta ayrıca yazılır.
+    - Genel kısa sûre eşiği yok; ölçü alt sınırları (matematikçi kartı): 114 n ≥ 7, 1042 n ≥ 4, 509 ≥ 3 sınıf; 7 / 427 / 466 duyarlılıkta n ≥ 10.
+      P0 'harf' (besmele) borcu `kafiye()`'yi etkilemez (son kelimeye bakar).
