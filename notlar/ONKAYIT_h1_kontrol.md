@@ -143,3 +143,8 @@ eksik: döküm 113 (md. 37 ham yapısal sayım) → 86 (bölüt süzgeci: Rab, e
 tekilleştirmenin bu eşikte etkisi yok. Sayılar denetçinin morph.txt'den bağımsız yeniden sayımıyla doğrulandı. Hüküm değişmez.
 Koşu sonrası denetim: GEÇER (SHA'lar, K ve Σy yeniden sayım, ρ̂ bit düzeyinde yeniden üretim, p_sıra, kollar, PYTHONHASHSEED duyarsız).
 
+**9.4b Koşu sonrası betimleme notu (2026-12-06; KARARLAR md. 60a — kullanıcı: "1 c"). HÜKÜM TAŞIMAZ; aranırken bulundu (koşu sonrası denetimde).**
+Lafız dışlaması (§3 hedef ve kontrol tanımı) ناس lemmasının ayetlerinin ~%56'sını, R'nin ayetlerinin ~%27'sini düşürüyor; lafız
+dışlamasız kolda (kol 4) R 39 gösterge içinde 5. sırada (p_sıra 0,1282). Gösterge tanımı sıralamayı etkiliyor. §5 hükmü değişmez.
+Aynı not, yazılacak lafız (Allah) merkezi ön-kaydının körlük bölümüne de girer (EKIP_MASASI "Denenen yollar" H1-k2).
+

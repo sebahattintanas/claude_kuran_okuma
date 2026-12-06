@@ -1068,3 +1068,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Temsilcinin yükselttikleri (kullanıcı kararı bekliyor): lafız dışlaması betimleme notu (ناس %56 / R ~%27; kol 4'te R 5. sırada)
       nereye ve nasıl yazılacak; H1 sonucunun KARARLAR'a kapanış maddesi (md. 60).
 
+60. **H1 kontrolü — kapanış (2026-12-06 akşam).**
+    - **(a) Koşu sonrası betimleme notunun yeri — kullanıcı: "1 c".** Seçenekler: (a) H1 kaydına, (b) yalnız lafız ön-kaydının körlük
+      bölümüne, (c) ikisine. Not `ONKAYIT_h1_kontrol.md` §9.4b'ye "hüküm taşımaz; aranırken bulundu" etiketiyle yazıldı; lafız ön-kaydı
+      yazılırken körlük bölümüne aynen girer (EKIP_MASASI H1-k2).
+    - **(b) H1 kontrolünün kapatılması — kullanıcı: "2 evet".** Hüküm (ön-kayıt §5, aynen): **"H1'in yayılımı Rab'a özgü olarak ayırt
+      edilemedi; sûrelerin söz dağarcığı farkıyla uyumlu."** K = 38, p_sıra = 0,0513 (en küçük ulaşılabilir 1/39); kollar 1, 2 = 0,0513 ·
+      kol 4 = 0,1282 · kol 30 = 0,1538 · p_reg = 0,1795. Koşu sonrası bağımsız denetim GEÇER. Çıktılar: `ciktilar/h1_kontrol.json`,
+      `ciktilar/h1_kontrol_ara.json`, `ciktilar/h1_kontrol_kosu.txt`, `tablolar/elenenler_h1_kontrol.json`. Sonuç Kur'an içidir (md. 53d).
+      Sonuç: H1 hükmü (`ONKAYIT_esma_katmanlari.md` §8.15) "yalnız sûreler arası değişkenlik" sınırıyla kalır; bu değişkenlik
+      Rab'a özgü olarak gösterilemedi. H1 kontrolü KAPANDI.
+    - Okurken / koşu sonrası fark edilen (bulgu değil): R'nin üstündeki tek kontrol ناس (insanlar) — hitap merkezli okuma fikri
+      (kriptolog K-2) için ayrı ön-kayıt gerekir.
+
