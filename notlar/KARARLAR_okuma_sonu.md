@@ -1247,3 +1247,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       koşusu var", her çekimde sabit → G* = G, p = 1; kol 2 duyarlılık olduğundan 1018 kendiliğinden "kırılgan" olurdu (66j-11'de yalnız
       "son sembol sabit" gösterilmişti). Seçenekler: (a) kol 2 betimleme · (b) kol 2 bağımsız permütasyon (sınıf sayıları korunur) · (c) kol 2
       kaldırılır. Karar (b): md. 57(3)'ten sapma (1018 duyarlılık null'u çift koruyan → bağımsız permütasyon); ön-kayıt §10'a.
+    - **(t) Denetim K4 — 114 "pencereyi izleyen koşu" — kullanıcı: "a".** Pencerenin son ayeti ile sonraki ayet aynı sınıftaysa: (a) yalnız
+      pencereden sonraki kısım sayılır (pencere ile koşu çakışmaz) · (b) maksimal koşunun tamamı. Karar (a). Keşifte (8:52 ب → 8:53 N) iki okuma özdeş.
