@@ -1227,3 +1227,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       geçmedikçe "desteklendi" denmez. Karar (a).
     - **`ONKAYIT_U08.md` sürüm 0'ın 23 açık noktası KAPANDI** (66i–p; 3, 4, 5, 6, 21 → 66i). Sıradaki: sürüm 1 → denetçi → betik (yapay kip) →
       dondurma (Seviye 3) → tek koşu (Seviye 3).
+    - **(q) Sürüm 1'de bulunan yeni açıklar (`ONKAYIT_U08.md` §12, 9 nokta) — toplu onay — kullanıcı: "evet".** Matematikçi eğilimleriyle:
+      **YENİ-1** md. 66j-22 (r. tur mid-p, gözlenen dahil 420.000 çekime karşı) 114 ve 1042'ye de uygulanır · **YENİ-2** betimleme kollarında
+      alt sınır pencereye uyarlanır (114: n ≥ pencere + 1 ve ≥ eşik sınıf; 1042: n ≥ k ve ≥ k sınıf) · **YENİ-3** 427 / 466 betimlemesi:
+      sûre tablosu (H_s log2, sınıf sayısı, baskın pay, n_s) + log2 entropinin log n_s'ye doğrusal regresyon artığı, 20, 21, 23'ün artık sırası;
+      p yok · **YENİ-4** 509 kol 1 adı "sûre 24 içeride", sayı koşuda yeniden sayılır · **YENİ-5** 6+ betimleme kolları aday başına metindeki
+      sırayla numaralanır; analitik betimlemeler numara almaz · **YENİ-6** ayrı `tablolar/elenenler_u08.json` · **YENİ-7** 1018 göstergesine
+      n_s − L ≥ 3 koşulu eklenir (66f(a)'nın devamı); sağlamayan sûre / çekim 0 · **YENİ-8** 1042 kol 1: karıştırma sûre 2'nin bütün
+      dizisiyle, maske yalnız sayımda · **YENİ-9** 1042 betimlemeleri: "her ayet farklı" koşusu = sınıf tekrarlanmayan en uzun bitişik dizi;
+      uzunluk eşli karşılaştırma = n_s'si en yakın ±2 sûrenin oran ortalamasıyla fark, p yok.
