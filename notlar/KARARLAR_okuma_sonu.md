@@ -761,4 +761,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(d) O3 yıldız formülü — kullanıcı: "A".** Donar, tarihî alan. Kural: yıldız hiçbir teste / bulguya kanıt olarak girmez; yıldıza
       dayanan seçim yanlılık olarak raporlanır. Kusurlar ve vakalar (aday 129, 583, 1001; mercek bağımlılığı): `notlar/YILDIZ_TARIHI.md`.
       O3 TAMAM.
+    - **(e) O5/1 `esit` eşik türleri ve 0,85 eşiği — kullanıcı: "A".** `betikler/o5_esit2_tur.py` → `tablolar/esit2_tur.json` (esit2
+      değişmedi; 951 çift: tam 769 · yakın 42 · benzer 140). Türler: tam / tam_hsz / bas_baglac / sira / ek_farki / tek_ikame /
+      ekleme_cikarma / coklu. Benzer kademesinden 50 çift okundu: yanlış pozitif 0 (%95 üst sınır ≈ %6) → 0,85 eşiği geçerli.
+      'Kalıp yankısı' (konuşmacılar arası) otomatik tür değil; 'coklu' / 'tek_ikame' içinde kalır, elle ayrılır.
 

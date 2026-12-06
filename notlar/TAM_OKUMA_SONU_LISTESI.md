@@ -78,7 +78,7 @@ kabul edilmez.
   tetikleyici; kısa ayet yanlılığı (aday 583); kafiye kırığı bileşeni (aday 1001).
 - **O4. Konum-eşli null.** — TAMAM (Ek A/B/C + kalanlar keşif olarak, md. 54a; `ciktilar/o4_kalan_konum_esli.json`). Düz null ile alınmış Allah-mesafesi ölçümleri yeniden test edilir (aday 435;
   `notlar/ONKAYIT_435_ek.md`).
-- **O5. Alan onarımları.** `esit` eşik türleri (ve 'kalıp yankısı' türü); `adsiz2` envanteri; lemma katmanı
+- **O5. Alan onarımları.** ~~`esit` eşik türleri~~ (md. 54e, `tablolar/esit2_tur.json`); `adsiz2` envanteri; lemma katmanı
   (b) kısmı — (kök, lemma) başına Türkçe karşılık; `varlik_katalog.json` 'zaman' alanı; nakarat düzeltmesi
   öncesi sayı taşıyan adaylar (700 / 739 / 771 / 779 / 781).
 - **O6. Çıpa tarayıcısı.** Söz edimi belirteci varsayımı sûre 30'da tutmadı; ölçüt ve tarayıcı kararı

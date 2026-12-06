@@ -1,0 +1,4836 @@
+{
+ "_meta": {
+  "karar": "KARARLAR md. 54e",
+  "tarih": "2026-12-06",
+  "cift": 951,
+  "dagilim": {
+   "benzer/bas_baglac": 1,
+   "benzer/coklu": 64,
+   "benzer/ek_farki": 9,
+   "benzer/ekleme_cikarma": 22,
+   "benzer/sira": 1,
+   "benzer/tek_ikame": 43,
+   "tam/tam": 769,
+   "yakin/bas_baglac": 1,
+   "yakin/coklu": 5,
+   "yakin/ek_farki": 12,
+   "yakin/ekleme_cikarma": 7,
+   "yakin/tam_hsz": 10,
+   "yakin/tek_ikame": 7
+  },
+  "orneklem": [
+   "102:3|102:4",
+   "10:1|31:2",
+   "10:63|27:53",
+   "12:1|26:2",
+   "15:19|50:7",
+   "15:45|52:17",
+   "15:75|15:77",
+   "16:29|39:72",
+   "16:55|29:66",
+   "18:67|18:72",
+   "21:14|68:31",
+   "22:50|34:4",
+   "23:82|56:47",
+   "26:106|26:142",
+   "26:124|26:161",
+   "26:142|26:161",
+   "26:26|37:126",
+   "2:42|3:71",
+   "2:82|11:23",
+   "32:28|36:48",
+   "33:62|48:23",
+   "37:110|37:131",
+   "37:27|68:30",
+   "37:50|68:30",
+   "37:80|37:110",
+   "38:87|68:52",
+   "39:1|40:2",
+   "39:48|45:33",
+   "3:126|8:10",
+   "3:129|48:14",
+   "3:182|22:10",
+   "3:189|5:120",
+   "40:2|45:2",
+   "41:8|95:6",
+   "52:25|68:30",
+   "57:1|59:1",
+   "69:34|89:18",
+   "69:3|86:2",
+   "69:3|90:12",
+   "6:11|27:69",
+   "7:111|26:36",
+   "7:114|26:42",
+   "7:125|26:50",
+   "7:125|43:14",
+   "7:200|41:36",
+   "7:65|11:50",
+   "7:82|27:56",
+   "7:91|29:37",
+   "99:7|99:8",
+   "9:55|9:85"
+  ],
+  "orneklem_sonucu": {
+   "okunan": 50,
+   "yanlis_pozitif": 0,
+   "tarih": "2026-12-06",
+   "okuyan": "Claude (ciktilar/o5_esit2_orneklem.txt)",
+   "not": "'benzer' (0,85–0,95) kademesinde 50/50 gerçek benzerlik (tek ad / esmâ / bağlaç / ek ikamesi, kalıp eklemesi). Eşik %20 yanlış pozitif sınırının çok altında; %95 üst sınır ≈ %6. 'coklu' türü çoğunlukla bağlaç + tek ikame karışımı."
+  }
+ },
+ "1:2|37:182": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:1|3:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:1|29:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:1|30:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:1|31:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:1|32:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:5|31:5": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:27|13:25": {
+  "benzerlik": 0.8862,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "2:35|7:19": {
+  "benzerlik": 0.9286,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "2:42|3:71": {
+  "benzerlik": 0.8506,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "2:47|2:122": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:49|7:141": {
+  "benzerlik": 0.9518,
+  "kademe": "yakin",
+  "tur": "coklu"
+ },
+ "2:82|11:23": {
+  "benzerlik": 0.8545,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "2:95|62:7": {
+  "benzerlik": 0.9655,
+  "kademe": "yakin",
+  "tur": "coklu"
+ },
+ "2:107|9:116": {
+  "benzerlik": 0.8704,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "2:134|2:141": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:136|3:84": {
+  "benzerlik": 0.9412,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "2:147|3:60": {
+  "benzerlik": 0.9615,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "2:162|3:88": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "2:173|16:115": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "3:1|29:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "3:1|30:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "3:1|31:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "3:1|32:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "3:11|8:52": {
+  "benzerlik": 0.8936,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "3:51|19:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "3:51|43:64": {
+  "benzerlik": 0.9697,
+  "kademe": "yakin",
+  "tur": "ekleme_cikarma"
+ },
+ "3:89|24:5": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "3:116|58:17": {
+  "benzerlik": 0.9008,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "3:126|8:10": {
+  "benzerlik": 0.9023,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "3:129|48:14": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "3:182|8:51": {
+  "benzerlik": 0.9859,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "3:182|22:10": {
+  "benzerlik": 0.9275,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "3:189|5:120": {
+  "benzerlik": 0.8732,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "3:189|85:9": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "4:48|4:116": {
+  "benzerlik": 0.8741,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "5:10|5:86": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "5:92|64:12": {
+  "benzerlik": 0.896,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "6:4|36:46": {
+  "benzerlik": 0.9882,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "6:10|21:41": {
+  "benzerlik": 0.991,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "6:11|27:69": {
+  "benzerlik": 0.8974,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "6:15|39:13": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "6:21|10:17": {
+  "benzerlik": 0.9346,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "6:117|68:7": {
+  "benzerlik": 0.961,
+  "kademe": "yakin",
+  "tur": "coklu"
+ },
+ "7:14|15:36": {
+  "benzerlik": 0.9333,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:14|38:79": {
+  "benzerlik": 0.9333,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:45|11:19": {
+  "benzerlik": 0.9792,
+  "kademe": "yakin",
+  "tur": "ekleme_cikarma"
+ },
+ "7:61|7:67": {
+  "benzerlik": 0.9041,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "7:65|11:50": {
+  "benzerlik": 0.8966,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:78|7:91": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "7:78|29:37": {
+  "benzerlik": 0.8986,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "7:80|29:28": {
+  "benzerlik": 0.9615,
+  "kademe": "yakin",
+  "tur": "coklu"
+ },
+ "7:81|27:55": {
+  "benzerlik": 0.9032,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:82|27:56": {
+  "benzerlik": 0.9027,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:83|27:57": {
+  "benzerlik": 0.8824,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "7:91|29:37": {
+  "benzerlik": 0.8986,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "7:97|7:98": {
+  "benzerlik": 0.8533,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:107|26:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "7:108|26:33": {
+  "benzerlik": 0.9787,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "7:110|26:35": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "7:111|26:36": {
+  "benzerlik": 0.9032,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "7:114|26:42": {
+  "benzerlik": 0.9333,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "7:115|20:65": {
+  "benzerlik": 0.8533,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:121|26:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "7:122|26:48": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "7:125|26:50": {
+  "benzerlik": 0.898,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "7:125|43:14": {
+  "benzerlik": 0.85,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "7:183|68:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "7:200|41:36": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "8:13|59:4": {
+  "benzerlik": 0.9434,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "8:28|64:15": {
+  "benzerlik": 0.875,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "8:51|22:10": {
+  "benzerlik": 0.9412,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "9:32|61:8": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "9:33|61:9": {
+  "benzerlik": 0.9915,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "9:55|9:85": {
+  "benzerlik": 0.9167,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "9:73|66:9": {
+  "benzerlik": 0.9821,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "10:1|12:1": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "10:1|31:2": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "10:38|11:13": {
+  "benzerlik": 0.9265,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "10:48|21:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "10:48|27:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "10:48|32:28": {
+  "benzerlik": 0.8929,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "10:48|34:29": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "10:48|36:48": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "10:48|67:25": {
+  "benzerlik": 0.9825,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "10:63|27:53": {
+  "benzerlik": 0.875,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "10:63|41:18": {
+  "benzerlik": 0.8936,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "11:22|16:109": {
+  "benzerlik": 0.9818,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "11:39|39:40": {
+  "benzerlik": 0.8732,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "11:96|40:23": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "11:110|41:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "12:1|15:1": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "12:1|26:2": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "12:1|28:2": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "12:2|43:3": {
+  "benzerlik": 0.9153,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "12:22|28:14": {
+  "benzerlik": 0.9412,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "14:20|35:17": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "14:29|38:56": {
+  "benzerlik": 0.85,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "15:5|23:43": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:11|43:7": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "15:12|26:200": {
+  "benzerlik": 0.9565,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "15:19|50:7": {
+  "benzerlik": 0.8817,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "15:29|38:72": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:30|38:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:34|38:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:35|38:78": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "15:36|38:79": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:37|38:80": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:38|38:81": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:40|38:83": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:45|51:15": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:45|52:17": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "15:45|54:54": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "15:57|51:31": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:58|51:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "15:75|15:77": {
+  "benzerlik": 0.878,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "15:84|26:207": {
+  "benzerlik": 0.8696,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "16:29|39:72": {
+  "benzerlik": 0.9286,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "16:29|40:76": {
+  "benzerlik": 0.963,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "16:34|45:33": {
+  "benzerlik": 0.9157,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "16:42|29:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "16:43|21:7": {
+  "benzerlik": 0.9828,
+  "kademe": "yakin",
+  "tur": "ekleme_cikarma"
+ },
+ "16:55|29:66": {
+  "benzerlik": 0.9275,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "16:55|30:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "16:58|43:17": {
+  "benzerlik": 0.8608,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "17:48|25:9": {
+  "benzerlik": 0.988,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "17:83|41:51": {
+  "benzerlik": 0.8515,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "18:67|18:72": {
+  "benzerlik": 0.875,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "18:72|18:75": {
+  "benzerlik": 0.9643,
+  "kademe": "yakin",
+  "tur": "ekleme_cikarma"
+ },
+ "18:89|18:92": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "19:36|43:64": {
+  "benzerlik": 0.9697,
+  "kademe": "yakin",
+  "tur": "coklu"
+ },
+ "19:41|19:56": {
+  "benzerlik": 0.9206,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "20:9|79:15": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "20:24|20:43": {
+  "benzerlik": 0.973,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "20:24|79:17": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "20:43|79:17": {
+  "benzerlik": 0.973,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "20:128|32:26": {
+  "benzerlik": 0.8806,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "21:14|68:31": {
+  "benzerlik": 0.8837,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "21:16|44:38": {
+  "benzerlik": 0.9355,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "21:38|27:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "21:38|32:28": {
+  "benzerlik": 0.8929,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "21:38|34:29": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "21:38|36:48": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "21:38|67:25": {
+  "benzerlik": 0.9825,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "21:70|37:98": {
+  "benzerlik": 0.9259,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "21:92|23:52": {
+  "benzerlik": 0.918,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "22:50|34:4": {
+  "benzerlik": 0.8706,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "22:62|31:30": {
+  "benzerlik": 0.9821,
+  "kademe": "yakin",
+  "tur": "ekleme_cikarma"
+ },
+ "22:64|31:26": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "23:5|70:29": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "23:6|70:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "23:7|70:31": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "23:8|70:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "23:9|70:34": {
+  "benzerlik": 0.9565,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "23:26|23:39": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "23:31|23:42": {
+  "benzerlik": 0.9804,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "23:78|67:23": {
+  "benzerlik": 0.9263,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "23:79|67:24": {
+  "benzerlik": 0.9492,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "23:82|37:16": {
+  "benzerlik": 0.9275,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "23:82|56:47": {
+  "benzerlik": 0.85,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "23:83|27:68": {
+  "benzerlik": 0.9348,
+  "kademe": "benzer",
+  "tur": "sira"
+ },
+ "23:85|23:87": {
+  "benzerlik": 0.8837,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "24:10|24:20": {
+  "benzerlik": 0.8857,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "24:42|57:5": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "26:1|28:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:2|28:2": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:8|26:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:8|26:103": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:8|26:121": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:8|26:174": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:8|26:190": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:9|26:68": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:9|26:104": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:9|26:122": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:9|26:140": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:9|26:159": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:9|26:175": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:9|26:191": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:24|44:7": {
+  "benzerlik": 0.9565,
+  "kademe": "yakin",
+  "tur": "ekleme_cikarma"
+ },
+ "26:26|37:126": {
+  "benzerlik": 0.9362,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "26:66|37:82": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:67|26:103": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:67|26:121": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:67|26:174": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:67|26:190": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:68|26:104": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:68|26:122": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:68|26:140": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:68|26:159": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:68|26:175": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:68|26:191": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:70|37:85": {
+  "benzerlik": 0.9565,
+  "kademe": "yakin",
+  "tur": "tek_ikame"
+ },
+ "26:103|26:121": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:103|26:174": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:103|26:190": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:104|26:122": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:104|26:140": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:104|26:159": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:104|26:175": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:104|26:191": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:106|26:124": {
+  "benzerlik": 0.9167,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "26:106|26:142": {
+  "benzerlik": 0.9167,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "26:106|26:161": {
+  "benzerlik": 0.9167,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "26:107|26:125": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:107|26:143": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:107|26:162": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:107|26:178": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:108|26:110": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:108|26:126": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:108|26:131": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:108|26:144": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:108|26:150": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:108|26:163": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:108|26:179": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:109|26:127": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:109|26:145": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:109|26:164": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:109|26:180": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:110|26:126": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:110|26:131": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:110|26:144": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:110|26:150": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:110|26:163": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:110|26:179": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:116|26:167": {
+  "benzerlik": 0.8986,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "26:121|26:174": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:121|26:190": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:122|26:140": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:122|26:159": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:122|26:175": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:122|26:191": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:124|26:142": {
+  "benzerlik": 0.875,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "26:124|26:161": {
+  "benzerlik": 0.9167,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "26:125|26:143": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:125|26:162": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:125|26:178": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:126|26:131": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:126|26:144": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:126|26:150": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:126|26:163": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:126|26:179": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:127|26:145": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:127|26:164": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:127|26:180": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:131|26:144": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:131|26:150": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:131|26:163": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:131|26:179": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:140|26:159": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:140|26:175": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:140|26:191": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:142|26:161": {
+  "benzerlik": 0.9167,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "26:143|26:162": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:143|26:178": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:144|26:150": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:144|26:163": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:144|26:179": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:145|26:164": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:145|26:180": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:147|44:52": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:150|26:163": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:150|26:179": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:153|26:185": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:159|26:175": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:159|26:191": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:162|26:178": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:163|26:179": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:164|26:180": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:171|37:135": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:172|37:136": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:173|27:58": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:174|26:190": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:175|26:191": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "26:204|37:176": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "27:3|31:4": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "27:53|41:18": {
+  "benzerlik": 0.9811,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "27:71|32:28": {
+  "benzerlik": 0.8929,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "27:71|34:29": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "27:71|36:48": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "27:71|67:25": {
+  "benzerlik": 0.9825,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "27:74|28:69": {
+  "benzerlik": 0.9455,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "27:80|30:52": {
+  "benzerlik": 0.9888,
+  "kademe": "yakin",
+  "tur": "bas_baglac"
+ },
+ "27:81|30:53": {
+  "benzerlik": 0.9905,
+  "kademe": "yakin",
+  "tur": "ek_farki"
+ },
+ "28:62|28:74": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "29:1|30:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "29:1|31:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "29:1|32:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "29:22|42:31": {
+  "benzerlik": 0.9,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "29:66|30:34": {
+  "benzerlik": 0.9275,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "30:1|31:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "30:1|32:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "30:37|39:52": {
+  "benzerlik": 0.9649,
+  "kademe": "yakin",
+  "tur": "tek_ikame"
+ },
+ "31:1|32:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "32:6|64:18": {
+  "benzerlik": 0.9091,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "32:28|34:29": {
+  "benzerlik": 0.8929,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "32:28|36:48": {
+  "benzerlik": 0.8929,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "32:28|67:25": {
+  "benzerlik": 0.8772,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "33:62|48:23": {
+  "benzerlik": 0.8537,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "34:29|36:48": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "34:29|67:25": {
+  "benzerlik": 0.9825,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "36:48|67:25": {
+  "benzerlik": 0.9825,
+  "kademe": "yakin",
+  "tur": "tam_hsz"
+ },
+ "37:16|37:53": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "37:17|56:48": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:27|37:50": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:27|52:25": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:27|68:30": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "37:34|77:18": {
+  "benzerlik": 0.9189,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "37:40|37:74": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:40|37:128": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:40|37:160": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:40|37:169": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "37:43|56:12": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:50|52:25": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:50|68:30": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "37:74|37:128": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:74|37:160": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:74|37:169": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "37:78|37:108": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:78|37:129": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:80|37:110": {
+  "benzerlik": 0.9143,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "37:80|37:121": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:80|37:131": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:80|77:44": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:81|37:111": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:81|37:122": {
+  "benzerlik": 0.95,
+  "kademe": "yakin",
+  "tur": "tek_ikame"
+ },
+ "37:81|37:132": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:108|37:129": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:110|37:121": {
+  "benzerlik": 0.9143,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "37:110|37:131": {
+  "benzerlik": 0.9143,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "37:110|77:44": {
+  "benzerlik": 0.9143,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "37:111|37:122": {
+  "benzerlik": 0.95,
+  "kademe": "yakin",
+  "tur": "tek_ikame"
+ },
+ "37:111|37:132": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:121|37:131": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:121|77:44": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:122|37:132": {
+  "benzerlik": 0.95,
+  "kademe": "yakin",
+  "tur": "tek_ikame"
+ },
+ "37:128|37:160": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:128|37:169": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "37:131|77:44": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:154|68:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "37:160|37:169": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "37:174|37:178": {
+  "benzerlik": 0.9286,
+  "kademe": "benzer",
+  "tur": "bas_baglac"
+ },
+ "38:87|68:52": {
+  "benzerlik": 0.9143,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "38:87|81:27": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "39:1|40:2": {
+  "benzerlik": 0.9286,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "39:1|45:2": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "39:1|46:2": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "39:48|45:33": {
+  "benzerlik": 0.9268,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "39:72|40:76": {
+  "benzerlik": 0.963,
+  "kademe": "yakin",
+  "tur": "ekleme_cikarma"
+ },
+ "40:1|41:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "40:1|42:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "40:1|43:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "40:1|44:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "40:1|45:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "40:1|46:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "40:2|45:2": {
+  "benzerlik": 0.9286,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "40:2|46:2": {
+  "benzerlik": 0.9286,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "41:1|42:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "41:1|43:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "41:1|44:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "41:1|45:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "41:1|46:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "41:8|84:25": {
+  "benzerlik": 0.961,
+  "kademe": "yakin",
+  "tur": "tek_ikame"
+ },
+ "41:8|95:6": {
+  "benzerlik": 0.9487,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "42:1|43:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "42:1|44:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "42:1|45:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "42:1|46:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "43:1|44:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "43:1|45:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "43:1|46:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "43:2|44:2": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "43:83|70:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "44:1|45:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "44:1|46:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "45:1|46:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "45:2|46:2": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "50:40|52:49": {
+  "benzerlik": 0.9048,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "51:15|52:17": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "51:15|54:54": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "52:17|54:54": {
+  "benzerlik": 0.8571,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "52:19|77:43": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "52:25|68:30": {
+  "benzerlik": 0.8889,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "52:40|68:46": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "52:41|68:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:16|54:21": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:16|54:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:17|54:22": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:17|54:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:17|54:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:21|54:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:22|54:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:22|54:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "54:32|54:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:16": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:18": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:21": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:23": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:25": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:13|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:18": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:21": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:23": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:25": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:16|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:21": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:23": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:25": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:18|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:23": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:25": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:21|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:25": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:23|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:25|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:30": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:28|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:30|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:32|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:36": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:34|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:38": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:36|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:38|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:42": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:40|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:42|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:45|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:47|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:51": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:49|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:53": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:51|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:55": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:53|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:57": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:55|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:59": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:57|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:61": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:59|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:63": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:61|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:63|55:65": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:63|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:63|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:63|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:63|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:63|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:63|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:65|55:67": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:65|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:65|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:65|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:65|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:65|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:67|55:69": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:67|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:67|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:67|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:67|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:69|55:71": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:69|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:69|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:69|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:71|55:73": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:71|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:71|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:73|55:75": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:73|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "55:75|55:77": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "56:13|56:39": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "56:67|68:27": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "56:74|56:96": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "56:74|69:52": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "56:80|69:43": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "56:96|69:52": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "57:1|59:1": {
+  "benzerlik": 0.9333,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "57:1|61:1": {
+  "benzerlik": 0.9333,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "59:1|61:1": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "59:1|62:1": {
+  "benzerlik": 0.8539,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "61:1|62:1": {
+  "benzerlik": 0.8539,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "68:15|83:13": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "68:52|81:27": {
+  "benzerlik": 0.9143,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "69:3|86:2": {
+  "benzerlik": 0.8667,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "69:3|90:12": {
+  "benzerlik": 0.8667,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "69:3|104:5": {
+  "benzerlik": 0.8667,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "69:21|101:7": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "69:22|88:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "69:34|89:18": {
+  "benzerlik": 0.9,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "69:34|107:3": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "69:40|81:19": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "73:19|76:29": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "74:55|80:12": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "75:12|75:30": {
+  "benzerlik": 0.9143,
+  "kademe": "benzer",
+  "tur": "tek_ikame"
+ },
+ "75:34|75:35": {
+  "benzerlik": 0.9091,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "77:15|77:19": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:24": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:37": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:15|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:24": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:37": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:19|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|77:28": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|77:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|77:37": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|77:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|77:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:24|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:28|77:34": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:28|77:37": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:28|77:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:28|77:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:28|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:28|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:28|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:34|77:37": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:34|77:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:34|77:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:34|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:34|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:34|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:37|77:40": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:37|77:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:37|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:37|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:37|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:40|77:45": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:40|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:40|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:40|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:45|77:47": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:45|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:45|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:47|77:49": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:47|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "77:49|83:10": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "79:33|80:32": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "82:13|83:22": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "82:17|82:18": {
+  "benzerlik": 0.9444,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "83:9|83:20": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "83:23|83:35": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "84:2|84:5": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "84:25|95:6": {
+  "benzerlik": 0.9873,
+  "kademe": "yakin",
+  "tur": "tek_ikame"
+ },
+ "87:14|91:9": {
+  "benzerlik": 0.88,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "89:18|107:3": {
+  "benzerlik": 0.9,
+  "kademe": "benzer",
+  "tur": "ek_farki"
+ },
+ "94:5|94:6": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ },
+ "99:7|99:8": {
+  "benzerlik": 0.9048,
+  "kademe": "benzer",
+  "tur": "coklu"
+ },
+ "102:3|102:4": {
+  "benzerlik": 0.9231,
+  "kademe": "benzer",
+  "tur": "ekleme_cikarma"
+ },
+ "109:3|109:5": {
+  "benzerlik": 1.0,
+  "kademe": "tam",
+  "tur": "tam"
+ }
+}
