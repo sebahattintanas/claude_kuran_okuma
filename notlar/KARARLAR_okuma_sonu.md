@@ -1249,3 +1249,17 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kaldırılır. Karar (b): md. 57(3)'ten sapma (1018 duyarlılık null'u çift koruyan → bağımsız permütasyon); ön-kayıt §10'a.
     - **(t) Denetim K4 — 114 "pencereyi izleyen koşu" — kullanıcı: "a".** Pencerenin son ayeti ile sonraki ayet aynı sınıftaysa: (a) yalnız
       pencereden sonraki kısım sayılır (pencere ile koşu çakışmaz) · (b) maksimal koşunun tamamı. Karar (a). Keşifte (8:52 ب → 8:53 N) iki okuma özdeş.
+    - **(u) Denetim kalan düzeltmeleri (K2, K3, K5, K6, C1–C15, aday 7 notu) — toplu onay — kullanıcı: "onaylı".** Rapor önerileriyle:
+      **K2** `u08_sinif.py`'de NFC uygulanmaz; U+0653 `kafiye()` silmeleriyle aynı adımda silinir; ham kol `fs[0]` ile eşitlik doğrulaması ·
+      **K3** mid-p = (#büyük + 0,5·#eşit) / 420.001, referans = gözlenen ∪ 420.000 çekim (gözlenen ve her tur için) · **K5** §10: 509'un bütün
+      kolları betimleme → 509 kırılgan olamaz; dondurma kartında gösterilir · **K6** §6.0'a: 66j-12 / j-22 66c'yi istemeden görmüş yazarın
+      eğiliminden; 509'a "ARANARAK BULUNDU"; 7, 114, 1018 "kayıtta etiket yok" · **C1** bootstrap: sûreler iadeli, mevcut çekimler, yeni
+      permütasyon yok · **C2** md. 28g ikinci cümle U08'de uygulanmaz (ana kol geçmezse "desteklenmedi") · **C3** yönler: 114 / 509 / 1042
+      gözlenen − null ort. < 0; 7 ρ < 0; 1018 G − null ort. > 0 · **C4** Σz, NPC-Fisher, runs tek satır formül, aynı 420.000 tur · **C5**
+      uzunluk eşli = n_s'si en yakın 4 sûre, eşitlikte küçük sûre no · **C6** 1042 kol 6 ana uygunluk + ana null · **C7** 427 / 466 tabloları
+      yalnız ana sınıfla · **C8** 1018 kol 6 / 7 ana null (döngüsel kaydırma) · **C9** "sûre 24 tek başına" kaynağı kol 1 · **C10** tohum
+      tekilliği assert (sondaki sıfırlar atılınca), numpy sürümü raporda · **C11** yazarın teknik tamamlamaları dondurma kartında tek liste ·
+      **C12** `kafiye()` satır 51–61 · **C13** §5'e md. 57(3) cümlesi · **C14** §6.1 iki cümle (66g sırası) · **C15** kol başına değişkenliği
+      olmayan sûre sayısı raporlanır · **Aday 7 notu** koşudan önce: D_s–n_s ilişkisine yapısal etkiler (tavan, varyans) katkı yapabilir;
+      sonuç "saflık ile uzunluk ilişkili" diye okunur; yorumun yeri kontrol korpusu (md. 53d).
+    - Not (denetçi): `anahtar_denetim` 74 bozuk / taban 70 — fark YAPILACAKLAR'daki 4 BOZUK borcuyla örtüşür; bu belgeden değil.
