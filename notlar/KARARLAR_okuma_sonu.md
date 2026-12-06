@@ -1210,3 +1210,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(l) Ham `kafiye()` duyarlılık kolu — kullanıcı: "b".** (Açık nokta 2.) Seçenekler: (a) md. 57(1) tam (U+0653 silinmez ve mukattaa
       içeride) · (b) tek etken: U+0653 silinmez, mukattaa (20 ayet, 66k) yine dışarıda · (c) ikisi ayrı kol. Karar (b) (md. 27(14c) tek etkenli
       kol). Kol 3 = yalnız medde açığının etkisi.
+    - **(m) 1018 "son blok" tanımı (66f eki) — kullanıcı: "a".** (Açık nokta 10.) "Son k ayet" okumasıyla keşfin kendisi başarısız
+      (35:43–45'in öncesinde 35:39–42 yine ا). Seçenekler: (a) son blok = sûre sonundaki maksimal koşu, L ≥ 3; önceki kısım = ilk n − L ayet;
+      gösterge = koşunun sınıfı önceki kısımda hiç yoksa 1; uygunluk sabit: n ≥ 6, koşul sağlanmazsa 0 · (b) son tam k = 3 ayet. Karar (a).
