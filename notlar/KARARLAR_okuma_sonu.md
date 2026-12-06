@@ -633,3 +633,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       alanına 'ozdes' (bilgi taşımaz) yazılır.
     - **(h) Dışlanan kavram tokeni sayım önceliği — kullanıcı: "Evet".** Çapa → ölçüm dışı (çapa değilse) → köksüz (ikisi de değilse);
       her token tek hanede; yalnız raporlama.
+    - **(i) Tokeni kalmayan testlerde 'anlamli' — kullanıcı: "Evet".** None (tanımsız); Ek A'daki False ile fark raporda not.
