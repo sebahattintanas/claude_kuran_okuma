@@ -74,7 +74,7 @@ kabul edilmez.
   Ardından `bulgu_allah_ekseni_dikey.json`'daki "esmâ katmanı eksen-nötr" bulgusu yeniden ölçülür.
 - **O2. Eksen adı 'rabb' bağlamı.** — TAMAM (`tablolar/rab_gonderge.json`, md. 54c). Yûsuf'ta 'efendi' anlamı eksen geçişi sayılıyor (12:23, 41, 42, 50);
   aday 181 / 206 / 211 karşılaştırmaları yeniden ölçülür. 'rabâ'ib' Rab sayımı (devir_4_28 md. 5).
-- **O3. Yıldız formülü.** Kozmolojik içerik yıldız almıyor, mercek tetiği yıldıza bağlı; iki otomatik ★★★
+- **O3. Yıldız formülü.** — TAMAM: donduruldu, kanıt olarak kullanılmaz (`notlar/YILDIZ_TARIHI.md`, md. 54d). Kozmolojik içerik yıldız almıyor, mercek tetiği yıldıza bağlı; iki otomatik ★★★
   tetikleyici; kısa ayet yanlılığı (aday 583); kafiye kırığı bileşeni (aday 1001).
 - **O4. Konum-eşli null.** — TAMAM (Ek A/B/C + kalanlar keşif olarak, md. 54a; `ciktilar/o4_kalan_konum_esli.json`). Düz null ile alınmış Allah-mesafesi ölçümleri yeniden test edilir (aday 435;
   `notlar/ONKAYIT_435_ek.md`).

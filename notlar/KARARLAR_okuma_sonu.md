@@ -758,4 +758,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       (`ciktilar/o2_rab_orneklem.txt`; %95 üst sınır ≈ %3) → ajan turu tetiklenmedi. Dondurulmuş r tanımı değişmez; duyarlılık kolu:
       Allah dışı 8 hariç, tartışmalı 2 iki yönde. Aday 181/206/211 notlandı: yalnız Yûsuf (A/R 2,32 → 3,38 / 2,93) ve Tevbe (R 3 → 2)
       etkilendi. 'rabâ'ib' rabb lemması değil (42r-a). O2 TAMAM.
+    - **(d) O3 yıldız formülü — kullanıcı: "A".** Donar, tarihî alan. Kural: yıldız hiçbir teste / bulguya kanıt olarak girmez; yıldıza
+      dayanan seçim yanlılık olarak raporlanır. Kusurlar ve vakalar (aday 129, 583, 1001; mercek bağımlılığı): `notlar/YILDIZ_TARIHI.md`.
+      O3 TAMAM.
 
