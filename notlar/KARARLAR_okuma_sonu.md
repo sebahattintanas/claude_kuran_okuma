@@ -1139,3 +1139,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Seçenekler: (a) 114 sûre · (b) keşif sûreleri dışarıda, 110 sûre · (c) ana kol 110 sûre, 114 sûre duyarlılık kolu, ikisi ayrı raporlanır.
       Karar (c): ana kol 110 sûre (gerekçe ön-kayda: "hipotezi doğuran gözlemler"); 114 sûre duyarlılık kolu. Ölçü ve null md. 57(2)–(3),
       sınıf md. 65.
+    - **(b) Aday 509 — "kırık" işaretli ayet azınlık sayılır mı — kullanıcı: "a".** Sûre 24 sınıfları (`kafiye()`): 24:36 ل · 37 R ·
+      38–39 ب · 40 R · **41 N** (يَفْعَلُونَ; `z2.kafiye_kirik` işaretli, iki komşusu R) · 42–45 R · 46 N. Seçenekler: (a) yalnız sınıf, kırık
+      işareti yok sayılır (24:41 N; kuşak 36–40 = 5 ve 42–45 = 4, en uzun koşu 5) · (b) kırık işaretli ayet azınlık (kuşak 10) · (c) ana (a),
+      duyarlılık (b). Karar (a): kırık işareti komşu sınıflardan türediği için bitişiklik testinde tanıma girmez (döngüsellik). Ön-kayda:
+      aday kaydındaki "10 ayetlik kuşak" iddiası (a) tanımıyla 5 + 4'e iner.
+    - *Çapraz bağ (md. 65):* medde açığı okuma sırasında görülmüştü — aday 924 ve 1001 (`betikler/abese_kayit.py` 66: "80:2 kafiye kırılması
+      sahte, 80:1 medde artefaktından").
