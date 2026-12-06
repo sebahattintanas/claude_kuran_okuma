@@ -652,3 +652,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(b) "kefâ bi'llâhi X" temyizi → ilâhî (9 token; örn. 4:6 've kefâ bi'llâhi hasîbâ') — kullanıcı: "A" → ONAYLANDI.**
     - **(c) "ve kâna'llâhu X" lafzın haberi → ilâhî (42 token, 34'ü 'onaya açık'; 4:17 dahil; örn. 4:85 've kâna'llâhu 'alâ kulli şey'in
       muqîtâ') — kullanıcı: "A" → ONAYLANDI, kapalı listeye alındı (okumadaki "her geçişte sorulsun" uygulaması sona erdi).**
+    - **(d) "vecede'llâhe X" mef'ûlü → ilâhî (4 token: 4:64, 4:110) — kullanıcı: "A" → ONAYLANDI (okumada blok 18'de onaylıydı).**
