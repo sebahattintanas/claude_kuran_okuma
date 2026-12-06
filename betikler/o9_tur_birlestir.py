@@ -8,7 +8,7 @@ Yazar:
   ciktilar/o9_uyum.json — uyum: kök 'eksik' ikili kararında Cohen κ; lemma karşılıklarında içerik kelimesi örtüşmesi (Jaccard)"""
 import os, json, re, glob, shutil, collections
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TUR = '/home/claude/o9_tur'
+TUR = os.environ.get('TUR_DIZIN') or os.path.join(KOK, 'tablolar/o9_tur/kaynak')  # md. 55o: sabit yol kaldırıldı; ham girdi+çıktı aynası depoda
 os.makedirs(os.path.join(KOK, 'tablolar/o9_tur'), exist_ok=True)
 P = {}
 for d in sorted(glob.glob(TUR + '/parti_*')):

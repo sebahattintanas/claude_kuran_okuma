@@ -1,0 +1,334 @@
+{
+ "lemma": {
+  "هلك|تَهْلُكَة": {
+   "karsilik": "tehlike, helâke sürükleyen şey",
+   "emin": true
+  },
+  "هلك|مَهْلِك": {
+   "karsilik": "helâk (zamanı/olayı)",
+   "emin": true
+  },
+  "هلك|مُهْلَك": {
+   "karsilik": "helâk edilen",
+   "emin": true
+  },
+  "هلك|مُهْلِك": {
+   "karsilik": "helâk eden, helâk edici",
+   "emin": true
+  },
+  "هلك|مُهْلِكِي": {
+   "karsilik": "helâk ediciler (çoğul, izafet)",
+   "emin": true
+  },
+  "هلك|هالِك": {
+   "karsilik": "helâk olan, yok olan",
+   "emin": true
+  },
+  "هلك|هَلَكَ": {
+   "karsilik": "helâk olmak, yok olup gitmek",
+   "emin": true
+  },
+  "همز|هَمَزَة": {
+   "karsilik": "dürtü, kışkırtma (şeytanın)",
+   "emin": true
+  },
+  "همز|هَمّاز": {
+   "karsilik": "çok kusur arayan, ayıplayıcı",
+   "emin": true
+  },
+  "همز|هُمَزَة": {
+   "karsilik": "arkadan çekiştiren, ayıplayan",
+   "emin": true
+  },
+  "همم|أَهَمَّتْ": {
+   "karsilik": "kaygılandırmak, tasaya düşürmek (IV)",
+   "emin": true
+  },
+  "همم|هَمَّ": {
+   "karsilik": "yeltenmek, niyetlenmek",
+   "emin": true
+  },
+  "هور|انْهارَ": {
+   "karsilik": "çöküp yıkılmak (VII)",
+   "emin": true
+  },
+  "هور|هار": {
+   "karsilik": "çökmek üzere olan, yıkık",
+   "emin": true
+  },
+  "وبق|مَوْبِق": {
+   "karsilik": "helâk yeri, uçurum",
+   "emin": true
+  },
+  "وبق|يُوبِقْ": {
+   "karsilik": "helâk etmek (IV)",
+   "emin": true
+  },
+  "وجد|وُجْد": {
+   "karsilik": "güç, imkân, varlık",
+   "emin": true
+  },
+  "وجل|وَجِل": {
+   "karsilik": "korkan, çekinen",
+   "emin": true
+  },
+  "وجل|وَجِلَة": {
+   "karsilik": "ürpermiş, korku içinde (dişil)",
+   "emin": true
+  },
+  "وجل|وَجِلَتْ": {
+   "karsilik": "ürpermek, korkuyla titremek",
+   "emin": true
+  },
+  "وجه|تَوَجَّهَ": {
+   "karsilik": "yönelmek (V)",
+   "emin": true
+  },
+  "وجه|وَجِيه": {
+   "karsilik": "itibarlı, saygın",
+   "emin": true
+  },
+  "وجه|وَجَّهْ": {
+   "karsilik": "yöneltmek, çevirmek; göndermek (II)",
+   "emin": true
+  },
+  "وجه|وِجْهَة": {
+   "karsilik": "yön, yönelinen taraf",
+   "emin": true
+  },
+  "وحد|وَحِيد": {
+   "karsilik": "tek başına, yalnız",
+   "emin": true
+  },
+  "وحد|وَحْد": {
+   "karsilik": "yalnız, tek başına (O'nu)",
+   "emin": true
+  },
+  "وحي|وَحْى": {
+   "karsilik": "vahiy",
+   "emin": true
+  },
+  "ودع|دَعْ": {
+   "karsilik": "bırakmak, aldırmamak",
+   "emin": true
+  },
+  "ودع|مُسْتَوْدَع": {
+   "karsilik": "emanet yeri, bırakılış yeri",
+   "emin": true
+  },
+  "ودع|وَدَّعَ": {
+   "karsilik": "bırakıp terk etmek (II)",
+   "emin": true
+  },
+  "ورث|أَوْرَثَ": {
+   "karsilik": "mirasçı kılmak, miras bırakmak (IV)",
+   "emin": true
+  },
+  "ورث|تُراث": {
+   "karsilik": "miras, kalıt",
+   "emin": true
+  },
+  "ورث|مِيراث": {
+   "karsilik": "miras",
+   "emin": true
+  },
+  "ورث|وارِث": {
+   "karsilik": "vâris, mirasçı",
+   "emin": true
+  },
+  "ورث|وَرِثَ": {
+   "karsilik": "vâris olmak, miras almak",
+   "emin": true
+  },
+  "وزن|مَوْزُون": {
+   "karsilik": "tartılı, ölçülü",
+   "emin": true
+  },
+  "وزن|مِيزان": {
+   "karsilik": "terazi, ölçü (mîzan)",
+   "emin": true
+  },
+  "وزن|وَزَنُ": {
+   "karsilik": "tartmak",
+   "emin": true
+  },
+  "وزن|وَزْن": {
+   "karsilik": "tartı, ağırlık",
+   "emin": true
+  },
+  "وسط|أَوْسَط": {
+   "karsilik": "orta (ölçü); en makul",
+   "emin": true
+  },
+  "وسط|وَسَط": {
+   "karsilik": "orta, dengeli",
+   "emin": true
+  },
+  "وسط|وَسَطْ": {
+   "karsilik": "ortasına dalmak",
+   "emin": false
+  },
+  "وسط|وُسْطَى": {
+   "karsilik": "orta (dişil)",
+   "emin": true
+  },
+  "وسع|سَعَة": {
+   "karsilik": "genişlik, bolluk, imkân",
+   "emin": true
+  },
+  "وسع|مُوسِع": {
+   "karsilik": "varlıklı; genişletici",
+   "emin": true
+  },
+  "وسع|واسِع": {
+   "karsilik": "geniş, kuşatan (Vâsi')",
+   "emin": true
+  },
+  "وسع|واسِعَة": {
+   "karsilik": "geniş (dişil)",
+   "emin": true
+  },
+  "وسع|وَسِعَ": {
+   "karsilik": "kuşatmak, sığdırmak",
+   "emin": true
+  },
+  "وسع|وُسْع": {
+   "karsilik": "güç, takat",
+   "emin": true
+  },
+  "وسق|اتَّسَقَ": {
+   "karsilik": "tamamlanmak, dolunay olmak (VIII)",
+   "emin": true
+  },
+  "وسق|وَسَقَ": {
+   "karsilik": "toplamak, bürüyüp derlemek",
+   "emin": true
+  },
+  "وسم|مُتَوَسِّم": {
+   "karsilik": "işaretlerden anlayan, ferasetli",
+   "emin": true
+  },
+  "وسم|نَسِمُ": {
+   "karsilik": "damgalamak, işaretlemek",
+   "emin": true
+  },
+  "وسوس|وَسْواس": {
+   "karsilik": "vesveseci",
+   "emin": true
+  },
+  "وسوس|وَسْوَسَ": {
+   "karsilik": "vesvese vermek",
+   "emin": true
+  },
+  "وصف|وَصْف": {
+   "karsilik": "niteleme, nitelendirme",
+   "emin": true
+  },
+  "وصف|يَصِفُ": {
+   "karsilik": "nitelemek, (uydurarak) vasfetmek",
+   "emin": true
+  },
+  "وصي|أَوْصا": {
+   "karsilik": "emretmek, buyurmak (IV)",
+   "emin": true
+  },
+  "وصي|تَواصَ": {
+   "karsilik": "birbirine tavsiye etmek (VI)",
+   "emin": true
+  },
+  "وصي|تَوْصِيَة": {
+   "karsilik": "vasiyet etme",
+   "emin": true
+  },
+  "وصي|مُوص": {
+   "karsilik": "vasiyet eden",
+   "emin": true
+  },
+  "وصي|وَصِيَّة": {
+   "karsilik": "vasiyet",
+   "emin": true
+  },
+  "وصي|وَصَّى": {
+   "karsilik": "tavsiye etmek, vasiyet etmek (II)",
+   "emin": true
+  },
+  "وصي|يُوصِي": {
+   "karsilik": "vasiyet etmek (IV)",
+   "emin": true
+  }
+ },
+ "kok": {
+  "هلل": {
+   "eksik": false
+  },
+  "هلم": {
+   "eksik": false
+  },
+  "همر": {
+   "eksik": false
+  },
+  "همس": {
+   "eksik": false
+  },
+  "همن": {
+   "eksik": false
+  },
+  "هنأ": {
+   "eksik": false
+  },
+  "هور": {
+   "eksik": false
+  },
+  "هون": {
+   "eksik": false
+  },
+  "هوي": {
+   "eksik": false
+  },
+  "وأل": {
+   "eksik": false
+  },
+  "وتر": {
+   "eksik": true,
+   "oneri": "eksiltmek, mahrum bırakmak (yetira)",
+   "gerekce": "يَتِرَ (47:35 'işlerinizi asla eksiltmez') anlamı kök karşılığında yok"
+  },
+  "وثق": {
+   "eksik": false
+  },
+  "وجب": {
+   "eksik": false
+  },
+  "وجد": {
+   "eksik": false
+  },
+  "وجس": {
+   "eksik": false
+  },
+  "وحش": {
+   "eksik": false
+  },
+  "ودد": {
+   "eksik": true,
+   "oneri": "istemek, arzulamak (vedde)",
+   "gerekce": "en sık lemma وَدَّ (17) 'istemek/temenni etmek' anlamında (2:266, 3:30); 'sevgi' bunu vermiyor"
+  },
+  "ودي": {
+   "eksik": true,
+   "oneri": "diyet, kan bedeli (diye)",
+   "gerekce": "دِيَة (4:92) anlamı 'vâdi' karşılığında hiç yok"
+  },
+  "وزع": {
+   "eksik": false
+  },
+  "وسق": {
+   "eksik": false
+  },
+  "وسم": {
+   "eksik": false
+  },
+  "وشي": {
+   "eksik": false
+  }
+ }
+}

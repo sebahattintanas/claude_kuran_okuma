@@ -6,7 +6,7 @@ Doğrulama: karar 'birlestir' / 'ayir', emin ≠ false, 'eski' o ayetin (ya da o
 yeni ≠ eski. Aynı ayete çakışan iki değişiklik (örtüşen 'eski') varsa ikisi de uygulanmaz.
 Çıktılar: tablolar/e4_tur/ (ham), tablolar/e4_meal_kararlari.json, ciktilar/e4_uyum.json, ciktilar/e4_gunluk.json"""
 import os, re, json, glob, shutil, sys, collections
-KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); TUR = '/home/claude/e4_tur'
+KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); TUR = os.environ.get('TUR_DIZIN') or os.path.join(KOK, 'tablolar/e4_tur/kaynak')  # md. 55o: sabit yol kaldırıldı; ham girdi+çıktı aynası depoda
 os.makedirs(os.path.join(KOK, 'tablolar/e4_tur'), exist_ok=True)
 shutil.copy(TUR + '/TALIMAT.md', os.path.join(KOK, 'tablolar/e4_tur/TALIMAT.md'))
 P = {}

@@ -133,7 +133,14 @@
    "madde": "50g",
    "token": [
     "3:173:17"
-   ]
+   ],
+   "kapsam_ek_55o": {
+    "token": [
+     "22:78:42",
+     "22:78:44"
+    ],
+    "not": "esma_el.py'de aynı kural adı ('3:173 emsali; kural adı onaya açık') ile işaretli; md. 50g yalnız 3:173:17'yi adıyla andı. Bağımsız denetim (dilim 1) kaydın eksik olduğunu buldu. Kural adı aynı olduğundan kapsamda sayıldı; kullanıcıya bildirildi."
+   }
   },
   "vellahu_conj": {
    "karar": "onaylandı (morph etiketinden bağımsız)",

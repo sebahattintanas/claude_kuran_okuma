@@ -1,0 +1,1829 @@
+[
+ {
+  "tur": "kok",
+  "kok": "سود",
+  "kok_karsiligi": "efendi, ulu (seyyid); siyahlık (esved)",
+  "kok_adi": "kara",
+  "lemmalar": {
+   "سَيِّد": 3,
+   "مُسْوَدّ": 2,
+   "سُود": 1,
+   "أَسْوَد": 1,
+   "اسْوَدَّتْ": 1,
+   "مُسْوَدَّة": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "39:60",
+    "kelime_ya_da_lemma": "مُسْوَدَّة",
+    "ar": "وَيَوْمَ ٱلْقِيَٰمَةِ تَرَى ٱلَّذِينَ كَذَبُوا۟ عَلَى ٱللَّهِ وُجُوهُهُم مُّسْوَدَّةٌ ۚ أَلَيْسَ فِى جَهَنَّمَ مَثْوًۭى لِّلْمُتَكَبِّرِينَ",
+    "meal": "Kıyamet günü Allah'a karşı yalan söyleyenleri yüzleri kapkara görürsün. Büyüklenenler için cehennemde bir barınak yok mu?"
+   },
+   {
+    "ayet": "33:67",
+    "kelime_ya_da_lemma": "سَيِّد",
+    "ar": "وَقَالُوا۟ رَبَّنَآ إِنَّآ أَطَعْنَا سَادَتَنَا وَكُبَرَآءَنَا فَأَضَلُّونَا ٱلسَّبِيلَا۠",
+    "meal": "Ve derler ki: 'Rabbimiz! Biz efendilerimize ve büyüklerimize itaat ettik, onlar da bizi yoldan saptırdılar.'"
+   },
+   {
+    "ayet": "3:106",
+    "kelime_ya_da_lemma": "اسْوَدَّتْ",
+    "ar": "يَوْمَ تَبْيَضُّ وُجُوهٌۭ وَتَسْوَدُّ وُجُوهٌۭ ۚ فَأَمَّا ٱلَّذِينَ ٱسْوَدَّتْ وُجُوهُهُمْ أَكَفَرْتُم بَعْدَ إِيمَٰنِكُمْ فَذُوقُوا۟ ٱلْعَذَابَ بِمَا كُنتُمْ تَكْفُرُونَ",
+    "meal": "Nice yüzlerin ağaracağı ve nice yüzlerin kararacağı gün, yüzleri kararanlara gelince: İmanınızdan sonra inkâr mı ettiniz? Öyleyse inkâr ettiğinize karşılık azabı tadın."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سوغ|سائِغ",
+  "kok": "سوغ",
+  "lemma": "سائِغ",
+  "n": 2,
+  "kok_karsiligi": "boğazdan kolay geçen, içimi rahat (sâiğ); yutabilme (esâğa)",
+  "kok_adi": "boğazdan kolay geçen/içimli",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "16:66",
+    "kelime_ya_da_lemma": "سَآئِغًا",
+    "ar": "وَإِنَّ لَكُمْ فِى ٱلْأَنْعَٰمِ لَعِبْرَةًۭ ۖ نُّسْقِيكُم مِّمَّا فِى بُطُونِهِۦ مِنۢ بَيْنِ فَرْثٍۢ وَدَمٍۢ لَّبَنًا خَالِصًۭا سَآئِغًۭا لِّلشَّٰرِبِينَ",
+    "meal": "Davarlarda da sizin için bir ibret vardır: Karınlarındakinden, fışkı ile kan arasından, içenlere kolayca kayan tertemiz bir süt içiririz size."
+   },
+   {
+    "ayet": "35:12",
+    "kelime_ya_da_lemma": "سَآئِغٌ",
+    "ar": "وَمَا يَسْتَوِى ٱلْبَحْرَانِ هَٰذَا عَذْبٌۭ فُرَاتٌۭ سَآئِغٌۭ شَرَابُهُۥ وَهَٰذَا مِلْحٌ أُجَاجٌۭ ۖ وَمِن كُلٍّۢ تَأْكُلُونَ لَحْمًۭا طَرِيًّۭا وَتَسْتَخْرِجُونَ حِلْيَةًۭ تَلْبَسُونَهَا ۖ وَتَرَى ٱلْفُلْكَ فِيهِ مَوَاخ",
+    "meal": "İki deniz bir değildir: şu tatlıdır, susuzluğu giderir, içimi kolaydır; şu tuzludur, acıdır. Her birinden taze et yersiniz, takındığınız süs eşyası çıkarırsınız. Gemilerin orada suyu yararak gittiğini görürsün; O'nun lüt"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سوغ|يُسِيغُ",
+  "kok": "سوغ",
+  "lemma": "يُسِيغُ",
+  "n": 1,
+  "kok_karsiligi": "boğazdan kolay geçen, içimi rahat (sâiğ); yutabilme (esâğa)",
+  "kok_adi": "boğazdan kolay geçen/içimli",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "14:17",
+    "kelime_ya_da_lemma": "يُسِيغُ",
+    "ar": "يَتَجَرَّعُهُۥ وَلَا يَكَادُ يُسِيغُهُۥ وَيَأْتِيهِ ٱلْمَوْتُ مِن كُلِّ مَكَانٍۢ وَمَا هُوَ بِمَيِّتٍۢ ۖ وَمِن وَرَآئِهِۦ عَذَابٌ غَلِيظٌۭ",
+    "meal": "Onu yudumlar ama yutamaz. Ölüm her yandan gelir, ama o ölecek değildir. Ardında da ağır bir azap vardır."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "سول",
+  "kok_karsiligi": "süsleyip çekici kılma",
+  "kok_adi": "süslü gösterme/nefsin aldatması",
+  "lemmalar": {
+   "سَوَّلَ": 4
+  },
+  "ornekler": [
+   {
+    "ayet": "12:83",
+    "kelime_ya_da_lemma": "سَوَّلَ",
+    "ar": "قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًۭا ۖ فَصَبْرٌۭ جَمِيلٌ ۖ عَسَى ٱللَّهُ أَن يَأْتِيَنِى بِهِمْ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْعَلِيمُ ٱلْحَكِيمُ",
+    "meal": "Dedi ki: Hayır, nefisleriniz size bir işi süslemiş. Artık bana güzelce sabretmek düşer. Umulur ki Allah onların hepsini bana getirir. O bilendir, hakîmdir."
+   },
+   {
+    "ayet": "47:25",
+    "kelime_ya_da_lemma": "سَوَّلَ",
+    "ar": "إِنَّ ٱلَّذِينَ ٱرْتَدُّوا۟ عَلَىٰٓ أَدْبَٰرِهِم مِّنۢ بَعْدِ مَا تَبَيَّنَ لَهُمُ ٱلْهُدَى ۙ ٱلشَّيْطَٰنُ سَوَّلَ لَهُمْ وَأَمْلَىٰ لَهُمْ",
+    "meal": "Kendilerine doğru yol apaçık belli olduktan sonra arkalarına dönenlere şeytan (bunu) süslü göstermiş ve onlara uzun ümitler vermiştir."
+   },
+   {
+    "ayet": "12:18",
+    "kelime_ya_da_lemma": "سَوَّلَ",
+    "ar": "وَجَآءُو عَلَىٰ قَمِيصِهِۦ بِدَمٍۢ كَذِبٍۢ ۚ قَالَ بَلْ سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًۭا ۖ فَصَبْرٌۭ جَمِيلٌۭ ۖ وَٱللَّهُ ٱلْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+    "meal": "Gömleğinin üzerinde sahte bir kan getirdiler. Dedi ki: Hayır, nefisleriniz size bir işi süslemiş. Artık bana güzelce sabretmek düşer; anlattıklarınıza karşı yardımına sığınılacak olan Allah'tır."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "سوي",
+  "kok_karsiligi": "düzenleme, denk kılma",
+  "kok_adi": "istivâ",
+  "lemmalar": {
+   "اسْتَوَى": 33,
+   "سَواء": 27,
+   "سَوَّى": 13,
+   "سَوِيّ": 5,
+   "سُوًى": 1,
+   "ساوَى": 1,
+   "تُسَوَّى": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "45:21",
+    "kelime_ya_da_lemma": "سَواء",
+    "ar": "أَمْ حَسِبَ ٱلَّذِينَ ٱجْتَرَحُوا۟ ٱلسَّيِّـَٔاتِ أَن نَّجْعَلَهُمْ كَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ سَوَآءًۭ مَّحْيَاهُمْ وَمَمَاتُهُمْ ۚ سَآءَ مَا يَحْكُمُونَ",
+    "meal": "Yoksa kötülükleri işleyenler, kendilerini inanıp iyi işler yapanlar gibi kılacağımızı, hayatlarının ve ölümlerinin bir olacağını mı sandılar? Ne kötü hüküm veriyorlar!"
+   },
+   {
+    "ayet": "40:58",
+    "kelime_ya_da_lemma": "اسْتَوَى",
+    "ar": "وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ وَٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَلَا ٱلْمُسِىٓءُ ۚ قَلِيلًۭا مَّا تَتَذَكَّرُونَ",
+    "meal": "Kör ile gören bir olmaz; iman edip iyi işler yapanlarla kötülük eden de bir olmaz. Ne kadar az düşünüyorsunuz!"
+   },
+   {
+    "ayet": "28:14",
+    "kelime_ya_da_lemma": "اسْتَوَى",
+    "ar": "وَلَمَّا بَلَغَ أَشُدَّهُۥ وَٱسْتَوَىٰٓ ءَاتَيْنَٰهُ حُكْمًۭا وَعِلْمًۭا ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+    "meal": "Olgunluk çağına ulaşıp erginleşince ona hüküm ve ilim verdik. İyilik edenleri işte böyle ödüllendiririz."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "سيب",
+  "kok_karsiligi": "başıboş salıverme (sâ'ibe)",
+  "kok_adi": "salıverilmiş deve (sâibe)",
+  "lemmalar": {
+   "سائِبَة": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "5:103",
+    "kelime_ya_da_lemma": "سائِبَة",
+    "ar": "مَا جَعَلَ ٱللَّهُ مِنۢ بَحِيرَةٍۢ وَلَا سَآئِبَةٍۢ وَلَا وَصِيلَةٍۢ وَلَا حَامٍۢ ۙ وَلَٰكِنَّ ٱلَّذِينَ كَفَرُوا۟ يَفْتَرُونَ عَلَى ٱللَّهِ ٱلْكَذِبَ ۖ وَأَكْثَرُهُمْ لَا يَعْقِلُونَ",
+    "meal": "Allah ne bahîre, ne sâibe, ne vasîle ne de hâmî kıldı; fakat inkâr edenler Allah'a karşı yalan uyduruyorlar; çoğu da akletmez."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سيح|سائِح",
+  "kok": "سيح",
+  "lemma": "سائِح",
+  "n": 1,
+  "kok_karsiligi": "gezip dolaşma (sîhû); oruç tutan, dolaşan (sâih, sâiha)",
+  "kok_adi": "gezip dolaşma",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "9:112",
+    "kelime_ya_da_lemma": "سَّٰٓئِحُونَ",
+    "ar": "ٱلتَّٰٓئِبُونَ ٱلْعَٰبِدُونَ ٱلْحَٰمِدُونَ ٱلسَّٰٓئِحُونَ ٱلرَّٰكِعُونَ ٱلسَّٰجِدُونَ ٱلْءَامِرُونَ بِٱلْمَعْرُوفِ وَٱلنَّاهُونَ عَنِ ٱلْمُنكَرِ وَٱلْحَٰفِظُونَ لِحُدُودِ ٱللَّهِ ۗ وَبَشِّرِ ٱلْمُؤْمِنِينَ",
+    "meal": "Tövbe edenler, kulluk edenler, hamd edenler, seyahat edenler, rükû edenler, secde edenler, iyiliği emredenler, kötülükten alıkoyanlar ve Allah'ın sınırlarını koruyanlar — müminleri müjdele."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سيح|سائِحَة",
+  "kok": "سيح",
+  "lemma": "سائِحَة",
+  "n": 1,
+  "kok_karsiligi": "gezip dolaşma (sîhû); oruç tutan, dolaşan (sâih, sâiha)",
+  "kok_adi": "gezip dolaşma",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "66:5",
+    "kelime_ya_da_lemma": "سَٰٓئِحَٰتٍ",
+    "ar": "عَسَىٰ رَبُّهُۥٓ إِن طَلَّقَكُنَّ أَن يُبْدِلَهُۥٓ أَزْوَٰجًا خَيْرًۭا مِّنكُنَّ مُسْلِمَٰتٍۢ مُّؤْمِنَٰتٍۢ قَٰنِتَٰتٍۢ تَٰٓئِبَٰتٍ عَٰبِدَٰتٍۢ سَٰٓئِحَٰتٍۢ ثَيِّبَٰتٍۢ وَأَبْكَارًۭا",
+    "meal": "Eğer o sizi boşarsa, Rabbi ona sizin yerinize sizden daha iyi eşler verebilir: teslim olan, inanan, gönülden itaat eden, tövbe eden, kulluk eden, oruç tutan (ya da yol alan), dul ve bakire."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سيح|سِيحُ",
+  "kok": "سيح",
+  "lemma": "سِيحُ",
+  "n": 1,
+  "kok_karsiligi": "gezip dolaşma (sîhû); oruç tutan, dolaşan (sâih, sâiha)",
+  "kok_adi": "gezip dolaşma",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "9:2",
+    "kelime_ya_da_lemma": "سِيحُ",
+    "ar": "فَسِيحُوا۟ فِى ٱلْأَرْضِ أَرْبَعَةَ أَشْهُرٍۢ وَٱعْلَمُوٓا۟ أَنَّكُمْ غَيْرُ مُعْجِزِى ٱللَّهِ ۙ وَأَنَّ ٱللَّهَ مُخْزِى ٱلْكَٰفِرِينَ",
+    "meal": "Yeryüzünde dört ay dolaşın; bilin ki siz Allah'ı âciz bırakamazsınız ve Allah inkârcıları rezil edecektir."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "سير",
+  "kok_karsiligi": "gidiş, hâl",
+  "kok_adi": "yürüme",
+  "lemmalar": {
+   "سارَ": 16,
+   "سُيِّرَتْ": 5,
+   "سَيّارَة": 3,
+   "سَيْر": 2,
+   "سِيرَت": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "40:21",
+    "kelime_ya_da_lemma": "سارَ",
+    "ar": "۞ أَوَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ كَانُوا۟ مِن قَبْلِهِمْ ۚ كَانُوا۟ هُمْ أَشَدَّ مِنْهُمْ قُوَّةًۭ وَءَاثَارًۭا فِى ٱلْأَرْضِ فَأَخَذَهُمُ ٱللَّهُ بِذُنُوبِهِمْ وَمَا كَان",
+    "meal": "Yeryüzünde gezip dolaşmadılar mı ki kendilerinden öncekilerin sonunun nasıl olduğunu görsünler? Onlar, güç bakımından da yeryüzündeki eserler bakımından da bunlardan daha üstündüler; Allah onları günahları yüzünden yakal"
+   },
+   {
+    "ayet": "30:9",
+    "kelime_ya_da_lemma": "سارَ",
+    "ar": "أَوَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبْلِهِمْ ۚ كَانُوٓا۟ أَشَدَّ مِنْهُمْ قُوَّةًۭ وَأَثَارُوا۟ ٱلْأَرْضَ وَعَمَرُوهَآ أَكْثَرَ مِمَّا عَمَرُوهَا وَجَآءَتْهُمْ رُسُلُهُ",
+    "meal": "Yeryüzünde gezip kendilerinden öncekilerin sonunun nasıl olduğuna bakmadılar mı? Onlar kuvvetçe bunlardan daha güçlüydüler; toprağı sürüp kabarttılar ve onu bunların imar ettiğinden daha çok imar ettiler. Elçileri onlara"
+   },
+   {
+    "ayet": "47:10",
+    "kelime_ya_da_lemma": "سارَ",
+    "ar": "۞ أَفَلَمْ يَسِيرُوا۟ فِى ٱلْأَرْضِ فَيَنظُرُوا۟ كَيْفَ كَانَ عَٰقِبَةُ ٱلَّذِينَ مِن قَبْلِهِمْ ۚ دَمَّرَ ٱللَّهُ عَلَيْهِمْ ۖ وَلِلْكَٰفِرِينَ أَمْثَٰلُهَا",
+    "meal": "Yeryüzünde gezip kendilerinden öncekilerin sonunun nasıl olduğuna bakmadılar mı? Allah onları yerle bir etti. İnkâr edenler için de bunun benzerleri vardır."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سيل|أَسَلْ",
+  "kok": "سيل",
+  "lemma": "أَسَلْ",
+  "n": 1,
+  "kok_karsiligi": "akma, sel",
+  "kok_adi": "sel/akıntı",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "34:12",
+    "kelime_ya_da_lemma": "أَسَلْ",
+    "ar": "وَلِسُلَيْمَٰنَ ٱلرِّيحَ غُدُوُّهَا شَهْرٌۭ وَرَوَاحُهَا شَهْرٌۭ ۖ وَأَسَلْنَا لَهُۥ عَيْنَ ٱلْقِطْرِ ۖ وَمِنَ ٱلْجِنِّ مَن يَعْمَلُ بَيْنَ يَدَيْهِ بِإِذْنِ رَبِّهِۦ ۖ وَمَن يَزِغْ مِنْهُمْ عَنْ أَمْرِنَا نُذِقْهُ مِنْ ",
+    "meal": "Süleyman'a da rüzgârı (verdik): sabah gidişi bir aylık, akşam dönüşü bir aylık (yoldu). Ona erimiş bakır pınarını akıttık. Cinlerden de Rabbinin izniyle onun önünde çalışanlar vardı; onlardan kim emrimizden saparsa ona a"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سيل|سالَتْ",
+  "kok": "سيل",
+  "lemma": "سالَتْ",
+  "n": 1,
+  "kok_karsiligi": "akma, sel",
+  "kok_adi": "sel/akıntı",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "13:17",
+    "kelime_ya_da_lemma": "سَالَتْ",
+    "ar": "أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَسَالَتْ أَوْدِيَةٌۢ بِقَدَرِهَا فَٱحْتَمَلَ ٱلسَّيْلُ زَبَدًۭا رَّابِيًۭا ۚ وَمِمَّا يُوقِدُونَ عَلَيْهِ فِى ٱلنَّارِ ٱبْتِغَآءَ حِلْيَةٍ أَوْ مَتَٰعٍۢ زَبَدٌۭ مِّثْلُهُۥ ۚ كَذَٰلِكَ ي",
+    "meal": "Gökten su indirdi de vadiler kendi ölçüsünce aktı; sel, üste çıkan bir köpük taşıdı. Süs yahut eşya elde etmek için ateşte erittiklerinin üzerinde de onun gibi bir köpük vardır. Allah hakkı ve bâtılı işte böyle örneklend"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "سيل|سَيْل",
+  "kok": "سيل",
+  "lemma": "سَيْل",
+  "n": 2,
+  "kok_karsiligi": "akma, sel",
+  "kok_adi": "sel/akıntı",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "13:17",
+    "kelime_ya_da_lemma": "سَّيْلُ",
+    "ar": "أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَسَالَتْ أَوْدِيَةٌۢ بِقَدَرِهَا فَٱحْتَمَلَ ٱلسَّيْلُ زَبَدًۭا رَّابِيًۭا ۚ وَمِمَّا يُوقِدُونَ عَلَيْهِ فِى ٱلنَّارِ ٱبْتِغَآءَ حِلْيَةٍ أَوْ مَتَٰعٍۢ زَبَدٌۭ مِّثْلُهُۥ ۚ كَذَٰلِكَ ي",
+    "meal": "Gökten su indirdi de vadiler kendi ölçüsünce aktı; sel, üste çıkan bir köpük taşıdı. Süs yahut eşya elde etmek için ateşte erittiklerinin üzerinde de onun gibi bir köpük vardır. Allah hakkı ve bâtılı işte böyle örneklend"
+   },
+   {
+    "ayet": "34:16",
+    "kelime_ya_da_lemma": "سَيْلَ",
+    "ar": "فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ وَبَدَّلْنَٰهُم بِجَنَّتَيْهِمْ جَنَّتَيْنِ ذَوَاتَىْ أُكُلٍ خَمْطٍۢ وَأَثْلٍۢ وَشَىْءٍۢ مِّن سِدْرٍۢ قَلِيلٍۢ",
+    "meal": "Ama yüz çevirdiler. Biz de üzerlerine Arim selini gönderdik ve iki bahçelerini, acı meyveli, ılgınlı ve biraz da sedirli iki bahçeye çevirdik."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شبه|تَشابَهَ",
+  "kok": "شبه",
+  "lemma": "تَشابَهَ",
+  "n": 4,
+  "kok_karsiligi": "benzeşme, müteşâbih",
+  "kok_adi": "benzeşme/müteşâbih",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "2:118",
+    "kelime_ya_da_lemma": "تَشَٰبَهَتْ",
+    "ar": "وَقَالَ ٱلَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا ٱللَّهُ أَوْ تَأْتِينَآ ءَايَةٌۭ ۗ كَذَٰلِكَ قَالَ ٱلَّذِينَ مِن قَبْلِهِم مِّثْلَ قَوْلِهِمْ ۘ تَشَٰبَهَتْ قُلُوبُهُمْ ۗ قَدْ بَيَّنَّا ٱلْءَايَٰتِ لِقَوْمٍۢ يُوقِ",
+    "meal": "Bilmeyenler, 'Allah bizimle konuşsa ya da bize bir âyet gelse ya!' dediler. Onlardan öncekiler de onların sözünün benzerini söylemişti. Kalpleri birbirine benzedi. Kesin bilgiyle inanan bir kavim için âyetleri açıkça bil"
+   },
+   {
+    "ayet": "13:16",
+    "kelime_ya_da_lemma": "تَشَٰبَهَ",
+    "ar": "قُلْ مَن رَّبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ قُلِ ٱللَّهُ ۚ قُلْ أَفَٱتَّخَذْتُم مِّن دُونِهِۦٓ أَوْلِيَآءَ لَا يَمْلِكُونَ لِأَنفُسِهِمْ نَفْعًۭا وَلَا ضَرًّۭا ۚ قُلْ هَلْ يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ أَمْ هَلْ تَسْ",
+    "meal": "De ki: Göklerin ve yerin Rabbi kimdir? De ki: Allah'tır. De ki: O'nu bırakıp da kendilerine bile fayda ve zarar veremeyen velîler mi edindiniz? De ki: Kör ile gören bir olur mu? Yahut karanlıklarla aydınlık bir olur mu? "
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شبه|شُبِّهَ",
+  "kok": "شبه",
+  "lemma": "شُبِّهَ",
+  "n": 1,
+  "kok_karsiligi": "benzeşme, müteşâbih",
+  "kok_adi": "benzeşme/müteşâbih",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "4:157",
+    "kelime_ya_da_lemma": "شُبِّهَ",
+    "ar": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِ",
+    "meal": "ve Allah'ın elçisi Meryem oğlu Îsâ Mesîh'i biz öldürdük demeleri yüzünden — oysa onu öldürmediler ve onu asmadılar, fakat onlara benzetildi. Onun hakkında ayrılığa düşenler şüphesiz ondan kuşku içindedir; zanna uymaktan "
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شبه|مُتَشابِه",
+  "kok": "شبه",
+  "lemma": "مُتَشابِه",
+  "n": 6,
+  "kok_karsiligi": "benzeşme, müteşâbih",
+  "kok_adi": "benzeşme/müteşâbih",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "39:23",
+    "kelime_ya_da_lemma": "مُّتَشَٰبِهًا",
+    "ar": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَٰبًۭا مُّتَشَٰبِهًۭا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْ",
+    "meal": "Allah sözün en güzelini, birbirine benzeyen, ikişer ikişer tekrarlanan bir kitap olarak indirdi. Rablerinden saygıyla korkanların derileri ondan ürperir, sonra derileri ve kalpleri Allah'ın zikrine yumuşar. Bu, Allah'ın "
+   },
+   {
+    "ayet": "6:99",
+    "kelime_ya_da_lemma": "مُتَشَٰبِهٍ",
+    "ar": "وَهُوَ ٱلَّذِىٓ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَأَخْرَجْنَا بِهِۦ نَبَاتَ كُلِّ شَىْءٍۢ فَأَخْرَجْنَا مِنْهُ خَضِرًۭا نُّخْرِجُ مِنْهُ حَبًّۭا مُّتَرَاكِبًۭا وَمِنَ ٱلنَّخْلِ مِن طَلْعِهَا قِنْوَانٌۭ دَانِيَةٌۭ وَجَنّ",
+    "meal": "O, gökten su indirendir; onunla her şeyin bitkisini çıkardık, ondan bir yeşillik çıkardık; ondan üst üste binmiş taneler çıkarırız; hurmanın tomurcuğundan sarkan salkımlar; üzümlerden bahçeler, zeytin ve nar, birbirine b"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شبه|مُشْتَبِه",
+  "kok": "شبه",
+  "lemma": "مُشْتَبِه",
+  "n": 1,
+  "kok_karsiligi": "benzeşme, müteşâbih",
+  "kok_adi": "benzeşme/müteşâbih",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "6:99",
+    "kelime_ya_da_lemma": "مُشْتَبِهًا",
+    "ar": "وَهُوَ ٱلَّذِىٓ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَأَخْرَجْنَا بِهِۦ نَبَاتَ كُلِّ شَىْءٍۢ فَأَخْرَجْنَا مِنْهُ خَضِرًۭا نُّخْرِجُ مِنْهُ حَبًّۭا مُّتَرَاكِبًۭا وَمِنَ ٱلنَّخْلِ مِن طَلْعِهَا قِنْوَانٌۭ دَانِيَةٌۭ وَجَنّ",
+    "meal": "O, gökten su indirendir; onunla her şeyin bitkisini çıkardık, ondan bir yeşillik çıkardık; ondan üst üste binmiş taneler çıkarırız; hurmanın tomurcuğundan sarkan salkımlar; üzümlerden bahçeler, zeytin ve nar, birbirine b"
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شتت",
+  "kok_karsiligi": "dağınıklık, türlü türlü olma",
+  "kok_adi": "darmadağın/çeşit çeşit",
+  "lemmalar": {
+   "شَتَّى": 3,
+   "أَشْتات": 2
+  },
+  "ornekler": [
+   {
+    "ayet": "99:6",
+    "kelime_ya_da_lemma": "أَشْتات",
+    "ar": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+    "meal": "O gün insanlar, amelleri kendilerine gösterilsin diye dağınık hâlde çıkarlar."
+   },
+   {
+    "ayet": "59:14",
+    "kelime_ya_da_lemma": "شَتَّى",
+    "ar": "لَا يُقَٰتِلُونَكُمْ جَمِيعًا إِلَّا فِى قُرًۭى مُّحَصَّنَةٍ أَوْ مِن وَرَآءِ جُدُرٍۭ ۚ بَأْسُهُم بَيْنَهُمْ شَدِيدٌۭ ۚ تَحْسَبُهُمْ جَمِيعًۭا وَقُلُوبُهُمْ شَتَّىٰ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌۭ لَّا يَعْقِلُونَ",
+    "meal": "Onlar sizinle toplu halde ancak tahkim edilmiş kasabalarda ya da duvarların arkasından savaşırlar. Kendi aralarındaki çekişmeleri çetindir. Onları toplu sanırsın, oysa kalpleri dağınıktır. Bu, onların akıl etmeyen bir to"
+   },
+   {
+    "ayet": "92:4",
+    "kelime_ya_da_lemma": "شَتَّى",
+    "ar": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ",
+    "meal": "şüphesiz çabanız türlü türlüdür."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شتت|أَشْتات",
+  "kok": "شتت",
+  "lemma": "أَشْتات",
+  "n": 2,
+  "kok_karsiligi": "dağınıklık, türlü türlü olma",
+  "kok_adi": "darmadağın/çeşit çeşit",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "24:61",
+    "kelime_ya_da_lemma": "أَشْتَاتًا",
+    "ar": "لَّيْسَ عَلَى ٱلْأَعْمَىٰ حَرَجٌۭ وَلَا عَلَى ٱلْأَعْرَجِ حَرَجٌۭ وَلَا عَلَى ٱلْمَرِيضِ حَرَجٌۭ وَلَا عَلَىٰٓ أَنفُسِكُمْ أَن تَأْكُلُوا۟ مِنۢ بُيُوتِكُمْ أَوْ بُيُوتِ ءَابَآئِكُمْ أَوْ بُيُوتِ أُمَّهَٰتِكُمْ أَوْ بُيُ",
+    "meal": "Köre bir güçlük yok, topala güçlük yok, hastaya güçlük yok, kendinize de yok: kendi evlerinizden, babalarınızın, annelerinizin, kardeşlerinizin, kız kardeşlerinizin, amcalarınızın, halalarınızın, dayılarınızın, teyzeleri"
+   },
+   {
+    "ayet": "99:6",
+    "kelime_ya_da_lemma": "أَشْتَاتًا",
+    "ar": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+    "meal": "O gün insanlar, amelleri kendilerine gösterilsin diye dağınık hâlde çıkarlar."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شتت|شَتَّى",
+  "kok": "شتت",
+  "lemma": "شَتَّى",
+  "n": 3,
+  "kok_karsiligi": "dağınıklık, türlü türlü olma",
+  "kok_adi": "darmadağın/çeşit çeşit",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "20:53",
+    "kelime_ya_da_lemma": "شَتَّىٰ",
+    "ar": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ مَهْدًۭا وَسَلَكَ لَكُمْ فِيهَا سُبُلًۭا وَأَنزَلَ مِنَ ٱلسَّمَآءِ مَآءًۭ فَأَخْرَجْنَا بِهِۦٓ أَزْوَٰجًۭا مِّن نَّبَاتٍۢ شَتَّىٰ",
+    "meal": "Yeri size beşik yapan, orada sizin için yollar açan ve gökten su indiren O'dur; onunla türlü türlü bitkilerden çiftler çıkardık."
+   },
+   {
+    "ayet": "92:4",
+    "kelime_ya_da_lemma": "شَتَّىٰ",
+    "ar": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ",
+    "meal": "şüphesiz çabanız türlü türlüdür."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شحم",
+  "kok_karsiligi": "iç yağ (şahm)",
+  "kok_adi": "iç yağları (şuhûm)",
+  "lemmalar": {
+   "شُحُوم": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "6:146",
+    "kelime_ya_da_lemma": "شُحُوم",
+    "ar": "وَعَلَى ٱلَّذِينَ هَادُوا۟ حَرَّمْنَا كُلَّ ذِى ظُفُرٍۢ ۖ وَمِنَ ٱلْبَقَرِ وَٱلْغَنَمِ حَرَّمْنَا عَلَيْهِمْ شُحُومَهُمَآ إِلَّا مَا حَمَلَتْ ظُهُورُهُمَآ أَوِ ٱلْحَوَايَآ أَوْ مَا ٱخْتَلَطَ بِعَظْمٍۢ ۚ ذَٰلِكَ جَزَيْ",
+    "meal": "Yahudi olanlara her tırnaklıyı haram kıldık. Sığırdan ve koyundan da, sırtlarının ya da bağırsakların taşıdığı ya da kemiğe karışan dışında, onların iç yağlarını onlara haram kıldık. Bu, azgınlıkları sebebiyle onları cez"
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شحن",
+  "kok_karsiligi": "yükleme, doldurma",
+  "kok_adi": "dolu yüklü",
+  "lemmalar": {
+   "مَشْحُون": 3
+  },
+  "ornekler": [
+   {
+    "ayet": "26:119",
+    "kelime_ya_da_lemma": "مَشْحُون",
+    "ar": "فَأَنجَيْنَٰهُ وَمَن مَّعَهُۥ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+    "meal": "Onu ve beraberindekileri dolu geminin içinde kurtardık."
+   },
+   {
+    "ayet": "36:41",
+    "kelime_ya_da_lemma": "مَشْحُون",
+    "ar": "وَءَايَةٌۭ لَّهُمْ أَنَّا حَمَلْنَا ذُرِّيَّتَهُمْ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+    "meal": "Onların zürriyetini dolu gemide taşımamız da onlar için bir âyettir."
+   },
+   {
+    "ayet": "37:140",
+    "kelime_ya_da_lemma": "مَشْحُون",
+    "ar": "إِذْ أَبَقَ إِلَى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+    "meal": "Hani dolu gemiye kaçmıştı."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شخص",
+  "kok_karsiligi": "dikilip kalma (bakış)",
+  "kok_adi": "gözlerin donup kalması",
+  "lemmalar": {
+   "شاخِصَة": 1,
+   "تَشْخَصُ": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "14:42",
+    "kelime_ya_da_lemma": "تَشْخَصُ",
+    "ar": "وَلَا تَحْسَبَنَّ ٱللَّهَ غَٰفِلًا عَمَّا يَعْمَلُ ٱلظَّٰلِمُونَ ۚ إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍۢ تَشْخَصُ فِيهِ ٱلْأَبْصَٰرُ",
+    "meal": "Zalimlerin yaptıklarından Allah'ı gafil sanma. O, ancak gözlerin dehşetle donakalacağı bir güne kadar onları erteliyor."
+   },
+   {
+    "ayet": "21:97",
+    "kelime_ya_da_lemma": "شاخِصَة",
+    "ar": "وَٱقْتَرَبَ ٱلْوَعْدُ ٱلْحَقُّ فَإِذَا هِىَ شَٰخِصَةٌ أَبْصَٰرُ ٱلَّذِينَ كَفَرُوا۟ يَٰوَيْلَنَا قَدْ كُنَّا فِى غَفْلَةٍۢ مِّنْ هَٰذَا بَلْ كُنَّا ظَٰلِمِينَ",
+    "meal": "Gerçek vaat yaklaşmıştır. İşte o zaman inkâr edenlerin gözleri donup kalır: \"Eyvah bize! Biz bundan gaflet içindeydik; hayır, biz zalimdik.\""
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شخص|تَشْخَصُ",
+  "kok": "شخص",
+  "lemma": "تَشْخَصُ",
+  "n": 1,
+  "kok_karsiligi": "dikilip kalma (bakış)",
+  "kok_adi": "gözlerin donup kalması",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "14:42",
+    "kelime_ya_da_lemma": "تَشْخَصُ",
+    "ar": "وَلَا تَحْسَبَنَّ ٱللَّهَ غَٰفِلًا عَمَّا يَعْمَلُ ٱلظَّٰلِمُونَ ۚ إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍۢ تَشْخَصُ فِيهِ ٱلْأَبْصَٰرُ",
+    "meal": "Zalimlerin yaptıklarından Allah'ı gafil sanma. O, ancak gözlerin dehşetle donakalacağı bir güne kadar onları erteliyor."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شخص|شاخِصَة",
+  "kok": "شخص",
+  "lemma": "شاخِصَة",
+  "n": 1,
+  "kok_karsiligi": "dikilip kalma (bakış)",
+  "kok_adi": "gözlerin donup kalması",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "21:97",
+    "kelime_ya_da_lemma": "شَٰخِصَةٌ",
+    "ar": "وَٱقْتَرَبَ ٱلْوَعْدُ ٱلْحَقُّ فَإِذَا هِىَ شَٰخِصَةٌ أَبْصَٰرُ ٱلَّذِينَ كَفَرُوا۟ يَٰوَيْلَنَا قَدْ كُنَّا فِى غَفْلَةٍۢ مِّنْ هَٰذَا بَلْ كُنَّا ظَٰلِمِينَ",
+    "meal": "Gerçek vaat yaklaşmıştır. İşte o zaman inkâr edenlerin gözleri donup kalır: \"Eyvah bize! Biz bundan gaflet içindeydik; hayır, biz zalimdik.\""
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شدد|أَشُدّ",
+  "kok": "شدد",
+  "lemma": "أَشُدّ",
+  "n": 8,
+  "kok_karsiligi": "şiddet, katılık",
+  "kok_adi": "şiddet/çetinlik",
+  "kardes_lemmalar": {
+   "أَشَدّ": "daha şiddetli, en çetin",
+   "شَدِيد": "şiddetli, çetin"
+  },
+  "ornekler": [
+   {
+    "ayet": "18:82",
+    "kelime_ya_da_lemma": "أَشُدَّ",
+    "ar": "وَأَمَّا ٱلْجِدَارُ فَكَانَ لِغُلَٰمَيْنِ يَتِيمَيْنِ فِى ٱلْمَدِينَةِ وَكَانَ تَحْتَهُۥ كَنزٌۭ لَّهُمَا وَكَانَ أَبُوهُمَا صَٰلِحًۭا فَأَرَادَ رَبُّكَ أَن يَبْلُغَآ أَشُدَّهُمَا وَيَسْتَخْرِجَا كَنزَهُمَا رَحْمَةًۭ مِّ",
+    "meal": "Duvara gelince: O, şehirdeki iki yetim çocuğundu; altında onlara ait bir hazine vardı ve babaları iyi bir insandı. Rabbin, rüşdlerine erişip hazinelerini çıkarmalarını diledi — Rabbinden bir rahmet olarak. Ben bunu kendi"
+   },
+   {
+    "ayet": "17:34",
+    "kelime_ya_da_lemma": "أَشُدَّ",
+    "ar": "وَلَا تَقْرَبُوا۟ مَالَ ٱلْيَتِيمِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ حَتَّىٰ يَبْلُغَ أَشُدَّهُۥ ۚ وَأَوْفُوا۟ بِٱلْعَهْدِ ۖ إِنَّ ٱلْعَهْدَ كَانَ مَسْـُٔولًۭا",
+    "meal": "Yetimin malına, rüşdüne erişinceye kadar, en güzel biçimde olması dışında yaklaşmayın. Ahdi de yerine getirin; ahitten sorulacaktır."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شدد|اشْتَدَّتْ",
+  "kok": "شدد",
+  "lemma": "اشْتَدَّتْ",
+  "n": 1,
+  "kok_karsiligi": "şiddet, katılık",
+  "kok_adi": "şiddet/çetinlik",
+  "kardes_lemmalar": {
+   "أَشَدّ": "daha şiddetli, en çetin",
+   "شَدِيد": "şiddetli, çetin"
+  },
+  "ornekler": [
+   {
+    "ayet": "14:18",
+    "kelime_ya_da_lemma": "ٱشْتَدَّتْ",
+    "ar": "مَّثَلُ ٱلَّذِينَ كَفَرُوا۟ بِرَبِّهِمْ ۖ أَعْمَٰلُهُمْ كَرَمَادٍ ٱشْتَدَّتْ بِهِ ٱلرِّيحُ فِى يَوْمٍ عَاصِفٍۢ ۖ لَّا يَقْدِرُونَ مِمَّا كَسَبُوا۟ عَلَىٰ شَىْءٍۢ ۚ ذَٰلِكَ هُوَ ٱلضَّلَٰلُ ٱلْبَعِيدُ",
+    "meal": "Rablerini inkâr edenlerin durumu şudur: amelleri, fırtınalı bir günde rüzgârın şiddetle savurduğu kül gibidir. Kazandıklarından hiçbir şeye güç yetiremezler. İşte bu, uzak sapkınlıktır."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شدد|شَدَدْ",
+  "kok": "شدد",
+  "lemma": "شَدَدْ",
+  "n": 6,
+  "kok_karsiligi": "şiddet, katılık",
+  "kok_adi": "şiddet/çetinlik",
+  "kardes_lemmalar": {
+   "أَشَدّ": "daha şiddetli, en çetin",
+   "شَدِيد": "şiddetli, çetin"
+  },
+  "ornekler": [
+   {
+    "ayet": "47:4",
+    "kelime_ya_da_lemma": "شُدُّ",
+    "ar": "فَإِذَا لَقِيتُمُ ٱلَّذِينَ كَفَرُوا۟ فَضَرْبَ ٱلرِّقَابِ حَتَّىٰٓ إِذَآ أَثْخَنتُمُوهُمْ فَشُدُّوا۟ ٱلْوَثَاقَ فَإِمَّا مَنًّۢا بَعْدُ وَإِمَّا فِدَآءً حَتَّىٰ تَضَعَ ٱلْحَرْبُ أَوْزَارَهَا ۚ ذَٰلِكَ وَلَوْ يَشَآءُ ٱ",
+    "meal": "İnkâr edenlerle (savaşta) karşılaştığınızda boyunlarını vurun; nihayet onlara ağır bastığınızda bağı sıkı tutun. Sonra ya karşılıksız bırakırsınız ya da fidye alırsınız; savaş yüklerini bırakıncaya kadar. Bu böyledir. Al"
+   },
+   {
+    "ayet": "10:88",
+    "kelime_ya_da_lemma": "ٱشْدُدْ",
+    "ar": "وَقَالَ مُوسَىٰ رَبَّنَآ إِنَّكَ ءَاتَيْتَ فِرْعَوْنَ وَمَلَأَهُۥ زِينَةًۭ وَأَمْوَٰلًۭا فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا رَبَّنَا لِيُضِلُّوا۟ عَن سَبِيلِكَ ۖ رَبَّنَا ٱطْمِسْ عَلَىٰٓ أَمْوَٰلِهِمْ وَٱشْدُدْ عَلَىٰ قُلُوبِهِ",
+    "meal": "Mûsâ dedi ki: Rabbimiz, sen Firavun'a ve ileri gelenlerine dünya hayatında süs ve mallar verdin. Rabbimiz, senin yolundan saptırsınlar diye mi? Rabbimiz, mallarını sil ve kalplerini sıkılaştır ki acıklı azabı görünceye k"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرب|أُشْرِبُ",
+  "kok": "شرب",
+  "lemma": "أُشْرِبُ",
+  "n": 1,
+  "kok_karsiligi": "içme",
+  "kok_adi": "içme",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "2:93",
+    "kelime_ya_da_lemma": "أُشْرِبُ",
+    "ar": "وَإِذْ أَخَذْنَا مِيثَٰقَكُمْ وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍۢ وَٱسْمَعُوا۟ ۖ قَالُوا۟ سَمِعْنَا وَعَصَيْنَا وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ بِكُفْرِهِمْ ۚ قُلْ بِئْسَمَا يَأْ",
+    "meal": "Hani sizden söz almış, Tûr'u üstünüze kaldırmıştık: Size verdiğimizi sıkıca tutun ve dinleyin. 'İşittik ve karşı geldik' dediler. İnkârları yüzünden buzağı kalplerine içirildi. De ki: 'İnanıyorsanız, imanınızın size emre"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرب|شارِب",
+  "kok": "شرب",
+  "lemma": "شارِب",
+  "n": 5,
+  "kok_karsiligi": "içme",
+  "kok_adi": "içme",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "56:55",
+    "kelime_ya_da_lemma": "شَٰرِبُونَ",
+    "ar": "فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+    "meal": "susuzluktan kavrulan develerin içişi gibi içeceksiniz."
+   },
+   {
+    "ayet": "47:15",
+    "kelime_ya_da_lemma": "شَّٰرِبِينَ",
+    "ar": "مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَآ أَنْهَٰرٌۭ مِّن مَّآءٍ غَيْرِ ءَاسِنٍۢ وَأَنْهَٰرٌۭ مِّن لَّبَنٍۢ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَٰرٌۭ مِّنْ خَمْرٍۢ لَّذَّةٍۢ لِّلشَّٰرِبِينَ وَأَنْهَٰرٌۭ م",
+    "meal": "Sakınanlara vaat edilen cennetin örneği şudur: Orada bozulmayan sudan ırmaklar, tadı değişmeyen sütten ırmaklar, içenlere lezzet veren şaraptan ırmaklar ve süzülmüş baldan ırmaklar vardır. Orada onlar için her türlü meyv"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرب|شَراب",
+  "kok": "شرب",
+  "lemma": "شَراب",
+  "n": 11,
+  "kok_karsiligi": "içme",
+  "kok_adi": "içme",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "38:42",
+    "kelime_ya_da_lemma": "شَرَابٌ",
+    "ar": "ٱرْكُضْ بِرِجْلِكَ ۖ هَٰذَا مُغْتَسَلٌۢ بَارِدٌۭ وَشَرَابٌۭ",
+    "meal": "\"Ayağını (yere) vur; işte yıkanacak serin bir su ve içecek.\""
+   },
+   {
+    "ayet": "38:51",
+    "kelime_ya_da_lemma": "شَرَابٍ",
+    "ar": "مُتَّكِـِٔينَ فِيهَا يَدْعُونَ فِيهَا بِفَٰكِهَةٍۢ كَثِيرَةٍۢ وَشَرَابٍۢ",
+    "meal": "Orada yaslanırlar; orada bol meyve ve içecek isterler."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرب|شَرِبَ",
+  "kok": "شرب",
+  "lemma": "شَرِبَ",
+  "n": 15,
+  "kok_karsiligi": "içme",
+  "kok_adi": "içme",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "19:26",
+    "kelime_ya_da_lemma": "ٱشْرَبِ",
+    "ar": "فَكُلِى وَٱشْرَبِى وَقَرِّى عَيْنًۭا ۖ فَإِمَّا تَرَيِنَّ مِنَ ٱلْبَشَرِ أَحَدًۭا فَقُولِىٓ إِنِّى نَذَرْتُ لِلرَّحْمَٰنِ صَوْمًۭا فَلَنْ أُكَلِّمَ ٱلْيَوْمَ إِنسِيًّۭا",
+    "meal": "Ye, iç, gözün aydın olsun. İnsanlardan birini görürsen: Ben Rahmân'a oruç adadım, bugün hiç kimseyle konuşmayacağım, de."
+   },
+   {
+    "ayet": "83:28",
+    "kelime_ya_da_lemma": "يَشْرَبُ",
+    "ar": "عَيْنًۭا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ",
+    "meal": "yakın kılınanların içtiği bir pınar."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرب|شُرْب",
+  "kok": "شرب",
+  "lemma": "شُرْب",
+  "n": 1,
+  "kok_karsiligi": "içme",
+  "kok_adi": "içme",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "56:55",
+    "kelime_ya_da_lemma": "شُرْبَ",
+    "ar": "فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+    "meal": "susuzluktan kavrulan develerin içişi gibi içeceksiniz."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرب|شِرْب",
+  "kok": "شرب",
+  "lemma": "شِرْب",
+  "n": 3,
+  "kok_karsiligi": "içme",
+  "kok_adi": "içme",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "26:155",
+    "kelime_ya_da_lemma": "شِرْبٌ",
+    "ar": "قَالَ هَٰذِهِۦ نَاقَةٌۭ لَّهَا شِرْبٌۭ وَلَكُمْ شِرْبُ يَوْمٍۢ مَّعْلُومٍۢ",
+    "meal": "Dedi: İşte bir dişi deve; su içme sırası onun, belli bir günün su içme sırası da sizin."
+   },
+   {
+    "ayet": "54:28",
+    "kelime_ya_da_lemma": "شِرْبٍ",
+    "ar": "وَنَبِّئْهُمْ أَنَّ ٱلْمَآءَ قِسْمَةٌۢ بَيْنَهُمْ ۖ كُلُّ شِرْبٍۢ مُّحْتَضَرٌۭ",
+    "meal": "Onlara, suyun aralarında paylaştırılmış olduğunu, her içme payına sırası gelenin hazır bulunacağını haber ver."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرب|مَشْرَب",
+  "kok": "شرب",
+  "lemma": "مَشْرَب",
+  "n": 3,
+  "kok_karsiligi": "içme",
+  "kok_adi": "içme",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "2:60",
+    "kelime_ya_da_lemma": "مَّشْرَبَ",
+    "ar": "۞ وَإِذِ ٱسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِۦ فَقُلْنَا ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ ۖ فَٱنفَجَرَتْ مِنْهُ ٱثْنَتَا عَشْرَةَ عَيْنًۭا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍۢ مَّشْرَبَهُمْ ۖ كُلُوا۟ وَٱشْرَبُوا۟ مِن رِّزْقِ ٱللَّهِ وَلَا ",
+    "meal": "Hani Mûsâ kavmi için su istemişti; biz de 'Asânla taşa vur' demiştik. Ondan on iki pınar fışkırdı; her topluluk kendi su alacağı yeri bildi. Allah'ın rızkından yiyin, için; yeryüzünde bozgunculuk yaparak taşkınlık etmeyi"
+   },
+   {
+    "ayet": "36:73",
+    "kelime_ya_da_lemma": "مَشَارِبُ",
+    "ar": "وَلَهُمْ فِيهَا مَنَٰفِعُ وَمَشَارِبُ ۖ أَفَلَا يَشْكُرُونَ",
+    "meal": "Onlarda kendileri için faydalar ve içecekler vardır. Hâlâ şükretmeyecekler mi?"
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شرد",
+  "kok_karsiligi": "dağıtma, ürkütüp kaçırma (şerrid, korpusta 1 kelime)",
+  "kok_adi": "darmadağın edip ürkütme",
+  "lemmalar": {
+   "شَرِّدْ": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "8:57",
+    "kelime_ya_da_lemma": "شَرِّدْ",
+    "ar": "فَإِمَّا تَثْقَفَنَّهُمْ فِى ٱلْحَرْبِ فَشَرِّدْ بِهِم مَّنْ خَلْفَهُمْ لَعَلَّهُمْ يَذَّكَّرُونَ",
+    "meal": "Savaşta onları ele geçirirsen, onlarla arkalarındakileri dağıt; ola ki ibret alırlar."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرق|أَشْرَقَتِ",
+  "kok": "شرق",
+  "lemma": "أَشْرَقَتِ",
+  "n": 1,
+  "kok_karsiligi": "doğu, tan",
+  "kok_adi": "doğu/maşrık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "39:69",
+    "kelime_ya_da_lemma": "أَشْرَقَتِ",
+    "ar": "وَأَشْرَقَتِ ٱلْأَرْضُ بِنُورِ رَبِّهَا وَوُضِعَ ٱلْكِتَٰبُ وَجِا۟ىٓءَ بِٱلنَّبِيِّۦنَ وَٱلشُّهَدَآءِ وَقُضِىَ بَيْنَهُم بِٱلْحَقِّ وَهُمْ لَا يُظْلَمُونَ",
+    "meal": "Yer Rabbinin nuruyla aydınlandı; kitap kondu; peygamberler ve şahitler getirildi; aralarında hak ile hükmedildi ve onlara zulmedilmez."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرق|إِشْراق",
+  "kok": "شرق",
+  "lemma": "إِشْراق",
+  "n": 1,
+  "kok_karsiligi": "doğu, tan",
+  "kok_adi": "doğu/maşrık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "38:18",
+    "kelime_ya_da_lemma": "إِشْرَاقِ",
+    "ar": "إِنَّا سَخَّرْنَا ٱلْجِبَالَ مَعَهُۥ يُسَبِّحْنَ بِٱلْعَشِىِّ وَٱلْإِشْرَاقِ",
+    "meal": "Biz dağları onunla birlikte boyun eğdirdik; akşam ve güneş doğarken tesbih ederler."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرق|شَرْقِيّ",
+  "kok": "شرق",
+  "lemma": "شَرْقِيّ",
+  "n": 1,
+  "kok_karsiligi": "doğu, tan",
+  "kok_adi": "doğu/maşrık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "19:16",
+    "kelime_ya_da_lemma": "شَرْقِيًّا",
+    "ar": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ مَرْيَمَ إِذِ ٱنتَبَذَتْ مِنْ أَهْلِهَا مَكَانًۭا شَرْقِيًّۭا",
+    "meal": "Kitap'ta Meryem'i de an: Hani ailesinden ayrılıp doğu tarafında bir yere çekilmişti."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرق|شَرْقِيَّة",
+  "kok": "شرق",
+  "lemma": "شَرْقِيَّة",
+  "n": 1,
+  "kok_karsiligi": "doğu, tan",
+  "kok_adi": "doğu/maşrık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "24:35",
+    "kelime_ya_da_lemma": "شَرْقِيَّةٍ",
+    "ar": "۞ ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍۢ فِيهَا مِصْبَاحٌ ۖ ٱلْمِصْبَاحُ فِى زُجَاجَةٍ ۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌۭ دُرِّىٌّۭ يُوقَدُ مِن شَجَرَةٍۢ مُّبَٰرَكَةٍۢ زَيْتُونَةٍۢ لَّا ",
+    "meal": "Allah göklerin ve yerin nûrudur. O'nun nûrunun örneği, içinde kandil bulunan bir yuva gibidir; kandil bir cam içindedir, cam sanki inci gibi parlayan bir yıldızdır. Doğuya da batıya da ait olmayan bereketli bir zeytin ağ"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرق|مَشْرِق",
+  "kok": "شرق",
+  "lemma": "مَشْرِق",
+  "n": 11,
+  "kok_karsiligi": "doğu, tan",
+  "kok_adi": "doğu/maşrık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "43:38",
+    "kelime_ya_da_lemma": "مَشْرِقَيْنِ",
+    "ar": "حَتَّىٰٓ إِذَا جَآءَنَا قَالَ يَٰلَيْتَ بَيْنِى وَبَيْنَكَ بُعْدَ ٱلْمَشْرِقَيْنِ فَبِئْسَ ٱلْقَرِينُ",
+    "meal": "Nihayet bize geldiğinde der ki: 'Keşke benimle senin aranda iki doğu arası kadar uzaklık olsaydı! Ne kötü arkadaş!'"
+   },
+   {
+    "ayet": "55:17",
+    "kelime_ya_da_lemma": "مَشْرِقَيْنِ",
+    "ar": "رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ",
+    "meal": "İki doğunun Rabbi, iki batının Rabbi."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرق|مُشْرِق",
+  "kok": "شرق",
+  "lemma": "مُشْرِق",
+  "n": 2,
+  "kok_karsiligi": "doğu, tan",
+  "kok_adi": "doğu/maşrık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "15:73",
+    "kelime_ya_da_lemma": "مُشْرِقِينَ",
+    "ar": "فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
+    "meal": "Derken güneş doğarken o korkunç ses onları yakaladı."
+   },
+   {
+    "ayet": "26:60",
+    "kelime_ya_da_lemma": "مُّشْرِقِينَ",
+    "ar": "فَأَتْبَعُوهُم مُّشْرِقِينَ",
+    "meal": "Güneş doğarken onların ardına düştüler."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرك|شارِكْ",
+  "kok": "شرك",
+  "lemma": "شارِكْ",
+  "n": 1,
+  "kok_karsiligi": "ortak koşma",
+  "kok_adi": "ortak koşma/şirk",
+  "kardes_lemmalar": {
+   "أَشْرَكَ": "ortak koşmak (IV)",
+   "شَرِيك": "ortak",
+   "مُشْرِك": "ortak koşan, müşrik"
+  },
+  "ornekler": [
+   {
+    "ayet": "17:64",
+    "kelime_ya_da_lemma": "شَارِكْ",
+    "ar": "وَٱسْتَفْزِزْ مَنِ ٱسْتَطَعْتَ مِنْهُم بِصَوْتِكَ وَأَجْلِبْ عَلَيْهِم بِخَيْلِكَ وَرَجِلِكَ وَشَارِكْهُمْ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَٰدِ وَعِدْهُمْ ۚ وَمَا يَعِدُهُمُ ٱلشَّيْطَٰنُ إِلَّا غُرُورًا",
+    "meal": "Onlardan gücünün yettiğini sesinle ayart; atlılarınla ve yayalarınla üzerlerine yaygara kopar; mallarına ve evlatlarına ortak ol, onlara vaatte bulun. Şeytanın vaadi aldatmadan başka bir şey değildir."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرك|شِرْك",
+  "kok": "شرك",
+  "lemma": "شِرْك",
+  "n": 5,
+  "kok_karsiligi": "ortak koşma",
+  "kok_adi": "ortak koşma/şirk",
+  "kardes_lemmalar": {
+   "أَشْرَكَ": "ortak koşmak (IV)",
+   "شَرِيك": "ortak",
+   "مُشْرِك": "ortak koşan, müşrik"
+  },
+  "ornekler": [
+   {
+    "ayet": "46:4",
+    "kelime_ya_da_lemma": "شِرْكٌ",
+    "ar": "قُلْ أَرَءَيْتُم مَّا تَدْعُونَ مِن دُونِ ٱللَّهِ أَرُونِى مَاذَا خَلَقُوا۟ مِنَ ٱلْأَرْضِ أَمْ لَهُمْ شِرْكٌۭ فِى ٱلسَّمَٰوَٰتِ ۖ ٱئْتُونِى بِكِتَٰبٍۢ مِّن قَبْلِ هَٰذَآ أَوْ أَثَٰرَةٍۢ مِّنْ عِلْمٍ إِن كُنتُمْ صَٰدِقِ",
+    "meal": "De ki: Allah'ı bırakıp yalvardıklarınızı gördünüz mü? Bana gösterin, yerden neyi yarattılar? Yoksa göklerde bir ortaklıkları mı var? Doğruysanız bundan önceki bir kitabı ya da bir bilgi kalıntısını bana getirin."
+   },
+   {
+    "ayet": "35:14",
+    "kelime_ya_da_lemma": "شِرْكِ",
+    "ar": "إِن تَدْعُوهُمْ لَا يَسْمَعُوا۟ دُعَآءَكُمْ وَلَوْ سَمِعُوا۟ مَا ٱسْتَجَابُوا۟ لَكُمْ ۖ وَيَوْمَ ٱلْقِيَٰمَةِ يَكْفُرُونَ بِشِرْكِكُمْ ۚ وَلَا يُنَبِّئُكَ مِثْلُ خَبِيرٍۢ",
+    "meal": "Onları çağırsanız çağrınızı işitmezler; işitseler de size cevap veremezler. Kıyamet günü de ortak koşmanızı inkâr ederler. Sana hiç kimse, her şeyden haberdar olan gibi haber veremez."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرك|مُشْتَرِك",
+  "kok": "شرك",
+  "lemma": "مُشْتَرِك",
+  "n": 2,
+  "kok_karsiligi": "ortak koşma",
+  "kok_adi": "ortak koşma/şirk",
+  "kardes_lemmalar": {
+   "أَشْرَكَ": "ortak koşmak (IV)",
+   "شَرِيك": "ortak",
+   "مُشْرِك": "ortak koşan, müşrik"
+  },
+  "ornekler": [
+   {
+    "ayet": "37:33",
+    "kelime_ya_da_lemma": "مُشْتَرِكُونَ",
+    "ar": "فَإِنَّهُمْ يَوْمَئِذٍۢ فِى ٱلْعَذَابِ مُشْتَرِكُونَ",
+    "meal": "O gün onlar azapta ortaktırlar."
+   },
+   {
+    "ayet": "43:39",
+    "kelime_ya_da_lemma": "مُشْتَرِكُونَ",
+    "ar": "وَلَن يَنفَعَكُمُ ٱلْيَوْمَ إِذ ظَّلَمْتُمْ أَنَّكُمْ فِى ٱلْعَذَابِ مُشْتَرِكُونَ",
+    "meal": "Zulmettiğiniz için, azapta ortak olmanız bugün size asla fayda vermeyecek."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شرك|مُشْرِكَة",
+  "kok": "شرك",
+  "lemma": "مُشْرِكَة",
+  "n": 5,
+  "kok_karsiligi": "ortak koşma",
+  "kok_adi": "ortak koşma/şirk",
+  "kardes_lemmalar": {
+   "أَشْرَكَ": "ortak koşmak (IV)",
+   "شَرِيك": "ortak",
+   "مُشْرِك": "ortak koşan, müşrik"
+  },
+  "ornekler": [
+   {
+    "ayet": "24:3",
+    "kelime_ya_da_lemma": "مُشْرِكَةً",
+    "ar": "ٱلزَّانِى لَا يَنكِحُ إِلَّا زَانِيَةً أَوْ مُشْرِكَةًۭ وَٱلزَّانِيَةُ لَا يَنكِحُهَآ إِلَّا زَانٍ أَوْ مُشْرِكٌۭ ۚ وَحُرِّمَ ذَٰلِكَ عَلَى ٱلْمُؤْمِنِينَ",
+    "meal": "Zina eden erkek ancak zina eden ya da ortak koşan bir kadınla nikâhlanır; zina eden kadınla da ancak zina eden ya da ortak koşan bir erkek nikâhlanır. Bu, mü'minlere haram kılınmıştır."
+   },
+   {
+    "ayet": "48:6",
+    "kelime_ya_da_lemma": "مُشْرِكَٰتِ",
+    "ar": "وَيُعَذِّبَ ٱلْمُنَٰفِقِينَ وَٱلْمُنَٰفِقَٰتِ وَٱلْمُشْرِكِينَ وَٱلْمُشْرِكَٰتِ ٱلظَّآنِّينَ بِٱللَّهِ ظَنَّ ٱلسَّوْءِ ۚ عَلَيْهِمْ دَآئِرَةُ ٱلسَّوْءِ ۖ وَغَضِبَ ٱللَّهُ عَلَيْهِمْ وَلَعَنَهُمْ وَأَعَدَّ لَهُمْ جَهَنّ",
+    "meal": "Ve Allah hakkında kötü zanda bulunan münafık erkeklere ve münafık kadınlara, ortak koşan erkeklere ve ortak koşan kadınlara azap etmesi içindir. Kötülük çemberi onların başınadır. Allah onlara gazap etmiş, onları lânetle"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شري|شَرَ",
+  "kok": "شري",
+  "lemma": "شَرَ",
+  "n": 4,
+  "kok_karsiligi": "satın alma, satma",
+  "kok_adi": "satın alma/satma",
+  "kardes_lemmalar": {
+   "اشْتَرَى": "satın almak; değişmek (VIII)"
+  },
+  "ornekler": [
+   {
+    "ayet": "2:207",
+    "kelime_ya_da_lemma": "يَشْرِى",
+    "ar": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ",
+    "meal": "İnsanlardan öylesi de var ki Allah'ın rızasını arayarak kendini satar. Allah kullarına karşı çok şefkatlidir."
+   },
+   {
+    "ayet": "12:20",
+    "kelime_ya_da_lemma": "شَرَ",
+    "ar": "وَشَرَوْهُ بِثَمَنٍۭ بَخْسٍۢ دَرَٰهِمَ مَعْدُودَةٍۢ وَكَانُوا۟ فِيهِ مِنَ ٱلزَّٰهِدِينَ",
+    "meal": "Onu değersiz bir bedelle, sayılı birkaç dirheme sattılar; zaten ona değer vermiyorlardı."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شطط|تُشْطِطْ",
+  "kok": "شطط",
+  "lemma": "تُشْطِطْ",
+  "n": 1,
+  "kok_karsiligi": "haddi aşma, saçma söz (şetat); ölçüyü kaçırma (tuşdit)",
+  "kok_adi": "haddi aşma/saçmalık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "38:22",
+    "kelime_ya_da_lemma": "تُشْطِطْ",
+    "ar": "إِذْ دَخَلُوا۟ عَلَىٰ دَاوُۥدَ فَفَزِعَ مِنْهُمْ ۖ قَالُوا۟ لَا تَخَفْ ۖ خَصْمَانِ بَغَىٰ بَعْضُنَا عَلَىٰ بَعْضٍۢ فَٱحْكُم بَيْنَنَا بِٱلْحَقِّ وَلَا تُشْطِطْ وَٱهْدِنَآ إِلَىٰ سَوَآءِ ٱلصِّرَٰطِ",
+    "meal": "Dâvûd'un yanına girdiklerinde ondan korktu. Dediler ki: \"Korkma; biz iki davacıyız, birimiz ötekine haksızlık etti. Aramızda hakkaniyetle hüküm ver, aşırı gitme ve bizi yolun ortasına (doğrusuna) ilet."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شطط|شَطَط",
+  "kok": "شطط",
+  "lemma": "شَطَط",
+  "n": 2,
+  "kok_karsiligi": "haddi aşma, saçma söz (şetat); ölçüyü kaçırma (tuşdit)",
+  "kok_adi": "haddi aşma/saçmalık",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "18:14",
+    "kelime_ya_da_lemma": "شَطَطًا",
+    "ar": "وَرَبَطْنَا عَلَىٰ قُلُوبِهِمْ إِذْ قَامُوا۟ فَقَالُوا۟ رَبُّنَا رَبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ لَن نَّدْعُوَا۟ مِن دُونِهِۦٓ إِلَٰهًۭا ۖ لَّقَدْ قُلْنَآ إِذًۭا شَطَطًا",
+    "meal": "Kalplerini pekiştirdik. Kalkıp dediler ki: Rabbimiz, göklerin ve yerin Rabbidir; O'ndan başkasına asla ilâh diye yalvarmayız — yoksa saçma söz söylemiş oluruz."
+   },
+   {
+    "ayet": "72:4",
+    "kelime_ya_da_lemma": "شَطَطًا",
+    "ar": "وَأَنَّهُۥ كَانَ يَقُولُ سَفِيهُنَا عَلَى ٱللَّهِ شَطَطًۭا",
+    "meal": "Bizim beyinsizimiz Allah hakkında ölçüsüz sözler söylüyordu."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شعب",
+  "kok_karsiligi": "halk, büyük topluluk (şu'ûb; 1 token); kol, dal (şu'ab; 1)",
+  "kok_adi": "kollar",
+  "lemmalar": {
+   "شُعُوب": 1,
+   "شُعَب": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "49:13",
+    "kelime_ya_da_lemma": "شُعُوب",
+    "ar": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ",
+    "meal": "Ey insanlar! Şüphesiz biz sizi bir erkekle bir dişiden yarattık ve birbirinizle tanışasınız diye sizi halklar ve kabileler kıldık. Allah katında en değerliniz, en çok sakınanınızdır. Şüphesiz Allah bilendir, haberdardır."
+   },
+   {
+    "ayet": "77:30",
+    "kelime_ya_da_lemma": "شُعَب",
+    "ar": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّۢ ذِى ثَلَٰثِ شُعَبٍۢ",
+    "meal": "Üç kola ayrılan bir gölgeye gidin —"
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شعر",
+  "kok_karsiligi": "şair; farkında olma",
+  "kok_adi": "farkındalık",
+  "lemmalar": {
+   "يَشْعُرُ": 25,
+   "شاعِر": 5,
+   "شَعائِر": 4,
+   "شِعْر": 2,
+   "يُشْعِرُ": 2,
+   "مَشْعَر": 1,
+   "شِعْرَى": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "28:11",
+    "kelime_ya_da_lemma": "يَشْعُرُ",
+    "ar": "وَقَالَتْ لِأُخْتِهِۦ قُصِّيهِ ۖ فَبَصُرَتْ بِهِۦ عَن جُنُبٍۢ وَهُمْ لَا يَشْعُرُونَ",
+    "meal": "Kız kardeşine, \"Onun izini sür\" dedi. O da, onlar farkında olmadan, uzaktan onu gözetledi."
+   },
+   {
+    "ayet": "52:30",
+    "kelime_ya_da_lemma": "شاعِر",
+    "ar": "أَمْ يَقُولُونَ شَاعِرٌۭ نَّتَرَبَّصُ بِهِۦ رَيْبَ ٱلْمَنُونِ",
+    "meal": "Yoksa \"Bir şairdir, onun zamanın felaketine uğramasını bekliyoruz\" mu diyorlar?"
+   },
+   {
+    "ayet": "39:25",
+    "kelime_ya_da_lemma": "يَشْعُرُ",
+    "ar": "كَذَّبَ ٱلَّذِينَ مِن قَبْلِهِمْ فَأَتَىٰهُمُ ٱلْعَذَابُ مِنْ حَيْثُ لَا يَشْعُرُونَ",
+    "meal": "Onlardan öncekiler de yalanladı; azap onlara farkında olmadıkları yerden geldi."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شعل",
+  "kok_karsiligi": "tutuşma",
+  "kok_adi": "başın aklarla tutuşması (iştiâl)",
+  "lemmalar": {
+   "اشْتَعَلَ": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "19:4",
+    "kelime_ya_da_lemma": "اشْتَعَلَ",
+    "ar": "قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًۭا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّۭا",
+    "meal": "Dedi ki: Rabbim! Kemiğim zayıfladı, başım ağarıp tutuştu; sana yalvarmakla hiç bedbaht olmadım, Rabbim."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شغل|شَغَلَتْ",
+  "kok": "شغل",
+  "lemma": "شَغَلَتْ",
+  "n": 1,
+  "kok_karsiligi": "meşguliyet, iş (şuğul); meşgul etme (şeğalet)",
+  "kok_adi": "meşguliyet/uğraş",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "48:11",
+    "kelime_ya_da_lemma": "شَغَلَتْ",
+    "ar": "سَيَقُولُ لَكَ ٱلْمُخَلَّفُونَ مِنَ ٱلْأَعْرَابِ شَغَلَتْنَآ أَمْوَٰلُنَا وَأَهْلُونَا فَٱسْتَغْفِرْ لَنَا ۚ يَقُولُونَ بِأَلْسِنَتِهِم مَّا لَيْسَ فِى قُلُوبِهِمْ ۚ قُلْ فَمَن يَمْلِكُ لَكُم مِّنَ ٱللَّهِ شَيْـًٔا إِنْ",
+    "meal": "Bedevîlerden geri bırakılanlar sana diyecekler ki: 'Mallarımız ve ailelerimiz bizi meşgul etti; bizim için bağışlanma dile.' Kalplerinde olmayanı dilleriyle söylüyorlar. De ki: Allah size bir zarar dilerse ya da bir yara"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شغل|شُغُل",
+  "kok": "شغل",
+  "lemma": "شُغُل",
+  "n": 1,
+  "kok_karsiligi": "meşguliyet, iş (şuğul); meşgul etme (şeğalet)",
+  "kok_adi": "meşguliyet/uğraş",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "36:55",
+    "kelime_ya_da_lemma": "شُغُلٍ",
+    "ar": "إِنَّ أَصْحَٰبَ ٱلْجَنَّةِ ٱلْيَوْمَ فِى شُغُلٍۢ فَٰكِهُونَ",
+    "meal": "Cennet halkı o gün bir meşguliyet içinde, keyif sürmektedir."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شفو",
+  "kok_karsiligi": "kenar, uç (şefâ)",
+  "kok_adi": "uçurum kenarı/kıyı",
+  "lemmalar": {
+   "شَفا": 2
+  },
+  "ornekler": [
+   {
+    "ayet": "3:103",
+    "kelime_ya_da_lemma": "شَفا",
+    "ar": "وَٱعْتَصِمُوا۟ بِحَبْلِ ٱللَّهِ جَمِيعًۭا وَلَا تَفَرَّقُوا۟ ۚ وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا وَكُنتُمْ عَلَىٰ شَفَ",
+    "meal": "Hep birlikte Allah'ın ipine sımsıkı sarılın ve bölünmeyin. Allah'ın size olan nimetini anın: hani siz düşmanlardınız, O kalplerinizin arasını birleştirdi ve O'nun nimetiyle kardeşler oldunuz; siz bir ateş çukurunun kenar"
+   },
+   {
+    "ayet": "9:109",
+    "kelime_ya_da_lemma": "شَفا",
+    "ar": "أَفَمَنْ أَسَّسَ بُنْيَٰنَهُۥ عَلَىٰ تَقْوَىٰ مِنَ ٱللَّهِ وَرِضْوَٰنٍ خَيْرٌ أَم مَّنْ أَسَّسَ بُنْيَٰنَهُۥ عَلَىٰ شَفَا جُرُفٍ هَارٍۢ فَٱنْهَارَ بِهِۦ فِى نَارِ جَهَنَّمَ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّٰلِمِينَ",
+    "meal": "Binasını Allah'tan bir takvâ ve rızâ üzerine kuran mı hayırlıdır, yoksa binasını çökmek üzere olan bir yarın kenarına kurup onunla birlikte cehennem ateşine yuvarlanan mı? Allah zalim topluluğu doğru yola iletmez."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شفي|شِفاء",
+  "kok": "شفي",
+  "lemma": "شِفاء",
+  "n": 4,
+  "kok_karsiligi": "şifa verme, iyileştirme",
+  "kok_adi": "şifa",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "16:69",
+    "kelime_ya_da_lemma": "شِفَآءٌ",
+    "ar": "ثُمَّ كُلِى مِن كُلِّ ٱلثَّمَرَٰتِ فَٱسْلُكِى سُبُلَ رَبِّكِ ذُلُلًۭا ۚ يَخْرُجُ مِنۢ بُطُونِهَا شَرَابٌۭ مُّخْتَلِفٌ أَلْوَٰنُهُۥ فِيهِ شِفَآءٌۭ لِّلنَّاسِ ۗ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لِّقَوْمٍۢ يَتَفَكَّرُونَ",
+    "meal": "Sonra ürünlerin hepsinden ye ve Rabbinin sana kolaylaştırdığı yollara gir. Karınlarından, renkleri çeşitli bir içecek çıkar; onda insanlar için şifa vardır. Şüphesiz bunda düşünen bir topluluk için bir âyet vardır."
+   },
+   {
+    "ayet": "41:44",
+    "kelime_ya_da_lemma": "شِفَآءٌ",
+    "ar": "وَلَوْ جَعَلْنَٰهُ قُرْءَانًا أَعْجَمِيًّۭا لَّقَالُوا۟ لَوْلَا فُصِّلَتْ ءَايَٰتُهُۥٓ ۖ ءَا۬عْجَمِىٌّۭ وَعَرَبِىٌّۭ ۗ قُلْ هُوَ لِلَّذِينَ ءَامَنُوا۟ هُدًۭى وَشِفَآءٌۭ ۖ وَٱلَّذِينَ لَا يُؤْمِنُونَ فِىٓ ءَاذَانِهِمْ وَ",
+    "meal": "Onu yabancı dilde bir Kur'an yapsaydık, \"Ayetleri ayrıntılı açıklanmalı değil miydi? Yabancı ve Arap, öyle mi?\" derlerdi. De ki: \"O, iman edenler için bir yol gösterme ve şifadır. İman etmeyenlerin kulaklarında ise bir a"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شفي|يَشْفِ",
+  "kok": "شفي",
+  "lemma": "يَشْفِ",
+  "n": 2,
+  "kok_karsiligi": "şifa verme, iyileştirme",
+  "kok_adi": "şifa",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "9:14",
+    "kelime_ya_da_lemma": "يَشْفِ",
+    "ar": "قَٰتِلُوهُمْ يُعَذِّبْهُمُ ٱللَّهُ بِأَيْدِيكُمْ وَيُخْزِهِمْ وَيَنصُرْكُمْ عَلَيْهِمْ وَيَشْفِ صُدُورَ قَوْمٍۢ مُّؤْمِنِينَ",
+    "meal": "Onlarla savaşın ki Allah sizin ellerinizle onlara azap etsin, onları rezil etsin, size onlara karşı yardım etsin ve mümin bir topluluğun göğüslerini şifaya kavuştursun."
+   },
+   {
+    "ayet": "26:80",
+    "kelime_ya_da_lemma": "يَشْفِي",
+    "ar": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+    "meal": "Hastalandığımda bana şifa veren de o."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شقو|أَشْقَى",
+  "kok": "شقو",
+  "lemma": "أَشْقَى",
+  "n": 3,
+  "kok_karsiligi": "bedbahtlık",
+  "kok_adi": "bedbahtlık/şakîlik",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "87:11",
+    "kelime_ya_da_lemma": "أَشْقَى",
+    "ar": "وَيَتَجَنَّبُهَا ٱلْأَشْقَى",
+    "meal": "en bedbaht olan ise ondan kaçınacak —"
+   },
+   {
+    "ayet": "92:15",
+    "kelime_ya_da_lemma": "أَشْقَى",
+    "ar": "لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى",
+    "meal": "ona en bedbahttan başkası girmez,"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شقو|شَقُ",
+  "kok": "شقو",
+  "lemma": "شَقُ",
+  "n": 4,
+  "kok_karsiligi": "bedbahtlık",
+  "kok_adi": "bedbahtlık/şakîlik",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "20:2",
+    "kelime_ya_da_lemma": "تَشْقَىٰٓ",
+    "ar": "مَآ أَنزَلْنَا عَلَيْكَ ٱلْقُرْءَانَ لِتَشْقَىٰٓ",
+    "meal": "Kur'an'ı sana, zahmet çekesin diye indirmedik."
+   },
+   {
+    "ayet": "20:123",
+    "kelime_ya_da_lemma": "يَشْقَىٰ",
+    "ar": "قَالَ ٱهْبِطَا مِنْهَا جَمِيعًۢا ۖ بَعْضُكُمْ لِبَعْضٍ عَدُوٌّۭ ۖ فَإِمَّا يَأْتِيَنَّكُم مِّنِّى هُدًۭى فَمَنِ ٱتَّبَعَ هُدَاىَ فَلَا يَضِلُّ وَلَا يَشْقَىٰ",
+    "meal": "Dedi ki: Hepiniz oradan inin; birbirinize düşmansınız. Benden size bir hidâyet gelirse, hidâyetime uyan ne sapar ne bedbaht olur."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شقو|شَقِيّ",
+  "kok": "شقو",
+  "lemma": "شَقِيّ",
+  "n": 4,
+  "kok_karsiligi": "bedbahtlık",
+  "kok_adi": "bedbahtlık/şakîlik",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "19:4",
+    "kelime_ya_da_lemma": "شَقِيًّا",
+    "ar": "قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًۭا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّۭا",
+    "meal": "Dedi ki: Rabbim! Kemiğim zayıfladı, başım ağarıp tutuştu; sana yalvarmakla hiç bedbaht olmadım, Rabbim."
+   },
+   {
+    "ayet": "19:48",
+    "kelime_ya_da_lemma": "شَقِيًّا",
+    "ar": "وَأَعْتَزِلُكُمْ وَمَا تَدْعُونَ مِن دُونِ ٱللَّهِ وَأَدْعُوا۟ رَبِّى عَسَىٰٓ أَلَّآ أَكُونَ بِدُعَآءِ رَبِّى شَقِيًّۭا",
+    "meal": "Sizden de, Allah'tan başka yalvardıklarınızdan da ayrılıyorum. Ben Rabbime yalvarırım; umarım Rabbime yalvarmakla bedbaht olmam."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شقو|شِقْوَت",
+  "kok": "شقو",
+  "lemma": "شِقْوَت",
+  "n": 1,
+  "kok_karsiligi": "bedbahtlık",
+  "kok_adi": "bedbahtlık/şakîlik",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "23:106",
+    "kelime_ya_da_lemma": "شِقْوَتُ",
+    "ar": "قَالُوا۟ رَبَّنَا غَلَبَتْ عَلَيْنَا شِقْوَتُنَا وَكُنَّا قَوْمًۭا ضَآلِّينَ",
+    "meal": "Dediler ki: Rabbimiz, bedbahtlığımız bize galip geldi; sapkın bir kavimdik."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شكر|شاكِر",
+  "kok": "شكر",
+  "lemma": "شاكِر",
+  "n": 14,
+  "kok_karsiligi": "şükür",
+  "kok_adi": "şükür",
+  "kardes_lemmalar": {
+   "شَكَرَ": "şükretmek"
+  },
+  "ornekler": [
+   {
+    "ayet": "3:144",
+    "kelime_ya_da_lemma": "شَّٰكِرِينَ",
+    "ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌۭ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ ۚ أَفَإِي۟ن مَّاتَ أَوْ قُتِلَ ٱنقَلَبْتُمْ عَلَىٰٓ أَعْقَٰبِكُمْ ۚ وَمَن يَنقَلِبْ عَلَىٰ عَقِبَيْهِ فَلَن يَضُرَّ ٱللَّهَ شَيْـًۭٔا ۗ وَسَيَجْزِى ٱللَّ",
+    "meal": "Muhammed ancak bir elçidir; ondan önce de elçiler gelip geçti. Şimdi o ölür ya da öldürülürse ökçeleriniz üzerinde geri mi döneceksiniz? Kim ökçeleri üzerinde geri dönerse Allah'a hiçbir zarar veremez. Allah şükredenleri"
+   },
+   {
+    "ayet": "10:22",
+    "kelime_ya_da_lemma": "شَّٰكِرِينَ",
+    "ar": "هُوَ ٱلَّذِى يُسَيِّرُكُمْ فِى ٱلْبَرِّ وَٱلْبَحْرِ ۖ حَتَّىٰٓ إِذَا كُنتُمْ فِى ٱلْفُلْكِ وَجَرَيْنَ بِهِم بِرِيحٍۢ طَيِّبَةٍۢ وَفَرِحُوا۟ بِهَا جَآءَتْهَا رِيحٌ عَاصِفٌۭ وَجَآءَهُمُ ٱلْمَوْجُ مِن كُلِّ مَكَانٍۢ وَظَن",
+    "meal": "Sizi karada ve denizde yürüten O'dur. Gemide olduğunuzda, hoş bir rüzgârla onları alıp götürdüğünde ve bununla sevindiklerinde, gemiye şiddetli bir rüzgâr gelir, her yandan dalga gelir ve kuşatıldıklarını sanırlar; işte "
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شكر|شَكُور",
+  "kok": "شكر",
+  "lemma": "شَكُور",
+  "n": 10,
+  "kok_karsiligi": "şükür",
+  "kok_adi": "şükür",
+  "kardes_lemmalar": {
+   "شَكَرَ": "şükretmek"
+  },
+  "ornekler": [
+   {
+    "ayet": "64:17",
+    "kelime_ya_da_lemma": "شَكُورٌ",
+    "ar": "إِن تُقْرِضُوا۟ ٱللَّهَ قَرْضًا حَسَنًۭا يُضَٰعِفْهُ لَكُمْ وَيَغْفِرْ لَكُمْ ۚ وَٱللَّهُ شَكُورٌ حَلِيمٌ",
+    "meal": "Allah'a güzel bir borç verirseniz, onu sizin için kat kat artırır ve sizi bağışlar. Allah karşılığını verendir, yumuşak davranandır."
+   },
+   {
+    "ayet": "14:5",
+    "kelime_ya_da_lemma": "شَكُورٍ",
+    "ar": "وَلَقَدْ أَرْسَلْنَا مُوسَىٰ بِـَٔايَٰتِنَآ أَنْ أَخْرِجْ قَوْمَكَ مِنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ وَذَكِّرْهُم بِأَيَّىٰمِ ٱللَّهِ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍۢ لِّكُلِّ صَبَّارٍۢ شَكُورٍۢ",
+    "meal": "Andolsun Mûsâ'yı âyetlerimizle gönderdik: Kavmini karanlıklardan aydınlığa çıkar ve onlara Allah'ın günlerini hatırlat. Çok sabreden ve çok şükreden herkes için bunda âyetler vardır."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شكر|شُكُور",
+  "kok": "شكر",
+  "lemma": "شُكُور",
+  "n": 2,
+  "kok_karsiligi": "şükür",
+  "kok_adi": "şükür",
+  "kardes_lemmalar": {
+   "شَكَرَ": "şükretmek"
+  },
+  "ornekler": [
+   {
+    "ayet": "25:62",
+    "kelime_ya_da_lemma": "شُكُورًا",
+    "ar": "وَهُوَ ٱلَّذِى جَعَلَ ٱلَّيْلَ وَٱلنَّهَارَ خِلْفَةًۭ لِّمَنْ أَرَادَ أَن يَذَّكَّرَ أَوْ أَرَادَ شُكُورًۭا",
+    "meal": "Öğüt almak ya da şükretmek isteyen için geceyi ve gündüzü birbiri ardınca kılan odur."
+   },
+   {
+    "ayet": "76:9",
+    "kelime_ya_da_lemma": "شُكُورًا",
+    "ar": "إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ ٱللَّهِ لَا نُرِيدُ مِنكُمْ جَزَآءًۭ وَلَا شُكُورًا",
+    "meal": "\"Biz sizi ancak Allah rızası için doyuruyoruz; sizden ne bir karşılık ne de bir teşekkür istiyoruz."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شكر|شُكْر",
+  "kok": "شكر",
+  "lemma": "شُكْر",
+  "n": 1,
+  "kok_karsiligi": "şükür",
+  "kok_adi": "şükür",
+  "kardes_lemmalar": {
+   "شَكَرَ": "şükretmek"
+  },
+  "ornekler": [
+   {
+    "ayet": "34:13",
+    "kelime_ya_da_lemma": "شُكْرًا",
+    "ar": "يَعْمَلُونَ لَهُۥ مَا يَشَآءُ مِن مَّحَٰرِيبَ وَتَمَٰثِيلَ وَجِفَانٍۢ كَٱلْجَوَابِ وَقُدُورٍۢ رَّاسِيَٰتٍ ۚ ٱعْمَلُوٓا۟ ءَالَ دَاوُۥدَ شُكْرًۭا ۚ وَقَلِيلٌۭ مِّنْ عِبَادِىَ ٱلشَّكُورُ",
+    "meal": "Ona dilediği şeyleri yaparlardı: yüksek mâbedler, heykeller, havuz gibi çanaklar ve yerinden oynamaz kazanlar. 'Ey Dâvûd ailesi, şükür olarak çalışın!' Kullarımdan pek azı çok şükredendir."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شكر|مَشْكُور",
+  "kok": "شكر",
+  "lemma": "مَشْكُور",
+  "n": 2,
+  "kok_karsiligi": "şükür",
+  "kok_adi": "şükür",
+  "kardes_lemmalar": {
+   "شَكَرَ": "şükretmek"
+  },
+  "ornekler": [
+   {
+    "ayet": "17:19",
+    "kelime_ya_da_lemma": "مَّشْكُورًا",
+    "ar": "وَمَنْ أَرَادَ ٱلْءَاخِرَةَ وَسَعَىٰ لَهَا سَعْيَهَا وَهُوَ مُؤْمِنٌۭ فَأُو۟لَٰٓئِكَ كَانَ سَعْيُهُم مَّشْكُورًۭا",
+    "meal": "Kim de âhireti ister ve mümin olarak ona yaraşır bir çaba gösterirse, işte onların çabası karşılık görür."
+   },
+   {
+    "ayet": "76:22",
+    "kelime_ya_da_lemma": "مَّشْكُورًا",
+    "ar": "إِنَّ هَٰذَا كَانَ لَكُمْ جَزَآءًۭ وَكَانَ سَعْيُكُم مَّشْكُورًا",
+    "meal": "Bu, sizin için bir karşılıktır; çabanız şükranla karşılanmıştır."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شكل|شاكِلَت",
+  "kok": "شكل",
+  "lemma": "شاكِلَت",
+  "n": 1,
+  "kok_karsiligi": "yaratılış, mizaç (şâkile); benzer, tür (şekl)",
+  "kok_adi": "yapı/mizaç (şâkile)",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "17:84",
+    "kelime_ya_da_lemma": "شَاكِلَتِ",
+    "ar": "قُلْ كُلٌّۭ يَعْمَلُ عَلَىٰ شَاكِلَتِهِۦ فَرَبُّكُمْ أَعْلَمُ بِمَنْ هُوَ أَهْدَىٰ سَبِيلًۭا",
+    "meal": "De ki: Herkes kendi yapısına göre iş görür. Kimin daha doğru yolda olduğunu Rabbiniz daha iyi bilir."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شكل|شَكْل",
+  "kok": "شكل",
+  "lemma": "شَكْل",
+  "n": 1,
+  "kok_karsiligi": "yaratılış, mizaç (şâkile); benzer, tür (şekl)",
+  "kok_adi": "yapı/mizaç (şâkile)",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "38:58",
+    "kelime_ya_da_lemma": "شَكْلِ",
+    "ar": "وَءَاخَرُ مِن شَكْلِهِۦٓ أَزْوَٰجٌ",
+    "meal": "Ve onun türünden başka çeşitler."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شمخ",
+  "kok_karsiligi": "yüksek, ulu (şâmix; 1 ayet)",
+  "kok_adi": "yüce/başı dik (dağlar)",
+  "lemmalar": {
+   "شامِخَة": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "77:27",
+    "kelime_ya_da_lemma": "شامِخَة",
+    "ar": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَٰمِخَٰتٍۢ وَأَسْقَيْنَٰكُم مَّآءًۭ فُرَاتًۭا",
+    "meal": "Orada yüksek, sabit dağlar yaptık ve size tatlı bir su içirdik."
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شمز",
+  "kok_karsiligi": "tiksinme, daralma (işmeezzet)",
+  "kok_adi": "tiksinip ürperme (iştimâzz)",
+  "lemmalar": {
+   "اشْمَأَزَّتْ": 1
+  },
+  "ornekler": [
+   {
+    "ayet": "39:45",
+    "kelime_ya_da_lemma": "اشْمَأَزَّتْ",
+    "ar": "وَإِذَا ذُكِرَ ٱللَّهُ وَحْدَهُ ٱشْمَأَزَّتْ قُلُوبُ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْءَاخِرَةِ ۖ وَإِذَا ذُكِرَ ٱلَّذِينَ مِن دُونِهِۦٓ إِذَا هُمْ يَسْتَبْشِرُونَ",
+    "meal": "Allah tek başına anıldığında âhirete inanmayanların kalpleri tiksinir; O'ndan başkaları anıldığında ise hemen sevinirler."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شنأ|شانِئ",
+  "kok": "شنأ",
+  "lemma": "شانِئ",
+  "n": 1,
+  "kok_karsiligi": "buğz, kin (şene'ân; şâni' — buğzeden; 3 ayet)",
+  "kok_adi": "kin/buğz (şeneân)",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "108:3",
+    "kelime_ya_da_lemma": "شَانِئَ",
+    "ar": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+    "meal": "Asıl ardı kesik olan, sana buğzedenin ta kendisidir."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شنأ|شَنَآن",
+  "kok": "شنأ",
+  "lemma": "شَنَآن",
+  "n": 2,
+  "kok_karsiligi": "buğz, kin (şene'ân; şâni' — buğzeden; 3 ayet)",
+  "kok_adi": "kin/buğz (şeneân)",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "5:2",
+    "kelime_ya_da_lemma": "شَنَـَٔانُ",
+    "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُحِلُّوا۟ شَعَٰٓئِرَ ٱللَّهِ وَلَا ٱلشَّهْرَ ٱلْحَرَامَ وَلَا ٱلْهَدْىَ وَلَا ٱلْقَلَٰٓئِدَ وَلَآ ءَآمِّينَ ٱلْبَيْتَ ٱلْحَرَامَ يَبْتَغُونَ فَضْلًۭا مِّن رَّبِّهِمْ وَرِضْوَٰنًۭا",
+    "meal": "Ey iman edenler! Allah'ın nişanlarını, haram ayı, kurbanlığı, gerdanlıkları ve Rablerinden lütuf ve hoşnutluk arayarak Haram Ev'e yönelenleri helâl saymayın. İhramdan çıktığınızda avlanın. Sizi Haram Mescid'den alıkoyduk"
+   },
+   {
+    "ayet": "5:8",
+    "kelime_ya_da_lemma": "شَنَـَٔانُ",
+    "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إ",
+    "meal": "Ey iman edenler! Allah için adaleti ayakta tutanlar, adaletle tanıklık edenler olun. Bir kavme duyduğunuz kin sizi adaletsizliğe sürüklemesin. Adaletli olun; bu takvâya daha yakındır. Allah'tan sakının. Şüphesiz Allah ya"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شهب|شُهُب",
+  "kok": "شهب",
+  "lemma": "شُهُب",
+  "n": 1,
+  "kok_karsiligi": "alev, kor parçası (şihâb)",
+  "kok_adi": "alev topu/şihâb",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "72:8",
+    "kelime_ya_da_lemma": "شُهُبًا",
+    "ar": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَٰهَا مُلِئَتْ حَرَسًۭا شَدِيدًۭا وَشُهُبًۭا",
+    "meal": "Biz göğe dokunduk; onu sıkı bekçilerle ve alevlerle doldurulmuş bulduk."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شهب|شِهاب",
+  "kok": "شهب",
+  "lemma": "شِهاب",
+  "n": 4,
+  "kok_karsiligi": "alev, kor parçası (şihâb)",
+  "kok_adi": "alev topu/şihâb",
+  "kardes_lemmalar": {},
+  "ornekler": [
+   {
+    "ayet": "27:7",
+    "kelime_ya_da_lemma": "شِهَابٍ",
+    "ar": "إِذْ قَالَ مُوسَىٰ لِأَهْلِهِۦٓ إِنِّىٓ ءَانَسْتُ نَارًۭا سَـَٔاتِيكُم مِّنْهَا بِخَبَرٍ أَوْ ءَاتِيكُم بِشِهَابٍۢ قَبَسٍۢ لَّعَلَّكُمْ تَصْطَلُونَ",
+    "meal": "Hani Mûsâ ailesine demişti: Ben bir ateş gördüm; size ondan bir haber getireceğim ya da bir kor parçası getireceğim, belki ısınırsınız."
+   },
+   {
+    "ayet": "72:9",
+    "kelime_ya_da_lemma": "شِهَابًا",
+    "ar": "وَأَنَّا كُنَّا نَقْعُدُ مِنْهَا مَقَٰعِدَ لِلسَّمْعِ ۖ فَمَن يَسْتَمِعِ ٱلْءَانَ يَجِدْ لَهُۥ شِهَابًۭا رَّصَدًۭا",
+    "meal": "Biz onda dinlemek için oturma yerlerine otururduk; şimdi kim dinlerse kendisini gözetleyen bir alev bulur."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شهد|أَشْهَدَ",
+  "kok": "شهد",
+  "lemma": "أَشْهَدَ",
+  "n": 7,
+  "kok_karsiligi": "şahitlik",
+  "kok_adi": "şahitlik/şehâdet",
+  "kardes_lemmalar": {
+   "شاهِد": "şahit (olan)",
+   "شَهادَة": "şahitlik; görünen âlem",
+   "شَهِدَ": "şahitlik etmek; hazır bulunmak",
+   "شَهِيد": "şahit"
+  },
+  "ornekler": [
+   {
+    "ayet": "4:6",
+    "kelime_ya_da_lemma": "أَشْهِدُ",
+    "ar": "وَٱبْتَلُوا۟ ٱلْيَتَٰمَىٰ حَتَّىٰٓ إِذَا بَلَغُوا۟ ٱلنِّكَاحَ فَإِنْ ءَانَسْتُم مِّنْهُمْ رُشْدًۭا فَٱدْفَعُوٓا۟ إِلَيْهِمْ أَمْوَٰلَهُمْ ۖ وَلَا تَأْكُلُوهَآ إِسْرَافًۭا وَبِدَارًا أَن يَكْبَرُوا۟ ۚ وَمَن كَانَ غَنِيًّ",
+    "meal": "Yetimleri nikâh çağına erişinceye kadar sınayın; onlarda bir olgunluk sezerseniz mallarını kendilerine verin. Büyüyecekler diye o malları israfla ve aceleyle yemeyin. Zengin olan iffetle uzak dursun; yoksul olan da uygun"
+   },
+   {
+    "ayet": "2:282",
+    "kelime_ya_da_lemma": "أَشْهِدُ",
+    "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍۢ مُّسَمًّۭى فَٱكْتُبُوهُ ۚ وَلْيَكْتُب بَّيْنَكُمْ كَاتِبٌۢ بِٱلْعَدْلِ ۚ وَلَا يَأْبَ كَاتِبٌ أَن يَكْتُبَ كَمَا عَلَّمَهُ ٱللَّهُ ۚ فَلْيَكْت",
+    "meal": "Ey inananlar, adı konmuş bir süreye kadar birbirinize borçlandığınızda onu yazın. Aranızda bir kâtip adaletle yazsın. Kâtip, Allah'ın ona öğrettiği gibi yazmaktan kaçınmasın; yazsın. Üzerinde hak olan yazdırsın, Rabbi Al"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شهد|اسْتَشْهِدُ",
+  "kok": "شهد",
+  "lemma": "اسْتَشْهِدُ",
+  "n": 2,
+  "kok_karsiligi": "şahitlik",
+  "kok_adi": "şahitlik/şehâdet",
+  "kardes_lemmalar": {
+   "شاهِد": "şahit (olan)",
+   "شَهادَة": "şahitlik; görünen âlem",
+   "شَهِدَ": "şahitlik etmek; hazır bulunmak",
+   "شَهِيد": "şahit"
+  },
+  "ornekler": [
+   {
+    "ayet": "2:282",
+    "kelime_ya_da_lemma": "ٱسْتَشْهِدُ",
+    "ar": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍۢ مُّسَمًّۭى فَٱكْتُبُوهُ ۚ وَلْيَكْتُب بَّيْنَكُمْ كَاتِبٌۢ بِٱلْعَدْلِ ۚ وَلَا يَأْبَ كَاتِبٌ أَن يَكْتُبَ كَمَا عَلَّمَهُ ٱللَّهُ ۚ فَلْيَكْت",
+    "meal": "Ey inananlar, adı konmuş bir süreye kadar birbirinize borçlandığınızda onu yazın. Aranızda bir kâtip adaletle yazsın. Kâtip, Allah'ın ona öğrettiği gibi yazmaktan kaçınmasın; yazsın. Üzerinde hak olan yazdırsın, Rabbi Al"
+   },
+   {
+    "ayet": "4:15",
+    "kelime_ya_da_lemma": "ٱسْتَشْهِدُ",
+    "ar": "وَٱلَّٰتِى يَأْتِينَ ٱلْفَٰحِشَةَ مِن نِّسَآئِكُمْ فَٱسْتَشْهِدُوا۟ عَلَيْهِنَّ أَرْبَعَةًۭ مِّنكُمْ ۖ فَإِن شَهِدُوا۟ فَأَمْسِكُوهُنَّ فِى ٱلْبُيُوتِ حَتَّىٰ يَتَوَفَّىٰهُنَّ ٱلْمَوْتُ أَوْ يَجْعَلَ ٱللَّهُ لَهُنَّ سَب",
+    "meal": "Kadınlarınızdan hayâsızlık yapanlara karşı aranızdan dört tanık getirin. Tanıklık ederlerse, ölüm onları alıncaya ya da Allah onlara bir yol açıncaya kadar onları evlerde tutun."
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شهد|مَشْهَد",
+  "kok": "شهد",
+  "lemma": "مَشْهَد",
+  "n": 1,
+  "kok_karsiligi": "şahitlik",
+  "kok_adi": "şahitlik/şehâdet",
+  "kardes_lemmalar": {
+   "شاهِد": "şahit (olan)",
+   "شَهادَة": "şahitlik; görünen âlem",
+   "شَهِدَ": "şahitlik etmek; hazır bulunmak",
+   "شَهِيد": "şahit"
+  },
+  "ornekler": [
+   {
+    "ayet": "19:37",
+    "kelime_ya_da_lemma": "مَّشْهَدِ",
+    "ar": "فَٱخْتَلَفَ ٱلْأَحْزَابُ مِنۢ بَيْنِهِمْ ۖ فَوَيْلٌۭ لِّلَّذِينَ كَفَرُوا۟ مِن مَّشْهَدِ يَوْمٍ عَظِيمٍ",
+    "meal": "Gruplar aralarında ayrılığa düştüler. Büyük bir günün görüleceği yerden dolayı, inkâr edenlerin vay hâline!"
+   }
+  ]
+ },
+ {
+  "tur": "lemma",
+  "anahtar": "شهد|مَشْهُود",
+  "kok": "شهد",
+  "lemma": "مَشْهُود",
+  "n": 3,
+  "kok_karsiligi": "şahitlik",
+  "kok_adi": "şahitlik/şehâdet",
+  "kardes_lemmalar": {
+   "شاهِد": "şahit (olan)",
+   "شَهادَة": "şahitlik; görünen âlem",
+   "شَهِدَ": "şahitlik etmek; hazır bulunmak",
+   "شَهِيد": "şahit"
+  },
+  "ornekler": [
+   {
+    "ayet": "11:103",
+    "kelime_ya_da_lemma": "مَّشْهُودٌ",
+    "ar": "إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لِّمَنْ خَافَ عَذَابَ ٱلْءَاخِرَةِ ۚ ذَٰلِكَ يَوْمٌۭ مَّجْمُوعٌۭ لَّهُ ٱلنَّاسُ وَذَٰلِكَ يَوْمٌۭ مَّشْهُودٌۭ",
+    "meal": "Âhiret azabından korkan için bunda bir işaret vardır. O, insanların toplanacağı bir gündür; o, tanık olunacak bir gündür."
+   },
+   {
+    "ayet": "85:3",
+    "kelime_ya_da_lemma": "مَشْهُودٍ",
+    "ar": "وَشَاهِدٍۢ وَمَشْهُودٍۢ",
+    "meal": "tanıklık edene ve tanıklık edilene,"
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شهر",
+  "kok_karsiligi": "ay, şehir",
+  "kok_adi": "ay (takvim)",
+  "lemmalar": {
+   "شَهْر": 17
+  },
+  "ornekler": [
+   {
+    "ayet": "97:3",
+    "kelime_ya_da_lemma": "شَهْر",
+    "ar": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌۭ مِّنْ أَلْفِ شَهْرٍۢ",
+    "meal": "Kadir gecesi bin aydan hayırlıdır."
+   },
+   {
+    "ayet": "46:15",
+    "kelime_ya_da_lemma": "شَهْر",
+    "ar": "وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ إِحْسَٰنًا ۖ حَمَلَتْهُ أُمُّهُۥ كُرْهًۭا وَوَضَعَتْهُ كُرْهًۭا ۖ وَحَمْلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهْرًا ۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةًۭ قَالَ ر",
+    "meal": "İnsana anne babasına iyilik etmesini tavsiye ettik. Annesi onu zorlukla taşıdı ve zorlukla doğurdu. Onun taşınması ve sütten kesilmesi otuz aydır. Nihayet olgunluk çağına erip kırk yaşına varınca dedi ki: Rabbim, bana ve"
+   },
+   {
+    "ayet": "34:12",
+    "kelime_ya_da_lemma": "شَهْر",
+    "ar": "وَلِسُلَيْمَٰنَ ٱلرِّيحَ غُدُوُّهَا شَهْرٌۭ وَرَوَاحُهَا شَهْرٌۭ ۖ وَأَسَلْنَا لَهُۥ عَيْنَ ٱلْقِطْرِ ۖ وَمِنَ ٱلْجِنِّ مَن يَعْمَلُ بَيْنَ يَدَيْهِ بِإِذْنِ رَبِّهِۦ ۖ وَمَن يَزِغْ مِنْهُمْ عَنْ أَمْرِنَا نُذِقْهُ مِنْ ",
+    "meal": "Süleyman'a da rüzgârı (verdik): sabah gidişi bir aylık, akşam dönüşü bir aylık (yoldu). Ona erimiş bakır pınarını akıttık. Cinlerden de Rabbinin izniyle onun önünde çalışanlar vardı; onlardan kim emrimizden saparsa ona a"
+   }
+  ]
+ },
+ {
+  "tur": "kok",
+  "kok": "شهق",
+  "kok_karsiligi": "hıçkırık, inleme (şehîk)",
+  "kok_adi": "hıçkırıklı feryat/nefes çekişi",
+  "lemmalar": {
+   "شَهِيق": 2
+  },
+  "ornekler": [
+   {
+    "ayet": "11:106",
+    "kelime_ya_da_lemma": "شَهِيق",
+    "ar": "فَأَمَّا ٱلَّذِينَ شَقُوا۟ فَفِى ٱلنَّارِ لَهُمْ فِيهَا زَفِيرٌۭ وَشَهِيقٌ",
+    "meal": "Bedbaht olanlar ateştedir; orada onların iniltisi ve hıçkırığı vardır."
+   },
+   {
+    "ayet": "67:7",
+    "kelime_ya_da_lemma": "شَهِيق",
+    "ar": "إِذَآ أُلْقُوا۟ فِيهَا سَمِعُوا۟ لَهَا شَهِيقًۭا وَهِىَ تَفُورُ",
+    "meal": "Oraya atıldıklarında, o kaynayıp dururken onun derin bir uğultusunu işitirler."
+   }
+  ]
+ }
+]

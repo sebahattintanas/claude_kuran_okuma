@@ -112,7 +112,8 @@
    "tarih": "2026-12-06",
    "okuyan": "Claude (bağlam + meal; ciktilar/o2_rab_orneklem.txt)",
    "ust_sinir": "0/100 → %95 üst sınır ≈ %3 (üçler kuralı) → kalan 965'te en çok ≈ 29 kaçmış token; ajan turu tetiklenmedi"
-  }
+  },
+  "ek_55o": "6:76-78 gonderge2='iddia' (3 token). Allah dışı sayısı: 8 → 11 (duyarlılık kolunda gonderge2 önceliklidir). Aday 181/206/211 sûre 9-12'ye bakar, etkilenmez."
  },
  "1:2:3": {
   "gonderge": "allah",
@@ -628,11 +629,15 @@
  },
  "6:76:9": {
   "gonderge": "allah",
-  "kaynak": "ön tarama"
+  "kaynak": "ön tarama",
+  "gonderge2": "iddia",
+  "gonderge2_neden": "md. 55o (bağımsız denetim düzeltmesi): İbrâhîm'in yıldız / ay / güneş için 'hâzâ rabbî' sözü; gönderge Allah değil. Ön tarama 'allah' demişti (korunur)."
  },
  "6:77:7": {
   "gonderge": "allah",
-  "kaynak": "ön tarama"
+  "kaynak": "ön tarama",
+  "gonderge2": "iddia",
+  "gonderge2_neden": "md. 55o (bağımsız denetim düzeltmesi): İbrâhîm'in yıldız / ay / güneş için 'hâzâ rabbî' sözü; gönderge Allah değil. Ön tarama 'allah' demişti (korunur)."
  },
  "6:77:14": {
   "gonderge": "allah",
@@ -640,7 +645,9 @@
  },
  "6:78:7": {
   "gonderge": "allah",
-  "kaynak": "ön tarama"
+  "kaynak": "ön tarama",
+  "gonderge2": "iddia",
+  "gonderge2_neden": "md. 55o (bağımsız denetim düzeltmesi): İbrâhîm'in yıldız / ay / güneş için 'hâzâ rabbî' sözü; gönderge Allah değil. Ön tarama 'allah' demişti (korunur)."
  },
  "6:80:17": {
   "gonderge": "allah",

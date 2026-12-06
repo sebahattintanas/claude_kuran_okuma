@@ -48,7 +48,7 @@ for k, kay in E.items():
     if len(refs) < 3: refs = refs + [r for r in ara(k, kay) if r not in refs]
     items.append({'anahtar': k, 'kayitlar': kay, 'mealler': {r: MEAL[r][1] for r in refs if r in MEAL}})
 items.sort(key=lambda x: x['anahtar'])
-base = '/home/claude/e2_tur'; os.makedirs(base, exist_ok=True)
+base = os.environ.get('TUR_DIZIN') or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'e2_tur')  # md. 55o: depo kardeşi dizin; os.makedirs(base, exist_ok=True)
 P = [items[i:i + 25] for i in range(0, len(items), 25)]
 for i, p in enumerate(P, 1):
     d = '%s/parti_%02d' % (base, i); os.makedirs(d, exist_ok=True)

@@ -2,7 +2,7 @@
 
 Bunlar morfoloji HATASI değil, ölçüm tanımının sınırları. Her biri tek tek karara bağlanmadı (kullanıcı kararı "A"):
 ilgili bir analiz bu alanı kullanırsa, o analiz notta yazan duyarlılık kolunu taşır. Morfoloji hataları ayrı:
-`tablolar/morph_duzeltme.json` (26 kayıt).
+`tablolar/morph_duzeltme.json` (26 kayıt; md. 55k ile 30 — 4:171, 5:77 تغلوا 2D → 2MP).
 
 | # | fark | ne sayılıyor / ne kaçıyor | kullanan analizde gereken | kaynak |
 |---|---|---|---|---|

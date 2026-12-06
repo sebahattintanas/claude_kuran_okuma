@@ -894,3 +894,29 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       (ters sıra c6b8813 → 1d0fad1 → de3d36a, satır düzeyinde): 484 satır geri (R2 341, E1/2 25, E1 thumme 118), 342 ◇ satırı korundu,
       eşleşme hatası 0; günlük `ciktilar/e_geri_al_gunluk.json`. ◇ satırlarında eski biçim kalmadı (0). 55a / 55b / 55j metinleri
       yerinde bırakıldı; kapsamları bu maddeyle daraltılmış sayılır.
+    - **(o) Denetim sonrası 2 — mekanik düzeltmeler — kullanıcı: "a" (hepsi).**
+      1. Meal (`betikler/e_denetim_meal.py`, `tablolar/e_denetim_meal.json`; 16 ayet): 55g yayılımının bıraktığı 13 ek uyumu hatası
+         (10:40, 11:53, 16:72, 21:30, 28:44, 2:260, 2:282, 2:285, 2:75, 43:19, 47:3, 66:11; 'da/mı' → 'de/mi'); 7:30 'bölüğe' →
+         'bölüğü'; 5:38 asılı tamlayan ('hırsız kadın:'); 20:123 جميعا karşılığı ('İkiniz birlikte'); 28:35 dördüncü ikil
+         ('ikinize uyanlar'). Korpus geneli ünlü uyumu taraması (ince ünlülü sözcük + da / mı): kalan 0. 55g'deki "çekim hatası yok"
+         ifadesi yanlıştı (kuru örneklem 38 kayıt bu hataları kapsamıyordu).
+      2. gloss2: `kok_lemma_turkce.json`'da kaynağı kok_tek_lemma olan 5 lemmaya `karsilik2` (eski `karsilik` korunur): عام 'yıl',
+         بهيمة 'dört ayaklı hayvan', فتيل 'kıl kadar', يتمطى 'gerinerek yürüme', جبت güncel kök metni. `tablolar/gloss2_v2.json`
+         (`betikler/o10_gloss2_v2.py`, indent=1; sınamalar geçti): gloss2'den 17 token farklı. `gloss2.json` değişmedi.
+      3. Belge: liste K1 '88 satır' → 90; `esma_kural_onay.json` nime_ovuleni'ye `kapsam_ek_55o` (22:78:42, 22:78:44 — aynı kural adı,
+         md. 50g yalnız 3:173:17'yi anmıştı); OLCUM_FARKLARI morph_duzeltme 26 → 30; `ESKI_KATMANLAR.md` §3 (kapanış: sûre 9–22 ve 25;
+         23–24'te kapanış anahtarı yok) ve §4 (`_sikistirilmis_eski` mercek_kayit.json'da canlı, 293 not); `rab_gonderge.json`
+         6:76:9, 6:77:7, 6:78:7 `gonderge2: iddia` (İbrâhîm'in 'hâzâ rabbî'si; Allah dışı 8 → 11; aday 181/206/211 etkilenmez);
+         `mecrur_ilgi_aktoru.json` `_meta.denetim_55o` (izafet gürültüsü ≈ %25, tekil ≈ %57; 54q'daki ~%13 düşük tahmin);
+         aday 119'a `O1_kaynak_duzeltme_55o` (54b'deki "kaynak bulunamadı" abartılı: bulgu_allah_ekseni_dikey.json ve 1:1 atfı);
+         `o6_cipa_ozet.json` 2321 / 2323 notu; `tablolar/e4e_ikil_tarama.json` (55k'de okunan 61: değişen 37, dokunulmayan 22
+         gerekçeli, morph hatası 2). Sayı düzeltmeleri (eski maddeler yerinde bırakıldı): 54h "14 kök-olmayan anahtar" → 12;
+         55g atlanan 35 inan'ın 12'si أمن (مؤمنة / إيمان lemma koşulu dışında — ayrı karar). Defterde yerinde yapılmış iki düzeltme
+         kayda geçer: 52m teveffî '0 token' → '25 token' (0a080c5), 54n emin değil 43 → 54 (08242bc).
+      4. Araç: `boyut_denetim.py` `git ls-files -z` (Türkçe / Arapça adlı dosyalar atlanıyordu; 55 MB `büyük.bin` sınaması çıkış 1),
+         birimler MiB (`okuma_metni.json` 39,2 MiB, eşik 40 MiB); `o7_morph_duzeltme.py` 55k'nin 4 kaydını üretiyor (çıktı birebir
+         aynı, 30 kayıt); ajan turlarının ham girdi + çıktı aynası `tablolar/{o9,e2,e4,e4b}_tur/kaynak/` (girdi.json, cikti.json,
+         yaz.py, TALIMAT); birleştirme betikleri buradan okur (`TUR_DIZIN` ile değiştirilebilir), girdi betikleri depo kardeşi
+         dizine yazar; `o5_nakarat_adaylar.py` REPO ve modül yolu betikten (cwd koşulu sürüyor: modüller morph.txt'yi cwd'den okur;
+         çıktı birebir aynı). Kayıp: E4 ilk turun girdi üreticisi (160 karakter kesiği) hiçbir yerde yok — 55e'nin kesik girdileri
+         aynada duruyor.

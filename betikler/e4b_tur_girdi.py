@@ -28,7 +28,7 @@ for i, n in enumerate(kesik, 1):
         if m: refs = ['%s:%d' % (m[1], a) for a in range(int(m[2]), int(m[3]) + 1)]
     items.append({'anahtar': 'E4B-%03d' % i, 'kayitlar': ['MADDE: ' + n, 'BAĞLAM (kaynak satırdan, madde çevresi): ' + bag],
                   'kaynak': os.path.basename(f), 'mealler': {r: MEAL[r] for r in refs[:10] if r in MEAL}})
-base = '/home/claude/e4b_tur'; os.makedirs(base, exist_ok=True)
+base = os.environ.get('TUR_DIZIN') or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'e4b_tur')  # md. 55o: depo kardeşi dizin; os.makedirs(base, exist_ok=True)
 P = [items[i:i + 19] for i in range(0, len(items), 19)]
 for i, p in enumerate(P, 1):
     d = '%s/parti_%02d' % (base, i); os.makedirs(d, exist_ok=True)

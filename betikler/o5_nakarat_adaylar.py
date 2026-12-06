@@ -3,11 +3,12 @@
 (KARARLAR md. 54i, 2026-12-06, kullanıcı "A"). Eski sayılar korunur; yeniler adaylara 'O5_yeni_alanlar' alanı olarak yazılır.
 Yeni alanlar: nakarat3 (defter, 'tam'), esit2 (defter), esmâ = e_el 'ilahi' (esma_el.KARAR), mühür = Ek B kuralı
 (son üç içerik ismi içinde set lemması + e_el ilahi; ek435_B.py §2 ile birebir). Yıldız sayıları md. 54d gereği kanıt değil.
-Çalıştırma: cwd = /home/claude/calisma (esma_suzgec, esma_el ve girdileri orada)."""
+Çalıştırma: cwd = modül girdilerinin (morph.txt vb.) durduğu çalışma dizini (ör. /home/claude/calisma). md. 55o: modüller ve REPO artık
+betiğin yerinden bulunur; esma_suzgec / esma_el cwd'den göreli dosya okuduğu için cwd koşulu sürer (bilinen sınır)."""
 import os, sys, json, collections
-sys.path.insert(0, os.getcwd())
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # md. 55o: modüller betikler/ içinde (calisma kopyalarıyla birebir)
 import esma_suzgec as z, esma_el
-REPO = '/home/claude/k'
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # md. 55o: sabit yol kaldırıldı
 ISLEV7 = {'PRON', 'DEM', 'REL', 'T', 'LOC', 'COND', 'INTG'}
 MUHUR = collections.defaultdict(list)
 for (s, a), ay in z.W.items():

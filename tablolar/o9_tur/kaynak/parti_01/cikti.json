@@ -1,0 +1,319 @@
+{
+ "lemma": {
+  "أبو|أَبَوان": {
+   "karsilik": "ana baba, ebeveyn",
+   "emin": true
+  },
+  "أثم|آثِم": {
+   "karsilik": "günahkâr",
+   "emin": true
+  },
+  "أثم|أَثام": {
+   "karsilik": "günahın cezası, vebal",
+   "emin": true
+  },
+  "أثم|أَثِيم": {
+   "karsilik": "çok günahkâr",
+   "emin": true
+  },
+  "أثم|تَأْثِيم": {
+   "karsilik": "günaha sokma",
+   "emin": true
+  },
+  "أجر|اسْتَأْجَرْ": {
+   "karsilik": "ücretle tutmak (X)",
+   "emin": true
+  },
+  "أجر|تَأْجُرَ": {
+   "karsilik": "ücretle çalışmak",
+   "emin": true
+  },
+  "أحد|إِحْدَى": {
+   "karsilik": "biri (dişil), bir tanesi",
+   "emin": true
+  },
+  "أخو|أُخْت": {
+   "karsilik": "kız kardeş",
+   "emin": true
+  },
+  "أخو|إِخْوَة": {
+   "karsilik": "kardeşler",
+   "emin": true
+  },
+  "أدي|أَداء": {
+   "karsilik": "ödeme, edâ",
+   "emin": true
+  },
+  "أدي|يُؤَدِّ": {
+   "karsilik": "ödemek, teslim etmek (II)",
+   "emin": true
+  },
+  "أذي|أَذًى": {
+   "karsilik": "eziyet, incitme",
+   "emin": true
+  },
+  "أذي|أُوذِيَ": {
+   "karsilik": "incitmek, eziyet etmek (IV)",
+   "emin": true
+  },
+  "أرب|إِرْبَة": {
+   "karsilik": "ihtiyaç, (cinsel) arzu",
+   "emin": true
+  },
+  "أرب|مَآرِب": {
+   "karsilik": "ihtiyaçlar, işler",
+   "emin": true
+  },
+  "أزر|آزَرَ": {
+   "karsilik": "desteklemek, güçlendirmek (III)",
+   "emin": true
+  },
+  "أزر|أَزْر": {
+   "karsilik": "bel, sırt; güç",
+   "emin": true
+  },
+  "أزز|أَزّ": {
+   "karsilik": "kışkırtma, dürtme",
+   "emin": true
+  },
+  "أزز|تَؤُزُّ": {
+   "karsilik": "kışkırtmak, dürtmek",
+   "emin": true
+  },
+  "أزف|آزِفَة": {
+   "karsilik": "yaklaşan (kıyamet)",
+   "emin": true
+  },
+  "أزف|أَزِفَتِ": {
+   "karsilik": "yaklaşmak",
+   "emin": true
+  },
+  "أسف|آسَفُ": {
+   "karsilik": "öfkelendirmek (IV)",
+   "emin": true
+  },
+  "أسف|أَسَف": {
+   "karsilik": "üzüntü, esef",
+   "emin": true
+  },
+  "أسف|أَسِف": {
+   "karsilik": "üzgün, kederli",
+   "emin": true
+  },
+  "أفل|آفِل": {
+   "karsilik": "batan",
+   "emin": true
+  },
+  "أفل|أَفَلَ": {
+   "karsilik": "batmak",
+   "emin": true
+  },
+  "أكل|آكِل": {
+   "karsilik": "yiyen",
+   "emin": true
+  },
+  "أكل|أَكّال": {
+   "karsilik": "çok yiyen",
+   "emin": true
+  },
+  "أكل|أَكْل": {
+   "karsilik": "yeme, yiyiş",
+   "emin": true
+  },
+  "أكل|أُكُل": {
+   "karsilik": "yemiş, ürün",
+   "emin": true
+  },
+  "أكل|مَأْكُول": {
+   "karsilik": "yenmiş",
+   "emin": true
+  },
+  "ألم|يَأْلَمُ": {
+   "karsilik": "acı çekmek",
+   "emin": true
+  },
+  "أنث|أُنثَيَيْن": {
+   "karsilik": "iki dişi",
+   "emin": true
+  },
+  "أوب|أَوّاب": {
+   "karsilik": "çok dönen, Allah'a yönelen",
+   "emin": true
+  },
+  "أوب|أَوِّبِ": {
+   "karsilik": "birlikte tesbih etmek (II)",
+   "emin": false
+  },
+  "أوب|إِياب": {
+   "karsilik": "dönüş",
+   "emin": true
+  },
+  "أوب|مَآب": {
+   "karsilik": "dönüş yeri, varılacak yer",
+   "emin": true
+  },
+  "أوي|آوَى": {
+   "karsilik": "barındırmak, yerleştirmek (IV)",
+   "emin": true
+  },
+  "أوي|أَوَى": {
+   "karsilik": "sığınmak",
+   "emin": true
+  },
+  "بتل|تَبَتَّلْ": {
+   "karsilik": "bütünüyle yönelmek (V)",
+   "emin": true
+  },
+  "بتل|تَبْتِيل": {
+   "karsilik": "bütünüyle yöneliş",
+   "emin": true
+  },
+  "بخس|بَخْس": {
+   "karsilik": "eksik, değersiz; eksiltme",
+   "emin": true
+  },
+  "بخس|يَبْخَسْ": {
+   "karsilik": "eksiltmek, eksik vermek",
+   "emin": true
+  },
+  "بخل|بَخِلَ": {
+   "karsilik": "cimrilik etmek",
+   "emin": true
+  },
+  "بخل|بُخْل": {
+   "karsilik": "cimrilik",
+   "emin": true
+  },
+  "بدأ|بَدَأَ": {
+   "karsilik": "başlamak, başlatmak",
+   "emin": true
+  },
+  "بدأ|يُبْدِئُ": {
+   "karsilik": "ilk kez yaratmak (IV)",
+   "emin": true
+  },
+  "بدع|ابْتَدَعُ": {
+   "karsilik": "uydurmak, icat etmek (VIII)",
+   "emin": true
+  },
+  "بدع|بَدِيع": {
+   "karsilik": "örneksiz yaratan",
+   "emin": true
+  },
+  "بدع|بِدْع": {
+   "karsilik": "ilk, yeni görülen",
+   "emin": true
+  },
+  "بدل|اسْتِبْدال": {
+   "karsilik": "yerine başkasını alma",
+   "emin": true
+  },
+  "بدل|بَدَل": {
+   "karsilik": "bedel, karşılık",
+   "emin": true
+  },
+  "بدل|تَبْدِيل": {
+   "karsilik": "değiştirme, değişme",
+   "emin": true
+  },
+  "بدل|مُبَدِّل": {
+   "karsilik": "değiştiren",
+   "emin": true
+  },
+  "بدل|يَتَبَدَّلِ": {
+   "karsilik": "değişik almak, takas etmek (V)",
+   "emin": true
+  },
+  "بدل|يَسْتَبْدِلْ": {
+   "karsilik": "yerine başkasını getirmek (X)",
+   "emin": true
+  },
+  "بدل|يُبْدِلَ": {
+   "karsilik": "yerine vermek (IV)",
+   "emin": true
+  }
+ },
+ "kok": {
+  "أبد": {
+   "eksik": false
+  },
+  "أتي": {
+   "eksik": true,
+   "oneri": "verme, vermek (âtâ, IV)",
+   "gerekce": "آتَى (240 token) 'vermek' anlamında; ör. 23:60 'verdiklerini verirler'"
+  },
+  "أثر": {
+   "eksik": true,
+   "oneri": "iz, eser",
+   "gerekce": "أَثَر (14 token) 'iz'; ör. 20:84 'izimin üzerindeler', 43:23"
+  },
+  "أخر": {
+   "eksik": true,
+   "oneri": "son, sonraki (âhir); başka, diğer (âhar)",
+   "gerekce": "آخِر (153) 'son/âhiret' ör. 9:18 'âhiret günü'; آخَر (68) 'diğer, başka'"
+  },
+  "أدي": {
+   "eksik": false
+  },
+  "أرك": {
+   "eksik": false
+  },
+  "أزر": {
+   "eksik": false
+  },
+  "أزز": {
+   "eksik": false
+  },
+  "أزف": {
+   "eksik": false
+  },
+  "أسو": {
+   "eksik": false
+  },
+  "أشر": {
+   "eksik": false
+  },
+  "أصل": {
+   "eksik": false
+  },
+  "أفف": {
+   "eksik": false
+  },
+  "أفل": {
+   "eksik": false
+  },
+  "أله": {
+   "eksik": false
+  },
+  "أمو": {
+   "eksik": false
+  },
+  "أنس": {
+   "eksik": true,
+   "oneri": "görmek, sezmek (ânese, IV); alışmak, izin istemek (iste'nese)",
+   "gerekce": "آنَسَ (4 token) 'uzaktan görmek, sezmek' (ör. Mûsâ'nın ateşi görmesi); تَسْتَأْنِسُ 24:27"
+  },
+  "أني": {
+   "eksik": true,
+   "oneri": "kaynar, kızgın (âniye, ân)",
+   "gerekce": "آنِيَة (2) 88:5 'kaynar bir pınar'; آن (1) 'kaynar su' — 'vakit' anlamına girmiyor"
+  },
+  "أوي": {
+   "eksik": false
+  },
+  "أيم": {
+   "eksik": false
+  },
+  "بأس": {
+   "eksik": true,
+   "oneri": "ne kötü (bi'se); üzülme (ibtie's)",
+   "gerekce": "بِئْسَ (39 token) yergi fiili 'ne kötü', ör. 2:93, 58:8; تَبْتَئِسْ (2) 'üzülme'"
+  },
+  "بخس": {
+   "eksik": false
+  },
+  "بدر": {
+   "eksik": false
+  }
+ }
+}

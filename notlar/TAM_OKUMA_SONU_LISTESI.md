@@ -18,7 +18,7 @@ bir kısmı karara (K) bağlıdır.
 
 ### K1. Esmâ kural adları (onaya açık)
 **Durum (2026-12-06):** kararlar `KARARLAR_okuma_sonu.md` md. 1-8 (2026-12-04) ve md. 50 (2026-12-06). Açık kalan yok — K1 TAMAM (md. 50h, 50i).
-`betikler/esma_el.py`'de 'onaya açık' notlu 88 satır var. Kapalı listeye alınıp alınmayacakları sorulacak:
+`betikler/esma_el.py`'de 'onaya açık' notlu 90 satır var (denetimde 88 yazılıydı; md. 55o). Kapalı listeye alınıp alınmayacakları sorulacak:
 
 | Kural adı | Kaynak |
 |---|---|

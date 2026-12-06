@@ -31,7 +31,12 @@ for t, n in [('3:176:1:2', "'lâ yahzunke'"), ('3:180:1:2', "'lâ yahsebenne'"),
 ekle('3:164:19:2', 'COND|', 'EMPH|', "'ve in kânû min qablu' — muhaffefe in (şart değil)", 'devir_3_179 md. 7')
 # 5. REM → CONJ
 ekle('4:171:20:1', 'REM|', 'CONJ|', "'ve kelimetuhû' rasûl'e atıf", 'md. 52i')
+# 6. lâ tağlû 2D → 2MP (md. 55k; md. 55o: elle eklenmişti, betiğe alındı — yeniden koşuda silinmesin)
+for a, w in [('4:171', 4), ('5:77', 5)]:
+    ekle('%s:%d:1' % (a, w), '|2D|', '|2MP|', "lâ tağlû: 'Ey kitap ehli' çoğul hitap; vav-elif çoğul eki ikil etiketlenmiş", 'E4 ikil taraması md. 55k')
+    ekle('%s:%d:2' % (a, w), '|2D', '|2MP', 'aynı; çoğul zamir eki', 'E4 ikil taraması md. 55k')
 meta = {'karar': 'KARARLAR md. 54k', 'tarih': '2026-12-06', 'kayit': len(K),
-        'kural': 'morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz).'}
+        'kural': 'morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz).',
+        'ek': "md. 55k: 4:171, 5:77 تغلوا 2D→2MP (4 token)"}
 json.dump({'_meta': meta, 'duzeltmeler': K}, open(os.path.join(KOK, 'tablolar/morph_duzeltme.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(K), 'kayıt')
