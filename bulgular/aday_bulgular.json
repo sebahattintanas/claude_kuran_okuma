@@ -830,7 +830,38 @@
     "korpus": "898/2077 = %43.2"
    },
    "test": "ÖNCE DÜZELTME: esmâ tespiti lemma değil, ayet-içi bağlam (Allah lafzına bağlılık / haber konumu) üzerinden kurulmalı. Sonra 'esmâ katmanı eksen-nötr' bulgusu yeniden ölçülmeli — bu bulgu şu an risk altında.",
-   "durum": "YAPILACAKLAR.md P0 → ertelendi; okuma turu bitmeden yapılmayacak"
+   "durum": "YAPILACAKLAR.md P0 → ertelendi; okuma turu bitmeden yapılmayacak",
+   "O1_kapanis_2026_12_06": {
+    "not": "KARARLAR md. 54b. Bağlam düzeltmesi e_el ile yapıldı (2026-12-04). 'Esmâ katmanı eksen-nötr' iddiasının kaynağı hiçbir dosyada bulunamadı; yerine keşif ölçümü (ciktilar/o1_esma_eksen.json).",
+    "sonuc": {
+     "eski_lemma_tumu": {
+      "medyan": 7,
+      "p": 0.0,
+      "yon": "yakin",
+      "anlamli": true,
+      "gecis": 2203,
+      "null_medyan_medyani": 10
+     },
+     "e_el_ilahi": {
+      "medyan": 3,
+      "p": 0.0,
+      "yon": "yakin",
+      "anlamli": true,
+      "gecis": 1063,
+      "null_medyan_medyani": 9
+     },
+     "e_el_degil": {
+      "medyan": 11,
+      "p": 0.785,
+      "yon": "uzak",
+      "anlamli": false,
+      "gecis": 1140,
+      "null_medyan_medyani": 11
+     }
+    },
+    "ozet": "Konum-eşli null ile eski lemma kümesi (2203) bile nötr değil: medyan 7 vs 10, YAKIN (p<.0005). Ayrışınca: e_el ilâhî (1063) 3 vs 9 YAKIN; 'değil' (1140) 11 vs 11 nötr (p .79). Yani bağlamsız kümedeki nötr pay 'değil' tokenlerden geliyor. Döngüsellik: ilâhî kararları gönderge okunarak verildi — yakınlık kısmen tanımdan.",
+    "durum": "KAPANDI"
+   }
   }
  ],
  "L_tevbe": [

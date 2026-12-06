@@ -1,0 +1,32 @@
+{
+ "tarih": "2026-12-06",
+ "karar": "KARARLAR md. 54b",
+ "statu": "keşif / bulaşmalı — ön-kayıtlı değil",
+ "arac": "konum-eşli null, 20 dilim, 2000 deneme, seed 0",
+ "dongusellik": "e_el ilâhî kararları gönderge okunarak verildi; lafza yakınlık kısmen tanımdan gelebilir.",
+ "eslesmeyen_token": 0,
+ "eski_lemma_tumu": {
+  "medyan": 7,
+  "p": 0.0,
+  "yon": "yakin",
+  "anlamli": true,
+  "gecis": 2203,
+  "null_medyan_medyani": 10
+ },
+ "e_el_ilahi": {
+  "medyan": 3,
+  "p": 0.0,
+  "yon": "yakin",
+  "anlamli": true,
+  "gecis": 1063,
+  "null_medyan_medyani": 9
+ },
+ "e_el_degil": {
+  "medyan": 11,
+  "p": 0.785,
+  "yon": "uzak",
+  "anlamli": false,
+  "gecis": 1140,
+  "null_medyan_medyani": 11
+ }
+}

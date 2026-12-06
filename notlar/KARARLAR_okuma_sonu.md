@@ -749,4 +749,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       dosyaların yanına yeni alan olarak (eski etiketler korundu). Özet: allah_ekseni_dikey — hudûd yakın, tekzîb / insân / tuğyân uzak
       duruyor; nâs, namaz, kizb, beşer anlamsız ('nâs yakın' ayağı desteklenmiyor). Müzzemmil 73:1-19 lafız yokluğu düştü (p .0137 →
       .19). Aday 415 iki yön duruyor; 417 anlamsız (artefakt notu doğrulandı); 268 hapaks kümesi uzak (25 vs 17). O4 TAMAM.
+    - **(b) O1 esmâ tespiti — kullanıcı: "B".** Bağlam düzeltmesi e_el ile tamam (md. 17–18, 27). 'Esmâ katmanı eksen-nötr' iddiasının
+      kaynağı bulunamadı; yerine keşif ölçümü (`betikler/o1_esma_eksen.py` → `ciktilar/o1_esma_eksen.json`, konum-eşli): eski lemma
+      kümesi 2203 token medyan 7 vs null 10 YAKIN; e_el ilâhî 1063 → 3 vs 9 YAKIN; e_el değil 1140 → 11 vs 11 nötr (p .79).
+      Döngüsellik uyarısı kayıtlı. Aday 119 KAPANDI. O1 TAMAM.
 

@@ -67,7 +67,7 @@ Kaynak: `notlar/YAPILACAKLAR.md` (P0 ve sonraki ekler). Onarım kuralı: eski al
 yazılır (`betikler/onarim/README_ONARIM.md`); onarım, eskisinin yakaladığı her şeyi yakaladığı gösterilmeden
 kabul edilmez.
 
-- **O1. Esmâ tespiti bağlama taşınacak.** Lemma eşleştirmesi bağlam ayırmıyor; şüpheli lemma payı
+- **O1. Esmâ tespiti bağlama taşınacak.** — TAMAM (e_el; kapanış ölçümü md. 54b, `ciktilar/o1_esma_eksen.json`). Lemma eşleştirmesi bağlam ayırmıyor; şüpheli lemma payı
   898 / 2077 (%43). El kararları hazır: esma_kayit'te 3934 ayet kaydı, 'ilahi' 711, 'degil' 682 karar.
   Mühür: profili olan 89 sûrede 832 işaretli, 426 geçerli, 406 yanlış ('degil' adların mühüre sayılması —
   devir_3_200 md. 7). Sûre 1 ve 9–32 için sûre profili yok (geriye dönük e_el geçişi, bkz. T1).
