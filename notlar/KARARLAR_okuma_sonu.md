@@ -996,3 +996,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       **Son sınıflar: K 195 · M 230 · Y 452** (562 A=B, 315 uyum). Y'nin 198'i "el etiketiyle sınanabilir", 254'ü değil.
       M'nin 227 / 230'unda tanımda insan kararı gereken nokta (`belirsizlik`) yazılı; güven yüksek 7 · orta 124 · düşük 99.
       Hiçbir ölçüm koşulmadı. Sıradaki: M sınıfının ön-kayıt kapsamı (kullanıcı kararı).
+    - **(e) T2 M sınıfının ön-kayıt kapsamı — kullanıcı: "a" (aileler hâlinde).** Kümeleme ajan turu M adaylarını (230) ortak veri ve ortak
+      tanım kararlarına göre ailelere ayırır; her ailenin ortak tanım kararları kullanıcıya bir kez sorulur → aile ön-kaydı → dondurma onayı
+      → tek koşu; aile aile, birden çok oturumda. Payda 1040 değişmez; koşulmayan aday "koşulmadı". Tur: iki bağımsız kümeleyici (uyum
+      ARI ile raporlanır) + bir uyum ajanı; girdi `tablolar/t2_tur/kaynak/m_adaylar.json` (triyajın son taslakları); ölçüm koşulmaz.
