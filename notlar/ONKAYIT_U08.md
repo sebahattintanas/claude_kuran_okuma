@@ -2,17 +2,18 @@
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 3 — DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
-noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı; açık nokta kalmadı.
-Sıra (md. 66, son bent): sürüm 3 → bağımsız denetçi → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
+**Durum:** SÜRÜM 4 — YENİDEN DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
+noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı. Sürüm 3'ün denetimi
+(`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Açık: §14.
+Sıra (md. 66, son bent): sürüm 4 → yeniden denetim → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
 **Etiket:** T2 aday havuzu toplu testi (md. 56b); her aday global paydaya (1040) zaten sayılıdır, bu ön-kayıt paydayı değiştirmez.
 **Ana testler (md. 66i):** 7, 114, 509, 1018, 1042 — beş ana p. **427 ve 466:** ana testsiz, yalnız betimleme; raporda "koşulmadı";
 doğrulama yeri kontrol korpusu (md. 53d).
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–r.
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–u.
 md. 66c bu metnin yazarı tarafından içerik olarak KULLANILMADI (bkz. §6.0 ve aşağıdaki körlük notu).
 **Girdi belgeleri (yalnız belge; veri açılmadı):** `tablolar/t2_tur/kume/U.json` (U08) · `tablolar/t2_triyaj.json` (7, 114, 427, 466,
 509, 1018 uyum taslakları) · `tablolar/t2_t3_ekleri.json` (1042) · `bulgular/aday_bulgular.json` (yedi adayın keşif kayıtları; ayrıca 413) ·
-`betikler/defter.py` (yalnız `kafiye()` tanımı ve çağrı yeri, satır 51–60, 79–81, 100).
+`betikler/defter.py` (yalnız `kafiye()` tanımı ve çağrı yeri, satır 51–61, 79–81, 100; md. 66u C12).
 **Öncelik kuralı:** Karar defteri, triyaj taslağından ve aday kaydından önce gelir. Taslakla karar çeliştiğinde karar uygulanır;
 fark ilgili bölümde "taslaktan fark" diye yazılır. Sürüm 0'daki [AÇIK-n] işaretleri (md. 66i–p) ve sürüm 1'deki [YENİ-n]
 işaretleri (md. 66q) ve sürüm 2'deki [S2-n] işaretleri (md. 66r) ilgili karar maddesiyle değiştirildi.
@@ -21,10 +22,21 @@ işaretleri (md. 66q) ve sürüm 2'deki [S2-n] işaretleri (md. 66r) ilgili kara
 komutuyla ekrana basarken md. 66(c) bendini de istemeden görüntüledi (talimat bu bendi okumamaktı). Bu bendin içeriği bu metnin
 hiçbir tanımında, eşiğinde ya da §11 eğiliminde kullanılmadı; 509 bölümündeki her tanım md. 66b, d, g, h ve uyum taslağından aynen
 aktarıldı. Olay md. 66i'den sonraki notta kayıtlı; dondurmadan önce denetçi 509 bölümünü md. 66 ile satır satır karşılaştırır.
-509'un körlük notu (md. 66c) yönetici tarafından §6.0'a eklendi; sürüm 2 ve 3'ü hazırlayan yazar §6.0'ı okumadı ve değiştirmedi (değişiklikler §6.0'ı açmayan betikle, bölümün parmak izi
+509'un körlük notu (md. 66c) yönetici tarafından §6.0'a eklendi; sürüm 2, 3 ve 4'ü hazırlayan yazar §6.0'ı okumadı ve değiştirmedi (değişiklikler §6.0'ı açmayan betikle, bölümün parmak izi
 önce / sonra karşılaştırılarak yapıldı).
-Sürüm 1, 2 ve 3 hazırlanırken md. 66(c) yeniden okunmadı; öteki altı adayın
-istatistikleri yazar tarafından hesaplanmadı; hiçbir veri dosyası açılmadı.
+Sürüm 1–4 hazırlanırken md. 66(c) yeniden okunmadı; sürüm 4 için denetim raporu §6.0 ile ilgili B6 bölümü (66c karşılaştırması)
+atlanarak okundu. Öteki altı adayın istatistikleri yazar tarafından hesaplanmadı; hiçbir veri dosyası açılmadı.
+
+### §0.1 Yazarın teknik tamamlamaları (md. 66u C11 — dondurma kartında kullanıcıya bu tek liste gösterilir)
+Karar metninde yazılı olmayan, hiçbir kararı değiştirmeyen tamamlamalar (ilk beşi denetim C11 listesinden; 6–8 yazarın eki):
+1. §2: Spearman ρ'da eşitliklerde ortalama sıra.
+2. §4: log2 entropinin log n_s'ye regresyonu en küçük kareler ile.
+3. §1.8: aile içi bağımlılık uyarısı (7 / 427 / 466; 114 / 509 / 1042).
+4. §6.1: baskın-dışı ayetler kendi aralarında sınıf ayrımı yapılmadan tek kuşak sayılır.
+5. §3: "hemen izleyen koşu" — md. 66t ile karara bağlandı (artık tamamlama değil; kayıt için listede).
+6. §8: 1042 sûre oranının paydası = sûredeki 4'lük pencere sayısı (n_s − 3).
+7. §6.1: runs betimlemesinde yalnız gözlenen değer raporlanır (ana null altında sabit olduğu için ana null p'si verilmez).
+8. §6.1: Σz'de σ_s = 0 olan (değişkenliği olmayan) sûre toplama girmez; Σz ve NPC-Fisher p'leri üst kuyruktan (hipotez yönü "uzun").
 
 ---
 
@@ -37,7 +49,10 @@ istatistikleri yazar tarafından hesaplanmadı; hiçbir veri dosyası açılmad�
   kaynağı yanlıştır (o alan vakıf türü; md. 57(1) düzeltmesi).
 - **Ana kol sınıfı (md. 65):** `kafiye()` + U+0653 (medde "ٓ") silme. Üretim (md. 66j-16): `betikler/u08_sinif.py` →
   `tablolar/u08_sinif.json` (`kafiye()` aynen + U+0653 silme); tablo ve betik test betiğiyle birlikte dondurulur. `defter.py`,
-  `ciktilar/defter.json` ve okuma kayıtları DEĞİŞMEZ.
+  `ciktilar/defter.json` ve okuma kayıtları DEĞİŞMEZ. **Sıra (md. 66u K2):** `u08_sinif.py` `kafiye()`'nin girdisini aynen kullanır
+  (`ar_saf`'taki son Arapça harfli kelime); NFC UYGULANMAZ; U+0653 `kafiye()`'nin silmeleriyle aynı adımda silinir. Salt-okur doğrulama:
+  betiğin ham kol (kol 3) son kelimesi 6236 ayette `defter.json` `fs[0]` ile eşit olmalı (ana kol için `fs[0]`'dan U+0653 silinmiş hâli);
+  eşit değilse betik durur.
 - **Mukattaa dışlaması (md. 66k; md. 65'ten kapsam düzeltmesi, §10.2):** şu **20 ayet** her kolda dışlanır (kapalı liste): 2:1, 3:1, 7:1,
   19:1, 20:1, 26:1, 28:1, 29:1, 30:1, 31:1, 32:1, 36:1, 40:1, 41:1, 42:1, 43:1, 44:1, 45:1, 46:1, 42:2. Ölçüt ayet türüdür (besmele hariç
   yalnız mukattaa harflerinden oluşan ayet), sınıf değil. Dışlama noktasında dizi bitişik kabul edilir (md. 66h; aileye genişletme md. 66j-15).
@@ -45,8 +60,9 @@ istatistikleri yazar tarafından hesaplanmadı; hiçbir veri dosyası açılmad�
   medde açığının etkisini ölçer.
 - **Duyarlılık kolu 4 "ن/م ayrı" (md. 57(1)):** ana kol sınıfı + N sınıfı ikiye bölünür: son harf ن (‑ين / ‑ون dahil) ve م.
 - P0 'harf' (besmele) borcu `kafiye()`'yi etkilemez (md. 65; son kelimeye bakar).
-- **Karakter envanteri (md. 66j-17):** dondurmadan önce denetçi yalnız son karakter envanterini (karakter → ayet sayısı; sûre / sınıf
-  dağılımı yok) okur; silinmeyen başka işaret (ör. U+0640, U+0654–U+065F) çıkarsa yeni karar.
+- **Karakter envanteri (md. 66j-17):** denetçi yalnız son karakter envanterini (karakter → ayet sayısı; sûre / sınıf dağılımı yok) okudu
+  (denetim raporu bölüm E): Arap harfi dışı son karakter yalnız U+0653 (76 ayet; md. 65 ile tutarlı); U+0640, U+0654–U+065F yok; ana kolda
+  U+0653 silindikten sonra 0. Yeni karar gerekmedi.
 
 ### 1.2 Dizi biçimi (md. 66j-12, 66j-15)
 - Birim: sûre içi ayet dizisi `c_1 … c_n` (mushaf ayet sırası; mukattaa çıkarılmış, bitişik). `n_s` = mukattaa çıkarılmış dizideki ayet
@@ -66,13 +82,17 @@ bu kol betimlemedir), 114 (8), 1018 (35), 1042 (2; md. 66o). 427 ve 466'da ana t
   aynı-sınıf çift sayısını ve koşu sayısını sabit tutar; her adayın raporunda ana null'un sabitlediği istatistikler tek cümleyle yazılır;
   denetçi ana istatistiğin ana null altında değişken olduğunu yapay veride (gerçek veri açılmadan) sınar (md. 66j-23).
 - **1018:** ana null **döngüsel kaydırma** (kaydırma 0 … n−1 düzgün, 420.000 çekim); baş–son yapay komşuluğu raporda sınır olarak yazılır.
-  Duyarlılık (kol 2) çift koruyan karıştırma; bu kol son sembolü sabit tutar, kol aynen kalır, özellik raporda yazılır (md. 66j-11).
+  Duyarlılık (kol 2) **bağımsız permütasyon** (sınıf sayıları korunur; md. 66s — md. 57(3)'ten sapma, §10.6). Gerekçe (denetim B1):
+  çift koruyan karıştırma altında 1018 göstergesi her çekimde sabittir (G* = G, p = 1).
 - **Sûreler arası** (7): **sûre etiketi permütasyonu** (md. 57(3)). 427 ve 466 için ana null kullanılmaz (md. 66i).
 
 ### 1.5 Permütasyon sayısı, tohum, ortam (md. 57(3), 27(13), 29(f), 66h, 66j-14)
 - Her test × kol için **420.000** çekim (ulaşılabilir en küçük p = 1/420.001 ≈ 0,00000238 ≤ eşik/20 = 0,00000240).
 - p = (#{null istatistiği hipotez yönünde gözlenene eşit ya da daha uç} + 1) / (420.000 + 1) (md. 29(f)); eşitlik 1e-9 göreli toleransla.
   İki yönlü p (raporda yanında) = min(1, 2·min(p_alt, p_üst)).
+- **Sûre başına mid-p (md. 66u K3; 114, 509, 1042):** referans çoklu kümesi R_s = {t_s gözlenen} ∪ {T*_s,1 … T*_s,420.000} (|R_s| = 420.001);
+  her x için mid-p(x) = (#{y ∈ R_s : y > x} + 0,5 · #{y ∈ R_s : y = x}) / 420.001. Gözlenen için x = t_s; r. tur için x = T*_s,r (kendisi R_s'de,
+  eşitlikte sayılır). Eşitlik 1e-9 göreli toleransla. Değişkenliği olmayan sûrede mid-p = 0,5 kendiliğinden çıkar.
 - Tohum (md. 66j-14): `numpy.random.default_rng([aday, sûre, kol])`; sûreler arası testte sûre = 0. Kol numaraları: **0 ana · 1 keşif sûresi
   içeride · 2 null duyarlılığı · 3 ham `kafiye()` · 4 ن/م ayrı · 5 n ≥ 10 · 6+ betimleme**. Bootstrap GA'ları ayrı akış `[aday, 9000+kol]`.
   509: md. 66h biçimi (`default_rng([509, sûre_no, kol])`) aynı kol numaralarıyla. 6+ betimleme kolları aday başına bu metindeki sırayla
@@ -80,6 +100,8 @@ bu kol betimlemedir), 114 (8), 1018 (35), 1042 (2; md. 66o). 427 ve 466'da ana t
   çekimlerinden türeyen betimlemeler (509 sûre başına mid-p, Σz, NPC-Fisher; keşif sûrelerinin tek başına değerleri; 114 / 1042 sûre başına
   mid-p) numara almaz, kaynak kolun çekimlerini aynen kullanır (md. 66r S2-1).
 - `PYTHONHASHSEED=0` (md. 66h). Ortak null'lu birleştirmede r. tur = her sûrenin r. çekimi (md. 66h).
+- **Tohum tekilliği (md. 66u C10):** numpy `SeedSequence` sondaki sıfırları yok saydığı için betik, kullanılan bütün tohum demetlerinin sondaki
+  sıfırlar atıldıktan sonra tekil olduğunu assert eder; numpy sürümü raporda yazılır.
 
 ### 1.6 Eşik, payda, hüküm dili (md. 29e(2), 56b, 66h, 66i, 66p)
 - Global payda **1040**, eşik **0,05 / 1040 = 0,0000481**. Yedi aday paydada zaten sayılıdır; paydaya ek yapılmaz, payda küçültülmez.
@@ -87,9 +109,16 @@ bu kol betimlemedir), 114 (8), 1018 (35), 1042 (2; md. 66o). 427 ve 466'da ana t
   1018, 1042). 427 ve 466 paydada sayılı kalır, "koşulmadı" diye raporlanır (md. 56b, 66i).
 - **Hüküm dili (md. 66p):** ana kol global eşiği geçerse "desteklendi", geçmezse "desteklenmedi". Ana kol eşiği geçip bir **duyarlılık**
   kolunda etki işareti değişir ya da eşik kaybolursa "kırılgan" (md. 27(14), 28g). Yalnız her adayın "duyarlılık" diye sayılan kolları
-  tetikler; "betimleme" kolları tetiklemez (509'da md. 66h gereği bütün kollar betimlemedir).
+  tetikler; "betimleme" kolları tetiklemez (509'da md. 66h gereği bütün kollar betimlemedir; 509 kırılgan olamaz — §10.7).
+  md. 28g'nin ikinci cümlesi ("ana analizde geçemeyip bir kolda geçen sonuç da kırılgan") U08'de UYGULANMAZ: ana kol geçmezse sonuç
+  "desteklenmedi"dir (md. 66u C2).
+- **Etkinin işareti (md. 66u C3):** hipotez yönü — 114, 509, 1042: gözlenen ortalama mid-p − null ortalaması < 0; 7: ρ < 0; 1018: G − null
+  ortalaması > 0. "Kırılgan"daki işaret değişimi bu yöne göre okunur.
 - **Etki ve GA (md. 66j-13):** etki = (gözlenen − null ortalaması) / null sd ve ham fark; %95 GA sûreler üzerinden 2.000 bootstrap (yüzdelik);
-  7'de ayrıca Fisher-z GA. GA betimlemedir, payda dışı. "Anlamlı" kelimesi tek başına kullanılmaz.
+  7'de ayrıca Fisher-z GA. **Bootstrap (md. 66u C1):** sûreler iadeli çekilir; her örnekte korpus istatistiği ve etki o sûrelerin mevcut
+  çekimleriyle yeniden hesaplanır; yeni permütasyon yapılmaz. GA betimlemedir, payda dışı. "Anlamlı" kelimesi tek başına kullanılmaz.
+- **Değişkenliği olmayan sûreler (md. 66u C15):** 114, 509, 1042'de her kol için ana null altında değişkenliği olmayan (mid-p = 0,5) sûre
+  sayısı raporlanır (eşit ağırlıkta gücü seyreltir).
 
 ### 1.7 Betimleme / duyarlılık / ana ayrımı
 - **Ana kol (kol 0):** paydaya giren tek p.
@@ -109,7 +138,8 @@ ya da çürütmesi sayılmaz. 114, 509 ve 1042 aynı sûre içi dizileri kullan�
 ## §2 Aday 7 — fâsıla-menteşesi saflığı sûre uzunluğuyla ters orantılı (ANA TEST)
 
 - **Söyleniş (dar):** Sûre içi karıştırma beklentisine göre düzeltilmiş ardışık sınıf paylaşımı (saflık fazlası) sûre uzunluğu arttıkça azalır.
-- **Keşif:** `aday_bulgular.json` no 7: 69 51/52, 70 38/44, 74 54/56 (5 blok), 2 246/286 tek sınıf — blok yapısı yok.
+- **Keşif:** `aday_bulgular.json` no 7: 69 51/52, 70 38/44, 74 54/56 (5 blok), 2 246/286 tek sınıf — blok yapısı yok. Kayıtta keşif
+  etiketi yok (md. 66u K6).
 - **Birim ve kapsam:** sûre. Ana kol **110 sûre** (2, 69, 70, 74 dışarıda; md. 66a, gerekçe "hipotezi doğuran gözlemler").
 - **Ölçü (md. 57(2)–(3), 66j-19):** her sûre için
   - gözlenen saflık `P_s = #{i : c_i = c_{i+1}} / (n_s − 1)`;
@@ -125,22 +155,27 @@ ya da çürütmesi sayılmaz. 114, 509 ve 1042 aynı sûre içi dizileri kullan�
 - **Dışlananlar:** 2, 69, 70, 74 (ana kol); 20 mukattaa ayeti.
 - **Taslaktan fark:** triyaj taslağındaki "fasila_tipi" → `kafiye()` sınıfı (md. 57(2) notu); "blok içi baskın sınıf payı" seçeneği düşer.
 - **Bilinen sınır (raporda):** tek sınıflı sûrede `P_s = E_s = 1`, `D_s = 0`; uzun tek sınıflı sûreler ölçüde "fazlasız" görünür.
+- **Yorum notu (koşudan önce yazılır; md. 66u aday 7 notu):** D_s–n_s ilişkisine yapısal etkiler (D_s ≤ 1 − E_s tavanı, E_s'nin bileşime
+  bağlılığı, D_s varyansının n_s ile değişmesi) katkı yapabilir; sonuç yalnız "saflık ile uzunluk ilişkili" diye okunur; mekanizma ve
+  yorumun yeri kontrol korpusu (md. 53d).
 - **Raporlanacaklar:** ρ, p (tek yönlü; iki yönlü yanında), etki ve GA (bootstrap + Fisher-z; md. 66j-13), kol sonuçları, hüküm (66p),
   sûre tablosu, dışlanan sayısı.
 
 ## §3 Aday 114 — çeşitli pencerenin ardından uzun homojen koşu (ANA TEST)
 
 - **Söyleniş:** Yüksek çeşitlilikli 6-ayetlik pencereyi (≥ 5 farklı sınıf) hemen izleyen homojen koşu, sûre içi null'a göre beklenenden uzundur.
-- **Keşif:** 8:47–52 ط ب N ق د ب (kayıt "altı farklı" diyor; 5 farklı sınıf — md. 66e), ardından 8:53–60 N × 8.
+- **Keşif:** 8:47–52 ط ب N ق د ب (kayıt "altı farklı" diyor; 5 farklı sınıf — md. 66e), ardından 8:53–60 N × 8. Kayıtta keşif etiketi
+  yok (md. 66u K6).
 - **Birim ve kapsam:** sûre içi dizi; ana kol sûre 8 dışarıda (md. 66e(a) ↔ 66a ilkesi).
-- **Ölçü (md. 66e, 66j-7):** pencere 6 ayet, eşik ≥ 5 sınıf (sabit). Sûre değeri = pencereyi hemen izleyen maksimal koşunun uzunluğu
-  (pencerenin son ayetinden sonraki ilk ayetle başlayan koşu); sûrede birden çok uygun pencere varsa bu uzunlukların en büyüğü; uygun
+- **Ölçü (md. 66e, 66j-7):** pencere 6 ayet, eşik ≥ 5 sınıf (sabit). Sûre değeri = pencereyi hemen izleyen koşunun uzunluğu:
+  yalnız pencereden sonraki kısım sayılır — pencerenin son ayetinden sonraki ilk ayetten başlayıp aynı sınıf sürdükçe sayılan uzunluk;
+  pencerenin son ayeti aynı sınıftan olsa da pencere ile koşu çakışmaz (md. 66t); sûrede birden çok uygun pencere varsa bu uzunlukların en büyüğü; uygun
   pencere yoksa ya da pencere sûre sonunda bitiyorsa 0.
 - **Uygun sûreler (md. 65, 66j-7):** n_s ≥ 7 ve ≥ 5 sınıf (kol başına yeniden sayılır).
 - **Null:** ana çift koruyan karıştırma; kol 2 bağımsız permütasyon (md. 57(3)).
 - **Yön:** tek yönlü, uzun.
-- **Sûreler arası birleştirme → tek p (md. 66n):** md. 66h yöntemi — sûre başına mid-p = P(T* > t) + 0,5·P(T* = t) o sûrenin 420.000
-  çekimine karşı (gözlenen dahil); değişkenliği olmayan sûre 0,5; korpus istatistiği = eşit ağırlıklı mid-p ortalaması; ortak null
+- **Sûreler arası birleştirme → tek p (md. 66n):** md. 66h yöntemi — sûre başına mid-p §1.5 formülüyle (md. 66u K3); değişkenliği
+  olmayan sûre 0,5; korpus istatistiği = eşit ağırlıklı mid-p ortalaması; ortak null
   (r. tur = her sûrenin r. çekimi); korpus p = ortalamanın küçük ucu: (#{r : ort. mid-p*(r) ≤ gözlenen} + 1) / 420.001. Her turun sûre başına
   mid-p'si o sûrenin 420.000 çekiminin tamamına karşı (gözlenen dahil) hesaplanır (md. 66j-22; 114'e uygulanışı md. 66q YENİ-1).
 - **Ana kol (0):** ana sınıf; sûre 8 dışarıda.
@@ -152,7 +187,8 @@ ya da çürütmesi sayılmaz. 114, 509 ve 1042 aynı sûre içi dizileri kullan�
 - **Ana null'un sabitledikleri (md. 66j-23):** koşu sayısı ve ardışık aynı-sınıf çift sayısı; pencereyi izleyen koşunun uzunluğu değişkendir.
 - **Taslaktan fark:** uyum taslağındaki "en yüksek çeşitlilikli pencere" yerine md. 66e'nin sabit eşiği; 7 ile birleştirme önerisi (66e(c)) reddedildi.
 - **Körlük:** 114 için değer hesaplanmadı (md. 66e).
-- **Raporlanacaklar:** korpus p, ortalama mid-p, etki / GA (66j-13), uygun sûre sayısı, sûre başına değer ve null beklentisi, kollar, hüküm.
+- **Raporlanacaklar:** korpus p, ortalama mid-p, etki / GA (66j-13), uygun sûre sayısı, değişkenliği olmayan sûre sayısı (kol başına;
+  66u C15), sûre başına değer ve null beklentisi, kollar, hüküm.
 
 ## §4 Aday 427 — uzunluk koşullu fâsıla sınıfı çeşitliliği: YALNIZ BETİMLEME (md. 66i)
 
@@ -166,6 +202,7 @@ ya da çürütmesi sayılmaz. 114, 509 ve 1042 aynı sûre içi dizileri kullan�
 - **Betimleme içeriği (md. 66q YENİ-3; analitik, kol numarası yok):** sûre tablosu (H_s, log2 tabanında; sınıf sayısı; baskın pay; n_s) +
   log2 entropinin log n_s'ye doğrusal (en küçük kareler) regresyonunun artıkları; 20, 21, 23'ün artık sırası. **p verilmez** — md. 57(3)'teki
   "en küçük p ≈ 1/114" ifadesi bununla yalnız "global eşiğe ulaşılamaz" uyarısı olarak kalır; etiket permütasyonu koşulmaz.
+  Tablolar yalnız ana sınıfla üretilir (md. 66u C7).
 - **Dışlananlar:** 20 mukattaa ayeti (20:1 dahil — sûre 20'nin dizisi 66k ile değişir).
 
 ## §5 Aday 466 — uzun sûrenin tek sınıfta kalması: YALNIZ BETİMLEME (md. 66i)
@@ -176,8 +213,9 @@ ya da çürütmesi sayılmaz. 114, 509 ve 1042 aynı sûre içi dizileri kullan�
 - **Keşif:** no 466 — 23 118/118 N (ن 114 · م 4).
 - **Betimleme içeriği (md. 66q YENİ-3; analitik, kol numarası yok):** §4'teki sûre tablosu ve regresyon artıkları ortaktır (H_s log2, sınıf
   sayısı, baskın pay, n_s; log2 entropinin log n_s'ye doğrusal regresyon artığı; 20, 21, 23'ün artık sırası); md. 57(2)'nin ölçüleri (sınıf
-  sayısı, baskın pay) bu tablodadır. **p verilmez**; etiket permütasyonu koşulmaz.
-  Not: ن/م ayrı kolunda (kol 4) 21 ve 23 tek sınıflı olmaktan çıkar (keşif kayıtlarındaki ن/م dağılımı).
+  sayısı, baskın pay) bu tablodadır. **p verilmez**; etiket permütasyonu koşulmaz. Tablolar yalnız ana sınıfla üretilir (md. 66u C7).
+- **md. 57(3)'te önceden yazılan cümle (md. 66u C13):** "466: 23 — tek sûre artığı; betimleme; global eşiğe ulaşılamaz (en küçük p ≈ 1/114)".
+  md. 66q ile p verilmediğinden cümle yalnız uyarı olarak kalır.
 - **Dışlananlar:** 20 mukattaa ayeti.
 
 ## §6 Aday 509 — baskın-dışı ayetlerin tek kuşakta yoğunlaşması (ANA TEST)
@@ -192,51 +230,61 @@ ilkelerden aldı (66d: md. 66a ilkesi; 66g, h: matematikçi kartı, 66c okunmada
 istemeden gördü (§0); 509 bölümü kararlardan aynen aktarıldı, denetçi md. 66 ile satır satır karşılaştırır. Öteki adayların
 (7, 114, 427, 466, 1018, 1042) hiçbir istatistiği hesaplanmadı.
 
+**Ek (md. 66u K6, yönetici):** md. 66j-12 (baskın sınıf eşitliği) ve 66j-22 (mid-p referansı) kararları, md. 66c'yi istemeden görmüş
+yazarın (matematikçi) sürüm 0 eğilimlerinden geldi ve kullanıcı tarafından toplu onaylandı; ikisi de bir istatistiğin değerine bağlı
+olmayan teknik tanımlardır. Denetçi (rapor_U08_onkayit.md) §6.0'daki sayıların md. 66c ile birebir aynı olduğunu doğruladı.
+
 ### 6.1 Tanım
 - **Söyleniş (dar; md. 66g(a)):** "Kuşak sayısı ve sınıf geçişleri sabitken baskın-dışı ayetler tek kuşakta yoğunlaşır (en uzun koşu
-  beklenenden uzun)." Hipotez kayıttaki iddiadan dardır; "bitişik toplanma" ve runs yalnız betimleme (ana null altında sabit).
+  beklenenden uzun)." Hipotez kayıttaki iddiadan dardır. "Bitişik toplanma" yalnız bağımsız permütasyon kolunda (kol 2) betimlemedir.
+  Runs (baskın-dışı kuşak sayısı) ana null altında sabittir; yalnız betimlemedir (md. 66g; md. 66u C14).
 - **Keşif:** sûre 24 sınıfları (`kafiye()`; md. 66b): 24:36 ل · 37 R · 38–39 ب · 40 R · 41 N (`z2.kafiye_kirik` işaretli) · 42–45 R · 46 N.
   md. 66b(a): kırık işareti yok sayılır (döngüsellik); kayıttaki "10 ayetlik kuşak" bu tanımla **5 + 4**'e iner, en uzun koşu 5.
-  Ön-kayda aynen yazılır.
+  Ön-kayda aynen yazılır. Kayıttaki keşif etiketi: "ARANARAK BULUNDU (24:36'da fâsıla kırılması görülüp sûre taranmıştır)" (md. 66u K6).
 - **Birim ve kapsam:** ≥ 3 sınıflı sûreler (md. 65; her kolda kolun kendi sınıf tanımıyla yeniden sayılır — md. 66h). Ana kol sûre 24
   dışarıda (md. 66d(a)); "≥ 3 sınıflı sûre" kümesi ana kolda sûre 24 çıkarıldıktan sonraki kümedir. Mukattaa 20 ayet (66k).
 - **Ölçü:** sûre içinde baskın sınıf(lar) dışındaki ayetlerin oluşturduğu en uzun bitişik koşu (ayet; baskın-dışı ayetler kendi aralarında
   sınıf ayrımı yapılmadan). Eşit en büyük sınıfların hepsi baskın (md. 66j-12).
 - **Null (md. 57(3), 66g(a)):** ana çift koruyan karıştırma.
 - **Yön:** tek yönlü, uzun.
-- **Sûre başına (md. 66h, 66j-22):** mid-p = P(T* > t) + 0,5·P(T* = t), o sûrenin 420.000 çekiminin tamamına karşı (gözlenen dahil);
-  değişkenliği olmayan sûre 0,5.
+- **Sûre başına (md. 66h, 66j-22, 66u K3):** mid-p §1.5 formülüyle (referans = gözlenen ∪ 420.000 çekim, payda 420.001; gözlenen ve
+  her tur için); değişkenliği olmayan sûre 0,5.
 - **Birleştirme → tek p (md. 66h(c), 66j-22):** sûreler eşit ağırlık; korpus istatistiği = sûre başına mid-p'lerin ortalaması; ortak null
   420.000 tur, r. tur = her sûrenin r. çekimi; korpus p = ortalamanın küçük ucu: (#{r : ort. mid-p*(r) ≤ gözlenen} + 1) / 420.001.
 - **Tohum:** `default_rng([509, sûre_no, kol])`; `PYTHONHASHSEED=0`; mukattaa çıkarılan yerde dizi bitişik (md. 66h).
 - **Paydaya giren:** yalnız ana kolun tek korpus p'si (md. 66h).
 - **Betimleme (payda dışı; md. 66h; kırılganı tetiklemez — md. 66p):** sûre başına mid-p, Σz ve NPC-Fisher birleştirmeleri, runs
   (baskın-dışı kuşak sayısı), bağımsız permütasyon kolu (2), sûre 24 içeride kolu (1; adı "sûre 24 içeride" — md. 66q YENİ-4;
-  md. 66d'deki "59 sûre" sayısı kol adı değildir, uygun sûre sayısı koşuda kol başına yeniden sayılır), ham `kafiye()` kolu (3), ن/م ayrı kolu (4), sûre 24 tek başına ("hipotezi doğuran gözlem").
+  md. 66d'deki "59 sûre" sayısı kol adı değildir, uygun sûre sayısı koşuda kol başına yeniden sayılır), ham `kafiye()` kolu (3), ن/م ayrı kolu (4), sûre 24 tek başına ("hipotezi doğuran gözlem"; kaynak: kol 1 çekimleri —
+  md. 66u C9).
+- **Betimleme formülleri (md. 66u C4; ana kolun aynı 420.000 ortak turu):** Σz = Σ_s z_s, z_s = (t_s − μ_s) / σ_s (μ_s, σ_s: sûrenin 420.000
+  çekiminin ortalaması ve sd'si; σ_s = 0 olan sûre dışarıda), p = (#{r : Σz*(r) ≥ Σz} + 1) / 420.001 · NPC-Fisher F = −2 Σ_s ln(mid-p_s),
+  p = (#{r : F*(r) ≥ F} + 1) / 420.001 · runs_s = sûredeki baskın-dışı maksimal kuşak sayısı; yalnız gözlenen değer (ana null altında sabit).
 - **Ana null'un sabitledikleri (md. 66g, 66j-23):** baskın-dışı kuşak sayısı (runs), baskın-dışı bitişik çift sayısı, ilk / son sembol.
 - **Dışlananlar:** sûre 24 (ana); 20 mukattaa ayeti; < 3 sınıflı sûreler (kol başına).
-- **Raporlanacaklar:** korpus p, ortalama mid-p ve null dağılımındaki yeri, etki / GA (66j-13), uygun sûre sayısı (kol başına), hüküm
+- **Raporlanacaklar:** korpus p, ortalama mid-p ve null dağılımındaki yeri, etki / GA (66j-13), uygun sûre sayısı ve değişkenliği olmayan
+  sûre sayısı (kol başına; 66u C15), hüküm
   (66p; kırılgan uygulanmaz), betimleme tablosu.
 
 ## §7 Aday 1018 — sûre sonunda yeni sınıfa blok geçişi (ANA TEST)
 
 - **Söyleniş:** Sûrenin son bloğu, sûrenin önceki kısmında hiç geçmemiş bir sınıfa kesintisiz geçişle biter; bu, sûre içi null'a göre
   beklenenden sık görülür.
-- **Keşif:** 35:39–45 yedi ayet kesintisiz ا; 35:1–38'de ا yok.
+- **Keşif:** 35:39–45 yedi ayet kesintisiz ا; 35:1–38'de ا yok. Kayıtta keşif etiketi yok (kayıttaki `etiket` alanı tanım notudur; md. 66u K6).
 - **Birim ve kapsam:** sûre. Ana kol sûre 35 dışarıda (md. 66f).
 - **Ölçü (md. 66f(a), 66m, 66q YENİ-7):** son blok = sûre sonundaki maksimal koşu, uzunluğu L; önceki kısım = ilk n_s − L ayet;
   gösterge = 1 eğer L ≥ 3 VE n_s − L ≥ 3 VE koşunun sınıfı önceki kısımda hiç yoksa; aksi hâlde 0 (sağlamayan sûre / çekim 0; tek sınıflı
   sûrede önceki kısım boş olduğundan gösterge her zaman 0). Uygunluk sabit: n_s ≥ 6 (her çekimde aynı küme).
 - **Null (md. 57(3), 66j-11):** ana döngüsel kaydırma (0 … n_s−1 düzgün; 420.000 çekim); baş–son yapay komşuluğu raporda sınır.
-  Kol 2 çift koruyan karıştırma (son sembol sabit; kol aynen; raporda yazılır).
+  Kol 2 bağımsız permütasyon (sınıf sayıları korunur; md. 66s, sapma §10.6).
 - **Yön:** tek yönlü, fazla.
 - **Sûreler arası birleştirme → tek p (md. 66n):** korpus istatistiği = geçişli sûre sayısı G = Σ gösterge; ortak null (r. tur = her sûrenin
   r. çekimi); p = (#{r : G*(r) ≥ G} + 1) / 420.001.
 - **Ana kol (0):** ana sınıf; sûre 35 dışarıda; uygun sûreler n_s ≥ 6.
-- **Duyarlılık kolları (kırılganı tetikler):** kol 1 = sûre 35 içeride; kol 2 = çift koruyan karıştırma; kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
+- **Duyarlılık kolları (kırılganı tetikler):** kol 1 = sûre 35 içeride; kol 2 = bağımsız permütasyon (md. 66s); kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
 - **Betimleme (md. 66f(a); numaralar md. 66q YENİ-5):** kol 6 = L ≥ 5, n_s − L ≥ 5, uygunluk n_s ≥ 10; kol 7 = "azınlık":
   L ≥ 3, n_s − L ≥ 3, uygunluk n_s ≥ 6, gösterge = koşunun sınıfının önceki kısımdaki payı (ayet sayısı / (n_s − L)) < 0,10 (md. 66r S2-2).
-  Uygunluk her kolda sabit (çekimden bağımsız). Sûre 35 tek başına "hipotezi doğuran gözlem". Gözlenen / beklenen G.
+  Uygunluk her kolda sabit (çekimden bağımsız). Kol 6 ve 7 ana null (döngüsel kaydırma) ile koşulur (md. 66u C8). Sûre 35 tek başına "hipotezi doğuran gözlem". Gözlenen / beklenen G.
 - **Dışlananlar:** sûre 35 (ana); 20 mukattaa ayeti; n_s < 6 sûreler.
 - **Körlük:** 1018 için değer hesaplanmadı (md. 66f).
 - **Raporlanacaklar:** korpus p, gözlenen G ve null ortalaması, etki / GA (66j-13), kollar, hüküm (66p), betimleme.
@@ -259,13 +307,16 @@ istemeden gördü (§0); 509 bölümü kararlardan aynen aktarıldı, denetçi m
   sayılmaz; md. 66q YENİ-8); sûre 2'nin oranı = maskelenmemiş pencerelerde m ≥ 4 olanlar / maskelenmemiş pencere
   sayısı (payda her çekimde aynı); sûre 2'nin n_s ve "≥ 4 sınıf" sayımı bütün diziyle (md. 66r S2-3); kol 2 = bağımsız permütasyon; kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
 - **Betimleme (md. 66n, 66o, 66q YENİ-2, YENİ-5, YENİ-9):** kol 6 = en uzun "her ayet farklı sınıf" koşusu (içinde hiçbir sınıfın
-  tekrarlanmadığı en uzun bitişik ayet dizisi, ayet cinsinden); kol 7 = k = 3, eşik m = 3 (uygun sûre n_s ≥ 3 ve ≥ 3 sınıf); kol 8 = k = 5,
+  tekrarlanmadığı en uzun bitişik ayet dizisi, ayet cinsinden; uygunluk ana kolla aynı — n_s ≥ 4 ve ≥ 4 sınıf; ana null; sûre başına mid-p +
+  eşit ağırlıklı ortalama; md. 66u C6); kol 7 = k = 3, eşik m = 3 (uygun sûre n_s ≥ 3 ve ≥ 3 sınıf); kol 8 = k = 5,
   eşik m = 5 (uygun sûre n_s ≥ 5 ve ≥ 5 sınıf); kayıttaki "uzunluk eşli sûrelerle karşılaştırma" (analitik, numara yok): her sûrenin oranı
-  ile n_s'si en yakın ±2 sûrenin oran ortalaması arasındaki fark, tablo olarak, p yok; sûre başına oran ve mid-p tablosu.
+  ile n_s'si en yakın 4 sûrenin (|n_s farkı| en küçük; eşitlikte sûre numarası küçük olan) oran ortalaması arasındaki fark, tablo olarak,
+  p yok (md. 66u C5); sûre başına oran ve mid-p tablosu.
 - **Ana null'un sabitledikleri (md. 66j-23):** ardışık aynı-sınıf çift sayısı (k = 2 pencere çeşitliliği tamamen sabit, k = 3 kısmen);
   k = 4 pencere oranı değişkendir.
 - **Dışlananlar:** sûre 2 (ana); kol 1'de 2:196–203'ü içeren pencereler; 20 mukattaa ayeti; uygun olmayan sûreler (kol başına sayıyla).
-- **Raporlanacaklar:** korpus p, ortalama mid-p, etki / GA (66j-13), uygun sûre sayısı, sûre başına oran ve null beklentisi, kollar, hüküm,
+- **Raporlanacaklar:** korpus p, ortalama mid-p, etki / GA (66j-13), uygun sûre sayısı, değişkenliği olmayan sûre sayısı (kol başına;
+  66u C15), sûre başına oran ve null beklentisi, kollar, hüküm,
   betimleme.
 
 ---
@@ -313,7 +364,20 @@ ana test düştü (66i); 427: bootstrap null ve ana test düştü (66i); 509: hi
 114: "en yüksek çeşitlilik penceresi" → sabit eşik (md. 66e); 1018: döngüsel kaydırma ana null (md. 57(3)). Aile tanımı (U.json) değişmedi;
 1042 eki md. 56g.
 
-**10.6** (Dondurmadan sonra doğacak her değişiklik buraya gerekçesiyle eklenir; yukarıdaki metin değiştirilmez.)
+**10.6 md. 66s ↔ md. 57(3) — 1018 duyarlılık null'u (2026-12-06 gece; kullanıcı "b").** md. 57(3) 1018'de duyarlılık null'unu çift koruyan
+karıştırma olarak koymuştu (md. 66j-11 kolu aynen bırakmıştı). Denetim (B1, kâğıt üstü ispat): çift koruyan karıştırma son sembolü ve onun koşu
+sayısını korur; "son koşunun sınıfı önceki kısımda yok" = "o sınıfın tek koşusu var" her çekimde sabittir → G* = G, p = 1; kol 2 duyarlılık
+olduğu için 1018 ana kol geçse bile kendiliğinden "kırılgan" olurdu. Karar: kol 2 = bağımsız permütasyon (sınıf sayıları korunur). md. 57(3)'ten
+sapmadır; hiçbir U08 istatistiği hesaplanmadan kararlandı.
+
+**10.7 md. 66d ↔ md. 66h — 509 kollarının statüsü (md. 66u K5).** md. 66d(a) sûre 24 içeride kolunu "duyarlılık" diye anar; md. 66h aynı kolu
+ve 509'un öteki bütün kollarını "betimleme" sayar. Ön-kayıt 66h'yi uygular (sonraki ve özel karar). Sonuç: 509'da kırılganı tetikleyecek
+duyarlılık kolu yoktur; **509 hiçbir koşulda "kırılgan" olamaz.** Bu sonuç dondurma (Seviye 3) kartında kullanıcıya tek satırla gösterilir.
+
+**10.8 md. 66t — md. 66j-7'ye ek (114 "hemen izleyen koşu").** Pencerenin son ayeti ile sonraki ayet aynı sınıftaysa yalnız pencereden sonraki
+kısım sayılır. Tanım açıklamasıdır; keşifte (8:52 ب → 8:53 N) iki okuma özdeş; değer hesaplanmadan kararlandı.
+
+**10.9** (Dondurmadan sonra doğacak her değişiklik buraya gerekçesiyle eklenir; yukarıdaki metin değiştirilmez.)
 
 ---
 
@@ -327,11 +391,11 @@ ana test düştü (66i); 427: bootstrap null ve ana test düştü (66i); 509: hi
 | 4 | 427 ↔ 413 birlikte test | md. 66i | düştü; 413 Y sınıfında kalır |
 | 5 | 427 / 466 keşif sûreleri | md. 66i | ana test yok; doğrulama kontrol korpusunda |
 | 6 | 466 ölçü / null / 7 ile yön | md. 66i | 466 ana testsiz, yalnız betimleme |
-| 7 | 114 pencere ve koşu | md. 66j-7 | hemen izleyen maksimal koşu; en büyük; yoksa 0; n ≥ 7 ve ≥ 5 sınıf |
+| 7 | 114 pencere ve koşu | md. 66j-7 | hemen izleyen maksimal koşu; en büyük; yoksa 0; n ≥ 7 ve ≥ 5 sınıf (66t ile netleşti: yalnız pencere sonrası) |
 | 8 | 114 / 1018 / 1042 birleştirme; 1042 istatistiği | md. 66n ("c") | 114, 1042 md. 66h; 1018 geçişli sûre sayısı; 1042 ana = m ≥ 4 oranı, n ≥ 4 ve ≥ 4 sınıf |
 | 9 | 1042 Bakara dışlaması; k = 3 / 5 | md. 66o ("a") | sûre 2 ana kolda dışarıda; kol 1'de içeride, 2:196–203 pencereleri sayılmaz; k = 3 / 5 betimleme, m = k |
 | 10 | 1018 son blok ve uygunluk | md. 66m ("a") | maksimal son koşu L ≥ 3; uygunluk n ≥ 6 |
-| 11 | 1018 null teknik | md. 66j-11 | yapay komşuluk raporda; 420.000 çekim; kol 2 aynen |
+| 11 | 1018 null teknik | md. 66j-11 | yapay komşuluk raporda; 420.000 çekim; kol 2 aynen (66s ile değişti: kol 2 bağımsız permütasyon) |
 | 12 | Baskın sınıf eşitliği | md. 66j-12 | eşit en büyüklerin hepsi baskın |
 | 13 | Etki ve GA | md. 66j-13 | (gözlenen − null ort.) / null sd + ham fark; 2.000 bootstrap %95; 7'de Fisher-z |
 | 14 | Tohum ve kol numaraları | md. 66j-14 | `default_rng([aday, sûre, kol])`; kol 0–5, 6+ betimleme; bootstrap `[aday, 9000+kol]` |
@@ -359,7 +423,7 @@ ana test düştü (66i); 427: bootstrap null ve ana test düştü (66i); 509: hi
 | YENİ-6 | Elenenler dosyası | md. 66q | ayrı `tablolar/elenenler_u08.json` | §1.7 |
 | YENİ-7 | 1018 göstergesi | md. 66q | n_s − L ≥ 3 koşulu eklenir; sağlamayan sûre / çekim 0 | §7 |
 | YENİ-8 | 1042 kol 1 maske | md. 66q | karıştırma bütün sûre 2 dizisiyle, maske yalnız sayımda | §8 |
-| YENİ-9 | 1042 betimlemeleri | md. 66q | "her ayet farklı" = sınıf tekrarlanmayan en uzun bitişik dizi; uzunluk eşli = n_s'si en yakın ±2 sûrenin oran ortalamasıyla fark, p yok | §8 |
+| YENİ-9 | 1042 betimlemeleri | md. 66q | "her ayet farklı" = sınıf tekrarlanmayan en uzun bitişik dizi; uzunluk eşli = n_s'si en yakın ±2 sûrenin oran ortalamasıyla fark, p yok (66u C5: "en yakın 4 sûre") | §8 |
 
 Atanan betimleme kol numaraları (YENİ-5): 114 → 6 (5 / ≥ 4), 7 (7 / ≥ 6) · 1018 → 6 (L ≥ 5), 7 (azınlık < %10) · 1042 → 6 ("her ayet farklı"
 koşusu), 7 (k = 3), 8 (k = 5) · 7, 427, 466, 509: yeni numara yok (betimlemeleri analitik ya da mevcut kolların çekimlerinden türer; md. 66r S2-1).
@@ -375,3 +439,26 @@ koşusu), 7 (k = 3), 8 (k = 5) · 7, 427, 466, 509: yeni numara yok (betimlemele
 | S2-3 | 1042 kol 1 pay / payda | md. 66r | maskelenmemiş pencerelerde oran; sûre 2'nin n_s ve "≥ 4 sınıf" sayımı bütün diziyle | §8 |
 
 Açık nokta kalmadı.
+
+### §13.1 Sürüm 3 denetimi — KAPANDI (md. 66s–u; rapor `notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`)
+
+| Koşul / madde | Karar | İşlendiği yer |
+|---|---|---|
+| K1 (B1) 1018 kol 2 sabit | md. 66s ("b") | §1.4, §7, §10.6 |
+| K2 (B2) NFC sırası | md. 66u | §1.1 |
+| K3 (B3) mid-p referansı | md. 66u | §1.5, §3, §6.1, §8 |
+| K4 (B4) 114 koşu | md. 66t ("a") | §3, §10.8 |
+| K5 (B5) 509 statü | md. 66u | §1.6, §10.7 |
+| K6 (B6) §6.0 notu | md. 66u | §6.0 — YÖNETİCİ ekler (yazar §6.0'a dokunmadı) |
+| K6 (B7) keşif etiketleri | md. 66u | §2, §3, §6.1, §7 |
+| B8 aday 7 notu | md. 66u | §2 |
+| C1–C15 | md. 66u | C1 §1.6 · C2 §1.6 · C3 §1.6 · C4 §6.1 · C5 §8 · C6 §8 · C7 §4, §5 · C8 §7 · C9 §6.1 · C10 §1.5 · C11 §0.1 · C12 §0 · C13 §5 · C14 §6.1 · C15 §1.6, §3, §6.1, §8 |
+
+---
+
+## §14 Sürüm 4'te bulunan açıklar (dondurmadan önce karar gerekir)
+
+1. **[S4-1] 114 kol 6 / 7 ve 1042 kol 7 / 8'in null'u ve birleştirmesi.** md. 66u C6 yalnız 1042 kol 6'yı ("ana null; sûre başına mid-p +
+   ortalama"), C8 yalnız 1018 kol 6 / 7'yi ("ana null") yazdı. 114'ün pencere kolları (6, 7) ve 1042'nin k = 3 / 5 kolları (7, 8) için null ve
+   sûreler arası birleştirme yazılı değil. (a) hepsi ana null (çift koruyan) + md. 66h birleştirmesi (C6 ile aynı) · (b) yalnız sûre başına
+   değerler, birleştirilmiş p yok. **Eğilim (a):** C6 / C8 ile tutarlı; bu kollar ana istatistiğin parametre varyantıdır.
