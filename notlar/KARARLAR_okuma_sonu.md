@@ -545,3 +545,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         ajan kesin olmadığı her durumda belirsizi seçer. Kullanıcı: "Evet".
       - Kural 6 — her kelime için karar (T / D / B), kural numarası (1-5) ve kaynağı belirtilmiş tek satır gerekçe (◈A, ◇, meal ya da
         Arapça). Kullanıcı: "Evet".
+    - **(g) Ajan düzeni.**
+      - Bölme — sûre sırasıyla ~12 parti (~190 ayet); parti sûre ortasında bölünmez, boyut sûre sınırına göre oynar; her partiyi ayrı
+        işaretçi ajan yapar. Kullanıcı: "Evet".
