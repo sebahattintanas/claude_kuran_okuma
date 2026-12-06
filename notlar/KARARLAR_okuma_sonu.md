@@ -543,3 +543,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       - Kural 5 — göndergenin Tanrı mı Tanrı dışı mı olduğu metinden, ◈A'dan, ◇'den karara bağlanamıyorsa → belirsiz (ayet 45c'ye göre
         K1'den çıkar); yalnız Tanrı / Tanrı dışı arasındaki kararsızlık belirsizdir (19:64 melek / Cebrâil tartışması → değil, Kural 3);
         ajan kesin olmadığı her durumda belirsizi seçer. Kullanıcı: "Evet".
+      - Kural 6 — her kelime için karar (T / D / B), kural numarası (1-5) ve kaynağı belirtilmiş tek satır gerekçe (◈A, ◇, meal ya da
+        Arapça). Kullanıcı: "Evet".
