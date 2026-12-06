@@ -773,4 +773,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(g) O5/3 lemma katmanı (kök, lemma) Türkçe karşılığı — kullanıcı: "A".** O9 ile birleştirildi: toplu gloss taramasının birimi
       (kök, lemma) — 4.635 çift (tek lemmalı 724 kök doğrudan kopyalanır; çok lemmalı 927 kök / 3.911 lemma frekans sırasıyla); yeni
       tablo `kok_lemma_turkce.json`, `kok_turkce.json` değişmez; aday 906 vakaları sınama kümesi. İş O9 sırasında yapılır.
+    - **(h) O5/4 `varlik_katalog` zaman alanı — kullanıcı: "A".** `betikler/o5_varlik_katalog2.py` → `tablolar/varlik_katalog2.json` (197 varlık;
+      eskiler değişmedi). Uygulanan: NFC arama; KATALOG'da 5 anahtar (قدر, أمن, أرض, أمر, يأجوج|مأجوج) + Eyyûb NFC → 6 eksik varlık geldi;
+      zaman_of kümeleri (4 hamze, 14 kök-olmayan anahtar → PN / lemma); kok_adlar'ın yeni biçimine uyarlama. varlik_katalog.py dışından
+      gelen 103 kayıt aynen kopyalandı, 34'ünün eski zaman profili 'zaman_v1_onarilmadi' adıyla ayrıldı (anahtarı bilinmiyor).
+      **Sınıflayıcı denetimi KALDI:** 50 ayetin 20'si yanlış (%40) — kıssa içi diyalog şimdi / gelecek, âhiret sahnesi geçmiş, çok anlamlı
+      جنن / رسل. Sonuç: zaman alanı kanıt olarak kullanılmaz (yıldız kuralı); katalogun öteki alanları geçerli.
 

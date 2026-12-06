@@ -78,7 +78,7 @@ kabul edilmez.
   tetikleyici; kısa ayet yanlılığı (aday 583); kafiye kırığı bileşeni (aday 1001).
 - **O4. Konum-eşli null.** — TAMAM (Ek A/B/C + kalanlar keşif olarak, md. 54a; `ciktilar/o4_kalan_konum_esli.json`). Düz null ile alınmış Allah-mesafesi ölçümleri yeniden test edilir (aday 435;
   `notlar/ONKAYIT_435_ek.md`).
-- **O5. Alan onarımları.** ~~`esit` eşik türleri~~ (md. 54e, `tablolar/esit2_tur.json`); ~~`adsiz2` envanteri~~ (md. 54f, `tablolar/adsiz3.json`); ~~lemma katmanı (b)~~ → O9'a birleşti (md. 54g); `varlik_katalog.json` 'zaman' alanı; nakarat düzeltmesi
+- **O5. Alan onarımları.** ~~`esit` eşik türleri~~ (md. 54e, `tablolar/esit2_tur.json`); ~~`adsiz2` envanteri~~ (md. 54f, `tablolar/adsiz3.json`); ~~lemma katmanı (b)~~ → O9'a birleşti (md. 54g); ~~`varlik_katalog.json` 'zaman' alanı~~ (md. 54h: katalog2 onarıldı; zaman sınıflayıcısı %40 hata → kanıt değil); nakarat düzeltmesi
   öncesi sayı taşıyan adaylar (700 / 739 / 771 / 779 / 781).
 - **O6. Çıpa tarayıcısı.** Söz edimi belirteci varsayımı sûre 30'da tutmadı; ölçüt ve tarayıcı kararı
   okuma sonuna bırakıldı. Her sûre kapanışında anma / kesinlik kaydı var (`_cipa_tablosu_N`).
@@ -97,6 +97,12 @@ kabul edilmez.
   yeni alan adıyla; türkçe denetimi aynı ölçüte. Sınama kümesi: Hâmân, رين, 71:23 put adları, لهم (24 alan).
 - **O11. 'Mecrur ilgi aktörü' alanı** (karar 2026-12-06, md. 52e). ARIZA 'aktör / ad' notları + morph (P + REL + ilgi cümlesi
   fiili; izafetle mecrur 'X-u'llezîne') ile türetilir; A1 değişmez; aktör sayımları iki sürümle raporlanır.
+
+---
+
+### Kaynak soruları (K4-4 sınıfı)
+- Korpusun kıraat tabanı: 23:87 / 23:89 lafız i'râbı yaygın Hafs baskılarından farklı (YAPILACAKLAR 2026-08-25); kıraat farkı taşıyan
+  ayetler taranacak. Kontrol korpusuyla aynı statü: bu ayetlere dayanan bulgu basılı mushafla doğrulanmadan kapatılmaz.
 
 ---
 
