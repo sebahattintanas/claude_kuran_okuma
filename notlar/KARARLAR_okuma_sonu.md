@@ -770,4 +770,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       künye 'îsâ'bnu meryem' ve bedel 'ahâhum hûden' alınmaz; 'em' edatıyla karışma POS ile engellendi). adsiz3_mevsul (ayrı alan;
       mecrur olmayan ilgi zamiri + fiil): tekil 287 · ikil 2 · çoğul 784 (956 ayet); mecrur olanlar O11'e. Sınama: adsiz2 tümü korundu;
       28:7, 28:10, 28:13 (umm Mûsâ), 28:18 (elleziʾstensarahû) yakalandı. Aday 905'in iki kör noktası kapandı.
+    - **(g) O5/3 lemma katmanı (kök, lemma) Türkçe karşılığı — kullanıcı: "A".** O9 ile birleştirildi: toplu gloss taramasının birimi
+      (kök, lemma) — 4.635 çift (tek lemmalı 724 kök doğrudan kopyalanır; çok lemmalı 927 kök / 3.911 lemma frekans sırasıyla); yeni
+      tablo `kok_lemma_turkce.json`, `kok_turkce.json` değişmez; aday 906 vakaları sınama kümesi. İş O9 sırasında yapılır.
 
