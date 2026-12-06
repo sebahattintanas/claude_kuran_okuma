@@ -1159,3 +1159,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       sûre içi permütasyon, tek yönlü uzun); ana kol sûre 8 dışarıda (md. 66a ilkesi), duyarlılık içeride · (b) (a) + pencere duyarlılığı
       5 ayet / ≥4 sınıf ve 7 ayet / ≥6 sınıf, yalnız "betimleme" (Bonferroni ailesine girmez; 1042 ön-kaydındaki k = 3 / 5 emsali) ·
       (c) 7 ile birleşir, 114 yalnız betimleme. Karar (b). Körlük: 114 için değer hesaplanmadı.
+    - **(f) Aday 1018 — "son k blok" ve "yeni sınıf" — kullanıcı: "a".** Keşif: 35:39–45 yedi ayet kesintisiz ا; 35:1–38'de ا yok.
+      Seçenekler: (a) k ≥ 3, "yeni" = önceki kısımda hiç geçmemiş, yalnız önceki kısmı ≥ k ayet olan sûreler; betimleme kolları k ≥ 5 ve
+      "azınlık" (< %10) · (b) k ≥ 7 + "hiç" (keşifle birebir) · (c) k ≥ 3, ana "azınlık (< %10)", "hiç" betimleme. Karar (a). Null md. 57(3);
+      sûre 35 ana kolda dışarıda (md. 66a ilkesi). Körlük: 1018 için değer hesaplanmadı.
+    - U08 tanım kararları bununla tamam; açık: 509 sûreler arası birleştirme (md. 66d; matematikçi kartı, körlük notu sonrası).
