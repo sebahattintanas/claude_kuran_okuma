@@ -663,3 +663,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       50e-g, md. 4'ün "açık" bıraktığı üç ayet için YENİ karardır: kural adları ('lafzın sıfatı', 'lafzın haberi', ''ni'me'nin
       övüleni') onaylandı, değer 'ilahi'; md. 4'teki kullanıcı gözlemi ("esmanın varlık ile buluştuğu nokta") yorum katmanında kalır.
       K1'de gerçekten açık kalan: 've'llâhu X' kuralının morph CONJ 've' ile kullanımı (3:156, 3:189) ve 100:7 sınır vakası.
+    - **(h) "ve'llâhu X" kuralı morph CONJ 've' ile (3:156:36, 3:189:9) — kullanıcı: "A".** Kural 've + lafız + esmâ haberi' yapısına bakar,
+      've'nin morfoloji etiketine (REM / CONJ) bakmaz; iki karar 'ilahi' kalır.
