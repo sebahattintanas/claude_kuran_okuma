@@ -82,3 +82,10 @@ Hüküm: **KOŞU GEÇERLİ.** Betik dondurmadan sonra değişmedi (SHA 1b188044�
 - **'رسل' geri:** `korunuyor = False` burada KAZANIM yönünde bir karar farkıdır (ana kolda anlamsız, nakarat kolunda anlamlı); bulgu sayılmaz, kararsızlık işaretidir.
 - **Ek C:** kapının 35 kararından **34'ü korunur**; **tekzîb** anlamsızdan anlamlıya geçer — yön UZAK; kapıda p 0,0020 (sınırda), D = 40'ta anlamsız, duyarlılık tutarsızdı; P = 10.000 çözünürlüğü kaba (0,0002 adım).
 - **Sınır:** Ek B'nin 210 testi koşulmadan 280'lik aile eksiktir; bütün Ek A / C sonuçları ikincil ve bulaşmalıdır (§8.2), kapıyı ve bantları değiştirmez. Beş test p tabanında (0,00002); hidâyet eşiğe çok yakın. Hüküm, ilim, 'غفر' yakınlığı ve hudûd sonucu konusal "lafza yakınlık" diye okunmamalıdır.
+
+### 8.5 Ek B (K1-K3) tanımları (2026-12-06; karar defteri md. 45-48; BETİKTEN ÖNCE; bulaşma notu §8.2 geçerli)
+- **Çapalar:** K1 = lafız (2.699) + rabb lemmasının bütün tokenleri (975; 48a) + tanrısal birinci şahıs kelimeleri (`tablolar/p1_isaret.json`, nihai T, ölçüm dışı ayetler hariç: 2.149; md. 45-47); K2 = K1 + PASS etiketli fiil kelimeleri (1.151, aday 1037'nin 6 'mâte' tokeni hariç; §3); K3 = K2 + e_el = ilâhî esmâ tokenleri (§3).
+- **Ölçüm dışı ayetler (45c, 48d):** en az bir B kelimeli 17 ayetin bütün kelimeleri K1-K3'te kavram tokenlerinden ve null havuzundan çıkar; bu ayetlerin birinci şahıs kelimeleri çapa olmaz; lafız, Rab, edilgen ve esmâ çapaları kalır.
+- **Çapa ↔ kavram (45d):** her katmanda çapa olan kelimeler kavram tokenlerinden ve null havuzundan çıkar (Rab testleri tanımsız).
+- **Kollar (48b):** ana, mühür hariç (987), nakarat hariç. **Nakarat aralıkları (48c):** her katmanın kendi çapa kümesiyle, 43d / 43j / 43k-1 / 43l kurallarıyla.
+- Ölçü, null, p, P = 100.000, tohum [20261204, 2, K, k, y], Bonferroni 280, 'korunuyor', vokatif: 48e (Ek A ile aynı).

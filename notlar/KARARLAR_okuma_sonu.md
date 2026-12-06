@@ -622,3 +622,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       sayısı ve kelime payı her katman için raporlanır.
     - **(d) Ölçüm dışı 17 ayette K2 / K3 çapaları — kullanıcı: "A".** Edilgen fiil ve ilâhî esmâ tokenleri bu ayetlerde de çapa olarak
       kalır (belirsizlik yalnız birinci şahsa uygulanır); ayetlerin kelimeleri kavram tokenlerinden ve havuzdan yine düşer.
+    - **(e) Önceki kararların K1-K3'e aktarımı — kullanıcı: "Evet".** Ölçü / null 43b, 43i, 45d; 35 kavram × 2 yön, iki yönlü, P = 100.000;
+      tohum [20261204, 2, K, k, y] (K1 = 1, K2 = 2, K3 = 3); Bonferroni 280 (eşik 0,000179; tanımsız testler paydayı küçültmez);
+      'korunuyor' katmanın kendi ana koluna göre; vokatif her katmanda; süreç: yapay kip → bağımsız denetim → SHA dondurma →
+      kullanıcı onayıyla tek koşu → koşu sonrası denetim.
