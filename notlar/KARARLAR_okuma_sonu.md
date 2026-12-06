@@ -714,4 +714,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       (18:96 'zubera'l-hadîd' kapsanmıyordu; 11 geçiş: zubur 7, zebûr 3, zuber 1). Eski değer `kok_gloss_duzeltme.json`'da.
     - **(k) 'zebûr' özel ad / cins isim — kullanıcı: "C".** Belirsiz: nekre geçişler (4:163, 17:55 'zebûran') özel ad sayımlarında iki
       yönde sayılır (duyarlılık); 21:105 'ez-zebûr' özel ad. Morph (PN ×3) ve meal değişmez.
+    - **(l) 'esbât' — kullanıcı: "A".** سبط karşılığı 'sıbt, torun' → 'sıbt, torun; oymak, soy kolu (esbât)' (7:160 'isnetey 'aşrate
+      esbâtan'); eski değer `kok_gloss_duzeltme.json`'da. Mealler değişmez (2:136, 2:140, 3:84, 4:163 'torunlar' dar ama yanlış değil).
 
