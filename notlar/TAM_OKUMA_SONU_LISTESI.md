@@ -44,7 +44,7 @@ bir kısmı karara (K) bağlıdır.
 - ~~◈K tetik فلك kesinlik düzeltmesi (S2)~~ TAMAM (md. 52a).
 - ~~مأي gloss ('ne zaman' → yüz).~~ TAMAM (md. 52b).
 - ~~gloss_gecis özel ad iskeleti çakışması~~ → O10 (md. 52c).
-- 6:165 söz sınırı — kayıt 'söz dışı' (karar 2026-11-24) — devir_6_165 md. 2.
+- ~~6:165 söz sınırı~~ söz dışı kesinleşti (md. 52d).
 - A1'de mecrur ilgi zamiri ('bi'llezîne' / 'li'llezîne') yazılır mı — devir_3_179 md. 3.
 - A4 kapalı listesinde 'sûre kapanışı' etiketi (sûre 8'de kullanıldı; eski sûre sonlarına işlenmedi) — devir_3_200 md. 8.
 - Yakın okuma incelemeleri: `yamalar/inceleme_4_34_darb`, `yamalar/inceleme_4_36_dizi` — devir_4_70 md. 5.

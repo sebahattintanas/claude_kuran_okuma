@@ -694,4 +694,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) gloss_gecis harekesiz iskelet çakışması — kullanıcı: "A".** Araç onarımı (O10): yeni gloss alanı yalnız morph.txt'te o kökü
       taşıyan token konumlarına yazılır; eski alan korunur; türkçe denetimi aynı token ölçütüne geçer. Bilinen vakalar (Hâmân 28:6/28:8,
       رين 83 geçişi, 71:23 ودد/سوع, لهم 24 alan / 27 anma) onarımın sınama kümesidir; onarım bunların hepsini ayıklamadan kabul edilmez.
+    - **(d) 6:165 söz sınırı — kullanıcı: "A".** Söz dışı, kesinleşti (2026-11-24 'okuma sonunda değerlendirilir' kaydı kapandı).
+      Gerekçe: 'rabbeke' (2MS) muhatap kayması — 'qul' sözü 6:164 sonunda kapanır; baştaki 've' morph CONJ. Kayıt değişmez.
 
