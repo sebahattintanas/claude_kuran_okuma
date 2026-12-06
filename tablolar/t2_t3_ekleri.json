@@ -1,0 +1,25 @@
+{
+ "karar": "KARARLAR md. 56g",
+ "not": "T3 adaylarının T2 ailelerine eki; tablolar/t2_tur/kume/U.json DEĞİŞMEZ (tur çıktısı).",
+ "ekler": [
+  {
+   "no": 1040,
+   "aile": "U02",
+   "not": "Hâ-Mîm aile etkisi ardışıklıktan ayrılmalı (kayıttaki uyarı)"
+  },
+  {
+   "no": 1042,
+   "aile": "U08",
+   "not": "2:196-203 motive eden; dışlanır"
+  },
+  {
+   "no": 1041,
+   "aile": "U23",
+   "not": "yalnız kök konumu kısmı; Allah / insan gönderge ayrımı el etiketi gerektirir"
+  }
+ ],
+ "1039": {
+  "olcum_kolu": "kapalı — H0 reddedilmedi (2026-10-11, bulgular/aday1039_test.json)",
+  "okuma_kolu": "koşulmadı (kontrol sûresi aynı protokolle okunmadı)"
+ }
+}

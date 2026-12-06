@@ -1004,3 +1004,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ARI = 0,54; uyum ajanı tek set: **24 aile + TEKIL 1 (657)**, tartışmalı 26 aday (iki önerinin farklı ailelere koyduğu).
       Ortak tanım kararı 105, adaya özel karar 150. Dosyalar `tablolar/t2_tur/kume/{K1,K2,U}.json` (talimatlar `kaynak/TALIMAT_KUME*.md`).
       Ölçüm koşulmadı. Aile ortak kararları kullanıcıya aile aile sorulacak.
+    - **(g) T3 (1039–1042) — kullanıcı: "a".** 1040 → U02 (mushaf komşuluğu; Hâ-Mîm aile etkisi ayrılır), 1042 → U08 (fâsıla dizisi;
+      2:196-203 dışlanır), 1041 → U23 (yalnız kök konumu; gönderge ayrımı el etiketiyle). 1039: ölçüm kolu kapalı (H0 reddedilmedi,
+      2026-10-11), okuma kolu "koşulmadı". `tablolar/t2_t3_ekleri.json`; `kume/U.json` ve `aday_bulgular.json` değişmedi. Payda 1040 aynı.
