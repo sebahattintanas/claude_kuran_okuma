@@ -765,4 +765,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       değişmedi; 951 çift: tam 769 · yakın 42 · benzer 140). Türler: tam / tam_hsz / bas_baglac / sira / ek_farki / tek_ikame /
       ekleme_cikarma / coklu. Benzer kademesinden 50 çift okundu: yanlış pozitif 0 (%95 üst sınır ≈ %6) → 0,85 eşiği geçerli.
       'Kalıp yankısı' (konuşmacılar arası) otomatik tür değil; 'coklu' / 'tek_ikame' içinde kalır, elle ayrılır.
+    - **(f) O5/2 `adsiz2` envanteri — kullanıcı: "B".** `betikler/o5_adsiz3.py` → `tablolar/adsiz3.json` (adsiz2 değişmedi).
+      adsiz3 = adsiz2'nin yedi etiketi (214 token) + akrabalık 182 (umm, eb, ibn, ah, uht, bint, zevc; izafetle — sonraki PN ya da zamir eki;
+      künye 'îsâ'bnu meryem' ve bedel 'ahâhum hûden' alınmaz; 'em' edatıyla karışma POS ile engellendi). adsiz3_mevsul (ayrı alan;
+      mecrur olmayan ilgi zamiri + fiil): tekil 287 · ikil 2 · çoğul 784 (956 ayet); mecrur olanlar O11'e. Sınama: adsiz2 tümü korundu;
+      28:7, 28:10, 28:13 (umm Mûsâ), 28:18 (elleziʾstensarahû) yakalandı. Aday 905'in iki kör noktası kapandı.
 
