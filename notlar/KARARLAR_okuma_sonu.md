@@ -877,3 +877,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       anlatıdan çıkıyor), 4:35 (iki hakem mi eşler mi — ikil iki okumayı açık tutar). Dokunulmayan 22 ayet: ikiller adıyla anılmış
       ya da önceki ayetten belli. 4:171, 5:77 لا تغلوا: 'Ey kitap ehli' çoğul hitap, morph 2D — `morph_duzeltme.json`'a 4 token
       (2D → 2MP); meal zaten çoğul. E4 TAMAM.
+    - **(l) E5 eski kayıt katmanları — kullanıcı: "B".** Katmanlar arşiv; hiçbiri yeniden yazılmadı ya da adlandırılmadı. Dizin
+      `notlar/ESKI_KATMANLAR.md`. Aralık anahtarlı 24 mercek notu (sûre 2–8; 58 ayet) için `tablolar/mercek_aralik_indeks.json`
+      (`betikler/e5_aralik_indeks.py`; kaynak `mercek_kayit.json` değişmedi). Sûre 8 `_kapanis` = ölçüm özeti, `_bilanco_sure`'nin eski
+      adlı eşi; sûre 9–25'te kapanış yalnız `_kapanis`'ta. `_sikistirilmis_eski` okuma metninde yok (eski iskele betikleri). E5 TAMAM.

@@ -149,7 +149,7 @@ kabul edilmez.
   Not (md. 52l): 'esbât' peygamber listelerinde 'torunlar' dar (2:136, 2:140, 3:84, 4:163) — meal değişmedi, karşılık genişledi.
   Not (md. 52m): teveffî (وفي V. bab, 25 token) meal birliği — 3:55, 5:117 'vefat ettirme', 6:60 'vefat ettiren' (uyku), 39:42 'alır'.
   Not (md. 52n): ikil etiketli 527 token — ikilliğin mealde kaybolup göndergeyi belirsizleştirdiği yerler.
-- **E5. Eski kayıt katmanları.** Aralık anahtarlı eski mercek notları (4:13-14, 4:17-18, 4:26-28);
+- **E5. Eski kayıt katmanları.** — TAMAM (md. 55l; `notlar/ESKI_KATMANLAR.md`, `tablolar/mercek_aralik_indeks.json`). Aralık anahtarlı eski mercek notları (4:13-14, 4:17-18, 4:26-28);
   `_eski_ozet` ve `_sikistirilmis_eski` arşivleri; sûre 8'de eski `_kapanis` anahtarı.
 - **E6. Yasaklı tarama.** Blok 49 (sûre 7) metnindeki deyim için IZIN kaydı; `sunum/yasakli.sh` dosya
   bağımsız değişkeni olmadan koşunca dosya taramıyor; yasaklı sözcük taşıyan emsal alıntıları —
