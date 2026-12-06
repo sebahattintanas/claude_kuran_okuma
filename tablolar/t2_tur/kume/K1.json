@@ -1,0 +1,2250 @@
+{
+ "kumeleyici": "K1",
+ "aileler": [
+  {
+   "kod": "F01",
+   "ad": "Allah/Rab sûre yoğunluğu ve Mekkî-Medenî karşılaştırması",
+   "tanim": "Veri: morph.txt LEM اللَّه / رَبّ sayımları + nuzul.json tip; birim sûre; null: sûre etiketi (Mekkî/Medenî) permütasyonu uzunluk tabakalı ya da kelime sayısıyla orantılı binom/multinom beklenti.",
+   "uyeler": [
+    51,
+    87,
+    124,
+    157,
+    258,
+    281,
+    372,
+    406,
+    428,
+    498,
+    525,
+    780,
+    932
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "Rab sayımı kapsamı",
+     "secenekler": [
+      "tüm رَبّ tokenleri",
+      "yalnız rab_gonderge.json ilâhî göndergeli",
+      "ikisi (birincil süzülmüş, duyarlılık tümü)"
+     ],
+     "etkilenen": [
+      51,
+      87,
+      124,
+      157,
+      406,
+      428,
+      498,
+      525,
+      780,
+      932
+     ]
+    },
+    {
+     "soru": "kısa sûre / küçük payda kuralı",
+     "secenekler": [
+      "kelime eşiği (ör. ≥500) altı dışarıda",
+      "tüm sûreler, kelime sayısı ağırlıklı",
+      "log((A+0,5)/(R+0,5)) gibi düzeltmeyle tümü"
+     ],
+     "etkilenen": [
+      51,
+      124,
+      157,
+      281,
+      372,
+      406,
+      428,
+      525,
+      780,
+      932
+     ]
+    },
+    {
+     "soru": "Mekkî/Medenî etiket kaynağı",
+     "secenekler": [
+      "nuzul.json tip",
+      "defter tip alanı",
+      "tartışmalı sûreler dışarıda"
+     ],
+     "etkilenen": [
+      51,
+      87,
+      124,
+      157,
+      258,
+      498,
+      525,
+      780,
+      932
+     ]
+    },
+    {
+     "soru": "uzunluk kontrolünün biçimi",
+     "secenekler": [
+      "uzunluk tabakalı permütasyon",
+      "kısmi korelasyon / regresyon kovaryatı",
+      "orantılı binom beklenti"
+     ],
+     "etkilenen": [
+      51,
+      87,
+      124,
+      157,
+      258,
+      281,
+      406,
+      428,
+      498,
+      525,
+      780,
+      932
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 87,
+     "soru": "genellenecek sûre sınıfının (geç Mekkî) tanımı; 51 ile tek test ailesinde birleştirme"
+    },
+    {
+     "no": 124,
+     "soru": "altı keşif sûresinin dışlanmalı/dışlamasız varyantı"
+    },
+    {
+     "no": 258,
+     "soru": "'söz edimi dağılımı' değişkeni testten çıkarılsın mı"
+    },
+    {
+     "no": 281,
+     "soru": "ppc'nin morph'taki etiket karşılığı"
+    },
+    {
+     "no": 372,
+     "soru": "besmele içi Rahmân sayılsın mı; yalnız Rahmân>0 sûreler mi"
+    },
+    {
+     "no": 406,
+     "soru": "emir/yasak ayet tanımı: morph IMPV+لا+JUS mi cumle_tip mi"
+    },
+    {
+     "no": 498,
+     "soru": "istatistik: sıfır-Rab sûrelerde en uzun sûre"
+    },
+    {
+     "no": 932,
+     "soru": "ikincil nüzul/ayet sayısı analizi ön-kayda girsin mi"
+    }
+   ]
+  },
+  {
+   "kod": "F02",
+   "ad": "mushaf ardışıklığı: komşu sûre değer otokorelasyonu ve sûre sınırı bağı",
+   "tanim": "Veri: sûre düzeyi değerler (Allah/Rab payı, cumle_tip, ölçütler) ya da sûre sınırındaki son/ilk ayet kök-lemma kümeleri; birim sûre çifti; null: sûre sırası permütasyonu / rastgele sûre çifti eşleştirme.",
+   "uyeler": [
+    1,
+    2,
+    122,
+    123,
+    168,
+    236,
+    289,
+    353,
+    400,
+    515,
+    957
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "sıra ekseni",
+     "secenekler": [
+      "yalnız mushaf",
+      "mushaf + nüzul ayrı",
+      "nüzul kolu doğrulanana dek yalnız mushaf"
+     ],
+     "etkilenen": [
+      1,
+      236,
+      289,
+      353,
+      400,
+      957
+     ]
+    },
+    {
+     "soru": "ardışıklık istatistiği",
+     "secenekler": [
+      "lag-1 Spearman otokorelasyon",
+      "ardışık mutlak fark ortalaması",
+      "ikisi (biri birincil)"
+     ],
+     "etkilenen": [
+      1,
+      122,
+      236,
+      289,
+      400,
+      957
+     ]
+    },
+    {
+     "soru": "sınır penceresi k",
+     "secenekler": [
+      "son 1 / ilk 1 ayet",
+      "son k / ilk k ayet (ör. k=4)",
+      "son / ilk çeyrek"
+     ],
+     "etkilenen": [
+      123,
+      168,
+      353,
+      515
+     ]
+    },
+    {
+     "soru": "sık kök/lemma ve işlev kelimesi filtresi",
+     "secenekler": [
+      "Allah, قول vb. sık kökler ve edatlar dışarıda",
+      "yalnız nadir kökler (eşikli)",
+      "filtresiz"
+     ],
+     "etkilenen": [
+      123,
+      168,
+      353,
+      515
+     ]
+    },
+    {
+     "soru": "Rab sayımı ve sıfır payda",
+     "secenekler": [
+      "tüm رَبّ tokenleri",
+      "yalnız rab_gonderge.json ilâhî göndergeli",
+      "ikisi (birincil süzülmüş, duyarlılık tümü)",
+      "oran tanımsız sûreler dışarıda"
+     ],
+     "etkilenen": [
+      1,
+      236,
+      400,
+      957
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 2,
+     "soru": "özellik listesinin ön-kayıtta dondurulması; 'tezkire' ve 'Allah dev ayette' özelliklerinin dışarıda bırakılması"
+    },
+    {
+     "no": 122,
+     "soru": "hedef: aşırı yayılım mı bitişik ayrışma mı; yalnız soru mu tüm cumle_tip mi"
+    },
+    {
+     "no": 289,
+     "soru": "ölçüt kümesi ve çoklu ölçüt birleştirme"
+    },
+    {
+     "no": 400,
+     "soru": "motive eden üçlü dışlanınca genel otokorelasyon biçimi; Mekkî/Medenî katmanı"
+    },
+    {
+     "no": 515,
+     "soru": "hangi fâsıla lemma çiftleri sayılır (tüm ortak / orta sıklık)"
+    }
+   ]
+  },
+  {
+   "kod": "F03",
+   "ad": "sûre içi Allah/Rab konum profili ve lafız sessizliği",
+   "tanim": "Veri: morph.txt LEM اللَّه / رَبّ konumları; birim sûre içi ayet/blok/aralık; null: konum-eşli sûre içi ayet sırası karıştırma (blok sınırları ve lafız sayısı sabit).",
+   "uyeler": [
+    88,
+    155,
+    170,
+    206,
+    235,
+    309,
+    441,
+    807,
+    1024
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "blok / pencere boyu",
+     "secenekler": [
+      "sabit ayet sayısı (ör. 20)",
+      "sûre uzunluğuna normalize eşit bloklar",
+      "sürekli konum (blok yok)"
+     ],
+     "etkilenen": [
+      155,
+      170,
+      206,
+      235,
+      309
+     ]
+    },
+    {
+     "soru": "profil istatistiği",
+     "secenekler": [
+      "monoton eğim (Spearman)",
+      "blok varyansı / Gini",
+      "A-R eğim işaret farkı"
+     ],
+     "etkilenen": [
+      155,
+      206,
+      235
+     ]
+    },
+    {
+     "soru": "sessizlik/aralık birimi",
+     "secenekler": [
+      "ayet",
+      "kelime"
+     ],
+     "etkilenen": [
+      88,
+      441,
+      807,
+      1024
+     ]
+    },
+    {
+     "soru": "aralık/koridor eşik uzunluğu",
+     "secenekler": [
+      "ön-kayıtlı tek eşik",
+      "uzunluk sınıfları"
+     ],
+     "etkilenen": [
+      88,
+      807,
+      1024
+     ]
+    },
+    {
+     "soru": "Rab sayımı",
+     "secenekler": [
+      "tüm رَبّ tokenleri",
+      "yalnız rab_gonderge.json ilâhî göndergeli",
+      "ikisi (birincil süzülmüş, duyarlılık tümü)"
+     ],
+     "etkilenen": [
+      88,
+      206,
+      235,
+      1024
+     ]
+    },
+    {
+     "soru": "kısa sûre dahil etme eşiği",
+     "secenekler": [
+      "asgari ayet sayısı eşiği",
+      "tümü"
+     ],
+     "etkilenen": [
+      155,
+      206,
+      235,
+      309
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 170,
+     "soru": "cumle_tip soru oranı ile Gini; düşük Allah sayılı bloklarda Gini kararsızlığı"
+    },
+    {
+     "no": 309,
+     "soru": "ikincil 'وَ+ٱللَّه+PERF' kalıp payı"
+    },
+    {
+     "no": 441,
+     "soru": "sûre sınırında sessizlik sayımı"
+    },
+    {
+     "no": 807,
+     "soru": "lafız yoğunluğu ile Mekkî/Medenî etkisinin ayrıştırılması; vokatif biçimler"
+    },
+    {
+     "no": 1024,
+     "soru": "tanrısal 'Biz' ayrımı; Allâhümme lafız sayılsın mı"
+    }
+   ]
+  },
+  {
+   "kod": "F04",
+   "ad": "Allah lafzına kelime mesafesi ve lafız çevresi",
+   "tanim": "Veri: morph.txt ROOT + LEM اللَّه konumları; birim token; null: konum-eşli (aynı sûre/göreli konumdan rastgele token) ya da lafız konumu kaydırma.",
+   "uyeler": [
+    10,
+    279,
+    415,
+    437
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "mesafe ayet sınırını aşsın mı",
+     "secenekler": [
+      "yalnız ayet içi",
+      "sûre içi kesintisiz kelime mesafesi"
+     ],
+     "etkilenen": [
+      10,
+      279,
+      415
+     ]
+    },
+    {
+     "soru": "donmuş kalıp (من دون الله, كفى بالله, افترى على الله) dışlama",
+     "secenekler": [
+      "dahil",
+      "dışarıda",
+      "iki varyant"
+     ],
+     "etkilenen": [
+      415,
+      437,
+      10
+     ]
+    },
+    {
+     "soru": "kök taraması çoklu karşılaştırma",
+     "secenekler": [
+      "Bonferroni",
+      "FDR",
+      "tek ön-kayıtlı kök"
+     ],
+     "etkilenen": [
+      10,
+      437
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 10,
+     "soru": "sonuç görüldü: tarama düzeyinde değerlendirme; n=6 güç"
+    },
+    {
+     "no": 279,
+     "soru": "hapaks tanımı (kök/lemma)"
+    },
+    {
+     "no": 415,
+     "soru": "keşif ölçümü bulaşmalı; 'aynı sözdizimsel öbek' tanımı"
+    }
+   ]
+  },
+  {
+   "kod": "F05",
+   "ad": "Allah/Rab ayet içi birlikteliği, sırası ve Rab biçimi",
+   "tanim": "Veri: morph.txt LEM اللَّه / رَبّ + durum, iyelik, vokatif, rab_gonderge.json; birim ayet / geçiş / Rab tokeni; null: ayet içi konum permütasyonu ya da Allah/Rab etiket permütasyonu.",
+   "uyeler": [
+    4,
+    74,
+    109,
+    125,
+    156,
+    191,
+    240,
+    253,
+    303,
+    320,
+    325,
+    426,
+    594
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "Rab sayımı",
+     "secenekler": [
+      "tüm رَبّ tokenleri",
+      "yalnız rab_gonderge.json ilâhî göndergeli",
+      "ikisi (birincil süzülmüş, duyarlılık tümü)"
+     ],
+     "etkilenen": [
+      74,
+      109,
+      125,
+      156,
+      191,
+      240,
+      253,
+      303,
+      325,
+      594
+     ]
+    },
+    {
+     "soru": "vokatif/münâdâ Rab tespiti",
+     "secenekler": [
+      "yalnız VOC etiketli",
+      "biçim kuralıyla harfsiz nida (رَبَّنَا/رَبِّ) dahil"
+     ],
+     "etkilenen": [
+      125,
+      156,
+      253,
+      426,
+      594
+     ]
+    },
+    {
+     "soru": "sözdizimsel ilişki vekili",
+     "secenekler": [
+      "yalnız durum etiketi + bitişiklik",
+      "el sözdizimsel karar (Y'ye kayar)"
+     ],
+     "etkilenen": [
+      156,
+      191,
+      240,
+      320
+     ]
+    },
+    {
+     "soru": "birliktelik penceresi",
+     "secenekler": [
+      "aynı ayet",
+      "ardışık ayet çifti",
+      "ayet içi kesit (soru/cevap)"
+     ],
+     "etkilenen": [
+      4,
+      109,
+      240,
+      303,
+      325
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 4,
+     "soru": "kozmolojik/antropolojik kök listeleri; sahne → ayet vekili"
+    },
+    {
+     "no": 74,
+     "soru": "kalıp uzunluğu k; zamirli Rab yuva sayılsın mı"
+    },
+    {
+     "no": 125,
+     "soru": "'Rab-fakiri' eşiği ve kutuplaşma biçim sınıfı"
+    },
+    {
+     "no": 191,
+     "soru": "156/162/176/185/187 ile birleşik ön-kayıt"
+    },
+    {
+     "no": 253,
+     "soru": "tepe tanımı vokatif dışı Rab'la mı (döngüsellik)"
+    },
+    {
+     "no": 320,
+     "soru": "şirk kök listesi; ikincil kapanış k"
+    },
+    {
+     "no": 325,
+     "soru": "mukattaa sûrelerinde ilk ayet; besmele"
+    },
+    {
+     "no": 426,
+     "soru": "edim etiketleyicisinin أم hatası (438)"
+    }
+   ]
+  },
+  {
+   "kod": "F06",
+   "ad": "sûre düzeyi anlatı/aktör ve yapı korelasyonları",
+   "tanim": "Veri: sûre düzeyi göstergeler (aktor_tablosu/varlik_katalog adlı aktör, fâsıla çeşitliliği, ayet uzunluğu, ikiz sayısı, ayet_grafi); birim sûre; null: uzunluk-katmanlı sûre etiketi permütasyonu / kısmi korelasyon.",
+   "uyeler": [
+    53,
+    184,
+    211,
+    244,
+    328,
+    355,
+    408,
+    430
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "anlatı yoğunluğu göstergesi",
+     "secenekler": [
+      "adlı aktör sayısı / token",
+      "PN token oranı",
+      "aktör Herfindahl"
+     ],
+     "etkilenen": [
+      184,
+      211,
+      244,
+      430
+     ]
+    },
+    {
+     "soru": "aktör listesi kapsamı",
+     "secenekler": [
+      "aktor_tablosu.json",
+      "varlik_katalog.json",
+      "ad-dışı girişler (جهنم) dışarıda"
+     ],
+     "etkilenen": [
+      184,
+      211,
+      244,
+      430
+     ]
+    },
+    {
+     "soru": "uzunluk kontrolünün biçimi",
+     "secenekler": [
+      "uzunluk tabakalı permütasyon",
+      "kısmi korelasyon / regresyon"
+     ],
+     "etkilenen": [
+      53,
+      184,
+      211,
+      244,
+      328,
+      355,
+      408,
+      430
+     ]
+    },
+    {
+     "soru": "fâsıla çeşitlilik ölçüsü",
+     "secenekler": [
+      "sınıf sayısı",
+      "entropi",
+      "baskın sınıf payı"
+     ],
+     "etkilenen": [
+      184,
+      328,
+      355
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 53,
+     "soru": "dış-bağın ayet uzunluğuyla mekanik artışı"
+    },
+    {
+     "no": 244,
+     "soru": "iltifât alanının 114 sûrede hazır olup olmadığı; peygamber ad listesi"
+    },
+    {
+     "no": 328,
+     "soru": "tam ikiz harekeli/harekesiz; nakarat dahil mi"
+    },
+    {
+     "no": 355,
+     "soru": "uç değer eşikleri; sayı sözcüğü listesi"
+    },
+    {
+     "no": 408,
+     "soru": "kısa-ayet eşiği; Tâhâ yerleşimi"
+    }
+   ]
+  },
+  {
+   "kod": "F07",
+   "ad": "hapaks / seyrek kök dağılımı",
+   "tanim": "Veri: morph.txt ROOT korpus sıklığı (=1 ya da ≤k); birim ayet, sûre ya da token; null: hapaksların ayet uzunluğuyla orantılı rastgele dağıtımı / sûre içi ayet karıştırma.",
+   "uyeler": [
+    68,
+    126,
+    158,
+    192,
+    212,
+    306,
+    392,
+    405,
+    419,
+    574
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "hapaks tanımı",
+     "secenekler": [
+      "kök sıklığı = 1",
+      "lemma sıklığı = 1",
+      "seyrek eşik (≤3/≤4)"
+     ],
+     "etkilenen": [
+      68,
+      126,
+      158,
+      192,
+      212,
+      306,
+      392,
+      405,
+      419,
+      574
+     ]
+    },
+    {
+     "soru": "ayet uzunluğu kontrolü",
+     "secenekler": [
+      "uzunluk-orantılı dağıtım",
+      "uzunluk tabakalı permütasyon",
+      "kontrolsüz"
+     ],
+     "etkilenen": [
+      68,
+      192,
+      306,
+      392,
+      405
+     ]
+    },
+    {
+     "soru": "kümelenme penceresi",
+     "secenekler": [
+      "sabit kayan pencere (ör. 12 ayet)",
+      "en yakın komşu / Ripley K",
+      "sûre sonu dilimi"
+     ],
+     "etkilenen": [
+      126,
+      392,
+      419
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 68,
+     "soru": "'liste ayeti' eşiği"
+    },
+    {
+     "no": 158,
+     "soru": "tek ilişki (fâsıla entropisi) seçimi"
+    },
+    {
+     "no": 212,
+     "soru": "anlatı göstergesi; yıldız formülü kullanılmasın"
+    },
+    {
+     "no": 306,
+     "soru": "(a)/(b) iki test"
+    },
+    {
+     "no": 392,
+     "soru": "(a)/(b) iki ayrı test sayılır"
+    },
+    {
+     "no": 574,
+     "soru": "bitişiklik penceresi"
+    }
+   ]
+  },
+  {
+   "kod": "F08",
+   "ad": "fâsıla sınıfı dizisi, homojenlik ve kırık konumu",
+   "tanim": "Veri: kuran_veri.json ayetler[].fasila_tipi dizisi; birim sûre içi ayet dizisi / sûre; null: sûre içi fâsıla etiketi permütasyonu (sınıf sayıları sabit) ya da Markov çekimi.",
+   "uyeler": [
+    7,
+    114,
+    127,
+    326,
+    427,
+    466,
+    509,
+    542,
+    1018
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "fâsıla sınıf tanımı",
+     "secenekler": [
+      "fasila_tipi alanı olduğu gibi",
+      "son harf",
+      "birleştirilmiş sınıflar (ن/م aynı)"
+     ],
+     "etkilenen": [
+      7,
+      114,
+      127,
+      326,
+      427,
+      466,
+      509,
+      542,
+      1018
+     ]
+    },
+    {
+     "soru": "'kırık/baskın sınıf' eşiği",
+     "secenekler": [
+      "baskın pay ≥%80",
+      "çoğunluk sınıfı dışı her ayet",
+      "kafiye_kirik işareti"
+     ],
+     "etkilenen": [
+      326,
+      509,
+      542,
+      1018
+     ]
+    },
+    {
+     "soru": "kısa sûre dahil etme",
+     "secenekler": [
+      "asgari ayet eşiği",
+      "tümü"
+     ],
+     "etkilenen": [
+      7,
+      326,
+      427,
+      466
+     ]
+    },
+    {
+     "soru": "P0 ilk-ayet kırılma borcu",
+     "secenekler": [
+      "onarım sonrası koş",
+      "onarımsız, duyarlılık notuyla"
+     ],
+     "etkilenen": [
+      326,
+      427,
+      509,
+      542
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 7,
+     "soru": "saflık: ardışık paylaşım mı blok içi baskın sınıf mı"
+    },
+    {
+     "no": 114,
+     "soru": "pencere boyu ve dağılma eşiği gözlemden türedi"
+    },
+    {
+     "no": 127,
+     "soru": "tema alanı güvenilirliği"
+    },
+    {
+     "no": 466,
+     "soru": "bağımsız çekim vs Markov null"
+    },
+    {
+     "no": 1018,
+     "soru": "blok k ve yeni sınıf (hiç/azınlık)"
+    }
+   ]
+  },
+  {
+   "kod": "F09",
+   "ad": "fâsıla kelimesinin içeriği (son kelime lemma/kök/POS/durum)",
+   "tanim": "Veri: morph.txt ayetin son kelimesi (LEM/ROOT/POS/durum) + fasila_tipi; birim ayet-sonu token / ayet; null: kafiye sınıfı tabakalı sûre içi permütasyon ya da hipergeometrik.",
+   "uyeler": [
+    287,
+    307,
+    331,
+    380,
+    453,
+    459,
+    526,
+    586,
+    600,
+    663,
+    751,
+    767,
+    804,
+    984
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "baskın fâsıla / kırılma tanımı",
+     "secenekler": [
+      "fasila_tipi sınıfı düzeyi",
+      "son harf düzeyi",
+      "eşikli baskın pay"
+     ],
+     "etkilenen": [
+      287,
+      307,
+      453,
+      751,
+      804,
+      984
+     ]
+    },
+    {
+     "soru": "kafiye kısıtı kontrolü (null tabakası)",
+     "secenekler": [
+      "son harf tabakası",
+      "son harf + vezin/POS",
+      "tabakasız"
+     ],
+     "etkilenen": [
+      459,
+      586,
+      600,
+      663,
+      767,
+      984
+     ]
+    },
+    {
+     "soru": "'aynı kelime' düzeyi",
+     "secenekler": [
+      "biçim",
+      "lemma",
+      "kök"
+     ],
+     "etkilenen": [
+      380,
+      586,
+      600,
+      663,
+      767
+     ]
+    },
+    {
+     "soru": "fâsıla kelimesi",
+     "secenekler": [
+      "son kelime",
+      "son içerik kelimesi"
+     ],
+     "etkilenen": [
+      331,
+      453,
+      526
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 287,
+     "soru": "içerik alanı kök kümesi (سمو/أرض)"
+    },
+    {
+     "no": 307,
+     "soru": "esmâ sahte pozitifleri"
+    },
+    {
+     "no": 380,
+     "soru": "anlatı/söylem sınırı 58/59"
+    },
+    {
+     "no": 453,
+     "soru": "konum seçimi vs fonolojik zorunluluk"
+    },
+    {
+     "no": 526,
+     "soru": "iki alt iddia ayrı; emir/soru karıştırıcısı"
+    },
+    {
+     "no": 600,
+     "soru": "A sınıfı ACC sûre eşiği"
+    },
+    {
+     "no": 663,
+     "soru": "nakarat tek gözlem"
+    },
+    {
+     "no": 804,
+     "soru": "mühür-harf döngüselliği; tek harfli sûreler"
+    },
+    {
+     "no": 984,
+     "soru": "uzatma elifinin mekanik tespiti"
+    }
+   ]
+  },
+  {
+   "kod": "F10",
+   "ad": "yakın-ikiz / tekrar çiftlerinde yön ve sıra",
+   "tanim": "Veri: morph.txt LEM dizileri / ar_saf hizalamasıyla tanımlı ikiz veya tekrar çiftleri; birim çift; null: çift içi sıra rastgele (binom 0,5 / işaret testi) ya da paralel olmayan çift tabanı.",
+   "uyeler": [
+    23,
+    41,
+    64,
+    117,
+    141,
+    367,
+    377,
+    409,
+    463
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "ikiz/tekrar eşleşme eşiği",
+     "secenekler": [
+      "lemma örtüşmesi (Jaccard/oran) eşiği",
+      "≥k lemmalık ortak dizi",
+      "düzenleme mesafesi ≤k"
+     ],
+     "etkilenen": [
+      23,
+      41,
+      64,
+      117,
+      141,
+      367,
+      377,
+      409,
+      463
+     ]
+    },
+    {
+     "soru": "eşleşme kapsamı",
+     "secenekler": [
+      "aynı sûre",
+      "korpus çapı"
+     ],
+     "etkilenen": [
+      23,
+      141,
+      367,
+      377,
+      409
+     ]
+    },
+    {
+     "soru": "nakarat/donmuş kalıp dışlama",
+     "secenekler": [
+      "dışarıda",
+      "dahil"
+     ],
+     "etkilenen": [
+      64,
+      367,
+      377,
+      463
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 41,
+     "soru": "fâsıla etkisi için son kelimesiz ikinci ölçü"
+    },
+    {
+     "no": 117,
+     "soru": "cumle_tip ↔ hüküm eşlemesi"
+    },
+    {
+     "no": 377,
+     "soru": "ayet kipinin hangi fiilden okunacağı"
+    },
+    {
+     "no": 409,
+     "soru": "n penceresi 3–12 post hoc"
+    },
+    {
+     "no": 463,
+     "soru": "isim dizilerinde ölçü tanımsız"
+    }
+   ]
+  },
+  {
+   "kod": "F11",
+   "ad": "ikiz ayet ağı ve ikiz dağılımı",
+   "tanim": "Veri: ar_saf / LEM dizileri üzerinden tam/yakın ikiz ve n-gram eşleşmeleri (esit, esit2, xref); birim ayet çifti / sûre çifti / küme; null: uzunluk-eşli rastgele çift, sûre etiketi ya da bağ yeniden bağlama permütasyonu.",
+   "uyeler": [
+    111,
+    136,
+    262,
+    294,
+    311,
+    317,
+    361,
+    429,
+    450,
+    464,
+    478,
+    860,
+    950
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "ikizlik/eşleşme eşiği",
+     "secenekler": [
+      "tam eşleşme",
+      "≤1 kelime farkı",
+      "düzenleme mesafesi ≤k / 5+ lemma bölüt"
+     ],
+     "etkilenen": [
+      111,
+      262,
+      294,
+      311,
+      317,
+      361,
+      429,
+      450,
+      478,
+      860
+     ]
+    },
+    {
+     "soru": "hizalama/normalize birimi",
+     "secenekler": [
+      "harf (harekesiz)",
+      "kelime",
+      "lemma / biçimbirim"
+     ],
+     "etkilenen": [
+      262,
+      294,
+      311,
+      317,
+      361,
+      429,
+      860
+     ]
+    },
+    {
+     "soru": "nakarat, mukattaa ve donmuş kalıp eşleşmeleri",
+     "secenekler": [
+      "dışarıda",
+      "dahil",
+      "ayrı katman"
+     ],
+     "etkilenen": [
+      136,
+      450,
+      464,
+      950
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 111,
+     "soru": "'emirle açılma' koşulu"
+    },
+    {
+     "no": 136,
+     "soru": "hipotez: nüzul yakınlığı mı homofili mi"
+    },
+    {
+     "no": 464,
+     "soru": "esmâ onarımına kadar mühür-xref kısmı dışarıda"
+    },
+    {
+     "no": 478,
+     "soru": "k mesafesi; 450 listesine bağımlılık"
+    },
+    {
+     "no": 950,
+     "soru": "esit2 kademeleri; +1 mi boşluklu mu"
+    }
+   ]
+  },
+  {
+   "kod": "F12",
+   "ad": "sûre baş-son halkası (inclusio)",
+   "tanim": "Veri: morph.txt ROOT/LEM ya da ar_saf n-gramları, sûrenin açılış ve kapanış dilimleri; birim sûre / dizi çifti; null: sûre içi ayet karıştırma ya da eşit mesafeli rastgele blok çiftleri.",
+   "uyeler": [
+    34,
+    83,
+    146,
+    284,
+    330,
+    422,
+    491,
+    494,
+    777
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "kenar pencere tanımı",
+     "secenekler": [
+      "ilk/son k ayet",
+      "ilk/son %10–%20",
+      "ilk ayet vs son çeyrek"
+     ],
+     "etkilenen": [
+      34,
+      83,
+      146,
+      284,
+      422,
+      491,
+      777
+     ]
+    },
+    {
+     "soru": "eşleşme birimi ve eşik",
+     "secenekler": [
+      "≥n kelimelik birebir dizi",
+      "içerik kökü/lemma örtüşmesi (Jaccard)"
+     ],
+     "etkilenen": [
+      34,
+      83,
+      284,
+      330,
+      494
+     ]
+    },
+    {
+     "soru": "sık kök / işlev kelimesi dışlama",
+     "secenekler": [
+      "Allah, Rab, قول vb. dışarıda",
+      "filtresiz"
+     ],
+     "etkilenen": [
+      83,
+      146,
+      491,
+      777
+     ]
+    },
+    {
+     "soru": "kısa sûre kuralı",
+     "secenekler": [
+      "asgari ayet eşiği",
+      "tümü"
+     ],
+     "etkilenen": [
+      146,
+      284,
+      494
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 34,
+     "soru": "iç içe dizilim; nakarat dışlama"
+    },
+    {
+     "no": 330,
+     "soru": "pencere 5–40 ayet"
+    },
+    {
+     "no": 422,
+     "soru": "ikinci ölçü: fiil dizisinde son terim tanımı"
+    },
+    {
+     "no": 494,
+     "soru": "zamir eki farkı; nakarat sûreleri"
+    }
+   ]
+  },
+  {
+   "kod": "F13",
+   "ad": "sûre içi kümelenme ve göreli konum",
+   "tanim": "Veri: morph.txt konumları (lemma/kök/formül geçişleri); birim ayet / dizi; null: sûre içi ayet sırası karıştırma ya da düzgün göreli konum.",
+   "uyeler": [
+    48,
+    113,
+    308,
+    485,
+    516,
+    519,
+    528,
+    531,
+    581,
+    657
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "kümelenme istatistiği",
+     "secenekler": [
+      "en dar k-geçiş penceresi",
+      "DP / dağılım endeksi",
+      "ardışık koşu sayısı"
+     ],
+     "etkilenen": [
+      48,
+      113,
+      485,
+      516,
+      519,
+      531,
+      657
+     ]
+    },
+    {
+     "soru": "göreli konum istatistiği",
+     "secenekler": [
+      "KS (düzgünden sapma)",
+      "blok başına yakınlık"
+     ],
+     "etkilenen": [
+      308,
+      528,
+      581
+     ]
+    },
+    {
+     "soru": "nakarat ayetleri",
+     "secenekler": [
+      "tekilleştir",
+      "dahil"
+     ],
+     "etkilenen": [
+      113,
+      485,
+      519
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 48,
+     "soru": "formül varyantları"
+    },
+    {
+     "no": 308,
+     "soru": "sûre adı ↔ lemma eşlemesi"
+    },
+    {
+     "no": 516,
+     "soru": "tek kök mü genel kümelenme mi"
+    },
+    {
+     "no": 519,
+     "soru": "mühür tablosu 461 onarımı"
+    },
+    {
+     "no": 528,
+     "soru": "'blok başı' okuma bölümlemesine bağlı"
+    },
+    {
+     "no": 531,
+     "soru": "aynı ayet tekrarı sayımı"
+    },
+    {
+     "no": 657,
+     "soru": "i'râbsız tanımı; zamir isim mi"
+    }
+   ]
+  },
+  {
+   "kod": "F14",
+   "ad": "bitişik ayet çiftinde biçim kontrastı",
+   "tanim": "Veri: morph.txt NEG, IMPV/JUS, PASS, INTG, şahıs etiketleri + ortak kök; birim bitişik ayet çifti; null: sûre içi ayet sırası karıştırma (bitişiklik bozulur).",
+   "uyeler": [
+    130,
+    143,
+    202,
+    249,
+    532,
+    539,
+    541,
+    543,
+    548,
+    713
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "bitişiklik penceresi",
+     "secenekler": [
+      "yalnız komşu",
+      "≤2 ayet",
+      "≤k ayet"
+     ],
+     "etkilenen": [
+      130,
+      143,
+      202,
+      249,
+      548
+     ]
+    },
+    {
+     "soru": "ortak kök eşiği",
+     "secenekler": [
+      "≥1 ortak kök",
+      "≥2 ortak içerik kökü"
+     ],
+     "etkilenen": [
+      143,
+      532,
+      539,
+      543,
+      548
+     ]
+    },
+    {
+     "soru": "NEG / nehy tanımı",
+     "secenekler": [
+      "yalnız NEG etiketi",
+      "لا PRO + JUS kuralı"
+     ],
+     "etkilenen": [
+      130,
+      143,
+      532,
+      543,
+      713
+     ]
+    },
+    {
+     "soru": "iltifât/şahıs geçişi tespiti",
+     "secenekler": [
+      "ilt alanı (okunan sûreler)",
+      "morph şahıs özelliklerinden kural"
+     ],
+     "etkilenen": [
+      202,
+      249,
+      539
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 130,
+     "soru": "143 ile birleştirme"
+    },
+    {
+     "no": 541,
+     "soru": "fâil adlandırılması ayrı kod"
+    },
+    {
+     "no": 543,
+     "soru": "değer kutbu vakaları ayrı"
+    },
+    {
+     "no": 713,
+     "soru": "nakarat tekilleştirme; olumlu/olumsuz bildirim"
+    }
+   ]
+  },
+  {
+   "kod": "F15",
+   "ad": "şahıs ve ilâhî fâil vekili (1P/1S, nehy, şahıs koşuları)",
+   "tanim": "Veri: morph.txt PERSON/NUM/GEN, MOOD, NEG etiketleri; birim kök / ayet / koşu; null: frekans-eşli kök örneklemi ya da sûre içi etiket permütasyonu.",
+   "uyeler": [
+    128,
+    274,
+    275,
+    305,
+    319,
+    365,
+    423,
+    538,
+    699
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "ilâhî fâil vekili",
+     "secenekler": [
+      "1P = ilâhî",
+      "1P + Allah/Rab özneli 3MS",
+      "yalnız biçim (vekil yok)"
+     ],
+     "etkilenen": [
+      274,
+      305,
+      319,
+      365,
+      538
+     ]
+    },
+    {
+     "soru": "şahıs işareti kaynağı",
+     "secenekler": [
+      "fiil ekleri",
+      "fiil ekleri + zamir bölütleri"
+     ],
+     "etkilenen": [
+      423,
+      538,
+      699,
+      128,
+      275
+     ]
+    },
+    {
+     "soru": "nehy tanımı",
+     "secenekler": [
+      "لا + 2. şahıs JUS",
+      "NEG PRO + JUS"
+     ],
+     "etkilenen": [
+      305,
+      319
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 128,
+     "soru": "hukukî bağlam Medenîlikle vekil"
+    },
+    {
+     "no": 274,
+     "soru": "1P dahil mi"
+    },
+    {
+     "no": 365,
+     "soru": "duygu/acz kök listesi"
+    },
+    {
+     "no": 423,
+     "soru": "n≈7"
+    },
+    {
+     "no": 538,
+     "soru": "açılış penceresi; بل çakışma"
+    },
+    {
+     "no": 699,
+     "soru": "şahıssız ayetler koşuyu bozar mı; nakarat"
+    },
+    {
+     "no": 275,
+     "soru": "kıssa sınıfı için tema alanına güven"
+    }
+   ]
+  },
+  {
+   "kod": "F16",
+   "ad": "fiil biçimi: çatı (PASS), bab ve kip oranları",
+   "tanim": "Veri: morph.txt POS=V, PASS, VF bab, PERF/IMPF/IMPV; birim fiil tokeni / kök / ayet; null: kök içi biçim etiketi permütasyonu ya da sıklık-eşli kök bandı.",
+   "uyeler": [
+    140,
+    147,
+    169,
+    172,
+    259,
+    321,
+    411,
+    434,
+    436,
+    489,
+    628
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "çatı sayımının kapsamı",
+     "secenekler": [
+      "yalnız fiil PASS",
+      "ism-i mef'ûl (PASS PCPL) dahil",
+      "emir/ism-i fâil ayrı"
+     ],
+     "etkilenen": [
+      140,
+      169,
+      172,
+      259,
+      411,
+      489,
+      628
+     ]
+    },
+    {
+     "soru": "sıklık eşleştirme bandı",
+     "secenekler": [
+      "±%20 frekans",
+      "frekans dilimi (tabaka)"
+     ],
+     "etkilenen": [
+      169,
+      411,
+      434
+     ]
+    },
+    {
+     "soru": "donmuş kalıp (يوحى إليه vb.) ayrımı",
+     "secenekler": [
+      "ayrı raporla",
+      "dışarıda"
+     ],
+     "etkilenen": [
+      411,
+      434,
+      436
+     ]
+    },
+    {
+     "soru": "kök grubu/listesi sabitleme",
+     "secenekler": [
+      "kok_anlam_tablosu'ndan",
+      "el listesi önceden dondurulmuş"
+     ],
+     "etkilenen": [
+      172,
+      436
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 140,
+     "soru": "döngüsellik; 109 ile ilişki"
+    },
+    {
+     "no": 147,
+     "soru": "bitişiklik penceresi ≤1/≤2"
+    },
+    {
+     "no": 259,
+     "soru": "alıntı bitiş sınırı"
+    },
+    {
+     "no": 321,
+     "soru": "ihtilaf = خلف vekili"
+    },
+    {
+     "no": 628,
+     "soru": "ardışık tanımı ve değişim sayısı"
+    }
+   ]
+  },
+  {
+   "kod": "F17",
+   "ad": "ayet içi aynı kök tekrarı",
+   "tanim": "Veri: morph.txt ROOT + konum (+ cinsiyet, VN); birim ayet / kök; null: kök sıklığı ve ayet uzunluğu korunarak kök tokenlerinin ayetlere orantılı dağıtımı.",
+   "uyeler": [
+    150,
+    504,
+    556,
+    591,
+    614,
+    1016
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "mef'ûl-i mutlak kaynaklı tekrar",
+     "secenekler": [
+      "dahil",
+      "mekanik VN kuralıyla dışarıda",
+      "ayrı raporla"
+     ],
+     "etkilenen": [
+      556,
+      591,
+      614,
+      1016
+     ]
+    },
+    {
+     "soru": "tekrar istatistiği",
+     "secenekler": [
+      "≥3 token ayet sayısı",
+      "kök başına ayet-içi tepe",
+      "≥2 geçiş oranı"
+     ],
+     "etkilenen": [
+      150,
+      591,
+      614,
+      1016
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 150,
+     "soru": "Tevbe'nin üç ayeti hariç; güç"
+    },
+    {
+     "no": 504,
+     "soru": "M/F çifti eşiği; hedef birim sûre 24 mü"
+    },
+    {
+     "no": 556,
+     "soru": "n=4 tek başına test edilemez"
+    }
+   ]
+  },
+  {
+   "kod": "F18",
+   "ad": "kök birlikteliği: hedef etrafında pencere",
+   "tanim": "Veri: morph.txt ROOT/LEM + konum; birim hedef token/ayet; ölçü: hedefin penceresinde ön-kayıtlı kök kümesinin bulunma oranı; null: uzunluk-eşli rastgele ayet ya da konum-eşli kök permütasyonu.",
+   "uyeler": [
+    6,
+    86,
+    98,
+    266,
+    270,
+    273,
+    449,
+    669,
+    1035
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "pencere",
+     "secenekler": [
+      "aynı ayet",
+      "±1 ayet",
+      "±k ayet / ±N kelime"
+     ],
+     "etkilenen": [
+      86,
+      98,
+      266,
+      270,
+      273,
+      669,
+      1035
+     ]
+    },
+    {
+     "soru": "kök/gösterge listesinin sabitlenmesi",
+     "secenekler": [
+      "bağımsız kaynaktan (kavram_katalogu)",
+      "el listesi önceden dondurulmuş"
+     ],
+     "etkilenen": [
+      6,
+      98,
+      266,
+      273,
+      449
+     ]
+    },
+    {
+     "soru": "null türü",
+     "secenekler": [
+      "uzunluk-eşli rastgele ayet",
+      "konum-eşli kök permütasyonu"
+     ],
+     "etkilenen": [
+      86,
+      266,
+      273,
+      449,
+      669,
+      1035
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 6,
+     "soru": "asgari frekans eşiği; Bonferroni"
+    },
+    {
+     "no": 266,
+     "soru": "روح ruh/rüzgâr ayrımı"
+    },
+    {
+     "no": 270,
+     "soru": "iç içe istisna tanımı"
+    },
+    {
+     "no": 669,
+     "soru": "yalnız مِن دُونِ mi her دون mu"
+    }
+   ]
+  },
+  {
+   "kod": "F19",
+   "ad": "kök çifti eşdizimi ve sıra",
+   "tanim": "Veri: morph.txt ROOT + konum; birim kök çifti geçişi / ayet; null: sıra için binom 0,5, birliktelik için konum-eşli kök permütasyonu.",
+   "uyeler": [
+    166,
+    293,
+    379,
+    433,
+    445,
+    575,
+    647,
+    649,
+    660
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "eşdizim penceresi",
+     "secenekler": [
+      "aynı ayet",
+      "bitişik ayet",
+      "±1 ayet"
+     ],
+     "etkilenen": [
+      166,
+      293,
+      379,
+      647,
+      649
+     ]
+    },
+    {
+     "soru": "sıra testi",
+     "secenekler": [
+      "binom 0,5",
+      "korpus tekrarlayan çiftler/üçlüler tabanı"
+     ],
+     "etkilenen": [
+      379,
+      433,
+      445,
+      575,
+      649,
+      660
+     ]
+    },
+    {
+     "soru": "donmuş kalıp ayrımı (437)",
+     "secenekler": [
+      "dışarıda",
+      "dahil"
+     ],
+     "etkilenen": [
+      433,
+      647,
+      649
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 166,
+     "soru": "نظر بصر yerine sayılır mı"
+    },
+    {
+     "no": 379,
+     "soru": "taaccüb kalıbında özne kuralı"
+    },
+    {
+     "no": 445,
+     "soru": "zarf/mef'ûl ayrımı yalnız durum"
+    },
+    {
+     "no": 575,
+     "soru": "ortak kök eşiği ≥3/≥4"
+    },
+    {
+     "no": 660,
+     "soru": "sûre 26 kıssa sınırları; nakarat dışlama; kip farkı"
+    }
+   ]
+  },
+  {
+   "kod": "F20",
+   "ad": "kök/lemma kümesinin sûrelere dağılımı",
+   "tanim": "Veri: morph.txt kök/lemma/kalıp sayımları; birim sûre; null: tokenların sûrelere kelime/ayet sayısıyla orantılı multinom dağılımı.",
+   "uyeler": [
+    11,
+    27,
+    342,
+    368,
+    418,
+    420
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "yoğunluk paydası",
+     "secenekler": [
+      "kelime",
+      "ayet"
+     ],
+     "etkilenen": [
+      11,
+      27,
+      342,
+      368,
+      418,
+      420
+     ]
+    },
+    {
+     "soru": "kalıp/kök kümesinin post hoc sabitlenmesi",
+     "secenekler": [
+      "ön-kayıtta dondur",
+      "yalnız çekirdek öğe"
+     ],
+     "etkilenen": [
+      11,
+      342,
+      368
+     ]
+    },
+    {
+     "soru": "sayım birimi",
+     "secenekler": [
+      "token",
+      "kalıp/ayet"
+     ],
+     "etkilenen": [
+      27,
+      342,
+      418,
+      420
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 11,
+     "soru": "ربو dahil mi"
+    },
+    {
+     "no": 368,
+     "soru": "حسب ayrımı; Kehf post hoc"
+    },
+    {
+     "no": 418,
+     "soru": "ما soru/olumsuzluk ayrımı"
+    },
+    {
+     "no": 420,
+     "soru": "aynı sözdizimsel konum tanımı"
+    }
+   ]
+  },
+  {
+   "kod": "F21",
+   "ad": "kalıp/formül geçiş envanteri: çapraz tablo ve seyir",
+   "tanim": "Veri: morph.txt ile tanımlanan özgül kalıp geçişleri (أمّا, كفى, إن في ذلك لآية, لا إله إلا, بُعْدًا, ربص, sıfat zinciri…); birim geçiş; küçük n; null: etiketlerin geçişler arası permütasyonu / kesin permütasyon.",
+   "uyeler": [
+    50,
+    151,
+    159,
+    175,
+    194,
+    195,
+    207,
+    237,
+    280,
+    404,
+    447,
+    469
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "kalıp sınırı",
+     "secenekler": [
+      "ayet sonu",
+      "cümle sonu / ikinci edat",
+      "ön-kayıtlı liste"
+     ],
+     "etkilenen": [
+      50,
+      151,
+      195,
+      280,
+      469
+     ]
+    },
+    {
+     "soru": "sözdizimsel konum vekili",
+     "secenekler": [
+      "sonraki bölütün POS/durum etiketi",
+      "el kararı"
+     ],
+     "etkilenen": [
+      50,
+      175,
+      237,
+      280,
+      447
+     ]
+    },
+    {
+     "soru": "seyir ekseni",
+     "secenekler": [
+      "mushaf geçiş sırası",
+      "sûre içi göreli konum"
+     ],
+     "etkilenen": [
+      194,
+      195,
+      207
+     ]
+    },
+    {
+     "soru": "küçük n",
+     "secenekler": [
+      "kesin permütasyon, betimsel kayıt",
+      "birleşik figür ön-kaydı"
+     ],
+     "etkilenen": [
+      194,
+      195,
+      207,
+      237,
+      469
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 159,
+     "soru": "Allah-mesafesi ikinci sorusu ayrı"
+    },
+    {
+     "no": 175,
+     "soru": "tema alanı ayrımı"
+    },
+    {
+     "no": 207,
+     "soru": "sûre ayet uzunluğu karıştırıcısı"
+    },
+    {
+     "no": 404,
+     "soru": "mesafe k"
+    },
+    {
+     "no": 447,
+     "soru": "edim alanı INTG hatası"
+    }
+   ]
+  },
+  {
+   "kod": "F22",
+   "ad": "esmâ mühür dağılımı",
+   "tanim": "Veri: esma_kayit.json + muhur_formulleri.json; birim mühür çifti / ayet / sûre; null: mühür etiketlerinin ayetler ya da sûreler arası permütasyonu.",
+   "uyeler": [
+    14,
+    59,
+    183,
+    250,
+    354,
+    373,
+    407,
+    589
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "P0 esmâ/merci düzeltmesi",
+     "secenekler": [
+      "düzeltme sonrası koş",
+      "düzeltmesiz, duyarlılık notuyla"
+     ],
+     "etkilenen": [
+      14,
+      59,
+      183,
+      250,
+      354,
+      373,
+      407,
+      589
+     ]
+    },
+    {
+     "soru": "uzunluk/kısa sûre kuralı",
+     "secenekler": [
+      "uzunluk eşiği",
+      "uzunluk tabakalı permütasyon"
+     ],
+     "etkilenen": [
+      183,
+      354,
+      373,
+      407
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 14,
+     "soru": "bağlam kök vekilleri ve pencere; تواب döngüselliği"
+    },
+    {
+     "no": 59,
+     "soru": "zıt sınıf listesi"
+    },
+    {
+     "no": 354,
+     "soru": "anlatı vekili"
+    },
+    {
+     "no": 589,
+     "soru": "halka eşikleri"
+    }
+   ]
+  },
+  {
+   "kod": "F23",
+   "ad": "esmâ etiket geçerliliği (araç doğruluğu)",
+   "tanim": "Veri: esma_kayit.json e_oto/e_el/esma_el + muhur; birim esmâ tokeni / bağımsız ayet; null: mühür/konum/kalıp bayrağının lemma içi ya da sûre içi permütasyonu (Fisher).",
+   "uyeler": [
+    546,
+    555,
+    745,
+    771,
+    791,
+    818
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "geçerlilik etiketinin kapsamı",
+     "secenekler": [
+      "yalnız e_el denetlenmiş tokenler",
+      "tüm tokenler, eksik = geçersiz"
+     ],
+     "etkilenen": [
+      546,
+      745,
+      771,
+      791,
+      818
+     ]
+    },
+    {
+     "soru": "nakarat tekilleştirme",
+     "secenekler": [
+      "nakarat kümesi = tek gözlem",
+      "token birimi"
+     ],
+     "etkilenen": [
+      745,
+      771,
+      818,
+      546
+     ]
+    },
+    {
+     "soru": "mühür döngüselliği",
+     "secenekler": [
+      "kabul edip raporla",
+      "mühür lemmalarını dışla"
+     ],
+     "etkilenen": [
+      745,
+      771,
+      818
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 555,
+     "soru": "kod denetimi yeterli mi; هادي gibi eşdeğerler"
+    },
+    {
+     "no": 791,
+     "soru": "kalıp arası kelime toleransı"
+    },
+    {
+     "no": 818,
+     "soru": "27. sûre ikincil ön-kaydı"
+    }
+   ]
+  },
+  {
+   "kod": "F24",
+   "ad": "yıldız (★) çıktısının yapısal artefaktı",
+   "tanim": "Veri: ciktilar/defter.json yildiz/z alanları + kelime/fiil sayısı; birim ayet; null: uzunluk bantları içinde yıldız permütasyonu / kaynak bağımsızlığı.",
+   "uyeler": [
+    472,
+    583,
+    602,
+    633,
+    1009,
+    1012
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "n-kaynaklı yıldızlar",
+     "secenekler": [
+      "dışarıda",
+      "ayrı katman"
+     ],
+     "etkilenen": [
+      472,
+      583,
+      602,
+      1012
+     ]
+    },
+    {
+     "soru": "uzunluk kontrolü",
+     "secenekler": [
+      "uzunluk bandı permütasyonu",
+      "binom beklenti simülasyonu"
+     ],
+     "etkilenen": [
+      472,
+      583,
+      602,
+      1009,
+      1012
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 602,
+     "soru": "eksen yoğunluğu kovaryat mı"
+    },
+    {
+     "no": 633,
+     "soru": "kaynak bağımsızlığı null'u"
+    }
+   ]
+  },
+  {
+   "kod": "F25",
+   "ad": "kök anlam/kavram ve dikey kat istatistiği",
+   "tanim": "Veri: kok_profil/kavram_seyri/kok_anlam_tablosu ve dikey satır/kat hesabı; birim kök / kök çifti; null: kök içi lemma etiketi ya da konum-eşli kök permütasyonu, frekans tabakalı.",
+   "uyeler": [
+    54,
+    139,
+    442,
+    664,
+    814,
+    824
+   ],
+   "ortak_kararlar": [
+    {
+     "soru": "kavram ayrımının kaynağı",
+     "secenekler": [
+      "kok_anlam_tablosu lemma eşlemesi",
+      "insan anlam ayrımı (döngüsellik riski)"
+     ],
+     "etkilenen": [
+      54,
+      139,
+      814
+     ]
+    },
+    {
+     "soru": "frekans/seyreklik kontrolü",
+     "secenekler": [
+      "frekans tabakalı permütasyon",
+      "kısmi korelasyon"
+     ],
+     "etkilenen": [
+      54,
+      139,
+      824
+     ]
+    },
+    {
+     "soru": "kat/dikey hesap tanımı",
+     "secenekler": [
+      "dikey_oku.py mantığı",
+      "donmuş kalıp ayıklanmış"
+     ],
+     "etkilenen": [
+      442,
+      664,
+      814,
+      824
+     ]
+    }
+   ],
+   "aday_ozel_kararlar": [
+    {
+     "no": 139,
+     "soru": "hipotez yönü"
+    },
+    {
+     "no": 664,
+     "soru": "çift listesi yalnız dikey bağdan mı"
+    },
+    {
+     "no": 824,
+     "soru": "artefakt dilim eşiği"
+    }
+   ]
+  }
+ ]
+}

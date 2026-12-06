@@ -1000,3 +1000,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       tanım kararlarına göre ailelere ayırır; her ailenin ortak tanım kararları kullanıcıya bir kez sorulur → aile ön-kaydı → dondurma onayı
       → tek koşu; aile aile, birden çok oturumda. Payda 1040 değişmez; koşulmayan aday "koşulmadı". Tur: iki bağımsız kümeleyici (uyum
       ARI ile raporlanır) + bir uyum ajanı; girdi `tablolar/t2_tur/kaynak/m_adaylar.json` (triyajın son taslakları); ölçüm koşulmaz.
+    - **(f) T2 kümeleme turu — SONUÇ (2026-12-06 akşam).** İki bağımsız kümeleyici (K1 25 aile, TEKIL 0; K2 25 aile, TEKIL 5) — uyum
+      ARI = 0,54; uyum ajanı tek set: **24 aile + TEKIL 1 (657)**, tartışmalı 26 aday (iki önerinin farklı ailelere koyduğu).
+      Ortak tanım kararı 105, adaya özel karar 150. Dosyalar `tablolar/t2_tur/kume/{K1,K2,U}.json` (talimatlar `kaynak/TALIMAT_KUME*.md`).
+      Ölçüm koşulmadı. Aile ortak kararları kullanıcıya aile aile sorulacak.
