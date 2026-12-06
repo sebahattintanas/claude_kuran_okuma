@@ -1027,3 +1027,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       - **(2) Çeşitlilik ölçüsü (7, 427, 466, 509) — kullanıcı: "a".** Her aday kendi taslağındaki ölçüyü korur (7 ardışık paylaşım oranı ×
         ayet sayısı Spearman; 427 entropi, uzunluk regresyonu artığı; 466 sınıf sayısı / baskın pay; 509 baskın dışı en uzun koşu);
         ailede ortak olan: sınıf tanımı (1), null (3), kısa sûre kuralı (4). Not: 7'nin taslağındaki "fasila_tipi" (1)'e göre `kafiye()` sınıfıdır.
+      - **(3) Null modeli — kullanıcı: "a diyelim".** (matematikçi önerisi) Permütasyon 420.000 (md. 27(13) kuralı: en küçük p ≤ eşik / 20).
+        Sûre içi: 114, 509, 1042 ana null çift koruyan karıştırma (Altschul–Erickson; sınıf sayıları + birinci derece geçişler korunur),
+        bağımsız permütasyon duyarlılık kolu; 1018 ana null döngüsel kaydırma, çift koruyan duyarlılık. Sûreler arası (7, 427, 466): sûre
+        etiketi permütasyonu, korpus düzeyi istatistik; 7'de istatistik = (gözlenen saflık − sûre içi permütasyon beklentisi) × ayet sayısı
+        Spearman. Tek sûre artıkları (427: 20, 21, 23; 466: 23) ön-kayda ÖNCEDEN "betimleme; global eşiğe ulaşılamaz (en küçük p ≈ 1/114)" yazılır.
