@@ -676,3 +676,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       etikete eşitlenir (toplu eşitleme evresinde).
     - **(c) 3:185 'kullu nefsin zâ'iqatu'l-mevt' — kullanıcı: "B".** L0, olgu = evet (ölüm olgu, yalnız adlandırılmış). Aynı ifadenin
       öteki iki geçişinde (21:35, 29:57) çıpa kaydı yok (eski okuma düzeni); toplu eşitlemede aynı kademe (L0) önerilir — ayrıca sorulacak.
+    - **(c') 21:35 ve 29:57 — kullanıcı: "İlk soru evet".** Toplu eşitlemede L0 yazılır (3:185 ile aynı).
+    - **(d) 4:28 've xuliqa'l-insânu da'îfâ' — kullanıcı: "ikinci b".** L1 (adlandırma + nitelik), olgu = evet (eski kayıt L0, onaya açıktı).
