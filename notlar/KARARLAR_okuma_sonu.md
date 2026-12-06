@@ -656,3 +656,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(e) "lafzın sıfatı" → ilâhî (3:126:16-17, 'mine'llâhi'l-'azîzi'l-hakîm') — kullanıcı: "A" → ONAYLANDI.**
     - **(f) "lafzın haberi" → ilâhî (3:150:3, 'beli'llâhu mevlâkum') — kullanıcı: "A" → ONAYLANDI.**
     - **(g) "ni'me"nin övüleni → ilâhî (3:173:17, 've ni'me'l-vekîl', gönderge 'hasbuna'llâh'taki lafız) — kullanıcı: "A" → ONAYLANDI.**
+    - **Düzeltme (Claude'un hatası):** 50a-d ve 50f'deki sorular 2026-12-04'te zaten karara bağlanmıştı (bu defterin md. 2, 5-8);
+      `TAM_OKUMA_SONU_LISTESI.md` K1 tablosu güncellenmemişti ve Claude defteri okumadan sordu. Yeni cevaplar eskileriyle TUTARLIDIR:
+      50c = md. 5 (ilâhî, kapalı liste); 50a / 50b / 50d = md. 6 / 7 / 8'in "ilâhî" değerini teyit eder — md. 6-8'deki **"ayrı sınıf"
+      (alt sınıf etiketi) kararı aynen geçerli**, 50a-d onu kaldırmaz. md. 2 ('zamirin haberi' → tek ad 'lafzın haberi') de geçerli.
+      50e-g, md. 4'ün "açık" bıraktığı üç ayet için YENİ karardır: kural adları ('lafzın sıfatı', 'lafzın haberi', ''ni'me'nin
+      övüleni') onaylandı, değer 'ilahi'; md. 4'teki kullanıcı gözlemi ("esmanın varlık ile buluştuğu nokta") yorum katmanında kalır.
+      K1'de gerçekten açık kalan: 've'llâhu X' kuralının morph CONJ 've' ile kullanımı (3:156, 3:189) ve 100:7 sınır vakası.
