@@ -1108,3 +1108,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (diff ile doğrulandı). `rab_gonderge.json` DEĞİŞMEDİ (12:23:17 ve 12:42:13 orada 'tartismali' kalır; gönderge tablosunu değiştirmek
     ayrı karar — Rab sayımlarına ve testlere dokunur). `kok_lemma_turkce.json`, okuma metni ve meal değişmedi.
 
+64. **Rab göndergesi tablosunda Yûsuf'un iki tartışmalı kelimesi (2026-12-06 akşam) — kullanıcı: "tamam kalsın şimdilik c yani".**
+    Soru: md. 63'ten sonra 12:23:17 ve 12:42:13 `rab_gonderge.json`'da 'tartismali' → 'efendi' yapılsın mı? Etki ölçümü (yönetici):
+    donmuş testler (H1–H4, H1 kontrolü) Rab'ı LEM رَبّ'den doğrudan sayar (975 token) — DEĞİŞMEZ; değişecek olan yalnız tabloyu kullanan
+    ölçümler: Allah dışı gönderge 8 → 10; md. 54c duyarlılık kolu tek yöne iner (Yûsuf lafız 44 / rabb 19: A/R hepsi 2,32 · tartışmalı Rab
+    2,93 · tartışmalı efendi 3,38); T2'de rab_gonderge kullanan 4 aday (U.json) — T2 dondurulmadan önce karar gerekirdi. Seçenekler:
+    (a) tabloda da efendi, (b) tartışmalı kalsın + kullanıcı okuması not, (c) hiçbir şey eklenmesin. Karar (c): tablo AYNEN kalır
+    ('tartismali' 2; iki yönlü duyarlılık sürer); kullanıcının "bunlar efendi" okuması yalnız md. 63'teki token karşılığında uygulanmıştır.
+    "Şimdilik": T2 ön-kaydı dondurulmadan önce yeniden sorulabilir.
+
