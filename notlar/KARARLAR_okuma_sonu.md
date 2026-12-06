@@ -534,3 +534,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       onayı ayrıca soruldu.
     - **(f) Konuşan / gönderge kuralları (kullanıcı isteğiyle tek tek: "Yukarıdaki sorularımı tek tek sor").**
       - Kural 1 — kıssa içinde Tanrı'nın sözündeki birinci şahıs → Tanrı (örn. 20:12 'innî', 'ene'). Kullanıcı: "Evet".
+      - Kural 2 — 'qul' altında Peygamber'in kendini kastettiği birinci şahıs → değil (örn. 6:14 'innî umirtu', 'ekûne'); aynı 'qul'
+        altında Tanrı'yı gösteren kelime Tanrı (39:53 'ibâdî). Kullanıcı: "Evet".
