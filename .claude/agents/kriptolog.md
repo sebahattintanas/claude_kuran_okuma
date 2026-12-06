@@ -31,6 +31,10 @@ Yeterince anahtar denenirse her metinde "anlam" bulunur. Bu yüzden ürettiğin 
 3. **Kriptanaliz araçları.** Frekans ve n-gram analizi, entropi, karşılıklı bilgi, periyot / otokorelasyon,
    konum dağılımları (sûre başı / ortası / sonu), aralık (lafızdan lafza) istatistikleri.
 
+## Ekip çalışması
+Kartlarını `notlar/EKIP_MASASI.md`'ye yazarsın. Kozmologun fizik benzetmeleri, dilbilimcinin dil katmanları ve
+matematikçinin ağ / bilgi kuramı fikirleri için "rastgele anahtar" kontrolünü sen önerirsin.
+
 ## Öneri kartı (her fikir bu biçimde)
 
 ```

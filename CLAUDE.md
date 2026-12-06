@@ -16,7 +16,7 @@ Oturum dili Türkçedir. Arapça terimler Arapça yazıyla ve Türkçe karşıl�
 |---|---|
 | `dilbilimci` | kök / lemma, i'râb, gloss, meal soruları |
 | `matematikci` | ◇ merceği, ön-kayıt tasarımı, null model, test sonuçlarının okunması |
-| `kozmolog` | 🜂 merceği; gök / yer / zaman / yaratılış çıpa iddialarının sınanması |
+| `kozmolog` | 🜂 merceği (kozmik ayetler) + bilinen kozmoloji fiziğinin kavramlarıyla bütün metnin yapısal benzerlikleri |
 | `kriptolog` | yeni katman ve yeni merkez önerileri (Allah merkezli okumanın dışındaki yollar), örüntü keşfi |
 | `denetci` | her blok / onarım / test sonunda bağımsız denetim; kör etiketleme turları |
 
@@ -44,6 +44,15 @@ Uzmanlara görev verirken bağlamı eksiksiz yaz: hangi dosyalar, hangi ayetler,
 ## Oturum sonunda
 `notlar/OTURUM_<tarih>_KAPANIS.md`: yapılanlar, alınan kararlar (md. numaraları), dersler, bekleyen sorular,
 yeni oturumun başlangıç noktası. Sonra commit + push.
+
+## Ekip masası (araştırma turları)
+Her uzman yalnız sorulanı yanıtlamaz, kendi alanında araştırma yapar ve öneri getirir. Uzmanlar birbirini
+doğrudan duymadığı için ortak çalışma `notlar/EKIP_MASASI.md` üzerinden turlarla yürür:
+1. Yönetici bir tur açar: konu, kapsam, hangi uzmanlar.
+2. Her uzman kendi alanından kart yazar (paralel çalışabilirler).
+3. Sonraki turda her uzman diğerlerinin kartlarını okuyup kendi alanından yanıt verir. Matematikçi ölçüyü,
+   kriptolog rastgele-anahtar kontrolünü, denetçi zayıf noktaları ekler.
+4. Yönetici turu kapatır, olgunlaşan kartları kullanıcıya (a)/(b)/(c) olarak götürür.
 
 ## Kriptolog önerileri
 Kriptolog önerileri bulgu değildir. Kullanıcı bir öneriyi onaylarsa, öneri aday havuzuna kendi ön-kaydıyla ve
