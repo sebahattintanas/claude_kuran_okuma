@@ -532,3 +532,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       "konuşanı Tanrı olan" ifadesinden SAPMA. Claude'un altı maddelik kural listesinin (kıssa içi tanrısal söz T; qul altında
       Peygamber'in kendisi D; melek / insan / cin / şeytan / ahiret konuşanları D; dua '‑nâ' D; tartışmalı gönderge B; tek satır gerekçe)
       onayı ayrıca soruldu.
+    - **(f) Konuşan / gönderge kuralları (kullanıcı isteğiyle tek tek: "Yukarıdaki sorularımı tek tek sor").**
+      - Kural 1 — kıssa içinde Tanrı'nın sözündeki birinci şahıs → Tanrı (örn. 20:12 'innî', 'ene'). Kullanıcı: "Evet".
