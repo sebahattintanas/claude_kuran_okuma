@@ -606,3 +606,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       50:16, 56:85, 79:32. Bunların dördü (4:105, 9:74, 42:51, 79:32) ajanların bulduğu YENİ morfoloji hataları (birinci şahıs
       etiketli ama birinci şahıs yok); denetim 22'nin "aynı türden başka hata yok" tespiti yalnız آتى lemmasına bakmıştı.
     - Tanrısal 1P çapa kelime (T, ölçüm dışı ayetler hariç): 2.149.
+    - **Sahte çapa kontrolü (kullanıcı: "Evet", 10:13).** "T" işaretli 2.154 kelimenin birinci şahıs bölütü Arapça biçimden denetlendi
+      (PRON: ‑nâ / ‑î / ‑nî / ‑tu …; IMPF 1P: n‑; IMPF 1S: hemzeli başlangıç). Biçimle doğrulanamayan 29 kelimenin hepsi gerçek 1S:
+      'ileyye', 'aleyye', 'ledeyye', 'bi-yedeyye' (şeddeli yâ) ve vakıfta yâ'sı düşmüş 'ikâbi, va'îdi, nekîri, 'ibâdi …. IMPF 1S 62
+      kelimenin hepsi gerçek 1S fiil (a'lemu, uqsimu, le-emleenne …). Sahte çapa YOK; bilinen morfoloji hataları (4:105, 9:74, 42:51,
+      79:32 ve 45i'nin dördü) çapa kümesinde değil.
