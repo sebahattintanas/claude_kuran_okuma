@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# UYARI (2026-12-06, KARARLAR md. 54l): bu betik kirli `harf` alanıyla (besmele + vakf işaretleri) koşuldu; sonuçları GEÇERSİZ.
+# Yeniden koşum kardeş projede, `harf3` ile: notlar/DEVIR_KARDES_PROJE_O8.md
 """
 genelleme.py — %80 GERÇEK Mİ, YOKSA KĀF'IN ÖZELLİĞİ Mİ?
 ========================================================

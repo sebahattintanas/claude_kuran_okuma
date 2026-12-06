@@ -791,4 +791,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ağnâ, ersâ, 42:51 boş segment), lâ NEG→PRO 3 (3:176, 3:180, 3:188), 3:164 muhaffefe in, 4:171 REM→CONJ. morph.txt değişmez; donmuş
       testler okumaz. (2) `notlar/OLCUM_FARKLARI.md`: 10 tanım notu (NEG/PRO taraması 114 + 30 doğrulanmamış; em/keyfe; م kırılma; harekesiz
       etken/edilgen; söz içi emir; mecrur PN aktör; nakarat3↔harekesiz; bağ alanı; 've'llâhu X'; esma 'degil' mühür — çözüldü). O7 TAMAM.
+    - **(l) O8 kardeş proje — kullanıcı: "A".** Devredildi: `notlar/DEVIR_KARDES_PROJE_O8.md` (kirli 6 alan, temiz karşılıklar harf3 / isaret,
+      dis_sinav / genelleme 'kirli alanla koşuldu — geçersiz', yeniden koşum kâri mp3'leri ister). Bu depoda kural: 6 alan kullanılmaz.
+      O8 TAMAM.
 
