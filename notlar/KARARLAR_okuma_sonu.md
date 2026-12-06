@@ -581,3 +581,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         (merceksiz toplam 7).
       - Soru 5a — parti_03'ün bölünmesi — kullanıcı: "Evet" → büyük birleşme kuralı kaldırıldı (n + sûre > 95·1,25 ise parti kapanır).
         Sonuç 25 parti (Mâide / En'âm ayrıldı; yan etki olarak Meryem / Tâhâ da ayrıldı); en büyük girdi ~400 KB.
+      - Soru 5b — ◈A'sız ayetlerde ◇ — kullanıcı: "Evet" → ◈A satırı yoksa ◇ kesilmez (süzgeç sonrası 37 ayet etkilenir); 700 sınırı
+        yalnız ◈A'lı ayetlerde.

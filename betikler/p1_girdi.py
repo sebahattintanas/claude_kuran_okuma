@@ -35,7 +35,7 @@ def mercek(s, a):
     m = '\n'.join(suz(x) for x in m.split('\n'))
     satir = m.split('\n'); a_ = [x for x in satir if x.startswith('◈A')]
     elm = '\n'.join(x for x in satir if not x.startswith('◈')).strip()
-    elm = elm if len(elm) <= 700 else elm[:700] + ' […]'
+    elm = elm if (not a_ or len(elm) <= 700) else elm[:700] + ' […]'      # md. 45i soru 5b: ◈A'sız ayette ◇ tam
     return '\n'.join(t for t in [elm] + a_ if t).strip()
 
 # birinci şahıs kelimeleri

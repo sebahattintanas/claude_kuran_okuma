@@ -40,7 +40,7 @@ gösteriyorsa B ver.
 `birinci_sahis`, ve `baglam` (sûre içinde önceki ve sonraki en çok üç ayetin kimlikleri). Ayetin kendisinin ve bağlam ayetlerinin
 Arapçası (`ar`) ve meali (`meal`) `metin` sözlüğündedir (anahtar "S:A"). Kelime numarası morfoloji kaynağının numarasıdır:
 Arapça metindeki durak işaretlerini (ۖ ۚ ۗ …) kelime sayma; kelimeyi `biçim` alanıyla eşle (aynı biçim ayette tekrar ediyorsa
-numara belirleyicidir). Bazı ayetlerde mercek ya da meal yoktur; o zaman Arapça ve bağlamla karar ver. Mercek ◇'nin ilk 700 karakteri ve ◈A satırıdır.
+numara belirleyicidir). Bazı ayetlerde mercek ya da meal yoktur; o zaman Arapça ve bağlamla karar ver. Mercek, ölçüm / esmâ / dikey cümleleri süzülmüş ◇ ile ◈A satırıdır; ◈A varsa ◇ ilk 700 karakterle sınırlıdır, yoksa ◇ tamdır.
 
 ## Yalıtım (md. 45h)
 - YALNIZ kendi klasöründeki (`/home/claude/p1_tur/<senin klasörün>/`) `girdi.json` ve `PROTOKOL.md` dosyalarını oku. Proje deposunu
