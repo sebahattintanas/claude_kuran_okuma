@@ -9,9 +9,12 @@ K = '/home/claude/k/'
 O = json.load(open(K + 'notlar/okuma_metni.json', encoding='utf-8'))
 V = json.load(open(K + 'veri/kuran_veri.json', encoding='utf-8'))['sureler']
 def ar(s, a):
-    t = V[s - 1]['ayetler'][a - 1]['ar'].lstrip('﻿')
-    b = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ '
-    return t[len(b):] if (a == 1 and s not in (1, 9) and t.startswith(b)) else t
+    t = V[s - 1]['ayetler'][a - 1]['ar'].lstrip('\ufeff')
+    if a == 1 and s not in (1, 9):                      # denetim 21/1: besmele = ilk dört kelime (hareke sırasından bağımsız)
+        w = t.split(' ')
+        assert re.sub('[\u064B-\u0670\u06D6-\u06ED]', '', w[0]) == 'بسم', (s, a, w[0])
+        t = ' '.join(w[4:])
+    return t
 def kayit(s, a):
     x = O.get(str(s), {}).get('%d:%d' % (s, a)); return x if isinstance(x, dict) else {}
 YASAK = re.compile(r'[^.;—\n]*medyan mesafe[^.;\n]*[.;]?')

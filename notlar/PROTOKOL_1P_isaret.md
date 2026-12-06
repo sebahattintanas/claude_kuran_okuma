@@ -4,7 +4,7 @@ Kaynak: `ONKAYIT_435_ek.md` §3 (K1), §8.2; karar defteri `KARARLAR_okuma_sonu.
 AYNEN verilir.
 
 ## Görev
-Sana Kur'ân'dan bir grup ayet verilecek. Her ayette birinci şahıs ("ben", "biz", "‑î", "‑nâ", "‑tu", "‑nâ" fiil ekleri …) taşıyan
+Sana Kur'ân'dan bir grup ayet verilecek. Her ayette birinci şahıs ("ben", "biz", "‑î", "‑nâ" zamir ekleri; "‑tu", "‑nâ", "e‑/ne‑" fiil ekleri …) taşıyan
 kelimeler listelenmiştir (`birinci_sahis`: kelime numarası, Arapça biçim, morfoloji etiketi). Her biri için şuna karar ver:
 **bu birinci şahıs Tanrı'yı mı gösteriyor?**
 
@@ -33,7 +33,9 @@ gösteriyorsa B ver.
 ## Girdi
 `girdi.json`: `ayetler` listesi ve `metin` sözlüğü. Her ayette: `ar` (Arapça), `meal` (çalışma çevirisi), `mercek` (okuma kaydının ◇ ve ◈A alanları; bazı ayetlerde yok),
 `birinci_sahis`, ve `baglam` (sûre içinde önceki ve sonraki en çok üç ayetin kimlikleri). Ayetin kendisinin ve bağlam ayetlerinin
-Arapçası (`ar`) ve meali (`meal`) `metin` sözlüğündedir (anahtar "S:A"). Mercek ◇'nin ilk 700 karakteri ve ◈A satırıdır.
+Arapçası (`ar`) ve meali (`meal`) `metin` sözlüğündedir (anahtar "S:A"). Kelime numarası morfoloji kaynağının numarasıdır:
+Arapça metindeki durak işaretlerini (ۖ ۚ ۗ …) kelime sayma; kelimeyi `biçim` alanıyla eşle (aynı biçim ayette tekrar ediyorsa
+numara belirleyicidir). Bazı ayetlerde mercek ya da meal yoktur; o zaman Arapça ve bağlamla karar ver. Mercek ◇'nin ilk 700 karakteri ve ◈A satırıdır.
 
 ## Yalıtım (md. 45h)
 - YALNIZ kendi klasöründeki (`/home/claude/p1_tur/<senin klasörün>/`) `girdi.json` ve `PROTOKOL.md` dosyalarını oku. Proje deposunu
@@ -45,7 +47,7 @@ Arapçası (`ar`) ve meali (`meal`) `metin` sözlüğündedir (anahtar "S:A"). M
 ## Çıktı
 Tek bir JSON dosyası:
 ```
-{"parti": N, "isaretci": "<ajan adı>", "kararlar": {"S:A": {"<kelime no>": {"karar": "T|D|B", "kural": 1-5, "gerekce": "..."}}}}
+{"parti": N  (örneklem ajanıysan "parca": N), "isaretci": "<ajan adı>", "kararlar": {"S:A": {"<kelime no>": {"karar": "T|D|B", "kural": 1-5, "gerekce": "..."}}}}
 ```
 Girdideki her ayet ve her `birinci_sahis` kelimesi için bir kayıt olmalı; eksik kayıt bırakma.
 
