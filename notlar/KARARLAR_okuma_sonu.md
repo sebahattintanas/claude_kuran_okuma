@@ -716,4 +716,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       yönde sayılır (duyarlılık); 21:105 'ez-zebûr' özel ad. Morph (PN ×3) ve meal değişmez.
     - **(l) 'esbât' — kullanıcı: "A".** سبط karşılığı 'sıbt, torun' → 'sıbt, torun; oymak, soy kolu (esbât)' (7:160 'isnetey 'aşrate
       esbâtan'); eski değer `kok_gloss_duzeltme.json`'da. Mealler değişmez (2:136, 2:140, 3:84, 4:163 'torunlar' dar ama yanlış değil).
+    - **(m) 3:55 'mutevaffîke' — kullanıcı: "B".** وفي karşılığına 'tam alma (teveffî — ölümde ve uykuda)' eklendi (6:60, 39:42 uyku
+      emsali); eski değer `kok_gloss_duzeltme.json`'da. Mealler değişmez; teveffî (V. bab, 0 token) geçişlerinde meal birliği E4'te,
+      bütün geçişler birlikte görülerek karara bağlanır. Tefsir tartışması bu kararın konusu değil.
+    - K3 8 (4:171 / zebûr / esbât / mutevaffîke) TAMAM.
 

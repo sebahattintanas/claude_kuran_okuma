@@ -48,8 +48,7 @@ bir kısmı karara (K) bağlıdır.
 - ~~A1'de mecrur ilgi zamiri~~ → O11 (md. 52e).
 - ~~A4 'sûre kapanışı' etiketi~~ konumdan türetilir; A4 sayımında yok sayılır (md. 52f).
 - ~~Yakın okuma incelemeleri 4:34 / 4:36~~ tam korpusla yeniden koşuldu, sayım dışı (md. 52g).
-- 4:171 'elqâ' karşılığı, 've kelimetuhû' morph REM / NOM gerilimi; 'zebûr' özel ad / cins isim; 'esbât',
-  'mutevaffîke' okumaları — devir_4_176 md. 4-5; devir_3_179 md. 8.
+- ~~4:171 elqâ / kelimetuhû; zebûr; esbât; mutevaffîke~~ TAMAM (md. 52h–m).
 - Morph ikil etiketlerinin (2D / 3FD / 3D) mealde çoğul verilmesi — devir_4_176 md. 6.
 
 ### K4. Depo ve dosya
@@ -139,6 +138,7 @@ kabul edilmez.
 - **E4. Meal düzeltmeleri.** tevellev şahsı; R2 'min' / 'inne' meali; 'karşılık seçimi tam okuma sonu'
   notlu maddeler — devir_3_179 md. 8; devir_4_70 md. 4.
   Not (md. 52l): 'esbât' peygamber listelerinde 'torunlar' dar (2:136, 2:140, 3:84, 4:163) — meal değişmedi, karşılık genişledi.
+  Not (md. 52m): teveffî (وفي V. bab, 0 token) meal birliği — 3:55, 5:117 'vefat ettirme', 6:60 'vefat ettiren' (uyku), 39:42 'alır'.
 - **E5. Eski kayıt katmanları.** Aralık anahtarlı eski mercek notları (4:13-14, 4:17-18, 4:26-28);
   `_eski_ozet` ve `_sikistirilmis_eski` arşivleri; sûre 8'de eski `_kapanis` anahtarı.
 - **E6. Yasaklı tarama.** Blok 49 (sûre 7) metnindeki deyim için IZIN kaydı; `sunum/yasakli.sh` dosya
