@@ -688,4 +688,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(a) ◈K tetik فلك (S2) — kullanıcı: "B".** S2 ön-kayda yazıldı (`notlar/ONKAYIT_mercekler.md` §8 S2): yalnız felek lemması
       tetikler; yazılmış satırlar değişmez; sayım/analiz evresinde fulk kaynaklı ◈K tetikleri dışlanır (2:164, 7:64, 36:41, 37:140,
       40:80, 43:12, 45:12).
+    - **(b) مأي gloss 'ne zaman' → 'yüz (sayı)' — kullanıcı: "C".** Kökün 10 tokeninin hepsi lemma mi'e (yüz). `kok_turkce.json`'da
+      düzeltildi; eski değer `kok_gloss_duzeltme.json`'da (987 turu ile aynı düzen). Okuma metnindeki eski gloss satırları tarihî kayıt,
+      değişmez. Dosya hiçbir donmuş testin girdisi değil. Ayrıca toplu gloss taraması O kümesine eklendi (O9).
 

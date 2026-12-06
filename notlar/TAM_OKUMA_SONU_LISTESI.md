@@ -41,8 +41,8 @@ bir kısmı karara (K) bağlıdır.
 - Çıpa ölçütü ve tarayıcı (v4'te donduruldu) — bkz. O6.
 
 ### K3. Mercek, gloss, okuma
-- ◈K tetik فلك kesinlik düzeltmesi (S2) — `notlar/ONKAYIT_mercekler.md`.
-- مأي gloss ('ne zaman' → yüz).
+- ~~◈K tetik فلك kesinlik düzeltmesi (S2)~~ TAMAM (md. 52a).
+- ~~مأي gloss ('ne zaman' → yüz).~~ TAMAM (md. 52b).
 - gloss_gecis özel ad iskeleti çakışması (sûre 59; sûre 71 put adları; sûre 91 لهم).
 - 6:165 söz sınırı — kayıt 'söz dışı' (karar 2026-11-24) — devir_6_165 md. 2.
 - A1'de mecrur ilgi zamiri ('bi'llezîne' / 'li'llezîne') yazılır mı — devir_3_179 md. 3.
@@ -89,6 +89,8 @@ kabul edilmez.
   Ek (2026-12-06, 1P turu ve Ek B): birinci şahıs / edilgen etiket hataları — 'ءَاتَىٰ' IMPF 1S (7:190 ×2, 9:75, 65:7), 4:105 'arâke', 9:74 'ağnâhum', 42:51 'verâ'i', 79:32 'ersâhâ'; sahte PASS 3:159, 17:35, 26:21, 39:73 ve 'zidnâ' (16:88, 17:97, 18:13) — aday 1037 ailesi (`OTURUM_2026-12-06_KAPANIS.md`).
 - **O8. Kardeş proje.** `kuran_veri.json`'daki besmele bulaşmış alanlar (harf, fHz, sesli, ebced, mod19,
   bits) Kuran Fonetik Analiz tarafında denetlenecek; `dis_sinav.py` ve `genelleme.py` temiz alanla yeniden.
+- **O9. Toplu gloss taraması** (karar 2026-12-06, md. 52b). `kok_turkce.json` (1.651 kök) `kok_adlar.json` ve lemma envanteriyle
+  karşılaştırılır; مأي türünden (karşılık hiçbir lemmayı karşılamıyor) hatalar listelenir, düzeltmeler `kok_gloss_duzeltme.json`'a.
 
 ---
 
