@@ -1,0 +1,137 @@
+{
+ "_meta": {
+  "aciklama": "Mercek Okuyucu 'Genel bakış' paneli için kök başına ekip notları. Her kayıt YORUM · ADAY'dır, ölçüm değildir.",
+  "bicim": {
+   "<kök NFC — tablolar/kok_envanteri.json'dan kopyalanır, elle yazılmaz>": {
+    "ozet": "2-4 cümle genel ekip notu",
+    "uzmanlar": {
+     "dilbilimci": "...",
+     "matematikci": "..."
+    },
+    "etiket": "yorum · aday",
+    "tarih": "YYYY-AA-GG",
+    "kaynak": [
+     "dosya / KARARLAR md. / ayet"
+    ]
+   }
+  },
+  "olusturan": "web_tasarimci (okuyucu v2) — yalnız _meta; içerik uzmanlardan gelir, yönetici birleştirir",
+  "tarih": "2026-12-06"
+ },
+ "ربب": {
+  "ozet": "ربب'in 975 rabb kelimesinin 962'si Allah'ı gösterir; Yûsuf'taki 'efendi' (3), sahte rablar (4) ve iddialar (4) bağlamdan ayrılır, 2'si tartışmalıdır. 4:23'teki 'üvey kızlar' aynı kökten ama ayrı bir lemmadır. Rab sûrelere dengesiz dağılır, ama kontrol testinde bu yığılma sıradan isimlerinkinden ayırt edilemedi.",
+  "uzmanlar": {
+   "dilbilimci": "Ölçüm (veri/morph.txt): ربب kökü 980 kelimede, 871 ayette, 94 sûrede geçer. 975 kelime رَبّ (Rab) lemmasıdır; kalan 5 kelime akraba lemmalardır: رَبّانِيُّون 'rabbânîler' 3 (3:79, 5:44, 5:63), رِبِّيُّون 1 (3:146), رَبائِب 'üvey kızlar' 1 (4:23). Kökten fiil yok. Kökün temel anlamı 'besleyip büyütmek, sahiplenip yönetmek'tir. rab_gonderge.json 975 rabb kelimesinin 962'sinde göndergeyi Allah olarak kaydeder. Kalanlar: Yûsuf sûresinde 'efendi' 3 (12:41, 12:42, 12:50), 'erbâb' sahte rablar 4, iddia 4 (Firavun'un 79:24'teki sözü, İbrâhîm'in 6:76-78'deki 'hâzâ rabbî'si), tartışmalı 2 (12:23, 12:42). Araç açığı: gloss2_v2 975 kelimenin hepsine 'Rab' der, oysa meal Yûsuf'ta 'efendi' yazar. Yorum: bu anlam ayrımı sözlükten değil, ayetin bağlamından çıkar.",
+   "matematikci": "Betimleme; Kur'an içi; kontrol korpusu yok (md. 53d). Kök 871 ayette, 114 sûrenin 94'ünde geçer. Yoğunluk = kökün geçtiği ayet / sûrenin ayet sayısı (en az 10 ayetli sûreler): Rahmân 35/78, Tahrîm 4/12, Secde 9/30; Rahmân'ın değerini nakarat taşır (35 ayetin 31'i). Sûre içi baş/orta/son üçte bir: %32/%32/%36 (bütün ayetlerde %33/%33/%34). Aynı ayette en sık kökler (ham sayı): قول 329, أله 204, كون 159. Testler: esmâ H1'de R sınıfının sûreler arası değişkenliği null'un 2,62 katı çıktı; ama kontrol testinde Rab'ın yığılması sıradan isimlerden ayırt edilemedi (p_sıra 0,0513; 39 göstergede 2., ناس 1.). Kapı testinde Rab lafza 'uzak' (medyan 23, null 15; p 0,0002, Bonferroni eşiği 0,00143). Sınır: Yûsuf'taki 'efendi' anlamı ayrılmadı."
+  },
+  "etiket": "yorum · aday",
+  "tarih": "2026-12-06",
+  "kaynak": [
+   "KARARLAR md. 42r, 48a, 54c, 55o",
+   "README_OTURUM.md ÖLÇÜM BORÇLARI",
+   "ciktilar/aday435_kapi.json",
+   "ciktilar/h1_kontrol.json",
+   "notlar/ONKAYIT_esma_katmanlari.md §8.12, §8.14-1a, §8.15, §8.15a",
+   "notlar/ONKAYIT_h1_kontrol.md §9.4, §9.4a",
+   "notlar/okuma_metni.json (meal 4:23, 12:41, 12:42, 12:50)",
+   "tablolar/gloss2_v2.json",
+   "tablolar/kok_envanteri.json",
+   "tablolar/rab_gonderge.json",
+   "veri/kuran_veri.json",
+   "veri/morph.txt",
+   "veri/morph.txt (ROOT:ربب sayımı)"
+  ]
+ },
+ "رحم": {
+  "ozet": "رحم'in 339 kelimesinin çoğu Allah'ın sıfatı ve adıdır (rahîm 116, rahmân 57); kökün somut anlamı 'rahim / akrabalık' ise 12 kelimede (أَرْحام) ayrı durur. Rahmet kökü 62 sûreye yayılır; lafza yakınlığı da sûre yığılması da sıradan kelimelerden ayrışmadı.",
+  "uzmanlar": {
+   "dilbilimci": "Ölçüm (veri/morph.txt): رحم kökü 339 kelimede, 313 ayette, 62 sûrede geçer. Lemmalar: رَحِيم 116, رَحْمَة 114, رَحْمٰن 57 (16'sı Meryem sûresinde), fiil رَحِمَ 28 (8'i edilgen), أَرْحام 12, راحِم 6, أَرْحَم 4, رُحْم 1 (18:81), مَرْحَمَة 1 (90:17). Temel anlam 'şefkat duyup iyilik etmek'tir. Aynı kök 'ana rahmi' demektir; أَرْحام hem 'rahimler' hem 'akrabalık bağları' anlamına gelir (4:1'de meal 'akrabalık bağları'). Meal taraması (ayet düzeyinde, kaba): رَحْمٰن 56 ayetin hepsinde 'Rahmân' adıyla kalır; رَحِيم ise 116 ayetin 78'inde 'merhamet', 21'inde 'esirge-', 16'sında 'Rahîm' olarak geçer. Araç açığı: gloss2_v2 أَرْحام dışındaki bütün lemmalara 'rahmet' der; Rahmân'ın özel ad kullanımı orada görünmez. Yorum: rahmet ile rahmin aynı kökten gelmesi bilinen bir sözlük olgusudur, sayısal kanıt değildir.",
+   "matematikci": "Betimleme; Kur'an içi; kontrol korpusu yok (md. 53d). Kök 313 ayette, 62 sûrede geçer. Yoğunluk = kökün geçtiği ayet / sûrenin ayet sayısı (en az 10 ayetli sûreler): Mümtehine 3/13, Hucurât 4/18, Meryem 20/98 (ham sayıda Meryem 20, Bakara 18, A'râf 16). Sûre içi baş/orta/son: %30/%30/%40 (bütün ayetlerde %33/%33/%34); son üçte birdeki fazlalık test edilmedi. Aynı ayette en sık kökler (ham): أله 130, ربب 91, غفر 91. rahmân ve rahîm esmâ setindedir (ton: cemâl). Kapı testinde 'rahmet' kavramının lafza uzaklığı null'dan ayırt edilemedi (medyan 15, null 13; iki yönlü p 0,289). Kontrol testinde رَحْمَة bir kontrol göstergesiydi: ρ̂ 0,0058, 39 gösterge içinde 23. sırada (betimleme, hüküm değil)."
+  },
+  "etiket": "yorum · aday",
+  "tarih": "2026-12-06",
+  "kaynak": [
+   "KARARLAR md. 42h (mühür betimlemesi)",
+   "ciktilar/aday435_kapi.json",
+   "ciktilar/h1_kontrol.json",
+   "notlar/ONKAYIT_esma_katmanlari.md §8.12",
+   "notlar/okuma_metni.json (meal 1:3, 4:1, 18:81, 90:17)",
+   "tablolar/esma_ton.json",
+   "tablolar/gloss2_v2.json",
+   "tablolar/kok_envanteri.json",
+   "tablolar/kok_lemma_turkce.json",
+   "veri/kuran_veri.json",
+   "veri/morph.txt",
+   "veri/morph.txt (ROOT:رحم sayımı)"
+  ]
+ },
+ "أمن": {
+  "ozet": "أمن'in 879 kelimesinin büyük çoğunluğu IV. kalıp 'iman' ailesidir (آمَنَ 537, مُؤْمِن/ـة 230, إِيمان 45); 'güvenlik / emanet' ailesi 67 kelimede ayrı durur. آمِن'in 'iman' glossu düzeltme bekliyor. Îmân kökü en yoğun kısa Medenî sûrelerde; lafza yakınlığı rastgele kelimelerden ayrışmadı.",
+  "uzmanlar": {
+   "dilbilimci": "Ölçüm (veri/morph.txt): أمن kökü 879 kelimede, 723 ayette, 77 sûrede geçer. En sık lemma IV. kalıp fiil آمَنَ 'iman etti' (537 kelime, 478 ayet); ardından مُؤْمِن 202, إِيمان 45, مُؤْمِنَة 28 gelir. Kökün ilk anlamı 'güvende olmak, güvenmek'tir: أَمِنَ 20, آمِن 'güvende olan' 16, أَمِين 'güvenilir' 14, أَمانَة 'emanet' 6, أَمْن 5, öteki biçimler 6. Yani 'iman', 'güven' anlam alanının içinden çıkar. Projede mealde fiil ve masdar 'iman et-', ad 'mü'min' olarak eşitlendi (md. 55g, 55q); 'mümin' / 'mü'min' yazım eşitlemesi hâlâ açık. Araç açığı: gloss2_v2 ve kok_lemma_turkce آمِن'in 16 kelimesine 'iman' der; mealde 16 ayetin hepsi 'güven' der (2:126 'güvenli bir belde'). Yorum: bir ayette 'güven'in mi 'inanç'ın mı öne çıktığı ayet düzeyinde okunur.",
+   "matematikci": "Betimleme; Kur'an içi; kontrol korpusu yok (md. 53d). Kök 723 ayette, 77 sûrede geçer. Yoğunluk = kökün geçtiği ayet / sûrenin ayet sayısı (en az 10 ayetli sûreler): Hucurât 11/18, Mümtehine 6/13, Tahrîm 5/12 (ham sayıda Bakara 63, Âl-i İmrân 48, Nisâ 45). Sûre içi baş/orta/son: %28/%33/%39 (bütün ayetlerde %33/%33/%34); fark test edilmedi. Aynı ayette en sık kökler (ham): أله 372, كون 197, قول 185; أيي 169 ayetle dördüncü (hitap kalıbıyla uyumlu olabilir, ayrı sayılmadı). Kapı testinde 'iman' kavramının (828 geçiş) lafza uzaklığı null'dan ayırt edilemedi (medyan 8, null 9; iki yönlü p 0,250). mü'min lemması esmâ setindedir (ton: cemâl); kökün kul için kullanımı süzgeçle ayrılır."
+  },
+  "etiket": "yorum · aday",
+  "tarih": "2026-12-06",
+  "kaynak": [
+   "KARARLAR md. 55g, 55q",
+   "ciktilar/aday435_kapi.json",
+   "notlar/ONKAYIT_esma_katmanlari.md §8.12",
+   "notlar/okuma_metni.json (meal 2:126 ve آمِن'li 16 ayet)",
+   "tablolar/esma_ton.json",
+   "tablolar/gloss2_v2.json",
+   "tablolar/kok_envanteri.json",
+   "tablolar/kok_lemma_turkce.json",
+   "veri/kuran_veri.json",
+   "veri/morph.txt",
+   "veri/morph.txt (ROOT:أمن sayımı, VF:4)"
+  ]
+ },
+ "علم": {
+  "ozet": "علم fiil (425) ve isim (429) olarak dengeli dağılır; 'âlem' (73), 'dağlar' anlamındaki أَعْلام (2) ve 7:109/112'deki 'bilgili büyücü' ilim sayımlarından ayrılmalıdır. İlim, kapı testinde lafza yakın kalan beş kavramdan biri; bu sonuç Kur'an içidir, kontrol korpusuyla sınanmadı.",
+  "uzmanlar": {
+   "dilbilimci": "Ölçüm (veri/morph.txt): علم kökü 854 kelimede, 728 ayette, 85 sûrede geçer; 425'i fiil, 429'u isim. Lemmalar: عَلِمَ 'bildi' 382, عَلِيم 163, عِلْم 105, عالَم 73 (hepsi çoğul, 'âlemler'), أَعْلَم 'daha iyi bilen' 49, عَلَّمَ 'öğretti' 41, عالِم 18, مَعْلُوم/ـة 13, عَلّام 4, öteki 4 lemma 6. Temel anlam 'iz ve işaretle bilmek'tir; 'alâmet' (16:16) ve 'âlem' de aynı köktendir. Bağlam ayrımları: أَعْلام 42:32 ve 55:24'te 'dağlar' anlamındadır; عَلِيم 7:109 ve 7:112'de Allah'ın sıfatı değil, 'bilgili büyücü'dür. Mealde عَلِيم 163 ayetin 137'sinde 'bilen'dir. Araç açıkları: gloss2_v2 أَعْلام için 'alâmet' der (meal 'dağlar'); filtresiz kök araması 'âlem'i de 'ilim' sayar (filtreli ilim 655 ayet, md. 55r). Yorum: ilim ile âlemin kök birliği sözlük olgusudur, bulgu değildir.",
+   "matematikci": "Betimleme; Kur'an içi; kontrol korpusu yok (md. 53d). Kök 728 ayette, 85 sûrede geçer. Yoğunluk = kökün geçtiği ayet / sûrenin ayet sayısı (en az 10 ayetli sûreler): Cuma 4/11, Hucurât 6/18, Ankebût 20/69 (ham sayıda Bakara 76, En'âm 38, Âl-i İmrân 32). Sûre içi baş/orta/son: %30/%33/%37 (bütün ayetlerde %33/%33/%34). Aynı ayette en sık kökler (ham): أله 408, قول 230, كون 157. Kök 'âlem' lemmasını da (73 geçiş) içerir; sayımlar bu karışımı taşır. Kapı testinde 'ilim' kavramı (778 geçiş) lafza 'yakın': medyan 6, null 10, iki yönlü p 0,0002 (Bonferroni eşiği 0,00143); üç dilim ayarında da aynı. Sınır: null kümelenmeyi dikkate almaz, p iyimser olabilir (ölçülmedi). alîm esmâdır (ton: denge); ilim H3'te 'orta' bantta, H3 hükümsüz."
+  },
+  "etiket": "yorum · aday",
+  "tarih": "2026-12-06",
+  "kaynak": [
+   "KARARLAR md. 55r",
+   "README_OTURUM.md ÖLÇÜM BORÇLARI (عَلِيم 7:109, 7:112)",
+   "ciktilar/aday435_kapi.json",
+   "notlar/DENETIM_esma_suzgec_2026-12-04.md (Denetim 3)",
+   "notlar/ONKAYIT_esma_katmanlari.md §8.12, §8.15, §8.15a",
+   "notlar/YAPILACAKLAR.md aday 1021 (a'lâm)",
+   "notlar/okuma_metni.json (meal 42:32, 55:24, 16:16, 7:109)",
+   "tablolar/esma_ton.json",
+   "tablolar/gloss2_v2.json",
+   "tablolar/kok_envanteri.json",
+   "veri/kuran_veri.json",
+   "veri/morph.txt",
+   "veri/morph.txt (ROOT:علم sayımı)"
+  ]
+ },
+ "نور": {
+  "ozet": "نور kökünün 194 kelimesinin 145'i 'ateş' (نار), yalnız 49'u 'ışık' ailesidir (نُور 43, مُنِير 6). Kök düzeyindeki sayımlar nûr hakkında doğrudan bilgi vermez; lemma düzeyinde okunmalıdır. Bu kökün sayımının dörtte üçü 'ateş'tir; 'nûr' anlamı 24 sûrede geçer ve lafza yakınlığı ayrışmadı.",
+  "uzmanlar": {
+   "dilbilimci": "Ölçüm (veri/morph.txt): نور kökü 194 kelimede, 174 ayette, 62 sûrede geçer; üç lemma var: نار 'ateş' 145 kelime (138 ayet), نُور 'nur, ışık' 43 kelime (33 ayet), مُنِير 'aydınlatan' 6. Kullandığımız morfoloji kaynağı ateşi (nâr) ve ışığı (nûr) aynı köke koyar. Bu yüzden kökün dörtte üçü 'ateş'tir ve kok_adlar.json kökü 'ateş' diye adlandırır. 'Nur kökü' diye gösterilen sayıların çoğu ateş ayetleridir. Mealde نُور tek karşılıkla verilmez: 33 ayetin 20'sinde 'nur/nûr', 10'unda 'aydınlık', 7'sinde 'ışık' geçer (bazı ayetlerde ikisi birden). Örnekler: 2:257 'karanlıklardan aydınlığa', 24:35 'nûr üstüne nûr'. Araç açığı: kök glossu baskın anlamı taşımıyor (aday 987, P1). Yorum: nûr ile nârın aynı kökte durması morfoloji kaynağının bir kararıdır; okumada konu olabilir ama kanıt olarak kullanılmaz.",
+   "matematikci": "Betimleme; Kur'an içi; kontrol korpusu yok (md. 53d). Uyarı: morph.txt bu kökte 'nâr' (ateş, 145 geçiş) ile 'nûr/münîr' (49 geçiş) lemmalarını birleştirir. Bütün kök 174 ayette, 62 sûrede; nûr/münîr yalnız 39 ayette, 24 sûrede (en çok Hadîd 5, Mâide 4, En'âm 3). Yoğunluk = geçtiği ayet / sûrenin ayet sayısı (en az 10 ayetli sûreler), bütün kök: Tahrîm 3/12, Hadîd 6/29, Haşr 3/24. Sûre içi baş/orta/son: %34/%34/%32, tabana yakın. Aynı ayette (ham): أله 75, قول 46, كفر 44. Kapı testinde 'nûr' kavramının lafza uzaklığı null'dan ayırt edilemedi (iki yönlü p 0,324); 'ateş' de (0,230). Kontrol testinde نار göstergesi 39'da 22."
+  },
+  "etiket": "yorum · aday",
+  "tarih": "2026-12-06",
+  "kaynak": [
+   "ciktilar/aday435_kapi.json",
+   "ciktilar/h1_kontrol.json",
+   "notlar/ONKAYIT_esma_katmanlari.md §8.12, D5",
+   "notlar/YAPILACAKLAR.md aday 987, 1021",
+   "notlar/okuma_metni.json (meal 2:257, 24:35, 33:46)",
+   "tablolar/esma_ton.json",
+   "tablolar/gloss2_v2.json",
+   "tablolar/kok_adlar.json",
+   "tablolar/kok_envanteri.json",
+   "veri/kuran_veri.json",
+   "veri/morph.txt",
+   "veri/morph.txt (ROOT:نور sayımı)"
+  ]
+ }
+}

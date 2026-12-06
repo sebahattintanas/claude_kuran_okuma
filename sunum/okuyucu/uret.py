@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Kur'an okuyucu (v1) — site verisi üretici.
+"""Kur'an okuyucu (v2) — site verisi üretici.
 
 Kullanım:
     python uret.py                  # depodaki verilerden site/veri/ üretir (testler geçerse)
@@ -8,6 +8,7 @@ Kullanım:
     python uret.py --diyanet-dosya YOL
                                     # önceden indirilmiş alquran.cloud yanıtını (JSON) içe alır
     python uret.py --katmanlar      # yalnız katmanlar/*.json → site/veri/katmanlar.json
+                                    # ve notlar/kok_notlari.json → site/veri/kok_notlari.json
 
 Kurallar:
 - Yalnız okur; depodaki hiçbir girdi dosyasını değiştirmez.
@@ -29,13 +30,14 @@ import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
-SURUM = "okuyucu-v1.0"
+SURUM = "okuyucu-v2.0"
 BURASI = Path(__file__).resolve().parent
 DEPO = BURASI.parent.parent
 SITE = BURASI / "site"
 VERI = SITE / "veri"
 YEREL = BURASI / "yerel"
 KATMAN_DIZIN = BURASI / "katmanlar"
+KOK_NOTLARI = BURASI / "notlar" / "kok_notlari.json"
 
 DIYANET_URL = "https://api.alquran.cloud/v1/quran/tr.diyanet"
 DIYANET_BASKI = "tr.diyanet"
@@ -283,6 +285,72 @@ def katmanlari_topla():
     return liste, hatalar
 
 
+# ----------------------------------------------------------------------------- kök notları (ekip notu)
+NOT_ALANLARI = {"ozet", "uzmanlar", "etiket", "tarih", "kaynak"}
+
+
+def site_kokleri():
+    """Üretilmiş indeks.json'daki kök kümesi (yoksa None → kök denetimi atlanır)."""
+    yol = VERI / "indeks.json"
+    if not yol.exists():
+        return None
+    try:
+        return set(oku_json(yol)["kok"])
+    except Exception:
+        return None
+
+
+def kok_notlari_topla(gecerli_kokler=None):
+    """notlar/kok_notlari.json → site/veri/kok_notlari.json.
+
+    Dosya yoksa boş not kümesi yazılır (site "henüz ekip notu yok" der). Biçimi bozuk kayıtlar atlanır ve
+    hatalar listesine yazılır; öbür notlar yine görünür. Not içeriği yorumdur, ölçüm değildir.
+    """
+    notlar, hatalar, meta = {}, [], {}
+    if KOK_NOTLARI.exists():
+        try:
+            ham = oku_json(KOK_NOTLARI)
+        except Exception as e:
+            ham = {}
+            hatalar.append({"kok": "(dosya)", "hata": f"JSON okunamadı: {e}"})
+        if not isinstance(ham, dict):
+            hatalar.append({"kok": "(dosya)", "hata": "kök düzeyinde sözlük bekleniyordu"})
+            ham = {}
+        meta = ham.get("_meta", {}) if isinstance(ham.get("_meta", {}), dict) else {}
+        for kok, v in ham.items():
+            if kok.startswith("_"):
+                continue
+            k = nfc(kok)
+            try:
+                if not isinstance(v, dict):
+                    raise ValueError("kayıt bir sözlük olmalı")
+                if not isinstance(v.get("ozet"), str) or not v["ozet"].strip():
+                    raise ValueError("'ozet' (metin) zorunlu")
+                uz = v.get("uzmanlar", {})
+                if not isinstance(uz, dict) or not all(isinstance(x, str) for x in uz.values()):
+                    raise ValueError("'uzmanlar' {uzman: metin} sözlüğü olmalı")
+                kaynak = v.get("kaynak", [])
+                if isinstance(kaynak, str):
+                    kaynak = [kaynak]
+                if gecerli_kokler is not None and k not in gecerli_kokler:
+                    raise ValueError("kök, kök envanterinde / morph'ta yok (NFC ile kopyalanmalı)")
+                notlar[k] = {
+                    "ozet": v["ozet"].strip(),
+                    "uzmanlar": {a: b.strip() for a, b in uz.items() if b.strip()},
+                    "etiket": v.get("etiket") or "yorum · aday",
+                    "tarih": v.get("tarih", ""),
+                    "kaynak": [str(x) for x in kaynak],
+                    "fazla_alan": sorted(set(v) - NOT_ALANLARI),
+                }
+            except Exception as e:
+                hatalar.append({"kok": kok, "hata": str(e)})
+    yaz_json(VERI / "kok_notlari.json", {"_meta": meta, "notlar": notlar, "hatalar": hatalar,
+                                        "dosya_var": KOK_NOTLARI.exists()})
+    for h in hatalar:
+        print(f"  UYARI kök notu {h['kok']}: {h['hata']}")
+    return notlar, hatalar
+
+
 # ----------------------------------------------------------------------------- yardımcılar
 def okuma_bolumle(mercek):
     """mercek metnini satır başı işaretlerine göre böler."""
@@ -483,6 +551,9 @@ def uret(diyanet_kur=True):
     for eski in VERI.glob("s[0-9][0-9][0-9].json"):
         eski.unlink()
 
+    ayet_kokleri = {}                    # "s:a" -> set(kök)
+    kok_gloss = defaultdict(Counter)     # kök -> gloss2_v2 token glossu sayımı
+    lem_gloss = defaultdict(Counter)
     arama = []  # [anahtar, arapça, öneri meal]
     hizalama_dusen = []
     for su in sureler:
@@ -547,8 +618,13 @@ def uret(diyanet_kur=True):
                 ])
                 if kok:
                     kok_dizin[kok].append(wid)
+                    ayet_kokleri.setdefault(anahtar, set()).add(kok)
+                    if g and g[3]:
+                        kok_gloss[kok][g[3].strip()] += 1
                 if lem:
                     lem_dizin[lem].append(wid)
+                    if g and g[3]:
+                        lem_gloss[lem][g[3].strip()] += 1
                     if kok and lem not in lem_kok:
                         lem_kok[lem] = kok
             av = okuma.get(anahtar) or {}
@@ -614,8 +690,18 @@ def uret(diyanet_kur=True):
     yaz_json(VERI / "indeks.json", indeks)
     yaz_json(VERI / "arama.json", {"ayetler": arama})
 
-    # --- katmanlar
+    # --- kök / lemma profili ("Genel bakış"; betimleme, Kur'an içi)
+    profil, profil_test = profil_uret(kok_dizin, lem_dizin, lem_kok, ayet_kokleri, kok_gloss, lem_gloss)
+    yaz_json(VERI / "profil.json", profil)
+    for ad, kosul, ayrinti in profil_test:
+        test(ad, kosul, ayrinti)
+    dusen = [t for t in testler if not t["gecti"]]
+    if dusen:
+        raise TestHatasi("testler düştü: " + "; ".join(f"{t['test']} ({t['ayrinti']})" for t in dusen))
+
+    # --- katmanlar ve kök notları
     katman_liste, katman_hata = katmanlari_topla()
+    kok_not, kok_not_hata = kok_notlari_topla(env_kokler | set(kok_dizin))
 
     # --- köken
     kaynak = {
@@ -635,6 +721,10 @@ def uret(diyanet_kur=True):
         "nuzul_kullanildi": False,
         "katman_sayisi": len(katman_liste),
         "katman_hatalari": katman_hata,
+        "kok_notu_sayisi": len(kok_not),
+        "kok_notu_hatalari": kok_not_hata,
+        "kok_notlari_dosya": str(KOK_NOTLARI.relative_to(DEPO)).replace("\\", "/"),
+        "profil_kurali": PROFIL_KURALI,
     }
     yaz_json(VERI / "kaynak.json", kaynak)
 
@@ -645,6 +735,88 @@ def uret(diyanet_kur=True):
     print(f"  site/veri: {boyut / 1e6:.1f} MB, {len(list(VERI.glob('*.json')))} dosya")
     print("Bitti.")
     return kaynak
+
+
+PROFIL_KURALI = {
+    "dagilim": "sûre başına: kökü/lemmayı içeren ayet sayısı ve kelime sayısı (morph.txt + morph_duzeltme); "
+               "grafikte ayet ÷ sûrenin ayet sayısı",
+    "gloss": "gloss2_v2.json token glossları (o kök/lemmanın kelimelerinde) sıklık sırası, ilk 8; "
+             "gloss2_v2 6214 ayeti kapsar",
+    "birlikte": "aynı ayette en az bir kez birlikte geçtiği kökler; değer = ortak ayet sayısı; ilk 8; "
+                "birlikte geçiş ilişki demek değildir",
+    "lemmalar": "kökün altındaki lemmalar ve kelime sayıları",
+}
+GLOSS_ILK = 8
+BIRLIKTE_ILK = 8
+
+
+def _sure_dagilim(wlist):
+    ayet = defaultdict(set)
+    kel = Counter()
+    for wid in wlist:
+        s, a, _ = wid.split(":")
+        ayet[int(s)].add(int(a))
+        kel[int(s)] += 1
+    return [[s, len(ayet[s]), kel[s]] for s in sorted(ayet)]
+
+
+def _birlikte(ayetler, ayet_kokleri, haric):
+    say = Counter()
+    for k in ayetler:
+        for x in ayet_kokleri.get(k, ()):
+            if x not in haric:
+                say[x] += 1
+    return [[x, n] for x, n in sorted(say.items(), key=lambda t: (-t[1], t[0]))[:BIRLIKTE_ILK]]
+
+
+def profil_uret(kok_dizin, lem_dizin, lem_kok, ayet_kokleri, kok_gloss, lem_gloss):
+    """Kök ve lemma başına betimleyici profil. Yorum içermez; yalnız sayım."""
+    kok_lem = defaultdict(Counter)
+    # lemma → kök eşlemesi kelime düzeyinde (aynı lemma farklı kökle etiketlenmiş olabilir)
+    wid_kok = {}
+    for kok, wl in kok_dizin.items():
+        for wid in wl:
+            wid_kok[wid] = kok
+    for lem, wl in lem_dizin.items():
+        for wid in wl:
+            k = wid_kok.get(wid)
+            if k:
+                kok_lem[k][lem] += 1
+
+    def ayetleri(wl):
+        return sorted({":".join(w.split(":")[:2]) for w in wl})
+
+    kok_p, lem_p = {}, {}
+    for kok, wl in kok_dizin.items():
+        ay = ayetleri(wl)
+        kok_p[kok] = {
+            "n": len(wl), "ay": len(ay), "d": _sure_dagilim(wl),
+            "lem": [[l, n] for l, n in sorted(kok_lem[kok].items(), key=lambda t: (-t[1], t[0]))],
+            "gl": kok_gloss[kok].most_common(GLOSS_ILK),
+            "gl_kapsam": sum(kok_gloss[kok].values()),
+            "bk": _birlikte(ay, ayet_kokleri, {kok}),
+        }
+    for lem, wl in lem_dizin.items():
+        ay = ayetleri(wl)
+        kok = lem_kok.get(lem, "")
+        lem_p[lem] = {
+            "n": len(wl), "ay": len(ay), "d": _sure_dagilim(wl), "kok": kok,
+            "gl": lem_gloss[lem].most_common(GLOSS_ILK),
+            "gl_kapsam": sum(lem_gloss[lem].values()),
+            "bk": _birlikte(ay, ayet_kokleri, {kok} if kok else set()),
+        }
+    # tutarlılık testleri
+    test = []
+    bozuk = [k for k, p in kok_p.items() if sum(x[2] for x in p["d"]) != p["n"] or sum(x[1] for x in p["d"]) != p["ay"]]
+    test.append(("profil: kök dağılımı toplamları tutarlı", not bozuk,
+                 f"{len(kok_p)} kök" + (f"; tutmayan: {bozuk[:5]}" if bozuk else "")))
+    bozuk = [k for k, p in kok_p.items() if sum(n for _, n in p["lem"]) > p["n"]]
+    test.append(("profil: lemma sayıları kök sayısını aşmıyor", not bozuk,
+                 "tutarlı" if not bozuk else f"aşan: {bozuk[:5]}"))
+    bozuk = [k for k, p in lem_p.items() if sum(x[2] for x in p["d"]) != p["n"]]
+    test.append(("profil: lemma dağılımı toplamları tutarlı", not bozuk,
+                 f"{len(lem_p)} lemma" + (f"; tutmayan: {bozuk[:5]}" if bozuk else "")))
+    return {"kok": kok_p, "lem": lem_p, "kural": PROFIL_KURALI}, test
 
 
 def main(argv=None):
@@ -662,6 +834,7 @@ def main(argv=None):
     try:
         if arg.katmanlar:
             katmanlari_topla()
+            kok_notlari_topla(site_kokleri())
             return 0
         if arg.diyanet:
             diyanet_indir()

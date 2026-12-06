@@ -37,6 +37,8 @@
 
     <div class="alan merkez-alan">
       <span class="etk">Merkez</span>
+      <button id="merkezYardimBtn" class="yardim" type="button" aria-label="Merkez nedir?" aria-controls="merkezYardim"
+        title="Merkez = okurken öne çıkarılacak sözcük. Seçtiğin sözcük bütün ayetlerde renklenir, sûre başındaki şerit nerelerde geçtiğini gösterir.">?</button>
       <select id="merkezTur" aria-label="Merkez seç">
         <option value="lafiz">Lafız (اللَّه)</option>
         <option value="rab">Rab (gönderge)</option>
@@ -65,11 +67,26 @@
     </div>
   </div>
   <div class="katman-menu gizli" id="katmanMenu"></div>
-  <div class="merkez-not" id="merkezNot"></div>
+  <div class="merkez-yardim gizli" id="merkezYardim" role="note">
+    <b>Merkez nedir?</b> Merkez = okurken öne çıkarılacak sözcük. Seçtiğin sözcük bütün ayetlerde renklenir,
+    sûre başındaki şerit nerelerde geçtiğini gösterir. Merkezin geçtiği ayetin kartı solda renkli şeritle işaretlenir;
+    ◀ / ▶ (kısayol <kbd>p</kbd> / <kbd>n</kbd>) bir önceki / sonraki geçişe atlar. Merkez bir okuma aracıdır, ölçüm sonucu değildir.
+    <button class="dugme" id="merkezYardimKapat" type="button">Anladım</button>
+  </div>
+  <div class="merkez-sira" id="merkezSira">
+    <span class="merkez-sayi" id="merkezSayi"></span>
+    <span class="merkez-gez" role="group" aria-label="Merkez geçişleri">
+      <button class="dugme" id="mzOnceki" type="button" title="Merkezin önceki geçişi (p)">◀ önceki <kbd>p</kbd></button>
+      <button class="dugme" id="mzSonraki" type="button" title="Merkezin sonraki geçişi (n)">sonraki <kbd>n</kbd> ▶</button>
+    </span>
+    <label class="anahtar"><input type="checkbox" id="yalnizMz"> <span>Yalnız merkezin geçtiği ayetleri göster</span></label>
+    <span class="merkez-not" id="merkezNot"></span>
+  </div>
 </header>
 
 <main id="ana">
   <section class="sure-bas" id="sureBas"></section>
+  <div class="merkez-bos gizli" id="merkezBos"></div>
   <div id="kartlar" class="kartlar"></div>
   <div id="nobet" class="nobet" aria-hidden="true"></div>
 </main>

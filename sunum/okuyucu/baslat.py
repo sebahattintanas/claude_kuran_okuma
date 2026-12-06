@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Kur'an okuyucu — tek komutla başlat.
+"""Kur'an okuyucu (v2) — tek komutla başlat.
 
     python baslat.py            # gerekirse veriyi üretir, Diyanet'i dener, sunucuyu açar, tarayıcıyı açar
     python baslat.py --port 8800
@@ -122,6 +122,7 @@ def main():
             if hedef.exists():
                 hedef.unlink()
         uret.katmanlari_topla()
+        uret.kok_notlari_topla(uret.site_kokleri())  # ekip notları da her açılışta tazelenir
 
     # 3) Sunucu (yalnız localhost)
     port = bos_port(arg.port)
