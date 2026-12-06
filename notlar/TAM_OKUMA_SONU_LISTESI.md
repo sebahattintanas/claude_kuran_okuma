@@ -87,6 +87,7 @@ kabul edilmez.
   'qâtilû' / 'qutilû' ayrımı; söz içi emrin ayet edimine sayılması; mecrur özel adların aktör sayılması;
   nakarat3 ↔ harekesiz sayım farkı — devir_3_179 md. 7; devir_3_200 md. 6; devir_4_28 md. 5; devir_4_70 md. 6.
   Ek (2026-12-06, 1P turu ve Ek B): birinci şahıs / edilgen etiket hataları — 'ءَاتَىٰ' IMPF 1S (7:190 ×2, 9:75, 65:7), 4:105 'arâke', 9:74 'ağnâhum', 42:51 'verâ'i', 79:32 'ersâhâ'; sahte PASS 3:159, 17:35, 26:21, 39:73 ve 'zidnâ' (16:88, 17:97, 18:13) — aday 1037 ailesi (`OTURUM_2026-12-06_KAPANIS.md`).
+  Ek (2026-12-06, md. 52i): 4:171:20 've kelimetuhû' morph REM → CONJ okunur.
 - **O8. Kardeş proje.** `kuran_veri.json`'daki besmele bulaşmış alanlar (harf, fHz, sesli, ebced, mod19,
   bits) Kuran Fonetik Analiz tarafında denetlenecek; `dis_sinav.py` ve `genelleme.py` temiz alanla yeniden.
 - **O9. Toplu gloss taraması** (karar 2026-12-06, md. 52b). `kok_turkce.json` (1.651 kök) `kok_adlar.json` ve lemma envanteriyle

@@ -707,4 +707,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       H 6). Dizi: okunmamış satır 8:41 olarak açıldı, 9 ayet aynı. Sayım dışı; bulgu iddiası yok (ölçüt sonradan konmuş sınıflama).
     - **(h) 4:171 'elqâ' — لقي karşılığı — kullanıcı: "A".** 'karşılaşma, kavuşma; atma' → '…; bırakma, iletme (ilkâ)' (73:5 'sennulqî
       'aleyke qavlen', 50:37 'elqa's-sem'a' emsali); eski değer `kok_gloss_duzeltme.json`'da. Meal ('bıraktığı') değişmez.
+    - **(i) 4:171 've kelimetuhû' REM / CONJ — kullanıcı: "A"** (önce "B" yazıp kesti, "A" ile düzeltti). Morph farkı sayılır, O7'ye
+      eklendi (CONJ okunur; 've rûhun' CONJ ile tutarlı, klasik i'râb 'rasûl'e atıf). Okuma satırı ve meal değişmez; 've' türüne dayanan
+      sayımlar onarım sonrası etiketle.
 
