@@ -1032,3 +1032,26 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         bağımsız permütasyon duyarlılık kolu; 1018 ana null döngüsel kaydırma, çift koruyan duyarlılık. Sûreler arası (7, 427, 466): sûre
         etiketi permütasyonu, korpus düzeyi istatistik; 7'de istatistik = (gözlenen saflık − sûre içi permütasyon beklentisi) × ayet sayısı
         Spearman. Tek sûre artıkları (427: 20, 21, 23; 466: 23) ön-kayda ÖNCEDEN "betimleme; global eşiğe ulaşılamaz (en küçük p ≈ 1/114)" yazılır.
+
+58. **Ekip yapısı — tur 1–2 sonrası kararlar (2026-12-06 akşam; `notlar/EKIP_MASASI.md` tur 1–2; T2 oturumu kullanıcı kararıyla ara verildi:
+    "diğer oturuma ara verdim, önce burayı düzelteceğiz").** Ekip: `CLAUDE.md` (yönetici) + `.claude/agents/`.
+    - **(a) Yeni üyeler — kullanıcı: "ikisini birden ekle".** `korpus_dilbilimci` (kontrol korpusu; md. 53d sırası değişmez) ve
+      `metin_tarihci` (kıraat / mushaf / nüzul; çoklu gelenek kolu). Tıp uzmanı eklenmedi (ekip 5/5 hayır; gerekirse dar, tek seferlik danışman).
+    - **(b) Payda kuralı — kullanıcı: "onaylı".** Ekip masası kartları T2'nin 1040 paydasına girmez. Aile 2 = onaylanan kartlar; paydası
+      onaylanan kartların ön-kayıtlarındaki hipotez sayısı, ailedeki ilk koşudan önce bir kez donar; sonra gelen kart yeni aileye.
+      Aileler arası düzeltme yok; her raporda aile sayısı ve toplam test sayısı yazılır. Onaylanmayan kartlar paydaya girmez,
+      "Denenen yollar" tablosunda sayılır. Kontrol korpusunda tekrarlanmadan "doğrulandı" denmez. H1 kontrolü (d) Aile 2 dışındadır (kendi eşiği).
+    - **(c) Onay seviyeleri ve temsilci — kullanıcı: "araya benim adıma basit seviyeleri gurubun önerisi dikkate alınacak şekilde bir yapı onaylasın".**
+      `temsilci` ajanı: Seviye 1 işleri (kayıt / defter, SHA, salt okur denetim betiği, diff ile doğrulanmış belge düzeltmesi,
+      sonucu etkilemeyen araç onarımı, ekip masası turları) uzman önerisi + denetçi GEÇER + itiraz yok şartıyla kullanıcı adına onaylar;
+      Seviye 2 (kart onayı, ön-kayıt tanımları, meal / gloss / kök, set adı) ve Seviye 3 (dondurma, gerçek koşu, sapma, iptal / yeniden açma,
+      korpus ve metin tabanı seçimi, morph_duzeltme, dış kaynak, yeni üye, usul, yayımlama) kullanıcıda kalır; şüphede üst seviye.
+      Kota (denetçi önerisi, bu yapıyla birlikte): tur başına en fazla 3 kart kullanıcıya; en fazla 2 açık ön-kayıt; oturum başına en fazla
+      1 yeni gerçek koşu. Ayrıntı `CLAUDE.md` "Onay seviyeleri", `.claude/agents/temsilci.md`. Seviye listesi ve kota yönetici taslağıdır;
+      kullanıcı değiştirebilir.
+    - **(d) H1 kontrolü yeniden açıldı — kullanıcı: "başlayalım"** (soru: "İlk iş: H1 testinin rastgele kelime kontrolüyle başlayalım mı?").
+      md. 41 iptali kaldırılır; `ONKAYIT_h1_kontrol.md` §9.2'ye kayıt. Yeniden dondurma ve tek koşu ayrı Seviye 3 kararlarıdır.
+      Körlük: iptal (md. 41) sonrasında kontrol lemmalarına ait gerçek değer, K ya da dağılım hesaplanmadı; ekip tur 1–2 yalnız belgeleri okudu.
+    - **(e) Yeni üyeler — kullanıcı: "ekibe web site tasarımcısı, yapılan işi basit anlatacak anlatıcı, üyeler eklenebilir mi".** Eklendi:
+      `web_tasarimci` (yalnız `sunum/` altında yazar; yayımlama kullanıcı onayı) ve `anlatici` (sade Türkçe; `notlar/anlati/`; bulguyu büyütmez).
+

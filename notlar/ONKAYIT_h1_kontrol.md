@@ -114,3 +114,8 @@ Kol sonuçları birincil hükmü değiştirmez; ayrışma olursa yalnız kaydedi
 Tek koşu YAPILMADI; çıktı üretilmedi. Yukarıdaki metin değiştirilmedi. Körlük iptal anında yerindeydi (§7'deki bilgilere
 ek bilgi edinilmedi). H1'in Rab'a özgüllüğü sınanmamış olarak kalır. Bu ön-kayıt ileride yeniden açılırsa yeni bir karar
 maddesi ve yeniden dondurma gerekir; bu metnin SHA'sı (md. 40) iptal öncesine aittir.
+
+**9.2 YENİDEN AÇILDI (2026-12-06 akşam; KARARLAR md. 58d — kullanıcı: "başlayalım").** md. 41 iptali kaldırıldı. Yukarıdaki metin
+(§1–§8) değiştirilmedi. Körlük: 9.1'den bu yana kontrol lemmalarının gerçek değeri, K'sı ya da dağılımı hesaplanmadı. Yeniden dondurma
+(betik ve bu metnin güncel SHA'ları) ve tek koşu (`--kos`) ayrı kullanıcı kararlarıdır (Seviye 3); öncesinde bağımsız denetim.
+
