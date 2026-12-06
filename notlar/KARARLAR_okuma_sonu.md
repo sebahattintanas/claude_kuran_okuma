@@ -671,3 +671,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 51. **K2 — çıpa (2026-12-06; tek tek).** Kayıtlar toplu eşitleme evresinde işlenir; şimdilik bu defterde.
     - **(a) Teşbih içindeki süreç: 48:29, 57:20 (L4 adayı, mesel içinde) — kullanıcı: "C".** L4 kalır, 'teşbih' bayrağı eklenir; çıpa eşiği
       kararında (O6) teşbih içi L4'ler ayrı sayılır ve raporlanır.
+    - **(b) 32:5 ↔ 70:4 tutarsızlığı — kullanıcı: "C".** İkisi de (ve 22:47 'yevmen 'inde rabbike ke-elfi sene') ayrı etiket 'gaybî ölçü'
+      alır: çıpa merdivenine girmez ama sayılır ve raporlanır; 32:5'in eski 'L4 · olgu evet' ve 70:4'ün 'olgu değil' kayıtları bu
+      etikete eşitlenir (toplu eşitleme evresinde).
