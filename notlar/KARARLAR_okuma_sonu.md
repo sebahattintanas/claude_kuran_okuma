@@ -572,3 +572,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         kendi "ben / biz"i Tanrı'dır. Tefsirde Tanrı / melek tartışmalı olanlar (örn. 50:16 'nahnu akrabu') Kural 5 ile B olabilir.
       - Soru 2 — Kural 3 netleştirmesi — kullanıcı: "Evet" → "ahiret sahnesindeki TANRI DIŞI konuşanlar → D"; ahirette Tanrı'nın sözü
         Kural 1'e girer (kıssa / sahne içinde Tanrı'nın sözü → T; örn. 50:28 'ladayya', 'qaddamtu'; 23:108 'tukellimûn').
+      - Soru 3 — morfoloji hatası ('ءَاتَىٰ' PERF 3MS kaynakta IMPF 1S; 7:190:2, 7:190:8, 9:75:6, 65:7:20) — kullanıcı: "A" → liste ve örneklem
+        dizini aynen (2.277; 45g tohumu); bu bölütlerin 1S'i yok sayılır: 7:190 ve 65:7 girdiden düşer (gerçek birinci şahıs yok),
+        9:75:6'da yalnız gerçek '‑nâ' kalır. Girdi 2.275 ayet / 4.877 kelime; örneklem 341 ayet (ham 342; 65:7 düştü).
