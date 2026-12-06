@@ -849,4 +849,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       göremedi. Bu yüzden yalnız E2'de kurulmuş birleştirmeye (inan- → iman et-) uyan 7 değişiklik uygulandı (4:51 ×2, 4:55, 4:60, 4:71,
       4:76, 4:94); öteki 11 öneri çıkarıldı (4:56 'yaslayacağız' yanlış Türkçe; 4:101 anlam kaydırıyor; büyük harf / üslup). Kesik 128
       madde fiilen incelenmedi sayılır.
+    - **(f) E4 kesik 128 madde, tam bağlamla yeniden tur — kullanıcı: "A".** `betikler/e4b_tur_girdi.py` (kaynak ARIZA satırından madde
+      çevresi ±700 karakter + anılan ayetlerin meali; talimata E2 birleştirmeleri ve 'yazım / büyük harf / üslup önerme' kuralı eklendi),
+      7 parti + 2 uyum (`tablolar/e4b_tur/`). Kararlar: meşru 115 · birleştir 10 · ayır 3. Uyum n=38: %97,4, κ = 0,655 (ayrım az olduğundan
+      κ düşük görünüyor; tek fark 1 ayır→meşru). Claude 10 öneriyi okudu, hepsi kabul: 4:92 'sadaka olarak bırak-', 4:73 'ulaş-', 4:71
+      'ihtiyat tedbiri', 4:84 'Mü'minler', 14:4 'elçi', E2 uyumlu inan- → iman et- (4:57, 4:65, 24:2, 2:256), tanık → şahit (24:2).
+      Ajan notları (madde dışı): E2 birleştirmeleri yalnız ajanların gördüğü ayetlere uygulanmış — 4:122, 4:135, 4:159, 4:166, 48:28 vb.
+      kalan 'inan-' / 'tanık' biçimleri; 'ecr' ecir / ödül; 'yüz çevir-' sadd / i'râd. E4'ün 157 maddesi TAMAM.
 

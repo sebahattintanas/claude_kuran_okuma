@@ -1,0 +1,147 @@
+{
+ "E4B-077": {
+  "karar": "birlestir",
+  "secim": "topluluk",
+  "gerekce": "qavm 4:78 'topluluk' (4:90'da da 'topluluk'), 18:93'te 'kavim': aynı lemma iki karşılık. Çoğunluk 'topluluk'. Kehf'in geri kalanı görülmediği için emin değil.",
+  "degisiklik": [
+   {
+    "ayet": "18:93",
+    "eski": "bir kavim buldu",
+    "yeni": "bir topluluk buldu"
+   }
+  ],
+  "emin": false
+ },
+ "E4B-078": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Ertelenen 'tehdû' → 'doğru yola ilet-' önceki tur birleştirmesiyle uyumlu; 4:88-90'da 'sebîl' tutarlı 'yol'.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-079": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Ertelenen 'berazû' → 'çık-' tek kullanım. Bağlamda işaretlenen ''ind' 4:81 'yan' / 4:78 'kat': Elçi'nin fiziksel huzuru ile Allah katı; bağlamsal fark meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-080": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'qadaytum' (qadâ) namaz bağlamında 'bitir-'; qadâ'nın hüküm anlamından bağlamla ayrışıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-081": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hafîz' → 'bekçi' (4:80); görülen meallerde başka karşılıkla çakışma yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4B-082": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'şehîd' → 'şahit' (4:79); 4:69 'şahitler' ve önceki tanık → şahit birleştirmesiyle tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-083": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'qâle' PERF → geniş zaman 'der' ve 'iz' → 'çünkü' sözdizimsel/bağlamsal; lemma çakışması yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-084": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'eşedd' 4:66 'daha güçlü', 4:84 'daha çetin/ağır', 4:77 'daha şiddetli': karşılaştırma sıfatı nitelediği isme göre değişiyor; 'tesbît' 2:265 'sağlamlaştırma' ile tutarlı. (Aynı bağlamdaki 'izen' o zaman / o takdirde ayrı madde.)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-085": {
+  "karar": "birlestir",
+  "secim": "mü'min",
+  "gerekce": "Ertelenen 'tukellefu' → 'sorumlu tutul-' meşru. Ancak aynı bağlamda 'mu'minîn' 4:84'te 'İnananlar'; başka yerlerde (4:93, 4:103, 4:115) 'mü'min' ve önceki tur inan- → iman et- birleştirmesi var.",
+  "degisiklik": [
+   {
+    "ayet": "4:84",
+    "eski": "İnananları teşvik et",
+    "yeni": "Mü'minleri teşvik et"
+   }
+  ],
+  "emin": true
+ },
+ "E4B-086": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'harastum' → 'iste-' ('ne kadar' takdiriyle yoğunluk veriliyor); 4:127 'istediğiniz' farklı lemma (rağiba) ama ayrım okura anlam kaybettirmiyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-087": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'mustad'af' → 'güçsüz bırakıl-' 4:75 ve 4:127'de tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-088": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'buhtân' → 'iftira' (4:112); görülen meallerde çakışma yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4B-089": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'sıddîq' → 'dosdoğru' (4:69); 'namazı dosdoğru kılın' (iqâme) ile yüzeysel benzerlik var, görülen meallerde lemma çakışması tespit edilemedi.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4B-090": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'tevellâ' 4:115'te 'yönel-' (nuvellihî mâ tevellâ: yöneldiğine yöneltmek), 4:80/4:89'da 'yüz çevir-': yön bağlamdan geliyor; 'nusli' → 'sok-' tek kullanım.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-091": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'veliyy/evliyâ' → 'dost' 4:75, 4:76, 4:89, 4:119'da tutarlı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "E4B-092": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'na'am' → 'hayvan' (4:119), 'umenniye' → 'kuruntulara düşür-' 4:119/4:120 tutarlı; görülen meallerde çakışma yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4B-093": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ecel' → 'süre' (4:77); görülen meallerde başka karşılık yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4B-094": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'qarye' → 'şehir' (4:75); görülen meallerde başka karşılık yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "E4B-095": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'yestexfûne' → 'gizlen-' 4:108'de iki kez tutarlı; başka çakışma görülmedi.",
+  "degisiklik": [],
+  "emin": false
+ }
+}
