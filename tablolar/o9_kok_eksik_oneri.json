@@ -1,0 +1,418 @@
+{
+ "_meta": {
+  "karar": "KARARLAR md. 54n",
+  "not": "ajan önerileri; kok_turkce.json'a uygulanmadı",
+  "kok_tarandi": 380,
+  "eksik": 82
+ },
+ "أتي": {
+  "eksik": true,
+  "oneri": "verme, vermek (âtâ, IV)",
+  "gerekce": "آتَى (240 token) 'vermek' anlamında; ör. 23:60 'verdiklerini verirler'"
+ },
+ "أثر": {
+  "eksik": true,
+  "oneri": "iz, eser",
+  "gerekce": "أَثَر (14 token) 'iz'; ör. 20:84 'izimin üzerindeler', 43:23"
+ },
+ "أخر": {
+  "eksik": true,
+  "oneri": "son, sonraki (âhir); başka, diğer (âhar)",
+  "gerekce": "آخِر (153) 'son/âhiret' ör. 9:18 'âhiret günü'; آخَر (68) 'diğer, başka'"
+ },
+ "أنس": {
+  "eksik": true,
+  "oneri": "görmek, sezmek (ânese, IV); alışmak, izin istemek (iste'nese)",
+  "gerekce": "آنَسَ (4 token) 'uzaktan görmek, sezmek' (ör. Mûsâ'nın ateşi görmesi); تَسْتَأْنِسُ 24:27"
+ },
+ "أني": {
+  "eksik": true,
+  "oneri": "kaynar, kızgın (âniye, ân)",
+  "gerekce": "آنِيَة (2) 88:5 'kaynar bir pınar'; آن (1) 'kaynar su' — 'vakit' anlamına girmiyor"
+ },
+ "بأس": {
+  "eksik": true,
+  "oneri": "ne kötü (bi'se); üzülme (ibtie's)",
+  "gerekce": "بِئْسَ (39 token) yergi fiili 'ne kötü', ör. 2:93, 58:8; تَبْتَئِسْ (2) 'üzülme'"
+ },
+ "برأ": {
+  "eksik": true,
+  "oneri": "iyileştirme (ebrae: hastalıktan kurtarma)",
+  "gerekce": "تُبْرِئُ (3:49, 5:110) 'körü ve alacalıyı iyileştirmek' anlamında; kök karşılığı bunu vermiyor"
+ },
+ "برم": {
+  "eksik": true,
+  "oneri": "kesin karar verme, sağlamlaştırma (ibrâm)",
+  "gerekce": "أَبْرَمُ ve مُبْرِم (43:79) 'işe kesin karar vermek'; 'yıpranma, bezginlik' hiçbir lemmayı karşılamıyor"
+ },
+ "بغي": {
+  "eksik": true,
+  "oneri": "arama, isteme (ibtiğâ)",
+  "gerekce": "ابْتَغَى (33) ve ابْتِغاء (13), ör. 92:20 'Rabbinin yüzünü aramak'; kök karşılığında 'aramak' yok"
+ },
+ "بني": {
+  "eksik": true,
+  "oneri": "oğul, kız, evlat (ibn, bint, benûn)",
+  "gerekce": "بُنَىّ (77), ابْن (57), بِنْت (12) 'oğul/kız' anlamında; ör. 37:153 'kızları oğullara mı tercih etti'"
+ },
+ "بهم": {
+  "eksik": true,
+  "oneri": "behîme: dört ayaklı hayvan, davar",
+  "gerekce": "tek lemma بَهِيمَة (3) 'davar/hayvan'; 5:1, 22:28, 22:34 'behîmetü'l-en'âm'"
+ },
+ "بيت": {
+  "eksik": true,
+  "oneri": "geceleme, gece baskını (beyât, beyyete)",
+  "gerekce": "بَيات (3) 'gece baskını', بَيَّتَ (3) 'geceleyin tasarlamak', يَبِيتُ (1) 'geceyi geçirmek'; ör. 25:64 'secde ederek geceleyenler'"
+ },
+ "جذذ": {
+  "eksik": true,
+  "oneri": "kesme, koparma; meczûz: kesilmiş",
+  "gerekce": "مَجْذُوذ 11:108 'ğayra meczûz' = kesintisiz bağış; kök karşılığı kesilme anlamını vermiyor"
+ },
+ "جنح": {
+  "eksik": true,
+  "oneri": "cünâh: günah, vebal, sakınca; cenaha: meyletmek",
+  "gerekce": "جُناح (24 token) 2:233, 2:282, 4:102 'aleykum cünâh' = size günah/sakınca yok; جَنَحُ 8:61 meyletmek"
+ },
+ "حدد": {
+  "eksik": true,
+  "oneri": "hâdde/yuhâddu: karşı gelmek, düşmanlık etmek; hidâd: keskin",
+  "gerekce": "حادَّ (2) ve يُحادُّ (2) Allah'a ve Elçisine karşı gelme anlamında (ör. 58:5, 9:63); kök karşılığında yok"
+ },
+ "حرف": {
+  "eksik": true,
+  "oneri": "tahrîf: (sözü) yerinden kaydırıp değiştirmek; teharruf: yön değiştirme",
+  "gerekce": "يُحَرِّفُ (4 token, en sık lemma) 2:75, 5:41 sözü değiştirme; مُتَحَرِّف 8:16 yön değiştiren"
+ },
+ "حسر": {
+  "eksik": true,
+  "oneri": "hasret: pişmanlık, iç yanması, yazıklanma",
+  "gerekce": "حَسْرَة (7 token, en sık lemma) 35:8, 36:30; حَسْرَتَى 'vah yazık'; kök karşılığı yalnız yorgunluk"
+ },
+ "حصب": {
+  "eksik": true,
+  "oneri": "hâsıb: taş savuran rüzgâr/fırtına",
+  "gerekce": "حاصِب (4 token) taş yağdıran rüzgâr; 67:17, 29:40, 54:34 — 'çakıl; ateş yakıtı' rüzgâr anlamını vermiyor"
+ },
+ "حفو": {
+  "eksik": true,
+  "oneri": "hafiyy: lütufkâr, ısrarla soran; ihfâ: ısrarla isteme",
+  "gerekce": "حَفِيّ 19:47 'bana karşı çok lütufkâr', 7:187 'onu biliyormuşsun gibi'; يُحْفِ 47:37 'ısrarla isteyip zorlasaydı' — 'ihata/çevreleme' bunları vermiyor"
+ },
+ "حول": {
+  "eksik": true,
+  "oneri": "havl: çevre, etraf; hâle: araya girmek; hîle: çare",
+  "gerekce": "en sık lemma حَوْل (17) 'çevre' (2:17, 46:27); حالَ (3) araya girme, حِيلَة (1) çare — 'çevirme, değiştirme' yalnız تَحْوِيل/حِوَل'i karşılıyor"
+ },
+ "خلص": {
+  "eksik": true,
+  "oneri": "has, mahsus olma; kendine has kılma (hâlisa, istahlasa)",
+  "gerekce": "خالِصَة 2:94, 6:139, 33:50'de 'yalnız ...a ait, mahsus' anlamında; أَسْتَخْلِصْ 12:54 'kendime has kılayım'"
+ },
+ "خلف": {
+  "eksik": true,
+  "oneri": "arka, geri (half); sözünden caymak (ihlâf); halef, halife",
+  "gerekce": "خَلْف (22) 'arka', أَخْلَفُ (14) 9:77 'sözü tutmamak', خَلِيفَة (9) 'halife'; kök karşılığı bunları vermiyor"
+ },
+ "خيل": {
+  "eksik": true,
+  "oneri": "at(lar) (hayl); kendini beğenip böbürlenen (muhtâl)",
+  "gerekce": "خَيْل (5) 8:60 'atlar', مُخْتال (3) 57:23 'böbürlenen'; kök karşılığı yalnız يُخَيَّلُ'yu (20:66) karşılıyor"
+ },
+ "ذهب": {
+  "eksik": true,
+  "oneri": "zeheb: altın",
+  "gerekce": "ذَهَب lemması (8 token) 'altın' anlamında; kök karşılığı yalnız gitme/götürme veriyor"
+ },
+ "ربو": {
+  "eksik": true,
+  "oneri": "rabbâ: yetiştirmek, büyütmek; rabve: tepe, yüksek yer",
+  "gerekce": "رَبَّيَ (2; 26:18 'seni çocukken yetiştirmedik mi') ve رَبْوَة (2) anlamları karşılanmıyor"
+ },
+ "رحل": {
+  "eksik": true,
+  "oneri": "rahl: yük, eşya, heybe",
+  "gerekce": "رَحْل (3; 12:62, 12:70) 'yük/eşya' anlamında; kök karşılığı yalnız göç/yolculuk"
+ },
+ "رعي": {
+  "eksik": true,
+  "oneri": "gözetme, riayet etme",
+  "gerekce": "رَاعِي 'emanetleri gözetenler' (23:8, 70:32) ve رِعَايَة 'riayet' (57:27) otlatma/güdme değil gözetme anlamında"
+ },
+ "رفق": {
+  "eksik": true,
+  "oneri": "mirfak: kolaylık, yararlanılacak şey",
+  "gerekce": "مِرْفَق 18:16'da 'işinizde size kolaylık hazırlar' anlamında; karşılıkta yalnız 'dirsek' var"
+ },
+ "رقب": {
+  "eksik": true,
+  "oneri": "rakabe: boyun; köle (azat edilecek)",
+  "gerekce": "en sık lemma رَقَبَة (7) 9:60, 2:177'de köle/boyun anlamında; gözetme ile karşılanmıyor"
+ },
+ "رهق": {
+  "eksik": true,
+  "oneri": "bürüme, kaplama; azgınlık (reheq)",
+  "gerekce": "en sık lemma يَرْهَقُ (5) 80:41, 10:26, 68:43'te 'karartı/zillet bürür, kaplar' anlamında; رَهَق 72:6'da azgınlık"
+ },
+ "رود": {
+  "eksik": true,
+  "oneri": "râvede: (birinin) gönlünü çelmeye çalışmak, ayartmak; ruveyd: mühlet, yavaşça",
+  "gerekce": "رَاوَدَ (7) Yûsuf kıssasında (12:23 vb.) ayartma girişimi; رُوَيْد 86:17 az mühlet"
+ },
+ "زجر": {
+  "eksik": true,
+  "oneri": "haykırış (zecre); caydırma (muzdecer)",
+  "gerekce": "زَجْرَة 37:19, 79:13'te 'tek bir haykırış'; مُزْدَجَر 54:4'te caydırma"
+ },
+ "زكو": {
+  "eksik": true,
+  "oneri": "zekât (arındırıcı mal hakkı)",
+  "gerekce": "زَكاة (32 token) 'zekât' anlamında; 2:110 'zekâtı verin'. 'arınma, temizlik' bu teknik anlamı vermiyor."
+ },
+ "سأل": {
+  "eksik": true,
+  "oneri": "sorma, soru",
+  "gerekce": "سَأَلَ (96) çoğunlukla 'sormak'; 102:8 'sorulacaksınız', 7:163 'sor'; يَتَساءَلُ 'soruşmak'. 'isteme, dileme' bunu vermiyor."
+ },
+ "سجل": {
+  "eksik": true,
+  "oneri": "siccîl: pişmiş balçıktan taş",
+  "gerekce": "سِجِّيل (3 token) 15:74, 105:4, 11:82 'balçıktan pişmiş taş'; 'tomar' yalnız سِجِلّ (1)."
+ },
+ "سحت": {
+  "eksik": true,
+  "oneri": "suht: haram kazanç",
+  "gerekce": "سُحْت (3 token) 5:42, 5:62 'haram yemek'; 'kökünü kazıma' yalnız يُسْحِتَ (20:61)."
+ },
+ "سخر": {
+  "eksik": true,
+  "oneri": "alay etme (sahira, sâhir, sıhriyy)",
+  "gerekce": "سَخِرَ (7) 2:212 'alay ederler'; سِخْرِيّ, ساخِر, يَسْتَسْخِرُ da alay anlamında; 'boyun eğdirme' bunu vermiyor."
+ },
+ "سطر": {
+  "eksik": true,
+  "oneri": "musaytir: zorlayıcı hükümran, denetleyici",
+  "gerekce": "مُصَيْطِر (2 token; 88:22, 52:37) 'satır/yazma' anlamıyla karşılanmıyor"
+ },
+ "سعر": {
+  "eksik": true,
+  "oneri": "su'ur: çılgınlık, delilik (ya da alevler)",
+  "gerekce": "سُعُر (2 token; 54:24, 54:47) 'sapıklık ve delilik' bağlamında; kök karşılığı yalnız alevlenmeyi veriyor"
+ },
+ "سعي": {
+  "eksik": true,
+  "oneri": "sa'y: koşma, hızla yürüme",
+  "gerekce": "سَعَى (20 token) ve سَعْي; 37:102 'koşup yürüyecek çağ', 2:260 'koşarak gelirler' — 'çaba' koşma anlamını vermiyor"
+ },
+ "سكن": {
+  "eksik": true,
+  "oneri": "miskin: yoksul, düşkün; meskenet: düşkünlük; sikkîn: bıçak",
+  "gerekce": "مِسْكِين en sık lemma (23 token; 2:184, 9:60 'yoksul'); سِكِّين (12:31 bıçak) da karşılanmıyor"
+ },
+ "سوي": {
+  "eksik": true,
+  "oneri": "istivâ: kurulma, yerleşme, yönelme; olgunlaşma; sevâ': eşit, bir",
+  "gerekce": "اسْتَوَى (33 token) 'arşa kurulma/göğe yönelme' ve 28:14'te 'olgunlaşma', 40:58'de 'eşit olma'; sevâ' (27) 'eşit, aynı' (45:21). 'düzenleme, denk kılma' yalnız سَوَّى'yı karşılıyor."
+ },
+ "شعر": {
+  "eksik": true,
+  "oneri": "şeâir: nişanlar, alametler; şiir (şi'r)",
+  "gerekce": "شَعائِر (4 token; ör. 2:158, 5:2 'Allah'ın şeâiri') nişan/alamet anlamında, kök karşılığında hiç yok."
+ },
+ "صبو": {
+  "eksik": true,
+  "oneri": "çocuk; meyletme, yönelme (sabâ)",
+  "gerekce": "أَصْبُ lemması 12:33 'onlara meyleder(im)' anlamında; 'çocuk' bunu vermiyor"
+ },
+ "ضرع": {
+  "eksik": true,
+  "oneri": "darî': dikenli bir bitki",
+  "gerekce": "ضَرِيع lemması (88:6) 'dikenli bitki' anlamında; yalvarma anlamı yok"
+ },
+ "طرف": {
+  "eksik": true,
+  "oneri": "tarf: bakış, göz",
+  "gerekce": "طَرْف (6 token) 'bakış' anlamında: 37:48, 38:52, 55:56 kâsırâtü't-tarf; 14:43, 42:45"
+ },
+ "طلق": {
+  "eksik": true,
+  "oneri": "intilâk: yola koyulmak, gitmek",
+  "gerekce": "انطَلَقَ (9 token, en sık lemma) 'gitmek, yola koyulmak' anlamında: 77:29, 18:77"
+ },
+ "طوف": {
+  "eksik": true,
+  "oneri": "tâife: topluluk, bölük; tûfân: tufan",
+  "gerekce": "طائِفَة (19 token, en sık lemma) 'topluluk/bölük': 28:4, 3:72; طُوفان (2) tufan"
+ },
+ "ظلل": {
+  "eksik": true,
+  "oneri": "zıll: gölge; zulle: gölgelik, bulut",
+  "gerekce": "ظِلّ (14 token, en sık lemma) 'gölge': 25:45, 16:48; ظَلَّلْ 7:160 gölgelendirmek; ظُلَّة (5)"
+ },
+ "عرف": {
+  "eksik": true,
+  "oneri": "ma'rûf: bilinen iyilik, örfe uygun olan; a'râf: yüksek sırtlar; itiraf",
+  "gerekce": "en sık lemma مَعْرُوف (35) 'tanıma' ile verilmiyor; أَعْراف 7:46 yüksek yer; اعْتَرَفُ 9:102 itiraf"
+ },
+ "عشر": {
+  "eksik": true,
+  "oneri": "topluluk (ma'şer), aşiret/yakın akraba (aşîre)",
+  "gerekce": "مَعْشَر (3) 6:128, 55:33 'cin ve insan topluluğu'; عَشِيرَت (3) aşiret — 'on' bunları vermiyor"
+ },
+ "علم": {
+  "eksik": true,
+  "oneri": "âlem: varlıklar âlemi, dünyalar; alâmet, işaret",
+  "gerekce": "عالَم (73) 'âlemler' anlamı 'bilme' ile verilmiyor; أَعْلام (2) dağlar, عَلامَة (1) işaret"
+ },
+ "عمم": {
+  "eksik": true,
+  "oneri": "hala (amme)",
+  "gerekce": "عَمَّة (3) 4:23, 33:50 'halalarınız' — 'amca; genel' hala anlamını vermiyor"
+ },
+ "عند": {
+  "eksik": true,
+  "oneri": "kat, yan; inatçı (anîd)",
+  "gerekce": "عَنِيد (4 token) 'inatçı' anlamı kök karşılığında yok; ör. 'her inatçı zorba' kullanımları"
+ },
+ "عوم": {
+  "eksik": true,
+  "oneri": "yıl (âm)",
+  "gerekce": "Tek lemma عام 'yıl' (7 token); 9:37, 9:28, 9:126'da 'yıl'. 'yüzme' hiç geçmiyor"
+ },
+ "غرب": {
+  "eksik": true,
+  "oneri": "batma (güneş); batı (mağrib); karga (gurâb); simsiyah (garâbîb)",
+  "gerekce": "مَغْرِب (10) 'batı' 7:137, 2:258; غُراب karga; غَرابِيب simsiyah — kök karşılığı yalnız 'batma'"
+ },
+ "غمم": {
+  "eksik": true,
+  "oneri": "gam, tasa; bulut (gamâm)",
+  "gerekce": "غَمام (4 token) 'bulut' 25:25, 2:57 — karşılıkta yok"
+ },
+ "غنم": {
+  "eksik": true,
+  "oneri": "davar, koyun sürüsü; ganimet (mağânim), ganimet almak",
+  "gerekce": "مَغانِم (4) 48:19 'ganimet', غَنِمْ (2) 8:41 'ganimet olarak almak' — karşılıkta yok"
+ },
+ "فأي": {
+  "eksik": true,
+  "oneri": "fie: topluluk, bölük, grup",
+  "gerekce": "Tek lemmalar فِئَة (8) ve فِئَت (1) \"topluluk\" anlamında (8:16, 4:88, 18:43); \"bakma, yönelme\" bunu vermiyor."
+ },
+ "فتل": {
+  "eksik": true,
+  "oneri": "fetîl: çekirdek yarığındaki ince iplik; kıl kadar (en az miktar)",
+  "gerekce": "Tek lemma فَتِيل (3) 4:49, 4:77, 17:71'de \"kıl kadar (haksızlık)\" anlamında; \"bükme, ip\" bu kullanımı vermiyor."
+ },
+ "فرط": {
+  "eksik": true,
+  "oneri": "tefrît: ihmal etmek, kusur etmek",
+  "gerekce": "En sık lemma فَرَّط (5) 12:80, 6:61, 39:56'da \"kusur etmek, ihmal etmek\" anlamında; \"ifrât, aşırıya gitme\" bunun tersidir."
+ },
+ "فرغ": {
+  "eksik": true,
+  "oneri": "ifrâğ: dökmek, akıtmak",
+  "gerekce": "En sık lemma أَفْرِغْ (3) 2:250 ve 18:96'da \"(sabır/erimiş bakır) dökmek\" anlamında; \"boşalma, bitirme\" bunu vermiyor."
+ },
+ "قتر": {
+  "eksik": true,
+  "oneri": "kısma, sıkı tutma; karartı, toz-duman (katara)",
+  "gerekce": "قَتَرَة 80:41 'onları bir karartı kaplar'; قَتَر da yüzü kaplayan kara toz anlamında — kök karşılığı karartı anlamını hiç vermiyor"
+ },
+ "قتل": {
+  "eksik": true,
+  "oneri": "öldürme; savaşma, çarpışma (mukâtele, kıtâl)",
+  "gerekce": "قاتَلَ 41 token + قِتال 10 token: 2:246, 4:75 'savaşmak' — kök karşılığı yalnız öldürme"
+ },
+ "قدم": {
+  "eksik": true,
+  "oneri": "öne geçme; ayak (kadem); eski (kadîm)",
+  "gerekce": "قَدَم 8 token 'ayak' (ayakları sağlamlaştırma vb.), قَدِيم 3 token 'eski' — kök karşılığında yok"
+ },
+ "قرن": {
+  "eksik": true,
+  "oneri": "nesil, çağ; birbirine bağlama; yakın arkadaş, yoldaş (karîn)",
+  "gerekce": "قَرِين 7 token, 37:51 'benim bir yakın arkadaşım vardı' — yoldaş anlamı kök karşılığında yok"
+ },
+ "قنع": {
+  "eksik": true,
+  "oneri": "başını dikme, baş kaldırarak bakma (muqni')",
+  "gerekce": "مُقْنِعِي lemması 14:43'te 'başlarını dikmiş' anlamında; mevcut karşılık (kanaat, el açma) bunu vermiyor"
+ },
+ "كفر": {
+  "eksik": true,
+  "oneri": "örtme, (günahları) örtüp silme; keffâret",
+  "gerekce": "كَفَّرَ (14 token, ör. 'kötülüklerinizi örteriz') ve كَفّارَة (3) 'örtme/silme, keffâret' anlamında; 'inkâr, nankörlük' bunu vermiyor"
+ },
+ "لحد": {
+  "eksik": true,
+  "oneri": "mültehad: sığınak, sığınılacak yer",
+  "gerekce": "مُلْتَحَد (2 token) 'sığınak' anlamında; mevcut karşılık (sapma, lahit) bunu vermiyor (18:27, 72:22)"
+ },
+ "مرج": {
+  "eksik": true,
+  "oneri": "mercan; mârij: alev, dumansız ateş",
+  "gerekce": "مَرْجان (2 token, 55:22) 'mercan', مارِج (55:15) 'alev' anlamında; mevcut karşılık bunları vermiyor"
+ },
+ "مرد": {
+  "eksik": true,
+  "oneri": "mümerred: düzlenmiş, pürüzsüz (cam); merede: alışıp direnmek",
+  "gerekce": "مُمَرَّد (27:44) 'camdan düz/cilalı' ve مَرَدُ (9:101) 'iki yüzlülükte direnmek/alışmak' azgınlık anlamını vermiyor"
+ },
+ "مطو": {
+  "eksik": true,
+  "oneri": "temettî: gerinerek, çalım satarak yürüme",
+  "gerekce": "tek lemma يَتَمَطَّى (75:33 'çalım satarak ailesine gitti'); 'uzatma, mühlet' bu anlamı vermiyor"
+ },
+ "مهد": {
+  "eksik": true,
+  "oneri": "döşeyip hazırlama, yer yapma (mehhede, temhîd)",
+  "gerekce": "مَهَّد (74:14 'önünü döşeyip düzledim'), يَمْهَدُ, تَمْهِيد; 'beşik, döşek' fiil anlamını vermiyor"
+ },
+ "نبأ": {
+  "eksik": true,
+  "oneri": "nebî: peygamber; nübüvvet",
+  "gerekce": "نَبِيّ (72 token, 3:84, 2:248) ve نُبُوَّة; 'haber' peygamber anlamını vermiyor"
+ },
+ "نجو": {
+  "eksik": true,
+  "oneri": "necvâ: gizli konuşma, fısıldaşma",
+  "gerekce": "نَجْوَى (11 token, 58:7 'üç kişinin gizli konuşması'), تَناجَيْ, ناجَيْ, نَجِيّ; 'kurtulma' bu anlamı vermiyor"
+ },
+ "نشط": {
+  "eksik": true,
+  "oneri": "neşt: düğüm çözer gibi çekip çıkarma",
+  "gerekce": "tek kullanım 79:2 نَشْط/ناشِطَة 'hızla çözüp çıkaranlara'; 'canlanma' bu anlamı vermiyor"
+ },
+ "نظر": {
+  "eksik": true,
+  "oneri": "bekleme (intizâr): beklemek, bekleyen",
+  "gerekce": "يَنتَظِرُ (8) ve مُنتَظِر (6) 'beklemek' anlamında; 11:122 'Bekleyin; biz de bekliyoruz', 10:20"
+ },
+ "نفل": {
+  "eksik": true,
+  "oneri": "enfâl: ganimet(ler)",
+  "gerekce": "أَنفال lemması 8:1 'Sana ganimetleri soruyorlar' — ganimet anlamı kök karşılığında yok"
+ },
+ "نهر": {
+  "eksik": true,
+  "oneri": "nehâr: gündüz; nehr: azarlama",
+  "gerekce": "نَهار (50 token) 'gündüz', 24:44 'Allah gece ile gündüzü çevirir'; تَنْهَرْ (2) 'azarlama' (93:10)"
+ },
+ "وتر": {
+  "eksik": true,
+  "oneri": "eksiltmek, mahrum bırakmak (yetira)",
+  "gerekce": "يَتِرَ (47:35 'işlerinizi asla eksiltmez') anlamı kök karşılığında yok"
+ },
+ "ودد": {
+  "eksik": true,
+  "oneri": "istemek, arzulamak (vedde)",
+  "gerekce": "en sık lemma وَدَّ (17) 'istemek/temenni etmek' anlamında (2:266, 3:30); 'sevgi' bunu vermiyor"
+ },
+ "ودي": {
+  "eksik": true,
+  "oneri": "diyet, kan bedeli (diye)",
+  "gerekce": "دِيَة (4:92) anlamı 'vâdi' karşılığında hiç yok"
+ }
+}

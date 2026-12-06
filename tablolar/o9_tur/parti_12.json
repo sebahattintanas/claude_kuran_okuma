@@ -1,0 +1,312 @@
+{
+ "lemma": {
+  "سوغ|سائِغ": {
+   "karsilik": "içimi kolay, boğazdan rahat geçen",
+   "emin": true
+  },
+  "سوغ|يُسِيغُ": {
+   "karsilik": "yutabilmek, boğazından geçirmek (IV)",
+   "emin": true
+  },
+  "سيح|سائِح": {
+   "karsilik": "seyahat eden; oruç tutan",
+   "emin": false
+  },
+  "سيح|سائِحَة": {
+   "karsilik": "oruç tutan, dolaşan (kadın)",
+   "emin": false
+  },
+  "سيح|سِيحُ": {
+   "karsilik": "gezip dolaşmak",
+   "emin": true
+  },
+  "سيل|أَسَلْ": {
+   "karsilik": "akıtmak, eritip akıtmak (IV)",
+   "emin": true
+  },
+  "سيل|سالَتْ": {
+   "karsilik": "akmak, sel olup akmak",
+   "emin": true
+  },
+  "سيل|سَيْل": {
+   "karsilik": "sel",
+   "emin": true
+  },
+  "شبه|تَشابَهَ": {
+   "karsilik": "birbirine benzemek (VI)",
+   "emin": true
+  },
+  "شبه|شُبِّهَ": {
+   "karsilik": "benzetilmek (II)",
+   "emin": true
+  },
+  "شبه|مُتَشابِه": {
+   "karsilik": "birbirine benzeyen, müteşâbih",
+   "emin": true
+  },
+  "شبه|مُشْتَبِه": {
+   "karsilik": "birbirine benzer (VIII)",
+   "emin": true
+  },
+  "شتت|أَشْتات": {
+   "karsilik": "dağınık bölükler, ayrı ayrı",
+   "emin": true
+  },
+  "شتت|شَتَّى": {
+   "karsilik": "türlü türlü, dağınık",
+   "emin": true
+  },
+  "شخص|تَشْخَصُ": {
+   "karsilik": "(göz) donup kalmak",
+   "emin": true
+  },
+  "شخص|شاخِصَة": {
+   "karsilik": "donup kalmış (göz)",
+   "emin": true
+  },
+  "شدد|أَشُدّ": {
+   "karsilik": "erginlik, olgunluk çağı",
+   "emin": true
+  },
+  "شدد|اشْتَدَّتْ": {
+   "karsilik": "şiddetlenmek, sertleşmek (VIII)",
+   "emin": true
+  },
+  "شدد|شَدَدْ": {
+   "karsilik": "sıkı bağlamak, pekiştirmek",
+   "emin": true
+  },
+  "شرب|أُشْرِبُ": {
+   "karsilik": "içirilmek, (kalbe) sindirilmek (IV)",
+   "emin": true
+  },
+  "شرب|شارِب": {
+   "karsilik": "içen",
+   "emin": true
+  },
+  "شرب|شَراب": {
+   "karsilik": "içecek",
+   "emin": true
+  },
+  "شرب|شَرِبَ": {
+   "karsilik": "içmek",
+   "emin": true
+  },
+  "شرب|شُرْب": {
+   "karsilik": "içiş, içme",
+   "emin": true
+  },
+  "شرب|شِرْب": {
+   "karsilik": "su içme payı/sırası",
+   "emin": true
+  },
+  "شرب|مَشْرَب": {
+   "karsilik": "su içilen yer; içecek",
+   "emin": true
+  },
+  "شرق|أَشْرَقَتِ": {
+   "karsilik": "aydınlanmak, parlamak (IV)",
+   "emin": true
+  },
+  "شرق|إِشْراق": {
+   "karsilik": "güneşin doğuşu, kuşluk vakti",
+   "emin": true
+  },
+  "شرق|شَرْقِيّ": {
+   "karsilik": "doğu tarafı, doğuya ait",
+   "emin": true
+  },
+  "شرق|شَرْقِيَّة": {
+   "karsilik": "doğulu, doğuya ait",
+   "emin": true
+  },
+  "شرق|مَشْرِق": {
+   "karsilik": "doğu, güneşin doğduğu yer",
+   "emin": true
+  },
+  "شرق|مُشْرِق": {
+   "karsilik": "güneş doğarken (giren)",
+   "emin": true
+  },
+  "شرك|شارِكْ": {
+   "karsilik": "ortak olmak (III)",
+   "emin": true
+  },
+  "شرك|شِرْك": {
+   "karsilik": "ortaklık; ortak koşma, şirk",
+   "emin": true
+  },
+  "شرك|مُشْتَرِك": {
+   "karsilik": "ortak olan, paydaş (VIII)",
+   "emin": true
+  },
+  "شرك|مُشْرِكَة": {
+   "karsilik": "ortak koşan kadın, müşrike",
+   "emin": true
+  },
+  "شري|شَرَ": {
+   "karsilik": "satmak",
+   "emin": true
+  },
+  "شطط|تُشْطِطْ": {
+   "karsilik": "aşırı gitmek, haksızlık etmek (IV)",
+   "emin": true
+  },
+  "شطط|شَطَط": {
+   "karsilik": "haddi aşan söz, saçmalık",
+   "emin": true
+  },
+  "شغل|شَغَلَتْ": {
+   "karsilik": "meşgul etmek, alıkoymak",
+   "emin": true
+  },
+  "شغل|شُغُل": {
+   "karsilik": "meşguliyet, uğraş",
+   "emin": true
+  },
+  "شفي|شِفاء": {
+   "karsilik": "şifa",
+   "emin": true
+  },
+  "شفي|يَشْفِ": {
+   "karsilik": "şifa vermek, iyileştirmek",
+   "emin": true
+  },
+  "شقو|أَشْقَى": {
+   "karsilik": "en bedbaht",
+   "emin": true
+  },
+  "شقو|شَقُ": {
+   "karsilik": "bedbaht olmak, sıkıntı çekmek",
+   "emin": true
+  },
+  "شقو|شَقِيّ": {
+   "karsilik": "bedbaht, mahrum",
+   "emin": true
+  },
+  "شقو|شِقْوَت": {
+   "karsilik": "bedbahtlık",
+   "emin": true
+  },
+  "شكر|شاكِر": {
+   "karsilik": "şükreden",
+   "emin": true
+  },
+  "شكر|شَكُور": {
+   "karsilik": "çok şükreden; şükrün karşılığını veren",
+   "emin": true
+  },
+  "شكر|شُكُور": {
+   "karsilik": "teşekkür, şükran",
+   "emin": true
+  },
+  "شكر|شُكْر": {
+   "karsilik": "şükür",
+   "emin": true
+  },
+  "شكر|مَشْكُور": {
+   "karsilik": "karşılığı verilmiş, şükranla karşılanmış",
+   "emin": true
+  },
+  "شكل|شاكِلَت": {
+   "karsilik": "yapı, mizaç, tarz",
+   "emin": true
+  },
+  "شكل|شَكْل": {
+   "karsilik": "benzer, tür",
+   "emin": true
+  },
+  "شنأ|شانِئ": {
+   "karsilik": "buğzeden, kin besleyen",
+   "emin": true
+  },
+  "شنأ|شَنَآن": {
+   "karsilik": "kin, buğz",
+   "emin": true
+  },
+  "شهب|شُهُب": {
+   "karsilik": "alevler, şihâblar",
+   "emin": true
+  },
+  "شهب|شِهاب": {
+   "karsilik": "alev, kor parçası",
+   "emin": true
+  },
+  "شهد|أَشْهَدَ": {
+   "karsilik": "şahit tutmak (IV)",
+   "emin": true
+  },
+  "شهد|اسْتَشْهِدُ": {
+   "karsilik": "şahit getirmek/istemek (X)",
+   "emin": true
+  },
+  "شهد|مَشْهَد": {
+   "karsilik": "hazır bulunulan yer/an, görülme",
+   "emin": true
+  },
+  "شهد|مَشْهُود": {
+   "karsilik": "hazır bulunulan, tanık olunan",
+   "emin": true
+  }
+ },
+ "kok": {
+  "سود": {
+   "eksik": false
+  },
+  "سول": {
+   "eksik": false
+  },
+  "سوي": {
+   "eksik": true,
+   "oneri": "istivâ: kurulma, yerleşme, yönelme; olgunlaşma; sevâ': eşit, bir",
+   "gerekce": "اسْتَوَى (33 token) 'arşa kurulma/göğe yönelme' ve 28:14'te 'olgunlaşma', 40:58'de 'eşit olma'; sevâ' (27) 'eşit, aynı' (45:21). 'düzenleme, denk kılma' yalnız سَوَّى'yı karşılıyor."
+  },
+  "سيب": {
+   "eksik": false
+  },
+  "سير": {
+   "eksik": false
+  },
+  "شتت": {
+   "eksik": false
+  },
+  "شحم": {
+   "eksik": false
+  },
+  "شحن": {
+   "eksik": false
+  },
+  "شخص": {
+   "eksik": false
+  },
+  "شرد": {
+   "eksik": false
+  },
+  "شعب": {
+   "eksik": false
+  },
+  "شعر": {
+   "eksik": true,
+   "oneri": "şeâir: nişanlar, alametler; şiir (şi'r)",
+   "gerekce": "شَعائِر (4 token; ör. 2:158, 5:2 'Allah'ın şeâiri') nişan/alamet anlamında, kök karşılığında hiç yok."
+  },
+  "شعل": {
+   "eksik": false
+  },
+  "شفو": {
+   "eksik": false
+  },
+  "شمخ": {
+   "eksik": false
+  },
+  "شمز": {
+   "eksik": false
+  },
+  "شهر": {
+   "eksik": false
+  },
+  "شهق": {
+   "eksik": false
+  }
+ }
+}

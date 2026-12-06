@@ -1,0 +1,328 @@
+{
+ "lemma": {
+  "مسس|مَسّ": {
+   "karsilik": "dokunuş, çarpma (cin çarpması)",
+   "emin": true
+  },
+  "مسس|مِساس": {
+   "karsilik": "dokunma, temas",
+   "emin": true
+  },
+  "مسس|يَتَماسَّ": {
+   "karsilik": "birbirine dokunmak (VI)",
+   "emin": true
+  },
+  "مشي|مَشّاء": {
+   "karsilik": "çok dolaşan, (söz taşıyarak) gezen",
+   "emin": true
+  },
+  "مشي|مَشْي": {
+   "karsilik": "yürüyüş",
+   "emin": true
+  },
+  "مضي|مَضَى": {
+   "karsilik": "geçip gitmek, yürüyüp gitmek",
+   "emin": true
+  },
+  "مضي|مُضِيّ": {
+   "karsilik": "ileri gidiş",
+   "emin": true
+  },
+  "مكث|ماكِث": {
+   "karsilik": "kalıcı, kalan",
+   "emin": true
+  },
+  "مكث|مَكَثَ": {
+   "karsilik": "kalmak, durmak, beklemek",
+   "emin": true
+  },
+  "مكث|مُكْث": {
+   "karsilik": "ağır ağır, teenni",
+   "emin": true
+  },
+  "مكر|ماكِر": {
+   "karsilik": "tuzak kuran",
+   "emin": true
+  },
+  "مكر|مَكْر": {
+   "karsilik": "tuzak, hile",
+   "emin": true
+  },
+  "مكن|أَمْكَنَ": {
+   "karsilik": "imkân vermek, ele geçirtmek (IV)",
+   "emin": true
+  },
+  "مكن|مَكِين": {
+   "karsilik": "sağlam, itibarlı, yerleşik",
+   "emin": true
+  },
+  "مكن|مَكَّ": {
+   "karsilik": "yerleştirmek, güç ve imkân vermek (II)",
+   "emin": true
+  },
+  "ملو|أَمْلَى": {
+   "karsilik": "mühlet vermek, süre tanımak (IV)",
+   "emin": true
+  },
+  "ملو|مَلِيّ": {
+   "karsilik": "uzun süre",
+   "emin": true
+  },
+  "منع|مانِعَت": {
+   "karsilik": "koruyan, engelleyen",
+   "emin": true
+  },
+  "منع|مَمْنُوعَة": {
+   "karsilik": "yasaklanmış, engellenmiş",
+   "emin": true
+  },
+  "منع|مَنَعَ": {
+   "karsilik": "engel olmak, esirgemek",
+   "emin": true
+  },
+  "منع|مَنُوع": {
+   "karsilik": "cimri, (hayrı) esirgeyen",
+   "emin": true
+  },
+  "منع|مَنّاع": {
+   "karsilik": "(hayrı) çok engelleyen",
+   "emin": true
+  },
+  "موت|مَمات": {
+   "karsilik": "ölüm, ölüm hâli",
+   "emin": true
+  },
+  "موت|مَوْتَت": {
+   "karsilik": "(bir kez) ölüş",
+   "emin": true
+  },
+  "موت|مَيْت": {
+   "karsilik": "ölü, cansız",
+   "emin": true
+  },
+  "موت|مَيْتَة": {
+   "karsilik": "leş, ölmüş hayvan",
+   "emin": true
+  },
+  "موج|مَوْج": {
+   "karsilik": "dalga",
+   "emin": true
+  },
+  "موج|يَمُوجُ": {
+   "karsilik": "dalgalanmak, birbirine karışmak",
+   "emin": true
+  },
+  "مور|تَمُورُ": {
+   "karsilik": "çalkalanmak, sarsılmak",
+   "emin": true
+  },
+  "مور|مَوْر": {
+   "karsilik": "çalkalanış",
+   "emin": true
+  },
+  "ميز|امْتازُ": {
+   "karsilik": "ayrılmak (VIII)",
+   "emin": true
+  },
+  "ميز|تَمَيَّزُ": {
+   "karsilik": "parçalanmak, çatlamak (V)",
+   "emin": true
+  },
+  "ميز|يَمِيزَ": {
+   "karsilik": "ayırmak, ayırt etmek",
+   "emin": true
+  },
+  "ميل|مَيْل": {
+   "karsilik": "sapma, meyil",
+   "emin": true
+  },
+  "ميل|مَيْلَة": {
+   "karsilik": "baskın, ani saldırı",
+   "emin": true
+  },
+  "ميل|يَمِيلُ": {
+   "karsilik": "meyletmek, sapmak, yönelmek",
+   "emin": true
+  },
+  "نبت|أَنۢبَتَ": {
+   "karsilik": "bitirmek, yetiştirmek (IV)",
+   "emin": true
+  },
+  "نبت|تَنۢبُتُ": {
+   "karsilik": "bitmek, yetişmek",
+   "emin": false
+  },
+  "نبت|نَبات": {
+   "karsilik": "bitki",
+   "emin": true
+  },
+  "نثر|انتَثَرَتْ": {
+   "karsilik": "dağılıp saçılmak (VIII)",
+   "emin": true
+  },
+  "نثر|مَنثُور": {
+   "karsilik": "saçılmış, savrulmuş",
+   "emin": true
+  },
+  "نخل|نَخِيل": {
+   "karsilik": "hurmalık, hurma ağaçları",
+   "emin": true
+  },
+  "نخل|نَخْل": {
+   "karsilik": "hurma ağaçları",
+   "emin": true
+  },
+  "نخل|نَخْلَة": {
+   "karsilik": "hurma ağacı",
+   "emin": true
+  },
+  "ندم|نادِم": {
+   "karsilik": "pişman",
+   "emin": true
+  },
+  "ندم|نَدامَة": {
+   "karsilik": "pişmanlık",
+   "emin": true
+  },
+  "نزغ|نَزَغَ": {
+   "karsilik": "arayı bozmak, kışkırtmak",
+   "emin": true
+  },
+  "نزغ|نَزْغ": {
+   "karsilik": "dürtü, kışkırtma",
+   "emin": true
+  },
+  "نسخ|نَسْتَنسِخُ": {
+   "karsilik": "yazdırmak, kaydettirmek (X)",
+   "emin": true
+  },
+  "نسخ|نُسْخَت": {
+   "karsilik": "nüsha, yazılı metin",
+   "emin": true
+  },
+  "نسخ|يَنسَخُ": {
+   "karsilik": "silmek, hükmünü kaldırmak",
+   "emin": true
+  },
+  "نسف|نَسْف": {
+   "karsilik": "savuruş, savurup dağıtma",
+   "emin": true
+  },
+  "نسف|نُسِفَتْ": {
+   "karsilik": "savurmak, savurup dağıtmak",
+   "emin": true
+  },
+  "نسك|مَنسَك": {
+   "karsilik": "ibadet usulü/yeri, hac menâsiki",
+   "emin": true
+  },
+  "نسك|ناسِكُو": {
+   "karsilik": "(ibadeti) uygulayan",
+   "emin": true
+  },
+  "نسك|نُسُك": {
+   "karsilik": "kurban, ibadet",
+   "emin": true
+  },
+  "نسي|أَنسَى": {
+   "karsilik": "unutturmak (IV)",
+   "emin": true
+  },
+  "نسي|مَنسِيّ": {
+   "karsilik": "unutulmuş",
+   "emin": true
+  },
+  "نسي|نَسِيّ": {
+   "karsilik": "unutkan",
+   "emin": true
+  },
+  "نسي|نَسْي": {
+   "karsilik": "unutulmuş şey, unutulan",
+   "emin": true
+  },
+  "نشط|ناشِطَة": {
+   "karsilik": "çekip çıkaran (melekler)",
+   "emin": false
+  },
+  "نشط|نَشْط": {
+   "karsilik": "çekip çıkarma, usulca çözme",
+   "emin": false
+  },
+  "نصح|ناصِح": {
+   "karsilik": "öğüt veren, iyiliğini isteyen",
+   "emin": true
+  },
+  "نصح|نَصَحُ": {
+   "karsilik": "öğüt vermek",
+   "emin": true
+  },
+  "نصح|نَصُوح": {
+   "karsilik": "içten, samimi (tövbe)",
+   "emin": true
+  },
+  "نصح|نُصْح": {
+   "karsilik": "öğüt",
+   "emin": true
+  }
+ },
+ "kok": {
+  "مضغ": {
+   "eksik": false
+  },
+  "مطو": {
+   "eksik": true,
+   "oneri": "temettî: gerinerek, çalım satarak yürüme",
+   "gerekce": "tek lemma يَتَمَطَّى (75:33 'çalım satarak ailesine gitti'); 'uzatma, mühlet' bu anlamı vermiyor"
+  },
+  "مقت": {
+   "eksik": false
+  },
+  "مهد": {
+   "eksik": true,
+   "oneri": "döşeyip hazırlama, yer yapma (mehhede, temhîd)",
+   "gerekce": "مَهَّد (74:14 'önünü döşeyip düzledim'), يَمْهَدُ, تَمْهِيد; 'beşik, döşek' fiil anlamını vermiyor"
+  },
+  "مهن": {
+   "eksik": false
+  },
+  "موه": {
+   "eksik": false
+  },
+  "نبأ": {
+   "eksik": true,
+   "oneri": "nebî: peygamber; nübüvvet",
+   "gerekce": "نَبِيّ (72 token, 3:84, 2:248) ve نُبُوَّة; 'haber' peygamber anlamını vermiyor"
+  },
+  "نثر": {
+   "eksik": false
+  },
+  "نجس": {
+   "eksik": false
+  },
+  "نجو": {
+   "eksik": true,
+   "oneri": "necvâ: gizli konuşma, fısıldaşma",
+   "gerekce": "نَجْوَى (11 token, 58:7 'üç kişinin gizli konuşması'), تَناجَيْ, ناجَيْ, نَجِيّ; 'kurtulma' bu anlamı vermiyor"
+  },
+  "ندي": {
+   "eksik": false
+  },
+  "نذر": {
+   "eksik": false
+  },
+  "نزف": {
+   "eksik": false
+  },
+  "نسخ": {
+   "eksik": false
+  },
+  "نسك": {
+   "eksik": false
+  },
+  "نشط": {
+   "eksik": true,
+   "oneri": "neşt: düğüm çözer gibi çekip çıkarma",
+   "gerekce": "tek kullanım 79:2 نَشْط/ناشِطَة 'hızla çözüp çıkaranlara'; 'canlanma' bu anlamı vermiyor"
+  }
+ }
+}

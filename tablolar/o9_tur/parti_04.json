@@ -1,0 +1,328 @@
+{
+ "lemma": {
+  "جثو|جاثِيَة": {
+   "karsilik": "diz çökmüş (topluluk)",
+   "emin": true
+  },
+  "جثو|جِثِيّ": {
+   "karsilik": "diz çökmüşler, diz üstü",
+   "emin": true
+  },
+  "جدل|جَدَل": {
+   "karsilik": "tartışmacılık, cedel",
+   "emin": true
+  },
+  "جدل|جِدال": {
+   "karsilik": "tartışma, çekişme, kavga",
+   "emin": true
+  },
+  "جذذ|جُذاذ": {
+   "karsilik": "kırık parçalar, paramparça",
+   "emin": true
+  },
+  "جذذ|مَجْذُوذ": {
+   "karsilik": "kesilmiş, kesintiye uğramış",
+   "emin": true
+  },
+  "جري|جارِيَة": {
+   "karsilik": "akan (pınar); akıp giden (gemi)",
+   "emin": true
+  },
+  "جري|جَوار": {
+   "karsilik": "akıp gidenler (gemiler, yıldızlar)",
+   "emin": true
+  },
+  "جري|مَجْرى": {
+   "karsilik": "yürüyüş, akış (zamanı)",
+   "emin": true
+  },
+  "جزع|جَزُوع": {
+   "karsilik": "çok sızlanan, feryatçı",
+   "emin": true
+  },
+  "جزع|جَزِعْ": {
+   "karsilik": "sızlanmak, feryat etmek",
+   "emin": true
+  },
+  "جعل|جاعِل": {
+   "karsilik": "kılan, yapan, var eden",
+   "emin": true
+  },
+  "جنف|جَنَف": {
+   "karsilik": "haktan sapma, haksızlık",
+   "emin": true
+  },
+  "جنف|مُتَجانِف": {
+   "karsilik": "(günaha) meyleden, kayan",
+   "emin": true
+  },
+  "جني|جَنَى": {
+   "karsilik": "devşirilecek meyve",
+   "emin": true
+  },
+  "جني|جَنِيّ": {
+   "karsilik": "taze devşirilmiş (hurma)",
+   "emin": true
+  },
+  "جهر|جَهَرَ": {
+   "karsilik": "açığa vurmak, sesli söylemek",
+   "emin": true
+  },
+  "جهر|جَهْر": {
+   "karsilik": "açıklık, yüksek ses",
+   "emin": true
+  },
+  "جهر|جَهْرَة": {
+   "karsilik": "açıkça, apaçık",
+   "emin": true
+  },
+  "جهر|جِهار": {
+   "karsilik": "açıktan, alenen",
+   "emin": true
+  },
+  "جهز|جَهاز": {
+   "karsilik": "yük, eşya, kumanya",
+   "emin": true
+  },
+  "جهز|جَهَّزَ": {
+   "karsilik": "donatmak, yükünü hazırlamak (II)",
+   "emin": true
+  },
+  "جهل|جاهِل": {
+   "karsilik": "cahil, bilgisiz",
+   "emin": true
+  },
+  "جهل|جاهِلِيَّة": {
+   "karsilik": "cahiliye (dönemi)",
+   "emin": true
+  },
+  "جهل|جَهالَة": {
+   "karsilik": "bilgisizlik, bilmeden",
+   "emin": true
+  },
+  "جهل|جَهُول": {
+   "karsilik": "çok cahil",
+   "emin": true
+  },
+  "جهل|يَجْهَلُ": {
+   "karsilik": "bilmemek, cahilce davranmak",
+   "emin": true
+  },
+  "جوز|جاوَزَ": {
+   "karsilik": "geçmek, aşmak (III)",
+   "emin": true
+  },
+  "جوز|نَتَجاوَزُ": {
+   "karsilik": "bağışlayıp geçmek (VI)",
+   "emin": true
+  },
+  "جوع|تَجُوعَ": {
+   "karsilik": "acıkmak",
+   "emin": true
+  },
+  "جوع|جُوع": {
+   "karsilik": "açlık",
+   "emin": true
+  },
+  "حبط|أَحْبَطَ": {
+   "karsilik": "boşa çıkarmak (IV)",
+   "emin": true
+  },
+  "حبط|حَبِطَ": {
+   "karsilik": "boşa gitmek, heba olmak",
+   "emin": true
+  },
+  "حجب|حِجاب": {
+   "karsilik": "perde, örtü",
+   "emin": true
+  },
+  "حجب|مَحْجُوب": {
+   "karsilik": "perdelenmiş, engellenmiş",
+   "emin": true
+  },
+  "حذر|حاذِر": {
+   "karsilik": "tedbirli, uyanık",
+   "emin": true
+  },
+  "حذر|حَذَر": {
+   "karsilik": "sakınma, korku",
+   "emin": true
+  },
+  "حذر|حِذْر": {
+   "karsilik": "korunma tedbiri, ihtiyat",
+   "emin": true
+  },
+  "حذر|مَحْذُور": {
+   "karsilik": "sakınılacak, korkulacak",
+   "emin": true
+  },
+  "حذر|يَحْذَرُ": {
+   "karsilik": "sakınmak, çekinmek",
+   "emin": true
+  },
+  "حذر|يُحَذِّرُ": {
+   "karsilik": "sakındırmak, uyarmak (II)",
+   "emin": true
+  },
+  "حرث|تَحْرُثُ": {
+   "karsilik": "ekmek, toprak sürmek",
+   "emin": true
+  },
+  "حرث|حَرْث": {
+   "karsilik": "ekin, tarla",
+   "emin": true
+  },
+  "حرص|أَحْرَص": {
+   "karsilik": "en düşkün, daha hırslı",
+   "emin": true
+  },
+  "حرص|حَرَصْ": {
+   "karsilik": "çok istemek, düşkün olmak",
+   "emin": true
+  },
+  "حرص|حَرِيص": {
+   "karsilik": "düşkün, çok isteyen",
+   "emin": true
+  },
+  "حرق|احْتَرَقَتْ": {
+   "karsilik": "yanmak (VIII)",
+   "emin": true
+  },
+  "حرق|حَرِيق": {
+   "karsilik": "yangın, yakıcı ateş",
+   "emin": true
+  },
+  "حرق|حَرِّقُ": {
+   "karsilik": "yakmak (II)",
+   "emin": true
+  },
+  "حزن|حَزَن": {
+   "karsilik": "hüzün, keder",
+   "emin": true
+  },
+  "حزن|حُزْن": {
+   "karsilik": "tasa, derin üzüntü",
+   "emin": true
+  },
+  "حسد|حاسِد": {
+   "karsilik": "hasetçi, kıskanç",
+   "emin": true
+  },
+  "حسد|حَسَد": {
+   "karsilik": "haset, kıskançlık",
+   "emin": true
+  },
+  "حسد|حَسَدَ": {
+   "karsilik": "haset etmek, kıskanmak",
+   "emin": true
+  },
+  "حسن|إِحْسان": {
+   "karsilik": "iyilik etme, ihsan",
+   "emin": true
+  },
+  "حسن|حَسُنَ": {
+   "karsilik": "güzel olmak",
+   "emin": true
+  },
+  "حسن|حُسْن": {
+   "karsilik": "güzellik, güzel (sonuç)",
+   "emin": true
+  },
+  "حسن|حُسْنَى": {
+   "karsilik": "en güzel (sonuç), hüsnâ",
+   "emin": true
+  },
+  "حسن|حُسْنَيَيْن": {
+   "karsilik": "iki güzellik (zafer/şehadet)",
+   "emin": true
+  },
+  "حسن|مُحْسِنَة": {
+   "karsilik": "iyilik yapan kadın",
+   "emin": true
+  }
+ },
+ "kok": {
+  "جذذ": {
+   "eksik": true,
+   "oneri": "kesme, koparma; meczûz: kesilmiş",
+   "gerekce": "مَجْذُوذ 11:108 'ğayra meczûz' = kesintisiz bağış; kök karşılığı kesilme anlamını vermiyor"
+  },
+  "جذع": {
+   "eksik": false
+  },
+  "جرز": {
+   "eksik": false
+  },
+  "جرع": {
+   "eksik": false
+  },
+  "جعل": {
+   "eksik": false
+  },
+  "جلب": {
+   "eksik": false
+  },
+  "جلس": {
+   "eksik": false
+  },
+  "جلو": {
+   "eksik": false
+  },
+  "جنح": {
+   "eksik": true,
+   "oneri": "cünâh: günah, vebal, sakınca; cenaha: meyletmek",
+   "gerekce": "جُناح (24 token) 2:233, 2:282, 4:102 'aleykum cünâh' = size günah/sakınca yok; جَنَحُ 8:61 meyletmek"
+  },
+  "جنف": {
+   "eksik": false
+  },
+  "جهر": {
+   "eksik": false
+  },
+  "جهل": {
+   "eksik": false
+  },
+  "جوس": {
+   "eksik": false
+  },
+  "جيأ": {
+   "eksik": false
+  },
+  "حبر": {
+   "eksik": false
+  },
+  "حبك": {
+   "eksik": false
+  },
+  "حبل": {
+   "eksik": false
+  },
+  "حدب": {
+   "eksik": false
+  },
+  "حدد": {
+   "eksik": true,
+   "oneri": "hâdde/yuhâddu: karşı gelmek, düşmanlık etmek; hidâd: keskin",
+   "gerekce": "حادَّ (2) ve يُحادُّ (2) Allah'a ve Elçisine karşı gelme anlamında (ör. 58:5, 9:63); kök karşılığında yok"
+  },
+  "حرس": {
+   "eksik": false
+  },
+  "حرف": {
+   "eksik": true,
+   "oneri": "tahrîf: (sözü) yerinden kaydırıp değiştirmek; teharruf: yön değiştirme",
+   "gerekce": "يُحَرِّفُ (4 token, en sık lemma) 2:75, 5:41 sözü değiştirme; مُتَحَرِّف 8:16 yön değiştiren"
+  },
+  "حرك": {
+   "eksik": false
+  },
+  "حري": {
+   "eksik": false
+  },
+  "حسر": {
+   "eksik": true,
+   "oneri": "hasret: pişmanlık, iç yanması, yazıklanma",
+   "gerekce": "حَسْرَة (7 token, en sık lemma) 35:8, 36:30; حَسْرَتَى 'vah yazık'; kök karşılığı yalnız yorgunluk"
+  }
+ }
+}

@@ -799,4 +799,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       lemma (10.489 token; `tablolar/girdi/o9_lemma_el_karsilik.txt`, Claude), tek lemmalı kök 724 (4.542 token), kök mirası 1.568 lemma
       (5.276 token, %10,5; 'lemma_karsiligi_yok'). Kök düzeyi tarama (`ciktilar/o9_gloss_tarama.json`): 380 kökte kok_turkce ↔ kok_adlar
       kelime ortaklığı yok; çoğu eşanlamlı yazım, ilk 60'ta ≈ 6 gerçek eksik. (a) ajan turu kararı kullanıcıda.
+    - **(n) O9 (a) ajan turu — kullanıcı: "A".** 24 parti (1.568 miras lemma + 380 şüpheli kök), 4 uyum partisi (3, 9, 20, 21; ikinci bağımsız
+      ajan). Talimat ve ham çıktılar `tablolar/o9_tur/`; girdi betiği `betikler/o9_tur_girdi.py`, birleştirme `betikler/o9_tur_birlestir.py`.
+      Sonuç: kok_lemma_turkce'de 1.568 lemma 'ajan_o9' (emin değil 43; eski miras karşılığı 'kok_karsiligi' alanında). Kök: 380'in 82'sinde
+      eksik anlam önerisi → `tablolar/o9_kok_eksik_oneri.json` (kok_turkce'ye UYGULANMADI). Uyum (`ciktilar/o9_uyum.json`): kök 'eksik'
+      kararı n=57, uyum 0,965, κ = 0,916; lemma karşılığı n=273, ortak içerik kelimesi %97,1, Jaccard ort. 0,705. Claude örneklemi: 40 ajan
+      karşılığı okundu, yanlış yok. Yalıtım notu: ornek_1 ajanı /tmp'deki ortak çalışma klasöründe ornek_4'ün betiğinin ilk satırlarını
+      gördüğünü bildirdi (farklı partiler — parti_03 / parti_21; kendi referansı değil; kullanmadığını söyledi); öz-bildirim. Aynı model ailesi.
 

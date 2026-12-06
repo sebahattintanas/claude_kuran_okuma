@@ -1,0 +1,314 @@
+{
+ "lemma": {
+  "فيض|أَفاضَ": {
+   "karsilik": "akın etmek; dalmak (IV)",
+   "emin": true
+  },
+  "فيض|تَفِيضُ": {
+   "karsilik": "taşmak, dolup taşmak",
+   "emin": true
+  },
+  "قبر|أَقْبَرَ": {
+   "karsilik": "kabre koydurmak (IV)",
+   "emin": true
+  },
+  "قبر|قَبْر": {
+   "karsilik": "kabir, mezar",
+   "emin": true
+  },
+  "قبر|مَقابِر": {
+   "karsilik": "mezarlık, kabirler",
+   "emin": true
+  },
+  "قبس|قَبَس": {
+   "karsilik": "kor, ateş parçası",
+   "emin": true
+  },
+  "قبس|نَقْتَبِسْ": {
+   "karsilik": "ışık/ateş almak (VIII)",
+   "emin": true
+  },
+  "قبض|قَبَضْ": {
+   "karsilik": "tutmak, kapamak, kabzetmek",
+   "emin": true
+  },
+  "قبض|قَبْض": {
+   "karsilik": "kabzediş, çekip alış",
+   "emin": true
+  },
+  "قبض|قَبْضَة": {
+   "karsilik": "avuç, avuç dolusu",
+   "emin": true
+  },
+  "قبض|مَقْبُوضَة": {
+   "karsilik": "teslim alınmış (rehin)",
+   "emin": true
+  },
+  "قتل|اقْتَتَلَ": {
+   "karsilik": "birbiriyle çarpışmak (VIII)",
+   "emin": true
+  },
+  "قتل|تَقْتِيل": {
+   "karsilik": "öldürüp kırma, katliam",
+   "emin": true
+  },
+  "قتل|قَتْل": {
+   "karsilik": "öldürme, öldürülme",
+   "emin": true
+  },
+  "قتل|قَتْلَى": {
+   "karsilik": "öldürülenler, maktuller",
+   "emin": true
+  },
+  "قتل|قُتِّلُ": {
+   "karsilik": "çokça öldürmek, kırıp geçirmek (II)",
+   "emin": true
+  },
+  "قتل|قِتال": {
+   "karsilik": "savaş, çarpışma",
+   "emin": true
+  },
+  "قحم|اقْتَحَمَ": {
+   "karsilik": "atılmak, göğüs gerip aşmak (VIII)",
+   "emin": true
+  },
+  "قحم|مُقْتَحِم": {
+   "karsilik": "dalıp giren",
+   "emin": true
+  },
+  "قدس|قُدُس": {
+   "karsilik": "kutsallık (Rûhu'l-Kudüs)",
+   "emin": true
+  },
+  "قدس|قُدُّوس": {
+   "karsilik": "Kuddûs, her eksiklikten arınmış",
+   "emin": true
+  },
+  "قدس|مُقَدَّس": {
+   "karsilik": "kutsal, mukaddes",
+   "emin": true
+  },
+  "قدس|مُقَدَّسَة": {
+   "karsilik": "kutsal (toprak)",
+   "emin": true
+  },
+  "قدس|نُقَدِّسُ": {
+   "karsilik": "takdis etmek, kutsamak (II)",
+   "emin": true
+  },
+  "قدو|اقْتَدِهْ": {
+   "karsilik": "uymak, örnek almak (VIII)",
+   "emin": true
+  },
+  "قدو|مُقْتَدي": {
+   "karsilik": "uyan, izinden giden",
+   "emin": true
+  },
+  "قرف|اقْتَرَفْ": {
+   "karsilik": "işlemek, kazanmak (VIII)",
+   "emin": true
+  },
+  "قرف|مُقْتَرِف": {
+   "karsilik": "işleyen, kazanan (günah)",
+   "emin": true
+  },
+  "قسو|قاسِيَة": {
+   "karsilik": "katı, katılaşmış",
+   "emin": true
+  },
+  "قسو|قَسَتْ": {
+   "karsilik": "katılaşmak",
+   "emin": true
+  },
+  "قسو|قَسْوَة": {
+   "karsilik": "katılık",
+   "emin": true
+  },
+  "قصد|اقْصِدْ": {
+   "karsilik": "ölçülü olmak",
+   "emin": true
+  },
+  "قصد|قاصِد": {
+   "karsilik": "orta, kolay (yolculuk)",
+   "emin": false
+  },
+  "قصد|قَصْد": {
+   "karsilik": "doğru yol, yolun doğrusu",
+   "emin": true
+  },
+  "قصد|مُقْتَصِد": {
+   "karsilik": "orta yolu tutan",
+   "emin": true
+  },
+  "قصد|مُقْتَصِدَة": {
+   "karsilik": "orta yolu tutan (ümmet)",
+   "emin": true
+  },
+  "قصو|أَقْصا": {
+   "karsilik": "en uzak (Aksâ)",
+   "emin": true
+  },
+  "قصو|قَصِيّ": {
+   "karsilik": "uzak",
+   "emin": true
+  },
+  "قصو|قُصْوَى": {
+   "karsilik": "en uzak (yamaç)",
+   "emin": true
+  },
+  "قضي|قاض": {
+   "karsilik": "hükmeden, hükmedici",
+   "emin": true
+  },
+  "قضي|قاضِيَة": {
+   "karsilik": "işi bitiren (ölüm)",
+   "emin": false
+  },
+  "قضي|مَقْضِيّ": {
+   "karsilik": "hükme bağlanmış, kesinleşmiş",
+   "emin": true
+  },
+  "قطع|تَقَطَّعَ": {
+   "karsilik": "parçalanmak, bölünmek (V)",
+   "emin": true
+  },
+  "قطع|قاطِعَة": {
+   "karsilik": "kesin karar veren",
+   "emin": true
+  },
+  "قطع|قَطَّعَ": {
+   "karsilik": "parça parça kesmek (II)",
+   "emin": true
+  },
+  "قطع|قُطِعَ": {
+   "karsilik": "kesmek, koparmak",
+   "emin": true
+  },
+  "قطع|قِطَع": {
+   "karsilik": "parçalar, bölümler",
+   "emin": true
+  },
+  "قطع|قِطْع": {
+   "karsilik": "(gecenin) bir bölümü",
+   "emin": true
+  },
+  "قطع|مَقْطُوع": {
+   "karsilik": "kesilmiş, kökü kesilmiş",
+   "emin": true
+  },
+  "قطع|مَقْطُوعَة": {
+   "karsilik": "kesilen, tükenen",
+   "emin": true
+  },
+  "قفو|تَقْفُ": {
+   "karsilik": "ardına düşmek",
+   "emin": true
+  },
+  "قفو|قَفَّيْ": {
+   "karsilik": "ardından göndermek (II)",
+   "emin": true
+  },
+  "قلي|قالي": {
+   "karsilik": "kızan, buğzeden",
+   "emin": true
+  },
+  "قلي|قَلَى": {
+   "karsilik": "darılmak, buğzetmek",
+   "emin": true
+  },
+  "قنت|قانِت": {
+   "karsilik": "gönülden itaat eden",
+   "emin": true
+  },
+  "قنت|قانِتَة": {
+   "karsilik": "gönülden itaat eden (kadın)",
+   "emin": true
+  },
+  "قنت|يَقْنُتْ": {
+   "karsilik": "gönülden itaat etmek",
+   "emin": true
+  }
+ },
+ "kok": {
+  "قبح": {
+   "eksik": false
+  },
+  "قبض": {
+   "eksik": false
+  },
+  "قتر": {
+   "eksik": true,
+   "oneri": "kısma, sıkı tutma; karartı, toz-duman (katara)",
+   "gerekce": "قَتَرَة 80:41 'onları bir karartı kaplar'; قَتَر da yüzü kaplayan kara toz anlamında — kök karşılığı karartı anlamını hiç vermiyor"
+  },
+  "قتل": {
+   "eksik": true,
+   "oneri": "öldürme; savaşma, çarpışma (mukâtele, kıtâl)",
+   "gerekce": "قاتَلَ 41 token + قِتال 10 token: 2:246, 4:75 'savaşmak' — kök karşılığı yalnız öldürme"
+  },
+  "قثأ": {
+   "eksik": false
+  },
+  "قدد": {
+   "eksik": false
+  },
+  "قدم": {
+   "eksik": true,
+   "oneri": "öne geçme; ayak (kadem); eski (kadîm)",
+   "gerekce": "قَدَم 8 token 'ayak' (ayakları sağlamlaştırma vb.), قَدِيم 3 token 'eski' — kök karşılığında yok"
+  },
+  "قدو": {
+   "eksik": false
+  },
+  "قرأ": {
+   "eksik": false
+  },
+  "قرع": {
+   "eksik": false
+  },
+  "قرن": {
+   "eksik": true,
+   "oneri": "nesil, çağ; birbirine bağlama; yakın arkadaş, yoldaş (karîn)",
+   "gerekce": "قَرِين 7 token, 37:51 'benim bir yakın arkadaşım vardı' — yoldaş anlamı kök karşılığında yok"
+  },
+  "قسس": {
+   "eksik": false
+  },
+  "قشعر": {
+   "eksik": false
+  },
+  "قصف": {
+   "eksik": false
+  },
+  "قصم": {
+   "eksik": false
+  },
+  "قضب": {
+   "eksik": false
+  },
+  "قضض": {
+   "eksik": false
+  },
+  "قضي": {
+   "eksik": false
+  },
+  "قطف": {
+   "eksik": false
+  },
+  "قفو": {
+   "eksik": false
+  },
+  "قلع": {
+   "eksik": false
+  },
+  "قلي": {
+   "eksik": false
+  },
+  "قمر": {
+   "eksik": false
+  },
+  "قمطر": {
+   "eksik": false
+  }
+ }
+}

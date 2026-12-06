@@ -1,0 +1,326 @@
+{
+ "lemma": {
+  "بلو|ابْتَلَى": {
+   "karsilik": "sınamak, imtihan etmek (VIII)",
+   "emin": true
+  },
+  "بلو|بَلاء": {
+   "karsilik": "belâ, imtihan, deneme",
+   "emin": true
+  },
+  "بلو|مُبْتَلِي": {
+   "karsilik": "sınayan, imtihan eden",
+   "emin": true
+  },
+  "بلو|يُبْلِيَ": {
+   "karsilik": "lütufla denemek, imtihandan geçirmek (IV)",
+   "emin": false
+  },
+  "بهج|بَهِيج": {
+   "karsilik": "göz alıcı, iç açıcı",
+   "emin": true
+  },
+  "بهج|بَهْجَة": {
+   "karsilik": "göz alıcılık, güzellik, sevinç",
+   "emin": true
+  },
+  "بور|بَوار": {
+   "karsilik": "helâk, yıkım",
+   "emin": true
+  },
+  "بور|بُور": {
+   "karsilik": "helâke uğramış, mahvolmuş",
+   "emin": true
+  },
+  "بور|يَبُورُ": {
+   "karsilik": "boşa çıkmak, helâk olmak",
+   "emin": true
+  },
+  "تبب|تَباب": {
+   "karsilik": "hüsran, boşa gitme",
+   "emin": true
+  },
+  "تبب|تَبَّ": {
+   "karsilik": "kurumak, helâk olmak",
+   "emin": true
+  },
+  "تبب|تَتْبِيب": {
+   "karsilik": "hüsran, kayıp, mahvoluş",
+   "emin": true
+  },
+  "تبر|تَبار": {
+   "karsilik": "yıkım, helâk",
+   "emin": true
+  },
+  "تبر|تَبَّرْ": {
+   "karsilik": "yerle bir etmek (II)",
+   "emin": true
+  },
+  "تبر|تَتْبِير": {
+   "karsilik": "yerle bir etme, yıkım",
+   "emin": true
+  },
+  "تبر|مُتَبَّر": {
+   "karsilik": "yıkıma uğratılmış, yok edilmiş",
+   "emin": true
+  },
+  "تبع|أَتْبَعَ": {
+   "karsilik": "ardından göndermek; peşine takılmak (IV)",
+   "emin": true
+  },
+  "تبع|اتِّباع": {
+   "karsilik": "uyma, izleme, takip",
+   "emin": true
+  },
+  "تبع|تابِع": {
+   "karsilik": "uyan, tâbi olan",
+   "emin": true
+  },
+  "تبع|تَبَع": {
+   "karsilik": "uyanlar, tâbiler",
+   "emin": true
+  },
+  "تبع|تَبِعَ": {
+   "karsilik": "uymak, izlemek (I)",
+   "emin": true
+  },
+  "تبع|تَبِيع": {
+   "karsilik": "hesap soran, peşine düşen",
+   "emin": true
+  },
+  "تبع|مُتَتابِعَيْن": {
+   "karsilik": "art arda, ardışık",
+   "emin": true
+  },
+  "تبع|مُتَّبَع": {
+   "karsilik": "izlenen, takip edilen",
+   "emin": true
+  },
+  "ترف|أُتْرِفُ": {
+   "karsilik": "refah verip şımartmak (IV)",
+   "emin": true
+  },
+  "ترف|مُتْرَف": {
+   "karsilik": "refahla şımarmış (mütref)",
+   "emin": true
+  },
+  "ترك|تارِك": {
+   "karsilik": "bırakan, terk eden",
+   "emin": true
+  },
+  "تسع|تِسْع": {
+   "karsilik": "dokuz",
+   "emin": true
+  },
+  "تسع|تِسْعَة": {
+   "karsilik": "dokuz",
+   "emin": true
+  },
+  "تلو|تالِيَة": {
+   "karsilik": "okuyan (dişil, tâliye)",
+   "emin": true
+  },
+  "تلو|تِلاوَت": {
+   "karsilik": "okuma, tilâvet",
+   "emin": true
+  },
+  "تمم|أَتَمَّ": {
+   "karsilik": "tamamlamak (IV)",
+   "emin": true
+  },
+  "تمم|تَمام": {
+   "karsilik": "tam olma, tamamlayıcılık",
+   "emin": true
+  },
+  "تمم|تَمَّ": {
+   "karsilik": "tamamlanmak, gerçekleşmek (I)",
+   "emin": true
+  },
+  "تمم|مُتِمّ": {
+   "karsilik": "tamamlayan",
+   "emin": true
+  },
+  "توب|تائِب": {
+   "karsilik": "tövbe eden",
+   "emin": true
+  },
+  "توب|تائِبَة": {
+   "karsilik": "tövbe eden (kadın)",
+   "emin": true
+  },
+  "توب|تَوّاب": {
+   "karsilik": "tövbeyi çok kabul eden; çok tövbe eden",
+   "emin": true
+  },
+  "توب|تَوْب": {
+   "karsilik": "tövbe (kabulü)",
+   "emin": true
+  },
+  "توب|تَوْبَة": {
+   "karsilik": "tövbe",
+   "emin": true
+  },
+  "توب|مَتاب": {
+   "karsilik": "dönüş, tövbeyle dönüş",
+   "emin": true
+  },
+  "ثبت|اثْبُتُ": {
+   "karsilik": "sebat etmek, sağlam durmak (I)",
+   "emin": true
+  },
+  "ثبت|تَثْبِيت": {
+   "karsilik": "sağlamlaştırma, pekiştirme",
+   "emin": true
+  },
+  "ثبت|ثابِت": {
+   "karsilik": "sabit, sağlam",
+   "emin": true
+  },
+  "ثبت|ثَبَّتْ": {
+   "karsilik": "sağlamlaştırmak, sabit kılmak (II)",
+   "emin": true
+  },
+  "ثبت|ثُبُوت": {
+   "karsilik": "sağlam duruş, sabitlik",
+   "emin": true
+  },
+  "ثبت|يُثْبِتُ": {
+   "karsilik": "sabit bırakmak; alıkoymak, bağlamak (IV)",
+   "emin": false
+  },
+  "ثبر|ثُبُور": {
+   "karsilik": "helâk, yok oluş (çığlığı)",
+   "emin": true
+  },
+  "ثبر|مَثْبُور": {
+   "karsilik": "helâke uğramış, mahvolmuş",
+   "emin": true
+  },
+  "ثقل|أَثْقَلَت": {
+   "karsilik": "ağırlaşmak (IV)",
+   "emin": true
+  },
+  "ثقل|اثّاقَلْ": {
+   "karsilik": "ağırlaşıp yere çakılmak (VI)",
+   "emin": true
+  },
+  "ثقل|ثَقَل": {
+   "karsilik": "ağırlık, yük",
+   "emin": true
+  },
+  "ثقل|ثَقُلَتْ": {
+   "karsilik": "ağır gelmek, ağırlaşmak (I)",
+   "emin": true
+  },
+  "ثقل|ثَقِيل": {
+   "karsilik": "ağır",
+   "emin": true
+  },
+  "ثقل|مُثْقَل": {
+   "karsilik": "(borç) yüküyle ağırlaşmış",
+   "emin": true
+  },
+  "ثقل|مُثْقَلَة": {
+   "karsilik": "yükü ağır olan",
+   "emin": true
+  },
+  "ثقل|مِثْقال": {
+   "karsilik": "ağırlık (miskal), tartı miktarı",
+   "emin": true
+  },
+  "ثلث|ثالِث": {
+   "karsilik": "üçüncü",
+   "emin": true
+  },
+  "ثلث|ثالِثَة": {
+   "karsilik": "üçüncü (dişil)",
+   "emin": true
+  },
+  "ثلث|ثَلاث": {
+   "karsilik": "üç",
+   "emin": true
+  },
+  "ثلث|ثَلاثَة": {
+   "karsilik": "üç",
+   "emin": true
+  },
+  "ثلث|ثُلاث": {
+   "karsilik": "üçer",
+   "emin": true
+  },
+  "ثلث|ثُلُث": {
+   "karsilik": "üçte bir",
+   "emin": true
+  },
+  "ثمر|أَثْمَرَ": {
+   "karsilik": "meyve vermek (IV)",
+   "emin": true
+  },
+  "ثمر|ثَمَر": {
+   "karsilik": "meyve, ürün",
+   "emin": true
+  },
+  "ثمر|ثَمَرَة": {
+   "karsilik": "meyve, ürünler (semerât)",
+   "emin": true
+  },
+  "ثوي|ثاوِي": {
+   "karsilik": "ikamet eden, oturan",
+   "emin": true
+  },
+  "ثوي|مَثْوًى": {
+   "karsilik": "kalma yeri, barınak, durak",
+   "emin": true
+  }
+ },
+ "kok": {
+  "بني": {
+   "eksik": true,
+   "oneri": "oğul, kız, evlat (ibn, bint, benûn)",
+   "gerekce": "بُنَىّ (77), ابْن (57), بِنْت (12) 'oğul/kız' anlamında; ör. 37:153 'kızları oğullara mı tercih etti'"
+  },
+  "بهل": {
+   "eksik": false
+  },
+  "بهم": {
+   "eksik": true,
+   "oneri": "behîme: dört ayaklı hayvan, davar",
+   "gerekce": "tek lemma بَهِيمَة (3) 'davar/hayvan'; 5:1, 22:28, 22:34 'behîmetü'l-en'âm'"
+  },
+  "بول": {
+   "eksik": false
+  },
+  "بيت": {
+   "eksik": true,
+   "oneri": "geceleme, gece baskını (beyât, beyyete)",
+   "gerekce": "بَيات (3) 'gece baskını', بَيَّتَ (3) 'geceleyin tasarlamak', يَبِيتُ (1) 'geceyi geçirmek'; ör. 25:64 'secde ederek geceleyenler'"
+  },
+  "بيض": {
+   "eksik": false
+  },
+  "بين": {
+   "eksik": false
+  },
+  "تبع": {
+   "eksik": false
+  },
+  "توب": {
+   "eksik": false
+  },
+  "ثبي": {
+   "eksik": false
+  },
+  "ثلث": {
+   "eksik": false
+  },
+  "ثلل": {
+   "eksik": false
+  },
+  "ثوب": {
+   "eksik": false
+  },
+  "ثوي": {
+   "eksik": false
+  }
+ }
+}

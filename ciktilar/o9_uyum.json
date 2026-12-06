@@ -1,0 +1,36 @@
+{
+ "parti": {
+  "parti_03": {
+   "lemma": 68,
+   "jaccard_ort": 0.704,
+   "ortak_kelime_var": 66
+  },
+  "parti_09": {
+   "lemma": 71,
+   "jaccard_ort": 0.729,
+   "ortak_kelime_var": 68
+  },
+  "parti_20": {
+   "lemma": 68,
+   "jaccard_ort": 0.637,
+   "ortak_kelime_var": 66
+  },
+  "parti_21": {
+   "lemma": 66,
+   "jaccard_ort": 0.75,
+   "ortak_kelime_var": 65
+  }
+ },
+ "kok_eksik": {
+  "n": 57,
+  "uyum": 0.965,
+  "kappa": 0.916,
+  "eksik_1": 17,
+  "eksik_2": 17
+ },
+ "lemma": {
+  "n": 273,
+  "jaccard_ort": 0.705,
+  "ortak_kelime_var_orani": 0.971
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "lemma": {
+  "حشر|حاشِر": {
+   "karsilik": "toplayıcı (asker toplayan)",
+   "emin": true
+  },
+  "حشر|حَشْر": {
+   "karsilik": "toplama, toplanma (haşir)",
+   "emin": true
+  },
+  "حشر|مَحْشُورَة": {
+   "karsilik": "toplanmış (kuşlar)",
+   "emin": true
+  },
+  "حصد|حَصاد": {
+   "karsilik": "hasat, biçim zamanı",
+   "emin": true
+  },
+  "حصد|حَصَد": {
+   "karsilik": "biçmek, hasat etmek",
+   "emin": true
+  },
+  "حصد|حَصِيد": {
+   "karsilik": "biçilmiş, biçilmiş ekin",
+   "emin": true
+  },
+  "حضر|أَحْضَرَتْ": {
+   "karsilik": "hazırlamak, hazır kılmak (IV)",
+   "emin": true
+  },
+  "حضر|حاضِر": {
+   "karsilik": "hazır, mevcut",
+   "emin": true
+  },
+  "حضر|حاضِرَة": {
+   "karsilik": "peşin (ticaret); kıyıdaki (kasaba)",
+   "emin": false
+  },
+  "حضر|حاضِرِي": {
+   "karsilik": "sakinleri, orada oturanlar",
+   "emin": true
+  },
+  "حضر|حَضَرَ": {
+   "karsilik": "hazır bulunmak, gelip çatmak",
+   "emin": true
+  },
+  "حضر|مُحْتَضَر": {
+   "karsilik": "sırayla hazır bulunulan (VIII)",
+   "emin": false
+  },
+  "حضر|مُحْضَر": {
+   "karsilik": "getirilmiş, hazır edilmiş (IV)",
+   "emin": true
+  },
+  "حضض|تَحاضُّ": {
+   "karsilik": "birbirini teşvik etmek (VI)",
+   "emin": true
+  },
+  "حضض|يَحُضُّ": {
+   "karsilik": "teşvik etmek, özendirmek",
+   "emin": true
+  },
+  "حطم|حُطام": {
+   "karsilik": "kırıntı, çer çöp",
+   "emin": true
+  },
+  "حطم|حُطَمَة": {
+   "karsilik": "Hutame (ezip kıran ateş)",
+   "emin": true
+  },
+  "حطم|يَحْطِمَ": {
+   "karsilik": "ezmek, kırmak",
+   "emin": true
+  },
+  "حفظ|اسْتُحْفِظُ": {
+   "karsilik": "korunması emanet edilmek (X)",
+   "emin": true
+  },
+  "حفظ|حافِظ": {
+   "karsilik": "koruyucu, gözetleyici, bekçi",
+   "emin": true
+  },
+  "حفظ|حافِظَة": {
+   "karsilik": "koruyan (kadın)",
+   "emin": true
+  },
+  "حفظ|حَفِظَ": {
+   "karsilik": "korumak, gözetmek",
+   "emin": true
+  },
+  "حفظ|حَفِيظ": {
+   "karsilik": "koruyucu, gözetici (hafîz)",
+   "emin": true
+  },
+  "حفظ|حِفْظ": {
+   "karsilik": "koruma, gözetme",
+   "emin": true
+  },
+  "حفظ|مَحْفُوظ": {
+   "karsilik": "korunmuş",
+   "emin": true
+  },
+  "حفظ|يُحافِظُ": {
+   "karsilik": "devamla korumak, özen göstermek (III)",
+   "emin": true
+  },
+  "حفف|حافّ": {
+   "karsilik": "çevreleyen, kuşatan",
+   "emin": true
+  },
+  "حفف|حَفَفْ": {
+   "karsilik": "çevrelemek, kuşatmak",
+   "emin": true
+  },
+  "حفو|حَفِيّ": {
+   "karsilik": "lütufkâr; iyi bilen, sorup duran",
+   "emin": false
+  },
+  "حفو|يُحْفِ": {
+   "karsilik": "ısrarla istemek, zorlamak (IV)",
+   "emin": true
+  },
+  "حقب|أَحْقاب": {
+   "karsilik": "çağlar, uzun devirler",
+   "emin": true
+  },
+  "حقب|حُقُب": {
+   "karsilik": "uzun zaman, çağ",
+   "emin": true
+  },
+  "حقق|أَحَقّ": {
+   "karsilik": "daha layık, daha hak sahibi",
+   "emin": true
+  },
+  "حقق|اسْتَحَقَّ": {
+   "karsilik": "hak etmek, hak kazanmak (X)",
+   "emin": true
+  },
+  "حقق|حاقَّة": {
+   "karsilik": "gerçekleşecek olan (kıyamet)",
+   "emin": true
+  },
+  "حقق|حَقِيق": {
+   "karsilik": "layık, gerekli",
+   "emin": true
+  },
+  "حقق|يُحِقَّ": {
+   "karsilik": "hakkı gerçekleştirmek, doğrulamak (IV)",
+   "emin": true
+  },
+  "حلف|حَلَفْ": {
+   "karsilik": "yemin etmek",
+   "emin": true
+  },
+  "حلف|حَلّاف": {
+   "karsilik": "çok yemin eden",
+   "emin": true
+  },
+  "حلي|حُلِيّ": {
+   "karsilik": "süs eşyaları, takılar",
+   "emin": true
+  },
+  "حلي|حُلُّ": {
+   "karsilik": "süslenmek, takınmak (II)",
+   "emin": true
+  },
+  "حلي|حِلْيَة": {
+   "karsilik": "süs, ziynet eşyası",
+   "emin": true
+  },
+  "حمأ|حَمَإ": {
+   "karsilik": "kara balçık",
+   "emin": true
+  },
+  "حمأ|حَمِئَة": {
+   "karsilik": "balçıklı, çamurlu",
+   "emin": true
+  },
+  "حمل|أَحْمال": {
+   "karsilik": "yükler; gebelik (doğum)",
+   "emin": true
+  },
+  "حمل|احْتَمَلَ": {
+   "karsilik": "yüklenmek, üstlenmek (VIII)",
+   "emin": true
+  },
+  "حمل|حامِل": {
+   "karsilik": "yüklenen, taşıyan",
+   "emin": true
+  },
+  "حمل|حامِلَة": {
+   "karsilik": "taşıyan (rüzgâr/bulut)",
+   "emin": true
+  },
+  "حمل|حَمُولَة": {
+   "karsilik": "yük hayvanı",
+   "emin": true
+  },
+  "حمل|حَمّالَة": {
+   "karsilik": "çok taşıyan, hammal (kadın)",
+   "emin": true
+  },
+  "حمل|حَمْل": {
+   "karsilik": "gebelik, taşıma; yük",
+   "emin": true
+  },
+  "حمل|حُمِّلَ": {
+   "karsilik": "yüklenmek, yükümlü kılınmak (II)",
+   "emin": true
+  },
+  "حمل|حِمْل": {
+   "karsilik": "yük",
+   "emin": true
+  },
+  "حنث|تَحْنَثْ": {
+   "karsilik": "yeminini bozmak",
+   "emin": true
+  },
+  "حنث|حِنث": {
+   "karsilik": "büyük günah",
+   "emin": true
+  },
+  "حوط|أَحاطَ": {
+   "karsilik": "kuşatmak, ihata etmek (IV)",
+   "emin": true
+  },
+  "حوط|مُحِيط": {
+   "karsilik": "kuşatan, ihata eden",
+   "emin": true
+  },
+  "حوط|مُحِيطَة": {
+   "karsilik": "kuşatan (cehennem)",
+   "emin": true
+  },
+  "حيض|مَحِيض": {
+   "karsilik": "aybaşı, hayız",
+   "emin": true
+  },
+  "حيض|يَحِضْ": {
+   "karsilik": "aybaşı görmek",
+   "emin": true
+  },
+  "خبت|أَخْبَتُ": {
+   "karsilik": "gönülden boyun eğmek (IV)",
+   "emin": true
+  },
+  "خبت|مُخْبِت": {
+   "karsilik": "gönülden boyun eğen, alçakgönüllü",
+   "emin": true
+  },
+  "خبث|خَبُثَ": {
+   "karsilik": "kötü olmak, bozuk olmak",
+   "emin": true
+  },
+  "خبث|خَبِيث": {
+   "karsilik": "pis, kötü",
+   "emin": true
+  },
+  "خبث|خَبِيثَة": {
+   "karsilik": "kötü (söz/ağaç/kadın)",
+   "emin": true
+  },
+  "خبر|أَخْبار": {
+   "karsilik": "haberler",
+   "emin": true
+  },
+  "خبر|خَبَر": {
+   "karsilik": "haber",
+   "emin": true
+  },
+  "خبر|خُبْر": {
+   "karsilik": "iç yüzünü bilme, derin bilgi",
+   "emin": true
+  }
+ },
+ "kok": {
+  "حصب": {
+   "eksik": true,
+   "oneri": "hâsıb: taş savuran rüzgâr/fırtına",
+   "gerekce": "حاصِب (4 token) taş yağdıran rüzgâr; 67:17, 29:40, 54:34 — 'çakıl; ateş yakıtı' rüzgâr anlamını vermiyor"
+  },
+  "حصد": {
+   "eksik": false
+  },
+  "حصي": {
+   "eksik": false
+  },
+  "حطط": {
+   "eksik": false
+  },
+  "حطم": {
+   "eksik": false
+  },
+  "حظر": {
+   "eksik": false
+  },
+  "حفد": {
+   "eksik": false
+  },
+  "حفو": {
+   "eksik": true,
+   "oneri": "hafiyy: lütufkâr, ısrarla soran; ihfâ: ısrarla isteme",
+   "gerekce": "حَفِيّ 19:47 'bana karşı çok lütufkâr', 7:187 'onu biliyormuşsun gibi'; يُحْفِ 47:37 'ısrarla isteyip zorlasaydı' — 'ihata/çevreleme' bunları vermiyor"
+  },
+  "حنك": {
+   "eksik": false
+  },
+  "حور": {
+   "eksik": false
+  },
+  "حول": {
+   "eksik": true,
+   "oneri": "havl: çevre, etraf; hâle: araya girmek; hîle: çare",
+   "gerekce": "en sık lemma حَوْل (17) 'çevre' (2:17, 46:27); حالَ (3) araya girme, حِيلَة (1) çare — 'çevirme, değiştirme' yalnız تَحْوِيل/حِوَل'i karşılıyor"
+  },
+  "حوي": {
+   "eksik": false
+  },
+  "حيد": {
+   "eksik": false
+  },
+  "حيق": {
+   "eksik": false
+  }
+ }
+}

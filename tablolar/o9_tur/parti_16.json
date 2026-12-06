@@ -1,0 +1,326 @@
+{
+ "lemma": {
+  "عهد|عاهَدَ": {
+   "karsilik": "ahitleşmek, antlaşma yapmak (III)",
+   "emin": true
+  },
+  "عهد|عَهِدَ": {
+   "karsilik": "ahit vermek, tembihlemek",
+   "emin": true
+  },
+  "عوذ|أُعِيذُ": {
+   "karsilik": "sığındırmak, korumaya emanet etmek (IV)",
+   "emin": true
+  },
+  "عوذ|اسْتَعِذْ": {
+   "karsilik": "sığınmak, sığınma dilemek (X)",
+   "emin": true
+  },
+  "عوذ|عُذْ": {
+   "karsilik": "sığınmak",
+   "emin": true
+  },
+  "عوذ|مَعاذ": {
+   "karsilik": "sığınış (maâzallah: Allah korusun)",
+   "emin": true
+  },
+  "عيش|عِيشَة": {
+   "karsilik": "yaşayış, hayat",
+   "emin": true
+  },
+  "عيش|مَعاش": {
+   "karsilik": "geçim, geçim vakti",
+   "emin": true
+  },
+  "عيش|مَعايِش": {
+   "karsilik": "geçim kaynakları, geçimlikler",
+   "emin": true
+  },
+  "عيش|مَعِيشَة": {
+   "karsilik": "geçim, geçinme",
+   "emin": true
+  },
+  "عيل|عائِل": {
+   "karsilik": "yoksul, muhtaç",
+   "emin": true
+  },
+  "عيل|عَيْلَة": {
+   "karsilik": "yoksulluk",
+   "emin": true
+  },
+  "غرر|غَرُور": {
+   "karsilik": "aldatıcı (şeytan)",
+   "emin": true
+  },
+  "غرر|غَرَّ": {
+   "karsilik": "aldatmak",
+   "emin": true
+  },
+  "غرر|غُرُور": {
+   "karsilik": "aldanış, aldatmaca",
+   "emin": true
+  },
+  "غرق|أُغْرِقُ": {
+   "karsilik": "boğmak, suda boğmak (IV)",
+   "emin": true
+  },
+  "غرق|غَرَق": {
+   "karsilik": "boğulma",
+   "emin": true
+  },
+  "غرق|غَرْق": {
+   "karsilik": "boğarcasına, derinlemesine",
+   "emin": false
+  },
+  "غرق|مُغْرَق": {
+   "karsilik": "boğulan, boğulacak olan",
+   "emin": true
+  },
+  "غرم|غارِم": {
+   "karsilik": "borçlu",
+   "emin": true
+  },
+  "غرم|غَرام": {
+   "karsilik": "yakayı bırakmayan bela, sürekli azap",
+   "emin": true
+  },
+  "غرم|مَغْرَم": {
+   "karsilik": "borç yükü, zarar",
+   "emin": true
+  },
+  "غرم|مُغْرَم": {
+   "karsilik": "borç altına giren, zarara uğrayan",
+   "emin": true
+  },
+  "غشو|أُغْشِيَتْ": {
+   "karsilik": "örtmek, bürümek (IV)",
+   "emin": true
+  },
+  "غشو|اسْتَغْشَ": {
+   "karsilik": "(elbiseye) bürünmek, örtünmek (X)",
+   "emin": true
+  },
+  "غشو|تَغَشَّى": {
+   "karsilik": "bürümek; eşiyle birleşmek (V)",
+   "emin": true
+  },
+  "غشو|غاشِيَة": {
+   "karsilik": "bürüyen örtü; kaplayıcı (Ğâşiye)",
+   "emin": false
+  },
+  "غشو|غَشِيَ": {
+   "karsilik": "bürümek, kaplamak",
+   "emin": true
+  },
+  "غشو|غَشَّى": {
+   "karsilik": "bürütmek, üstüne örtmek (II)",
+   "emin": true
+  },
+  "غشو|غِشاوَة": {
+   "karsilik": "perde, örtü",
+   "emin": true
+  },
+  "غشو|مَغْشِيّ": {
+   "karsilik": "bayılmış, baygınlık bürümüş",
+   "emin": true
+  },
+  "غضب|غَضَب": {
+   "karsilik": "öfke, gazap",
+   "emin": true
+  },
+  "غضب|غَضِبَ": {
+   "karsilik": "öfkelenmek, gazap etmek",
+   "emin": true
+  },
+  "غضب|غَضْبان": {
+   "karsilik": "öfkeli",
+   "emin": true
+  },
+  "غضب|مَغْضُوب": {
+   "karsilik": "gazaba uğramış",
+   "emin": true
+  },
+  "غضب|مُغاضِب": {
+   "karsilik": "öfkelenerek ayrılan, küskün (III)",
+   "emin": true
+  },
+  "غفر|اسْتِغْفار": {
+   "karsilik": "bağışlanma dileme, istiğfar",
+   "emin": true
+  },
+  "غفر|غافِر": {
+   "karsilik": "bağışlayan",
+   "emin": true
+  },
+  "غفر|غَفّار": {
+   "karsilik": "çok bağışlayıcı, Gaffâr",
+   "emin": true
+  },
+  "غفر|غُفْران": {
+   "karsilik": "bağışlama, gufrân",
+   "emin": true
+  },
+  "غفر|مُسْتَغْفِر": {
+   "karsilik": "bağışlanma dileyen",
+   "emin": true
+  },
+  "غفل|أَغْفَلْ": {
+   "karsilik": "gafil kılmak (IV)",
+   "emin": true
+  },
+  "غفل|تَغْفُلُ": {
+   "karsilik": "gafil olmak, ihmal etmek",
+   "emin": true
+  },
+  "غفل|غافِلَة": {
+   "karsilik": "habersiz, saf (kadın)",
+   "emin": true
+  },
+  "غفل|غَفْلَة": {
+   "karsilik": "gaflet, habersizlik",
+   "emin": true
+  },
+  "غلظ|اسْتَغْلَظَ": {
+   "karsilik": "kalınlaşmak, kalınlaşıp güçlenmek (X)",
+   "emin": true
+  },
+  "غلظ|اغْلُظْ": {
+   "karsilik": "sert davranmak",
+   "emin": true
+  },
+  "غلظ|غَلِيظ": {
+   "karsilik": "kalın, ağır, katı",
+   "emin": true
+  },
+  "غلظ|غِلْظَة": {
+   "karsilik": "sertlik, katılık",
+   "emin": true
+  },
+  "غلي|غَلْى": {
+   "karsilik": "kaynama",
+   "emin": true
+  },
+  "غلي|يَغْلِي": {
+   "karsilik": "kaynamak",
+   "emin": true
+  },
+  "غمر|غَمَرَة": {
+   "karsilik": "(ölüm) dalgası, şiddeti",
+   "emin": false
+  },
+  "غمر|غَمْرَة": {
+   "karsilik": "gaflet dalgası, dalgınlık",
+   "emin": true
+  },
+  "غني|أَغْنَى": {
+   "karsilik": "fayda vermek, gidermek; zengin kılmak (IV)",
+   "emin": false
+  },
+  "غني|اسْتَغْنَى": {
+   "karsilik": "kendini yeterli görmek, müstağni olmak (X)",
+   "emin": true
+  },
+  "غني|مُغْني": {
+   "karsilik": "gideren, savan, fayda veren",
+   "emin": false
+  },
+  "غوث|اسْتَغاثَ": {
+   "karsilik": "yardım dilemek, imdat istemek (X)",
+   "emin": true
+  },
+  "غوث|يُغاثُ": {
+   "karsilik": "yardım edilmek, imdada yetişilmek (IV)",
+   "emin": false
+  },
+  "غوص|غَوّاص": {
+   "karsilik": "dalgıç",
+   "emin": true
+  },
+  "غوص|يَغُوصُ": {
+   "karsilik": "dalmak (suya)",
+   "emin": true
+  },
+  "غوي|أَغْوَيْ": {
+   "karsilik": "azdırmak, saptırmak (IV)",
+   "emin": true
+  },
+  "غوي|غاوي": {
+   "karsilik": "azgın, sapkın",
+   "emin": true
+  },
+  "غوي|غَوَى": {
+   "karsilik": "azmak, yoldan çıkmak",
+   "emin": true
+  },
+  "غوي|غَوِيّ": {
+   "karsilik": "azgın, yoldan çıkmış",
+   "emin": true
+  },
+  "غوي|غَيّ": {
+   "karsilik": "azgınlık, sapkınlık",
+   "emin": true
+  },
+  "غيث|غَيْث": {
+   "karsilik": "yağmur",
+   "emin": true
+  },
+  "غيث|يُغاثُ": {
+   "karsilik": "yağmura kavuşturulmak (IV)",
+   "emin": true
+  }
+ },
+ "kok": {
+  "عند": {
+   "eksik": true,
+   "oneri": "kat, yan; inatçı (anîd)",
+   "gerekce": "عَنِيد (4 token) 'inatçı' anlamı kök karşılığında yok; ör. 'her inatçı zorba' kullanımları"
+  },
+  "عوق": {
+   "eksik": false
+  },
+  "عوم": {
+   "eksik": true,
+   "oneri": "yıl (âm)",
+   "gerekce": "Tek lemma عام 'yıl' (7 token); 9:37, 9:28, 9:126'da 'yıl'. 'yüzme' hiç geçmiyor"
+  },
+  "غبن": {
+   "eksik": false
+  },
+  "غرب": {
+   "eksik": true,
+   "oneri": "batma (güneş); batı (mağrib); karga (gurâb); simsiyah (garâbîb)",
+   "gerekce": "مَغْرِب (10) 'batı' 7:137, 2:258; غُراب karga; غَرابِيب simsiyah — kök karşılığı yalnız 'batma'"
+  },
+  "غرر": {
+   "eksik": false
+  },
+  "غرو": {
+   "eksik": false
+  },
+  "غسق": {
+   "eksik": false
+  },
+  "غصص": {
+   "eksik": false
+  },
+  "غلو": {
+   "eksik": false
+  },
+  "غمر": {
+   "eksik": false
+  },
+  "غمم": {
+   "eksik": true,
+   "oneri": "gam, tasa; bulut (gamâm)",
+   "gerekce": "غَمام (4 token) 'bulut' 25:25, 2:57 — karşılıkta yok"
+  },
+  "غنم": {
+   "eksik": true,
+   "oneri": "davar, koyun sürüsü; ganimet (mağânim), ganimet almak",
+   "gerekce": "مَغانِم (4) 48:19 'ganimet', غَنِمْ (2) 8:41 'ganimet olarak almak' — karşılıkta yok"
+  },
+  "غور": {
+   "eksik": false
+  }
+ }
+}
