@@ -1,4 +1,4 @@
-# T2 — aday havuzu triyaj turu: protokol (TASLAK — başlatma onayı bekliyor)
+# T2 — aday havuzu triyaj turu: protokol (onaylı — md. 56c, 2026-12-06 19:07)
 
 Karar: `notlar/KARARLAR_okuma_sonu.md` md. 56b. Bu tur yalnız **sınıflama** yapar; hiçbir test koşulmaz, hiçbir
 istatistik hesaplanmaz. Payda md. 29(2) gereği **1040**, eşik 0,05 / 1040 = 0,0000481; triyaj paydayı küçültmez

@@ -984,3 +984,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Triyaja giren 877 aday (numaralı 1034 − KAPALI 90 − KAPATILAMAZ 60 [T7] − 1039–1042 [T3] − 1025/1027/1032 [T4 tamam]);
       `betikler/t2_triyaj_girdi.py` → `tablolar/t2_tur/kaynak/` (20 parti). Protokol taslağı `notlar/T2_TRIYAJ_PROTOKOL.md`;
       tur başlatma onayı bekliyor.
+    - **(c) T2 triyaj turu — başlatma onayı (2026-12-06 19:07) — kullanıcı: "evet".** Protokol `notlar/T2_TRIYAJ_PROTOKOL.md` olduğu gibi
+      (taslak ibaresi bu onayla kalkar): 20 parti × 2 bağımsız kodlayıcı (dalga 1: A, dalga 2: B; en çok 20 eşzamanlı), ayrışmalar uyum
+      ajanlarına; κ + taslak örtüşmesi raporlanır; ajanlar ölçüm koşmaz.
