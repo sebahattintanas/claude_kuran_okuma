@@ -31,12 +31,14 @@ gösteriyorsa B ver.
    Örn. `"D · K3 · ◈A: konuşan melekler"`.
 
 ## Girdi
-Her ayette: `ar` (Arapça), `meal` (çalışma çevirisi), `mercek` (okuma kaydının ◇ ve ◈A alanları; bazı ayetlerde yok),
-`birinci_sahis`, ve bağlam için `once` / `sonra` (sûre içinde önceki ve sonraki en çok üç ayet, Arapça ve meal).
+`girdi.json`: `ayetler` listesi ve `metin` sözlüğü. Her ayette: `ar` (Arapça), `meal` (çalışma çevirisi), `mercek` (okuma kaydının ◇ ve ◈A alanları; bazı ayetlerde yok),
+`birinci_sahis`, ve `baglam` (sûre içinde önceki ve sonraki en çok üç ayetin kimlikleri). Ayetin kendisinin ve bağlam ayetlerinin
+Arapçası (`ar`) ve meali (`meal`) `metin` sözlüğündedir (anahtar "S:A"). Mercek ◇'nin ilk 700 karakteri ve ◈A satırıdır.
 
 ## Yalıtım (md. 45h)
-- YALNIZ sana verilen girdi dosyasını ve bu protokolü oku. Proje deposunu (`/home/claude/k`), çalışma kopyasını
-  (`/home/claude/calisma`), `ciktilar/`, `bulgular/`, `notlar/` klasörlerini ve başka bir partinin dosyasını AÇMA.
+- YALNIZ kendi klasöründeki (`/home/claude/p1_tur/<senin klasörün>/`) `girdi.json` ve `PROTOKOL.md` dosyalarını oku. Proje deposunu
+  (`/home/claude/k`), çalışma kopyasını (`/home/claude/calisma`), `ciktilar/`, `bulgular/`, `notlar/` klasörlerini ve başka bir
+  klasörü AÇMA. Çıktını kendi klasörüne `cikti.json` adıyla yaz.
 - Yalnız kendi çıktı dosyanı yaz. Web'de arama yapma.
 - Raporunun sonunda açtığın / okuduğun her dosyanın tam yolunu listele.
 
@@ -48,7 +50,9 @@ Tek bir JSON dosyası:
 Girdideki her ayet ve her `birinci_sahis` kelimesi için bir kayıt olmalı; eksik kayıt bırakma.
 
 ## Sonrası (ajanın işi değil)
-- Uyum: ayrı ikinci ajan, `default_rng([20261206, 1])` ile seçilmiş %15 örneklemi (birinci şahıslı ayetlerden) bağımsız işaretler;
+- Düzen: 23 işaretçi partisi (~95 ayet, sûre bölünmez); her partiyi ayrı ajan yapar.
+- Uyum: `default_rng([20261206, 1])` ile seçilmiş %15 örneklem (342 ayet, 4 parça); her parçayı işaretçilerden ayrı bir ikinci ajan
+  bağımsız işaretler;
   kelime düzeyinde T / D / B Cohen κ. κ ≥ 0,80 → tur geçerli; örneklemdeki anlaşmazlıklar B sayılır. κ < 0,80 → Ek B koşulmaz,
   protokol kullanıcıya döner.
 - Bir ayette en az bir B varsa ayet K1-K3 ölçümünden çıkar (md. 45c). T kelimeleri K1'in çapa kümesine girer; çapa kelimeler kavram
