@@ -558,3 +558,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       - İçerik — parti başına betikle hazırlanan girdi dosyası: ayet başına Arapça, meal (çalışma çevirisi), ◇ ve ◈A (mercek alanı),
         birinci şahıs kelime listesi (kelime no, Arapça biçim, morfoloji etiketi), önceki ve sonraki 3 ayetin Arapçası ve meali.
         Verilmez: ölçüm satırı (›), dikey tablo, çıpa ve esmâ alanları. Kullanıcı: "Evet".
+      - Yalıtım — ajan ayrı klasörde yalnız kendi girdi dosyası ve protokol metniyle çalışır; depo, çalışma kopyası, ciktilar / bulgular /
+        notlar açılmaz; yalnız kendi çıktı dosyası yazılır; uyum denetçisi dosya erişimlerini rapor ettirir, sızıntıda parti yeniden
+        yapılır. Sınır (rapora yazılır): yalıtım talimat + denetimdir, fiziksel duvar değildir. Kullanıcı: "Evet".
+    - 45'in yedi noktası tamam. Sırada: protokol metni (`notlar/PROTOKOL_1P_isaret.md`) + girdi hazırlama betiği → bağımsız denetim →
+      kullanıcı onayıyla tur.
