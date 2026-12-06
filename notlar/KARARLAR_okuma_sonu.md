@@ -1154,3 +1154,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(d) Aday 509 — sûre 24 — kullanıcı: "a".** Seçenekler: (a) md. 66a ilkesi: ana kol sûre 24 dışarıda (58 sûre), duyarlılık 59 sûre;
       sûreler arası birleştirme körlük notundan sonra matematikçi kartıyla ayrıca sorulur · (b) her iki kolda 24 içeride · (c) 509 T2'den
       çıkar (yalnız kontrol korpusu / yeni ön-kayıt). Karar (a).
+    - **(e) Aday 114 — pencere ve eşik — kullanıcı: "b".** Keşif: 8:47–52 ط ب N ق د ب (kayıt "altı farklı" diyor; 5 farklı sınıf) ardından
+      8:53–60 N ×8. Seçenekler: (a) eşikler gözlemden alındığı gibi sabit (6 ayet, ≥5 sınıf; ardından gelen ilk homojen koşunun uzunluğu,
+      sûre içi permütasyon, tek yönlü uzun); ana kol sûre 8 dışarıda (md. 66a ilkesi), duyarlılık içeride · (b) (a) + pencere duyarlılığı
+      5 ayet / ≥4 sınıf ve 7 ayet / ≥6 sınıf, yalnız "betimleme" (Bonferroni ailesine girmez; 1042 ön-kaydındaki k = 3 / 5 emsali) ·
+      (c) 7 ile birleşir, 114 yalnız betimleme. Karar (b). Körlük: 114 için değer hesaplanmadı.
