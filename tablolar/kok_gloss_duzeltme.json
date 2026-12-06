@@ -88,5 +88,743 @@
   "aday": null,
   "karar": "kullanıcı, okuma sonu K3 md. 52m ('B')",
   "tarih": "2026-12-06"
+ },
+ "أتي": {
+  "eski": "gelme, getirme",
+  "yeni": "gelme, getirme; verme, vermek (âtâ, IV)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "آتَى (240 token) 'vermek' anlamında; ör. 23:60 'verdiklerini verirler'"
+ },
+ "أثر": {
+  "eski": "tercih etme, üstün tutma",
+  "yeni": "tercih etme, üstün tutma; iz, eser",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "أَثَر (14 token) 'iz'; ör. 20:84 'izimin üzerindeler', 43:23"
+ },
+ "أخر": {
+  "eski": "geciktirme, sonraya bırakma",
+  "yeni": "geciktirme, sonraya bırakma; son, sonraki (âhir); başka, diğer (âhar)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "آخِر (153) 'son/âhiret' ör. 9:18 'âhiret günü'; آخَر (68) 'diğer, başka'"
+ },
+ "أنس": {
+  "eski": "insan",
+  "yeni": "insan; görmek, sezmek (ânese, IV); alışmak, izin istemek (iste'nese)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "آنَسَ (4 token) 'uzaktan görmek, sezmek' (ör. Mûsâ'nın ateşi görmesi); تَسْتَأْنِسُ 24:27"
+ },
+ "أني": {
+  "eski": "vakit, ân",
+  "yeni": "vakit, ân; kaynar, kızgın (ân, âniye — 55:44, 88:5); kaplar (âniye — 76:15)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "آنِيَة (2) 88:5 'kaynar bir pınar'; آن (1) 'kaynar su' — 'vakit' anlamına girmiyor"
+ },
+ "بأس": {
+  "eski": "şiddet, azap; savaş gücü",
+  "yeni": "şiddet, azap; savaş gücü; ne kötü (bi'se); üzülme (ibtie's)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "بِئْسَ (39 token) yergi fiili 'ne kötü', ör. 2:93, 58:8; تَبْتَئِسْ (2) 'üzülme'"
+ },
+ "برأ": {
+  "eski": "uzak durma, berî olma; yaratma",
+  "yeni": "uzak durma, berî olma; yaratma; iyileştirme (ebrae: hastalıktan kurtarma)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "تُبْرِئُ (3:49, 5:110) 'körü ve alacalıyı iyileştirmek' anlamında; kök karşılığı bunu vermiyor"
+ },
+ "برم": {
+  "eski": "yıpranma, bezginlik",
+  "yeni": "yıpranma, bezginlik; kesin karar verme, sağlamlaştırma (ibrâm)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "أَبْرَمُ ve مُبْرِم (43:79) 'işe kesin karar vermek'; 'yıpranma, bezginlik' hiçbir lemmayı karşılamıyor"
+ },
+ "بغي": {
+  "eski": "iffetsizlik; azgınlık; yakışma, uygun olma (inbiğâ)",
+  "yeni": "iffetsizlik; azgınlık; yakışma, uygun olma (inbiğâ); arama, isteme (ibtiğâ)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "ابْتَغَى (33) ve ابْتِغاء (13), ör. 92:20 'Rabbinin yüzünü aramak'; kök karşılığında 'aramak' yok"
+ },
+ "بني": {
+  "eski": "bina, yapma",
+  "yeni": "bina, yapma; oğul, kız, evlat (ibn, bint, benûn)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "بُنَىّ (77), ابْن (57), بِنْت (12) 'oğul/kız' anlamında; ör. 37:153 'kızları oğullara mı tercih etti'"
+ },
+ "بهم": {
+  "eski": "dilsizlik, belirsizlik",
+  "yeni": "dilsizlik, belirsizlik; behîme: dört ayaklı hayvan, davar",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "tek lemma بَهِيمَة (3) 'davar/hayvan'; 5:1, 22:28, 22:34 'behîmetü'l-en'âm'"
+ },
+ "بيت": {
+  "eski": "ev, mesken",
+  "yeni": "ev, mesken; geceleme, gece baskını (beyât, beyyete)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "بَيات (3) 'gece baskını', بَيَّتَ (3) 'geceleyin tasarlamak', يَبِيتُ (1) 'geceyi geçirmek'; ör. 25:64 'secde ederek geceleyenler'"
+ },
+ "جذذ": {
+  "eski": "parça parça etme, kırıp dökme",
+  "yeni": "parça parça etme, kırıp dökme; kesme, koparma; meczûz: kesilmiş",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مَجْذُوذ 11:108 'ğayra meczûz' = kesintisiz bağış; kök karşılığı kesilme anlamını vermiyor"
+ },
+ "جنح": {
+  "eski": "kanat; yan taraf",
+  "yeni": "kanat; yan taraf; cünâh: günah, vebal, sakınca; cenaha: meyletmek",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "جُناح (24 token) 2:233, 2:282, 4:102 'aleykum cünâh' = size günah/sakınca yok; جَنَحُ 8:61 meyletmek"
+ },
+ "حدد": {
+  "eski": "demir; sınır koyma",
+  "yeni": "demir; sınır koyma; hâdde/yuhâddu: karşı gelmek, düşmanlık etmek; hidâd: keskin",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "حادَّ (2) ve يُحادُّ (2) Allah'a ve Elçisine karşı gelme anlamında (ör. 58:5, 9:63); kök karşılığında yok"
+ },
+ "حرف": {
+  "eski": "kenar, uç; harf",
+  "yeni": "kenar, uç; harf; tahrîf: (sözü) yerinden kaydırıp değiştirmek; teharruf: yön değiştirme",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "يُحَرِّفُ (4 token, en sık lemma) 2:75, 5:41 sözü değiştirme; مُتَحَرِّف 8:16 yön değiştiren"
+ },
+ "حسر": {
+  "eski": "yorgunluk, bitkinlik",
+  "yeni": "yorgunluk, bitkinlik; hasret: pişmanlık, iç yanması, yazıklanma",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "حَسْرَة (7 token, en sık lemma) 35:8, 36:30; حَسْرَتَى 'vah yazık'; kök karşılığı yalnız yorgunluk"
+ },
+ "حصب": {
+  "eski": "çakıl; ateş yakıtı",
+  "yeni": "çakıl; ateş yakıtı; hâsıb: taş savuran rüzgâr/fırtına",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "حاصِب (4 token) taş yağdıran rüzgâr; 67:17, 29:40, 54:34 — 'çakıl; ateş yakıtı' rüzgâr anlamını vermiyor"
+ },
+ "حفو": {
+  "eski": "ihata etme, çevreleme",
+  "yeni": "ihata etme, çevreleme; hafiyy: lütufkâr, ısrarla soran; ihfâ: ısrarla isteme",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "حَفِيّ 19:47 'bana karşı çok lütufkâr', 7:187 'onu biliyormuşsun gibi'; يُحْفِ 47:37 'ısrarla isteyip zorlasaydı' — 'ihata/çevreleme' bunları vermiyor"
+ },
+ "حول": {
+  "eski": "çevirme, değiştirme",
+  "yeni": "çevirme, değiştirme; havl: çevre, etraf; hâle: araya girmek; hîle: çare",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "en sık lemma حَوْل (17) 'çevre' (2:17, 46:27); حالَ (3) araya girme, حِيلَة (1) çare — 'çevirme, değiştirme' yalnız تَحْوِيل/حِوَل'i karşılıyor"
+ },
+ "خلص": {
+  "eski": "arıtma, hâlis kılma (ihlâs)",
+  "yeni": "arıtma, hâlis kılma (ihlâs); has, mahsus olma; kendine has kılma (hâlisa, istahlasa)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "خالِصَة 2:94, 6:139, 33:50'de 'yalnız ...a ait, mahsus' anlamında; أَسْتَخْلِصْ 12:54 'kendime has kılayım'"
+ },
+ "خلف": {
+  "eski": "ayrılığa düşme; ardından gelme",
+  "yeni": "ayrılığa düşme; ardından gelme; arka, geri (half); sözünden caymak (ihlâf); halef, halife",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "خَلْف (22) 'arka', أَخْلَفُ (14) 9:77 'sözü tutmamak', خَلِيفَة (9) 'halife'; kök karşılığı bunları vermiyor"
+ },
+ "خيل": {
+  "eski": "hayal, gözde canlanma",
+  "yeni": "hayal, gözde canlanma; at(lar) (hayl); kendini beğenip böbürlenen (muhtâl)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "خَيْل (5) 8:60 'atlar', مُخْتال (3) 57:23 'böbürlenen'; kök karşılığı yalnız يُخَيَّلُ'yu (20:66) karşılıyor"
+ },
+ "ذهب": {
+  "eski": "gitme, götürme",
+  "yeni": "gitme, götürme; zeheb: altın",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "ذَهَب lemması (8 token) 'altın' anlamında; kök karşılığı yalnız gitme/götürme veriyor"
+ },
+ "ربو": {
+  "eski": "artma, kabarma; ribâ",
+  "yeni": "artma, kabarma; ribâ; rabbâ: yetiştirmek, büyütmek; rabve: tepe, yüksek yer",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "رَبَّيَ (2; 26:18 'seni çocukken yetiştirmedik mi') ve رَبْوَة (2) anlamları karşılanmıyor"
+ },
+ "رحل": {
+  "eski": "göç, yolculuk",
+  "yeni": "göç, yolculuk; rahl: yük, eşya, heybe",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "رَحْل (3; 12:62, 12:70) 'yük/eşya' anlamında; kök karşılığı yalnız göç/yolculuk"
+ },
+ "رعي": {
+  "eski": "otlatma, güdme",
+  "yeni": "otlatma, güdme; gözetme, riayet etme",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "رَاعِي 'emanetleri gözetenler' (23:8, 70:32) ve رِعَايَة 'riayet' (57:27) otlatma/güdme değil gözetme anlamında"
+ },
+ "رفق": {
+  "eski": "dayanak, yaslanılacak yer (murtafak); arkadaş (refîk); dirsek (mirfak)",
+  "yeni": "dayanak, yaslanılacak yer (murtafak); arkadaş (refîk); dirsek (mirfak); mirfak: kolaylık, yararlanılacak şey",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مِرْفَق 18:16'da 'işinizde size kolaylık hazırlar' anlamında; karşılıkta yalnız 'dirsek' var"
+ },
+ "رقب": {
+  "eski": "gözetme, kollama",
+  "yeni": "gözetme, kollama; rakabe: boyun; köle (azat edilecek)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "en sık lemma رَقَبَة (7) 9:60, 2:177'de köle/boyun anlamında; gözetme ile karşılanmıyor"
+ },
+ "رهق": {
+  "eski": "yük bindirme, sürükleme",
+  "yeni": "yük bindirme, sürükleme; bürüme, kaplama; azgınlık (reheq)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "en sık lemma يَرْهَقُ (5) 80:41, 10:26, 68:43'te 'karartı/zillet bürür, kaplar' anlamında; رَهَق 72:6'da azgınlık"
+ },
+ "رود": {
+  "eski": "isteme, dileme",
+  "yeni": "isteme, dileme; râvede: (birinin) gönlünü çelmeye çalışmak, ayartmak; ruveyd: mühlet, yavaşça",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "رَاوَدَ (7) Yûsuf kıssasında (12:23 vb.) ayartma girişimi; رُوَيْد 86:17 az mühlet"
+ },
+ "زجر": {
+  "eski": "azarlama",
+  "yeni": "azarlama; haykırış (zecre); caydırma (muzdecer)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "زَجْرَة 37:19, 79:13'te 'tek bir haykırış'; مُزْدَجَر 54:4'te caydırma"
+ },
+ "زكو": {
+  "eski": "arınma, temizlik",
+  "yeni": "arınma, temizlik; zekât (arındırıcı mal hakkı)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "زَكاة (32 token) 'zekât' anlamında; 2:110 'zekâtı verin'. 'arınma, temizlik' bu teknik anlamı vermiyor."
+ },
+ "سأل": {
+  "eski": "isteme, dileme",
+  "yeni": "isteme, dileme; sorma, soru",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "سَأَلَ (96) çoğunlukla 'sormak'; 102:8 'sorulacaksınız', 7:163 'sor'; يَتَساءَلُ 'soruşmak'. 'isteme, dileme' bunu vermiyor."
+ },
+ "سجل": {
+  "eski": "tomar, dürülmüş sayfa",
+  "yeni": "tomar, dürülmüş sayfa; siccîl: pişmiş balçıktan taş",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "سِجِّيل (3 token) 15:74, 105:4, 11:82 'balçıktan pişmiş taş'; 'tomar' yalnız سِجِلّ (1)."
+ },
+ "سحت": {
+  "eski": "kökünü kazıma, helâk etme",
+  "yeni": "kökünü kazıma, helâk etme; suht: haram kazanç",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "سُحْت (3 token) 5:42, 5:62 'haram yemek'; 'kökünü kazıma' yalnız يُسْحِتَ (20:61)."
+ },
+ "سخر": {
+  "eski": "boyun eğdirme",
+  "yeni": "boyun eğdirme; alay etme (sahira, sâhir, sıhriyy)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "سَخِرَ (7) 2:212 'alay ederler'; سِخْرِيّ, ساخِر, يَسْتَسْخِرُ da alay anlamında; 'boyun eğdirme' bunu vermiyor."
+ },
+ "سطر": {
+  "eski": "satır, yazma; esâtîr (masallar)",
+  "yeni": "satır, yazma; esâtîr (masallar); musaytir: zorlayıcı hükümran, denetleyici",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مُصَيْطِر (2 token; 88:22, 52:37) 'satır/yazma' anlamıyla karşılanmıyor"
+ },
+ "سعر": {
+  "eski": "alevlenme, saîr",
+  "yeni": "alevlenme, saîr; su'ur: çılgınlık, delilik (ya da alevler)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "سُعُر (2 token; 54:24, 54:47) 'sapıklık ve delilik' bağlamında; kök karşılığı yalnız alevlenmeyi veriyor"
+ },
+ "سعي": {
+  "eski": "çaba",
+  "yeni": "çaba; sa'y: koşma, hızla yürüme",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "سَعَى (20 token) ve سَعْي; 37:102 'koşup yürüyecek çağ', 2:260 'koşarak gelirler' — 'çaba' koşma anlamını vermiyor"
+ },
+ "سكن": {
+  "eski": "sükûn; mesken, konut",
+  "yeni": "sükûn; mesken, konut; miskin: yoksul, düşkün; meskenet: düşkünlük; sikkîn: bıçak",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مِسْكِين en sık lemma (23 token; 2:184, 9:60 'yoksul'); سِكِّين (12:31 bıçak) da karşılanmıyor"
+ },
+ "سوي": {
+  "eski": "düzenleme, denk kılma",
+  "yeni": "düzenleme, denk kılma; istivâ: kurulma, yerleşme, yönelme; olgunlaşma; sevâ': eşit, bir",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "اسْتَوَى (33 token) 'arşa kurulma/göğe yönelme' ve 28:14'te 'olgunlaşma', 40:58'de 'eşit olma'; sevâ' (27) 'eşit, aynı' (45:21). 'düzenleme, denk kılma' yalnız سَوَّى'yı karşılıyor."
+ },
+ "شعر": {
+  "eski": "şair; farkında olma",
+  "yeni": "şair; farkında olma; şeâir: nişanlar, alametler; şiir (şi'r)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "شَعائِر (4 token; ör. 2:158, 5:2 'Allah'ın şeâiri') nişan/alamet anlamında, kök karşılığında hiç yok."
+ },
+ "صبو": {
+  "eski": "çocuk",
+  "yeni": "çocuk; çocuk; meyletme, yönelme (sabâ)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "أَصْبُ lemması 12:33 'onlara meyleder(im)' anlamında; 'çocuk' bunu vermiyor"
+ },
+ "ضرع": {
+  "eski": "yalvarma, tazarru",
+  "yeni": "yalvarma, tazarru; darî': dikenli bir bitki",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "ضَرِيع lemması (88:6) 'dikenli bitki' anlamında; yalvarma anlamı yok"
+ },
+ "طرف": {
+  "eski": "uç, kenar",
+  "yeni": "uç, kenar; tarf: bakış, göz",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "طَرْف (6 token) 'bakış' anlamında: 37:48, 38:52, 55:56 kâsırâtü't-tarf; 14:43, 42:45"
+ },
+ "طلق": {
+  "eski": "salıverme, boşama",
+  "yeni": "salıverme, boşama; intilâk: yola koyulmak, gitmek",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "انطَلَقَ (9 token, en sık lemma) 'gitmek, yola koyulmak' anlamında: 77:29, 18:77"
+ },
+ "طوف": {
+  "eski": "dolaşma, tavaf",
+  "yeni": "dolaşma, tavaf; tâife: topluluk, bölük; tûfân: tufan",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "طائِفَة (19 token, en sık lemma) 'topluluk/bölük': 28:4, 3:72; طُوفان (2) tufan"
+ },
+ "ظلل": {
+  "eski": "sürüp gitme, olmayı sürdürme",
+  "yeni": "sürüp gitme, olmayı sürdürme; zıll: gölge; zulle: gölgelik, bulut",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "ظِلّ (14 token, en sık lemma) 'gölge': 25:45, 16:48; ظَلَّلْ 7:160 gölgelendirmek; ظُلَّة (5)"
+ },
+ "عرف": {
+  "eski": "tanıma",
+  "yeni": "tanıma; ma'rûf: bilinen iyilik, örfe uygun olan; a'râf: yüksek sırtlar; itiraf",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "en sık lemma مَعْرُوف (35) 'tanıma' ile verilmiyor; أَعْراف 7:46 yüksek yer; اعْتَرَفُ 9:102 itiraf"
+ },
+ "عشر": {
+  "eski": "on",
+  "yeni": "on; topluluk (ma'şer), aşiret/yakın akraba (aşîre)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مَعْشَر (3) 6:128, 55:33 'cin ve insan topluluğu'; عَشِيرَت (3) aşiret — 'on' bunları vermiyor"
+ },
+ "علم": {
+  "eski": "bilme",
+  "yeni": "bilme; âlem: varlıklar âlemi, dünyalar; alâmet, işaret",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "عالَم (73) 'âlemler' anlamı 'bilme' ile verilmiyor; أَعْلام (2) dağlar, عَلامَة (1) işaret"
+ },
+ "عمم": {
+  "eski": "amca; genel",
+  "yeni": "amca; genel; hala (amme)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "عَمَّة (3) 4:23, 33:50 'halalarınız' — 'amca; genel' hala anlamını vermiyor"
+ },
+ "عند": {
+  "eski": "kat, yan",
+  "yeni": "kat, yan; kat, yan; inatçı (anîd)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "عَنِيد (4 token) 'inatçı' anlamı kök karşılığında yok; ör. 'her inatçı zorba' kullanımları"
+ },
+ "عوم": {
+  "eski": "yüzme",
+  "yeni": "yüzme; yıl (âm)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "Tek lemma عام 'yıl' (7 token); 9:37, 9:28, 9:126'da 'yıl'. 'yüzme' hiç geçmiyor"
+ },
+ "غرب": {
+  "eski": "batma (güneş)",
+  "yeni": "batma (güneş); batma (güneş); batı (mağrib); karga (gurâb); simsiyah (garâbîb)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مَغْرِب (10) 'batı' 7:137, 2:258; غُراب karga; غَرابِيب simsiyah — kök karşılığı yalnız 'batma'"
+ },
+ "غمم": {
+  "eski": "gam, boğucu tasa",
+  "yeni": "gam, boğucu tasa; gam, tasa; bulut (gamâm)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "غَمام (4 token) 'bulut' 25:25, 2:57 — karşılıkta yok"
+ },
+ "غنم": {
+  "eski": "davar, koyun sürüsü",
+  "yeni": "davar, koyun sürüsü; davar, koyun sürüsü; ganimet (mağânim), ganimet almak",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مَغانِم (4) 48:19 'ganimet', غَنِمْ (2) 8:41 'ganimet olarak almak' — karşılıkta yok"
+ },
+ "فأي": {
+  "eski": "bakma, yönelme",
+  "yeni": "bakma, yönelme; fie: topluluk, bölük, grup",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "Tek lemmalar فِئَة (8) ve فِئَت (1) \"topluluk\" anlamında (8:16, 4:88, 18:43); \"bakma, yönelme\" bunu vermiyor."
+ },
+ "فتل": {
+  "eski": "bükme, ip",
+  "yeni": "bükme, ip; fetîl: çekirdek yarığındaki ince iplik; kıl kadar (en az miktar)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "Tek lemma فَتِيل (3) 4:49, 4:77, 17:71'de \"kıl kadar (haksızlık)\" anlamında; \"bükme, ip\" bu kullanımı vermiyor."
+ },
+ "فرط": {
+  "eski": "ifrât, aşırıya gitme",
+  "yeni": "ifrât, aşırıya gitme; tefrît: ihmal etmek, kusur etmek",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "En sık lemma فَرَّط (5) 12:80, 6:61, 39:56'da \"kusur etmek, ihmal etmek\" anlamında; \"ifrât, aşırıya gitme\" bunun tersidir."
+ },
+ "فرغ": {
+  "eski": "boşalma, bitirme",
+  "yeni": "boşalma, bitirme; ifrâğ: dökmek, akıtmak",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "En sık lemma أَفْرِغْ (3) 2:250 ve 18:96'da \"(sabır/erimiş bakır) dökmek\" anlamında; \"boşalma, bitirme\" bunu vermiyor."
+ },
+ "قتر": {
+  "eski": "kısma, sıkı tutma (katr)",
+  "yeni": "kısma, sıkı tutma (katr); kısma, sıkı tutma; karartı, toz-duman (katara)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "قَتَرَة 80:41 'onları bir karartı kaplar'; قَتَر da yüzü kaplayan kara toz anlamında — kök karşılığı karartı anlamını hiç vermiyor"
+ },
+ "قتل": {
+  "eski": "öldürme",
+  "yeni": "öldürme; öldürme; savaşma, çarpışma (mukâtele, kıtâl)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "قاتَلَ 41 token + قِتال 10 token: 2:246, 4:75 'savaşmak' — kök karşılığı yalnız öldürme"
+ },
+ "قدم": {
+  "eski": "öne geçme",
+  "yeni": "öne geçme; öne geçme; ayak (kadem); eski (kadîm)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "قَدَم 8 token 'ayak' (ayakları sağlamlaştırma vb.), قَدِيم 3 token 'eski' — kök karşılığında yok"
+ },
+ "قرن": {
+  "eski": "nesil, çağ; birbirine bağlama (mukarren)",
+  "yeni": "nesil, çağ; birbirine bağlama (mukarren); nesil, çağ; birbirine bağlama; yakın arkadaş, yoldaş (karîn)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "قَرِين 7 token, 37:51 'benim bir yakın arkadaşım vardı' — yoldaş anlamı kök karşılığında yok"
+ },
+ "قنع": {
+  "eski": "kanaat etme; el açma",
+  "yeni": "kanaat etme; el açma; başını dikme, baş kaldırarak bakma (muqni')",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مُقْنِعِي lemması 14:43'te 'başlarını dikmiş' anlamında; mevcut karşılık (kanaat, el açma) bunu vermiyor"
+ },
+ "كفر": {
+  "eski": "inkâr, nankörlük",
+  "yeni": "inkâr, nankörlük; örtme, (günahları) örtüp silme; keffâret",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "كَفَّرَ (14 token, ör. 'kötülüklerinizi örteriz') ve كَفّارَة (3) 'örtme/silme, keffâret' anlamında; 'inkâr, nankörlük' bunu vermiyor"
+ },
+ "لحد": {
+  "eski": "sapma, ilhâd; lahit",
+  "yeni": "sapma, ilhâd; lahit; mültehad: sığınak, sığınılacak yer",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مُلْتَحَد (2 token) 'sığınak' anlamında; mevcut karşılık (sapma, lahit) bunu vermiyor (18:27, 72:22)"
+ },
+ "مرج": {
+  "eski": "salıverme, birbirine katma; karışıklık",
+  "yeni": "salıverme, birbirine katma; karışıklık; mercan; mârij: alev, dumansız ateş",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مَرْجان (2 token, 55:22) 'mercan', مارِج (55:15) 'alev' anlamında; mevcut karşılık bunları vermiyor"
+ },
+ "مرد": {
+  "eski": "azgınlık, merîd",
+  "yeni": "azgınlık, merîd; mümerred: düzlenmiş, pürüzsüz (cam); merede: alışıp direnmek",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مُمَرَّد (27:44) 'camdan düz/cilalı' ve مَرَدُ (9:101) 'iki yüzlülükte direnmek/alışmak' azgınlık anlamını vermiyor"
+ },
+ "مطو": {
+  "eski": "uzatma, mühlet",
+  "yeni": "uzatma, mühlet; temettî: gerinerek, çalım satarak yürüme",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "tek lemma يَتَمَطَّى (75:33 'çalım satarak ailesine gitti'); 'uzatma, mühlet' bu anlamı vermiyor"
+ },
+ "مهد": {
+  "eski": "beşik, döşek",
+  "yeni": "beşik, döşek; döşeyip hazırlama, yer yapma (mehhede, temhîd)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "مَهَّد (74:14 'önünü döşeyip düzledim'), يَمْهَدُ, تَمْهِيد; 'beşik, döşek' fiil anlamını vermiyor"
+ },
+ "نبأ": {
+  "eski": "haber",
+  "yeni": "haber; nebî: peygamber; nübüvvet",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "نَبِيّ (72 token, 3:84, 2:248) ve نُبُوَّة; 'haber' peygamber anlamını vermiyor"
+ },
+ "نجو": {
+  "eski": "kurtulma, kurtarma",
+  "yeni": "kurtulma, kurtarma; necvâ: gizli konuşma, fısıldaşma",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "نَجْوَى (11 token, 58:7 'üç kişinin gizli konuşması'), تَناجَيْ, ناجَيْ, نَجِيّ; 'kurtulma' bu anlamı vermiyor"
+ },
+ "نشط": {
+  "eski": "canlanma, neşât",
+  "yeni": "canlanma, neşât; neşt: düğüm çözer gibi çekip çıkarma",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "tek kullanım 79:2 نَشْط/ناشِطَة 'hızla çözüp çıkaranlara'; 'canlanma' bu anlamı vermiyor"
+ },
+ "نظر": {
+  "eski": "bakma; mühlet verme",
+  "yeni": "bakma; mühlet verme; bekleme (intizâr): beklemek, bekleyen",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "يَنتَظِرُ (8) ve مُنتَظِر (6) 'beklemek' anlamında; 11:122 'Bekleyin; biz de bekliyoruz', 10:20"
+ },
+ "نفل": {
+  "eski": "fazladan verilen, nafile",
+  "yeni": "fazladan verilen, nafile; enfâl: ganimet(ler)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "أَنفال lemması 8:1 'Sana ganimetleri soruyorlar' — ganimet anlamı kök karşılığında yok"
+ },
+ "نهر": {
+  "eski": "ırmak",
+  "yeni": "ırmak; nehâr: gündüz; nehr: azarlama",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "نَهار (50 token) 'gündüz', 24:44 'Allah gece ile gündüzü çevirir'; تَنْهَرْ (2) 'azarlama' (93:10)"
+ },
+ "وتر": {
+  "eski": "ard arda gelme; tek sayı, vitir",
+  "yeni": "ard arda gelme; tek sayı, vitir; eksiltmek, mahrum bırakmak (yetira)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "يَتِرَ (47:35 'işlerinizi asla eksiltmez') anlamı kök karşılığında yok"
+ },
+ "ودد": {
+  "eski": "sevgi, meveddet",
+  "yeni": "sevgi, meveddet; istemek, arzulamak (vedde)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "en sık lemma وَدَّ (17) 'istemek/temenni etmek' anlamında (2:266, 3:30); 'sevgi' bunu vermiyor"
+ },
+ "ودي": {
+  "eski": "vâdi",
+  "yeni": "vâdi; diyet, kan bedeli (diye)",
+  "aday": null,
+  "karar": "kullanıcı, O9 md. 54o ('B': Claude 82 öneriyi okudu)",
+  "tarih": "2026-12-06",
+  "kaynak": "ajan turu O9",
+  "gerekce": "دِيَة (4:92) anlamı 'vâdi' karşılığında hiç yok"
  }
 }

@@ -806,4 +806,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kararı n=57, uyum 0,965, κ = 0,916; lemma karşılığı n=273, ortak içerik kelimesi %97,1, Jaccard ort. 0,705. Claude örneklemi: 40 ajan
       karşılığı okundu, yanlış yok. Yalıtım notu: ornek_1 ajanı /tmp'deki ortak çalışma klasöründe ornek_4'ün betiğinin ilk satırlarını
       gördüğünü bildirdi (farklı partiler — parti_03 / parti_21; kendi referansı değil; kullanmadığını söyledi); öz-bildirim. Aynı model ailesi.
+    - **(o) 82 kök önerisi — kullanıcı: "B".** Claude 82 öneriyi okudu; 81'i aynen, أني düzeltilerek ('kaynar' tek başına eksikti: آنِيَة lemması
+      76:15'te 'kaplar', 88:5'te 'kaynar' — ikisi de yazıldı) kok_turkce'ye eklendi (yeni = 'eski; öneri'); eski değerler ve ajan gerekçeleri
+      `kok_gloss_duzeltme.json`'da. O9 TAMAM.
 
