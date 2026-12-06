@@ -579,3 +579,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         dikey, 'z=', 'okuyucu kararı', '▸', '§4.3', 'ilahi' geçen cümleler atılır; '(ölçüm …)' parantezleri silinir (süzgeç ◇'nin 700
         karakter sınırından ÖNCE). Atılan cümle 20.692 (tekrarlı sayım; örneklem dosyaları dahil); süzgeç sonrası boş kalan mercek 2 ayet
         (merceksiz toplam 7).
+      - Soru 5a — parti_03'ün bölünmesi — kullanıcı: "Evet" → büyük birleşme kuralı kaldırıldı (n + sûre > 95·1,25 ise parti kapanır).
+        Sonuç 25 parti (Mâide / En'âm ayrıldı; yan etki olarak Meryem / Tâhâ da ayrıldı); en büyük girdi ~400 KB.

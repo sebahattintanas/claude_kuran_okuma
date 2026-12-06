@@ -62,7 +62,7 @@ assert len(BIR) == 2275 and sum(len(v) for v in BIR.values()) == 4877 and (7, 19
 sure_say = collections.Counter(s for s, a in BIR)
 parti, cur, n = [], [], 0
 for s in sorted(sure_say):
-    if cur and n + sure_say[s] > 95 * 1.25 and n >= 95 * 0.6:
+    if cur and n + sure_say[s] > 95 * 1.25:                          # md. 45i soru 5a: büyük birleşme yok
         parti.append(cur); cur, n = [], 0
     cur.append(s); n += sure_say[s]
     if n >= 95: parti.append(cur); cur, n = [], 0
