@@ -1,0 +1,838 @@
+{
+ "_meta": {
+  "karar": "KARARLAR md. 55e (ayıklama)",
+  "kaynak": "yamalar/ariza_*, bekleyen_* — \"tam okuma sonu\" satırları, tekilleştirilmiş",
+  "tersine_grup": 166,
+  "meal_karsilik_secimi": 157,
+  "not": "'meal karşılık farkı kararları' (364) karar_meal kopyası — E2'de çözüldü; 'bölüm denetimi', 'esma_kayit', 'söz/tırnak' türleri meal değil (D bölümü / esmâ)"
+ },
+ "tersine": {
+  "aldat-": [
+   "'yaxde'ûke', 'ğarra'"
+  ],
+  "an-": [
+   "'zikr' / 'zkur', 'zkurû'",
+   "'zikr' / 'zkurû'"
+  ],
+  "anne": [
+   "'umm' (أمم) / 'vâlide' (ولد)"
+  ],
+  "ara-": [
+   "'ebteğî', 'ebğî', 'tebteğiye'"
+  ],
+  "arka": [
+   "'dubur', 'xalf'"
+  ],
+  "at-": [
+   "'nbiz', 'rameyte', 'ramâ'"
+  ],
+  "azgınlık": [
+   "'bağy', 'tuğyân', 'ğayy'",
+   "'bağy', 'ğayy'"
+  ],
+  "açık": [
+   "'cehr' (جهر), 'zâhir' (ظهر)",
+   "'mebsûtatân' (بسط) / 'mubîn' (بين)"
+  ],
+  "aşırı git-": [
+   "'ta'tedû' (عدو) / 'teğlû' (غلو)"
+  ],
+  "bağla-": [
+   "''aqqad' (عقد) / 'vâsaqa' (وثق)"
+  ],
+  "bağışlayan": [
+   "'ğafûr', 'ğâfir'"
+  ],
+  "başka": [
+   "'dûn', 'âxar', 'ğayr'",
+   "'dûn', 'ğayr'",
+   "'âxar' / 'dûn' / 'ğayr'",
+   "'âxar' / 'ğayr'",
+   "'âxar', 'ğayr'"
+  ],
+  "benzer": [
+   "'misl' (مثل), 'muştebih' (شبه)"
+  ],
+  "bir": [
+   "'ehad' (أحد) / 'vâhid', 'vâhide' (وحد)",
+   "'ehad' (أحد), 'vâhid' (وحد)",
+   "'ehad' (أحد), 'vâhid', 'vâhide' (وحد)",
+   "'ehad' / 'vâhide'"
+  ],
+  "boşa çık-": [
+   "'batale', 'habitat'"
+  ],
+  "bulut": [
+   "'sehâb', 'ğamâm'"
+  ],
+  "büyük": [
+   "''azîm' (عظم), 'ekber' (كبر)",
+   "''azîm', 'kebîr'"
+  ],
+  "büyüklen-": [
+   "'stekberû', 'testekbirûn', 'tetekebbera'",
+   "'stekberû', 'testekbirûn', 'tetekebbera', 'yestekbirûne', 'yetekebberûn'",
+   "'stekberû', 'testekbirûn', 'tetekebbera', 'yetekebberûn'",
+   "'stekberû', 'tetekebbera'"
+  ],
+  "bırak-": [
+   "'neze', 'teraktum', 'zer'",
+   "'neze', 'teraktum', 'zer', 'zerû'",
+   "'nezera', 'terku', 'tezeru', 'yezere', 'yezeru', 'zerû'",
+   "'nezera', 'terku', 'tezeru', 'yezere', 'zerû'",
+   "'teraktum', 'zer'"
+  ],
+  "ceza": [
+   "''iqâb' (عقب) / 'cezâ'' (جزي)"
+  ],
+  "daha yakın": [
+   "'aqrab' (قرب) / 'ednâ' (دنو)"
+  ],
+  "delil": [
+   "'beyyine', 'sultân'"
+  ],
+  "deniz": [
+   "'bahr', 'yemm'"
+  ],
+  "denk": [
+   "''adl' (عدل) / 'misl' (مثل)"
+  ],
+  "destekle-": [
+   "''azzertum' (عزر) / 'eyyedtu' (أيد)",
+   "'eyyede', 'eyyedeke', 'mumidd'",
+   "'eyyede', 'mumidd'"
+  ],
+  "deve": [
+   "'cemel', 'nâqa'"
+  ],
+  "din": [
+   "'dîn', 'mille'"
+  ],
+  "dirilt-": [
+   "'ahyeynâ' (حيي), 'yeb'asu' (بعث)",
+   "'yub'asûn', 'yuhyî'"
+  ],
+  "dokun-": [
+   "'lâmestumu' (لمس) / 'tusîbe' (صوب)",
+   "'lâmestumu' (لمس) / 'tusîbe' (صوب) / 'yemessenne' (مسس)",
+   "'messekum', 'tusîbenne'"
+  ],
+  "dosdoğru": [
+   "'mustaqîm', 'musteqîm', 'qiyem'"
+  ],
+  "doğru": [
+   "'sevâ'' (سوي) / 'sâdiq' (صدق)"
+  ],
+  "dön-": [
+   "''ud', 'hudnâ', 'ne'ûde', 'nqalebû', 'raca'a', 'te'ûdu', 'te'ûdûn'",
+   "''ud', 'hudnâ', 'ne'ûde', 'nqalebû', 'raca'a', 'te'ûdu', 'te'ûdûn', 'yerci'ûn'",
+   "''ud', 'ne'ûde', 'nqalebû', 'raca'a', 'te'ûdu', 'te'ûdûn'",
+   "''ud', 'ne'ûde', 'nqalebû', 'te'ûdu', 'te'ûdûn'",
+   "''âde' (عود) / 'tenqalibû' (قلب) / 'yertedde' (ردد)",
+   "'tenqalibû' (قلب) / 'yertedde' (ردد)"
+  ],
+  "döndürül-": [
+   "'ruddû' (ردد), 'tu'fekûn' (أفك), 'yurce'ûn' (رجع)",
+   "'ruddû' (ردد), 'yurce'ûn' (رجع)"
+  ],
+  "dönüş": [
+   "'masîr' / 'merci''"
+  ],
+  "düş-": [
+   "'veqa'a', 'xarra'"
+  ],
+  "düşmanlık": [
+   "''adâve' / ''udvân'"
+  ],
+  "düşün-": [
+   "'tetefekkerûn', 'tetezekkerûn'",
+   "'tetefekkerûn', 'tetezekkerûn', 'tezekkerûn'",
+   "'tezekkerûn', 'yetefekkerû', 'yetefekkerûn', 'yezzekkerûn'",
+   "'tezekkerûn', 'yetefekkerûn', 'yezzekkerûn'"
+  ],
+  "ekin": [
+   "'hars' (حرث), 'zer'' (زرع)"
+  ],
+  "elçi": [
+   "'mursel', 'rasûl'"
+  ],
+  "en güzel": [
+   "'ahsen', 'husnâ'"
+  ],
+  "eriş-": [
+   "'yebluğa', 'yusîbu'"
+  ],
+  "eş": [
+   "'sâhibe' (صحب), 'zevc' (زوج)"
+  ],
+  "gazap et-": [
+   "'saxita' (سخط) / 'ğadibe' (غضب)"
+  ],
+  "gece": [
+   "'leyl', 'leyle'"
+  ],
+  "gel-": [
+   "'ci'te', 'câ'a', 'câ'e', 'câ'et', 'câ'û' (جيأ) / 'hadara' (حضر) / 'te'âlev' (علو) / 'ye'tû' (أتي)",
+   "'ci'te', 'câ'e', 'câ'et', 'te'tiye', 'te'tî', 'ye'tiye', 'ye'tiyenne', 'ye'tî', 'âtiyenne'",
+   "'ci'te', 'câ'e', 'câ'et', 'te'tiye', 'ye'tiye', 'ye'tiyenne', 'ye'tî', 'âtiyenne'",
+   "'ci'te', 'câ'e', 'câ'et', 'ye'tiye', 'ye'tiyenne', 'ye'tî', 'âtiyenne'",
+   "'ci'te', 'câ'e', 'câ'et', 'ye'tiyenne', 'ye'tî', 'âtiyenne'",
+   "'ci'tum', 'câ'a', 'câ'e', 'câ'eke', 'câ'et', 'câ'ûke', 'etet', 'etâ', 'i'tinâ', 'te'tî', 'ye'ti', 'ye'tî'",
+   "'ci'tum', 'câ'a', 'câ'e', 'câ'eke', 'câ'et', 'câ'ûke', 'etet', 'etâ', 'i'tinâ', 'te'tî', 'ye'tî'",
+   "'câ'a' (جيأ) / 'te'tî', 'ye'tî' (أتي)",
+   "'câ'a', 'câ'e', 'câ'eke', 'câ'et', 'câ'ûke', 'etet', 'etâ', 'i'tinâ', 'te'tî', 'ye'tî'",
+   "'câ'a', 'câ'e', 'câ'eke', 'câ'et', 'câ'ûke', 'etet', 'etâ', 'te'tî', 'ye'tî'",
+   "'câ'a', 'câ'e', 'câ'et' / 'ye'tû'",
+   "'câ'a', 'câ'e', 'câ'et', 'câ'û' (جيأ) / 'hadara' (حضر) / 'te'âlev' (علو) / 'ye'tû' (أتي)",
+   "'câ'a', 'câ'e', 'câ'et', 'câ'û' / 'te'âlev' / 'ye'tû'",
+   "'câ'a', 'câ'e', 'câ'et', 'câ'û' / 'ye'tû'",
+   "'câ'a', 'câ'eke', 'câ'et', 'câ'ûke', 'etet', 'etâ', 'te'tî', 'ye'tî'",
+   "'câ'e', 'câ'et', 'ye'tiyenne', 'ye'tî', 'âtiyenne'",
+   "'câ'e', 'câ'et', 'ye'tiyenne', 'âtiyenne'",
+   "'câ'e', 'âtiyenne'"
+  ],
+  "getir-": [
+   "'câ'e' (جيأ) / 'ye'tiye', 'ye'tî' (أتي)",
+   "'câ'e' (جيأ) / 'ye'tiye', 'ye'tî', 'ye'tû' (أتي)"
+  ],
+  "geçimlik": [
+   "'me'âyiş', 'metâ''"
+  ],
+  "gider-": [
+   "'yekşifu' (كشف), 'yuzhib' (ذهب)"
+  ],
+  "gir-": [
+   "'dexalet', 'dxulu', 'dxulû', 'udxulu', 'yedxulû', 'yedxulûne', 'yelice'",
+   "'dexalet', 'dxulû', 'udxulu', 'yedxulû', 'yedxulûne', 'yelice'",
+   "'dexalet', 'dxulû', 'yedxulû', 'yedxulûne', 'yelice'",
+   "'dexalet', 'dxulû', 'yedxulûne', 'yelice'"
+  ],
+  "gizle-": [
+   "'eserrû' (سرر) / 'tuxfûne' (خفي)",
+   "'eserrû' (سرر) / 'tuxfûne' (خفي) / 'nektum', 'tektumû', 'yektumû' (كتم)",
+   "'eserrû' (سرر) / 'tuxfûne' (خفي) / 'tektumû', 'yektumû' (كتم)",
+   "'eserrû' (سرر) / 'tuxfûne' (خفي) / 'yektumû' (كتم)"
+  ],
+  "gizli": [
+   "'bâtin' (بطن), 'sirr' (سرر)"
+  ],
+  "gönder-": [
+   "'be'asa', 'be'asnâ' (بعث) / 'erselnâ' (رسل)",
+   "'be'asnâ', 'erselnâ', 'ersil', 'nursilenne', 'ursile', 'ursiltu', 'yeb'asenne', 'yursilu'",
+   "'be'asnâ', 'erselnâ', 'ersil', 'nursilenne', 'ursile', 'ursiltu', 'yursilu'",
+   "'be'asnâ', 'erselnâ', 'ersil', 'ursile', 'ursiltu', 'yursilu'",
+   "'erselne', 'erselnâ', 'nursilu', 'yursilu' (رسل), 'yeb'ase' (بعث)"
+  ],
+  "gör-": [
+   "'ebsara', 'erâ', 'nerâ', 'ra'a', 'ra'â', 're'eyte', 'terâ', 'yerav', 'yerev'",
+   "'nerâ', 'raev', 'teravne', 'terâ', 'yerev', 'yerâ', 'yubsirûn', 'yubsirûne'",
+   "'nerâ', 'raev', 'teravne', 'terâ', 'yerev', 'yerâ', 'yubsirûne'"
+  ],
+  "göz": [
+   "''ayn', 'basar'"
+  ],
+  "günah": [
+   "'cunâh' (جنح) / 'ism' (أثم) / 'zenb' (ذنب)",
+   "'ism' (أثم), 'zenb' (ذنب)",
+   "'ism' / 'zenb'",
+   "'ism', 'zenb'"
+  ],
+  "güç": [
+   "'rîh', 'şevke'"
+  ],
+  "güçlü": [
+   "''azîz', 'qavî'"
+  ],
+  "haber ver-": [
+   "'nebbi'û', 'yunebbi'u' (نبأ), 'ra'eyte', 'ra'eytum' (رأي)",
+   "'ra'eyte', 'ra'eytum' (رأي), 'yunebbi'u' (نبأ)"
+  ],
+  "halk": [
+   "'ashâb', 'ehl'"
+  ],
+  "haram": [
+   "'harâm' / 'suht'"
+  ],
+  "hatırla-": [
+   "'tezekkerû', 'zkurû'"
+  ],
+  "hayat": [
+   "'hayât', 'mahyâ'"
+  ],
+  "hayâsızlık": [
+   "'fahşâ'', 'fâhişe'"
+  ],
+  "helâk et-": [
+   "'ehleknâ', 'ehlekte', 'muhlik', 'tuhliku', 'yuhlike'",
+   "'ehleknâ', 'yuhlikûne' (هلك), 'yurdû' (ردي)"
+  ],
+  "helâl": [
+   "'halâl' / 'hill'"
+  ],
+  "hep": [
+   "'cemî'', 'ecma''"
+  ],
+  "hepsi": [
+   "'cemî'' (جمع), 'kull' (كلل)"
+  ],
+  "hesap": [
+   "'hisâb', 'husbân'"
+  ],
+  "indir-": [
+   "'enzela', 'enzele', 'enzelnâ', 'nezzelnâ', 'unzilu', 'yunezzil', 'yunezzile'",
+   "'enzele', 'enzelnâ', 'nezzelnâ', 'yunezzil', 'yunezzile'",
+   "'enzelnâ', 'nezzele', 'unzile', 'yunezzil'",
+   "'enzelnâ', 'nezzelnâ', 'yunezzil', 'yunezzile'",
+   "'enzelnâ', 'nezzelnâ', 'yunezzile'",
+   "'enzelnâ', 'unzile', 'yunezzil'"
+  ],
+  "insan": [
+   "'ins', 'nâs'",
+   "'ins', 'nâs', 'unâs'",
+   "'ins', 'unâs'"
+  ],
+  "iste-": [
+   "'es'elu', 'yurid', 'yuridi', 'yurîdûne'",
+   "'es'elu', 'yurîdûne'",
+   "'tebğûne', 'yebğûne', 'yurîdu'",
+   "'teveddûne', 'turîdûne', 'yurîdu', 'yurîdû'",
+   "'teveddûne', 'yurîdu'",
+   "'teveddûne', 'yurîdu', 'yurîdû'"
+  ],
+  "iyilik": [
+   "''urf', 'hasene'",
+   "'hasene', 'ihsân'"
+  ],
+  "iş": [
+   "''amel' (عمل) / 'emr' (أمر)",
+   "''amel', 'emr'"
+  ],
+  "işle-": [
+   "''amile' (عمل), 'cerahtum' (جرح)",
+   "''amile' (عمل), 'cerahtum' (جرح), 'yaqterifûn', 'yeqterifû' (قرف)",
+   "''amile' (عمل), 'cerahtum' (جرح), 'yeqterifû' (قرف)",
+   "''amilu' (عمل) / 'yasna'û' (صنع)",
+   "''amilu', ''amilû' (عمل) / 'yasna'û' (صنع)"
+  ],
+  "kaldır-": [
+   "'keşefnâ', 'keşefte', 'yeda'u'"
+  ],
+  "kardeş": [
+   "'ax', 'uxt'"
+  ],
+  "karşılık": [
+   "'cezâ'' (جزي) / 'mesûbe' (ثوب)"
+  ],
+  "kes-": [
+   "''aqarû', 'qata'nâ'",
+   "''aqarû', 'qata'nâ', 'uqatti'a'"
+  ],
+  "kork-": [
+   "'exâfu', 'xavf'",
+   "'exâfu', 'xavf', 'xîfe', 'yerhebûn'",
+   "'exâfu', 'xavf', 'yerhebûn'",
+   "'exâfu', 'yaxâfu', 'yaxâfû', 'yaxâfûne', 'yexâfû' (خوف) / 'naxşâ', 'taxşev', 'taxşevhum', 'xşev', 'xşevni' (خشي)",
+   "'exâfu', 'yaxâfu', 'yaxâfûne', 'yexâfû' (خوف) / 'naxşâ', 'taxşev', 'taxşevhum', 'xşev', 'xşevni' (خشي)",
+   "'exâfu', 'yaxâfûne' (خوف) / 'taxşev', 'taxşevhum', 'xşev', 'xşevni' (خشي)",
+   "'exâfu', 'yaxâfûne', 'yexâfû' (خوف) / 'naxşâ', 'taxşev', 'taxşevhum', 'xşev', 'xşevni' (خشي)"
+  ],
+  "koru-": [
+   "'hfez' (حفظ) / 'ya'simu' (عصم)"
+  ],
+  "koyun": [
+   "'da'n', 'ğanem'"
+  ],
+  "kurban": [
+   "'hedy' (هدي) / 'qurbân' (قرب)"
+  ],
+  "kutsal": [
+   "'muqaddese' / 'qudus'"
+  ],
+  "kuşat-": [
+   "'hâqa', 'vesi'a'"
+  ],
+  "kötülük": [
+   "'munker' (نكر) / 'seyyi'e', 'seyyi'ât' (سوأ)",
+   "'seyyi'e', 'sû''"
+  ],
+  "kıl-": [
+   "'ce'ale', 'ce'alne', 'ce'alnâ', 'ce'alû', 'eqîmu'",
+   "'ce'ale', 'ce'alne', 'ce'alnâ', 'ce'alû', 'eqîmu', 'yec'al', 'yec'alu'",
+   "'ce'ale', 'ce'alne', 'ce'alnâ', 'eqîmu'",
+   "'ce'ale', 'ce'alne', 'ce'alâ', 'eqâmu', 'ic'al', 'tec'al'",
+   "'ce'ale', 'ce'alne', 'eqâmu', 'ic'al', 'tec'al'",
+   "'ce'alne', 'ce'alnâ', 'eqîmu'",
+   "'yec'al', 'yuqîmûne'"
+  ],
+  "merhamet eden": [
+   "'rahîm', 'râhim'"
+  ],
+  "mühlet ver-": [
+   "'enzir', 'tunzirû', 'umlî'",
+   "'enzir', 'umlî'"
+  ],
+  "müjdeci": [
+   "'beşîr', 'buşr'"
+  ],
+  "nasıl": [
+   "'ennâ' (أَنَّى), 'keyf', 'keyfe' (كَيْف)",
+   "'ennâ' / 'keyfe'"
+  ],
+  "ne kötü": [
+   "'bi'se' (بأس) / 'sâ'e' (سوأ)"
+  ],
+  "nimet": [
+   "'na'îm' / 'ni'me'"
+  ],
+  "oku-": [
+   "'deresû', 'tlu'"
+  ],
+  "ol-": [
+   "'asbaha', 'asbahû', 'yusbihû' (صبح) / 'dumtum' (دوم) / 'ekûne', 'kuntum', 'kâne', 'kânû', 'kûnû', 'tekûne' (كون)",
+   "'asbaha', 'asbahû', 'yusbihû' (صبح) / 'dumtum' (دوم) / 'ekûne', 'kuntum', 'kânû', 'kûnû', 'tekûne' (كون)",
+   "'asbaha', 'asbahû', 'yusbihû' (صبح) / 'ekûne', 'kuntum', 'kânû', 'kûnû', 'tekûne' (كون)",
+   "'kânû', 'kuntum', 'kûnû', 'ekûne', 'tekûne' / 'asbaha'"
+  ],
+  "on": [
+   "''aşer' / ''aşere'",
+   "''aşr', ''aşre'"
+  ],
+  "otur-": [
+   "'aq'ude', 'skun'",
+   "'aq'ude', 'skun', 'skunû', 'taq'udû'",
+   "'aq'ude', 'skun', 'taq'udû'"
+  ],
+  "oğul": [
+   "'bunayy', 'ibn'"
+  ],
+  "sabah": [
+   "'isbâh' (صبح), 'ğadâ' (غدو)"
+  ],
+  "san-": [
+   "'nezunnu', 'yahsebûne'",
+   "'nezunnu', 'yahsebûne', 'zannû'"
+  ],
+  "sapkınlık": [
+   "'dalâl', 'dalâle'"
+  ],
+  "savaş": [
+   "'harb', 'qitâl'"
+  ],
+  "seç-": [
+   "'ctebeytehâ', 'stafeytu', 'xtâra'",
+   "'stafeytu', 'xtâra'"
+  ],
+  "sus-": [
+   "'ensitû', 'sâmit'"
+  ],
+  "söyle-": [
+   "'eqûlu', 'qultum', 'teqûlûne', 'yeqûlûn' (قول), 'yequssu' (قصص)",
+   "'eqûlu', 'teqûlûne', 'yeqûlûn' (قول), 'yequssu' (قصص)",
+   "'eqûlu', 'yeqûlûn' (قول), 'yequssu' (قصص)"
+  ],
+  "söz": [
+   "'hadîs' (حدث), 'kelime' (كلم)",
+   "'hadîs' (حدث), 'kelime' (كلم), 'qavl' (قول)",
+   "'hadîs', 'kelime', 'kelâm', 'qavl'",
+   "'kelime', 'kelâm'",
+   "'kelime', 'kelâm', 'qavl'"
+  ],
+  "sürekli": [
+   "'muqîm' / 'tezâlu'"
+  ],
+  "sıkıntı": [
+   "'darrâ'' (ضرر), 'harac' (حرج)",
+   "'darrâ'' (ضرر), 'kerb' (كرب)"
+  ],
+  "sına-": [
+   "'fetennâ' (فتن), 'yebluve' (بلو)"
+  ],
+  "sınama": [
+   "'belâ'', 'fitne'"
+  ],
+  "sınav": [
+   "'belâ'', 'fitne'"
+  ],
+  "takdir": [
+   "'qadr', 'taqdîr'"
+  ],
+  "takdir et-": [
+   "'qaderu', 'qadâ'"
+  ],
+  "tamamlan-": [
+   "'temmet' (تمم), 'yuqdâ' (قضي)"
+  ],
+  "tane": [
+   "'habb', 'habbe'"
+  ],
+  "tartı": [
+   "'mîzân', 'vezn'"
+  ],
+  "tartış-": [
+   "'hâcce', 'tuhâccûn', 'yucâdilû', 'yucâdilûne'",
+   "'hâcce', 'tuhâccûn', 'yucâdilûne'"
+  ],
+  "tat-": [
+   "'ta'imû' (طعم) / 'yezûqa' (ذوق)"
+  ],
+  "taşı-": [
+   "'hamelet', 'yahmilûne' (حمل), 'teziru' (وزر)"
+  ],
+  "temiz": [
+   "'tayyib' / 'tayyibe'"
+  ],
+  "topla-": [
+   "'ceme'a', 'haşernâ', 'nahşuru', 'yahşuru', 'yecma'annekum'",
+   "'ceme'a', 'haşernâ', 'nahşuru', 'yecma'annekum'"
+  ],
+  "topluluk": [
+   "'cem'', 'fi'e', 'tâ'ife'",
+   "'cem'', 'insân', 'qabîl', 'tâ'ife'",
+   "'cem'', 'qabîl'",
+   "'cem'', 'qabîl', 'tâ'ife'",
+   "'fi'e', 'tâ'ife'"
+  ],
+  "tut-": [
+   "'xuz', 'xuzû', 'yabtişûne'"
+  ],
+  "ulaş-": [
+   "'belağnâ', 'beleğ' (بلغ), 'yesilu' (وصل)"
+  ],
+  "um-": [
+   "'tama'', 'yatma'ûn'"
+  ],
+  "uy-": [
+   "'ettebi'u', 'qtedih'",
+   "'ettebi'u', 'qtedih', 'tettebi'', 'tettebi'û', 'tettebi'ûne', 'ttebi', 'tuti', 'yettebi'ûne'",
+   "'ettebi'u', 'qtedih', 'tettebi'û', 'ttebi', 'tuti', 'yettebi'ûne'",
+   "'ettebi'u', 'qtedih', 'ttebi'",
+   "'ettebi'u', 'qtedih', 'ttebi', 'tuti', 'yettebi'ûne'",
+   "'ittebi'û', 'tebi'a', 'tettebi'', 'tettebi'û', 'ttebe'a', 'ttebe'tum', 'ttebe'u', 'ttebi'û', 'yettebi'ûne'",
+   "'ittebi'û', 'tebi'a', 'tettebi'', 'tettebi'û', 'ttebe'tum'",
+   "'ittebi'û', 'tebi'a', 'tettebi'', 'tettebi'û', 'ttebe'tum', 'ttebe'u', 'ttebi'û', 'yettebi'ûne'",
+   "'ittebi'û', 'tebi'a', 'tettebi'û'",
+   "'ittebi'û', 'tebi'a', 'tettebi'û', 'ttebe'tum'"
+  ],
+  "uydur-": [
+   "'ftere', 'fterâ', 'ye'fikûn', 'yefterûn'",
+   "'fterâ', 'xaraqû', 'yefterûn'"
+  ],
+  "uzak": [
+   "'berî'', 'qusvâ'"
+  ],
+  "vakit": [
+   "'hîn', 'vaqt'"
+  ],
+  "var-": [
+   "'etev', 'tahmil'"
+  ],
+  "vazgeç-": [
+   "'muntehî' / 'yentehû'"
+  ],
+  "ver-": [
+   "'ce'alnâ', 'xavvelnâ', 'âteynâ'",
+   "'ce'alnâ', 'xavvelnâ', 'âteynâ', 'âtâ', 'âtû'",
+   "'ce'alnâ', 'xavvelnâ', 'âteynâ', 'âtû'",
+   "'emliku', 'yu'tûne', 'âteynâ', 'âteyte', 'âteytu', 'âti', 'âtâ'",
+   "'emliku', 'yu'tûne', 'âteynâ', 'âteytu', 'âti'",
+   "'en'ame', 'yu'tikum'",
+   "'xavvelnâ', 'âteynâ'",
+   "'âtâ', 'âteytum', 'âteytumûhunne', 'ûtu', 'ûtîtum', 'tu'tevhu', 'yu'ti' / 'yec'ale'"
+  ],
+  "yaklaş-": [
+   "'qtarabe', 'taqrabâ'"
+  ],
+  "yakın": [
+   "'muqarrab', 'qarîb'"
+  ],
+  "yalvar-": [
+   "'tadarru'', 'yeddarra'ûn'"
+  ],
+  "yap-": [
+   "''amile', 'fe'alû', 'ta'melû', 'ta'melûn', 'tef'al', 'ya'melû', 'yasna'ûn', 'yef'alû'",
+   "''amile', 'fe'alû', 'ta'melûn', 'tef'al', 'ya'melû', 'yasna'ûn', 'yef'alû'",
+   "''amile', 'ta'melûn', 'tef'al', 'ya'melû', 'yasna'ûn'",
+   "''amilû', ''melû', 'fe'alû', 'ta'melûn', 'ya'melûn'",
+   "''amilû', ''melû', 'fe'alû', 'ta'melûn', 'ya'melûn', 'yef'alûn'",
+   "'ce'ale', 'ta'melûne', 'tef'alûhu', 'ya'melûne'",
+   "'ce'ale', 'ya'melûne'",
+   "'fe'ale', 'fe'alû', 'te'tûne', 'yasna'u'",
+   "'fe'alû', 'ta'melûn', 'ya'melûn'",
+   "'fe'alû', 'te'tûne'",
+   "'fe'alû', 'te'tûne', 'yasna'u'",
+   "'ta'melûn', 'ya'melû' (عمل) / 'yasna'ûn' (صنع)"
+  ],
+  "yarat-": [
+   "'fatara', 'xalaqa'",
+   "'fatara', 'xalaqa', 'xalaqnâ'",
+   "'fatara', 'xalaqa', 'xalaqnâ', 'zera'e'",
+   "'xalaqa', 'xalaqnâ', 'xalaqte', 'yaxluqu', 'zere'nâ'",
+   "'xalaqa', 'xalaqnâ', 'xalaqte', 'zere'nâ'"
+  ],
+  "yaratıcı": [
+   "'fâtır' (فطر), 'xâliq' (خلق)"
+  ],
+  "yardım iste-": [
+   "'stensarûkum', 'testeğîsûne'"
+  ],
+  "yarış-": [
+   "'stebiqu' (سبق) / 'yusâri'û', 'yusâri'ûne' (سرع)",
+   "'stebiqu' (سبق) / 'yusâri'ûne' (سرع)"
+  ],
+  "yağdır-": [
+   "'emtir', 'yunezzilu'"
+  ],
+  "yaşa-": [
+   "'tahyevne', 'yağnev'"
+  ],
+  "ye-": [
+   "'kulû', 'te'kulû' (أكل), 'yat'amu' (طعم)"
+  ],
+  "yemin et-": [
+   "'aqsamtum', 'qâseme'",
+   "'eqsemû' (قسم) / 'halef' (حلف)"
+  ],
+  "yer": [
+   "'ard' (أرض) / 'maqâm' (قوم) / 'mekân' (كون) / 'mevâdi'' (وضع)",
+   "'ard' (أرض), 'mesvâ' (ثوي)",
+   "'ard' / 'mekân' / 'mevâdi''",
+   "'ard' / 'mevâdi''",
+   "'ard', 'haysu'",
+   "'ard', 'haysu', 'mekân'"
+  ],
+  "yerleştir-": [
+   "'bevve'e', 'mekkennâ'"
+  ],
+  "yol": [
+   "'minhâc' / 'sebîl' / 'sırât'",
+   "'sebîl' / 'sırât'",
+   "'sebîl', 'sirât', 'sırât'",
+   "'sebîl', 'sırât'"
+  ],
+  "yurt": [
+   "'ard', 'dâr'"
+  ],
+  "yüce ol-": [
+   "'te'âle', 'tebâraka'"
+  ],
+  "yük taşıyan": [
+   "'hamûle' (حمل), 'vâzire' (وزر)"
+  ],
+  "yüklen-": [
+   "'eqallet', 'hamelet'"
+  ],
+  "yükselt-": [
+   "'rafa'nâ', 'ya'rişûn'"
+  ],
+  "yüz": [
+   "'mi'e', 'vech'"
+  ],
+  "yüz çevir-": [
+   "'a'rid' (عرض), 'yasdifûn' (صدف)",
+   "'a'rid', 'tevellâ'",
+   "'a'rid', 'tu'rid' (عرض) / 'tevellev', 'yetevellevne' (ولي)",
+   "'a'rid', 'tu'rid' (عرض) / 'yetevellevne' (ولي)"
+  ],
+  "yıldız": [
+   "'kevkeb' (كوكب), 'necm' (نجم)"
+  ],
+  "çevir-": [
+   "'nuqallibu' (morph LEM ham biçim), 'veccehtu'"
+  ],
+  "çok": [
+   "'ekser', 'kesîr'"
+  ],
+  "öldür-": [
+   "'nuqattilu', 'yaqtulûne', 'yumîtu', 'yuqattilûn'",
+   "'nuqattilu', 'yaqtulûne', 'yuqattilûn'"
+  ],
+  "ölüm": [
+   "'memât', 'mevt'"
+  ],
+  "ön": [
+   "'beyn', 'yed'"
+  ],
+  "ört-": [
+   "'keffernâ', 'ukeffiranne' (كفر) / 'uvâriye', 'yuvârî' (وري)"
+  ],
+  "öç al-": [
+   "'ntaqamnâ', 'tenqimu'"
+  ],
+  "öğüt ver-": [
+   "'ensahu', 'nasahtu', 'te'izûne'"
+  ],
+  "üz-": [
+   "'tesu'' (سوأ) / 'yahzunke' (حزن)"
+  ],
+  "üzül-": [
+   "'tahzenûn', 'yahzenûn', 'âsâ'",
+   "'te'se' (أسو) / 'yahzenû' (حزن)"
+  ],
+  "şahit": [
+   "'şehîd' / 'şâhid'"
+  ],
+  "şehir": [
+   "'medâ'in', 'medîne', 'qarye'",
+   "'medâ'in', 'qarye'"
+  ]
+ },
+ "meal": [
+  "''alâ' / 'bi' / 'ilâ' karşılıkları bu blokta konumlarıyla yazıldı — karşılık seçimi tam okuma sonu",
+  "''ilm' 4:157 'bilgi' / 4:162 'ilim' — bir lemma iki karşılık, karşılık seçimi tam okuma sonu",
+  "'arama' yerine 'izleme' — karşılık seçimi tam okuma sonu",
+  "'axaze' / 'axz' 4:153 'yakala-', 4:154 'al-', 4:161 'al-' — karşılık seçimi tam okuma sonu",
+  "'cemî'' 4:139 'bütünüyle' / 4:140 'hep birlikte' — karşılık seçimi tam okuma sonu",
+  "'ecr' 4:162 'ecir' / emsal 4:74 ve 48:10 'ödül' — karşılık seçimi tam okuma sonu",
+  "'li' ve 'men' blokta yok — farklı karşılık alan her edat ve lemma: karşılık seçimi tam okuma sonu",
+  "'ma'a' 4:69 'birlikte' — farklı karşılık alan her edat ve lemma: karşılık seçimi tam okuma sonu",
+  "'ol-' yerine — karşılık seçimi tam okuma sonu), 'fî' 3",
+  "'qavl' 4:148 'söz' / 4:155 'de-' / 4:156 'söyle-' — bir lemma üç karşılık, karşılık seçimi tam okuma sonu",
+  "'qavl' 4:148 'söz' / 4:155 ve 4:157 'de-' / 4:156 'söyle-' — karşılık seçimi tam okuma sonu",
+  "'sû'' 4:148 'kötü' (sıfat okuması) / 4:149 'kötülük' — bir lemma iki karşılık, karşılık seçimi tam okuma sonu",
+  "'teklîm' 4:164 'gerçekten' (mef'ûl-i mutlak açılımı — karşılık seçimi tam okuma sonu)",
+  "'yazılmış' anlamından — karşılık seçimi tam okuma sonu",
+  "'âmene' 4:51 ve 4:55 'inan-', 4:47 'iman et-' — karşılık seçimi tam okuma sonu",
+  ") — bir lemma iki karşılık, karşılık seçimi tam okuma sonu",
+  ") — farklı karşılık alan her edat ve lemma: karşılık seçimi tam okuma sonu",
+  ") — karşılık seçimi tam okuma sonu",
+  ") — karşılık seçimi tam okuma sonu\",",
+  "), 4:106, 4:108, 4:111 ek '-dır' / '-dir' — karşılık seçimi tam okuma sonu\",",
+  "16:108 emsali 'mühürle-' — karşılık seçimi tam okuma sonu), lafız 16",
+  "17:71 emsali 'haksızlığa uğramazlar' — karşılık seçimi tam okuma sonu), 'onlar' takdir (13",
+  "28:47 emsali — karşılık seçimi tam okuma sonu, 'önden gönder-' okunabilir), 'el' 'yed' karşılığı (7",
+  "2:25 emsali — karşılık seçimi tam okuma sonu), 'vardır' takdir (17",
+  "4:155'teki karşılık 'de-' — karşılık seçimi tam okuma sonu), 'him' 2",
+  "4:162 'ilim' — karşılık seçimi tam okuma sonu)",
+  "4:74 ve 48:10 emsali 'ödül' — karşılık seçimi tam okuma sonu), 'büyük' ''azîm' karşılığı (26",
+  "4:77 'çek-' — karşılık seçimi tam okuma sonu), 'güç' 'be's' karşılığı (15",
+  "bağlama göre), karşılık seçimi tam okuma sonu",
+  "blok içi eş edat / lemma karşılıkları (karşılık seçimi tam okuma sonu): 've' — 'iken' ile (5:1 17",
+  "blok içi eş edat / lemma karşılıkları (karşılık seçimi tam okuma sonu): 've' — 've' ile (5:3 16",
+  "farklı karşılık alan her edat ve lemma: karşılık seçimi tam okuma sonu",
+  "karşılık seçimi tam okuma sonu",
+  "karşılık seçimi tam okuma sonu meal kararlarına), 'hunne' 29",
+  "karşılık seçimi tam okuma sonu — 'alıkoy-' da okunabilir), ''an' 8",
+  "karşılık seçimi tam okuma sonu — 'bul-' lemma karşılığı), 'fî' 13",
+  "karşılık seçimi tam okuma sonu — 'edâ et- / ödе-' okunabilir), 'emanet' 'emâne' karşılığı",
+  "karşılık seçimi tam okuma sonu — 'eşit ol-'), 'oturan' 'qâ'id' karşılığı (3",
+  "karşılık seçimi tam okuma sonu — 'fitneye düşür-'), 'kum' 15",
+  "karşılık seçimi tam okuma sonu — 'geri döndür-'",
+  "karşılık seçimi tam okuma sonu — 'geri çevir- / döndür-' okunabilir), 'hu' 15",
+  "karşılık seçimi tam okuma sonu — 'huzura er-'), 'fe' 12",
+  "karşılık seçimi tam okuma sonu — 'iş' de okunabilir), 'min' 10",
+  "karşılık seçimi tam okuma sonu — 'iş'), 'min' 4",
+  "karşılık seçimi tam okuma sonu — 'muhakemeleşmek / hakem tutmak' okunabilir), 'ilâ' 18",
+  "karşılık seçimi tam okuma sonu — 'pay'), 'min' 16",
+  "karşılık seçimi tam okuma sonu — 'sabit ol-'), 'ödül' 'ecr' karşılığı (25",
+  "karşılık seçimi tam okuma sonu — 'sadaka olarak bırak-'))",
+  "karşılık seçimi tam okuma sonu — 'yasla- / yak-' da okunabilir), 'hum' 6",
+  "karşılık seçimi tam okuma sonu — 'yeryüzünde yol al-'), 'fî' 6",
+  "karşılık seçimi tam okuma sonu — 'yolunu bul-', 'doğru yolu bul-'), 'bir' takdir (12",
+  "karşılık seçimi tam okuma sonu — 'zarar'), 've' 9",
+  "karşılık seçimi tam okuma sonu — 'ğayra musma'in' iki yönlü okunabilir), 've' 14",
+  "karşılık seçimi tam okuma sonu — 'şefaat'), 'bir' takdir (3",
+  "karşılık seçimi tam okuma sonu — 'şehit' okunabilir), 've' 15",
+  "karşılık seçimi tam okuma sonu — 11:88 emsali 'başarı'), sıralama: yemin içeriği fiilin ön",
+  "karşılık seçimi tam okuma sonu — 4:71 'al-'), 'hum' 19",
+  "karşılık seçimi tam okuma sonu — 4:71 'hizr' karşılığıyla karşılaştırılacak), 've' 27",
+  "karşılık seçimi tam okuma sonu — 4:75 'kıl-'), 'li' 34",
+  "karşılık seçimi tam okuma sonu — 4:83 'götür-'), 'hâ' 8",
+  "karşılık seçimi tam okuma sonu — kök tablosu جنب 'yan, taraf'), 'arkadaş' 'sâhib' karşılığ",
+  "karşılık seçimi tam okuma sonu — kök رغم bu blokta eklendi), 'çok' 'kesîr' karşılığı (10",
+  "karşılık seçimi tam okuma sonu — sûre içi okunmuş emsalde 'tanık'))",
+  "karşılık seçimi tam okuma sonu\",",
+  "karşılık seçimi tam okuma sonu))",
+  "karşılık seçimi tam okuma sonu), ''alâ' 20",
+  "karşılık seçimi tam okuma sonu), ''alâ' 37",
+  "karşılık seçimi tam okuma sonu), '-sine' iyelik + fiil yönetimi takdiri (12",
+  "karşılık seçimi tam okuma sonu), 'adaletli davran-' 'ta'dilû' açılımı (27",
+  "karşılık seçimi tam okuma sonu), 'arasında' 'beyne' karşılığı (9",
+  "karşılık seçimi tam okuma sonu), 'bile' takdir (10",
+  "karşılık seçimi tam okuma sonu), 'bilen' ''alîm' karşılığı (11",
+  "karşılık seçimi tam okuma sonu), 'bir' takdir (14",
+  "karşılık seçimi tam okuma sonu), 'bir' takdir (17",
+  "karşılık seçimi tam okuma sonu), 'bir' takdir (18",
+  "karşılık seçimi tam okuma sonu), 'bir' takdir (7",
+  "karşılık seçimi tam okuma sonu), 'birçok' 'kesîr' karşılığı (13",
+  "karşılık seçimi tam okuma sonu), 'büyük' ''azîm' karşılığı (6",
+  "karşılık seçimi tam okuma sonu), 'de-' 'yeqûlûne' karşılığı (14",
+  "karşılık seçimi tam okuma sonu), 'ellezîne' 1",
+  "karşılık seçimi tam okuma sonu), 'elçi' 'rasûl' karşılığı (3",
+  "karşılık seçimi tam okuma sonu), 'elçi' 'rasûl' karşılığı (4",
+  "karşılık seçimi tam okuma sonu), 'en' 13",
+  "karşılık seçimi tam okuma sonu), 'enne' 6",
+  "karşılık seçimi tam okuma sonu), 'ev' 13",
+  "karşılık seçimi tam okuma sonu), 'ev' 7",
+  "karşılık seçimi tam okuma sonu), 'eziyet' 'ezâ' karşılığı (46",
+  "karşılık seçimi tam okuma sonu), 'fî' 18",
+  "karşılık seçimi tam okuma sonu), 'fî' 2",
+  "karşılık seçimi tam okuma sonu), 'göğüs' 'sadr' karşılığı (12",
+  "karşılık seçimi tam okuma sonu), 'günahkâr' 'esîm' karşılığı (14",
+  "karşılık seçimi tam okuma sonu), 'hum' 2",
+  "karşılık seçimi tam okuma sonu), 'hum' 3",
+  "karşılık seçimi tam okuma sonu), 'hum' 7",
+  "karşılık seçimi tam okuma sonu), 'hâ' 21",
+  "karşılık seçimi tam okuma sonu), 'hî' 17",
+  "karşılık seçimi tam okuma sonu), 'hû' 20",
+  "karşılık seçimi tam okuma sonu), 'ilâ' 29",
+  "karşılık seçimi tam okuma sonu), 'inanan' 'mu'min' karşılığı (10",
+  "karşılık seçimi tam okuma sonu), 'kum' 5",
+  "karşılık seçimi tam okuma sonu), 'leste' 16",
+  "karşılık seçimi tam okuma sonu), 'lev' 2",
+  "karşılık seçimi tam okuma sonu), 'lâ' 33",
+  "karşılık seçimi tam okuma sonu), 'men' 13",
+  "karşılık seçimi tam okuma sonu), 'min' 5",
+  "karşılık seçimi tam okuma sonu), 'namaz' 'salât' karşılığı (3",
+  "karşılık seçimi tam okuma sonu), 'olarak' takdir (12",
+  "karşılık seçimi tam okuma sonu), 'olarak' takdir (18",
+  "karşılık seçimi tam okuma sonu), 'qad' 9",
+  "karşılık seçimi tam okuma sonu), 'sağlamlaştırma bakımından' 'tesbît' açılımı (27",
+  "karşılık seçimi tam okuma sonu), 'sen' takdir (6",
+  "karşılık seçimi tam okuma sonu), 'tum' 8",
+  "karşılık seçimi tam okuma sonu), 'uğrunda' takdir (8",
+  "karşılık seçimi tam okuma sonu), 've' 13",
+  "karşılık seçimi tam okuma sonu), 've' 14",
+  "karşılık seçimi tam okuma sonu), 've' 17",
+  "karşılık seçimi tam okuma sonu), 've' 27",
+  "karşılık seçimi tam okuma sonu), 've' 7",
+  "karşılık seçimi tam okuma sonu), 'yakın' 'qarîb' karşılığı (37",
+  "karşılık seçimi tam okuma sonu), 'zalim' 'zâlim' karşılığı (20",
+  "karşılık seçimi tam okuma sonu), 'ûne' 1",
+  "karşılık seçimi tam okuma sonu), 'ûne' 2",
+  "karşılık seçimi tam okuma sonu), 'ûne' 22",
+  "karşılık seçimi tam okuma sonu), 'ûne' 5",
+  "karşılık seçimi tam okuma sonu), sıralama: 'izâ' cümlesi öne alındı)",
+  "karşılık seçimi tam okuma sonu), sıralama: 'lev' öbeği öne alındı)",
+  "karşılık seçimi tam okuma sonu), sıralama: 'li-meni'ttaqâ' öne alındı)",
+  "karşılık seçimi tam okuma sonu), sıralama: 'mutlaka edin-' sona alındı",
+  "karşılık seçimi tam okuma sonu), sıralama: fail öne, fiil sona alındı)",
+  "karşılık seçimi tam okuma sonu), sıralama: fiil sona alındı)",
+  "karşılık seçimi tam okuma sonu), sıralama: hâller fiilden önce)",
+  "karşılık seçimi tam okuma sonu), sıralama: mef'ûl fiilin önüne alındı)",
+  "karşılık seçimi tam okuma sonu), sıralama: temyiz öne alındı)",
+  "karşılık seçimi tam okuma sonu): ''alâ' (P) — '-da' ile (5:6 26",
+  "karşılık verilmedi, karşılık seçimi tam okuma sonu), 've' 11",
+  "kelimede '-a' ile (karşılık seçimi tam okuma sonu — 'hakkında' / 'karşı' okunabilir",
+  "kelimede '-dan' ile, 'ayak yolu' 'ğâ'it' açılımı (karşılık seçimi tam okuma sonu — kök karşılığı 'çukur, alçak yer', kinaye), sıralama: fiil",
+  "kelimede '-mayın' — 'meyledip … bırakmayın' — karşılık seçimi tam okuma sonu\",",
+  "kelimede '-miş olur' ile (karşılık seçimi tam okuma sonu), 'itaat et-' 'etâ'a' açılımı (5",
+  "kelimede 'hakkında' ile (karşılık seçimi tam okuma sonu — 'içlerine' okunabilir), 'kendi' 'nefs' karşılığı (14",
+  "kelimede 'hayır' ile (karşılık seçimi tam okuma sonu — pekiştirme okuması), 've' 2",
+  "kelimede 'ise' ile (karşılık seçimi tam okuma sonu), 'ellezîne' 7",
+  "kelimede 'için' ile (karşılık seçimi tam okuma sonu — 'li' '-e' / 'hakkında' okunabilir), 'ellezîne' 13",
+  "kelimede 'işte' ile (karşılık seçimi tam okuma sonu), 'onlar' 'ulâ'ike' karşılığı (5",
+  "kelimede 'meğer ki' ile (karşılık seçimi tam okuma sonu — 7",
+  "kelimede 'mü'min' — karşılık seçimi tam okuma sonu), 'bi' 20",
+  "kelimede 'o zaman' ile (4:53 'o takdirde' — karşılık seçimi tam okuma sonu), 'le' 2",
+  "kelimede 'peki' ile (karşılık seçimi tam okuma sonu — 4:46 'fe' 'artık', 4:55 karşılıksız), 'nasıl' 'keyfe' kar",
+  "kelimede 'ya da' ile, 'dokun-' 'lâmestum' karşılığı (karşılık seçimi tam okuma sonu — kinaye okuması), '-duysanız' şart takdiri ('in' kapsamı),",
+  "kelimede 'ya da' — karşılık seçimi tam okuma sonu), 'savaş-' 'yuqâtilû' karşılığı (16",
+  "kelimede 'yüzünden' ile (karşılık seçimi tam okuma sonu",
+  "kelimede 'çünkü' ile (karşılık seçimi tam okuma sonu), 'lem' 14",
+  "kelimede karşılıksız (zâid) — karşılık seçimi tam okuma sonu\",",
+  "kelimedeki 'lâ' ile ortak — karşılık seçimi tam okuma sonu\",",
+  "mef'ûl-i mutlak okuması — karşılık seçimi tam okuma sonu), sıralama: masdar sona alındı",
+  "mef'ûl-i mutlak pekiştirmesi — karşılık seçimi tam okuma sonu), sıralama: fiil sona alındı",
+  "nisâ'i bi-mâ faddala'llâhu ba'dahum 'alâ ba'din ve bi-mâ enfeqû min emvâlihim', 'erkek' 'ricâl' karşılığı, 'koruyup kollayan' 'qavvâm' açılımı (karşılık seçimi tam okuma sonu meal kararlarına), '-lardır' takdir ('-dır'), ''alâ' 3"
+ ]
+}
