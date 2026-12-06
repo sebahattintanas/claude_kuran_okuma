@@ -525,3 +525,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) "Belirsiz" kelimelerin akıbeti — kullanıcı: "C".** Bir ayette en az bir birinci şahıs kelimesi belirsizse ayet K1 (ve üstüne
       kurulan K2, K3) ölçümünden çıkar: kelimeleri kavram tokenlerinden ve null havuzundan düşer; birinci şahıs kelimeleri çapa olmaz;
       ayetteki lafız ve Rab çapa olarak kalır. Belirsiz kelime ve dışlanan ayet sayıları raporlanır.
+    - **(d) Hem çapa hem kavram tokeni olan kelimeler — kullanıcı: "A".** K1-K3'te çapa olan her kelime (lafız, Rab, tanrısal birinci
+      şahıs, K2 edilgen, K3 ilâhî esmâ) kavram tokenlerinden ve null havuzundan çıkar (43i'nin genişlemesi). Rab'ın K1-K3 testleri
+      tanımsız ("token yok"); Bonferroni paydası 280'de kalır (koşulamayan test paydayı küçültmez).
