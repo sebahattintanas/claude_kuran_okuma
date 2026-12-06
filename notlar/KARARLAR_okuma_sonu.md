@@ -691,4 +691,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(b) مأي gloss 'ne zaman' → 'yüz (sayı)' — kullanıcı: "C".** Kökün 10 tokeninin hepsi lemma mi'e (yüz). `kok_turkce.json`'da
       düzeltildi; eski değer `kok_gloss_duzeltme.json`'da (987 turu ile aynı düzen). Okuma metnindeki eski gloss satırları tarihî kayıt,
       değişmez. Dosya hiçbir donmuş testin girdisi değil. Ayrıca toplu gloss taraması O kümesine eklendi (O9).
+    - **(c) gloss_gecis harekesiz iskelet çakışması — kullanıcı: "A".** Araç onarımı (O10): yeni gloss alanı yalnız morph.txt'te o kökü
+      taşıyan token konumlarına yazılır; eski alan korunur; türkçe denetimi aynı token ölçütüne geçer. Bilinen vakalar (Hâmân 28:6/28:8,
+      رين 83 geçişi, 71:23 ودد/سوع, لهم 24 alan / 27 anma) onarımın sınama kümesidir; onarım bunların hepsini ayıklamadan kabul edilmez.
 

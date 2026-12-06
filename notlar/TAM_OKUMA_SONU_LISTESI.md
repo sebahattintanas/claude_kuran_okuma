@@ -43,7 +43,7 @@ bir kısmı karara (K) bağlıdır.
 ### K3. Mercek, gloss, okuma
 - ~~◈K tetik فلك kesinlik düzeltmesi (S2)~~ TAMAM (md. 52a).
 - ~~مأي gloss ('ne zaman' → yüz).~~ TAMAM (md. 52b).
-- gloss_gecis özel ad iskeleti çakışması (sûre 59; sûre 71 put adları; sûre 91 لهم).
+- ~~gloss_gecis özel ad iskeleti çakışması~~ → O10 (md. 52c).
 - 6:165 söz sınırı — kayıt 'söz dışı' (karar 2026-11-24) — devir_6_165 md. 2.
 - A1'de mecrur ilgi zamiri ('bi'llezîne' / 'li'llezîne') yazılır mı — devir_3_179 md. 3.
 - A4 kapalı listesinde 'sûre kapanışı' etiketi (sûre 8'de kullanıldı; eski sûre sonlarına işlenmedi) — devir_3_200 md. 8.
@@ -91,6 +91,8 @@ kabul edilmez.
   bits) Kuran Fonetik Analiz tarafında denetlenecek; `dis_sinav.py` ve `genelleme.py` temiz alanla yeniden.
 - **O9. Toplu gloss taraması** (karar 2026-12-06, md. 52b). `kok_turkce.json` (1.651 kök) `kok_adlar.json` ve lemma envanteriyle
   karşılaştırılır; مأي türünden (karşılık hiçbir lemmayı karşılamıyor) hatalar listelenir, düzeltmeler `kok_gloss_duzeltme.json`'a.
+- **O10. gloss_gecis token tabanlı onarım** (karar 2026-12-06, md. 52c). Harekesiz iskelet eşleşmesi yerine morph token konumu;
+  yeni alan adıyla; türkçe denetimi aynı ölçüte. Sınama kümesi: Hâmân, رين, 71:23 put adları, لهم (24 alan).
 
 ---
 
