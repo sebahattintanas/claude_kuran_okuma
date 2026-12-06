@@ -58,6 +58,7 @@ for (s, a), ay in z.W.items():
         if L in z.SET and esma_el.KARAR.get('%d:%d:%d' % (s, a, w)) == 'ilahi':
             MUHUR_TOK.add((s, a, w)); muhurlu.add((s, a))
 assert len(muhurlu) == 636, len(muhurlu)
+assert len(MUHUR_TOK) == 987                                  # denetim 23/4
 WID = [tuple(x['wid']) for x in ak]                      # (sûre, ayet, kelime)
 MUHUR_IX = np.array([w in MUHUR_TOK for w in WID])
 WID_ = WID
@@ -189,12 +190,14 @@ def katman(K, kavramlar, P, yapay=False):
     C = CAPA[K]; G, I_ = yonlu(C); YON = {0: G, 1: I_}; NAK, nmeta = nakarat(C)
     TAB = KOK & ~C & ~DIS                                               # 43i / 45d / 45c
     KOL = {'ana': np.zeros(N, bool), 'muhur': MUHUR_IX, 'nakarat': NAK}
-    meta = dict(capa=int(C.sum()), olcum_disi_kelime=int(DIS.sum()), taban=int(TAB.sum()), nakarat=nmeta,
+    meta = dict(capa=int(C.sum()), olcum_disi_ayet=len(DIS_AYET), belirsiz_kelime=sum(1 for v in P1['nihai'].values() if v == 'B'),
+                olcum_disi_kelime=int(DIS.sum()), taban=int(TAB.sum()), nakarat=nmeta,
                 yon_tanimsiz=dict(geri=int((TAB & (G < 0)).sum()), ileri=int((TAB & (I_ < 0)).sum())))
     out = []
     for k, (ad, ix) in enumerate(kavramlar):
         ix = np.array(ix, dtype=np.int64)
-        r = dict(ad=ad, gecis=len(ix), capa_dislanan=int(C[ix].sum()) if len(ix) else 0, olcum_disi_dislanan=int((DIS[ix] & ~C[ix]).sum()) if len(ix) else 0)
+        r = dict(ad=ad, gecis=len(ix), capa_dislanan=int(C[ix].sum()) if len(ix) else 0, olcum_disi_dislanan=int((DIS[ix] & ~C[ix]).sum()) if len(ix) else 0,
+                 koksuz_dislanan=int((~KOK[ix] & ~C[ix] & ~DIS[ix]).sum()) if len(ix) else 0)          # denetim 23/5
         tum = ix[TAB[ix]] if len(ix) else ix
         for y in (0, 1):
             M = YON[y]; gec = TAB & (M >= 0); kav = tum[gec[tum]] if len(tum) else tum
@@ -241,7 +244,11 @@ for K in (1, 2, 3):
         print('K%d %-12s geri n=%4d med %4s null %6.1f p2=%.5f %s | ileri n=%4d med %4s null %6.1f p2=%.5f %s | %.0f sn' % (
             K, r['ad'], g.get('n', 0), g.get('gozlenen_medyan'), g.get('null_medyan', -1), g.get('p_iki_yonlu', 1), '*' if g.get('anlamli') else '-',
             i_.get('n', 0), i_.get('gozlenen_medyan'), i_.get('null_medyan', -1), i_.get('p_iki_yonlu', 1), '*' if i_.get('anlamli') else '-', time.time() - t0))
-json.dump(dict(tanim='ONKAYIT_435_ek.md §3, §8.5; KARARLAR md. 43, 45-48', betik_sha=BETIK_SHA, bulasma_notu=BULASMA, girdi_sha=GIRDI_SHA,
+NOTLAR = ['K3 mühür kolu: mühür tokenleri (987) ⊂ ilâhî esmâ ⊂ K3 çapası; K3 mühür kolu ana kolla özdeştir (denetim 23/2).',
+          'Sen / O zamir göndergesi araç olmadığı için hiçbir katmana girmez (§3).',
+          '45d gereği kavramın çapa biçimli tokenleri (T1P, esmâ, PASS) katmana göre çıkar; K0→K3 farkı çapa genişlemesi ile kavram bileşimi değişimini birlikte taşır (denetim 23/8).',
+          'Ana kolda n = 0 → anlamli None (ek435_AC: False).']
+json.dump(dict(tanim='ONKAYIT_435_ek.md §3, §8.5; KARARLAR md. 43, 45-48', betik_sha=BETIK_SHA, bulasma_notu=BULASMA, notlar=NOTLAR, girdi_sha=GIRDI_SHA,
                perm=P_B, tohum=TOHUM, D=D, aile=AILE, esik=ESIK, muhur_tokeni=len(MUHUR_TOK),
                capa_bilesen=dict(lafiz=int(LAF.sum()), rab=int(RAB.sum()), t1p=int(T1P.sum()), pass_=int(PAS.sum()), esma_ilahi=int(ESM.sum())),
                sure_sn=round(time.time() - t0, 1), sonuc=sonuc),
