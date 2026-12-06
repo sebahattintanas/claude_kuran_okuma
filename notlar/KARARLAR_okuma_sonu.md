@@ -868,4 +868,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(i) tevellev şahsı — kullanıcı: "B".** 14 yer ('in / fe-in / ve-in tevellev'; morph 3MP 11, 2MP 3) `tablolar/belirsiz_sahis_tevellev.json`'da
       'belirsiz şahıs'; şahıs / hitap sayımlarında iki yönde. Meal değişmedi (bugün hepsi morfolojiye uyuyor). Örnek gerilim: 3:32 ve
       24:54 aynı yapı ('qul atî'û … fe-in tevellev'), morph biri 3MP biri 2MP.
+    - **(j) R2 vasıl yazımı ('min' / 'inne', 8 Kasım'da 3:32 ile sona bırakılmıştı) — kullanıcı: "A".** Tek biçim 'e': mina' → mine',
+      inna' → inne' (fe-inna' dahil), 'llâha → 'llâhe (`betikler/e4d_r2_wasl.py`, `ciktilar/e4d_gunluk.json`). Yalnız transliterasyon.
 
