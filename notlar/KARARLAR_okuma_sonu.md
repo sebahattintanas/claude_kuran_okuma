@@ -809,4 +809,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(o) 82 kök önerisi — kullanıcı: "B".** Claude 82 öneriyi okudu; 81'i aynen, أني düzeltilerek ('kaynar' tek başına eksikti: آنِيَة lemması
       76:15'te 'kaplar', 88:5'te 'kaynar' — ikisi de yazıldı) kok_turkce'ye eklendi (yeni = 'eski; öneri'); eski değerler ve ajan gerekçeleri
       `kok_gloss_duzeltme.json`'da. O9 TAMAM.
+    - **(p) O10 gloss_gecis token tabanlı onarım (karar 52c).** `betikler/o10_gloss2.py` → `tablolar/gloss2.json` (6.214 ayet, 50.268 kökl
+      kelime; karşılık kok_lemma_turkce'den, yalnız o kökü taşıyan token konumuna). Okuma metni değişmedi. Sınama geçti: Hâmân (28:6, 28:8),
+      'lahum', 28:81 fâsıla, 71:23 put adları; okuma metnindeki bütün 'kökler' listeleri gloss2'de var. Okuma metninde kalan iskelet çakışması
+      anmaları (`ciktilar/o10_gloss_tarama.json`): لهم 51 (olcum + mercek, 'ilham' — yamasız kalanlar), همن 3, fâsıla parçaları 5 (yamalı);
+      bunlar tarihî metin, sayımda gloss2 esas. O10 TAMAM.
 

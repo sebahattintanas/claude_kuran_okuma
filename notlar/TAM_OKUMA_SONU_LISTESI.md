@@ -92,7 +92,7 @@ kabul edilmez.
 - **O9. Toplu gloss taraması** — (b) TAMAM (md. 54m, `tablolar/kok_lemma_turkce.json`); (a) ajan turu TAMAM (md. 54n–o: 1.568 lemma, 82 kök genişletildi). — O9 TAMAM. (karar 2026-12-06, md. 52b). `kok_turkce.json` (1.651 kök) `kok_adlar.json` ve lemma envanteriyle
   karşılaştırılır; مأي türünden (karşılık hiçbir lemmayı karşılamıyor) hatalar listelenir, düzeltmeler `kok_gloss_duzeltme.json`'a.
   Birim (kök, lemma) — O5/3 ile birleşti (md. 54g): yeni `kok_lemma_turkce.json`, 4.635 çift; aday 906 sınama kümesi.
-- **O10. gloss_gecis token tabanlı onarım** (karar 2026-12-06, md. 52c). Harekesiz iskelet eşleşmesi yerine morph token konumu;
+- **O10. gloss_gecis token tabanlı onarım** — TAMAM (`tablolar/gloss2.json`, md. 54p). (karar 2026-12-06, md. 52c). Harekesiz iskelet eşleşmesi yerine morph token konumu;
   yeni alan adıyla; türkçe denetimi aynı ölçüte. Sınama kümesi: Hâmân, رين, 71:23 put adları, لهم (24 alan).
 - **O11. 'Mecrur ilgi aktörü' alanı** (karar 2026-12-06, md. 52e). ARIZA 'aktör / ad' notları + morph (P + REL + ilgi cümlesi
   fiili; izafetle mecrur 'X-u'llezîne') ile türetilir; A1 değişmez; aktör sayımları iki sürümle raporlanır.
