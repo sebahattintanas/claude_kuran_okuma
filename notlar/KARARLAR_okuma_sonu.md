@@ -1007,3 +1007,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(g) T3 (1039–1042) — kullanıcı: "a".** 1040 → U02 (mushaf komşuluğu; Hâ-Mîm aile etkisi ayrılır), 1042 → U08 (fâsıla dizisi;
       2:196-203 dışlanır), 1041 → U23 (yalnız kök konumu; gönderge ayrımı el etiketiyle). 1039: ölçüm kolu kapalı (H0 reddedilmedi,
       2026-10-11), okuma kolu "koşulmadı". `tablolar/t2_t3_ekleri.json`; `kume/U.json` ve `aday_bulgular.json` değişmedi. Payda 1040 aynı.
+
+57. **T2 aile tanım kararları (2026-12-06 akşam; md. 56e usulü — aile aile, ortak kararlar bir kez).** Aile tanımları
+    `tablolar/t2_tur/kume/U.json` (değişmez); kararlar burada, ön-kayıt aile dosyasına taşınır.
+    - **U08 (fâsıla sınıfı dizisi; 7, 114, 427, 466, 509, 1018 + 1042 [md. 56g]).**
+      - **(1) Fâsıla sınıfı tanımı — kullanıcı: "a".** Ana tanım `betikler/defter.py` `kafiye()` aynen: N = ن / م / -ين / -ون, H = ة / ه,
+        A = ا / ى, R = ر, öteki harf kendisi (okuma ve adaylar bu sınıfla üretildi). Duyarlılık kolu: ن ile م ayrı. Düzeltme: U.json'daki
+        "kuran_veri.json fasila_tipi" veri kaynağı yanlış (o alan vakıf türü: ârız 4615 / açık 1210 / çarpık 401 / ıvaz 10); ön-kayıtta
+        kaynak `kafiye()` yazılır.
