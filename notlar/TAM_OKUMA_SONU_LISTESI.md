@@ -46,7 +46,7 @@ bir kısmı karara (K) bağlıdır.
 - ~~gloss_gecis özel ad iskeleti çakışması~~ → O10 (md. 52c).
 - ~~6:165 söz sınırı~~ söz dışı kesinleşti (md. 52d).
 - ~~A1'de mecrur ilgi zamiri~~ → O11 (md. 52e).
-- A4 kapalı listesinde 'sûre kapanışı' etiketi (sûre 8'de kullanıldı; eski sûre sonlarına işlenmedi) — devir_3_200 md. 8.
+- ~~A4 'sûre kapanışı' etiketi~~ konumdan türetilir; A4 sayımında yok sayılır (md. 52f).
 - Yakın okuma incelemeleri: `yamalar/inceleme_4_34_darb`, `yamalar/inceleme_4_36_dizi` — devir_4_70 md. 5.
 - 4:171 'elqâ' karşılığı, 've kelimetuhû' morph REM / NOM gerilimi; 'zebûr' özel ad / cins isim; 'esbât',
   'mutevaffîke' okumaları — devir_4_176 md. 4-5; devir_3_179 md. 8.

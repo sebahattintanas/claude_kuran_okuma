@@ -699,4 +699,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(e) A1'de mecrur ilgi zamiri — kullanıcı: "C".** A1 değişmez (okuma kuralı ve donmuş satırlar korunur). Ayrı alan 'mecrur ilgi
       aktörü' açılır: ARIZA 'aktör / ad' notlarından ve morfolojiden (P + REL + ilgi cümlesi fiili; izafetle mecrur 'X-u'llezîne') toplu
       türetilir (O11). Aktör sayımlarında iki sürüm raporlanır: yalnız A1 ve A1 + mecrur ilgi aktörü.
+    - **(f) A4 'sûre kapanışı' etiketi — kullanıcı: "B".** Etiket gerekmez: 'sûre sonu' konumdan türetilen alan. A4 satırları değişmez;
+      A4 sayımlarında 'sûre kapanışı' ve serbest metin karşılıkları (ör. 36:83, 114:6) yok sayılır (çift sayım önlenir); 'bölüm kapanışı'
+      sayılır. Tarama (2026-12-06): 114 son ayetin 15'inde etiket aynen, kalanında serbest metin ya da yok.
 
