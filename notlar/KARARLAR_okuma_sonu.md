@@ -620,3 +620,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Nakarat aralıkları — kullanıcı: "B".** Her katman kendi çapa kümesiyle: ardışık iki çapanın ikisi de aynı nakarat3 'tam'
       öbeğinin (aynı ya da farklı) geçişinin kelimeleri içindeyse aralık işaretlenir (43d, 43j, 43k-1, 43l kuralları); işaretli aralık
       sayısı ve kelime payı her katman için raporlanır.
+    - **(d) Ölçüm dışı 17 ayette K2 / K3 çapaları — kullanıcı: "A".** Edilgen fiil ve ilâhî esmâ tokenleri bu ayetlerde de çapa olarak
+      kalır (belirsizlik yalnız birinci şahsa uygulanır); ayetlerin kelimeleri kavram tokenlerinden ve havuzdan yine düşer.
