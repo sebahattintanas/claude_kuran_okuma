@@ -142,7 +142,7 @@ kabul edilmez.
   `yap/karar_meal.py`): sûre 5 → 64, sûre 6 → 85, sûre 7 → 91, sûre 8 → 26 lemma. Sûre 3-4 için liste
   devir_4_152 md. 3 ve devir_4_176 md. 3'te (söz, yol, bırak-, erkek, göster-, iste-, söyle- / de-).
   Emsal satırlarındaki 'çakışma — tam okuma sonu' farkları da buraya girer.
-- **E3. Kök karşılıkları.** جبت, ظلل, شجر, أدي (devir_4_70 md. 3); زبر, كلل (devir_4_176 md. 4, 7); önceki
+- **E3. Kök karşılıkları.** — TAMAM (O9 + md. 55d). جبت, ظلل, شجر, أدي (devir_4_70 md. 3); زبر, كلل (devir_4_176 md. 4, 7); önceki
   liste: أول, بغي, خيل ve ötekiler (protokol §8); sistematik gloss denetimi ertelenmişti.
 - **E4. Meal düzeltmeleri.** tevellev şahsı; R2 'min' / 'inne' meali; 'karşılık seçimi tam okuma sonu'
   notlu maddeler — devir_3_179 md. 8; devir_4_70 md. 4.

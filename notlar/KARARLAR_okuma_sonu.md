@@ -838,4 +838,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       aykırı; 5:93 'salih ameller işle-' → 'iyi işler yap-' anlam kaydırıyor). Başlıca birleştirmeler: inan- → iman et-, vahyolun- →
       vahyedil-, düşün- (tezekkür) → öğüt al-, tanık → şahit, alıkoy- / yasakla- (nehy) → men et-, süslen- → süslü gösteril-,
       yol göster- (hidâyet) → doğru yola ilet-. Günlük: `ciktilar/e2_gunluk.json`. E2 TAMAM.
+    - **(d) E3 kök karşılıkları — kullanıcı: "A".** O9 sonrası kalan 4 kök: جبت (değer yükü kaldırıldı), شجر (+ 'anlaşmazlık çıkması'), أدي
+      (karşılığa karışmış token sayısı çıkarıldı), كلل (+ 'kelâle'). Eski değerler kok_gloss_duzeltme'de. ظلل, زبر, بغي, خيل O9 / 52j'de;
+      أول, سحر, خصص ve 'ötekiler' O9'un sistematik taramasında (380 kök) ele alındı. E3 TAMAM.
 
