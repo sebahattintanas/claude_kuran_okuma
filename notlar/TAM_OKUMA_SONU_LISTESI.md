@@ -17,7 +17,7 @@ bir kısmı karara (K) bağlıdır.
 ## K — Kullanıcı kararı bekleyenler
 
 ### K1. Esmâ kural adları (onaya açık)
-**Durum (2026-12-06):** kararlar `KARARLAR_okuma_sonu.md` md. 1-8 (2026-12-04) ve md. 50 (2026-12-06). Açık kalan: 've'llâhu X' CONJ (3:156, 3:189) ve 100:7.
+**Durum (2026-12-06):** kararlar `KARARLAR_okuma_sonu.md` md. 1-8 (2026-12-04) ve md. 50 (2026-12-06). Açık kalan yok — K1 TAMAM (md. 50h, 50i).
 `betikler/esma_el.py`'de 'onaya açık' notlu 88 satır var. Kapalı listeye alınıp alınmayacakları sorulacak:
 
 | Kural adı | Kaynak |

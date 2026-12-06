@@ -665,3 +665,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       K1'de gerçekten açık kalan: 've'llâhu X' kuralının morph CONJ 've' ile kullanımı (3:156, 3:189) ve 100:7 sınır vakası.
     - **(h) "ve'llâhu X" kuralı morph CONJ 've' ile (3:156:36, 3:189:9) — kullanıcı: "A".** Kural 've + lafız + esmâ haberi' yapısına bakar,
       've'nin morfoloji etiketine (REM / CONJ) bakmaz; iki karar 'ilahi' kalır.
+    - **(i) 100:7 'şehîd' sınır vakası — kullanıcı: "A".** 'degil' kalır (gönderge insan; sözdizimsel paralellik gerekçesi onaylandı).
+    K1 TAMAM.
