@@ -720,4 +720,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       emsali); eski değer `kok_gloss_duzeltme.json`'da. Mealler değişmez; teveffî (V. bab, 25 token) geçişlerinde meal birliği E4'te,
       bütün geçişler birlikte görülerek karara bağlanır. Tefsir tartışması bu kararın konusu değil.
     - K3 8 (4:171 / zebûr / esbât / mutevaffîke) TAMAM.
+    - **(n) İkil etiketlerinin mealde çoğul verilmesi — kullanıcı: "B".** E4'te taranır: ikil etiketli 527 fiil / zamir tokeni (3D 195,
+      2D 182, 3MD 111, 3FD 22, 2MD 16, 2FD 1); ikilliğin mealde kaybolup göndergeyi belirsizleştirdiği yerler listelenip düzeltilir.
+      Ölçüm morfolojiden alındığı için ölçüme etkisi yok.
+    - K3 TAMAM (2026-12-06).
 

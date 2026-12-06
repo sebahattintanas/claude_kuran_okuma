@@ -41,6 +41,7 @@ bir kısmı karara (K) bağlıdır.
 - Çıpa ölçütü ve tarayıcı (v4'te donduruldu) — bkz. O6.
 
 ### K3. Mercek, gloss, okuma
+> Açık kalan yok — K3 TAMAM (md. 52a–n).
 - ~~◈K tetik فلك kesinlik düzeltmesi (S2)~~ TAMAM (md. 52a).
 - ~~مأي gloss ('ne zaman' → yüz).~~ TAMAM (md. 52b).
 - ~~gloss_gecis özel ad iskeleti çakışması~~ → O10 (md. 52c).
@@ -49,7 +50,7 @@ bir kısmı karara (K) bağlıdır.
 - ~~A4 'sûre kapanışı' etiketi~~ konumdan türetilir; A4 sayımında yok sayılır (md. 52f).
 - ~~Yakın okuma incelemeleri 4:34 / 4:36~~ tam korpusla yeniden koşuldu, sayım dışı (md. 52g).
 - ~~4:171 elqâ / kelimetuhû; zebûr; esbât; mutevaffîke~~ TAMAM (md. 52h–m).
-- Morph ikil etiketlerinin (2D / 3FD / 3D) mealde çoğul verilmesi — devir_4_176 md. 6.
+- ~~Morph ikil etiketlerinin mealde çoğul verilmesi~~ → E4 (md. 52n).
 
 ### K4. Depo ve dosya
 - oturum_* yardımcı betiklerinin depoda kalması.
@@ -139,6 +140,7 @@ kabul edilmez.
   notlu maddeler — devir_3_179 md. 8; devir_4_70 md. 4.
   Not (md. 52l): 'esbât' peygamber listelerinde 'torunlar' dar (2:136, 2:140, 3:84, 4:163) — meal değişmedi, karşılık genişledi.
   Not (md. 52m): teveffî (وفي V. bab, 25 token) meal birliği — 3:55, 5:117 'vefat ettirme', 6:60 'vefat ettiren' (uyku), 39:42 'alır'.
+  Not (md. 52n): ikil etiketli 527 token — ikilliğin mealde kaybolup göndergeyi belirsizleştirdiği yerler.
 - **E5. Eski kayıt katmanları.** Aralık anahtarlı eski mercek notları (4:13-14, 4:17-18, 4:26-28);
   `_eski_ozet` ve `_sikistirilmis_eski` arşivleri; sûre 8'de eski `_kapanis` anahtarı.
 - **E6. Yasaklı tarama.** Blok 49 (sûre 7) metnindeki deyim için IZIN kaydı; `sunum/yasakli.sh` dosya
