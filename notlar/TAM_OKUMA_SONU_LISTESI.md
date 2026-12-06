@@ -53,7 +53,7 @@ bir kısmı karara (K) bağlıdır.
 - ~~Morph ikil etiketlerinin mealde çoğul verilmesi~~ → E4 (md. 52n).
 
 ### K4. Depo ve dosya
-- oturum_* yardımcı betiklerinin depoda kalması.
+- ~~oturum_* yardımcı betiklerinin depoda kalması~~ onaylandı, yerinde (md. 53a).
 - `notlar/okuma_metni.json` (≈ 41 MB) bölünsün mü ("şimdilik devam" denmişti).
 - GitHub'da elle silinecekler: `SILINECEKLER.txt`; kökteki `esma_kayit.json` / `kok_turkce.json` kopyaları.
 - Kontrol korpusu (Kur'an dışı Arapça) kurulacak mı, testlerden önce mi — README 'En büyük eksik'.

@@ -725,3 +725,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Ölçüm morfolojiden alındığı için ölçüme etkisi yok.
     - K3 TAMAM (2026-12-06).
 
+53. **K4 — depo ve dosya (2026-12-06; tek tek).**
+    - **(a) oturum_* yardımcı betikleri — kullanıcı: "A".** Onaylandı, yerinde kalır. Salt-okur, ölçüm / kayıt üretmez → araç dondurma
+      kuralını ihlal etmedi (2026-10-12 'onaya açık' kaydı kapandı). Belge: `betikler/README_OTURUM_YARDIMCI.md` (S2 notu dahil:
+      `oturum_tetik.py` فلك'i kısıtsız tarar, betik değiştirilmedi; yeniden kullanımda S2 uygulanır).
+
