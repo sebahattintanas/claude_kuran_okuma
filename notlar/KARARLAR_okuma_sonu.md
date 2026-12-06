@@ -611,3 +611,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       'ileyye', 'aleyye', 'ledeyye', 'bi-yedeyye' (şeddeli yâ) ve vakıfta yâ'sı düşmüş 'ikâbi, va'îdi, nekîri, 'ibâdi …. IMPF 1S 62
       kelimenin hepsi gerçek 1S fiil (a'lemu, uqsimu, le-emleenne …). Sahte çapa YOK; bilinen morfoloji hataları (4:105, 9:74, 42:51,
       79:32 ve 45i'nin dördü) çapa kümesinde değil.
+
+48. **Ek B (K1-K3) — tanımsız noktalar (2026-12-06).** Ön-kayıttan netleşen: K2'de aday 1037'nin 6 PASS tokeni (mâte 'mit-': 23:35, 23:82,
+    37:16, 37:53, 50:3, 56:47) onarılmadığı için DIŞLANIR (§3). Edilgen fiil = morfolojide PASS etiketli fiil kelimesi (1.151; −6).
+    - **(a) K1'deki Rab — kullanıcı: "A".** Dondurulmuş tanım: rabb lemmasının bütün tokenleri (975), Yûsuf'taki 'efendi' kullanımları
+      dahil (42r-b sahte Rab taraması ayrı aday).
