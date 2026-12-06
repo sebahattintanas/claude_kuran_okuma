@@ -954,3 +954,27 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       lemmalarını 'hac' sayıyor (filtreli hac 16, eski 25) — tablo onarımı ayrı. 54h dosyasıyla v2 farkı yalnız 16 varlıkta komşu
       listesinin 8. sıradaki eşitlik bozması. Elle işaretli `ciktilar/o5_zaman_orneklem.txt` korunur (betik geri yazar; ayet listesi
       aynı olmazsa durur).
+
+56. **T — ön-kayıtlı testler ve kapanış bekleyenleri (2026-12-06 akşam; sırayla).**
+    - **(a) Denetim sonrası 6 — keşif çıktılarında `anlamli: true` ve Müzzemmil etiketi (denetim dilim 2, B-6 / B-7) — kullanıcı: "a".**
+      `betikler/t0_anlamli_statu.py`: eski `anlamli` alanları DEĞİŞMEDİ; `anlamli: true` taşıyan 14 alanın yanına `anlamli_statu`
+      eklendi ("keşif — test kararı değil; Bonferroni yok"); geçiş sayısı < 5 olan tek alan (aday 268 لقح, n=1) "olcek_yetersiz (n=1) — …" aldı. `anlamli: false`
+      alanlara dokunulmadı. Alanlar:
+      - `ciktilar/o4_kalan_konum_esli.json` /allah_ekseni_dikey/hudûd (n=14)
+      - `ciktilar/o4_kalan_konum_esli.json` /allah_ekseni_dikey/tekzîb (n=242)
+      - `ciktilar/o4_kalan_konum_esli.json` /allah_ekseni_dikey/insân (n=71)
+      - `ciktilar/o4_kalan_konum_esli.json` /allah_ekseni_dikey/tuğyân (n=31)
+      - `ciktilar/o4_kalan_konum_esli.json` /adaylar/415/سحر (n=63)
+      - `ciktilar/o4_kalan_konum_esli.json` /adaylar/415/فري (n=60)
+      - `ciktilar/o4_kalan_konum_esli.json` /adaylar/268/لقح (n=1)
+      - `ciktilar/o4_kalan_konum_esli.json` /adaylar/268/hapaks_tumu (n=399)
+      - `ciktilar/o1_esma_eksen.json` /eski_lemma_tumu (n=2203)
+      - `ciktilar/o1_esma_eksen.json` /e_el_ilahi (n=1063)
+      - `bulgular/bulgu_allah_ekseni_dikey.json` /O4_KONUM_ESLI_2026_12_06/kavramlar/hudûd (n=14)
+      - `bulgular/bulgu_allah_ekseni_dikey.json` /O4_KONUM_ESLI_2026_12_06/kavramlar/tekzîb (n=242)
+      - `bulgular/bulgu_allah_ekseni_dikey.json` /O4_KONUM_ESLI_2026_12_06/kavramlar/insân (n=71)
+      - `bulgular/bulgu_allah_ekseni_dikey.json` /O4_KONUM_ESLI_2026_12_06/kavramlar/tuğyân (n=31)
+      `bulgular/bulgu_muzzemmil_73.json` O4 alanına `statu: keşif / bulaşmalı — ön-kayıtlı değil` ve `yontem` eklendi (öbür alanlar aynen; betik doğruladı).
+      Defter düzeltmesi (md. 54a geriye dönük değiştirilmez): 54a'daki "dikey_oku.anlamlilik_konum_esli" ifadesi Müzzemmil için
+      doğru değil — Müzzemmil 73:1-19 / 73:20 dilim yoğunluğu (her kelimenin dilimindeki lafız oranı) + Poisson ile ölçüldü
+      (`betikler/o4_kalan_konum_esli.py` docstring'i doğru).

@@ -67,7 +67,8 @@
     "anlamli": true,
     "gecis": 14,
     "null_medyan_medyani": 6,
-    "eski_duz_medyan": 1
+    "eski_duz_medyan": 1,
+    "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
    },
    "kizb": {
     "medyan": 14,
@@ -103,7 +104,8 @@
     "anlamli": true,
     "gecis": 242,
     "null_medyan_medyani": 15,
-    "eski_duz_medyan": 22
+    "eski_duz_medyan": 22,
+    "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
    },
    "beşer": {
     "medyan": 29,
@@ -121,7 +123,8 @@
     "anlamli": true,
     "gecis": 71,
     "null_medyan_medyani": 21,
-    "eski_duz_medyan": 43
+    "eski_duz_medyan": 43,
+    "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
    },
    "tuğyân": {
     "medyan": 42,
@@ -130,7 +133,8 @@
     "anlamli": true,
     "gecis": 31,
     "null_medyan_medyani": 20,
-    "eski_duz_medyan": 42
+    "eski_duz_medyan": 42,
+    "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
    }
   },
   "ozet": "Medyanlar aynı (ham sayılar geçerliydi). Konum-eşli null ile anlamlı kalan: hudûd yakın (1; p .001), tekzîb uzak (23; .001), insân uzak (43; .001), tuğyân uzak (42; .0245). Anlamlılık yok: kizb, nâs (8 vs null 9; p .219), namaz (10 vs 9), beşer (29; p .0655). 'Topluluk (nâs) yakın / birey (insân) uzak' okumasının 'nâs yakın' ayağı konum-eşli null ile desteklenmiyor; 'insân uzak' ayağı duruyor. Bonferroni uygulanmadı (keşif)."

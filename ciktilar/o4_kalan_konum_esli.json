@@ -13,7 +13,8 @@
    "anlamli": true,
    "gecis": 14,
    "null_medyan_medyani": 6,
-   "eski_duz_medyan": 1
+   "eski_duz_medyan": 1,
+   "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
   },
   "kizb": {
    "medyan": 14,
@@ -49,7 +50,8 @@
    "anlamli": true,
    "gecis": 242,
    "null_medyan_medyani": 15,
-   "eski_duz_medyan": 22
+   "eski_duz_medyan": 22,
+   "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
   },
   "beşer": {
    "medyan": 29,
@@ -67,7 +69,8 @@
    "anlamli": true,
    "gecis": 71,
    "null_medyan_medyani": 21,
-   "eski_duz_medyan": 43
+   "eski_duz_medyan": 43,
+   "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
   },
   "tuğyân": {
    "medyan": 42,
@@ -76,7 +79,8 @@
    "anlamli": true,
    "gecis": 31,
    "null_medyan_medyani": 20,
-   "eski_duz_medyan": 42
+   "eski_duz_medyan": 42,
+   "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
   }
  },
  "adaylar": {
@@ -87,7 +91,8 @@
     "yon": "uzak",
     "anlamli": true,
     "gecis": 63,
-    "null_medyan_medyani": 22
+    "null_medyan_medyani": 22,
+    "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
    },
    "فري": {
     "medyan": 5,
@@ -95,7 +100,8 @@
     "yon": "yakin",
     "anlamli": true,
     "gecis": 60,
-    "null_medyan_medyani": 13
+    "null_medyan_medyani": 13,
+    "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
    }
   },
   "417": {
@@ -131,7 +137,8 @@
     "yon": "uzak",
     "anlamli": true,
     "gecis": 1,
-    "null_medyan_medyani": 10
+    "null_medyan_medyani": 10,
+    "anlamli_statu": "olcek_yetersiz (n=1) — keşif — test kararı değil; Bonferroni yok"
    },
    "hapaks_tumu": {
     "medyan": 25,
@@ -140,7 +147,8 @@
     "anlamli": true,
     "gecis": 399,
     "null_medyan_medyani": 17,
-    "tanim": "akışta tek tokenli kökler (399 kök)"
+    "tanim": "akışta tek tokenli kökler (399 kök)",
+    "anlamli_statu": "keşif — test kararı değil; Bonferroni yok"
    }
   }
  },
