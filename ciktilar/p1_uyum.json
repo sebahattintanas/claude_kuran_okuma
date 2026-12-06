@@ -1,0 +1,36 @@
+{
+ "kappa": 1.0,
+ "esik": 0.8,
+ "gecerli": true,
+ "n_kelime": 762,
+ "po": 1.0,
+ "pe": 0.5174,
+ "karisiklik": {
+  "D>D": 452,
+  "T>T": 310
+ },
+ "anlasmazlik": 0,
+ "anlasmazliklar": [],
+ "hata": [],
+ "isaretci_say": {
+  "D": 2706,
+  "T": 2154,
+  "B": 17
+ },
+ "nihai_say": {
+  "D": 2706,
+  "T": 2154,
+  "B": 17
+ },
+ "ayet_disi": 17,
+ "capa_T": 2149,
+ "kural": {
+  "B5": 17,
+  "D2": 315,
+  "D3": 1908,
+  "D4": 483,
+  "T0": 1871,
+  "T1": 262,
+  "T2": 21
+ }
+}

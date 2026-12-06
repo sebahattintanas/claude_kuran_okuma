@@ -1,0 +1,1211 @@
+{
+ "parca": 2,
+ "isaretci": "ikinci_goz_ornek_2",
+ "kararlar": {
+  "12:3": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A/meal: anlatıcı 'biz anlatıyoruz, vahyettik'"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A/meal: anlatıcı 'biz anlatıyoruz, vahyettik'"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A/meal: anlatıcı 'biz anlatıyoruz, vahyettik'"
+   }
+  },
+  "12:21": {
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mısırlı alıcının karısına sözü (qâle)"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mısırlı alıcının karısına sözü (qâle)"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'Yûsuf'u yerleştirdik' anlatıcı sesi"
+   },
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'Yûsuf'u yerleştirdik' anlatıcı sesi"
+   }
+  },
+  "12:33": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: Yûsuf'un duası 'rabbi'"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Yûsuf duada kendini anıyor"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Yûsuf duada kendini anıyor"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Yûsuf duada kendini anıyor"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Yûsuf duada kendini anıyor"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Yûsuf duada kendini anıyor"
+   }
+  },
+  "12:37": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf zindan arkadaşlarına konuşuyor (qâle)"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf zindan arkadaşlarına konuşuyor (qâle)"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf zindan arkadaşlarına konuşuyor (qâle)"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf zindan arkadaşlarına konuşuyor (qâle)"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf zindan arkadaşlarına konuşuyor (qâle)"
+   }
+  },
+  "12:60": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf kardeşlerine konuşuyor"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf kardeşlerine konuşuyor"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Yûsuf kardeşlerine konuşuyor"
+   }
+  },
+  "12:75": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: kardeşler (qâlû) kendi ceza usullerini söylüyor"
+   }
+  },
+  "12:78": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: kardeşler azize konuşuyor (qâlû)"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: kardeşler azize konuşuyor (qâlû)"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: kardeşler azize konuşuyor (qâlû)"
+   }
+  },
+  "12:86": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Ya'kûb konuşuyor (qâle)"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Ya'kûb konuşuyor (qâle)"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Ya'kûb konuşuyor (qâle)"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Ya'kûb konuşuyor (qâle)"
+   }
+  },
+  "12:98": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Ya'kûb oğullarına konuşuyor"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Ya'kûb oğullarına konuşuyor"
+   }
+  },
+  "12:101": {
+   "1": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Yûsuf'un duası, kul kendini anıyor"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Yûsuf'un duası, kul kendini anıyor"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Yûsuf'un duası, kul kendini anıyor"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Yûsuf'un duası, kul kendini anıyor"
+   },
+   "18": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Yûsuf'un duası, kul kendini anıyor"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Yûsuf'un duası, kul kendini anıyor"
+   }
+  },
+  "13:22": {
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'verdiğimiz rızık' anlatıcı sesi"
+   }
+  },
+  "13:30": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'seni gönderdik, sana vahyettiğimiz' anlatıcı"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'seni gönderdik, sana vahyettiğimiz' anlatıcı"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul huve rabbî … tevekkeltu' Peygamber kendini kastediyor"
+   },
+   "26": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul huve rabbî … tevekkeltu' Peygamber kendini kastediyor"
+   },
+   "28": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul huve rabbî … tevekkeltu' Peygamber kendini kastediyor"
+   }
+  },
+  "14:9": {
+   "26": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcı kavimler (qâlû)"
+   },
+   "27": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcı kavimler (qâlû)"
+   },
+   "31": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcı kavimler (qâlû)"
+   },
+   "35": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcı kavimler (qâlû)"
+   }
+  },
+  "14:11": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: resûller konuşuyor (qâlet rusuluhum)"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: resûller konuşuyor (qâlet rusuluhum)"
+   },
+   "21": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: resûller konuşuyor (qâlet rusuluhum)"
+   }
+  },
+  "14:13": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcılar resûllerine (qâle ellezîne keferû)"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcılar resûllerine (qâle ellezîne keferû)"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcılar resûllerine (qâle ellezîne keferû)"
+   },
+   "15": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'fe-evhâ ilayhim rabbuhum le-nuhlikanne' Rab'bin sözü"
+   }
+  },
+  "14:14": {
+   "1": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "◈A: 14:13'teki Rab vahyinin devamı; makamım/tehdidim"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "◈A: 14:13'teki Rab vahyinin devamı; makamım/tehdidim"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "◈A: 14:13'teki Rab vahyinin devamı; makamım/tehdidim"
+   }
+  },
+  "15:10": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: anlatıcı 1P, alıntı konuşanı yok"
+   }
+  },
+  "15:19": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: aynı 1P fâil, yeri uzattık"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: aynı 1P fâil, yeri uzattık"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: aynı 1P fâil, yeri uzattık"
+   }
+  },
+  "15:42": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "◈A: Allah İblîs'e cevap veriyor, 'kullarım'"
+   }
+  },
+  "15:59": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "bağlam 15:58: elçi melekler konuşuyor (qâlû innâ ursilnâ)"
+   }
+  },
+  "15:68": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Lût konuşuyor, 'konuklarım'"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Lût konuşuyor, 'konuklarım'"
+   }
+  },
+  "15:89": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul innî ene'n-nezîr' Peygamber"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul innî ene'n-nezîr' Peygamber"
+   }
+  },
+  "16:86": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: müşrikler ahirette (qâlû rabbenâ)"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: müşrikler ahirette (qâlû rabbenâ)"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: müşrikler ahirette (qâlû rabbenâ)"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: müşrikler ahirette (qâlû rabbenâ)"
+   }
+  },
+  "17:1": {
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 1P anlatıcı, 'bereketlendirdiğimiz, âyetlerimiz'"
+   },
+   "15": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 1P anlatıcı, 'bereketlendirdiğimiz, âyetlerimiz'"
+   },
+   "17": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 1P anlatıcı, 'bereketlendirdiğimiz, âyetlerimiz'"
+   }
+  },
+  "17:17": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: anlatıcı 1P, alıntı konuşanı yok"
+   }
+  },
+  "17:31": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'biz rızıklandırırız'"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'biz rızıklandırırız'"
+   }
+  },
+  "17:47": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'biz daha iyi biliriz'"
+   }
+  },
+  "17:59": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: âyet göndermemize engel; deveyi verdik"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: âyet göndermemize engel; deveyi verdik"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: âyet göndermemize engel; deveyi verdik"
+   },
+   "18": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: âyet göndermemize engel; deveyi verdik"
+   }
+  },
+  "17:73": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'sana vahyettiğimiz … bize iftira'"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'sana vahyettiğimiz … bize iftira'"
+   }
+  },
+  "17:77": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'gönderdiğimiz elçiler, sünnetimiz'"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'gönderdiğimiz elçiler, sünnetimiz'"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'gönderdiğimiz elçiler, sünnetimiz'"
+   }
+  },
+  "17:102": {
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mûsâ Firavun'a (qâle)"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mûsâ Firavun'a (qâle)"
+   }
+  },
+  "17:103": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'biz de onu boğduk'"
+   }
+  },
+  "17:104": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'dedik … topluca getireceğiz'"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'dedik … topluca getireceğiz'"
+   }
+  },
+  "17:105": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'indirdik, seni gönderdik'"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'indirdik, seni gönderdik'"
+   }
+  },
+  "18:32": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: meselde 'verdik, donattık' anlatıcı"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: meselde 'verdik, donattık' anlatıcı"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: meselde 'verdik, donattık' anlatıcı"
+   }
+  },
+  "18:33": {
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'ırmak fışkırttık'"
+   }
+  },
+  "18:34": {
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: bahçe sahibi arkadaşına (qâle)"
+   }
+  },
+  "18:45": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'gökten indirdiğimiz su'"
+   }
+  },
+  "18:49": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: suçlular 'eyvah bize'"
+   }
+  },
+  "18:57": {
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'biz kalplerine örtüler koyduk'"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'biz kalplerine örtüler koyduk'"
+   }
+  },
+  "18:66": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mûsâ konuşuyor (qâle lehû Mûsâ)"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mûsâ konuşuyor (qâle lehû Mûsâ)"
+   }
+  },
+  "18:72": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: kul (Hızır) Mûsâ'ya (qâle)"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: kul (Hızır) Mûsâ'ya (qâle)"
+   }
+  },
+  "18:95": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Zülkarneyn konuşuyor, 'Rabbimin bana verdiği'"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Zülkarneyn konuşuyor, 'Rabbimin bana verdiği'"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Zülkarneyn konuşuyor, 'Rabbimin bana verdiği'"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Zülkarneyn konuşuyor, 'Rabbimin bana verdiği'"
+   }
+  },
+  "18:100": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'cehennemi gösteririz'"
+   }
+  },
+  "19:6": {
+   "1": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Zekeriyyâ'nın duası"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "◈A: Zekeriyyâ'nın duası"
+   }
+  },
+  "19:23": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Meryem (qâlet) 'keşke ölseydim'"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Meryem (qâlet) 'keşke ölseydim'"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Meryem (qâlet) 'keşke ölseydim'"
+   }
+  },
+  "19:38": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'bize gelecekleri gün'"
+   }
+  },
+  "19:43": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm babasına"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm babasına"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm babasına"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm babasına"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm babasına"
+   }
+  },
+  "19:48": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm kavmine/babasına"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm kavmine/babasına"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm kavmine/babasına"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm kavmine/babasına"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm kavmine/babasına"
+   }
+  },
+  "19:49": {
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'bağışladık, peygamber yaptık'"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'bağışladık, peygamber yaptık'"
+   }
+  },
+  "19:74": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: anlatıcı 1P, alıntı konuşanı yok"
+   }
+  },
+  "19:83": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'şeytanları saldık'"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'şeytanları saldık'"
+   }
+  },
+  "20:13": {
+   "1": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "meal: Tûr sahnesinde Allah Mûsâ'ya 'ben seni seçtim'"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "meal: Tûr sahnesinde Allah Mûsâ'ya 'ben seni seçtim'"
+   }
+  },
+  "20:45": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Mûsâ ve Hârûn'un duası 'Rabbimiz … korkuyoruz'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Mûsâ ve Hârûn'un duası 'Rabbimiz … korkuyoruz'"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Mûsâ ve Hârûn'un duası 'Rabbimiz … korkuyoruz'"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Mûsâ ve Hârûn'un duası 'Rabbimiz … korkuyoruz'"
+   }
+  },
+  "20:46": {
+   "4": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "meal: Allah'ın güvencesi 'ben sizinle beraberim'"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "meal: Allah'ın güvencesi 'ben sizinle beraberim'"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "meal: Allah'ın güvencesi 'ben sizinle beraberim'"
+   }
+  },
+  "20:55": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: 20:53'te iltifatla 1P'ye geçiş; 'sizi yarattık' göndergesi Tanrı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: 20:53'te iltifatla 1P'ye geçiş; 'sizi yarattık' göndergesi Tanrı"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: 20:53'te iltifatla 1P'ye geçiş; 'sizi yarattık' göndergesi Tanrı"
+   }
+  },
+  "20:56": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'âyetlerimizi gösterdik'"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'âyetlerimizi gösterdik'"
+   }
+  },
+  "20:58": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Firavun Mûsâ'ya konuşuyor"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Firavun Mûsâ'ya konuşuyor"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Firavun Mûsâ'ya konuşuyor"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Firavun Mûsâ'ya konuşuyor"
+   }
+  },
+  "20:82": {
+   "1": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "bağlam 20:80-81: Allah'ın İsrâiloğullarına hitabı, 'ben çok bağışlayıcıyım'"
+   }
+  },
+  "20:85": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "bağlam 20:83: Allah Mûsâ'ya (qâle) 'kavmini sınadık'"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "bağlam 20:83: Allah Mûsâ'ya (qâle) 'kavmini sınadık'"
+   }
+  },
+  "20:93": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Mûsâ Hârûn'a 'bana uymaman, emrim'"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Mûsâ Hârûn'a 'bana uymaman, emrim'"
+   }
+  },
+  "20:97": {
+   "23": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mûsâ Sâmirî'ye (qâle) 'yakacağız'"
+   },
+   "25": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Mûsâ Sâmirî'ye (qâle) 'yakacağız'"
+   }
+  },
+  "20:115": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'Âdem'e ahit vermiştik'"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'Âdem'e ahit vermiştik'"
+   }
+  },
+  "20:116": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'meleklere dedik'"
+   }
+  },
+  "20:128": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'helâk etmiş olmamız'"
+   }
+  },
+  "21:4": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Peygamber (qâle) 'Rabbim bilir'"
+   }
+  },
+  "21:9": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: tek fâil 1P anlatıcı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: tek fâil 1P anlatıcı"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: tek fâil 1P anlatıcı"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: tek fâil 1P anlatıcı"
+   }
+  },
+  "21:14": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: helâk edilenler (qâlû) 'eyvah bize'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: helâk edilenler (qâlû) 'eyvah bize'"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: helâk edilenler (qâlû) 'eyvah bize'"
+   }
+  },
+  "21:37": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'işaretlerimi göstereceğim; benden acele istemeyin' alıntı konuşanı yok"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'işaretlerimi göstereceğim; benden acele istemeyin' alıntı konuşanı yok"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'işaretlerimi göstereceğim; benden acele istemeyin' alıntı konuşanı yok"
+   }
+  },
+  "21:55": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: İbrâhîm'in kavmi (qâlû) 'bize getirdin mi'"
+   }
+  },
+  "21:73": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'önderler kıldık … bize kulluk edenlerdi'"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'önderler kıldık … bize kulluk edenlerdi'"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'önderler kıldık … bize kulluk edenlerdi'"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'önderler kıldık … bize kulluk edenlerdi'"
+   }
+  },
+  "21:87": {
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'sıkıştırmayacağımızı sanmıştı' anlatıcı"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Zünnûn'un seslenişi 'ben zalimlerden oldum'"
+   },
+   "21": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: Zünnûn'un seslenişi 'ben zalimlerden oldum'"
+   }
+  },
+  "21:95": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'helâk ettiğimiz ülke'"
+   }
+  },
+  "21:109": {
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'fe-qul âzentukum … in edrî' Peygamber"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'fe-qul âzentukum … in edrî' Peygamber"
+   }
+  },
+  "22:41": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'imkân versek'"
+   }
+  },
+  "22:44": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: anlatıcı 1S'e geçiyor 'mühlet verdim, yakaladım'"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: anlatıcı 1S'e geçiyor 'mühlet verdim, yakaladım'"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: anlatıcı 1S'e geçiyor 'mühlet verdim, yakaladım'"
+   }
+  },
+  "22:57": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'âyetlerimizi'"
+   }
+  },
+  "23:13": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: anlatıcı 1P, alıntı konuşanı yok"
+   }
+  },
+  "23:26": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Nûh'un duası 'Rabbim bana yardım et'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Nûh'un duası 'Rabbim bana yardım et'"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "meal: Nûh'un duası 'Rabbim bana yardım et'"
+   }
+  },
+  "23:44": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'elçilerimizi gönderdik … anlatılara çevirdik'"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'elçilerimizi gönderdik … anlatılara çevirdik'"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'elçilerimizi gönderdik … anlatılara çevirdik'"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'elçilerimizi gönderdik … anlatılara çevirdik'"
+   }
+  },
+  "23:51": {
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: elçilere hitap eden Tanrı 'ben bilirim', qâle yok"
+   }
+  },
+  "23:98": {
+   "1": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "bağlam 23:97 'qul rabbi …': Peygamber'in sığınma duası"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "bağlam 23:97 'qul rabbi …': Peygamber'in sığınma duası"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "bağlam 23:97 'qul rabbi …': Peygamber'in sığınma duası"
+   }
+  },
+  "23:105": {
+   "3": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "bağlam 23:108: ahiret sahnesinde Tanrı'nın hitabı 'âyetlerim'"
+   }
+  },
+  "23:110": {
+   "5": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "bağlam 23:108-109: ahirette Tanrı'nın sözü 'zikrimi'"
+   }
+  },
+  "25:21": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "meal: 'bize kavuşmayı ummayanlar' anlatıcı"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcıların sözü (qâle) 'bize, Rabbimizi'"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcıların sözü (qâle) 'bize, Rabbimizi'"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meal: inkârcıların sözü (qâle) 'bize, Rabbimizi'"
+   }
+  }
+ }
+}

@@ -1,0 +1,1244 @@
+{
+ "parti": 4,
+ "isaretci": "parti_04_isaretci",
+ "kararlar": {
+  "6:6": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "25": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "27": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:7": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (indirme)"
+   }
+  },
+  "6:8": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'enzelnâ' konuşan 1P adsız; 'qâlû' sözü kapandıktan sonra anlatıcı cevabı → Tanrı"
+   }
+  },
+  "6:9": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:14": {
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   }
+  },
+  "6:15": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî eki dahil) → Peygamber"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî eki dahil) → Peygamber"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî eki dahil) → Peygamber"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî eki dahil) → Peygamber"
+   }
+  },
+  "6:19": {
+   "9": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "28": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "34": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   }
+  },
+  "6:20": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (kitap verme)"
+   }
+  },
+  "6:22": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; haşr gününü anlatan anlatıcı sesi → Tanrı"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; haşr gününü anlatan anlatıcı sesi → Tanrı"
+   }
+  },
+  "6:23": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde ortak koşanların 1P'si"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde ortak koşanların 1P'si"
+   }
+  },
+  "6:25": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (kalplere örtü koyma)"
+   }
+  },
+  "6:27": {
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-qâlû' sözü içinde ateşe durdurulanların 1P'si"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-qâlû' sözü içinde ateşe durdurulanların 1P'si"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-qâlû' sözü içinde ateşe durdurulanların 1P'si"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-qâlû' sözü içinde ateşe durdurulanların 1P'si"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-qâlû' sözü içinde ateşe durdurulanların 1P'si"
+   }
+  },
+  "6:29": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 've qâlû' sözü içinde inkârcıların 1P'si"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 've qâlû' sözü içinde inkârcıların 1P'si"
+   }
+  },
+  "6:30": {
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde durdurulanların 'rabbinâ' yemini"
+   }
+  },
+  "6:31": {
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde yalanlayanların 1P'si"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde yalanlayanların 1P'si"
+   }
+  },
+  "6:33": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı; elçiye teselli"
+   }
+  },
+  "6:34": {
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'nasrunâ' konuşan 1P adsız; anlatıcı → Tanrı"
+   }
+  },
+  "6:38": {
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:39": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'âyâtinâ' konuşan 1P adsız; anlatıcı → Tanrı"
+   }
+  },
+  "6:42": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:43": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'be'sunâ' konuşan 1P adsız; anlatıcı → Tanrı"
+   }
+  },
+  "6:44": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:46": {
+   "19": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'nusarrifu' 'qul' sözünden sonra 'unzur' ile elçiye hitap eden anlatıcı → Tanrı"
+   }
+  },
+  "6:48": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (elçi gönderme)"
+   }
+  },
+  "6:49": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'âyâtinâ' konuşan 1P adsız; anlatıcı → Tanrı"
+   }
+  },
+  "6:50": {
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "21": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   }
+  },
+  "6:53": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'fetennâ' konuşan 1P adsız; anlatıcı → Tanrı"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'li-yeqûlû' sözü içinde itiraz edenlerin 'beyninâ'"
+   }
+  },
+  "6:54": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'âyâtinâ' 'fe-qul'dan önce, anlatıcı sesi → Tanrı"
+   }
+  },
+  "6:55": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:56": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S söz içi → Peygamber"
+   }
+  },
+  "6:57": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî dahil) → Peygamber"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî dahil) → Peygamber"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî dahil) → Peygamber"
+   }
+  },
+  "6:58": {
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   }
+  },
+  "6:61": {
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'rusulunâ' konuşan 1P adsız; anlatıcı → Tanrı (elçiler = melekler)"
+   }
+  },
+  "6:63": {
+   "12": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'qul' içinde aktarılan insanların duası/adağı 'le-in encânâ' → kullar"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'qul' içinde aktarılan insanların duası/adağı 'le-in encânâ' → kullar"
+   }
+  },
+  "6:65": {
+   "24": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'nusarrifu' 'unzur' ile elçiye hitap eden anlatıcı → Tanrı"
+   }
+  },
+  "6:66": {
+   "7": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 'lestu' → Peygamber"
+   }
+  },
+  "6:68": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'âyâtinâ' konuşan 1P adsız; elçiye hitap eden anlatıcı → Tanrı"
+   }
+  },
+  "6:71": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "29": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "36": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   },
+   "37": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1P (Peygamber ve inananlar)"
+   }
+  },
+  "6:74": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle ibrâhîmu' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle ibrâhîmu' sözü içinde konuşan 1S → İbrâhîm"
+   }
+  },
+  "6:75": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (İbrâhîm'e melekûtu gösterme)"
+   }
+  },
+  "6:76": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   }
+  },
+  "6:77": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   }
+  },
+  "6:78": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   }
+  },
+  "6:79": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm sözünün devamı, gönderge 6:75 'ibrâhîme'"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm sözünün devamı, gönderge 6:75 'ibrâhîme'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm sözünün devamı, gönderge 6:75 'ibrâhîme'"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm sözünün devamı, gönderge 6:75 'ibrâhîme'"
+   }
+  },
+  "6:80": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde konuşan 1S → İbrâhîm"
+   }
+  },
+  "6:81": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm'in kavmine sözünün devamı, konuşan 1S"
+   }
+  },
+  "6:83": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; İbrâhîm sözü kapandıktan sonra anlatıcı → Tanrı"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; İbrâhîm sözü kapandıktan sonra anlatıcı → Tanrı"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; İbrâhîm sözü kapandıktan sonra anlatıcı → Tanrı"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; İbrâhîm sözü kapandıktan sonra anlatıcı → Tanrı"
+   }
+  },
+  "6:84": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:86": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:87": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:89": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:90": {
+   "9": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 'es'elukum' → Peygamber"
+   }
+  },
+  "6:92": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (kitabı indirme)"
+   }
+  },
+  "6:93": {
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde yalancı vahiy iddiacısının 1S'si"
+   },
+   "18": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâle' sözü içinde yalancı vahiy iddiacısının 1S'si"
+   }
+  },
+  "6:94": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A/Arapça: ahiret sahnesinde 'xalaqnâkum', 'xavvelnâkum' — yaratan ve veren Tanrı'nın sözü"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A/Arapça: ahiret sahnesinde 'xalaqnâkum', 'xavvelnâkum' — yaratan ve veren Tanrı'nın sözü"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A/Arapça: ahiret sahnesinde 'xalaqnâkum', 'xavvelnâkum' — yaratan ve veren Tanrı'nın sözü"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A/Arapça: ahiret sahnesinde 'xalaqnâkum', 'xavvelnâkum' — yaratan ve veren Tanrı'nın sözü"
+   }
+  },
+  "6:97": {
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:98": {
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:99": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (bitki çıkarma)"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (bitki çıkarma)"
+   },
+   "15": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (bitki çıkarma)"
+   }
+  },
+  "6:104": {
+   "13": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça/meal: takdirî 'qul'; 'koruyucu değilim' Peygamber'in sözü (6:107 'seni koruyucu kılmadık' ile paralel)"
+   }
+  },
+  "6:105": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:107": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'ce'alnâke' konuşan 1P adsız, elçiye hitap → Tanrı"
+   }
+  },
+  "6:108": {
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:110": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:111": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:112": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:114": {
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça/meal: takdirî 'qul'; 'Allah'tan başka hakem mi arayayım' Peygamber'in sözü"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'âteynâhumu' konuşan 1P adsız; anlatıcı → Tanrı"
+   }
+  },
+  "6:122": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:123": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:124": {
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde suçluların 1P'si"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde suçluların 1P'si"
+   }
+  },
+  "6:126": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:128": {
+   "14": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'qâle evliyâ'uhum' sözü, 'rabbenâ' ile başlayan kulların yakarışı → insanlar"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'qâle evliyâ'uhum' sözü, 'rabbenâ' ile başlayan kulların yakarışı → insanlar"
+   },
+   "18": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'qâle evliyâ'uhum' sözü, 'rabbenâ' ile başlayan kulların yakarışı → insanlar"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'qâle evliyâ'uhum' sözü, 'rabbenâ' ile başlayan kulların yakarışı → insanlar"
+   },
+   "22": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'qâle evliyâ'uhum' sözü, 'rabbenâ' ile başlayan kulların yakarışı → insanlar"
+   }
+  },
+  "6:129": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:130": {
+   "10": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: ahiret sahnesinde cin ve insana hitap eden Tanrı sözü, 'âyâtî'"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde cin ve insanların 1P'si"
+   },
+   "18": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' sözü içinde cin ve insanların 1P'si"
+   }
+  },
+  "6:135": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   }
+  },
+  "6:136": {
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-qâlû' sözü içinde müşriklerin 1P'si"
+   }
+  },
+  "6:138": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 've qâlû' sözü içinde müşriklerin 'neşâ'u'su"
+   }
+  },
+  "6:139": {
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 've qâlû' sözü içinde müşriklerin 1P'si"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 've qâlû' sözü içinde müşriklerin 1P'si"
+   }
+  },
+  "6:143": {
+   "19": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 'nebbi'ûnî' → Peygamber"
+   }
+  },
+  "6:145": {
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   }
+  },
+  "6:146": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (haram kılma, cezalandırma)"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (haram kılma, cezalandırma)"
+   },
+   "25": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (haram kılma, cezalandırma)"
+   },
+   "27": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (haram kılma, cezalandırma)"
+   }
+  },
+  "6:148": {
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'se-yeqûlu llezîne eşrakû' sözü içinde müşriklerin 1P'si"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: müşrik sözü içinde 'âbâ'unâ'"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: müşrik sözü içinde 'harramnâ'"
+   },
+   "22": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'be'senâ' konuşan 1P adsız, 'qul'dan önce anlatıcı → Tanrı"
+   },
+   "29": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 'lenâ' → Peygamber ve inananlar"
+   }
+  },
+  "6:150": {
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'âyâtinâ'; 'lâ tettebi'' ile elçiye hitap eden anlatıcı (qul sözü dışı) → Tanrı"
+   }
+  },
+  "6:151": {
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 'etlu' → Peygamber"
+   },
+   "19": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "T · K2 · Arapça/meal: 'qul' altında ama 'sizi de onları da biz rızıklandırırız' göndergesi Tanrı"
+   },
+   "20": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "T · K2 · Arapça/meal: 'nerzuqukum' rızık veren Tanrı ('qul' altında)"
+   }
+  },
+  "6:152": {
+   "17": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "T · K2 · Arapça/meal: okunan vasiyet içinde 'lâ nukellifu' — yükümlülük koyan Tanrı"
+   }
+  },
+  "6:153": {
+   "3": {
+    "karar": "B",
+    "kural": 5,
+    "gerekce": "B · K5 · ◈A: 'sırâtî' söz içi; Peygamber'in mi ('sebîlihî', 'vassâkum' 3. şahıs) Tanrı'nın mı yolu karara bağlanamıyor"
+   }
+  },
+  "6:154": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı (Mûsâ'ya kitap)"
+   }
+  },
+  "6:155": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız; anlatıcı sesi, söz fiili yok → Tanrı"
+   }
+  },
+  "6:156": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'en taqûlû' sözü içinde muhatap toplumun 1P'si"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'en taqûlû' sözü içinde muhatap toplumun 1P'si"
+   }
+  },
+  "6:157": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'taqûlû' sözü içinde muhatapların 1P'si"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'taqûlû' sözü içinde muhatapların 1P'si"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'taqûlû' sözü içinde muhatapların 1P'si"
+   },
+   "26": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'se-neczî' anlatıcı 1P → Tanrı"
+   },
+   "30": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'âyâtinâ' anlatıcı 1P → Tanrı"
+   }
+  },
+  "6:158": {
+   "36": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul intazirû innâ' → Peygamber ve inananlar"
+   }
+  },
+  "6:161": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî dahil) → Peygamber"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî dahil) → Peygamber"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S (rabbî dahil) → Peygamber"
+   }
+  },
+  "6:162": {
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında konuşan 1S → Peygamber"
+   }
+  },
+  "6:163": {
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 6:162 'qul' sözünün devamı → Peygamber"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 6:162 'qul' sözünün devamı → Peygamber"
+   }
+  },
+  "6:164": {
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 'ebğî' → Peygamber"
+   }
+  }
+ }
+}

@@ -1,0 +1,1401 @@
+{
+ "parca": 1,
+ "isaretci": "ikinci_goz_ornek_1",
+ "kararlar": {
+  "2:57": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P; İsrailoğullarına bulut/men-selva veren"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P; İsrailoğullarına bulut/men-selva veren"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P; İsrailoğullarına bulut/men-selva veren"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P; İsrailoğullarına bulut/men-selva veren"
+   }
+  },
+  "2:58": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'qulnâ' anlatıcı 1P; söz içi bağışlayan/artıran Tanrı"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · meal: söz içi 'bağışlayalım' Tanrı'nın sözü"
+   },
+   "19": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · meal: söz içi 'artıracağız' Tanrı'nın sözü"
+   }
+  },
+  "2:63": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P; söz alan, Tûr'u kaldıran"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P; söz alan, Tûr'u kaldıran"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: fiilsiz söz içi 'âteynâkum' Tanrı"
+   }
+  },
+  "2:65": {
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P 'fe-qulnâ' maymun olun diyen Tanrı"
+   }
+  },
+  "2:124": {
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: Rab 1S konuşan 'innî câ'iluke'"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/meal: 'qâle ve min zurriyyetî' — İbrâhîm"
+   },
+   "18": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · meal: 'ahdim zalimlere ulaşmaz' — Rab"
+   }
+  },
+  "2:136": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qûlû' altında söyleyecek müminler 1P"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qûlû' altında söyleyecek müminler 1P"
+   },
+   "25": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qûlû' altında söyleyecek müminler 1P"
+   },
+   "29": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qûlû' altında söyleyecek müminler 1P"
+   }
+  },
+  "2:150": {
+   "26": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S korkulacak ve nimeti tamamlayan (anlatıcı)"
+   },
+   "27": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S korkulacak ve nimeti tamamlayan (anlatıcı)"
+   },
+   "28": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S korkulacak ve nimeti tamamlayan (anlatıcı)"
+   }
+  },
+  "2:152": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S anılan, anan; anlatıcı sesi"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S anılan, anan; anlatıcı sesi"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S anılan, anan; anlatıcı sesi"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S anılan, anan; anlatıcı sesi"
+   }
+  },
+  "2:160": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S tevbe kabul eden 'et-tevvâbu'r-rahîm'"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S tevbe kabul eden 'et-tevvâbu'r-rahîm'"
+   }
+  },
+  "2:197": {
+   "27": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 1S 've'tteqûni' anlatıcı"
+   }
+  },
+  "2:253": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P elçileri üstün kılan, Îsâ'yı destekleyen"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P elçileri üstün kılan, Îsâ'yı destekleyen"
+   },
+   "19": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P elçileri üstün kılan, Îsâ'yı destekleyen"
+   }
+  },
+  "2:286": {
+   "13": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "23": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "30": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: dua içinde 'min qablinâ' kullar"
+   },
+   "31": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "33": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "37": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "40": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "42": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "43": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "45": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   },
+   "46": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbenâ' duası; kulların 1P'si"
+   }
+  },
+  "3:38": {
+   "6": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbi' -î Zekeriyyâ"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: Zekeriyyâ'nın duası 'rabbi heb lî'"
+   }
+  },
+  "3:47": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: 'rabbi' -î Meryem'in hitabı"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlet' Meryem konuşuyor; 1S Meryem"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlet' Meryem konuşuyor; 1S Meryem"
+   }
+  },
+  "3:53": {
+   "1": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: havarilerin duası 'rabbenâ'"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: havarilerin duası 'rabbenâ'"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: havarilerin duası 'rabbenâ'"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: havarilerin duası 'rabbenâ'"
+   }
+  },
+  "3:140": {
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'nudâvil' anlatıcı 1P; günleri döndüren"
+   }
+  },
+  "3:193": {
+   "1": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   },
+   "18": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: akıl sahiplerinin duası 'rabbenâ'"
+   }
+  },
+  "4:33": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'ce'alnâ' anlatıcı 1P"
+   }
+  },
+  "4:67": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P 'âteynâhum', 'ledunnâ'"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P 'âteynâhum', 'ledunnâ'"
+   }
+  },
+  "4:73": {
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S münafık ('yeqûlenne' faili)"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S münafık ('yeqûlenne' faili)"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S münafık ('yeqûlenne' faili)"
+   }
+  },
+  "4:131": {
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'vassaynâ' anlatıcı 1P"
+   }
+  },
+  "4:153": {
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû erinâ' Mûsâ'dan isteyen kavim"
+   },
+   "31": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A/meal: anlatıcı 1P affeden, Mûsâ'ya yetki veren"
+   },
+   "34": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A/meal: anlatıcı 1P affeden, Mûsâ'ya yetki veren"
+   }
+  },
+  "4:155": {
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz biçimli içerikte konuşan Kitap ehli 'qulûbunâ'"
+   }
+  },
+  "4:161": {
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'a'tednâ' anlatıcı 1P"
+   }
+  },
+  "5:14": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû innâ nasârâ' — Hristiyanlar"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'axaznâ','ağraynâ' konuşan 1P — gönderge lafız"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'axaznâ','ağraynâ' konuşan 1P — gönderge lafız"
+   }
+  },
+  "5:19": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'rasûlunâ' gönderge lafız"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1P 'câ'enâ' Kitap ehli"
+   }
+  },
+  "5:21": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S Mûsâ 'yâ qavmi'"
+   }
+  },
+  "5:22": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' kavim konuşuyor 1P"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' kavim konuşuyor 1P"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' kavim konuşuyor 1P"
+   }
+  },
+  "5:24": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' kavim konuşuyor 1P"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' kavim konuşuyor 1P"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' kavim konuşuyor 1P"
+   }
+  },
+  "5:32": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'ketebnâ','rusulunâ' gönderge lafız"
+   },
+   "30": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'ketebnâ','rusulunâ' gönderge lafız"
+   }
+  },
+  "5:70": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P ahit alan, elçi gönderen"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P ahit alan, elçi gönderen"
+   }
+  },
+  "5:92": {
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'rasûlinâ' 1P gönderge Allah"
+   }
+  },
+  "5:111": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: söz içi konuşan 1S 'evhaytu' (5:110 Allah'ın Îsâ'ya sözü)"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: 'âminû bî' — Tanrı"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: 'rasûlî' -î Tanrı"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' havariler 1P"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: havariler 'bi-ennenâ'"
+   }
+  },
+  "5:116": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal/Arapça: aktarılan söz 'beni edinin' — Îsâ"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'annemi' — Îsâ"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Îsâ konuşuyor ('qâle subhâneke'); 1S Îsâ"
+   },
+   "22": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Îsâ konuşuyor ('qâle subhâneke'); 1S Îsâ"
+   },
+   "25": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Îsâ konuşuyor ('qâle subhâneke'); 1S Îsâ"
+   },
+   "28": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Îsâ konuşuyor ('qâle subhâneke'); 1S Îsâ"
+   },
+   "29": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Îsâ konuşuyor ('qâle subhâneke'); 1S Îsâ"
+   },
+   "35": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Îsâ konuşuyor ('qâle subhâneke'); 1S Îsâ"
+   },
+   "37": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Îsâ konuşuyor ('qâle subhâneke'); 1S Îsâ"
+   }
+  },
+  "5:117": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S Îsâ (Allah'a hitap)"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'emertenî' -nî Îsâ (emreden 2MS Allah)"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S Îsâ (Allah'a hitap)"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S Îsâ (Allah'a hitap)"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: söz içi 1S Îsâ (Allah'a hitap)"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'teveffeytenî' -nî Îsâ"
+   }
+  },
+  "6:6": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, yerleştiren"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, yerleştiren"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, yerleştiren"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, yerleştiren"
+   },
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, yerleştiren"
+   },
+   "25": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, yerleştiren"
+   },
+   "27": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, yerleştiren"
+   }
+  },
+  "6:7": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'nezzelnâ' anlatıcı 1P"
+   }
+  },
+  "6:8": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'enzelnâ' anlatıcı 1P (kâfirlerin sözüne cevap)"
+   }
+  },
+  "6:31": {
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' yalanlayanlar 'yâ hasratenâ'"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' yalanlayanlar 'yâ hasratenâ'"
+   }
+  },
+  "6:39": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'bi-âyâtinâ' anlatıcı 1P"
+   }
+  },
+  "6:56": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   }
+  },
+  "6:57": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber"
+   }
+  },
+  "6:78": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm konuşuyor (gönderge 6:75)"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm konuşuyor (gönderge 6:75)"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm konuşuyor (gönderge 6:75)"
+   }
+  },
+  "6:79": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm konuşuyor (gönderge 6:75)"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm konuşuyor (gönderge 6:75)"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm konuşuyor (gönderge 6:75)"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İbrâhîm konuşuyor (gönderge 6:75)"
+   }
+  },
+  "6:81": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: İbrâhîm'in kavmiyle tartışması 1S"
+   }
+  },
+  "6:122": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P dirilten, nur veren"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P dirilten, nur veren"
+   }
+  },
+  "6:129": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: 'nuvellî' anlatıcı 1P"
+   }
+  },
+  "6:143": {
+   "19": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında Peygamber 'nebbi'ûnî'"
+   }
+  },
+  "6:150": {
+   "20": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "T · K2 · Arapça: 'qul' bölümü içinde/ardından 'âyâtinâ' Tanrı'nın ayetleri"
+   }
+  },
+  "6:164": {
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 1S Peygamber 'ebğî'"
+   }
+  },
+  "7:6": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P soracak olan"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P soracak olan"
+   }
+  },
+  "7:12": {
+   "7": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A/meal: 'qâle' Rab İblis'e 'emertuke'"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/meal: İblis 'ene xayrun minh'"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'beni ateşten yarattın' -nî İblis"
+   }
+  },
+  "7:16": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İblis konuşuyor (gönderge 7:11)"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: İblis konuşuyor (gönderge 7:11)"
+   }
+  },
+  "7:33": {
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' altında 'rabbiye' -î Peygamber"
+   }
+  },
+  "7:40": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P 'âyâtinâ','neczî'"
+   },
+   "22": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P 'âyâtinâ','neczî'"
+   }
+  },
+  "7:41": {
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P 'neczî'"
+   }
+  },
+  "7:43": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P 've neza'nâ'"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' cennet ehli 1P"
+   },
+   "18": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' cennet ehli 1P"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' cennet ehli 1P"
+   },
+   "22": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' cennet ehli 1P"
+   },
+   "27": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' cennet ehli 1P"
+   }
+  },
+  "7:53": {
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu llezîne nesûhu' — unutanlar 1P"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu llezîne nesûhu' — unutanlar 1P"
+   },
+   "23": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu llezîne nesûhu' — unutanlar 1P"
+   },
+   "25": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu llezîne nesûhu' — unutanlar 1P"
+   },
+   "26": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu llezîne nesûhu' — unutanlar 1P"
+   },
+   "29": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu llezîne nesûhu' — unutanlar 1P"
+   },
+   "30": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu llezîne nesûhu' — unutanlar 1P"
+   }
+  },
+  "7:62": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: Nûh konuşuyor (7:59–61) 1S"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: Nûh konuşuyor (7:59–61) 1S"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: Nûh konuşuyor (7:59–61) 1S"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: Nûh konuşuyor (7:59–61) 1S"
+   }
+  },
+  "7:105": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: Mûsâ Firavun'a konuşuyor 1S"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: Mûsâ Firavun'a konuşuyor 1S"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: Mûsâ Firavun'a konuşuyor 1S"
+   }
+  },
+  "7:126": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: iman eden sihirbazlar Firavun'a 1P"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: iman eden sihirbazlar Firavun'a 1P"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: iman eden sihirbazlar Firavun'a 1P"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/bağlam: iman eden sihirbazlar Firavun'a 1P"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: sihirbazların duası 'rabbenâ'"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: dua 'efriğ 'aleynâ'"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A: dua 've teveffenâ'"
+   }
+  },
+  "7:129": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' Mûsâ'nın kavmi 1P"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' Mûsâ'nın kavmi 1P"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' Mûsâ'nın kavmi 1P"
+   }
+  },
+  "7:131": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' Firavun ailesi 'lenâ'"
+   }
+  },
+  "7:136": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P öç alan, boğan"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P öç alan, boğan"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P öç alan, boğan"
+   }
+  },
+  "7:137": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P miras kılan, bereketlendiren"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P miras kılan, bereketlendiren"
+   },
+   "21": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P miras kılan, bereketlendiren"
+   }
+  },
+  "7:141": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P 'enceynâkum'"
+   }
+  },
+  "7:149": {
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' buzağıya tapanlar 1P"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' buzağıya tapanlar 1P"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' buzağıya tapanlar 1P"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' buzağıya tapanlar 1P"
+   }
+  },
+  "7:173": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'teqûlû' söz içi insanlar 1P"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'teqûlû' söz içi insanlar 1P"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'teqûlû' söz içi insanlar 1P"
+   }
+  },
+  "7:189": {
+   "25": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A/meal: eşlerin duası 'le-in âteytenâ'"
+   },
+   "27": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · ◈A/meal: eşlerin duası 'le-in âteytenâ'"
+   }
+  },
+  "8:12": {
+   "6": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: 'yûhî rabbuke' — Rab meleklere 1S konuşuyor"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: 'yûhî rabbuke' — Rab meleklere 1S konuşuyor"
+   }
+  },
+  "8:54": {
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, boğan"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: anlatıcı 1P helâk eden, boğan"
+   }
+  },
+  "9:83": {
+   "12": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça/meal: 'fe-qul' altında 'ma'iye' Peygamber"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça/meal: 'fe-qul' altında 'ma'iye' Peygamber"
+   }
+  },
+  "9:86": {
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' imkân sahipleri 'zernâ nekun'"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' imkân sahipleri 'zernâ nekun'"
+   }
+  },
+  "9:94": {
+   "10": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça/meal: 'qul' altında Peygamber ve müminler 1P"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça/meal: 'qul' altında Peygamber ve müminler 1P"
+   }
+  },
+  "10:2": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P 'evhaynâ'"
+   }
+  },
+  "10:13": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P helâk eden, cezalandıran"
+   },
+   "15": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P helâk eden, cezalandıran"
+   }
+  },
+  "10:23": {
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P 'ileynâ merci'ukum'"
+   },
+   "22": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P 'ileynâ merci'ukum'"
+   }
+  },
+  "10:72": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · bağlam 10:71: Nûh kavmine konuşuyor 1S"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · bağlam 10:71: Nûh kavmine konuşuyor 1S"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · bağlam 10:71: Nûh kavmine konuşuyor 1S"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · bağlam 10:71: Nûh kavmine konuşuyor 1S"
+   }
+  },
+  "10:75": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P 'be'asnâ','âyâtinâ'"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P 'be'asnâ','âyâtinâ'"
+   }
+  },
+  "10:87": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P 'evhaynâ'"
+   }
+  },
+  "10:90": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: anlatıcı 1P 'câvaznâ'"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'qâle' Firavun 'âmentu'"
+   },
+   "25": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Firavun 've ene'"
+   }
+  },
+  "10:92": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: Firavun'a sahne içi söz; 'nuneccîke' ve 'âyâtinâ' Tanrı"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: Firavun'a sahne içi söz; 'nuneccîke' ve 'âyâtinâ' Tanrı"
+   }
+  },
+  "11:32": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Nûh'un kavmi 1P"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Nûh'un kavmi 1P"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Nûh'un kavmi 1P"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Nûh'un kavmi 1P"
+   }
+  },
+  "11:74": {
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: anlatıcı 1P 'yucâdilunâ' (bizimle tartıştı)"
+   }
+  },
+  "11:87": {
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Şuayb'ın kavmi 1P"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Şuayb'ın kavmi 1P"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Şuayb'ın kavmi 1P"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Şuayb'ın kavmi 1P"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça/meal: 'qâlû' Şuayb'ın kavmi 1P"
+   }
+  }
+ }
+}

@@ -1,0 +1,966 @@
+{
+ "parti": 18,
+ "isaretci": "parti_18_isaretci",
+ "kararlar": {
+  "29:3": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'fetennâ' anlatıcı: önceki kavimleri sınadık"
+   }
+  },
+  "29:4": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'yesbiqûnâ' anlatıcı: bizi geçeceklerini mi"
+   }
+  },
+  "29:7": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'lenukeffirenne/lenecziyenne' anlatıcı vaadi"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'lenukeffirenne/lenecziyenne' anlatıcı vaadi"
+   }
+  },
+  "29:8": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: tavsiye eden ve 'bana ortak koşma, dönüş bana' diyen Tanrı"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: tavsiye eden ve 'bana ortak koşma, dönüş bana' diyen Tanrı"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: tavsiye eden ve 'bana ortak koşma, dönüş bana' diyen Tanrı"
+   },
+   "18": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: tavsiye eden ve 'bana ortak koşma, dönüş bana' diyen Tanrı"
+   }
+  },
+  "29:9": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'lenudhilennehum' anlatıcı vaadi"
+   }
+  },
+  "29:14": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'erselnâ Nûhan' anlatıcı"
+   }
+  },
+  "29:15": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enceynâhu/ce'alnâhâ' anlatıcı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enceynâhu/ce'alnâhâ' anlatıcı"
+   }
+  },
+  "29:23": {
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'rahmetî' Tanrı'nın rahmeti (iltifat, ◈A)"
+   }
+  },
+  "29:27": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'vehebnâ/ce'alnâ/âteynâhu' anlatıcı"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'vehebnâ/ce'alnâ/âteynâhu' anlatıcı"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'vehebnâ/ce'alnâ/âteynâhu' anlatıcı"
+   }
+  },
+  "29:31": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'rusulunâ' anlatıcının elçileri (melekler)"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: elçiler (melekler) 'biz helâk edeceğiz'"
+   }
+  },
+  "29:33": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'rusulunâ' anlatıcının elçileri"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: elçiler (melekler) 'seni kurtaracağız'"
+   }
+  },
+  "29:35": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'tereknâ' anlatıcı (melek sözü 29:34'te bitti)"
+   }
+  },
+  "29:40": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: helâk fiilleri anlatıcıya ait"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: helâk fiilleri anlatıcıya ait"
+   },
+   "15": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: helâk fiilleri anlatıcıya ait"
+   },
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: helâk fiilleri anlatıcıya ait"
+   }
+  },
+  "29:43": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'nadribuhâ' mesel veren anlatıcı"
+   }
+  },
+  "29:47": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enzelnâ ileyke' anlatıcı, muhatap Peygamber"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enzelnâ ileyke' anlatıcı, muhatap Peygamber"
+   },
+   "17": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enzelnâ ileyke' anlatıcı, muhatap Peygamber"
+   }
+  },
+  "29:49": {
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âyâtinâ' anlatıcı"
+   }
+  },
+  "29:51": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ennâ enzelnâ aleyke' muhatap Peygamber, konuşan Tanrı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ennâ enzelnâ aleyke' muhatap Peygamber, konuşan Tanrı"
+   }
+  },
+  "29:56": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ibâdî, ardî, iyyâye, u'budûn' Tanrı'nın doğrudan hitabı"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ibâdî, ardî, iyyâye, u'budûn' Tanrı'nın doğrudan hitabı"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ibâdî, ardî, iyyâye, u'budûn' Tanrı'nın doğrudan hitabı"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ibâdî, ardî, iyyâye, u'budûn' Tanrı'nın doğrudan hitabı"
+   }
+  },
+  "29:57": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ileynâ turce'ûn' Tanrı"
+   }
+  },
+  "29:58": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'lenubevvi'ennehum' anlatıcı vaadi"
+   }
+  },
+  "29:66": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âteynâhum' anlatıcı"
+   }
+  },
+  "29:67": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ennâ ce'alnâ haramen' anlatıcı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ennâ ce'alnâ haramen' anlatıcı"
+   }
+  },
+  "29:69": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'fînâ, lenehdiyennehum, subulenâ' anlatıcı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'fînâ, lenehdiyennehum, subulenâ' anlatıcı"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'fînâ, lenehdiyennehum, subulenâ' anlatıcı"
+   }
+  },
+  "30:16": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âyâtinâ' anlatıcı"
+   }
+  },
+  "30:28": {
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'razaknâkum, nufassilu' anlatıcı (iltifat)"
+   },
+   "24": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'razaknâkum, nufassilu' anlatıcı (iltifat)"
+   }
+  },
+  "30:34": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âteynâhum' anlatıcı"
+   }
+  },
+  "30:35": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enzelnâ' anlatıcı"
+   }
+  },
+  "30:36": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ezaknâ' anlatıcı"
+   }
+  },
+  "30:47": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'erselnâ, intekamnâ, aleynâ' anlatıcı"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'erselnâ, intekamnâ, aleynâ' anlatıcı"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'erselnâ, intekamnâ, aleynâ' anlatıcı"
+   }
+  },
+  "30:51": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'erselnâ rîhan' anlatıcı"
+   }
+  },
+  "30:53": {
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âyâtinâ' anlatıcı, muhatap Peygamber"
+   }
+  },
+  "30:58": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'darabnâ' anlatıcı"
+   }
+  },
+  "31:7": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âyâtunâ' anlatıcı"
+   }
+  },
+  "31:10": {
+   "18": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enzelnâ, enbetnâ' anlatıcı (iltifat)"
+   },
+   "22": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'enzelnâ, enbetnâ' anlatıcı (iltifat)"
+   }
+  },
+  "31:12": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âteynâ Lukmân' anlatıcı"
+   }
+  },
+  "31:14": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'vassaynâ, lî, ileyye' Tanrı'nın ara sözü (Lokmân öğüdü değil)"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'vassaynâ, lî, ileyye' Tanrı'nın ara sözü (Lokmân öğüdü değil)"
+   },
+   "16": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'vassaynâ, lî, ileyye' Tanrı'nın ara sözü (Lokmân öğüdü değil)"
+   }
+  },
+  "31:15": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'bî, ileyye, unebbi'ukum' 29:8 paraleli, Tanrı"
+   },
+   "22": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'bî, ileyye, unebbi'ukum' 29:8 paraleli, Tanrı"
+   },
+   "24": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'bî, ileyye, unebbi'ukum' 29:8 paraleli, Tanrı"
+   },
+   "26": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'bî, ileyye, unebbi'ukum' 29:8 paraleli, Tanrı"
+   }
+  },
+  "31:23": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ileynâ merci'uhum, fenunebbi'uhum' anlatıcı"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ileynâ merci'uhum, fenunebbi'uhum' anlatıcı"
+   }
+  },
+  "31:24": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'numetti'uhum, nadtarruhum' anlatıcı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'numetti'uhum, nadtarruhum' anlatıcı"
+   }
+  },
+  "31:32": {
+   "18": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âyâtinâ' anlatıcı"
+   }
+  },
+  "32:13": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'şi'nâ, le'âteynâ, minnî, leemle'enne' Tanrı"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'şi'nâ, le'âteynâ, minnî, leemle'enne' Tanrı"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'şi'nâ, le'âteynâ, minnî, leemle'enne' Tanrı"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'şi'nâ, le'âteynâ, minnî, leemle'enne' Tanrı"
+   }
+  },
+  "32:15": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âyâtinâ' anlatıcı"
+   }
+  },
+  "32:16": {
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'razaknâhum' anlatıcı"
+   }
+  },
+  "32:21": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'lenuzîkannehum' anlatıcı"
+   }
+  },
+  "32:22": {
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'innâ min el-mucrimîn muntekımûn' anlatıcı"
+   }
+  },
+  "32:23": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âteynâ Mûsâ, ce'alnâhu' anlatıcı"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'âteynâ Mûsâ, ce'alnâhu' anlatıcı"
+   }
+  },
+  "32:24": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ce'alnâ, emrinâ, âyâtinâ' anlatıcı"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ce'alnâ, emrinâ, âyâtinâ' anlatıcı"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ce'alnâ, emrinâ, âyâtinâ' anlatıcı"
+   }
+  },
+  "32:26": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ehleknâ' anlatıcı"
+   }
+  },
+  "32:27": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ennâ nesûqu, nuhricu' anlatıcı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ennâ nesûqu, nuhricu' anlatıcı"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ennâ nesûqu, nuhricu' anlatıcı"
+   }
+  },
+  "33:7": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ehaznâ mîsâk' anlatıcı"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ehaznâ mîsâk' anlatıcı"
+   }
+  },
+  "33:9": {
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'erselnâ rîhan' anlatıcı (iltifat)"
+   }
+  },
+  "33:31": {
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'nu'tihâ, a'tednâ' anlatıcı"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'nu'tihâ, a'tednâ' anlatıcı"
+   }
+  },
+  "33:37": {
+   "31": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'zevvecnâkehâ' anlatıcı, muhatap Peygamber"
+   }
+  },
+  "33:45": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'innâ erselnâke' anlatıcı, muhatap Peygamber"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'innâ erselnâke' anlatıcı, muhatap Peygamber"
+   }
+  },
+  "33:50": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ahlelnâ, alimnâ, faradnâ' anlatıcı"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ahlelnâ, alimnâ, faradnâ' anlatıcı"
+   },
+   "45": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ahlelnâ, alimnâ, faradnâ' anlatıcı"
+   },
+   "47": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'ahlelnâ, alimnâ, faradnâ' anlatıcı"
+   }
+  },
+  "33:60": {
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'lenuğriyenneke' anlatıcı, muhatap Peygamber"
+   }
+  },
+  "33:72": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'innâ aradnâ el-emâne' anlatıcı"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça/meal: 'innâ aradnâ el-emâne' anlatıcı"
+   }
+  },
+  "32:14": {
+   "7": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça/bağlam: ahiret sahnesinde 32:13'ün konuşanı Tanrı 'biz de sizi unuttuk'"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça/bağlam: ahiret sahnesinde 32:13'ün konuşanı Tanrı 'biz de sizi unuttuk'"
+   }
+  },
+  "29:2": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'inandık' diyen insanlar"
+   }
+  },
+  "29:10": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'inandık / biz sizinle beraberdik' diyen insanlar"
+   },
+   "22": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'inandık / biz sizinle beraberdik' diyen insanlar"
+   },
+   "23": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'inandık / biz sizinle beraberdik' diyen insanlar"
+   }
+  },
+  "29:12": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: inkârcıların sözü 'yolumuz, yüklenelim'"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: inkârcıların sözü 'yolumuz, yüklenelim'"
+   }
+  },
+  "29:26": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm (ya da Lût) 'Rabbime hicret ediyorum'"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm (ya da Lût) 'Rabbime hicret ediyorum'"
+   }
+  },
+  "29:29": {
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Lût'un kavmi 'bize getir'"
+   }
+  },
+  "29:32": {
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: elçiler (melekler) 'biz biliriz, kurtaracağız'"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: elçiler (melekler) 'biz biliriz, kurtaracağız'"
+   }
+  },
+  "29:34": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · bağlam 29:33: elçilerin sözü sürüyor 'biz indireceğiz'"
+   }
+  },
+  "29:36": {
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Şuayb 'ey kavmim'"
+   }
+  },
+  "29:46": {
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'deyin ki' altında müminlerin sözü"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'deyin ki' altında müminlerin sözü"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'deyin ki' altında müminlerin sözü"
+   },
+   "23": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: 'deyin ki' altında müminlerin sözü"
+   }
+  },
+  "31:13": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Lokmân 'yavrucuğum'"
+   }
+  },
+  "31:16": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Lokmân 'yavrucuğum'"
+   }
+  },
+  "31:17": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Lokmân 'yavrucuğum'"
+   }
+  },
+  "31:21": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: inkârcılar 'atalarımız'"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: inkârcılar 'atalarımız'"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: inkârcılar 'atalarımız'"
+   }
+  },
+  "32:10": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: inkârcılar 'kaybolduğumuzda'"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: inkârcılar 'kaybolduğumuzda'"
+   }
+  },
+  "32:12": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ahirette suçluların sözü"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ahirette suçluların sözü"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ahirette suçluların sözü"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ahirette suçluların sözü"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ahirette suçluların sözü"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: suçluların yakarışı 'Rabbimiz'"
+   }
+  },
+  "33:12": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: münafıklar 'bize vaat etti'"
+   }
+  },
+  "33:13": {
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: bir grup 'evlerimiz'"
+   }
+  },
+  "33:18": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: alıkoyanlar 'bize gelin'"
+   }
+  },
+  "33:22": {
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: müminler 'bize vaat ettiği'"
+   }
+  },
+  "33:66": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'keşke itaat etseydik'"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'keşke itaat etseydik'"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'keşke itaat etseydik'"
+   }
+  },
+  "33:67": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'efendilerimiz bizi saptırdı'"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'efendilerimiz bizi saptırdı'"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'efendilerimiz bizi saptırdı'"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'efendilerimiz bizi saptırdı'"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: ateştekiler 'efendilerimiz bizi saptırdı'"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: ateştekilerin yakarışı 'Rabbimiz'"
+   }
+  },
+  "33:68": {
+   "1": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: ateştekilerin yakarışı 'Rabbimiz'"
+   }
+  },
+  "29:30": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Lût'un duası 'Rabbim, bana yardım et'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Lût'un duası 'Rabbim, bana yardım et'"
+   }
+  },
+  "29:50": {
+   "14": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · meal: 'de ki' altında Peygamber 'ben uyarıcıyım'"
+   }
+  },
+  "29:52": {
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · meal: 'de ki' altında Peygamber 'benimle sizin aranızda'"
+   }
+  },
+  "33:28": {
+   "12": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · meal: 'eşlerine de ki' altında Peygamber 'vereyim, salıvereyim'"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · meal: 'eşlerine de ki' altında Peygamber 'vereyim, salıvereyim'"
+   }
+  },
+  "31:11": {
+   "4": {
+    "karar": "B",
+    "kural": 5,
+    "gerekce": "B · K5 · ◇/Arapça: 'fe-erûnî' Allah'tan 3. şahısla söz eden konuşan; Tanrı mı Peygamber mi metinden kesin değil"
+   }
+  }
+ }
+}

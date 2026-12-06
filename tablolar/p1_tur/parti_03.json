@@ -1,0 +1,831 @@
+{
+ "parti": 3,
+ "isaretci": "parti_03_isaretci",
+ "kararlar": {
+  "5:3": {
+   "39": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1S (adsız), qâla yok; 'dininizi tamamladım, nimetimi' → Allah"
+   },
+   "41": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1S (adsız), qâla yok; 'dininizi tamamladım, nimetimi' → Allah"
+   },
+   "44": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1S (adsız), qâla yok; 'dininizi tamamladım, nimetimi' → Allah"
+   },
+   "46": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1S (adsız), qâla yok; 'dininizi tamamladım, nimetimi' → Allah"
+   },
+   "47": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1S (adsız), qâla yok; 'dininizi tamamladım, nimetimi' → Allah"
+   }
+  },
+  "5:7": {
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P — muhatap müminlerin 'işittik, itaat ettik' sözü"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P — muhatap müminlerin 'işittik, itaat ettik' sözü"
+   }
+  },
+  "5:10": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P (adsız) 'âyâtinâ'; anlatıcı sesi"
+   }
+  },
+  "5:12": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'be'asnâ' konuşan 1P, gönderge lafız"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî ma'akum' — Allah'ın sözü (◈A: gönderge lafız)"
+   },
+   "22": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî ma'akum' — Allah'ın sözü (◈A: gönderge lafız)"
+   },
+   "28": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî ma'akum' — Allah'ın sözü (◈A: gönderge lafız)"
+   },
+   "31": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî ma'akum' — Allah'ın sözü (◈A: gönderge lafız)"
+   }
+  },
+  "5:13": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'le'annâhum, ce'alnâ', gönderge lafız"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'le'annâhum, ce'alnâ', gönderge lafız"
+   }
+  },
+  "5:14": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû innâ nasârâ' — Nasârâ'nın sözü"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'axaznâ, ağraynâ', gönderge lafız"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'axaznâ, ağraynâ', gönderge lafız"
+   }
+  },
+  "5:15": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'rasûlunâ' konuşan 1P, gönderge lafız"
+   }
+  },
+  "5:18": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâleti'l-yehûdu ve'n-nasârâ nahnu' — Yahudi ve Nasârâ"
+   }
+  },
+  "5:19": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'rasûlunâ' konuşan 1P, gönderge lafız"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: 'en teqûlû mâ câ'enâ' — kitap ehlinin varsayılan sözü"
+   }
+  },
+  "5:20": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle mûsâ … yâ qavmi' — Mûsâ"
+   }
+  },
+  "5:21": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz sürüyor, 'yâ qavmi' gönderge Mûsâ"
+   }
+  },
+  "5:22": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû yâ mûsâ … innâ' — Mûsâ'nın kavmi"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû yâ mûsâ … innâ' — Mûsâ'nın kavmi"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû yâ mûsâ … innâ' — Mûsâ'nın kavmi"
+   }
+  },
+  "5:24": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû yâ mûsâ innâ lan nedxulehâ' — Mûsâ'nın kavmi"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû yâ mûsâ innâ lan nedxulehâ' — Mûsâ'nın kavmi"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû yâ mûsâ innâ lan nedxulehâ' — Mûsâ'nın kavmi"
+   }
+  },
+  "5:25": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle rabbi innî lâ emliku' — Mûsâ'nın duasında kendini anışı"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle rabbi innî lâ emliku' — Mûsâ'nın duasında kendini anışı"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle rabbi innî lâ emliku' — Mûsâ'nın duasında kendini anışı"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle rabbi innî lâ emliku' — Mûsâ'nın duasında kendini anışı"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle rabbi innî lâ emliku' — Mûsâ'nın duasında kendini anışı"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle rabbi innî lâ emliku' — Mûsâ'nın duasında kendini anışı"
+   }
+  },
+  "5:27": {
+   "18": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle le-aqtulenneke' — Âdem'in oğlu (katil)"
+   }
+  },
+  "5:28": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, gönderge kurbanı kabul edilen kardeş"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, gönderge kurbanı kabul edilen kardeş"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, gönderge kurbanı kabul edilen kardeş"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, gönderge kurbanı kabul edilen kardeş"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, gönderge kurbanı kabul edilen kardeş"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, gönderge kurbanı kabul edilen kardeş"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, gönderge kurbanı kabul edilen kardeş"
+   }
+  },
+  "5:29": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz sürüyor; konuşan Âdem'in oğlu"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz sürüyor; konuşan Âdem'in oğlu"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz sürüyor; konuşan Âdem'in oğlu"
+   }
+  },
+  "5:31": {
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle yâ veyletâ … exî' — katil kardeş"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle yâ veyletâ … exî' — katil kardeş"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle yâ veyletâ … exî' — katil kardeş"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle yâ veyletâ … exî' — katil kardeş"
+   },
+   "22": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle yâ veyletâ … exî' — katil kardeş"
+   }
+  },
+  "5:32": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'ketebnâ, rusulunâ', gönderge lafız"
+   },
+   "30": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'ketebnâ, rusulunâ', gönderge lafız"
+   }
+  },
+  "5:41": {
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû âmennâ bi-efvâhihim' — münafıkların sözü"
+   }
+  },
+  "5:44": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'innâ enzelnâ', gönderge Allah"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'innâ enzelnâ', gönderge Allah"
+   },
+   "27": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: 'va'xşevni … bi-âyâtî' — qâla yok, anlatıcı 1S; Allah"
+   },
+   "30": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: 'va'xşevni … bi-âyâtî' — qâla yok, anlatıcı 1S; Allah"
+   }
+  },
+  "5:45": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'ketebnâ' konuşan 1P, anlatıcı sesi"
+   }
+  },
+  "5:46": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'qaffeynâ, âteynâhu' konuşan 1P, anlatıcı sesi"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'qaffeynâ, âteynâhu' konuşan 1P, anlatıcı sesi"
+   }
+  },
+  "5:48": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'enzelnâ, ce'alnâ' konuşan 1P, anlatıcı sesi"
+   },
+   "26": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'enzelnâ, ce'alnâ' konuşan 1P, anlatıcı sesi"
+   }
+  },
+  "5:52": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'yeqûlûne naxşâ en tusîbenâ' — kalbinde hastalık olanlar"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'yeqûlûne naxşâ en tusîbenâ' — kalbinde hastalık olanlar"
+   }
+  },
+  "5:59": {
+   "6": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul … minnâ … âmennâ … ileynâ' — Peygamber (ve müminler)"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul … minnâ … âmennâ … ileynâ' — Peygamber (ve müminler)"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul … minnâ … âmennâ … ileynâ' — Peygamber (ve müminler)"
+   }
+  },
+  "5:60": {
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "Arapça: 'qul hel unebbi'ukum' — Peygamber'in kendisi"
+   }
+  },
+  "5:61": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû âmennâ' — münafıklar"
+   }
+  },
+  "5:64": {
+   "27": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A/Arapça: 've elqaynâ beynehumu'l-'adâvete' anlatıcı 1P → Allah"
+   }
+  },
+  "5:65": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'keffernâ, edxalnâhum', anlatıcı sesi"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'keffernâ, edxalnâhum', anlatıcı sesi"
+   }
+  },
+  "5:70": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'axaznâ, erselnâ', anlatıcı sesi"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: konuşan 1P 'axaznâ, erselnâ', anlatıcı sesi"
+   }
+  },
+  "5:72": {
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle'l-mesîhu … rabbî ve rabbekum' — Mesih"
+   }
+  },
+  "5:75": {
+   "19": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: 'unzur keyfe nubeyyinu lehumu'l-âyât' — anlatıcı 1P, Allah"
+   }
+  },
+  "5:82": {
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû innâ nasârâ' — Nasârâ"
+   }
+  },
+  "5:83": {
+   "17": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'yeqûlûne rabbenâ âmennâ fektubnâ' — kulların duası"
+   },
+   "18": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'yeqûlûne rabbenâ âmennâ fektubnâ' — kulların duası"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'yeqûlûne rabbenâ âmennâ fektubnâ' — kulların duası"
+   }
+  },
+  "5:84": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P; 5:83'teki iman edenlerin sözü sürüyor"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P; 5:83'teki iman edenlerin sözü sürüyor"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P; 5:83'teki iman edenlerin sözü sürüyor"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P; 5:83'teki iman edenlerin sözü sürüyor"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P; 5:83'teki iman edenlerin sözü sürüyor"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1P; 5:83'teki iman edenlerin sözü sürüyor"
+   }
+  },
+  "5:86": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'âyâtinâ' konuşan 1P, gönderge Allah"
+   }
+  },
+  "5:92": {
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "◈A: 'rasûlinâ' konuşan 1P, gönderge Allah"
+   }
+  },
+  "5:104": {
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû hasbunâ mâ vecednâ 'aleyhi âbâ'enâ' — inkârcılar"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû hasbunâ mâ vecednâ 'aleyhi âbâ'enâ' — inkârcılar"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû hasbunâ mâ vecednâ 'aleyhi âbâ'enâ' — inkârcılar"
+   }
+  },
+  "5:106": {
+   "37": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'fe-yuqsimâni bi'llâhi lâ neşterî' — iki şahit"
+   },
+   "45": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'fe-yuqsimâni bi'llâhi lâ neşterî' — iki şahit"
+   },
+   "48": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'fe-yuqsimâni bi'llâhi lâ neşterî' — iki şahit"
+   }
+  },
+  "5:107": {
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'fe-yuqsimâni … le-şehâdetunâ' — yerlerine geçen iki kişi"
+   },
+   "22": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'fe-yuqsimâni … le-şehâdetunâ' — yerlerine geçen iki kişi"
+   },
+   "23": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'fe-yuqsimâni … le-şehâdetunâ' — yerlerine geçen iki kişi"
+   }
+  },
+  "5:109": {
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû lâ 'ilme lenâ' — elçiler (ahiret sahnesi)"
+   }
+  },
+  "5:110": {
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   },
+   "22": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   },
+   "33": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   },
+   "38": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   },
+   "42": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   },
+   "46": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   },
+   "48": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz qâla'llâhu yâ 'îsâ' — Allah'ın sözü"
+   }
+  },
+  "5:111": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz evhaytu … bî ve bi-rasûlî' — 5:110'daki Allah sözü/anlatıcı 1S"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz evhaytu … bî ve bi-rasûlî' — 5:110'daki Allah sözü/anlatıcı 1S"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'iz evhaytu … bî ve bi-rasûlî' — 5:110'daki Allah sözü/anlatıcı 1S"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû âmennâ … bi-ennenâ' — havariler"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâlû âmennâ … bi-ennenâ' — havariler"
+   }
+  },
+  "5:112": {
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle'l-havâriyyûne … 'aleynâ' — havariler"
+   }
+  },
+  "5:113": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: 'qâlû' faili havariler; söz içi 1P"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: 'qâlû' faili havariler; söz içi 1P"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: 'qâlû' faili havariler; söz içi 1P"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: 'qâlû' faili havariler; söz içi 1P"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: 'qâlû' faili havariler; söz içi 1P"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: 'qâlû' faili havariler; söz içi 1P"
+   }
+  },
+  "5:114": {
+   "6": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle 'îsâ … rabbenâ enzil 'aleynâ' — İsa'nın duası"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle 'îsâ … rabbenâ enzil 'aleynâ' — İsa'nın duası"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle 'îsâ … rabbenâ enzil 'aleynâ' — İsa'nın duası"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle 'îsâ … rabbenâ enzil 'aleynâ' — İsa'nın duası"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle 'îsâ … rabbenâ enzil 'aleynâ' — İsa'nın duası"
+   },
+   "19": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "Arapça: 'qâle 'îsâ … rabbenâ enzil 'aleynâ' — İsa'nın duası"
+   }
+  },
+  "5:115": {
+   "3": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî munezziluhâ' — Allah'ın sözü"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî munezziluhâ' — Allah'ın sözü"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî munezziluhâ' — Allah'ın sözü"
+   },
+   "14": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: 'qâla'llâhu innî munezziluhâ' — Allah'ın sözü"
+   }
+  },
+  "5:116": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: Allah'ın alıntıladığı 'ittexizûnî ve ummiye' — gönderge İsa"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: Allah'ın alıntıladığı 'ittexizûnî ve ummiye' — gönderge İsa"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle subhâneke mâ yekûnu lî' — İsa"
+   },
+   "22": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle subhâneke mâ yekûnu lî' — İsa"
+   },
+   "25": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle subhâneke mâ yekûnu lî' — İsa"
+   },
+   "28": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle subhâneke mâ yekûnu lî' — İsa"
+   },
+   "29": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle subhâneke mâ yekûnu lî' — İsa"
+   },
+   "35": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle subhâneke mâ yekûnu lî' — İsa"
+   },
+   "37": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça: 'qâle subhâneke mâ yekûnu lî' — İsa"
+   }
+  },
+  "5:117": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, İsa'nın sözü sürüyor"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, İsa'nın sözü sürüyor"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, İsa'nın sözü sürüyor"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, İsa'nın sözü sürüyor"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, İsa'nın sözü sürüyor"
+   },
+   "20": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: söz içi 1S, İsa'nın sözü sürüyor"
+   }
+  }
+ }
+}

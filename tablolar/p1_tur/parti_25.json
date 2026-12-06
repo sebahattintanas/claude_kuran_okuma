@@ -1,0 +1,909 @@
+{
+ "parti": 25,
+ "isaretci": "isaretci_parti_25",
+ "kararlar": {
+  "73:5": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "73:11": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "73:12": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "73:15": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "73:16": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:11": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:12": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:14": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:15": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:16": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:17": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:26": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:31": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "74:43": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'qâlû' ile suçluların sözü (1P)"
+   }
+  },
+  "74:44": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: suçluların itirafı sürüyor"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: suçluların itirafı sürüyor"
+   }
+  },
+  "74:45": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: suçluların itirafı (1P)"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: suçluların itirafı (1P)"
+   }
+  },
+  "74:46": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: suçluların itirafı (1P)"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: suçluların itirafı (1P)"
+   }
+  },
+  "74:47": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: suçluların alıntısının sonu, 'bize ölüm geldi'"
+   }
+  },
+  "75:1": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "75:2": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "75:3": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "75:4": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "75:17": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "75:18": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "75:19": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "76:2": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "76:3": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "76:4": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "76:9": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: iyilerin sözü (işaretsiz alıntı), 'li-vechillâh' Tanrı'yı 3. şahısla anıyor"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: iyilerin sözü (1P)"
+   }
+  },
+  "76:10": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: iyilerin sözü sürüyor"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: iyilerin sözü; 'rabbinâ'dan korkan kullar"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'rabbinâ' iyilerin Rabbi; konuşan kullar"
+   }
+  },
+  "76:23": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "76:28": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:16": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:17": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:18": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:20": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:21": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:23": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:25": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:27": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "77:38": {
+   "4": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: ahiret sahnesi 'yevmu'l-fasl', konuşan 1P toplayan"
+   }
+  },
+  "77:39": {
+   "5": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: ahiret sahnesinde meydan okuyan 1S, 1P'den geçiş; Tanrı'nın sözü"
+   }
+  },
+  "77:44": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:6": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:8": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:9": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:10": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:11": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:12": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:13": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:14": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:15": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:28": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:29": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "78:30": {
+   "3": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: ahiret azabında 1P doğrudan 2MP'ye, 'artırmayacağız'"
+   }
+  },
+  "78:40": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı, 2MP'yi uyarıyor"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı, 'enzernâkum'"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu'l-kâfir' alıntısı, kâfirin 1S'si"
+   },
+   "14": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: kâfirin sözü 'keşke toprak olsaydım'"
+   }
+  },
+  "79:10": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlûne' ile inkârcıların sözü"
+   }
+  },
+  "79:11": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: inkârcıların alıntısı sürüyor"
+   }
+  },
+  "79:19": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: Mûsâ'nın Fir'avn'a söyleyeceği iç alıntı, 1S Mûsâ"
+   }
+  },
+  "79:24": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-qâle' Fir'avn'ın iddiası"
+   }
+  },
+  "79:32": {
+   "2": {
+    "karar": "B",
+    "kural": 5,
+    "gerekce": "B · K5 · ◇: morfoloji 'ersâ'yı 1S etiketliyor ama Arapça 'ersâhâ' PERF 3MS (O sabitledi, 79:27 'O bina etti'); birinci şahıs yok, karar verilemez"
+   }
+  },
+  "80:25": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "80:26": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "80:27": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "81:15": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "83:13": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "84:16": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "86:16": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "87:6": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "87:8": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "88:25": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "88:26": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "89:15": {
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-yeqûlu' insanın sözü, 'rabbî' insanın Rabbi"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: insanın sözü, 'ekramen(î)' bana = insan"
+   }
+  },
+  "89:16": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'fe-yeqûlu' insanın sözü"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: insanın sözü, 'ehânen(î)' beni = insan"
+   }
+  },
+  "89:24": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu' insanın pişmanlık sözü"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: insanın sözü (1S)"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: insanın sözü, 'hayâtî' hayatım"
+   }
+  },
+  "89:29": {
+   "3": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: ahiret sahnesinde nefse hitap, 'ibâdî' kullarım = Tanrı'nın kulları"
+   }
+  },
+  "89:30": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · ◈A: ahiret sahnesinde hitap, 'cennetî' cennetim = Tanrı'nın"
+   }
+  },
+  "90:1": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "90:4": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "90:6": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A: 'yeqûlu' insanın övünme sözü"
+   }
+  },
+  "90:8": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "90:10": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "90:19": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "92:7": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "92:10": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "92:12": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "92:13": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "92:14": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1S adsız, 92:12-13'teki 1P (hidayet/ahiret sahibi) ile süreklilik; 'qul' yok"
+   }
+  },
+  "94:1": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "94:2": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "94:4": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "95:4": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "95:5": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "96:15": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "96:18": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "97:1": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "108:1": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · ◈A: konuşan 1P adsız anlatıcı sesi, 'qâle/qul' yok"
+   }
+  },
+  "109:2": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça: 109:1 'qul yâ eyyuhe'l-kâfirûn' altında Peygamber'in 1S'si"
+   }
+  },
+  "109:3": {
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça: 109:1 'qul yâ eyyuhe'l-kâfirûn' altında Peygamber'in 1S'si"
+   }
+  },
+  "109:4": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça: 109:1 'qul yâ eyyuhe'l-kâfirûn' altında Peygamber'in 1S'si"
+   }
+  },
+  "109:5": {
+   "5": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça: 109:1 'qul yâ eyyuhe'l-kâfirûn' altında Peygamber'in 1S'si"
+   }
+  },
+  "109:6": {
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça: 109:1 'qul yâ eyyuhe'l-kâfirûn' altında Peygamber'in 1S'si"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · Arapça: 109:1 'qul yâ eyyuhe'l-kâfirûn' altında Peygamber'in 1S'si"
+   }
+  },
+  "113:1": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' ile söyletilen söz, sığınan 1S Peygamber"
+   }
+  },
+  "114:1": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "D · K2 · ◈A: 'qul' ile söyletilen söz, sığınan 1S Peygamber"
+   }
+  }
+ }
+}

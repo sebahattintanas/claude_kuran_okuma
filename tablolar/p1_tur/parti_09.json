@@ -1,0 +1,821 @@
+{
+ "parti": 9,
+ "isaretci": "isaretci_parti_09",
+ "kararlar": {
+  "15:4": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'أَهْلَكْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:7": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◇/meal: 15:6 'qâlû' — inkârcıların talebi, 'bize' = inkârcılar"
+   }
+  },
+  "15:8": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نُنَزِّلُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:9": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'إِنَّا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَحْنُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَزَّلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَإِنَّا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:10": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'أَرْسَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:12": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَسْلُكُهُۥ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:14": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'فَتَحْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:15": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça 'leqâlû': inkârcılar kendi gözlerini anıyor"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça 'leqâlû': 'biz büyülenmiş topluluğuz' = inkârcılar"
+   }
+  },
+  "15:16": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'جَعَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَزَيَّنَّٰهَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:17": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَحَفِظْنَٰهَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:19": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'مَدَدْنَٰهَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَأَلْقَيْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَأَنۢبَتْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:20": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَجَعَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:21": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'عِندَنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نُنَزِّلُهُۥٓ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:22": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَأَرْسَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'فَأَنزَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'فَأَسْقَيْنَٰكُمُوهُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:23": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَإِنَّا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'لَنَحْنُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نُحْىِۦ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَنُمِيتُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَنَحْنُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:24": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'عَلِمْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'عَلِمْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:26": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'خَلَقْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:27": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'خَلَقْنَٰهُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:28": {
+   "5": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça 'qâle rabbuke' altında Rab'bin sözü: 'innî hâliqun'"
+   }
+  },
+  "15:29": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Rab'bin meleklere sözü (15:28 qâle rabbuke) devam ediyor"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Rab'bin sözü: 'nefahtu' (ben üfledim)"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Rab'bin sözü: 'rûhî' (ruhum)"
+   }
+  },
+  "15:33": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: konuşan İblîs ('qâle', muhatap 'halaqtehu')"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: İblîs 'secde edecek değilim'"
+   }
+  },
+  "15:36": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: İblîs 'rabbi' diye sesleniyor; -î = İblîs"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: İblîs 'bana mühlet ver'"
+   }
+  },
+  "15:39": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Arapça 'qâle rabbi': -î = İblîs"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'ağveytenî' — beni (İblîs) azdırdın"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "İblîs 'süsleyeceğim'"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "İblîs 'azdıracağım'"
+   }
+  },
+  "15:41": {
+   "4": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "◇: cevap veren Rab; 'aleyye' 1S = Tanrı (rûhî/ibâdî dizisi)"
+   }
+  },
+  "15:42": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Rab'bin İblîs'e cevabı: 'ibâdî' (kullarım)"
+   }
+  },
+  "15:47": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَنَزَعْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:49": {
+   "2": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "'nebbi' emri altında Tanrı'nın sözü: 'ibâdî' kullarım"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "'ennî ene'l-ğafûr' — Tanrı kendini anıyor"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "'ene'l-ğafûru'r-rahîm' — Tanrı"
+   }
+  },
+  "15:50": {
+   "2": {
+    "karar": "T",
+    "kural": 2,
+    "gerekce": "15:49 'nebbi' altında devam: 'azâbî' = Tanrı'nın azabı"
+   }
+  },
+  "15:52": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◇: 'qâle' — İbrâhim 'biz sizden çekiniyoruz'"
+   }
+  },
+  "15:53": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâlû' — konuşan melek elçiler"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "melekler 'sana müjdeliyoruz'"
+   }
+  },
+  "15:54": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâle' — İbrâhim: 'beni mi müjdelediniz'"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "İbrâhim: 'bana ihtiyarlık dokunmuşken'"
+   }
+  },
+  "15:55": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◇: 'qâlû' — melekler 'seni müjdeledik'"
+   }
+  },
+  "15:58": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâlû' — melek elçiler 'biz gönderildik'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "edilgen 'ursilnâ' = melekler"
+   }
+  },
+  "15:59": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "15:58 'qâlû' devam — melekler 'biz kurtaracağız'"
+   }
+  },
+  "15:60": {
+   "3": {
+    "karar": "B",
+    "kural": 5,
+    "gerekce": "Arapça: meleklerin sözü içinde 'qaddarnâ' — takdir ilahî fiil; gönderge melekler mi Tanrı mı kesin değil"
+   }
+  },
+  "15:63": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâlû' — melekler 'sana getirdik'"
+   }
+  },
+  "15:64": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "meleklerin sözü devam: 'sana hakkı getirdik'"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "melekler 'biz doğru söyleyenleriz'"
+   }
+  },
+  "15:66": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça: 15:65 melek emrinden sonra anlatı sesi 'qadaynâ ileyhi' — Tanrı (meal: kesin bildirdik)"
+   }
+  },
+  "15:68": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâle' — Lût 'konuklarım'"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "Lût 'beni rezil etmeyin'"
+   }
+  },
+  "15:69": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: Lût'un sözü 'beni utandırmayın'"
+   }
+  },
+  "15:70": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâlû' — şehir halkı 'seni menetmedik mi'"
+   }
+  },
+  "15:71": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâle' — Lût 'kızlarım'"
+   }
+  },
+  "15:74": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'فَجَعَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَأَمْطَرْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:79": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'فَٱنتَقَمْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:81": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَءَاتَيْنَٰهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'ءَايَٰتِنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:85": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'خَلَقْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:87": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'ءَاتَيْنَٰكَ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:88": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'مَتَّعْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:89": {
+   "2": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "'qul innî' — Peygamber kendini"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 2,
+    "gerekce": "'qul … ene'n-nezîr' — Peygamber"
+   }
+  },
+  "15:90": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça/meal: 'enzelnâ' indiren Tanrı (qul altında olsa da gönderge Tanrı)"
+   }
+  },
+  "15:92": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'لَنَسْـَٔلَنَّهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:95": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'إِنَّا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'كَفَيْنَٰكَ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "15:97": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَعْلَمُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:2": {
+   "17": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "Arapça: meleklerle iletilen ilahî söz 'illâ ene' — Tanrı"
+   },
+   "18": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "'fettekûn' — bana (Tanrı'ya) sakının"
+   }
+  },
+  "16:27": {
+   "7": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "kıyamet sahnesi, öznesi Allah 'yeqûlu': 'şürekâî' — Tanrı'nın ortaklarım sözü"
+   }
+  },
+  "16:28": {
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "◈A: canı alınan zalimlerin inkârı 'kunnâ'"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "zalimler 'yapmıyorduk'"
+   }
+  },
+  "16:35": {
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâle ellezîne eşrakû' — müşrikler"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "müşrikler 'nahnu'"
+   },
+   "15": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "müşrikler 'atalarımız'"
+   },
+   "17": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "müşrikler 'haram kılmazdık'"
+   }
+  },
+  "16:36": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'بَعَثْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:40": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'قَوْلُنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'أَرَدْنَٰهُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَّقُولَ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:41": {
+   "9": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'لَنُبَوِّئَنَّهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:43": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'أَرْسَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نُّوحِىٓ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:44": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَأَنزَلْنَآ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:51": {
+   "11": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "'qâle'llâhu' — 'fe-iyyâye' Tanrı"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "'qâle'llâhu' — 'ferhebûn' benden korkun"
+   }
+  },
+  "16:55": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'ءَاتَيْنَٰهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:56": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'رَزَقْنَٰهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:63": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'أَرْسَلْنَآ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:64": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'أَنزَلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:66": {
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نُّسْقِيكُم' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:75": {
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'رَّزَقْنَٰهُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'مِنَّا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:84": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَبْعَثُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:86": {
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "müşriklerin Rab'be seslenişi 'rabbenâ' — -nâ = müşrikler"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "'qâlû' — müşrikler 'ortaklarımız'"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "müşrikler 'kunnâ'"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "müşrikler 'yalvarıyorduk'"
+   }
+  },
+  "16:88": {
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'زِدْنَٰهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:89": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَبْعَثُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَجِئْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "15": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَنَزَّلْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:96": {
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَلَنَجْزِيَنَّ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:97": {
+   "10": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'فَلَنُحْيِيَنَّهُۥ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَلَنَجْزِيَنَّهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:101": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'بَدَّلْنَآ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:103": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'نَعْلَمُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:118": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'حَرَّمْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'قَصَصْنَا' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   },
+   "11": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'ظَلَمْنَٰهُمْ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:122": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'وَءَاتَيْنَٰهُ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  },
+  "16:123": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "Arapça 'أَوْحَيْنَآ' — qâle/qul altında değil; anlatıcı 1P sesi (Tanrı)"
+   }
+  }
+ }
+}

@@ -1,0 +1,753 @@
+{
+ "parti": 12,
+ "isaretci": "parti_12_isaretci",
+ "kararlar": {
+  "19:4": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ'nın Rabbine duası, kendini anış"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ'nın Rabbine duası, kendini anış"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ'nın Rabbine duası, kendini anış"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ'nın Rabbine duası, kendini anış"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ'nın Rabbine duası, kendini anış"
+   }
+  },
+  "19:5": {
+   "1": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ duası sürüyor, konuşan kendisi"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ duası sürüyor, konuşan kendisi"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ duası sürüyor, konuşan kendisi"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ duası sürüyor, konuşan kendisi"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ duası sürüyor, konuşan kendisi"
+   }
+  },
+  "19:6": {
+   "1": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ duası, \"Rabbim / bana vâris\""
+   },
+   "7": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · meal: Zekeriyyâ duası, \"Rabbim / bana vâris\""
+   }
+  },
+  "19:7": {
+   "2": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: Zekeriyyâ'ya müjde, \"innâ nubeşşiruke\" Tanrı sözü"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: Zekeriyyâ'ya müjde, \"innâ nubeşşiruke\" Tanrı sözü"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: Zekeriyyâ'ya müjde, \"innâ nubeşşiruke\" Tanrı sözü"
+   }
+  },
+  "19:8": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · Arapça: qâle rabbi; Zekeriyyâ Rabbine soruyor"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · Arapça: qâle rabbi; Zekeriyyâ Rabbine soruyor"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · Arapça: qâle rabbi; Zekeriyyâ Rabbine soruyor"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · Arapça: qâle rabbi; Zekeriyyâ Rabbine soruyor"
+   }
+  },
+  "19:9": {
+   "6": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: qâle rabbuke \"huve aleyye heyyin\" — Rabbin sözü"
+   },
+   "9": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: qâle rabbuke \"huve aleyye heyyin\" — Rabbin sözü"
+   }
+  },
+  "19:10": {
+   "2": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · Arapça: qâle rabbi ic'al lî; Zekeriyyâ'nın talebi"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 4,
+    "gerekce": "D · K4 · Arapça: qâle rabbi ic'al lî; Zekeriyyâ'nın talebi"
+   }
+  },
+  "19:12": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça: anlatıcı \"âteynâhu\", qâle yok"
+   }
+  },
+  "19:13": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"katımızdan\" anlatıcı sesi"
+   }
+  },
+  "19:17": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"ruhumuzu gönderdik\" anlatıcı sesi"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"ruhumuzu gönderdik\" anlatıcı sesi"
+   }
+  },
+  "19:18": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet — Meryem konuşuyor"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet — Meryem konuşuyor"
+   }
+  },
+  "19:19": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: \"Rabbinin elçisiyim\" — elçi/melek konuşuyor"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: \"Rabbinin elçisiyim\" — elçi/melek konuşuyor"
+   }
+  },
+  "19:20": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet — Meryem konuşuyor"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet — Meryem konuşuyor"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet — Meryem konuşuyor"
+   }
+  },
+  "19:21": {
+   "6": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: qâle rabbuki — aktarılan Rab sözü"
+   },
+   "8": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: qâle rabbuki — aktarılan Rab sözü"
+   },
+   "12": {
+    "karar": "T",
+    "kural": 1,
+    "gerekce": "T · K1 · Arapça: qâle rabbuki — aktarılan Rab sözü"
+   }
+  },
+  "19:23": {
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet yâ leytenî — Meryem"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet yâ leytenî — Meryem"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlet yâ leytenî — Meryem"
+   }
+  },
+  "19:26": {
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: fe-qûlî innî nezertu — Meryem'e söyletilen kendi sözü"
+   },
+   "12": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: fe-qûlî innî nezertu — Meryem'e söyletilen kendi sözü"
+   },
+   "16": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: fe-qûlî innî nezertu — Meryem'e söyletilen kendi sözü"
+   }
+  },
+  "19:29": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâlû — Meryem'in kavmi"
+   }
+  },
+  "19:30": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle innî abdullâh — Îsâ"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle innî abdullâh — Îsâ"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle innî abdullâh — Îsâ"
+   }
+  },
+  "19:31": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü sürüyor"
+   },
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü sürüyor"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü sürüyor"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü sürüyor"
+   }
+  },
+  "19:32": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü (\"anneme\")"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü (\"anneme\")"
+   }
+  },
+  "19:33": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü (doğduğum gün)"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü (doğduğum gün)"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü (doğduğum gün)"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: Îsâ'nın sözü (doğduğum gün)"
+   }
+  },
+  "19:36": {
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: \"Allah benim de Rabbim\" — Îsâ (ya da qul altında elçi), Tanrı dışı"
+   }
+  },
+  "19:38": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"bize gelecekleri gün\" anlatıcı sesi"
+   }
+  },
+  "19:40": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça: innâ nahnu nerisu — anlatıcı sesi"
+   },
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça: innâ nahnu nerisu — anlatıcı sesi"
+   },
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça: innâ nahnu nerisu — anlatıcı sesi"
+   },
+   "7": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · Arapça: innâ nahnu nerisu — anlatıcı sesi"
+   }
+  },
+  "19:42": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle li-ebîhi yâ ebeti — İbrâhîm"
+   }
+  },
+  "19:43": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   },
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   }
+  },
+  "19:44": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   }
+  },
+  "19:45": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   },
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   },
+   "3": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm babasına"
+   }
+  },
+  "19:46": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle — İbrâhîm'in babası"
+   },
+   "10": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle — İbrâhîm'in babası"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle — İbrâhîm'in babası"
+   }
+  },
+  "19:47": {
+   "4": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle selâmun aleyke — İbrâhîm"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle selâmun aleyke — İbrâhîm"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: qâle selâmun aleyke — İbrâhîm"
+   }
+  },
+  "19:48": {
+   "1": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm'in sözü sürüyor"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm'in sözü sürüyor"
+   },
+   "8": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm'in sözü sürüyor"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm'in sözü sürüyor"
+   },
+   "13": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · meal: İbrâhîm'in sözü sürüyor"
+   }
+  },
+  "19:49": {
+   "8": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"bağışladık / yaptık\" anlatıcı sesi"
+   },
+   "13": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"bağışladık / yaptık\" anlatıcı sesi"
+   }
+  },
+  "19:50": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"rahmetimizden\" anlatıcı sesi"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"rahmetimizden\" anlatıcı sesi"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"rahmetimizden\" anlatıcı sesi"
+   }
+  },
+  "19:52": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"seslendik / yaklaştırdık\" anlatıcı sesi"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"seslendik / yaklaştırdık\" anlatıcı sesi"
+   }
+  },
+  "19:53": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"rahmetimizden bağışladık\" anlatıcı sesi"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"rahmetimizden bağışladık\" anlatıcı sesi"
+   }
+  },
+  "19:57": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"yükselttik\" anlatıcı sesi"
+   }
+  },
+  "19:58": {
+   "12": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"taşıdıklarımız/ilettiğimiz\" anlatıcı sesi"
+   },
+   "20": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"taşıdıklarımız/ilettiğimiz\" anlatıcı sesi"
+   },
+   "21": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"taşıdıklarımız/ilettiğimiz\" anlatıcı sesi"
+   }
+  },
+  "19:63": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"kullarımız / mîras vereceğimiz\" anlatıcı sesi"
+   },
+   "6": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"kullarımız / mîras vereceğimiz\" anlatıcı sesi"
+   }
+  },
+  "19:64": {
+   "2": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/meal: \"Rabbinin emriyle ineriz\" — Rabbin altındaki özne (melekler)"
+   },
+   "9": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/meal: \"Rabbinin emriyle ineriz\" — Rabbin altındaki özne (melekler)"
+   },
+   "11": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · ◈A/meal: \"Rabbinin emriyle ineriz\" — Rabbin altındaki özne (melekler)"
+   }
+  },
+  "19:66": {
+   "5": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: yeqûlu'l-insân — inkârcı insan"
+   },
+   "7": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: yeqûlu'l-insân — inkârcı insan"
+   }
+  },
+  "19:67": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"yarattığımızı\" anlatıcı sesi"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"yarattığımızı\" anlatıcı sesi"
+   }
+  },
+  "19:68": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"fe-ve-rabbike ... toplayacağız\" anlatıcı sesi"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"fe-ve-rabbike ... toplayacağız\" anlatıcı sesi"
+   }
+  },
+  "19:69": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"çekip alacağız\" anlatıcı sesi"
+   }
+  },
+  "19:70": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"biz daha iyi biliriz\" anlatıcı sesi"
+   }
+  },
+  "19:72": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"kurtarırız / bırakırız\" anlatıcı sesi"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"kurtarırız / bırakırız\" anlatıcı sesi"
+   }
+  },
+  "19:73": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"âyetlerimiz\" anlatıcı sesi"
+   }
+  },
+  "19:74": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"helâk ettik\" anlatıcı sesi"
+   }
+  },
+  "19:77": {
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"âyetlerimizi\" anlatıcı sesi"
+   },
+   "6": {
+    "karar": "D",
+    "kural": 3,
+    "gerekce": "D · K3 · Arapça: ve qâle le-ûteyenne — inkârcının kendi sözü"
+   }
+  },
+  "19:79": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"yazacağız / uzatacağız\" anlatıcı sesi"
+   },
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"yazacağız / uzatacağız\" anlatıcı sesi"
+   }
+  },
+  "19:80": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"biz vâris oluruz / bize gelir\" anlatıcı sesi"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"biz vâris oluruz / bize gelir\" anlatıcı sesi"
+   }
+  },
+  "19:83": {
+   "3": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"saldık\" anlatıcı sesi"
+   },
+   "4": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"saldık\" anlatıcı sesi"
+   }
+  },
+  "19:84": {
+   "5": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"biz sayıyoruz\" anlatıcı sesi"
+   }
+  },
+  "19:85": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"toplarız\" anlatıcı sesi"
+   }
+  },
+  "19:86": {
+   "1": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"süreriz\" anlatıcı sesi"
+   }
+  },
+  "19:97": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"kolaylaştırdık\" anlatıcı sesi"
+   }
+  },
+  "19:98": {
+   "2": {
+    "karar": "T",
+    "kural": 0,
+    "gerekce": "T · K0 · meal: \"helâk ettik\" anlatıcı sesi"
+   }
+  }
+ }
+}

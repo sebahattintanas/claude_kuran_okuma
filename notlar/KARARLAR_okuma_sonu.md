@@ -591,3 +591,18 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 46. **Tanrısal 1P işaret turu — başlatma onayı (2026-12-06 10:06) — kullanıcı: "Evet".** 25 işaretçi ajan (`/home/claude/p1_tur/parti_01…25`)
     ve 4 uyum ajanı (`ornek_1…4`) aynı anda başlatılır; girdi betiği `betikler/p1_girdi.py` (son hâl f579b2b), protokol
     `notlar/PROTOKOL_1P_isaret.md`. Sonra: birleştirme, eksik kayıt kontrolü, erişim / sızıntı denetimi, κ.
+
+47. **Tanrısal 1P işaret turu — SONUÇ (2026-12-06 ~10:10).** 25 işaretçi + 4 uyum ajanı bitti (çıktılar `tablolar/p1_tur/*.json`);
+    birleştirme `betikler/p1_birlestir.py` → `tablolar/p1_isaret.json`, `ciktilar/p1_uyum.json`. Eksik / geçersiz kayıt 0.
+    - İşaretçi kararları (4.877 kelime): T 2.154 · D 2.706 · B 17. Uyum örneklemi 762 kelime (341 ayet): **κ = 1,000** (po 1,000; pe 0,517);
+      kural numarası 742 / 762'de aynı, gerekçe metni hiçbirinde birebir aynı değil. Eşik 0,80 → tur GEÇERLİ (45g).
+    - **Sınır (rapora yazılır):** işaretçiler ve uyum ajanları aynı model ailesidir; κ = 1,000 bağımsız insan kodlayıcı uyumu değil, aynı
+      protokolü uygulayan aynı modelin tutarlılığıdır. B'li zor vakaların hiçbiri örneklemde değildi (örneklemde zor vaka olarak
+      yalnız 11:74, 10:92, 89:29, 51:50 vardı; hepsinde uyum). Yalıtım talimat + öz-bildirimdir: ajanların hepsi yalnız kendi
+      klasörünü açtığını bildirdi; birkaçı aracın kendi uzun çıktısını kaydettiği tool-results dosyasını not etti (biri — parti_10 —
+      onu okudu; içerik yalnız kendi girdisi). Uyum ajanları çalışırken işaretçi çıktılarının çoğu diskteydi; okuma izi yok, ama
+      fiziksel engel de yoktu.
+    - Ölçüm dışı ayet (≥1 B): 17 — 4:105, 6:153, 7:172, 9:74, 15:60, 18:80, 18:81, 18:103, 18:109, 26:221, 31:11, 42:51, 43:61, 43:78,
+      50:16, 56:85, 79:32. Bunların dördü (4:105, 9:74, 42:51, 79:32) ajanların bulduğu YENİ morfoloji hataları (birinci şahıs
+      etiketli ama birinci şahıs yok); denetim 22'nin "aynı türden başka hata yok" tespiti yalnız آتى lemmasına bakmıştı.
+    - Tanrısal 1P çapa kelime (T, ölçüm dışı ayetler hariç): 2.149.
