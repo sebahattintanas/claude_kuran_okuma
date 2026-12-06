@@ -1,0 +1,244 @@
+{
+ "_meta": {
+  "karar": "KARARLAR md. 54k",
+  "tarih": "2026-12-06",
+  "kayit": 26,
+  "kural": "morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz)."
+ },
+ "duzeltmeler": [
+  {
+   "token": "3:159:5:1",
+   "bicim": "لِن",
+   "etiket": "PERF|VF:1|PASS|ROOT:لين|LEM:لِن|2MS",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "17:35:4:1",
+   "bicim": "كِلْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:كيل|LEM:كالُ|2MP",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "26:21:4:1",
+   "bicim": "خِفْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:خوف|LEM:خافَ|1S",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "39:73:18:1",
+   "bicim": "طِبْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:طيب|LEM:طابَ|2MP",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "16:88:7:1",
+   "bicim": "زِدْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:زيد|LEM:زادَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "17:97:26:1",
+   "bicim": "زِدْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:زيد|LEM:زادَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "18:13:10:2",
+   "bicim": "زِدْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:زيد|LEM:زادَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "23:35:4:1",
+   "bicim": "مِ",
+   "etiket": "PERF|VF:1|PASS|ROOT:موت|LEM:ماتَ|2MP",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "23:82:3:1",
+   "bicim": "مِتْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:موت|LEM:ماتَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "37:16:2:1",
+   "bicim": "مِتْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:موت|LEM:ماتَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "37:53:2:1",
+   "bicim": "مِتْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:موت|LEM:ماتَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "50:3:2:1",
+   "bicim": "مِتْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:موت|LEM:ماتَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "56:47:4:1",
+   "bicim": "مِتْ",
+   "etiket": "PERF|VF:1|PASS|ROOT:موت|LEM:ماتَ|1P",
+   "cikar": "|PASS|",
+   "yaz": "|",
+   "neden": "ecvef fiilin etken kısa biçimi edilgen etiketlenmiş",
+   "kaynak": "R5 linte; aday 1037 (Ek B §3); 1P turu md. 45"
+  },
+  {
+   "token": "7:190:2:1",
+   "bicim": "ءَاتَىٰ",
+   "etiket": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "cikar": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "yaz": "PERF|VF:4|ROOT:أتي|LEM:آتَى|3MS",
+   "neden": "'âtâ' mazi 3MS",
+   "kaynak": "1P turu (OTURUM_2026-12-06_KAPANIS)"
+  },
+  {
+   "token": "7:190:8:1",
+   "bicim": "ءَاتَىٰ",
+   "etiket": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "cikar": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "yaz": "PERF|VF:4|ROOT:أتي|LEM:آتَى|3MS",
+   "neden": "'âtâ' mazi 3MS",
+   "kaynak": "1P turu (OTURUM_2026-12-06_KAPANIS)"
+  },
+  {
+   "token": "9:75:6:1",
+   "bicim": "ءَاتَىٰ",
+   "etiket": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "cikar": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "yaz": "PERF|VF:4|ROOT:أتي|LEM:آتَى|3MS",
+   "neden": "'âtâ' mazi 3MS",
+   "kaynak": "1P turu (OTURUM_2026-12-06_KAPANIS)"
+  },
+  {
+   "token": "65:7:20:1",
+   "bicim": "ءَاتَىٰ",
+   "etiket": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "cikar": "IMPF|VF:4|ROOT:أتي|LEM:آتَى|1S|MOOD:IND",
+   "yaz": "PERF|VF:4|ROOT:أتي|LEM:آتَى|3MS",
+   "neden": "'âtâ' mazi 3MS",
+   "kaynak": "1P turu (OTURUM_2026-12-06_KAPANIS)"
+  },
+  {
+   "token": "4:105:10:1",
+   "bicim": "أَرَىٰ",
+   "etiket": "IMPF|VF:1|ROOT:رأي|LEM:رَأَى|1S|MOOD:SUBJ",
+   "cikar": "IMPF|VF:1|ROOT:رأي|LEM:رَأَى|1S|MOOD:SUBJ",
+   "yaz": "PERF|VF:4|ROOT:رأي|LEM:أَرَى|3MS",
+   "neden": "'bimâ erâke'llâh' — IV. bab mazi 3MS",
+   "kaynak": "1P turu ajan bulgusu"
+  },
+  {
+   "token": "9:74:20:1",
+   "bicim": "أَغْنَىٰ",
+   "etiket": "IMPF|VF:1|ROOT:غني|LEM:أَغْنَى|1S|MOOD:IND",
+   "cikar": "IMPF|VF:1|ROOT:غني|LEM:أَغْنَى|1S|MOOD:IND",
+   "yaz": "PERF|VF:4|ROOT:غني|LEM:أَغْنَى|3MS",
+   "neden": "'ağnâhumu'llâh' — IV. bab mazi 3MS",
+   "kaynak": "1P turu ajan bulgusu"
+  },
+  {
+   "token": "79:32:2:1",
+   "bicim": "أَرْسَىٰ",
+   "etiket": "IMPF|VF:1|ROOT:رسو|LEM:أَرْسَى|1S|MOOD:IND",
+   "cikar": "IMPF|VF:1|ROOT:رسو|LEM:أَرْسَى|1S|MOOD:IND",
+   "yaz": "PERF|VF:4|ROOT:رسو|LEM:أَرْسَى|3MS",
+   "neden": "'ersâhâ' — IV. bab mazi 3MS",
+   "kaynak": "1P turu ajan bulgusu"
+  },
+  {
+   "token": "42:51:11:2",
+   "bicim": "",
+   "etiket": "PRON|SUFF|1S",
+   "cikar": "PRON|SUFF|1S",
+   "yaz": "(segment yok)",
+   "neden": "'min verâ'i hicâb' — boş segmente 1S eki yazılmış",
+   "kaynak": "1P turu ajan bulgusu"
+  },
+  {
+   "token": "3:176:1:2",
+   "bicim": "لَا",
+   "etiket": "NEG|LEM:لا",
+   "cikar": "NEG|",
+   "yaz": "PRO|",
+   "neden": "'lâ yahzunke' nehy",
+   "kaynak": "devir_3_179 md. 7; devir_3_200 md. 6"
+  },
+  {
+   "token": "3:180:1:2",
+   "bicim": "لَا",
+   "etiket": "NEG|LEM:لا",
+   "cikar": "NEG|",
+   "yaz": "PRO|",
+   "neden": "'lâ yahsebenne' nehy",
+   "kaynak": "devir_3_179 md. 7; devir_3_200 md. 6"
+  },
+  {
+   "token": "3:188:1:1",
+   "bicim": "لَا",
+   "etiket": "NEG|LEM:لا",
+   "cikar": "NEG|",
+   "yaz": "PRO|",
+   "neden": "'lâ tahsebenne' nehy",
+   "kaynak": "devir_3_179 md. 7; devir_3_200 md. 6"
+  },
+  {
+   "token": "3:164:19:2",
+   "bicim": "إِن",
+   "etiket": "COND|LEM:إِن",
+   "cikar": "COND|",
+   "yaz": "EMPH|",
+   "neden": "'ve in kânû min qablu' — muhaffefe in (şart değil)",
+   "kaynak": "devir_3_179 md. 7"
+  },
+  {
+   "token": "4:171:20:1",
+   "bicim": "وَ",
+   "etiket": "REM|PREF|LEM:و",
+   "cikar": "REM|",
+   "yaz": "CONJ|",
+   "neden": "'ve kelimetuhû' rasûl'e atıf",
+   "kaynak": "md. 52i"
+  }
+ ]
+}

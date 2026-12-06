@@ -786,4 +786,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(j) O6 çıpa tarayıcısı — kullanıcı: "A".** Toplam (89 sûrenin `_cipa_tablosu_N`'si): tarayıcı v4 298 aday, 2 doğru (kesinlik %0,7),
       anma 2/3 → tarayıcı emekli, çıktıları tarihî. Çıpanın tek kaynağı el kayıtları. Kapsam boşluğu: sûre 1 ve 9–32 (25 sûre) çıpa kaydı
       yok — çıpa sayımları '89 sûre' diye raporlanır. Özet: `ciktilar/o6_cipa_ozet.json`. O6 TAMAM.
+    - **(k) O7 morfoloji / ölçüm farkları — kullanıcı: "A".** İki katman: (1) `betikler/o7_morph_duzeltme.py` → `tablolar/morph_duzeltme.json`,
+      26 token: sahte PASS 13 (ecvef kısa biçimleri: linte, kiltum, xiftu, tibtum, zidnâ ×3, mitnâ/mittum ×6), sahte 1S 8 ('âtâ' ×4, erâke,
+      ağnâ, ersâ, 42:51 boş segment), lâ NEG→PRO 3 (3:176, 3:180, 3:188), 3:164 muhaffefe in, 4:171 REM→CONJ. morph.txt değişmez; donmuş
+      testler okumaz. (2) `notlar/OLCUM_FARKLARI.md`: 10 tanım notu (NEG/PRO taraması 114 + 30 doğrulanmamış; em/keyfe; م kırılma; harekesiz
+      etken/edilgen; söz içi emir; mecrur PN aktör; nakarat3↔harekesiz; bağ alanı; 've'llâhu X'; esma 'degil' mühür — çözüldü). O7 TAMAM.
 

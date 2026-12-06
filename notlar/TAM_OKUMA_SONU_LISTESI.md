@@ -81,7 +81,7 @@ kabul edilmez.
 - **O5. Alan onarımları.** ~~`esit` eşik türleri~~ (md. 54e, `tablolar/esit2_tur.json`); ~~`adsiz2` envanteri~~ (md. 54f, `tablolar/adsiz3.json`); ~~lemma katmanı (b)~~ → O9'a birleşti (md. 54g); ~~`varlik_katalog.json` 'zaman' alanı~~ (md. 54h: katalog2 onarıldı; zaman sınıflayıcısı %40 hata → kanıt değil); ~~nakarat düzeltmesi öncesi sayı taşıyan adaylar~~ (md. 54i). — O5 TAMAM.
 - **O6. Çıpa tarayıcısı.** — TAMAM: tarayıcı emekli (kesinlik 2/298), el kayıtları tek kaynak, 89 sûre kapsamı (md. 54j). Söz edimi belirteci varsayımı sûre 30'da tutmadı; ölçüt ve tarayıcı kararı
   okuma sonuna bırakıldı. Her sûre kapanışında anma / kesinlik kaydı var (`_cipa_tablosu_N`).
-- **O7. Morph ve ölçüm araç farkları (R5 kayıtları).** NEG / PRO etiketi ('lâ yahsebenne'); 'linte' PASS;
+- **O7. Morph ve ölçüm araç farkları (R5 kayıtları).** — TAMAM: `tablolar/morph_duzeltme.json` (26) + `notlar/OLCUM_FARKLARI.md` (md. 54k). NEG / PRO etiketi ('lâ yahsebenne'); 'linte' PASS;
   'in' muhaffefe COND; 'em' ve 'keyfe' etiketleri; م fâsılasında kırılma ölçütü; harekesiz sayımın
   'qâtilû' / 'qutilû' ayrımı; söz içi emrin ayet edimine sayılması; mecrur özel adların aktör sayılması;
   nakarat3 ↔ harekesiz sayım farkı — devir_3_179 md. 7; devir_3_200 md. 6; devir_4_28 md. 5; devir_4_70 md. 6.
