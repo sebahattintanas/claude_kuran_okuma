@@ -583,3 +583,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         Sonuç 25 parti (Mâide / En'âm ayrıldı; yan etki olarak Meryem / Tâhâ da ayrıldı); en büyük girdi ~400 KB.
       - Soru 5b — ◈A'sız ayetlerde ◇ — kullanıcı: "Evet" → ◈A satırı yoksa ◇ kesilmez (süzgeç sonrası 37 ayet etkilenir); 700 sınırı
         yalnız ◈A'lı ayetlerde.
+      - Denetim 22: TUR BAŞLAYABİLİR. Claude'un düzeltmeleri (karar değil): protokolde "25 parti", "341 ayet", "md. 45 (a–i)", bağlamın
+        ayetin kendisini de içerdiği; Kural 0'daki "Kural 5'e gider" → 45i'deki "Kural 5 ile B olabilir"; süzgeçte sıra sayısı
+        noktasında bölme ve ◈ satır işaretinin silinmesi giderildi (3:175 ◈A geri geldi). Kural 0'daki "mercekte 'konuşan 1P (adsız)'
+        yazması tek başına belirsizlik sayılmaz" cümlesi Claude'un 45i'ye EKLEMESİDİR (kullanıcının "A" kararının amacına dayanır).

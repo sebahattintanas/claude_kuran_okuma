@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""p1_girdi.py — tanrısal 1P işaret turu: parti girdi dosyaları ve uyum örneklemi (KARARLAR md. 45 a-h).
+"""p1_girdi.py — tanrısal 1P işaret turu: parti girdi dosyaları ve uyum örneklemi (KARARLAR md. 45 a-i).
 cwd = calisma. Çıktı: p1/parti_NN.json, p1/ornek_1..4.json, p1/ornek_listesi.json, p1/PROTOKOL.md (notlar/PROTOKOL_1P_isaret.md kopyası).
-Test sonucu, ölçüm satırı, dikey tablo, çıpa ve esmâ alanı GİRMEZ (45h). Mercek alanında 'medyan mesafe' geçen cümleler atılır."""
+Test sonucu, ölçüm satırı, dikey tablo, çıpa ve esmâ alanı GİRMEZ (45h). Mercek alanında 'medyan mesafe' ile ölçüm / esmâ / mühür / dikey cümleleri atılır (45i soru 4)."""
 import json, re, os, math, hashlib, collections, shutil
 import numpy as np
 
@@ -23,12 +23,13 @@ PAREN = re.compile(r'\([^()]*ölçüm[^()]*\)')
 ATILAN = re.compile(r'ölçüm|[Ee]smâ|esma|[Mm]ühür|MÜHÜR|mühr|e_el|e_oto|[Dd]ikey|z=|okuyucu kararı|▸|§4\.3|ilahi|ilâhî', re.I)
 SAYAC = collections.Counter()
 def suz(m):
-    m = PAREN.sub('', m)
-    parca = re.split(r'(?<=[.;])\s+', m); kal = []
+    bas = re.match(r'^(◈[A-Z]\s*—\s*)', m); bas = bas.group(1) if bas else ''      # denetim 22/2: ◈ işareti korunur
+    m = PAREN.sub('', m[len(bas):])
+    parca = re.split(r'(?<=[^\d][.;])\s+', m); kal = []      # denetim 22/2: sıra sayısı noktasında bölme
     for c in parca:
         if ATILAN.search(c): SAYAC['cumle_atilan'] += 1
         else: kal.append(c)
-    return ' '.join(kal)
+    return (bas + ' '.join(kal)) if (kal or not bas) else ''
 def mercek(s, a):
     # ◇ ilk 700 karakter + ◈A satırı tam (boyut sınırı; ajan bağlamı taşabilsin). ◈K / ◈B / ◈D satırları girmez.
     m = YASAK.sub('', kayit(s, a).get('mercek') or '')
