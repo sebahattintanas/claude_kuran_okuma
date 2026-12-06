@@ -887,3 +887,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       yasaklı sözcük (sûre 8 blok 25; bekleyen_ariza_8_b25) — bilinen sınır, kural eklenmedi; kontrol korpusunda (md. 53d) yeniden
       ele alınır. E6 TAMAM; E bölümü TAMAM. Kayıt notu: bu madde commit 8e1513c'de zincirlenmiş komutun yarıda kesilmesiyle yazılmadı;
       bağımsız denetim (dilim 4) yakaladı, 7d33bb1'den sonra eklendi.
+    - **(n) Denetim sonrası 1 — E1 / R2 eşitlemelerinin kapsamı — kullanıcı: "A".** Bağımsız denetim (dilim 3, 4;
+      `notlar/denetim_okuma_sonu/`): md. 55a, 55b ve 55j'deki "yalnız transliterasyon" ifadesi eksikti — değişiklikler ◇ satırı
+      dışında arıza, not, çıpa, ölçüm, dikey ve kapanış metinlerine de girmiş, R2 tutarsızlığını belgeleyen kanıtı (ör. "çıpa 4:48
+      'inne'llâhe' (◇ 'inna'llâhe')") silmişti. Karar: düzeltme yalnız ◇ satırında kalır; öbürleri geri alındı. `betikler/e_geri_al_disi_romb.py`
+      (ters sıra c6b8813 → 1d0fad1 → de3d36a, satır düzeyinde): 484 satır geri (R2 341, E1/2 25, E1 thumme 118), 342 ◇ satırı korundu,
+      eşleşme hatası 0; günlük `ciktilar/e_geri_al_gunluk.json`. ◇ satırlarında eski biçim kalmadı (0). 55a / 55b / 55j metinleri
+      yerinde bırakıldı; kapsamları bu maddeyle daraltılmış sayılır.
