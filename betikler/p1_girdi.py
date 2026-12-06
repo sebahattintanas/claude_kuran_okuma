@@ -18,9 +18,21 @@ def ar(s, a):
 def kayit(s, a):
     x = O.get(str(s), {}).get('%d:%d' % (s, a)); return x if isinstance(x, dict) else {}
 YASAK = re.compile(r'[^.;—\n]*medyan mesafe[^.;\n]*[.;]?')
+# md. 45i soru 4 (a): ölçüm / esmâ / mühür / e_el / dikey / z= / okuyucu kararı taşıyan cümleler atılır; '(ölçüm …)' parantezleri silinir.
+PAREN = re.compile(r'\([^()]*ölçüm[^()]*\)')
+ATILAN = re.compile(r'ölçüm|[Ee]smâ|esma|[Mm]ühür|MÜHÜR|mühr|e_el|e_oto|[Dd]ikey|z=|okuyucu kararı|▸|§4\.3|ilahi|ilâhî', re.I)
+SAYAC = collections.Counter()
+def suz(m):
+    m = PAREN.sub('', m)
+    parca = re.split(r'(?<=[.;])\s+', m); kal = []
+    for c in parca:
+        if ATILAN.search(c): SAYAC['cumle_atilan'] += 1
+        else: kal.append(c)
+    return ' '.join(kal)
 def mercek(s, a):
     # ◇ ilk 700 karakter + ◈A satırı tam (boyut sınırı; ajan bağlamı taşabilsin). ◈K / ◈B / ◈D satırları girmez.
     m = YASAK.sub('', kayit(s, a).get('mercek') or '')
+    m = '\n'.join(suz(x) for x in m.split('\n'))
     satir = m.split('\n'); a_ = [x for x in satir if x.startswith('◈A')]
     elm = '\n'.join(x for x in satir if not x.startswith('◈')).strip()
     elm = elm if len(elm) <= 700 else elm[:700] + ' […]'
@@ -89,4 +101,5 @@ shutil.copy(K + 'notlar/PROTOKOL_1P_isaret.md', 'p1/PROTOKOL.md')
 mercek_yok = sum(1 for x in BIR if not mercek(*x))
 print('parti', len(parti)); [print('  %02d  sûre %d-%d  ayet %d  kelime %d' % o) for o in ozet]
 print('örneklem ayet %d (ham %d) kelime %d · merceksiz ayet %d · girdi ayet %d kelime %d' % (len(orn), ORN_HAM, sum(len(BIR[x]) for x in orn), mercek_yok, len(BIR), sum(len(v) for v in BIR.values())))
+print('süzgeç: atılan cümle (tekrarlı sayım) %d' % SAYAC['cumle_atilan'])
 print('betik sha', hashlib.sha256(open(__file__, 'rb').read()).hexdigest()[:16])

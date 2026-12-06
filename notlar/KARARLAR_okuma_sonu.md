@@ -575,3 +575,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       - Soru 3 — morfoloji hatası ('ءَاتَىٰ' PERF 3MS kaynakta IMPF 1S; 7:190:2, 7:190:8, 9:75:6, 65:7:20) — kullanıcı: "A" → liste ve örneklem
         dizini aynen (2.277; 45g tohumu); bu bölütlerin 1S'i yok sayılır: 7:190 ve 65:7 girdiden düşer (gerçek birinci şahıs yok),
         9:75:6'da yalnız gerçek '‑nâ' kalır. Girdi 2.275 ayet / 4.877 kelime; örneklem 341 ayet (ham 342; 65:7 düştü).
+      - Soru 4 — mercekteki ölçüm / esmâ / dikey cümleleri — kullanıcı: "A" → cümle düzeyinde süzgeç: 'ölçüm', esmâ, mühür, e_el / e_oto,
+        dikey, 'z=', 'okuyucu kararı', '▸', '§4.3', 'ilahi' geçen cümleler atılır; '(ölçüm …)' parantezleri silinir (süzgeç ◇'nin 700
+        karakter sınırından ÖNCE). Atılan cümle 20.692 (tekrarlı sayım; örneklem dosyaları dahil); süzgeç sonrası boş kalan mercek 2 ayet
+        (merceksiz toplam 7).
