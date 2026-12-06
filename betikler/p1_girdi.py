@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """p1_girdi.py — tanrısal 1P işaret turu: parti girdi dosyaları ve uyum örneklemi (KARARLAR md. 45 a-h).
-cwd = calisma. Çıktı: p1/parti_NN.json, p1/ornek_ikinci.json, p1/ornek_listesi.json, p1/PROTOKOL.md (notlar/PROTOKOL_1P_isaret.md kopyası).
+cwd = calisma. Çıktı: p1/parti_NN.json, p1/ornek_1..4.json, p1/ornek_listesi.json, p1/PROTOKOL.md (notlar/PROTOKOL_1P_isaret.md kopyası).
 Test sonucu, ölçüm satırı, dikey tablo, çıpa ve esmâ alanı GİRMEZ (45h). Mercek alanında 'medyan mesafe' geçen cümleler atılır."""
 import json, re, os, math, hashlib, collections, shutil
 import numpy as np
@@ -38,15 +38,17 @@ for (s, a, w), seg in KEL.items():
 AYET = list(BIR)
 assert len(AYET) == 2277 and sum(len(v) for v in BIR.values()) == 4880
 
-# partiler: sûre sırasıyla ~190 ayet, sûre bölünmez
+# partiler: sûre sırasıyla ~95 ayet, sûre bölünmez
 sure_say = collections.Counter(s for s, a in AYET)
 parti, cur, n = [], [], 0
 for s in sorted(sure_say):
-    if cur and n + sure_say[s] > 190 * 1.25 and n >= 190 * 0.6:
+    if cur and n + sure_say[s] > 95 * 1.25 and n >= 95 * 0.6:
         parti.append(cur); cur, n = [], 0
     cur.append(s); n += sure_say[s]
-    if n >= 190: parti.append(cur); cur, n = [], 0
-if cur: parti.append(cur)
+    if n >= 95: parti.append(cur); cur, n = [], 0
+if cur:
+    if parti and sum(sure_say[x] for x in cur) < 30: parti[-1] += cur     # çok küçük son parti öncekine katılır
+    else: parti.append(cur)
 
 def kayit_ayet(s, a):
     return dict(ayet='%d:%d' % (s, a), mercek=mercek(s, a) or None, birinci_sahis=BIR[(s, a)],
@@ -69,9 +71,11 @@ k = math.ceil(0.15 * len(AYET))
 sec = sorted(rng.choice(len(AYET), k, replace=False).tolist())
 orn = [AYET[j] for j in sec]
 json.dump(['%d:%d' % x for x in orn], open('p1/ornek_listesi.json', 'w', encoding='utf-8'))
-json.dump(dict(ornek=True, ayet_sayisi=len(orn), kelime_sayisi=sum(len(BIR[x]) for x in orn),
-               ayetler=[kayit_ayet(*x) for x in orn], metin=metin(orn)),
-          open('p1/ornek_ikinci.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+for j in range(4):                                       # örneklem 4 parçaya (sıra korunur)
+    par = orn[j * len(orn) // 4:(j + 1) * len(orn) // 4]
+    json.dump(dict(ornek=True, parca=j + 1, ayet_sayisi=len(par), kelime_sayisi=sum(len(BIR[x]) for x in par),
+                   ayetler=[kayit_ayet(*x) for x in par], metin=metin(par)),
+              open('p1/ornek_%d.json' % (j + 1), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 shutil.copy(K + 'notlar/PROTOKOL_1P_isaret.md', 'p1/PROTOKOL.md')
 mercek_yok = sum(1 for x in AYET if not mercek(*x))
 print('parti', len(parti)); [print('  %02d  sûre %d-%d  ayet %d  kelime %d' % o) for o in ozet]

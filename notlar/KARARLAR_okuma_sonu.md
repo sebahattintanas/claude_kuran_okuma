@@ -563,3 +563,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         yapılır. Sınır (rapora yazılır): yalıtım talimat + denetimdir, fiziksel duvar değildir. Kullanıcı: "Evet".
     - 45'in yedi noktası tamam. Sırada: protokol metni (`notlar/PROTOKOL_1P_isaret.md`) + girdi hazırlama betiği → bağımsız denetim →
       kullanıcı onayıyla tur.
+      - **Bölme düzeltmesi (girdi boyutu: ~190 ayetlik parti 400-600 KB, örneklem 1,2 MB) — kullanıcı: "A".** ~24 işaretçi partisi
+        (~95 ayet; sûre bölünmez), uyum örneklemi (aynı %15, aynı tohum) 4 parçaya bölünür, her parçayı işaretçilerden ayrı bir
+        ikinci ajan yapar. 45g'deki "~12 parti" ve "ayrı ikinci ajan" kararlarından iş bölümü SAPMASI; ölçüt, kurallar, eşik aynı.
