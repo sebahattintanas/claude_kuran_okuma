@@ -7,7 +7,7 @@ D = {'47:19': [("inanan erkekler ve inanan kadınlar", "mü'min erkekler ve mü'
      '48:5': [("İnanan erkekleri ve inanan kadınları", "Mü'min erkekleri ve mü'min kadınları")],
      '48:25': [("inanan erkekler ve inanan kadınlar", "mü'min erkekler ve mü'min kadınlar")],
      '57:12': [("inanan erkekleri ve inanan kadınları", "mü'min erkekleri ve mü'min kadınları")],
-     '60:10': [("Ey inananlar! İnanan kadınlar", "Ey iman edenler! Mü'min kadınlar"), ("onların inanan kadınlar olduğunu", "onların mü'min kadınlar olduğunu")],
+     '60:10': [("Ey inananlar! İnanan kadınlar", "Ey iman edenler! Mü'min kadınlar"), ("Onların inanan kadınlar olduğunu", "Onların mü'min kadınlar olduğunu")],
      '60:12': [("İnanan kadınlar sana gelip", "Mü'min kadınlar sana gelip")],
      '66:5': [("teslim olan, inanan,", "teslim olan, mü'min,")],
      '71:28': [("evime inanmış olarak gireni, inanan erkekleri ve inanan kadınları", "evime mü'min olarak gireni, mü'min erkekleri ve mü'min kadınları")],

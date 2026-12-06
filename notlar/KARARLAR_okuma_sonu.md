@@ -937,3 +937,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       yeten'; 7:126 'vefat ettir' (fail Allah); 7:128, 35:32, 19:63 'miras kıl-'; 2:40, 2:47 'hatırlayın' (nimet nesnesi); 7:157 'demir
       halkaları' (ağlâl); 6:65, 19:69, 15:10 şî'a 'bölük'. Dışarıda: 4:97 (iki taraf önerdi; md. 55h fail melekler → 'canını al-').
       Not: değişiklikler yalnız örnek meallerde; aynı lemmanın öbür ayetlerine yayılım yapılmadı.
+    - **(q) Denetim sonrası 4 — 55g dışında kalan أمن kayıtları — kullanıcı: "b".** 55g'nin lemma koşulu مؤمنة ve إيمان'ı saymıyordu
+      (denetim dilim 4); atlanan 35'in 21'i أمن'dı. Ad kullanımı 'mü'min' (korpustaki "mü'min erkekler ve mü'min kadınlar" kalıbı:
+      33:35, 24:12, 33:58), fiil / masdar 'iman et-'. `betikler/e_denetim_inan.py`, `tablolar/e_denetim_inan.json`: 13 ayet, 14 değişiklik
+      (47:19, 48:5, 48:25, 57:12, 60:10 ×2, 60:12, 66:5, 71:28, 85:10, 5:5, 3:86, 3:90; 9:71 'Mümin' → 'Mü'min'). Kalan 'inan-' biçimi
+      14 (hepsi يقن ya da 43:24 كافرون — doğru dışarıda). Açık: mealde 'mümin' yazımı 43 ayette, 'mü'min' 80+ — yazım eşitlemesi ayrı
+      karar. Kayıt notu: e7f2b32 yalnız betiği taşıyor (ilk koşu 60:10 büyük harf eşleşmesinde durdu, hiçbir şey yazılmadı).
