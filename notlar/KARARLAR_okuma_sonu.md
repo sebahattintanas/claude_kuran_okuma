@@ -779,4 +779,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       gelen 103 kayıt aynen kopyalandı, 34'ünün eski zaman profili 'zaman_v1_onarilmadi' adıyla ayrıldı (anahtarı bilinmiyor).
       **Sınıflayıcı denetimi KALDI:** 50 ayetin 20'si yanlış (%40) — kıssa içi diyalog şimdi / gelecek, âhiret sahnesi geçmiş, çok anlamlı
       جنن / رسل. Sonuç: zaman alanı kanıt olarak kullanılmaz (yıldız kuralı); katalogun öteki alanları geçerli.
+    - **(i) O5/5 nakarat öncesi sayılı adaylar — kullanıcı: "A".** `betikler/o5_nakarat_adaylar.py` (cwd calisma) →
+      `ciktilar/o5_nakarat_adaylar.json`; adaylara yeni alan. 700 doğrulandı (26:8 tipinde e_el ilâhî 0); 739 aynı (34 ayet, 6 küme);
+      771 e_el mührüyle 11 ayet, üç biçim (+رَحْمٰن); 779 sûre 26: esmâ 21 (ham 51), esit2 61 (eski 44), mühür 11; 781 sûre 27: nakarat3 0,
+      esit2 12, mühür 7. Yıldız sayıları kanıt değil. O5 TAMAM.
 

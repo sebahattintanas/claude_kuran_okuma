@@ -16252,7 +16252,17 @@
    "oncelik": "P0",
    "kaynak": "okuma blok 26:121-130",
    "etiket": "okuma sırasında ölçüldü",
-   "test_notu": "679/683 KÜMESİNİN DÖRDÜNCÜ ÖLÇÜMÜ. Sûre 26'nın DÖRT ölçümü de nakarat tekrarlarıyla şişmiş ve şimdi hepsi sayıldı: (a) ★★★ payı %18,1 → %11,9 (aday 683); (b) esmâ 51 token → en az 22'si nakarattan, bağımsız 29; (c) iltifât 15 → en az 4'ü tek nakarattan (26:8, 67, 103, 121); (d) esit 44 ayet → nakarat kümeleri zaten esit üretiyor, bağımsız sayı ÇOK DAHA DÜŞÜK. **TUR SONU ZORUNLU: sûre 26'nın makro profili bütünüyle nakarat düzeltmesiyle yeniden yazılacak.** VE BU, ÖTEKİ SÛRELER İÇİN DE GEÇERLİ OLABİLİR — nakarat alanı sûre 25'te sıfırdı ama sûre 55 (er-Rahmân) gibi sûrelerde çok yüksek olacak."
+   "test_notu": "679/683 KÜMESİNİN DÖRDÜNCÜ ÖLÇÜMÜ. Sûre 26'nın DÖRT ölçümü de nakarat tekrarlarıyla şişmiş ve şimdi hepsi sayıldı: (a) ★★★ payı %18,1 → %11,9 (aday 683); (b) esmâ 51 token → en az 22'si nakarattan, bağımsız 29; (c) iltifât 15 → en az 4'ü tek nakarattan (26:8, 67, 103, 121); (d) esit 44 ayet → nakarat kümeleri zaten esit üretiyor, bağımsız sayı ÇOK DAHA DÜŞÜK. **TUR SONU ZORUNLU: sûre 26'nın makro profili bütünüyle nakarat düzeltmesiyle yeniden yazılacak.** VE BU, ÖTEKİ SÛRELER İÇİN DE GEÇERLİ OLABİLİR — nakarat alanı sûre 25'te sıfırdı ama sûre 55 (er-Rahmân) gibi sûrelerde çok yüksek olacak.",
+   "O5_yeni_alanlar_2026_12_06": {
+    "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+    "sonuc": {
+     "26:8_tipi_ilahi_token": 0,
+     "26:8_tipi_muhur_ayet": 0,
+     "26:9_tipi_ilahi_token": 16,
+     "26:9_tipi_muhur_ayet": 8
+    },
+    "ozet": "e_el ile 26:8 tipi nakaratta ilâhî esmâ 0 (mü'min altısı da 'değil') — iddia doğrulandı: şişme lemma artefaktıydı. 26:9 tipi 16 token / 8 mühür ilâhî."
+   }
   },
   {
    "no": 701,
@@ -17355,7 +17365,17 @@
    "oncelik": "P0",
    "kaynak": "okuma blok 26:181-190",
    "etiket": "okuma sırasında ölçüldü",
-   "test_notu": "**NAKARAT ENVANTERİ TAMAMLANDI: sûrenin 227 ayetinin 36'sı nakarat (%15,9).** 683/700/707/715'in sayımları artık tam veriyle yeniden yapılabilir. AMA 715'in sorusu duruyor: **iki üyeli bir tekrar nakarat mı?** Eşik 3 olsaydı toplam 34 olurdu. TUR SONU: nakarat eşiği tanımlanacak ve bütün sayımlar (★★★ payı, iltifât, esmâ, esit) o eşikle yeniden hesaplanacak."
+   "test_notu": "**NAKARAT ENVANTERİ TAMAMLANDI: sûrenin 227 ayetinin 36'sı nakarat (%15,9).** 683/700/707/715'in sayımları artık tam veriyle yeniden yapılabilir. AMA 715'in sorusu duruyor: **iki üyeli bir tekrar nakarat mı?** Eşik 3 olsaydı toplam 34 olurdu. TUR SONU: nakarat eşiği tanımlanacak ve bütün sayımlar (★★★ payı, iltifât, esmâ, esit) o eşikle yeniden hesaplanacak.",
+   "O5_yeni_alanlar_2026_12_06": {
+    "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+    "sonuc": {
+     "sure26": {
+      "nakarat3_tam_ayet": 34,
+      "nakarat3_kume": 6
+     }
+    },
+    "ozet": "nakarat3 ile sûre 26: 34 'tam' ayet, 6 küme — eski envanterle aynı."
+   }
   },
   {
    "no": 740,
@@ -18320,7 +18340,27 @@
    "oncelik": "P1",
    "kaynak": "okuma blok 26:211-220",
    "etiket": "okuma sırasında ölçüldü",
-   "test_notu": "**SÛRE 26'NIN MÜHÜR ENVANTERİ TAMAMLANDI: 10 mühür, 2 çift, hepsi GEÇERLİ (esmâ artefaktı YOK).** Aday 501/598'in mühür sinyali üçüncü sûrede de %100 tutuyor. **AMA UYARI (745): dokuzu tek çiftin tekrarı ve sekizi tek ayetin tekrarı; BAĞIMSIZ MÜHÜR SAYISI 10 DEĞİL 3** (26:9 tipi 1, 26:217, 26:220). Nakarat düzeltmeli mühür sinyali: 3/3 geçerli — hâlâ %100 ama örneklem çok küçük. TUR SONU: mühür sinyali korpus çapında nakarat düzeltmeli hesaplanacak."
+   "test_notu": "**SÛRE 26'NIN MÜHÜR ENVANTERİ TAMAMLANDI: 10 mühür, 2 çift, hepsi GEÇERLİ (esmâ artefaktı YOK).** Aday 501/598'in mühür sinyali üçüncü sûrede de %100 tutuyor. **AMA UYARI (745): dokuzu tek çiftin tekrarı ve sekizi tek ayetin tekrarı; BAĞIMSIZ MÜHÜR SAYISI 10 DEĞİL 3** (26:9 tipi 1, 26:217, 26:220). Nakarat düzeltmeli mühür sinyali: 3/3 geçerli — hâlâ %100 ama örneklem çok küçük. TUR SONU: mühür sinyali korpus çapında nakarat düzeltmeli hesaplanacak.",
+   "O5_yeni_alanlar_2026_12_06": {
+    "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+    "sonuc": {
+     "sure26_muhur_ayet": 11,
+     "cift": {
+      "رَحْمٰن": 1,
+      "عَزِيز|رَحِيم": 9,
+      "سَمِيع|عَلِيم": 1
+     },
+     "26:217": [
+      "عَزِيز",
+      "رَحِيم"
+     ],
+     "26:220": [
+      "سَمِيع",
+      "عَلِيم"
+     ]
+    },
+    "ozet": "e_el mührüyle sûre 26'da 11 mühürlü ayet (eski 10): عَزِيز|رَحِيم 9, سَمِيع|عَلِيم 1 (26:220) + رَحْمٰن 1 (yeni). 'İki çift' cümlesi üç biçim olarak okunmalı."
+   }
   },
   {
    "no": 772,
@@ -18562,7 +18602,26 @@
    "oncelik": "P0",
    "kaynak": "sûre 26 kapanışı",
    "etiket": "okuma sırasında ölçüldü",
-   "test_notu": "**SÛRE 26'NIN MAKRO PROFİLİ BÜTÜNÜYLE YENİDEN YAZILMALI.** Ham sayımların BEŞİ de nakarat tekrarlarıyla şişmiş: ★★★ payı, esmâ, iltifât, esit, mühür. **VE ALTINCISI (aday 762): kök sayımları.** TUR SONU ZORUNLU: (a) nakarat eşiği tanımlanacak (2 üyeli küme nakarat mı?); (b) beş ölçüm nakarat düzeltmeli yeniden hesaplanacak; (c) aday 602'nin korpus taraması (r=-0,367) düzeltmeli yeniden koşulacak — öteki sûrelerin nakarat düzeltmesi yapılmadı ve sûre 26 sıralamada aşağı iner."
+   "test_notu": "**SÛRE 26'NIN MAKRO PROFİLİ BÜTÜNÜYLE YENİDEN YAZILMALI.** Ham sayımların BEŞİ de nakarat tekrarlarıyla şişmiş: ★★★ payı, esmâ, iltifât, esit, mühür. **VE ALTINCISI (aday 762): kök sayımları.** TUR SONU ZORUNLU: (a) nakarat eşiği tanımlanacak (2 üyeli küme nakarat mı?); (b) beş ölçüm nakarat düzeltmeli yeniden hesaplanacak; (c) aday 602'nin korpus taraması (r=-0,367) düzeltmeli yeniden koşulacak — öteki sûrelerin nakarat düzeltmesi yapılmadı ve sûre 26 sıralamada aşağı iner.",
+   "O5_yeni_alanlar_2026_12_06": {
+    "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+    "sonuc": {
+     "sure26": {
+      "ayet": 227,
+      "nakarat3_tam_ayet": 34,
+      "nakarat3_kume": 6,
+      "esit2_dolu_ayet": 61,
+      "esma_e_el_ilahi_token": 21,
+      "muhur_e_el_ayet": 11,
+      "muhur_cift": {
+       "رَحْمٰن": 1,
+       "عَزِيز|رَحِيم": 9,
+       "سَمِيع|عَلِيم": 1
+      }
+     }
+    },
+    "ozet": "Sûre 26 yeni alanlarla: esmâ (e_el ilâhî) 21 token (ham 51), esit2 dolu 61 ayet (eski 44), mühür 11 (eski 10), nakarat3 34. Yıldız sayıları kanıt değil (md. 54d)."
+   }
   }
  ],
  "AH_neml": [
@@ -18623,7 +18682,43 @@
    "oncelik": "P0",
    "kaynak": "sûre 27 makro profili",
    "etiket": "makro profil üretimi",
-   "test_notu": "**ADAY 602/683/779 İÇİN DOĞAL KONTROL GRUBU.** Sûre 27 uzun ayetli + nakaratsız; sûre 26 kısa ayetli + nakarat yoğun. **İki sûre birlikte kısa ayet yanlılığı hipotezini doğrudan sınayabilir: sûre 27'nin ★★★ payı %9,7 ve düzeltme gerekmiyor; sûre 26'nın düzeltilmiş payı %11,9.** Yani ayet uzunluğu iki katına çıkınca ★★★ payı düşüyor — 602'nin yönüyle uyumlu. TUR SONU: iki sûre kontrollü karşılaştırma olarak kullanılacak."
+   "test_notu": "**ADAY 602/683/779 İÇİN DOĞAL KONTROL GRUBU.** Sûre 27 uzun ayetli + nakaratsız; sûre 26 kısa ayetli + nakarat yoğun. **İki sûre birlikte kısa ayet yanlılığı hipotezini doğrudan sınayabilir: sûre 27'nin ★★★ payı %9,7 ve düzeltme gerekmiyor; sûre 26'nın düzeltilmiş payı %11,9.** Yani ayet uzunluğu iki katına çıkınca ★★★ payı düşüyor — 602'nin yönüyle uyumlu. TUR SONU: iki sûre kontrollü karşılaştırma olarak kullanılacak.",
+   "O5_yeni_alanlar_2026_12_06": {
+    "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+    "sonuc": {
+     "sure27": {
+      "ayet": 93,
+      "nakarat3_tam_ayet": 0,
+      "nakarat3_kume": 0,
+      "esit2_dolu_ayet": 12,
+      "esma_e_el_ilahi_token": 13,
+      "muhur_e_el_ayet": 7,
+      "muhur_cift": {
+       "حَكِيم|عَلِيم": 1,
+       "عَزِيز|حَكِيم": 1,
+       "غَفُور|رَحِيم": 1,
+       "رَحْمٰن|رَحِيم": 1,
+       "غَنِيّ|كَرِيم": 1,
+       "عَزِيز|عَلِيم": 1,
+       "خَبِير": 1
+      }
+     },
+     "sure26": {
+      "ayet": 227,
+      "nakarat3_tam_ayet": 34,
+      "nakarat3_kume": 6,
+      "esit2_dolu_ayet": 61,
+      "esma_e_el_ilahi_token": 21,
+      "muhur_e_el_ayet": 11,
+      "muhur_cift": {
+       "رَحْمٰن": 1,
+       "عَزِيز|رَحِيم": 9,
+       "سَمِيع|عَلِيم": 1
+      }
+     }
+    },
+    "ozet": "Sûre 27: nakarat3 0, esit2 dolu 12 ayet (eski esit 3), mühür 7 ayet / 7 farklı biçim. '26'nın doğal kontrolü' karşıtlığı (nakarat 34 ↔ 0) duruyor; esit farkı 61 ↔ 12."
+   }
   },
   {
    "no": 782,
