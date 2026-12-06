@@ -72,7 +72,7 @@ kabul edilmez.
   Mühür: profili olan 89 sûrede 832 işaretli, 426 geçerli, 406 yanlış ('degil' adların mühüre sayılması —
   devir_3_200 md. 7). Sûre 1 ve 9–32 için sûre profili yok (geriye dönük e_el geçişi, bkz. T1).
   Ardından `bulgu_allah_ekseni_dikey.json`'daki "esmâ katmanı eksen-nötr" bulgusu yeniden ölçülür.
-- **O2. Eksen adı 'rabb' bağlamı.** Yûsuf'ta 'efendi' anlamı eksen geçişi sayılıyor (12:23, 41, 42, 50);
+- **O2. Eksen adı 'rabb' bağlamı.** — TAMAM (`tablolar/rab_gonderge.json`, md. 54c). Yûsuf'ta 'efendi' anlamı eksen geçişi sayılıyor (12:23, 41, 42, 50);
   aday 181 / 206 / 211 karşılaştırmaları yeniden ölçülür. 'rabâ'ib' Rab sayımı (devir_4_28 md. 5).
 - **O3. Yıldız formülü.** Kozmolojik içerik yıldız almıyor, mercek tetiği yıldıza bağlı; iki otomatik ★★★
   tetikleyici; kısa ayet yanlılığı (aday 583); kafiye kırığı bileşeni (aday 1001).

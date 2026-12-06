@@ -1476,7 +1476,17 @@
     "10": "A 0.0333 (0.95x) · R 0.0131 (1.03x)",
     "11": "A 0.0198 (0.57x) · R 0.0230 (1.81x)"
    },
-   "test": "UYARI: Tevbe Medenî, Yûnus ve Hûd Mekkî — ama Yûnus ile Hûd arasında da 2.8 kat fark var, yani tür tek başına açıklamıyor. 114 sûrede Allah/Rab oranı; tür, uzunluk ve nüzûl sırası kontrollü. aday 157 ve 178'in devamı; bulgu_rab_allah'ın merkezî sınaması."
+   "test": "UYARI: Tevbe Medenî, Yûnus ve Hûd Mekkî — ama Yûnus ile Hûd arasında da 2.8 kat fark var, yani tür tek başına açıklamıyor. 114 sûrede Allah/Rab oranı; tür, uzunluk ve nüzûl sırası kontrollü. aday 157 ve 178'in devamı; bulgu_rab_allah'ın merkezî sınaması.",
+   "O2_rab_gonderge_2026_12_06": {
+    "not": "O2 (KARARLAR md. 54c): rabb göndergesi (tablolar/rab_gonderge.json) ile duyarlılık; dondurulmuş Rab sayımı değişmedi.",
+    "A_R": {
+     "9": "A 169 / R 3 → 2 (9:31 erbâb): 56,3 → 84,5",
+     "10": "A 61 / R 24: 2,54 değişmedi",
+     "11": "A 38 / R 44: 0,86 değişmedi",
+     "12": "A 44 / R 19 → 13 (efendi 3 + erbâb 1 + tartışmalı 2 hariç) ya da 15 (tartışmalılar dahil): 2,32 → 3,38 / 2,93"
+    },
+    "ozet": "Tevbe→Yûnus→Hûd düşüşü ve 'Hûd'da Rab Allah'ı geçiyor' değişmedi (Hûd'da Allah dışı rabb yok)."
+   }
   },
   {
    "no": 182,
@@ -1715,7 +1725,17 @@
     "10": "A düz (0.98/0.91/1.25/0.98/0.77), R U biçimli (1.66/…/0.24/1.59)",
     "11": "A azalan (0.79→0.37), R yükselen (1.09→3.04)"
    },
-   "test": "aday 155, 178 ve 181 ile BİRLEŞTİRİLECEK. Sûre-içi eksen profillerinin sınıflandırılması ve iki eksenin korelasyonu; konum-eşli null ZORUNLU. 114 sûre, blok boyu normalize."
+   "test": "aday 155, 178 ve 181 ile BİRLEŞTİRİLECEK. Sûre-içi eksen profillerinin sınıflandırılması ve iki eksenin korelasyonu; konum-eşli null ZORUNLU. 114 sûre, blok boyu normalize.",
+   "O2_rab_gonderge_2026_12_06": {
+    "not": "O2 (KARARLAR md. 54c): rabb göndergesi (tablolar/rab_gonderge.json) ile duyarlılık; dondurulmuş Rab sayımı değişmedi.",
+    "A_R": {
+     "9": "A 169 / R 3 → 2 (9:31 erbâb): 56,3 → 84,5",
+     "10": "A 61 / R 24: 2,54 değişmedi",
+     "11": "A 38 / R 44: 0,86 değişmedi",
+     "12": "A 44 / R 19 → 13 (efendi 3 + erbâb 1 + tartışmalı 2 hariç) ya da 15 (tartışmalılar dahil): 2,32 → 3,38 / 2,93"
+    },
+    "ozet": "Hûd ve Yûnus profilleri değişmedi; Tevbe'de R 3 → 2."
+   }
   },
   {
    "no": 207,
@@ -1779,7 +1799,17 @@
     "12": "A 0.71x / R 0.84x",
     "allah_sessizliği": "%21.7 → %55.0 → %73.2 → %69.4"
    },
-   "test": "aday 157, 178, 181, 206 ile BİRLEŞTİRİLECEK. Anlatı-yoğun sûrelerde iki eksenin birlikte düşmesi: adlı aktör sayısı / anlatı oranı ile eksen yoğunluğu arasındaki ilişki. Konum-eşli null zorunlu."
+   "test": "aday 157, 178, 181, 206 ile BİRLEŞTİRİLECEK. Anlatı-yoğun sûrelerde iki eksenin birlikte düşmesi: adlı aktör sayısı / anlatı oranı ile eksen yoğunluğu arasındaki ilişki. Konum-eşli null zorunlu.",
+   "O2_rab_gonderge_2026_12_06": {
+    "not": "O2 (KARARLAR md. 54c): rabb göndergesi (tablolar/rab_gonderge.json) ile duyarlılık; dondurulmuş Rab sayımı değişmedi.",
+    "A_R": {
+     "9": "A 169 / R 3 → 2 (9:31 erbâb): 56,3 → 84,5",
+     "10": "A 61 / R 24: 2,54 değişmedi",
+     "11": "A 38 / R 44: 0,86 değişmedi",
+     "12": "A 44 / R 19 → 13 (efendi 3 + erbâb 1 + tartışmalı 2 hariç) ya da 15 (tartışmalılar dahil): 2,32 → 3,38 / 2,93"
+    },
+    "ozet": "Yûsuf'ta Rab yoğunluğu daha da düşük (19 → 13/15); A/R 2,32 → 3,38 / 2,93 — 'oran ortalamaya dönüyor' (korpus 2,7) cümlesi duyarlılık kolunda ortalamanın ÜSTÜ."
+   }
   },
   {
    "no": 212,

@@ -753,4 +753,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kaynağı bulunamadı; yerine keşif ölçümü (`betikler/o1_esma_eksen.py` → `ciktilar/o1_esma_eksen.json`, konum-eşli): eski lemma
       kümesi 2203 token medyan 7 vs null 10 YAKIN; e_el ilâhî 1063 → 3 vs 9 YAKIN; e_el değil 1140 → 11 vs 11 nötr (p .79).
       Döngüsellik uyarısı kayıtlı. Aday 119 KAPANDI. O1 TAMAM.
+    - **(c) O2 sahte Rab — kullanıcı: "C".** `betikler/o2_rab_gonderge.py` → `tablolar/rab_gonderge.json` (975 token; gönderge allah /
+      efendi 3 / sahte_rab 4 / iddia 1 / tartışmalı 2). Örneklem denetimi: kalan 965'ten 100 token (seed 20261206) okundu, Allah dışı 0
+      (`ciktilar/o2_rab_orneklem.txt`; %95 üst sınır ≈ %3) → ajan turu tetiklenmedi. Dondurulmuş r tanımı değişmez; duyarlılık kolu:
+      Allah dışı 8 hariç, tartışmalı 2 iki yönde. Aday 181/206/211 notlandı: yalnız Yûsuf (A/R 2,32 → 3,38 / 2,93) ve Tevbe (R 3 → 2)
+      etkilendi. 'rabâ'ib' rabb lemması değil (42r-a). O2 TAMAM.
 
