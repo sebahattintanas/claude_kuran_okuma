@@ -1265,3 +1265,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - Not (denetçi): `anahtar_denetim` 74 bozuk / taban 70 — fark YAPILACAKLAR'daki 4 BOZUK borcuyla örtüşür; bu belgeden değil.
     - **(v) S4-1 — 114 kol 6 / 7 ve 1042 kol 7 / 8'in null'u ve birleştirmesi — kullanıcı: "a".** Seçenekler: (a) hepsi ana null (çift
       koruyan) + md. 66h birleştirmesi (C6 ile aynı) · (b) yalnız sûre başına değerler, birleştirilmiş p yok. Karar (a); betimleme, payda dışı.
+    - **(w) Y3 — 509 kol 2'de raporlananlar — kullanıcı: "a".** (`rapor_U08_onkayit_2.md`, KOŞULLU GEÇER; Y1, Y2 metin düzeltmesi olarak
+      işlendi.) Seçenekler: (a) kol 2'de en uzun koşu ve runs ikisi de bağımsız permütasyona karşı mid-p (+ 66h birleştirmesi); runs tek yönlü
+      "beklenenden az" · (b) yalnız en uzun koşu; runs yalnız gözlenen. Karar (a); betimleme, 509 kırılgan olamaz (66u K5). Okuma notu: fâsıla
+      blok sürekliliği nedeniyle "az kuşak" beklenir. **`ONKAYIT_U08.md` açık noktası kalmadı → betik aşaması.**

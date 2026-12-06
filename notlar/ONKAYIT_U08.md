@@ -4,7 +4,7 @@
 
 **Durum:** SÜRÜM 4 (+ md. 66v) — YENİDEN DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
 noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı. Sürüm 3'ün denetimi
-(`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Sürüm 4 açığı S4-1 md. 66v ile kapandı (§14); yeniden denetim `rapor_U08_onkayit_2.md` Y1, Y2 işlendi; Y3 kullanıcı kararı bekliyor.
+(`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Sürüm 4 açığı S4-1 md. 66v ile kapandı (§14); yeniden denetim `rapor_U08_onkayit_2.md` Y1, Y2 işlendi; Y3 md. 66w ile kapandı. Açık nokta yok — betik aşamasına hazır.
 Sıra (md. 66, son bent): sürüm 4 → yeniden denetim → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
 **Etiket:** T2 aday havuzu toplu testi (md. 56b); her aday global paydaya (1040) zaten sayılıdır, bu ön-kayıt paydayı değiştirmez.
 **Ana testler (md. 66i):** 7, 114, 509, 1018, 1042 — beş ana p. **427 ve 466:** ana testsiz, yalnız betimleme; raporda "koşulmadı";
@@ -261,7 +261,7 @@ aynı olduğunu doğruladı.
   md. 66u C9).
 - **Betimleme formülleri (md. 66u C4; ana kolun aynı 420.000 ortak turu):** Σz = Σ_s z_s, z_s = (t_s − μ_s) / σ_s (μ_s, σ_s: sûrenin 420.000
   çekiminin ortalaması ve sd'si; σ_s = 0 olan sûre dışarıda), p = (#{r : Σz*(r) ≥ Σz} + 1) / 420.001 · NPC-Fisher F = −2 Σ_s ln(mid-p_s),
-  p = (#{r : F*(r) ≥ F} + 1) / 420.001 · runs_s = sûredeki baskın-dışı maksimal kuşak sayısı; yalnız gözlenen değer (ana null altında sabit).
+  p = (#{r : F*(r) ≥ F} + 1) / 420.001 · runs_s = sûredeki baskın-dışı maksimal kuşak sayısı; ana kolda yalnız gözlenen değer (ana null altında sabit). **Kol 2 (bağımsız permütasyon; md. 66w):** en uzun koşu ve runs ikisi de sûre başına mid-p + md. 66h birleştirmesiyle raporlanır; runs tek yönlü "kuşak sayısı beklenenden az" (bitişik toplanma, md. 66g). Okuma notu: fâsılanın bilinen blok sürekliliği nedeniyle bu kolda "az kuşak" beklenir; yeni bilgi sayılmaz.
 - **Ana null'un sabitledikleri (md. 66g, 66j-23):** baskın-dışı kuşak sayısı (runs), baskın-dışı bitişik çift sayısı, ilk / son sembol.
 - **Dışlananlar:** sûre 24 (ana); 20 mukattaa ayeti; < 3 sınıflı sûreler (kol başına).
 - **Raporlanacaklar:** korpus p, ortalama mid-p ve null dağılımındaki yeri, etki / GA (66j-13), uygun sûre sayısı ve değişkenliği olmayan
