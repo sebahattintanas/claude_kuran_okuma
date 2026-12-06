@@ -89,3 +89,4 @@ Hüküm: **KOŞU GEÇERLİ.** Betik dondurmadan sonra değişmedi (SHA 1b188044�
 - **Çapa ↔ kavram (45d):** her katmanda çapa olan kelimeler kavram tokenlerinden ve null havuzundan çıkar (Rab testleri tanımsız).
 - **Kollar (48b):** ana, mühür hariç (987), nakarat hariç. **Nakarat aralıkları (48c):** her katmanın kendi çapa kümesiyle, 43d / 43j / 43k-1 / 43l kurallarıyla.
 - Ölçü, null, p, P = 100.000, tohum [20261204, 2, K, k, y], Bonferroni 280, 'korunuyor', vokatif: 48e (Ek A ile aynı).
+- **Ek B dondurma (md. 49, 2026-12-06 10:36):** `betikler/ek435_B.py` SHA-256 `59dadc467f5693dd86b0b4dd503def0363b7f668204d33dd364eb2d70b86bfee`. Ek değişiklikler: md. 48f (4 sahte PASS dışlandı — §3'ten sapma), 48g ('ozdes'), 48h-j.

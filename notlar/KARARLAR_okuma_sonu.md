@@ -636,3 +636,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(i) Tokeni kalmayan testlerde 'anlamli' — kullanıcı: "Evet".** None (tanımsız); Ek A'daki False ile fark raporda not.
     - **(j) Ölçüm dışı ayet kelimelerinin mesafede yer tutması — kullanıcı: "Evet".** Akıştan silinmezler; mesafeler yeniden
       hesaplanmaz (43e ile aynı kural).
+
+49. **Ek B (K1-K3) — DONDURMA ve tek koşu onayı (2026-12-06 10:36) — kullanıcı: "Evet".** Denetim 23 (düzeltme; 48f-j ile giderildi;
+    küçük değişikliklerden sonra yeniden denetim yapılmadı — Ek A / denetim 19 emsali; koşu sonrası denetim bunları da kapsar).
+    Dondurulan: `betikler/ek435_B.py` SHA-256 59dadc467f5693dd86b0b4dd503def0363b7f668204d33dd364eb2d70b86bfee; `notlar/ONKAYIT_435_ek.md` (bu madde yazılmadan önce) SHA-256 4fdd9e42bd05ce3c96ae1859b8590ed68a50c4ea8184ab4fbed8fe76df3b2271.
+    Koşu: `cd calisma && python3 ek435_B.py --kos` (tek koşu; P = 100.000).
