@@ -712,4 +712,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       sayımlar onarım sonrası etiketle.
     - **(j) زبر karşılığı — kullanıcı: "A".** 'yazılı parça, Zebûr' → 'parça, kütle (zuber); yazılı parça, sayfalar (zubur); Zebûr'
       (18:96 'zubera'l-hadîd' kapsanmıyordu; 11 geçiş: zubur 7, zebûr 3, zuber 1). Eski değer `kok_gloss_duzeltme.json`'da.
+    - **(k) 'zebûr' özel ad / cins isim — kullanıcı: "C".** Belirsiz: nekre geçişler (4:163, 17:55 'zebûran') özel ad sayımlarında iki
+      yönde sayılır (duyarlılık); 21:105 'ez-zebûr' özel ad. Morph (PN ×3) ve meal değişmez.
 
