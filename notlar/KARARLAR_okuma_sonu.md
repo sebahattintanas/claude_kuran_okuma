@@ -814,4 +814,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       'lahum', 28:81 fâsıla, 71:23 put adları; okuma metnindeki bütün 'kökler' listeleri gloss2'de var. Okuma metninde kalan iskelet çakışması
       anmaları (`ciktilar/o10_gloss_tarama.json`): لهم 51 (olcum + mercek, 'ilham' — yamasız kalanlar), همن 3, fâsıla parçaları 5 (yamalı);
       bunlar tarihî metin, sayımda gloss2 esas. O10 TAMAM.
+    - **(q) O11 mecrur ilgi aktörü (karar 52e).** `betikler/o11_mecrur_ilgi.py` → `tablolar/mecrur_ilgi_aktoru.json`: 248 token / 229 ayet
+      (harfcer: tekil 23, çoğul 154; izafet (yaklaşık): tekil 26, çoğul 45). Sınama: 3:15, 2:257 geçti. İzafet örneklemi 15'te 2 gönderge
+      insan değil (vaat edilen şey; ~%13). A1 değişmedi; aktör sayımları iki sürümle. O11 TAMAM. **O bölümü TAMAM (O1–O11).**
 

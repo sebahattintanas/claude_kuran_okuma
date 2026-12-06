@@ -63,6 +63,8 @@ bir kısmı karara (K) bağlıdır.
 
 ## O — Ölçüm ve araç onarımları (araç geliştirme okuma boyunca donduruldu)
 
+> O bölümü TAMAM (2026-12-06; KARARLAR md. 54).
+
 Kaynak: `notlar/YAPILACAKLAR.md` (P0 ve sonraki ekler). Onarım kuralı: eski alan korunur, yenisi yeni adla
 yazılır (`betikler/onarim/README_ONARIM.md`); onarım, eskisinin yakaladığı her şeyi yakaladığı gösterilmeden
 kabul edilmez.
@@ -94,7 +96,7 @@ kabul edilmez.
   Birim (kök, lemma) — O5/3 ile birleşti (md. 54g): yeni `kok_lemma_turkce.json`, 4.635 çift; aday 906 sınama kümesi.
 - **O10. gloss_gecis token tabanlı onarım** — TAMAM (`tablolar/gloss2.json`, md. 54p). (karar 2026-12-06, md. 52c). Harekesiz iskelet eşleşmesi yerine morph token konumu;
   yeni alan adıyla; türkçe denetimi aynı ölçüte. Sınama kümesi: Hâmân, رين, 71:23 put adları, لهم (24 alan).
-- **O11. 'Mecrur ilgi aktörü' alanı** (karar 2026-12-06, md. 52e). ARIZA 'aktör / ad' notları + morph (P + REL + ilgi cümlesi
+- **O11. 'Mecrur ilgi aktörü' alanı** — TAMAM (`tablolar/mecrur_ilgi_aktoru.json`, md. 54q). (karar 2026-12-06, md. 52e). ARIZA 'aktör / ad' notları + morph (P + REL + ilgi cümlesi
   fiili; izafetle mecrur 'X-u'llezîne') ile türetilir; A1 değişmez; aktör sayımları iki sürümle raporlanır.
 
 ---
