@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="acik">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercek Okuyucu — Kur'an</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust" id="ust">
+  <div class="ust-sira">
+    <a class="marka" href="#1:1" title="Baştan">Mercek<span>Okuyucu</span></a>
+
+    <label class="alan sure-alan" title="Sûre seç">
+      <span class="etk">Sûre</span>
+      <select id="sureSec" aria-label="Sûre seç"></select>
+    </label>
+
+    <form class="alan git-alan" id="gitForm" autocomplete="off">
+      <span class="etk">Ayete git</span>
+      <input id="gitGir" type="text" inputmode="numeric" placeholder="2:255" aria-label="Ayete git (sûre:ayet)">
+    </form>
+
+    <form class="alan arama-alan" id="aramaForm" autocomplete="off">
+      <span class="etk">Ara</span>
+      <select id="aramaTur" aria-label="Arama türü">
+        <option value="ar">Arapça dizge</option>
+        <option value="kok">Kök</option>
+        <option value="lem">Lemma</option>
+        <option value="oneri">Öneri meal</option>
+        <option value="diy">Diyanet meal</option>
+      </select>
+      <input id="aramaGir" type="search" placeholder="ara…  ( / )" aria-label="Arama" list="aramaListe">
+      <datalist id="aramaListe"></datalist>
+    </form>
+
+    <div class="alan merkez-alan">
+      <span class="etk">Merkez</span>
+      <select id="merkezTur" aria-label="Merkez seç">
+        <option value="lafiz">Lafız (اللَّه)</option>
+        <option value="rab">Rab (gönderge)</option>
+        <option value="hitap">Hitap kalıpları</option>
+        <option value="kok">Kök…</option>
+        <option value="lem">Lemma…</option>
+        <option value="rastgele">Rastgele eşleşik sözcük</option>
+        <option value="yok">— merkez yok —</option>
+      </select>
+      <input id="merkezGir" class="gizli" type="text" list="merkezListe" placeholder="listeden seç" aria-label="Merkez kök / lemma">
+      <datalist id="merkezListe"></datalist>
+      <button id="rastgeleBtn" class="dugme gizli" type="button" title="Havuzdaki sıradaki lemma (sabit tohum)">sıradaki ↻</button>
+    </div>
+
+    <div class="gorunum" role="group" aria-label="Görünüm">
+      <button class="cip" data-gor="ar" aria-pressed="true">Arapça</button>
+      <button class="cip" data-gor="diy" aria-pressed="true">Diyanet</button>
+      <button class="cip" data-gor="oneri" aria-pressed="true">Öneri meal</button>
+      <button class="cip" data-gor="ekip" aria-pressed="true">Ekip</button>
+      <button class="cip" id="katmanBtn" aria-expanded="false" title="Katman şeritleri">Katmanlar ▾</button>
+    </div>
+
+    <div class="sag-dugmeler">
+      <button class="dugme ikon" id="temaBtn" title="Açık / koyu tema" aria-label="Tema">☾</button>
+      <button class="dugme" id="hakkindaBtn" title="Köken, uyarılar, rozet dili">Hakkında</button>
+    </div>
+  </div>
+  <div class="katman-menu gizli" id="katmanMenu"></div>
+  <div class="merkez-not" id="merkezNot"></div>
+</header>
+
+<main id="ana">
+  <section class="sure-bas" id="sureBas"></section>
+  <div id="kartlar" class="kartlar"></div>
+  <div id="nobet" class="nobet" aria-hidden="true"></div>
+</main>
+
+<aside class="cekmece" id="cekmece" aria-hidden="true">
+  <div class="cekmece-ust">
+    <h2 id="cekmeceBaslik">Kelime</h2>
+    <button class="dugme ikon" id="cekmeceKapat" aria-label="Kapat (Esc)" title="Kapat (Esc)">✕</button>
+  </div>
+  <div class="cekmece-govde" id="cekmeceGovde"></div>
+</aside>
+
+<footer class="alt" id="alt"></footer>
+
+<dialog id="hakkinda" class="hakkinda">
+  <div class="hakkinda-ust">
+    <h2>Hakkında — köken ve uyarılar</h2>
+    <button class="dugme ikon" id="hakkindaKapat" aria-label="Kapat">✕</button>
+  </div>
+  <div id="hakkindaGovde"></div>
+</dialog>
+
+<div class="yukleniyor" id="yukleniyor">yükleniyor…</div>
+<script src="app.js"></script>
+</body>
+</html>

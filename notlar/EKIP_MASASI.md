@@ -65,3 +65,10 @@ Katılan: dilbilimci, matematikçi, kozmolog, kriptolog, denetçi. Yalnız okuma
 **Kullanıcı kararı bekleyen**
 1. Yeni üyeler (iki aday, sırası).  2. Payda kuralı (Aile 2).  3. İş kotası önerisi (denetçi): tur başına en fazla 3 kart,
 aynı anda en fazla 2 açık ön-kayıt, oturum başına en fazla 1 yeni koşu.  4. İlk iş: H1 rastgele anahtar kontrolü.
+
+### Okuyucu site v1 — 2026-12-06 (kullanıcı isteği; `sunum/okuyucu/`)
+Ekip ihtiyaçları (dilbilimci, matematikçi, kriptolog, kozmolog, denetçi) web tasarımcısına tek brif olarak verildi; v1 kuruldu.
+Uzman onayı bekleyen tasarım seçimleri: (1) hitap kalıbı kuralı (VOC; أَيّ sonrası kelime; يَٰبَنِىٓ ءَادَمَ) — dilbilimci;
+(2) "rastgele eşleşik sözcük" havuzu: lafız sıklığının ¼×–4× aralığı, sonuç çoğunlukla edat — kriptolog / matematikçi;
+(3) ◈K fizik okuması için okuma kaydında satır yok — kozmolog (yeni kayıt mı, boş mu kalsın). Bilinen: 37:130 kelime hizası.
+
