@@ -1055,3 +1055,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(e) Yeni üyeler — kullanıcı: "ekibe web site tasarımcısı, yapılan işi basit anlatacak anlatıcı, üyeler eklenebilir mi".** Eklendi:
       `web_tasarimci` (yalnız `sunum/` altında yazar; yayımlama kullanıcı onayı) ve `anlatici` (sade Türkçe; `notlar/anlati/`; bulguyu büyütmez).
 
+59. **H1 kontrolü — yeniden dondurma (2026-12-06 akşam) — kullanıcı: "a".** Seçenekler: (a) dondurulmuş tasarım aynen yeniden
+    dondurulur ve koşulur, lafız sorusu sonra ayrı ön-kayıtla; (b) önce lafız ön-kaydı, sonra ikisi; (c) şimdilik koşma.
+    Ekip: matematikçi (a) (tur 2'deki sıklık-eşli ≥20 lemma önerisini geri çekti: R Σy 629, eşleşecek isim az, bant yeni çatal);
+    kriptolog (b); denetçi yeniden dondurma denetimi GEÇER (koşullu: kurulum belgesi — §9.3'te giderildi).
+    Dondurulanlar: `betikler/h1_kontrol.py` SHA-256 647308fb741273735b28e989453997f6aa0ad306446e4b4ccc0f7bd47fa733ad (md. 40 ile aynı) · `notlar/ONKAYIT_h1_kontrol.md` (§9.3 dahil) SHA-256 3d4e434f985b3d2e96c4e9219f73d9e326b8ab09e73509a1d5b4c7a5c0e4deba.
+    Seçilmeyen yollar "Denenen yollar"a yazıldı (sıklık-eşli tasarım: seçilmedi; lafız ön-kaydı: bekliyor, R sonucu bilinerek yazılacak —
+    körlük notu zorunlu). Tek koşu bu kararla onaylı (oturum kotası: 1 koşu). Koşu sonrası bağımsız denetim.
+

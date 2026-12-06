@@ -119,3 +119,14 @@ maddesi ve yeniden dondurma gerekir; bu metnin SHA'sı (md. 40) iptal öncesine 
 (§1–§8) değiştirilmedi. Körlük: 9.1'den bu yana kontrol lemmalarının gerçek değeri, K'sı ya da dağılımı hesaplanmadı. Yeniden dondurma
 (betik ve bu metnin güncel SHA'ları) ve tek koşu (`--kos`) ayrı kullanıcı kararlarıdır (Seviye 3); öncesinde bağımsız denetim.
 
+**9.3 Kurulum ve yeniden dondurma (2026-12-06 akşam; KARARLAR md. 59 — kullanıcı: "a").** §1–§8 değiştirilmedi. Denetim
+(yeniden dondurma denetimi, 2026-12-06): betik SHA md. 40 ile aynı; §1–§8 md. 40 sürümüyle (619dfc6) aynı; 13 girdi dosyası ve
+`esma_h14.py` değişmedi; körlük yerinde. Koşu düzeni belgesi düzeltmesi (§8 adım 2'deki "cwd = calisma" için tek geçerli kurulum):
+1. Depo klonu; `betikler/* tablolar/* veri/* ciktilar/*` dosyaları `calisma/` içine **düz** kopyalanır (alt dizin olarak değil;
+   `notlar/ACILIS_OKUMA_SONRASI.md`'deki `cp -r k/ciktilar calisma/` bu koşu için geçersiz).
+2. `cp notlar/ONKAYIT_h1_kontrol.md calisma/` (yoksa betik `onkayit_sha=None` yazar).
+3. `sha256sum h1_kontrol.py ONKAYIT_h1_kontrol.md` md. 59'daki değerlerle karşılaştırılır.
+4. `calisma/` içinde `h1_kontrol*.json` ve `elenenler_h1_kontrol.json` olmadığı görülür.
+5. `python3 h1_kontrol.py --kos 2>&1 | tee h1_kontrol_kosu.txt`; çıktılar §8 adım 5'e göre depoya kopyalanır (`cmp`).
+Bu metnin bu sürümü (§9.3 dahil) md. 59'da SHA ile dondurulur; koşu sonucu §9.4'e eklenir.
+

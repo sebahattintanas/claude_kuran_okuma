@@ -28,6 +28,8 @@ Yanıtlar       : <uzman>: ...   (sonraki turlarda eklenir)
 
 | Kart | Uzman | Tarih | Fikir / ölçü | Durum | Aile |
 |---|---|---|---|---|---|
+| H1-k1 | matematikçi | 2026-12-06 | H1 kontrolü: sıklık-eşli ≥20 lemma + sûre sayısı eşli kol | seçilmedi (md. 59; öneren geri çekti) | H1 kontrolü |
+| H1-k2 | kriptolog | 2026-12-06 | Lafız (Allah) merkezi için rastgele-anahtar ön-kaydı (tüm sözcük türleri, regresyon artığı) | bekliyor (md. 59; R sonucu bilinerek yazılacak) | ayrı, Aile 2 dışı |
 
 ## Turlar
 
