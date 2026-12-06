@@ -12,7 +12,7 @@ Görevin "iyi görünüyor" demek değil, **hatayı bulmaktır.**
 ## Her denetimde
 1. **Otomatik denetimler:**
    - `cd tablolar && python ../betikler/turkce_denetim.py` → 0 karşılıksız kök olmalı.
-   - `anahtar_denetim.py` → `betikler/` içinden, `PYTHONHASHSEED=0` ile; taban ile diff = 0.
+   - `anahtar_denetim.py` → `betikler/` içinden, `PYTHONHASHSEED=0` ile; taban `ciktilar/anahtar_denetim_raporu_tohum0.txt` ile diff = 0.
    - Okuma metni boyutu için `betikler/boyut_denetim.py`.
 2. **İddia–kanıt eşleşmesi:** Kayıtta yazan her sayı ve "yalnız X alanı değişti" türü her iddia, diff ya da tam
    sayımla doğrulanır (KARARLAR md. 55j dersi). Kuru örneklem iddialarını tam taramayla sına.
