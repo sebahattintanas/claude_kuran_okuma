@@ -18,6 +18,10 @@ gösteriyorsa B ver.
 - **B** — belirsiz.
 
 ## Kurallar
+0. **Anlatıcı sesi** — ayet dışından konuşan, adı verilmeyen anlatıcı sesinin birinci şahsı → T. Kıssa ya da alıntı içinde başka bir
+   konuşan belirmedikçe ('qâle', 'qâlû', 'qul' … yoksa) metnin kendi "ben / biz"i Tanrı'dır. Örn. 15:9 'innâ nahnu nezzelnâ',
+   75:1 'lâ uqsimu'. Mercekte "konuşan 1P (adsız)" yazması tek başına belirsizlik sayılmaz. Tefsirde Tanrı mı melekler mi diye
+   tartışmalı olanlar Kural 5'e gider (örn. 50:16 'nahnu akrabu').
 1. **Kıssa içinde Tanrı'nın sözü** → T. Örn. 20:12 'innî ene rabbuke' ("Ben, ben senin Rabbinim").
 2. **'Qul' (de ki) altında Peygamber'in kendini kastetmesi** → D. Örn. 6:14 'qul innî umirtu'. Aynı 'qul' altında Tanrı'yı gösteren
    kelime → T. Örn. 39:53 'qul yâ 'ibâdî' ("kullarım").
@@ -27,7 +31,7 @@ gösteriyorsa B ver.
 5. **Göndergenin Tanrı mı Tanrı dışı mı olduğu metinden, mercekten, mealden karara bağlanamıyorsa** → B. Yalnız Tanrı / Tanrı dışı
    arasındaki kararsızlık B'dir; Tanrı dışı konuşanlar arasındaki tartışma (melek mi insan mı) D'dir (örn. 19:64 'netenezzelu').
    **Kesin olmadığın her durumda B seç** — yanlış T ya da yanlış D vermektense ayetin ölçümden çıkması tercih edilir.
-6. **Her kelime için** karar, kural numarası (1–5) ve kaynağı belirtilmiş TEK SATIR gerekçe yaz (kaynak: ◈A, ◇, meal ya da Arapça).
+6. **Her kelime için** karar, kural numarası (0–5) ve kaynağı belirtilmiş TEK SATIR gerekçe yaz (kaynak: ◈A, ◇, meal ya da Arapça).
    Örn. `"D · K3 · ◈A: konuşan melekler"`.
 
 ## Girdi
@@ -47,7 +51,7 @@ numara belirleyicidir). Bazı ayetlerde mercek ya da meal yoktur; o zaman Arapç
 ## Çıktı
 Tek bir JSON dosyası:
 ```
-{"parti": N  (örneklem ajanıysan "parca": N), "isaretci": "<ajan adı>", "kararlar": {"S:A": {"<kelime no>": {"karar": "T|D|B", "kural": 1-5, "gerekce": "..."}}}}
+{"parti": N  (örneklem ajanıysan "parca": N), "isaretci": "<ajan adı>", "kararlar": {"S:A": {"<kelime no>": {"karar": "T|D|B", "kural": 0-5, "gerekce": "..."}}}}
 ```
 Girdideki her ayet ve her `birinci_sahis` kelimesi için bir kayıt olmalı; eksik kayıt bırakma.
 

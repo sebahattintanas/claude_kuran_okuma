@@ -566,3 +566,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       - **Bölme düzeltmesi (girdi boyutu: ~190 ayetlik parti 400-600 KB, örneklem 1,2 MB) — kullanıcı: "A".** ~24 işaretçi partisi
         (~95 ayet; sûre bölünmez), uyum örneklemi (aynı %15, aynı tohum) 4 parçaya bölünür, her parçayı işaretçilerden ayrı bir
         ikinci ajan yapar. 45g'deki "~12 parti" ve "ayrı ikinci ajan" kararlarından iş bölümü SAPMASI; ölçüt, kurallar, eşik aynı.
+    - **(i) Denetim 21 sonrası (tek tek soruldu).**
+      - Soru 1 — adı verilmeyen anlatıcı sesi — kullanıcı: "A" → **Kural 0:** ayet dışından konuşan anlatıcı sesinin birinci şahsı
+        (örn. 15:9 'nezzelnâ', 75:1 'uqsimu') → T; kıssa / alıntı içinde başka konuşan belirmedikçe ('qâle', 'qâlû', 'qul' yoksa) metnin
+        kendi "ben / biz"i Tanrı'dır. Tefsirde Tanrı / melek tartışmalı olanlar (örn. 50:16 'nahnu akrabu') Kural 5 ile B olabilir.
