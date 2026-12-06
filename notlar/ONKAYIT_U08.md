@@ -4,12 +4,12 @@
 
 **Durum:** SÜRÜM 4 (+ md. 66v) — YENİDEN DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
 noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı. Sürüm 3'ün denetimi
-(`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Açık: §14.
+(`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Sürüm 4 açığı S4-1 md. 66v ile kapandı (§14); yeniden denetim `rapor_U08_onkayit_2.md` Y1, Y2 işlendi; Y3 kullanıcı kararı bekliyor.
 Sıra (md. 66, son bent): sürüm 4 → yeniden denetim → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
 **Etiket:** T2 aday havuzu toplu testi (md. 56b); her aday global paydaya (1040) zaten sayılıdır, bu ön-kayıt paydayı değiştirmez.
 **Ana testler (md. 66i):** 7, 114, 509, 1018, 1042 — beş ana p. **427 ve 466:** ana testsiz, yalnız betimleme; raporda "koşulmadı";
 doğrulama yeri kontrol korpusu (md. 53d).
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–u.
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–v.
 md. 66c bu metnin yazarı tarafından içerik olarak KULLANILMADI (bkz. §6.0 ve aşağıdaki körlük notu).
 **Girdi belgeleri (yalnız belge; veri açılmadı):** `tablolar/t2_tur/kume/U.json` (U08) · `tablolar/t2_triyaj.json` (7, 114, 427, 466,
 509, 1018 uyum taslakları) · `tablolar/t2_t3_ekleri.json` (1042) · `bulgular/aday_bulgular.json` (yedi adayın keşif kayıtları; ayrıca 413) ·
@@ -34,7 +34,7 @@ Karar metninde yazılı olmayan, hiçbir kararı değiştirmeyen tamamlamalar (i
 3. §1.8: aile içi bağımlılık uyarısı (7 / 427 / 466; 114 / 509 / 1042).
 4. §6.1: baskın-dışı ayetler kendi aralarında sınıf ayrımı yapılmadan tek kuşak sayılır.
 5. §3: "hemen izleyen koşu" — md. 66t ile karara bağlandı (artık tamamlama değil; kayıt için listede).
-6. §8: 1042 sûre oranının paydası = sûredeki 4'lük pencere sayısı (n_s − 3).
+6. §8: 1042 sûre oranının paydası = sûredeki k'lık pencere sayısı (n_s − k + 1; ana kolda k = 4 → n_s − 3; kol 7 / 8 için k = 3 / 5).
 7. §6.1: runs betimlemesinde yalnız gözlenen değer raporlanır (ana null altında sabit olduğu için ana null p'si verilmez).
 8. §6.1: Σz'de σ_s = 0 olan (değişkenliği olmayan) sûre toplama girmez; Σz ve NPC-Fisher p'leri üst kuyruktan (hipotez yönü "uzun").
 
@@ -180,7 +180,7 @@ ya da çürütmesi sayılmaz. 114, 509 ve 1042 aynı sûre içi dizileri kullan�
   mid-p'si o sûrenin 420.000 çekiminin tamamına karşı (gözlenen dahil) hesaplanır (md. 66j-22; 114'e uygulanışı md. 66q YENİ-1).
 - **Ana kol (0):** ana sınıf; sûre 8 dışarıda.
 - **Duyarlılık kolları (kırılganı tetikler):** kol 1 = sûre 8 içeride; kol 2 = bağımsız permütasyon; kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
-- **Betimleme (md. 66e(b); Bonferroni ailesine girmez):** kol 6 = pencere 5 ayet / ≥ 4 sınıf (uygun sûre n_s ≥ 6 ve
+- **Betimleme (md. 66e(b); Bonferroni ailesine girmez; null ve birleştirme md. 66v: ana null (çift koruyan) + md. 66h — sûre başına mid-p, ortak null, eşit ağırlıklı mid-p ortalaması):** kol 6 = pencere 5 ayet / ≥ 4 sınıf (uygun sûre n_s ≥ 6 ve
   ≥ 4 sınıf); kol 7 = pencere 7 ayet / ≥ 6 sınıf (uygun sûre n_s ≥ 8 ve ≥ 6 sınıf) — alt sınır pencereye uyarlanır: n ≥ pencere + 1 ve
   ≥ eşik sınıf (md. 66q YENİ-2); kol başına yeniden sayılır. Sûre 8'in kendi değeri ve sûre-içi p'si "hipotezi doğuran gözlem" etiketiyle; sûre başına mid-p tablosu.
 - **Dışlananlar:** sûre 8 (ana); 20 mukattaa ayeti; uygun olmayan sûreler (kol başına sayıyla).
@@ -231,8 +231,10 @@ istemeden gördü (§0); 509 bölümü kararlardan aynen aktarıldı, denetçi m
 (7, 114, 427, 466, 1018, 1042) hiçbir istatistiği hesaplanmadı.
 
 **Ek (md. 66u K6, yönetici):** md. 66j-12 (baskın sınıf eşitliği) ve 66j-22 (mid-p referansı) kararları, md. 66c'yi istemeden görmüş
-yazarın (matematikçi) sürüm 0 eğilimlerinden geldi ve kullanıcı tarafından toplu onaylandı; ikisi de bir istatistiğin değerine bağlı
-olmayan teknik tanımlardır. Denetçi (rapor_U08_onkayit.md) §6.0'daki sayıların md. 66c ile birebir aynı olduğunu doğruladı.
+yazarın (matematikçi) sürüm 0 eğilimlerinden geldi ve kullanıcı tarafından toplu onaylandı. İkisinin de bir istatistik değeri görülerek
+seçildiğine dair kayıt yok; 66j-12 eşitlikli sûrelerde 509 değerini etkileyebilir (denetçi notu, `rapor_U08_onkayit_2.md`, ilk ifade
+"değerine bağlı olmayan teknik tanımlar" bu notla düzeltildi). Denetçi (`rapor_U08_onkayit.md`) §6.0'daki sayıların md. 66c ile birebir
+aynı olduğunu doğruladı.
 
 ### 6.1 Tanım
 - **Söyleniş (dar; md. 66g(a)):** "Kuşak sayısı ve sınıf geçişleri sabitken baskın-dışı ayetler tek kuşakta yoğunlaşır (en uzun koşu
@@ -309,7 +311,7 @@ olmayan teknik tanımlardır. Denetçi (rapor_U08_onkayit.md) §6.0'daki sayıla
 - **Betimleme (md. 66n, 66o, 66q YENİ-2, YENİ-5, YENİ-9):** kol 6 = en uzun "her ayet farklı sınıf" koşusu (içinde hiçbir sınıfın
   tekrarlanmadığı en uzun bitişik ayet dizisi, ayet cinsinden; uygunluk ana kolla aynı — n_s ≥ 4 ve ≥ 4 sınıf; ana null; sûre başına mid-p +
   eşit ağırlıklı ortalama; md. 66u C6); kol 7 = k = 3, eşik m = 3 (uygun sûre n_s ≥ 3 ve ≥ 3 sınıf); kol 8 = k = 5,
-  eşik m = 5 (uygun sûre n_s ≥ 5 ve ≥ 5 sınıf); kayıttaki "uzunluk eşli sûrelerle karşılaştırma" (analitik, numara yok): her sûrenin oranı
+  eşik m = 5 (uygun sûre n_s ≥ 5 ve ≥ 5 sınıf); kol 7 / 8: oran paydası n_s − k + 1, ana null + md. 66h birleştirmesi (md. 66v); kayıttaki "uzunluk eşli sûrelerle karşılaştırma" (analitik, numara yok): her sûrenin oranı
   ile n_s'si en yakın 4 sûrenin (|n_s farkı| en küçük; eşitlikte sûre numarası küçük olan) oran ortalaması arasındaki fark, tablo olarak,
   p yok (md. 66u C5); sûre başına oran ve mid-p tablosu.
 - **Ana null'un sabitledikleri (md. 66j-23):** ardışık aynı-sınıf çift sayısı (k = 2 pencere çeşitliliği tamamen sabit, k = 3 kısmen);
