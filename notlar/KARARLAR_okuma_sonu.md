@@ -536,3 +536,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       - Kural 1 — kıssa içinde Tanrı'nın sözündeki birinci şahıs → Tanrı (örn. 20:12 'innî', 'ene'). Kullanıcı: "Evet".
       - Kural 2 — 'qul' altında Peygamber'in kendini kastettiği birinci şahıs → değil (örn. 6:14 'innî umirtu', 'ekûne'); aynı 'qul'
         altında Tanrı'yı gösteren kelime Tanrı (39:53 'ibâdî). Kullanıcı: "Evet".
+      - Kural 3 — melek, peygamber, insan, cin, şeytan ve ahiret sahnesi konuşanlarının birinci şahsı → değil (örn. 37:164 'minnâ',
+        14:22 'va'adtukum', 'li'; 2:30 meleklerin 'nahnu'). Kullanıcı: "Evet".
