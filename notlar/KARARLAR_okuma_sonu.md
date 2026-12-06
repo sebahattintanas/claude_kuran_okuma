@@ -617,3 +617,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(a) K1'deki Rab — kullanıcı: "A".** Dondurulmuş tanım: rabb lemmasının bütün tokenleri (975), Yûsuf'taki 'efendi' kullanımları
       dahil (42r-b sahte Rab taraması ayrı aday).
     - **(b) Duyarlılık kolları — kullanıcı: "A".** K1, K2, K3'ün her birinde üç kol: ana, mühür hariç (987 mühür tokeni), nakarat hariç.
+    - **(c) Nakarat aralıkları — kullanıcı: "B".** Her katman kendi çapa kümesiyle: ardışık iki çapanın ikisi de aynı nakarat3 'tam'
+      öbeğinin (aynı ya da farklı) geçişinin kelimeleri içindeyse aralık işaretlenir (43d, 43j, 43k-1, 43l kuralları); işaretli aralık
+      sayısı ve kelime payı her katman için raporlanır.
