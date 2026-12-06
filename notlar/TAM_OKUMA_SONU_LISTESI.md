@@ -55,7 +55,7 @@ bir kısmı karara (K) bağlıdır.
 ### K4. Depo ve dosya
 - ~~oturum_* yardımcı betiklerinin depoda kalması~~ onaylandı, yerinde (md. 53a).
 - ~~`okuma_metni.json` bölünsün mü~~ tek dosya kalır; `boyut_denetim.py` (md. 53b).
-- GitHub'da elle silinecekler: `SILINECEKLER.txt`; kökteki `esma_kayit.json` / `kok_turkce.json` kopyaları.
+- ~~GitHub'da elle silinecekler~~ silindi (md. 53c).
 - Kontrol korpusu (Kur'an dışı Arapça) kurulacak mı, testlerden önce mi — README 'En büyük eksik'.
 
 ---

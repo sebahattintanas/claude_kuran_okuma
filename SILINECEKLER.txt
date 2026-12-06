@@ -3,3 +3,7 @@ GitHub'dan elle SİLİNECEK dosyalar (hâlâ depoda — 2026-10-09 klonunda, com
   betikler/onar─▒m
   ciktilar/dikey_kisi_<Arapça ad>.json   (ASCII adlı eşi dikey_kisi_slymAn_dAwd.json kalır)
 Bunlar bozuk kodlamalı ad kopyaları; asıl dizin betikler/onarim/ ve ciktilar/dikey_kisi_slymAn_dAwd.json.
+
+TAMAMLANDI (2026-12-06, KARARLAR md. 53c): üç dosya `git rm` ile silindi ve push edildi — iki 1 baytlık bozuk adlı
+'betikler/onarım' kopyası ve ASCII eşiyle aynı hash'li (da4dbe91) Arapça adlı dikey_kisi kopyası. Kökteki esma_kayit.json /
+kok_turkce.json kopyaları zaten depoda değildi. Asıl dosyalar yerinde: betikler/onarim/ (34 dosya), ciktilar/dikey_kisi_slymAn_dAwd.json.

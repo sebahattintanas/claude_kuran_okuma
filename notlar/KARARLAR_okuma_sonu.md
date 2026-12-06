@@ -732,4 +732,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(b) `okuma_metni.json` bölünmesi — kullanıcı: "A".** Tek dosya kalır (kalıcı). 41 MB; 1.201 betik ve 1P girdi zinciri (`p1_girdi.py`)
       adıyla okur. Koruma: `betikler/boyut_denetim.py` (40 MB üstünü listeler, 50 MB'ı aşan varsa çıkış 1; commit öncesi koşulur).
       Toplu eşitleme evresinde dosya tek seferde yazılıp commit edilir (geçmiş şişmesini azaltmak için).
+    - **(c) GitHub'da elle silinecekler — kullanıcı: "A".** `git rm` ile silindi: iki 1 baytlık bozuk adlı 'betikler/onarım' kopyası ve
+      ASCII eşiyle aynı hash'li Arapça adlı `dikey_kisi` kopyası. Kök `esma_kayit.json` / `kok_turkce.json` zaten yoktu.
+      `SILINECEKLER.txt` TAMAMLANDI notuyla kapandı. Veri kaybı yok (boş ya da birebir kopya; geçmişte duruyor).
 
