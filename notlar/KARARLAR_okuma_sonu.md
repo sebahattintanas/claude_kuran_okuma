@@ -1164,3 +1164,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       "azınlık" (< %10) · (b) k ≥ 7 + "hiç" (keşifle birebir) · (c) k ≥ 3, ana "azınlık (< %10)", "hiç" betimleme. Karar (a). Null md. 57(3);
       sûre 35 ana kolda dışarıda (md. 66a ilkesi). Körlük: 1018 için değer hesaplanmadı.
     - U08 tanım kararları bununla tamam; açık: 509 sûreler arası birleştirme (md. 66d; matematikçi kartı, körlük notu sonrası).
+    - **(g) Aday 509 — ana kolun sorusu — kullanıcı: "a".** Matematikçi kartı (körlük: md. 66c okunmadan, veri açılmadan yazıldı):
+      çift koruyan karıştırma birinci derece geçişleri koruduğu için baskın-dışı kuşak sayısı (runs), baskın-dışı bitişik çift sayısı ve
+      ilk / son sembol her karıştırmada sabittir; ana kol "bitişik toplanma"yı sınayamaz. Seçenekler: (a) ana null md. 57(3) aynen, hipotez
+      dar söylenişle: "kuşak sayısı ve sınıf geçişleri sabitken baskın-dışı ayetler tek kuşakta yoğunlaşır (en uzun koşu beklenenden uzun)";
+      "bitişik toplanma" bağımsız permütasyon kolunda yalnız betimleme · (b) 509'da ana null bağımsız permütasyon (md. 57(3)'ten sapma),
+      kayıttaki iddia · (c) 509 T2'den çıkar. Karar (a). Ön-kayda: hipotez kayıttaki iddiadan dardır; runs yalnız betimleme
+      (ana null altında sabit).
