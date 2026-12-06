@@ -862,4 +862,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       (nehy) alıkoy- → men et- 8, vahyolun- → vahyedil- 5 — 313 kayıt. Atlanan (lemma koşulu tutmadı): inan 35, alıkoy 45 (sadd ayetleri
       — E2 sadd için birleştirme kararı vermedi). Kuru çalıştırma örneklemi (38 kayıt) Claude okudu, çekim hatası yok. Günlük
       `ciktilar/e4c_gunluk.json`. Kalan E2 birleştirmeleri (tezekkür, hidâyet, süslen-) yayılımda değil — ayrı karar.
+    - **(h) teveffî meal birliği (52m notu) — kullanıcı: "A".** Bağlamsal üçlü kalır: fail Allah → 'vefat ettir-', melekler (ve 39:42
+      Allah 'canları alır') → 'canını al-', edilgen → 'öl-'. Meal değişmedi. Not: 6:60 ve 39:42'de fiil uyku için de kullanılıyor
+      (kök karşılığı 52m'de 'tam alma (ölümde ve uykuda)'). Tefsir tartışması bu kararın konusu değil.
 
