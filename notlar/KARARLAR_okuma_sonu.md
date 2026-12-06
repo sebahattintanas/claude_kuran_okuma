@@ -1242,3 +1242,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       n_s − L ≥ 5, uygunluk n_s ≥ 10; kol 7: L ≥ 3, n_s − L ≥ 3, n_s ≥ 6, gösterge = koşunun sınıfının önceki kısımdaki payı < 0,10 ·
       **S2-3** 1042 kol 1: sûre 2'nin oranı = maskelenmemiş pencerelerde m ≥ 4 olanlar / maskelenmemiş pencere sayısı; sûre 2'nin n_s ve
       "≥ 4 sınıf" sayımı bütün diziyle.
+    - **(s) Denetim K1 — 1018 kol 2 — kullanıcı: "b".** (`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER.) Denetçi (kâğıt
+      üstü ispat): çift koruyan karıştırma son sembolü ve onun koşu sayısını korur; "son koşunun sınıfı önceki kısımda yok" = "o sınıfın tek
+      koşusu var", her çekimde sabit → G* = G, p = 1; kol 2 duyarlılık olduğundan 1018 kendiliğinden "kırılgan" olurdu (66j-11'de yalnız
+      "son sembol sabit" gösterilmişti). Seçenekler: (a) kol 2 betimleme · (b) kol 2 bağımsız permütasyon (sınıf sayıları korunur) · (c) kol 2
+      kaldırılır. Karar (b): md. 57(3)'ten sapma (1018 duyarlılık null'u çift koruyan → bağımsız permütasyon); ön-kayıt §10'a.
