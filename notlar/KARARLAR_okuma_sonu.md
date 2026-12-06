@@ -1221,3 +1221,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(o) 1042 — Bakara'nın dışlanması — kullanıcı: "a".** (Açık nokta 9.) Seçenekler: (a) md. 66a ilkesi: sûre 2 ana kol dışında;
       duyarlılıkta içeride ama 2:196–203'ü içeren pencereler sayılmaz · (b) sûre 2 ana kolda, yalnız o pencereler maskelenir · (c) sekiz ayet
       diziden çıkarılır. Karar (a). k = 3 / 5 betimleme (66e emsali), eşik m = k.
+    - **(p) T2 hüküm dili ve "kırılgan" — kullanıcı: "a".** (Açık nokta 18.) Seçenekler: (a) yalnız global eşik (0,05/1040): "desteklendi /
+      desteklenmedi"; ana kol eşiği geçip bir duyarlılık kolunda etki işareti değişir ya da eşik kaybolursa "kırılgan" (md. 27(14), 28g);
+      yalnız her adayın "duyarlılık" kolları tetikler, "betimleme" kolları tetiklemez · (b) etiket yok · (c) bütün duyarlılık kolları da eşiği
+      geçmedikçe "desteklendi" denmez. Karar (a).
+    - **`ONKAYIT_U08.md` sürüm 0'ın 23 açık noktası KAPANDI** (66i–p; 3, 4, 5, 6, 21 → 66i). Sıradaki: sürüm 1 → denetçi → betik (yapay kip) →
+      dondurma (Seviye 3) → tek koşu (Seviye 3).
