@@ -3,3 +3,4 @@ cikar.py: calisma/morph.txt'ten ROOT:ضرب geçişlerini bağlamıyla darb.json
 sinifla_darb.py: geçişleri edat / nesne çerçevesine göre sınıflar; harekeli önek eşlemesinin kaçırdığı iki çerçeve harekesiz kuralla eklendi (kod içinde açıklamalı); çıktıda yalnız basılmış ayetler numaralı, öbürleri (okunmuş) / (okunmamış).
 cikti.txt: sınıflama çıktısı. emsal_darb.txt: basılan temsilci okunmuş ayetler (AR + meal).
 Kayıt: yamalar/bekleyen_ariza_4_b11.txt 'okuma notu' maddesi (blok 12 ARIZA başı).
+Tam korpus sürümü (2026-12-06, KARARLAR md. 52g): cikar_tam.py (girdi veri/morph.txt) + sinifla_darb_tam.py → cikti_tam.txt; 'okunmuş / okunmamış' ayrımı kalktı, her geçiş konumuyla. Sınıf sayıları eski çıktıyla aynı (58 geçiş, 54 ayet; A 31 · B 6 · C 6 · D 6 · E 1 · F 1 · G 1 · H 6). Eski çıktı tarihî kayıt. Sayım dışı; bulgu değil.
