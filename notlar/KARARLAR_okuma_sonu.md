@@ -550,3 +550,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         işaretçi ajan yapar. Kullanıcı: "Evet".
       - Uyum örneklemi — ayrı, bağımsız ikinci ajan; birinci şahıslı 2.277 ayetten %15 (~340), `default_rng([20261206, 1])` ile betik
         seçer; ikinci ajan işaretçi kararlarını görmez; kelime düzeyinde T / D / B üzerinden Cohen κ. Kullanıcı: "Evet".
+      - Eşik — κ ≥ 0,80 → tur geçerli; altında → Ek B koşulmaz, protokol kullanıcıya döner (anlaşmazlığın yoğunlaştığı kural gerekçe
+        kayıtlarından gösterilir; kural düzeltilir, sapma yazılır, tur yeniden). Kullanıcı: "Evet".
