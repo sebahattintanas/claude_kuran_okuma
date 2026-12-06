@@ -1,0 +1,391 @@
+{
+ "parti": "parti_18",
+ "kodlayici": "A",
+ "kararlar": [
+  {
+   "no": 811,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "İltifât vakaları anlatı içi / alıntı sınırında / alıntı içi diye ayrılmalı; 27:31 alıntı sınırında bir iltifât.",
+   "gerekce": "Tekil gözlem + sınıflandırma önerisi; alıntı sınırları verilerde hazır alan değil, iltifât vakaları elle katmanlanırsa dağılım karşılaştırılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 812,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Farklı konuşmacılar arasında aynı kök-kalıp yankısı (27:34↔27:37 أَذِلَّة); esit'e 'konuşmacı-arası yankı' türü önerisi.",
+   "gerekce": "Tekil yankı gözlemi ve alan tasarım önerisi; konuşmacı bilgisi verilerde mekanik alan değil, elle konuşmacı etiketiyle sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 814,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Çok anlamlı köklerde otomatik çift-anlam tespit ölçütü azınlık anlamını kaçırıyor (هدي yol/hediye); lemma katmanı ayırır.",
+   "gerekce": "Anlam alanlarının belirlenmesi insan okuması ister; vakalar elle anlam alanıyla etiketlenirse ölçüt başarısı sınanabilir. Esasen bir araç değerlendirmesi.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 815,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "عرش sûre 27'de üç belirlilik kipinde; aday 805'in 'fâsıla konumunda ortak' alt ölçütü ayırt edici görünüyor.",
+   "gerekce": "Tekil sûre içi betimleme; 'yapısal benzerlik' yargısı elle verilirse fâsıla alt ölçütü sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 816,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Esmâ gönderge sınıfları envanterine yeni sınıf: gayb varlığının kendini nitelemesi (27:39 قَوِيّ, cin).",
+   "gerekce": "Envantere sınıf ekleme / tekil artefakt kaydı; sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 817,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Aday 804'ün ön-kaydı: 27:40 mührü geçerli çıktı.",
+   "gerekce": "Kayıt ön-kayıtlı sınamanın yapıldığını ve tuttuğunu yazıyor (etiket: ön-kayıt sınaması); ayrıca mühür-geçerlilik ilişkisi aday 818 kapsamında.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "etiket: ön-kayıt sınaması; test_notu: 'ilk gözlemde TUTTU'"
+  },
+  {
+   "no": 818,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Esmâ tokenlerinde yapısal mühür bayrağı gönderge geçerliliğini (ilâhî gönderge) ayırıyor: mühürlüler geçerli, mühürsüzler artefakt.",
+   "olcu": "Korpustaki esmâ tokenleri (token birimi): mühür bayrağı (muhur) ile elle verilmiş gönderge etiketi (esma_el == 'ilahi') arasındaki 2x2 tablo; mühürsüz tokenlerde geçerlilik oranı vs mühürlülerde",
+   "veri": "tablolar/esma_kayit.json: muhur, esma, esma_el alanları",
+   "null": "sûre içi token düzeyinde mühür bayrağı permütasyonu (esmâ tokenleri arasında)",
+   "yon": "tek yönlü: mühürlü tokenlerde ilâhî gönderge oranı fazla",
+   "dislanan": "27:1-40 (ve sûre 27'nin sınanan tokenleri: 27:49, 59, 63, 66, 75, 77, 79)",
+   "belirsizlik": "esma_el etiketinin tüm korpusta dolu olup olmadığı; 'geçerli' tanımı (yalnız ilâhî mi)",
+   "gerekce": "esma_kayit.json'da hem mühür bayrağı hem el gönderge etiketi hazır; ilişki mekanik olarak sayılabilir."
+  },
+  {
+   "no": 823,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "طير kuş/uğur — 529 kümesine sûre içi vaka; ölçüt birlikte geçen köklerin anlam alanını kullanmadığı için kör.",
+   "gerekce": "Aday 814 ile aynı hipotez (çift-anlamlı köklerde otomatik ölçütün körlüğü).",
+   "ayni_hipotez": 814,
+   "kapanis_kaynagi": "aynı partide aday 814"
+  },
+  {
+   "no": 824,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Dikey satırlarda yüksek birliktelik katı, ortak kökün seyrekliği ve katkı veren ayrı ayet sayısının azlığından kaynaklanır (ayrı ayet ≤2 → yorumlanmaz).",
+   "olcu": "Dikey kök-çifti satırları (satır birimi): birliktelik katı ile ortak kökün korpus sıklığı ve katkı veren ayrı ayet sayısı arasındaki sıra korelasyonu; ayrıca ayrı ayet ≤2 olan satırların en yüksek kat dilimlerindeki payı",
+   "veri": "veri/morph.txt (ROOT, konum) üzerinden kök çifti birliktelikleri; dikey_oku.py çıktısı",
+   "null": "ayet içi kök etiketlerinin korpus genelinde permütasyonu (kök sıklıkları sabit)",
+   "yon": "tek yönlü: düşük ayrı-ayet sayılı satırlar yüksek kat diliminde fazla",
+   "dislanan": "yok",
+   "belirsizlik": "'artefakt' yargısı tanımda insan kararı; kat formülü seyrek köklerde zaten matematiksel olarak şişebilir (kısmen totolojik)",
+   "gerekce": "Kat, ortak kök n'i ve ayrı ayet sayısı morfolojiden mekanik çıkarılabiliyor."
+  },
+  {
+   "no": 825,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "QASEM (yemin) ayetlerinin konuşmacı sınıfı (olumlu/olumsuz ağız) dağılımı; 27:49 olumsuz ağızda bir yemin.",
+   "gerekce": "'Yemin eden kim / olumlu-olumsuz ağız' verilerde alan değil; 71 QASEM ayeti elle konuşmacı etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 826,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Aday 818 ön-kaydının birinci sınaması: 27:49 وَلِيّ artefakt.",
+   "gerekce": "Aday 818 ile aynı hipotez (mühür bayrağı-geçerlilik ayrımı); yalnız ek gözlem.",
+   "ayni_hipotez": 818,
+   "kapanis_kaynagi": "aynı partide aday 818; etiket: ön-kayıt sınaması"
+  },
+  {
+   "no": 827,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Yıldız alanının eksen z'si ayet uzunluğuyla seyreliyor; uzun ayetlerde eksen yoğunluğu yıldız üretmiyor.",
+   "gerekce": "z hesabının formül özelliği (eksen sayısı ÷ uzunluk); deterministik bir tanım denetimi, istatistiksel hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 828,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Lafız yoğun pencereler (eksen kümeleri) anlatı bölütü sınırlarıyla çakışıyor (27:43-49 Semûd açılışı).",
+   "gerekce": "Anlatı bölütü sınırları verilerde mekanik alan değil; bölütler elle işaretlenirse konum-eşli null ile sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 829,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "27:48 ↔ 26:152 aynı Semûd formülü; nakaratlı/nakaratsız bölüt çifti nakarat tanımı için sınama çifti.",
+   "gerekce": "Tekil paralel gözlem ve sınama çifti önerisi; genel sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 832,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Sûre 27'de 529 kümesi üç vaka; sorun sıklık değil kökün lemma yapısı.",
+   "gerekce": "Aday 814 ile aynı hipotez (çift-anlamlı kökte otomatik ölçüt körlüğü, lemma katmanı çözümü).",
+   "ayni_hipotez": 814,
+   "kapanis_kaynagi": "aynı partide aday 814"
+  },
+  {
+   "no": 833,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Adsız aktör alanı adsızlığı belirsizlikle (INDEF) karıştırıyor; امرأة'da duyarlılık %16.",
+   "gerekce": "Alan tanımının denetimi; deterministik araç arızası, null'a karşı istatistik hipotez yok (onarım işi; aday 887'de onarılmış görünüyor).",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 834,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "27:58 ↔ 26:173 esit eşleşmesi; nakaratlı/nakaratsız aynı içerik çifti.",
+   "gerekce": "Aday 829'un sınama çiftini ayet düzeyine indiriyor; aynı gözlem/öneri.",
+   "ayni_hipotez": 829,
+   "kapanis_kaynagi": "aynı partide aday 829"
+  },
+  {
+   "no": 835,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Dikey satırlarda 'tek ayet' artefakt, 'tek sahne çok ayet' bilgi taşır; alan kaynak listesi üretmeli.",
+   "gerekce": "'Aynı sahne' yargısı insan okuması; satırlar elle sahne etiketlenirse sınanabilir. Ayrıca çıktı biçimi önerisi.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 836,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Aday 818 ön-kaydının ikinci sınaması: 27:59 سَلام artefakt.",
+   "gerekce": "Aday 818 ile aynı hipotez.",
+   "ayni_hipotez": 818,
+   "kapanis_kaynagi": "aynı partide aday 818"
+  },
+  {
+   "no": 837,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "27:59 kısa ayette iki lafız → ★★; z uzunluk normalizasyonu.",
+   "gerekce": "Aday 827 ile aynı hipotez (eksen z'sinin uzunlukla seyrelmesi).",
+   "ayni_hipotez": 827,
+   "kapanis_kaynagi": "aynı partide aday 827"
+  },
+  {
+   "no": 838,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "27:60 çıpa tanımı için sınır vakası (nedensel bağımlılık + yeti sınırı); yıldız uzunluktan geliyor.",
+   "gerekce": "Tanım kararı gerektiren tekil sınır vakası; sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 839,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 27 anlatı bölütleri 8·30·9·5; 26/27 Semûd+Lût bölüt uzunluk oranı 2,5:1.",
+   "gerekce": "Bölüt sınırları elle belirlenmiş betimleme; genel hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 840,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Yüksek xref yoğunluğu ortak sahneyi (paralel anlatı) gösteriyor, keşif aracı değil.",
+   "gerekce": "'Paralel anlatı' yargısı insan okuması; yüksek xref ayetleri elle paralel/değil etiketlenirse oran sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 844,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Nakarat alanı ayet düzeyinde çalıştığı için ayet-içi tekrarı (أَءِلَٰهٌ مَّعَ ٱللَّهِ) görmüyor.",
+   "gerekce": "Alan tanımının arıza mekanizması; deterministik araç denetimi/onarım işi, istatistik hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 845,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "كَيْفَ كَانَ عَٰقِبَةُ şablon nakaratı; alan görmüyor.",
+   "gerekce": "Aday 844 ile aynı hipotez (nakarat alanı ayet-içi kalıbı kaçırıyor).",
+   "ayni_hipotez": 844,
+   "kapanis_kaynagi": "aynı partide aday 844"
+  },
+  {
+   "no": 846,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Aday 818 ön-kaydının üçüncü-dördüncü sınaması: 27:63, 27:66 artefakt.",
+   "gerekce": "Aday 818 ile aynı hipotez.",
+   "ayni_hipotez": 818,
+   "kapanis_kaynagi": "aynı partide aday 818"
+  },
+  {
+   "no": 847,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "27:63 iki lafız ama n=20 → yıldız yok; uzunluk duyarlılığı.",
+   "gerekce": "Aday 827 ile aynı hipotez.",
+   "ayni_hipotez": 827,
+   "kapanis_kaynagi": "aynı partide aday 827"
+  },
+  {
+   "no": 848,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "pas z tek fiilli ayetlerde doygunluğa çıkıyor (oran 0/1); ★★★'ların bir bölümü bundan.",
+   "gerekce": "Formülün payda küçüklüğü özelliği; deterministik tanım denetimi, null'a karşı hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 849,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Doğa bölütü (27:60-64) yıldız üretmiyor; yıldız içerik ölçmüyor (599/602 dizisi).",
+   "gerekce": "Doğa/içerik ayetleri verilerde mekanik alan değil; ayetler elle 'doğa' etiketlenirse yıldız oranı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 850,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "Ayrı ayet sayısı donmuş kalıbı anlamsal birliktelikten ayıramıyor; 'aynı ifade' alanı gerekli.",
+   "gerekce": "Ölçüt sınırı ve alan önerisi; anlamsal/donmuş ayrımı elle etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 854,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "esit alanı tam dizge eşleşmesi yaptığı için baştaki bağlaç farkıyla yakın eşleşmeleri kaçırıyor.",
+   "gerekce": "Alan tanımının arıza mekanizması; deterministik araç denetimi, istatistik hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 858,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Aday 818 ön-kaydının 5-7. sınamaları: üçü de artefakt.",
+   "gerekce": "Aday 818 ile aynı hipotez.",
+   "ayni_hipotez": 818,
+   "kapanis_kaynagi": "aynı partide aday 818"
+  },
+  {
+   "no": 859,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "27:79 tek lafız iki lafızdan yüksek z; uzunluk normalizasyonu.",
+   "gerekce": "Aday 827 ile aynı hipotez.",
+   "ayni_hipotez": 827,
+   "kapanis_kaynagi": "aynı partide aday 827"
+  },
+  {
+   "no": 860,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Dört+ 3-gram'ı tek hedef ayete düşen ve esit'i boş olan ayetlerin çoğu yakın-eşleşmedir.",
+   "olcu": "Korpusta her ayet için tek bir hedef ayete düşen ortak 3-gram sayısı; ≥4 ve esit boş olan ayet çiftleri içinde yakın-eşleşme (normalize düzenleme mesafesi eşiğin altında) oranı",
+   "veri": "veri/kuran_veri.json (ar_saf) üzerinden 3-gram ve düzenleme mesafesi; esit/xref alanları (okuma motoru çıktısı / esit2_tur)",
+   "null": "rastgele eşleşmiş ayet çiftlerinde (uzunluk-eşli) aynı düzenleme mesafesi dağılımı; ya da ≥4 koşulunu sağlamayan esit-boş çiftler",
+   "yon": "tek yönlü: ≥4 3-gram tek hedef grubunda yakın-eşleşme oranı fazla",
+   "dislanan": "27:19, 27:55, 27:80, 27:81 ve eşleri (46:15, 7:81, 30:52, 30:53)",
+   "belirsizlik": "'yakın eşleşme' eşiği (düzenleme mesafesi oranı) ön-kayıtta sabitlenmeli; 'çoğunluk' eşiği",
+   "gerekce": "3-gram sayımı ve dizge mesafesi metinden mekanik çıkarılır."
+  },
+  {
+   "no": 861,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Sûre 27'de 529 kümesi beş vaka; هدي dört anlam alanı; ölçüt 2/9.",
+   "gerekce": "Aday 814 ile aynı hipotez.",
+   "ayni_hipotez": 814,
+   "kapanis_kaynagi": "aynı partide aday 814"
+  },
+  {
+   "no": 863,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "27:46 ↔ 27:72 تَسْتَعْجِلُونَ — muhatap-arası kalıp yankısı.",
+   "gerekce": "Aday 812 ile aynı hipotez (esit'in görmediği konuşmacı/muhatap-arası yankı).",
+   "ayni_hipotez": 812,
+   "kapanis_kaynagi": "aynı partide aday 812"
+  },
+  {
+   "no": 867,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "MM alanının onarımı aşırı daraltmış (175 → 3); ara ölçüt V + aynı kök + ACC/INDEF isim.",
+   "gerekce": "Alan tanımı/onarım denetimi; deterministik araç işi, istatistik hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 868,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Adlı aktör envanterinde cins isimler (مُسْلِم, نَصْرانِيّ) var; ölçüt PN etiketi olmalı.",
+   "gerekce": "Envanter denetimi; deterministik araç arızası, sınanacak hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 869,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "27:81 ↔ 30:53 tek harf farkıyla esit yanlış negatifi; kırpma yetmiyor.",
+   "gerekce": "Aday 854 ile aynı hipotez (esit tam dizge eşleşmesiyle yakın eşleşmeleri kaçırıyor).",
+   "ayni_hipotez": 854,
+   "kapanis_kaynagi": "aynı partide aday 854"
+  },
+  {
+   "no": 870,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Sûre 27'de üç ayet-içi nakarat, alan sıfır.",
+   "gerekce": "Aday 844 ile aynı hipotez; kaydın kendisi '844/845 tam sûre sayımıyla kapandı' diyor.",
+   "ayni_hipotez": 844,
+   "kapanis_kaynagi": "aynı partide aday 844; test_notu: 'tam sûre sayımıyla kapandı'"
+  },
+  {
+   "no": 873,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "27:17 ↔ 27:83 nadir وزع fiilinin sahne-arası yankısı.",
+   "gerekce": "Aday 812 ile aynı hipotez (esit'in sekizinci eşik türü: kalıp yankısı).",
+   "ayni_hipotez": 812,
+   "kapanis_kaynagi": "aynı partide aday 812"
+  },
+  {
+   "no": 876,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Sûre 27 alan bilançosu: dört-beş alanda 'doğru kavram, yanlış birim' arızası; onarım öncelik sırası.",
+   "gerekce": "Aynı partideki 833, 844, 854, 867, 868'in özeti; yeni hipotez yok.",
+   "ayni_hipotez": 833,
+   "kapanis_kaynagi": "aynı partide aday 833/844/854/867/868 (özet)"
+  },
+  {
+   "no": 879,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "kuran_veri.json'da 112 ayet metnine besmele gömülü; harf alanı kirli.",
+   "gerekce": "Veri arızası kaydı; onarım işi, istatistik hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 887,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Sûre 27 onarılmış alanlarla yeniden ölçüldü; değişen ölçümlerin listesi.",
+   "gerekce": "Onarım sonrası değişiklik kaydı / betimleme; sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  }
+ ]
+}

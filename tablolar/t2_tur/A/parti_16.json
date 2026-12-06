@@ -1,0 +1,389 @@
+{
+ "parti": "parti_16",
+ "kodlayici": "A",
+ "kararlar": [
+  {
+   "no": 711,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "طلع'de dikey komşuluk satırı hem ayetteki azınlık anlamı (hurma) hem baskın anlamı (güneş) gösteriyor; bu çok anlamlılığı otomatik tespit ölçütü olabilir.",
+   "gerekce": "Metin hakkında değil, dikey aracının çok anlamlılığı yakalayıp yakalamadığına dair bir araç-doğrulama sorusu; hangi kökün çok anlamlı olduğu ve hangi komşunun hangi anlama ait olduğu elle belirlenmeli.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 713,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Bitişik iki ayette aynı kökün birinde emir, ötekinde yasak (nehy) kipinde geçmesi (طوع 26:150-151).",
+   "olcu": "Bitişik ayet çiftlerinde aynı kökün bir ayette emir (IMPV), ötekinde لا + cezm (nehy) fiil olarak geçtiği çift sayısı (birim: bitişik ayet çifti)",
+   "veri": "veri/morph.txt: ROOT, POS (V), MOOD:JUS/IMPV, önceki bölütte لا (PRO/NEG)",
+   "null": "Sûre içi ayet sırası karıştırma (çift sayısının permütasyon dağılımı)",
+   "yon": "tek yönlü: zıt kipli bitişik çift fazla",
+   "dislanan": "26:150-151; 26:135-138; 25:52",
+   "belirsizlik": "Nakarat ayetlerinin (26:150 nakarat) tekrarı nasıl düzeltilecek; nehy'in morfolojide tutarlı işaretlenip işaretlenmediği.",
+   "gerekce": "Kök, kip ve konum morfolojiden mekanik çıkarılabilir; 'bitişik ters kip' sınıfı genel bir sıklık iddiasına çevrilebilir."
+  },
+  {
+   "no": 714,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "صلح kökü aynı sûrede özel ad (Sâlih) ve fiil (düzeltmek) olarak geçiyor; 'iki anlam aynı sûrede' çok anlamlılığın metin-içi tespit sinyali olabilir.",
+   "gerekce": "Hangi geçişin hangi anlamda olduğu elle okunuyor; aday bir araç onarımı (529 kümesi tespiti) önerisi, metin hakkında sınanacak bir iddia değil. Anlamlar elle etiketlenirse sinyal değerlendirilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 715,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 26'da iki üyeli altıncı nakarat kümesi (26:153=26:185); nakarat eşiği belirsiz; سحر kökünün 25:8 ve 26:153'te farklı babda geçmesi.",
+   "gerekce": "Envanter/tanım notu (nakarat eşiği kaç olmalı) ve tekil bab gözlemi; sınanacak genel bir iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 716,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Firavun (26:31) ve Semûd (26:154) meydan okumalarında aynı 'فأت ب... إن كنت من الصادقين' iskeleti; esit alanı yakalamıyor; أيي'nin üç anlamı.",
+   "gerekce": "Tekil formül benzerliği ve esit aracının eksiği için sınama vakası; metin hakkında genel bir istatistik iddia içermiyor.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 717,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "يوم معلوم terkibi 26:38 ve 26:155'te iki ayrı işlevde (toplanma / paylaşım); نوق-عقر korpusta bağlı.",
+   "gerekce": "İşlev ayrımı anlam okumasına dayanan tekil gözlem; sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 718,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "عذاب يوم عظيم terkibi Hûd'da korku, Sâlih'te tehdit, 26:158'de gerçekleşme olarak üç aşamalı izlek kuruyor.",
+   "gerekce": "Aşama (korku/tehdit/gerçekleşme) ayrımı anlam okumasıyla yapılıyor; terkip donmuş kalıp olabilir. Geçişler elle etiketlenirse 'üç aşamalı kök izleği' sınıfı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 719,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "أصبح 26:157'de 'olmak' işlevinde; 529 kümesinin dilbilgisel işlev kayması alt türü önerisi.",
+   "gerekce": "Araç hatası kaydı ve kümenin alt türlere ayrılması önerisi; anlam/işlev ayrımı elle yapılmalı.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 720,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 26'da nakarat çifti Mûsâ/İbrâhîm/Nûh'ta bütün, Hûd/Sâlih'te kırık (gömülü); gömülü nakaratları esit kaçırıyor.",
+   "gerekce": "Tek sûrede yedi kıssalık yapısal betimleme ve araç hatası tanısı; yedi birimle anlamlı bir istatistik test kurulamaz. Ön-kayıt kısmı sonraki adaylarda (732, 744) sınandı.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 722,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Ön-kayıt: أَلَا تَتَّقُونَ Lût ve Şuayb'da bulunmayabilir — Lût'ta var çıktı.",
+   "gerekce": "Kayıtta tahminin düştüğü açıkça yazılı.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "durum: TAHMİN DÜŞTÜ — Şuayb sınaması kaldı; etiket: ön-kayıt sınaması — TAHMİN TUTMADI"
+  },
+  {
+   "no": 723,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "ذكر (26:165 'erkekler') için dikey satırında iki anlam da görünüyor — 711'in ikinci vakası.",
+   "gerekce": "Aynı partideki 711 ile aynı hipotez (dikey satırında iki anlam = çok anlamlılık sinyali).",
+   "ayni_hipotez": 711,
+   "kapanis_kaynagi": "ayni_hipotez: 711"
+  },
+  {
+   "no": 724,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "خلق aynı sûrede 'huy' (26:137) ve 'yaratma' (26:166) anlamlarında — 714 sınıfının ikinci vakası.",
+   "gerekce": "Aynı partideki 714 ile aynı hipotez (iki anlam aynı sûrede).",
+   "ayni_hipotez": 714,
+   "kapanis_kaynagi": "ayni_hipotez: 714"
+  },
+  {
+   "no": 725,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Firavun, Nûh kavmi ve Lût kavmi tehditlerinde ortak لئن + şart + لَ + EMPH fiil + من + ism-i mef'ûl kalıbı; esit yakalamıyor.",
+   "gerekce": "Tekil formül benzerliği ve esit eşiği için araç sınama vakası; metin hakkında genel istatistik iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 726,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "عمل kökü Nûh'ta bilgisizlik, Lût'ta öfke tutumunda; قلي gibi n<=6 köklerin dikey satırı boş.",
+   "gerekce": "Tutum ayrımı anlam okumasıyla yapılıyor; boş komşuluk notu araç sınırı. Tutumlar elle etiketlenirse 'kıssadan kıssaya tutum değişimi' sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 728,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Aday 650'nin IDRAB tutarsızlığı savı tam sayımla geri çekildi.",
+   "gerekce": "Kayıtta adayın geri çekildiği yazılı.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "durum: GERİ ÇEKİLDİ — kayıt tutuldu"
+  },
+  {
+   "no": 729,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Seyrek köklerde (غبر, مطر) dikey zenginleşme katı aşırı şişiyor; 'aynı sahnede geçiş' düzeltme alanı gerekli.",
+   "gerekce": "Metin hakkında değil, ölçüm aracının (zenginleşme hesabı) kusuruna dair onarım notu; sınanacak metin iddiası yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 730,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "26:64, 26:66, 26:172 aynı iskelette (zarf + 1P fiil + ٱلْءَاخَرِينَ) ama esit bağlamıyor; esit_yapi alanı gerekli.",
+   "gerekce": "Tekil eşyapı gözlemi ve araç eksiği notu; genel sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 731,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "مطر 26:173'te üç kez geçiyor (bir ayette kök tekrarı kümesine vaka); 27:58 ile tam özdeş.",
+   "gerekce": "Tek vaka kaydı; ayette kök tekrarı kümesinin genel iddiası bu adayda tanımlanmıyor ve MM etiketlemesine bağlı bırakılmış.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 732,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "720'nin ön-kaydı Lût kıssasında tuttu (nakarat çifti bütün).",
+   "gerekce": "Ön-kayıt sınaması yapılmış ve 720 ile aynı hipotez.",
+   "ayni_hipotez": 720,
+   "kapanis_kaynagi": "durum: ÖN-KAYIT TUTTU; ayni_hipotez: 720"
+  },
+  {
+   "no": 733,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "721'in ön-kaydı tuttu: Şuayb açılışı (26:176) üçüncü biçim; fiil eril; أصحاب + X aktör tablosuna girmiyor.",
+   "gerekce": "Ön-kayıtlı testin yapıldığı ve tuttuğu kayıtlı.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "durum: ÖN-KAYIT TUTTU"
+  },
+  {
+   "no": 734,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "722'nin Şuayb sınaması: öğe (ii) Şuayb'da da var, tahmin tamamen düştü; أخو yokluğu yan gözlem.",
+   "gerekce": "Tahmin düştü olarak kapatılmış; 722 ile aynı hipotez.",
+   "ayni_hipotez": 722,
+   "kapanis_kaynagi": "durum: TAHMİN DÜŞTÜ — kayıt tutuldu; ayni_hipotez: 722"
+  },
+  {
+   "no": 735,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "كيل-قسطس-وزن vb. seyrek köklerde zenginleşme katı x661 — seyrek kök şişkinliği deseninin uç vakası.",
+   "gerekce": "Aynı partideki 729 ile aynı hipotez (seyrek kök zenginleşme şişkinliği).",
+   "ayni_hipotez": 729,
+   "kapanis_kaynagi": "ayni_hipotez: 729"
+  },
+  {
+   "no": 736,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "قسطاس (26:182) bir ölçü aracını adlandırıyor ama çıpa sayılmadı; çıpa tanımına 'doğa olayına uygulanma' maddesi önerisi.",
+   "gerekce": "Çıpa tanımına dair yöntem/tanım kararı; sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 737,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "عثو ↔ فسد karşılıklı dikey bağ ve 7:85/11:85 ile donmuş kalıp; فسد 26:152 niteleme, 26:183 yasak.",
+   "gerekce": "Donmuş kalıp için tekil örnek ve araç (seyrek kök katı) uyarısı; genel sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 738,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "وقي (bab VIII) üç geçişte üç gönderge biçimi (lafız / yardım eden / yaratan); جبل aynı sûrede 'dağ' ve 'nesil'.",
+   "gerekce": "Gönderge türü anlam okumasıyla belirleniyor; جبل kısmı 714 sınıfının vakası. Tekil betimleme.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 739,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Altıncı nakarat kümesi kapandı; sûre 26'da 34 standalone + 2 gömülü nakarat; eşik sorusu.",
+   "gerekce": "Sayım tamamlanmış ve O5 nakarat3 alanıyla yeniden üretilmiş; 715 ile aynı konu.",
+   "ayni_hipotez": 715,
+   "kapanis_kaynagi": "durum: SAYIM TAM; O5_yeni_alanlar_2026_12_06 (nakarat3: 34 ayet, 6 küme)"
+  },
+  {
+   "no": 740,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "26:154 ve 26:186 aynı eşitleme ilk yarısı (مَآ أَنتَ إِلَّا بَشَرٌ مِّثْلُنَا) farklı ikinci yarılar; k-ardışık eşik önerisi.",
+   "gerekce": "esit aracının eşik türleri için sınama vakası; metin hakkında genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 741,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Meydan okuma kalıbının üçüncü geçişi (26:187) ve artan somutluk.",
+   "gerekce": "716'nın genişlemesi, aynı hipotez; 'somutluk' kayıtta da elle kodlanmış ve test dışı denmiş.",
+   "ayni_hipotez": 716,
+   "kapanis_kaynagi": "ayni_hipotez: 716"
+  },
+  {
+   "no": 742,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "عمل kökü üç elçide üç tutum (26:112, 168, 188).",
+   "gerekce": "726'nın genişlemesi, aynı hipotez.",
+   "ayni_hipotez": 726,
+   "kapanis_kaynagi": "ayni_hipotez: 726"
+  },
+  {
+   "no": 743,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "26:189'da iki kök birden ikileniyor (عذب, يوم); عذاب يوم عظيم üçüncü kez (gerçekleşme); ظلل aynı sûrede iki anlam.",
+   "gerekce": "Üç ayrı alt gözlemin derlemesi: ikincisi 718'in, üçüncüsü 714'ün devamı; ilki tekil sayım betimlemesi. Kendi başına sınanacak yeni genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 744,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "720/732 ön-kaydı Şuayb'da da tuttu; nakarat çifti tam tablosu (kırıklık 4. ve 5. kıssada).",
+   "gerekce": "Ön-kayıt sınaması yapılmış; 720 ile aynı hipotez.",
+   "ayni_hipotez": 720,
+   "kapanis_kaynagi": "durum: ÖN-KAYIT TAM TUTTU; ayni_hipotez: 720"
+  },
+  {
+   "no": 745,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Esmâ çifti (عزيز|رحيم) ayet sonu mühür konumunda geçerli çıkıyor; sûre 26'da sekiz mühürlü konumun sekizi (tek nakarat) geçerli.",
+   "olcu": "Esmâ çiftlerinin ayet sonu (mühür) konumunda bulunma oranı; nakarat tekrarları tek gözlem sayılarak (birim: tekil ayet metni)",
+   "veri": "tablolar/esma_kayit.json (konum / geçerlilik alanları), tablolar nakarat/mühür formülleri",
+   "null": "Aynı ayetlerde esmâ çiftinin rastgele kelime konumuna yerleştirilmesi (konum permütasyonu)",
+   "yon": "tek yönlü: mühür konumunda fazla",
+   "dislanan": "26:9 tipi nakarat (26:9, 68, 104, 122, 140, 159, 175, 191); 25'teki 501/598 vakaları",
+   "belirsizlik": "'Geçerli mühür' tanımı ve nakarat düzeltmesinin hangi eşikle yapılacağı.",
+   "gerekce": "Esmâ kayıtları ve konum verisiyle mekanik sayım yapılabilir; aday 501/598 mühür sinyalinin genel iddiası."
+  },
+  {
+   "no": 747,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "26:193'te أمين melek göndergesi; esmâ gönderge denetimi için ilâhî/insan dışında üçüncü sınıf (melek) gerekli.",
+   "gerekce": "Esmâ sayım aracının gönderge sınıflarına dair tanım/onarım sorusu; sınanacak metin iddiası yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 749,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "لسن sûre 26'da üç anlamda (konuşma yetisi, nam, lisan); dikey sinyal burada çalışmıyor.",
+   "gerekce": "714'ün 'iki (çok) anlam aynı sûrede' hipotezinin vakası.",
+   "ayni_hipotez": 714,
+   "kapanis_kaynagi": "ayni_hipotez: 714"
+  },
+  {
+   "no": 750,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "ٱلْأَوَّلِينَ sûre 26'da dört fâsıla konumunda dört ayrı göndergede (atalar, âdet, nesiller, kitaplar).",
+   "gerekce": "Gönderge çeşitliliği anlam okumasıyla belirleniyor; fâsıla kısıtı altında tekrar oranı ayrıca tanımlanmamış. Göndergeler elle etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 751,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Sûre 26'nın dört kafiye kırılmasının dördü de إسرائيل adıyla; kırılma adın ses yapısının sonucu.",
+   "olcu": "Ayet sonu kelimesi özel ad (PN) olan ayetlerde fâsıla harfinin sûrenin baskın fâsıla sınıfından sapma oranı ile özel ad olmayan ayet sonlarındaki sapma oranı (birim: ayet)",
+   "veri": "veri/morph.txt (son kelime POS=PN, LEM), veri/kuran_veri.json (Arapça metin / fâsıla harfi)",
+   "null": "Sûre içinde ayet sonu kelimesi türü etiketlerinin karıştırılması (sûre-tabakalı permütasyon)",
+   "yon": "tek yönlü: özel ad sonlarında kırılma fazla",
+   "dislanan": "26:17, 26:22, 26:59, 26:197",
+   "belirsizlik": "Sûrenin 'baskın fâsıla sınıfı' tanımı (N sınıfı vb.) ve kırılmanın harf düzeyinde mi sınıf düzeyinde mi sayılacağı.",
+   "gerekce": "Fâsıla harfi ve POS mekanik; sayım tamamlanmış ama test tur sonuna bırakılmış."
+  },
+  {
+   "no": 752,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "عرب (26:195) ↔ عجم (26:198) iki ayrı kök karşıt anlamda üç ayet arayla; نزل dokuz ayette üç biçimde.",
+   "gerekce": "Karşıtlık ilişkisi anlam okumasına dayanan tekil gözlem; kavram katalogunda 'karşıtlık' alanı varlığı denetlenmemiş.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 754,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "أمن 26:199'da şart cevabı (farazî), 26:201'de bildirim (gerçek), aynı بِهِ zamiriyle.",
+   "gerekce": "Tekil çift gözlemi; kayıt rastlantı olasılığını yüksek görüyor, genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 756,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "نظر sûre 26'da 'bakma' ve 'mühlet verme' anlamlarında; dikey sinyal çalışmıyor.",
+   "gerekce": "714'ün 'iki anlam aynı sûrede' hipotezinin vakası.",
+   "ayni_hipotez": 714,
+   "kapanis_kaynagi": "ayni_hipotez: 714"
+  },
+  {
+   "no": 757,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "26:203 (gecikme isteği) ve 26:204 (acele) bitişik iki soru ayetinde ters zaman yönü.",
+   "gerekce": "'Zaman yönü' alanı yok, elle kodlanmış; ayetler etiketlenirse 'bitişik çift, ters yön' sınıfı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 758,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "26:205-207 şart-cevap yapısının iki ucunda متع etken/edilgen; سنين süre adı çıpa değil.",
+   "gerekce": "Ayet üstü yapı alanı yok ve tekil gözlem; çıpa kısmı tanım notu.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 759,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "هلك 26:139'da tekil olay, 26:208'de genel kural (HASR); مُنذِر lemmasının iki i'râbı.",
+   "gerekce": "Bildirim düzeyi (olay/kural) anlam okumasıyla belirleniyor; etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 760,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "ذكر 26:209'da baskın anlamda; 711/723 dikey sinyali bu kökte çalışıyor.",
+   "gerekce": "711 ile aynı hipotez (dikey satırında iki anlam sinyali).",
+   "ayni_hipotez": 711,
+   "kapanis_kaynagi": "ayni_hipotez: 711"
+  },
+  {
+   "no": 762,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "طوع sûre 26'da 'itaat' ve 'güç yetirme' anlamlarında; sekiz geçiş nakarat, nakarat düzeltmesi gerekli.",
+   "gerekce": "714'ün 'iki anlam aynı sûrede' hipotezinin vakası.",
+   "ayni_hipotez": 714,
+   "kapanis_kaynagi": "ayni_hipotez: 714"
+  }
+ ]
+}

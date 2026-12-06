@@ -1,0 +1,437 @@
+{
+ "parti": "parti_02",
+ "kodlayici": "B",
+ "kararlar": [
+  {
+   "no": 45,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "Nisâ'da درج (yükselen derece) ve درك (en alt kat) iki yönlü bir ölçek kuruyor.",
+   "gerekce": "Ölçek sözcüklerinin 'yön'ü (yukarı/aşağı) anlam okumasıyla belirleniyor; tek sûrede iki köke dayalı betimleme. Ölçek ifadeleri elle etiketlenirse yön dağılımı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 46,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Aldatma/tuzak fiiline metin üç farklı yanıt veriyor: kendine dönüş (2:9) ve karşı-işlem (3:54, 4:142).",
+   "gerekce": "'Yanıt türü' (kendine dönüş / karşı-işlem) anlam sınıflaması; verilerde hazır alan yok. Karşılıklı-fiil yapıları elle işaretlenirse taranabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 47,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "شبه kökünün beş geçişi sırayla giderek somutlaşıyor (meyve → hayvan → kalp → metin → olay).",
+   "gerekce": "'Somutlaşma' derecesi insan yargısı; kavram_seyri.json kavram sayısı veriyor ama somutluk sırası vermiyor. Geçişler elle somutluk puanıyla etiketlenirse sıra korelasyonu yapılabilir (n=5, çok küçük).",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 48,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "'وَلِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ' formülü sûre içinde dar bir aralıkta kümeleniyor (Nisâ 4:126-132).",
+   "olcu": "Formülün (lafzî dizi) her sûredeki geçişleri arasındaki ayet mesafesi / bir pencerede toplanma (DP ya da en dar k-geçiş penceresi), Nisâ dışındaki sûrelerde; birim: ayet",
+   "veri": "veri/kuran_veri.json sureler[].ayetler[].ar (lafzî eşleme) ya da veri/morph.txt LEM dizisi",
+   "null": "sûre içi ayet karıştırma (formül taşıyan ayetlerin sûre içinde rastgele konumlanması)",
+   "yon": "tek yönlü: kümelenme beklenenden fazla",
+   "dislanan": "4:126-132",
+   "belirsizlik": "Formülün varyantları (لِلَّهِ öneki olan/olmayan, مَا vs مَن, السماوات/الأرض sırası) hangisinin sayılacağı",
+   "gerekce": "Geçiş konumları metinden mekanik çıkarılabilir; kümelenme sûre-içi permütasyonla sınanabilir. 4:131'deki 'gerekçe+sonuç' kısmı yorumdur, teste girmez."
+  },
+  {
+   "no": 49,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Nisâ'da أخذ/اتخذ geçişlerinin dokuzu 'yanlış edinme', tek olumlusu 4:125 (Allah İbrâhim'i dost edindi).",
+   "gerekce": "'Yanlış/olumlu edinme' değer yargısı anlam okumasıyla verilir; özne-nesne dağılımı kısmen mekanik ama hipotezin özü değerlendirme. Geçişler elle olumlu/olumsuz etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 50,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "كفي (yetmek) kökü alışılmadık çeşitlilikte nesneyle kullanılıyor; bir 'yeterlilik operatörü'.",
+   "olcu": "كفي fiil geçişlerinde fiile bağlı ilk isim/tamyiz lemmalarının tür/token oranı (farklı lemma sayısı / geçiş); birim: token",
+   "veri": "veri/morph.txt (ROOT:كفي, ardından gelen N bölütlerinin LEM ve durum etiketleri)",
+   "null": "korpusta frekansı eşleşen (±%20) diğer fiil köklerinin aynı oranı",
+   "yon": "tek yönlü: كفي'de nesne çeşitliliği fazla",
+   "dislanan": "Nisâ'daki 8 كفي geçişi (4. sûre)",
+   "belirsizlik": "'Nesne'nin mekanik tanımı (كَفَىٰ بِٱللَّهِ X yapısında tamyiz mi, ب-mecrur mu sayılacak)",
+   "gerekce": "Bağlı lemma çeşitliliği morfolojiden kurala bağlanabilir; 'operatör' nitelemesi yorumdur, teste girmez."
+  },
+  {
+   "no": 51,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Nisâ, büyüklüğüne göre Rab lafzı bakımından aşırı seyrek (Allah/Rab oranı uçta); Nisâ'daki Rab'lar yalnız hitap/dua bağlamında.",
+   "olcu": "Sûre başına Rab (ROOT:ربب, Allah'a gönderen isim tokenları) sayısının sûre kelime sayısından beklenene oranı; ayrıca Rab tokenlarının hitap/dua (vokatif ya da 1. çoğul iyelik ربنا) yapısında olma oranı; birim: token, sûre",
+   "veri": "veri/morph.txt (ROOT, LEM, durum/iyelik ekleri); tablolar/rab_gonderge.json; tablolar/lafiz_vokatif.json; tablolar/nuzul.json (Medenî tipi)",
+   "null": "kelime sayısıyla orantılı binom/hipergeometrik beklenti ya da Allah/Rab etiketlerinin sûreler arası token permütasyonu",
+   "yon": "tek yönlü: Medenî hüküm sûrelerinde Rab seyrek / hitap dışında Rab az",
+   "dislanan": "4 (bütün sûre: aday Nisâ sayımından doğdu; doğrulayıcı test yalnız Nisâ dışı sûrelerde genellemeyle yapılabilir)",
+   "belirsizlik": "Rab göndergesinin (Allah'a mı, insana mı) tanımı rab_gonderge.json'a bağlı; 'hüküm cümlesi' karşıtı olarak hitap/dua'nın mekanik tanımı",
+   "gerekce": "Sayımlar morfolojiden mekanik; ancak sonuç zaten bu veriden okunduğu için Nisâ dışlanmadan doğrulayıcı test olmaz."
+  },
+  {
+   "no": 52,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Nakarat mimarisi iki tip: sûre 55 tek cümleyi 31 kez, sûre 26 beş ayrı cümleyi 34 kez tekrarlıyor.",
+   "gerekce": "İki sûrenin yapısal betimlemesi; nakarat.json'da veriler var ama yönlü bir genel iddia ya da sûre tipiyle ilişkiye dair açık hipotez yok, nakaratlı sûre sayısı çok az.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 53,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Ayetlerin sûre dışına bağ derecesi Medenî sûrelerde yüksek, kısa Mekkî sûrelerde neredeyse sıfır.",
+   "olcu": "Sûre başına ortalama dış-bağ derecesi (ayet_grafi 'dis' kenar sayısı / ayet sayısı); Mekkî ve Medenî gruplar arası fark; birim: sûre",
+   "veri": "tablolar/ayet_grafi.json (dis), tablolar/nuzul.json ya da kuran_veri tip alanı",
+   "null": "Mekkî/Medenî etiketlerinin sûreler arası permütasyonu, sûre uzunluğu ve ortalama ayet uzunluğu tabakalanarak",
+   "yon": "tek yönlü: Medenî'de dış-bağ fazla",
+   "dislanan": "yok (korpus geneli; listelenen uç sûreler gözlemi doğurdu)",
+   "belirsizlik": "Uzunluk karıştırıcısı: dış-bağ büyük ölçüde ayet uzunluğuna bağlı olabilir; kontrolün nasıl yapılacağı ön-kayıtta belirlenmeli",
+   "gerekce": "Her iki alan da tablolarda hazır; sınama tamamen mekanik."
+  },
+  {
+   "no": 54,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Bir kökün aldığı biçim (bab/form) çeşitliliği ile anlam (kavram) çeşitliliği ilişkili.",
+   "olcu": "Kök başına bab_cesit (ve form_cesit) ile kavram_sayisi arasında sıra korelasyonu; birim: kök",
+   "veri": "tablolar/kok_profil.json (bab_cesit, form_cesit, n); tablolar/kavram_seyri.json (kavram_sayisi)",
+   "null": "kök frekansı (n) eşli tabakalarda kavram_sayisi değerlerinin kökler arası permütasyonu (kısmi korelasyon)",
+   "yon": "tek yönlü: pozitif ilişki",
+   "dislanan": "yok",
+   "belirsizlik": "kavram_sayisi alanının kendisi insan anlam ayrımlarından türemiş olabilir; frekans kontrolünün biçimi",
+   "gerekce": "İki alan da hazır tablolarda; frekans karıştırıcısı kontrol edilirse mekanik korelasyon testi."
+  },
+  {
+   "no": 55,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Kökün dağılım kümelenmesi (DP) kavram türüyle (hukukî/anlatı/kozmoloji) ilişkili.",
+   "gerekce": "DP mekanik ama 'kavram türü' sınıflaması tablolarda hazır alan değil; kökler elle tür etiketlenirse DP × tür testi yapılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 56,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Uzun ayet-içi lafzî tekrar (simetri) hüküm ayetlerinde daha sık/uzun.",
+   "olcu": "Her ayette kendini tekrar eden en uzun kelime n-gramının uzunluğu; hüküm vs anlatı ayetleri arası fark; birim: ayet",
+   "veri": "veri/kuran_veri.json ayetler[].ar / veri/morph.txt; söz edimi için kuran_veri ayetler[].cumle_tip (varsa ve kapsamı yeterliyse)",
+   "null": "ayet uzunluğu eşli tabakalarda söz edimi etiketlerinin ayetler arası permütasyonu",
+   "yon": "tek yönlü: hüküm ayetlerinde simetri uzun",
+   "dislanan": "4:12, 2:229, 24:61, 3:154",
+   "belirsizlik": "Hüküm/anlatı ayrımı hazır alanla (cumle_tip) karşılanmıyorsa elle etiket gerekir — o zaman Y'ye döner; uzunluk karıştırıcısı",
+   "gerekce": "Simetri uzunluğu mekanik; söz edimi tarafı mevcut alanla kurulabilirse mekanik test olur."
+  },
+  {
+   "no": 57,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Aynı şart/öncül cümlesi ardışık ayetlerde farklı sonuç kelimeleriyle tekrarlanıyor (5:44/45/47 tipi).",
+   "olcu": "Ardışık (ya da ≤3 ayet aralıklı) ayet çiftlerinde ≥5 kelimelik ortak lafzî gövde + farklı son kelime/kuyruk sayısı; birim: ayet çifti",
+   "veri": "veri/kuran_veri.json ayetler[].ar; veri/morph.txt LEM dizisi; karşılaştırma için tablolar/nakarat.json (birebir tekrarlar)",
+   "null": "sûre içi ayet karıştırma (aynı gövdenin yakın konumda tekrarlanma beklentisi) ya da birebir nakaratlara göre farklı-kuyruk oranı",
+   "yon": "iki yönlü",
+   "dislanan": "5:44-47 (ve aynı tipin örnekleri olarak 6:151-153)",
+   "belirsizlik": "Ortak gövde eşiği (kaç kelime) ve 'kuyruk' tanımı; sınanacak genel iddianın yönü belirsiz",
+   "gerekce": "Kalıp tespiti mekanik; ancak aday tekil gözlem ağırlıklı, sınanacak hipotez ön-kayıtta netleştirilmeli."
+  },
+  {
+   "no": 58,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Mâide'de ceza hükmünü hemen ardından tövbe/istisna kapısı izliyor (dört örnek).",
+   "gerekce": "'Ceza ayeti' ve 'kapı' (tövbe/istisna) anlam sınıflaması; ayetler elle etiketlenirse sûre bazlı oran testine çevrilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 59,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Zıt esmâ (azap ve mağfiret) aynı ayette sıralamasız birlikte geçebiliyor; zıt çiftlerin birlikte bulunma sıklığı.",
+   "olcu": "Aynı ayette hem ceza/azap sınıfı hem mağfiret/rahmet sınıfı esmâ bulunan ayet sayısı; birim: ayet",
+   "veri": "tablolar/esma_kayit.json (esma, cift, sinif_oto/sinif_el), tablolar/esma_alt_sinif.json",
+   "null": "≥2 esmâ taşıyan ayetler arasında esmâ etiketlerinin permütasyonu (sınıf karışımı beklentisi)",
+   "yon": "iki yönlü",
+   "dislanan": "5:98",
+   "belirsizlik": "'Zıt' sınıfların tanımı (esmâ alt sınıf tablosu yeterliyse mekanik; değilse insan kararı)",
+   "gerekce": "Esmâ kayıtları ve sınıfları tabloda hazır; birlikte geçiş sayımı mekanik."
+  },
+  {
+   "no": 60,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "غَفُور حَلِيم çifti 'yapılmamış ama yapılabilecek' eylemler bağlamında, غَفُور رَحِيم'den farklı bir bağlam kümesinde.",
+   "gerekce": "Bağlam sınıfı ('yapılmamış eylem') anlam okuması; ayetler elle bağlam sınıfıyla etiketlenirse esmâ çifti × bağlam testi yapılabilir. Diğer partilerdeki #14/#42 ile birleşecek.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 61,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "5:82 grup ayrımını ada değil davranışa bağlıyor; 5:51'deki blok yasakla karşıt.",
+   "gerekce": "Grup nitelemelerinde ölçüt türü (ad/davranış) anlam sınıflaması; elle etiketlenirse taranabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 62,
+   "sinif": "K",
+   "guven": "dusuk",
+   "ozet": "5:64 iddiayı kendi lafzıyla faile geri döndürüyor (involüsyon figürü: 2:13, 3:54).",
+   "gerekce": "Aynı partide #46 aynı figürü (aldatma/tuzak/iddianın faile dönmesi, ortak örnek 3:54) taşıyor.",
+   "ayni_hipotez": 46,
+   "kapanis_kaynagi": "ayni parti: #46"
+  },
+  {
+   "no": 63,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "5:67 kısmî tebliği hiç tebliğ etmemeye eşitliyor ('ya hep ya hiç' yapısı), 2:85 ile karşılıklı.",
+   "gerekce": "'Ya hep ya hiç' yapısı anlam okumasıyla tanınıyor; elle işaretlenirse taranabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 64,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Paralel ayet çiftlerinde liste içi sıra terslenmesi sistematik (6 örnek: 2:62↔5:69, 5:18↔5:40, 4:135↔5:8 …).",
+   "olcu": "Aynı ≥2 lemmayı eş-dizimli (و ile bağlı) içeren ayet çiftlerinde lemma sırasının ters olma oranı; birim: ayet çifti",
+   "veri": "veri/morph.txt (LEM, konum, bağlaç)",
+   "null": "eş-dizimli lemma çiftleri için sıra korunması vs terslenme; sabit-sıralı ikilemelerin (binom) korpus geneli terslenme taban oranı",
+   "yon": "iki yönlü",
+   "dislanan": "2:62, 5:69, 5:18, 5:40, 4:135, 5:8 (ve aday #19 örnekleri)",
+   "belirsizlik": "'Paralel ayet/liste' eşleme eşiği; hipotezin yönü (beklenenden fazla terslenme mi) ön-kayıtta belirlenmeli",
+   "gerekce": "Sıra karşılaştırması lemma dizisinden mekanik çıkarılabilir."
+  },
+  {
+   "no": 65,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "5:110 ↔ 3:49 aynı beş mucizeyi şahıs çevirerek veriyor; بِإِذْنِ kaydı iki katına çıkmış.",
+   "gerekce": "Tek bir paralel sahne çiftinin karşılaştırmalı betimlemesi; genel sınanabilir iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 66,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "5:101-102 bilgiyi maliyet olarak kuruyor; 2:67-71 sığır sorgusuyla bağ.",
+   "gerekce": "Anlam okumasına dayalı tematik bağlantı; tekil gözlem, genel test iddiası yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 67,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "طمأن kökünün üç geçişi de bir işaret talebinin gerekçesi (aday #31 güçlendi).",
+   "gerekce": "'İşaret talebi' bağlamı anlam okuması; durum 'GÜÇLENDİ' kapanış değil. Kökün tüm geçişleri elle bağlam etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 68,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Hapakslar (tekil lemmalar) liste ayetlerinde, özellikle hayvan/yiyecek listelerinde kümeleniyor.",
+   "olcu": "Ayet başına korpus-hapaks lemma sayısı; ≥3 eş-dizimli (و/أو ile sıralanmış) isim içeren 'liste ayetleri' ile diğer ayetler arasında fark; birim: ayet",
+   "veri": "veri/morph.txt (LEM frekansı korpus geneli; POS N; bağlaç zinciri)",
+   "null": "ayet uzunluğu eşli tabakalarda hapaks konumlarının ayetler arası permütasyonu",
+   "yon": "tek yönlü: liste ayetlerinde hapaks fazla",
+   "dislanan": "5:3, 5:103, 2:61",
+   "belirsizlik": "'Liste ayeti'nin mekanik tanımı (kaç eş-dizimli isim); hapaksın lemma mı kök mü düzeyinde sayılacağı",
+   "gerekce": "Hapaks ve liste yapısı morfolojiden kurala bağlanabilir."
+  },
+  {
+   "no": 69,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "5:32 'bir = hepsi' ölçek eşitlemesi; Nisâ'nın kesir sistemine karşıt hamle.",
+   "gerekce": "Ölçek ifadelerinin tanınması ve 'karşıt hamle' yorumu anlam okuması; ölçek ifadeleri elle işaretlenirse sûre bazlı dağılım sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 70,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "5:48 çoğulluğu kasıtlı ilan ediyor (işlevi sınama); aday #13'ün yeni biçimi.",
+   "gerekce": "İşlev ve 'kasıt' anlam okuması; ilgili ayetler elle etiketlenirse aday #13 kapsamında sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 71,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "عزز/ذلل çifti 5:54'te erdem, başka yerlerde ceza ya da durum değeri taşıyor.",
+   "gerekce": "Değer sınıflaması (erdem/ceza/durum) yorum; kökün değer seyrine dair betimleme, genel yönlü iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 72,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "5:106-107 beş adımlı temyiz prosedürü; 4:35 ve 2:282'den daha derin.",
+   "gerekce": "Prosedür adımlarının ve 'derinlik'in belirlenmesi elle kodlama gerektirir; prosedür ayetleri elle kodlanırsa derinlik karşılaştırması yapılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 73,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Mâide'de bilgi ilişkisi tek yönlü (5:116, 5:109, 5:99): Allah bilir, karşı taraf bilmez.",
+   "gerekce": "'Bilgi asimetrisi' ifadelerinin tanınması anlam okuması; elle etiketlenirse sûre bazlı taranabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 74,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Aynı lafzî kalıp bir yerde Allah, başka yerde Rab ile kuruluyor (eksen-varyantı); En'âm'ın Rab-yoğunluğunun mekanizması olabilir.",
+   "olcu": "Allah ve Rab tokenlarının ±k kelimelik lafzî bağlamı (LEM n-gram) aynı olan çiftlerin sayısı; sûre başına eksen-varyantı oranı ve bunun sûre Rab payı / Mekkî-Medenî tipiyle ilişkisi; birim: kalıp çifti, sûre",
+   "veri": "veri/morph.txt (LEM, ROOT:أله/ربب), tablolar/rab_gonderge.json, tablolar/nuzul.json",
+   "null": "Allah/Rab etiketlerinin bağlam sabit tutularak tokenlar arası permütasyonu",
+   "yon": "tek yönlü: Rab-yoğun / Mekkî sûrelerde eksen-varyantı fazla",
+   "dislanan": "6. sûredeki listelenen örnekler (6:12, 6:54, 6:34, 6:115, 6:126, 6:132, 6:133, 6:145, 6:112, 6:137, 6:153)",
+   "belirsizlik": "Bağlam penceresi genişliği ve 'aynı kalıp' eşleşme eşiği (lafzî mi lemma mı); şahıs zamiri varyantının (صِرَٰطِى) sayılıp sayılmayacağı",
+   "gerekce": "Allah/Rab ve çevre lemmaları morfolojiden mekanik; kalıp eşleşmesi kurala bağlanabilir."
+  },
+  {
+   "no": 75,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "'وَمَا يَـ… إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ' kalıbı dört farklı fiille geçiyor.",
+   "gerekce": "Kalıbın geçişleri zaten sayılmış bir betimleme; sınanacak genel bir iddia (beklentiye karşı) yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 76,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Tek yönlü ilişki figürü üç alanda (bilgi, besleme, görme) ve 6:136'da ters kullanım.",
+   "gerekce": "Aynı partide #73 aynı tek-yönlü ilişki/asimetri hipotezini taşıyor (ortak örnek 5:116); #76 onun genişlemesi.",
+   "ayni_hipotez": 73,
+   "kapanis_kaynagi": "ayni parti: #73"
+  },
+  {
+   "no": 77,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "En'âm'da beş tümlük (merismus) çifti, farklı kök ikilileriyle aynı işlevde.",
+   "gerekce": "Tümlük-çifti işlevinin tanınması anlam okuması; ifadeler elle işaretlenirse sûre bazlı dağılım sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 78,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "6:76-78 artan büyüklükte adayları sabit ölçütle eleyen prosedür; 2:258 ile aynı yöntem.",
+   "gerekce": "Eleme yapısı anlatı/argüman okuması; tekil sahne betimlemesi ağırlıklı. Eleme yapıları elle işaretlenirse taranabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 79,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "6:143-144 iddiayı olasılık uzayını tüketerek çürütüyor (kombinatorik).",
+   "gerekce": "Tek pasajın argüman yapısı betimlemesi; sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 80,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "6:76-78 kozmolojik pasaj Allah lafzı içermiyor, Rab'lı; aday #4'ün (kozmoloji Allah-yoğun) karşı örneği.",
+   "gerekce": "Kozmoloji pasajlarının sınırlanması ve anlatıcı sesi (beyan/replik) ayrımı elle kodlama gerektirir; 'çatallandı' kapanış değil. Pasajlar elle etiketlenirse eksen profili mekanik sayılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 81,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "6:160 iyiliğe ×10, kötülüğe ×1 karşılık; 2:261 ve 5:45 arasında bir konum.",
+   "gerekce": "Karşılık-oranı ifadelerinin betimsel karşılaştırması; az sayıda örnek, yönlü genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 82,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "6:151-153 aynı formül üç farklı kuyruk fiiliyle tekrar ediyor.",
+   "gerekce": "Kayıt kendisi '5:44/45/47 ile aynı tip' diyor; aynı partide #57 aynı hipotezi taşıyor.",
+   "ayni_hipotez": 57,
+   "kapanis_kaynagi": "ayni parti: #57"
+  },
+  {
+   "no": 83,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Sûreler açılış ve kapanışlarında lafzî çerçeve (inclusio) kuruyor; En'âm üç 'أَغَيْرَ ٱللَّهِ' sorusuyla ve 6:1↔6:150 dönüşüyle.",
+   "olcu": "Sûrenin ilk k ve son k ayeti arasındaki lemma örtüşmesi (Jaccard) ile aynı sûrede eşit mesafeli rastgele ayet blokları arasındaki örtüşmenin karşılaştırması; birim: sûre",
+   "veri": "veri/morph.txt (LEM, konum)",
+   "null": "sûre içinde aynı uzaklıkta rastgele blok çiftleri (dairesel kaydırma)",
+   "yon": "tek yönlü: baş-son örtüşmesi fazla",
+   "dislanan": "6 (bütün sûre) ve aday #34'ün örnekleri",
+   "belirsizlik": "k (blok büyüklüğü) seçimi; işlev kelimelerinin dışlanması; 'rol' farkı kısmı yorumdur, teste girmez",
+   "gerekce": "Lemma örtüşmesi mekanik; inclusio hipotezi konum-eşli null ile sınanabilir."
+  },
+  {
+   "no": 84,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "زين fiili En'âm'da dört farklı fâil konumunda (şeytan, biz, edilgen, ortaklar).",
+   "gerekce": "Fâil kimliği kısmen morfolojide (şahıs, edilgen) ama 'edilgenin işlevi' yorum; yönlü genel iddia yok. Fâiller elle kodlanırsa korpus geneli dağılım sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 85,
+   "sinif": "K",
+   "guven": "dusuk",
+   "ozet": "6:105 aynı işlemi (âyetleri çeşitlendirme) iki zıt amaca bağlıyor; aday #13'ün ifadesi.",
+   "gerekce": "Aynı partide #70 de aday #13'ün yeni biçimi olarak kayıtlı ve onunla birleştirilecek; aynı hipotez.",
+   "ayni_hipotez": 70,
+   "kapanis_kaynagi": "ayni parti: #70"
+  },
+  {
+   "no": 86,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "أُمَّة geçen ayetlerde terim elçi, ecel ve şahit ile birlikte geçiyor; 6:38 (hayvanlar) bu eşlikçilerden yoksun.",
+   "olcu": "أمة (LEM) geçen ayetlerde رسل, أجل, شهد köklerinden en az birinin bulunma oranı; birim: ayet",
+   "veri": "veri/morph.txt (ROOT/LEM)",
+   "null": "ayet uzunluğu eşli rastgele ayetlerde aynı köklerin bulunma oranı (ya da aynı frekanstaki başka isim lemmalarının ayetleri)",
+   "yon": "tek yönlü: أمة ayetlerinde bu kökler fazla",
+   "dislanan": "6:38",
+   "belirsizlik": "Eşlik penceresi (aynı ayet mi, ±1 ayet mi); 'beş kavram' kısmı yorumdur, teste girmez",
+   "gerekce": "Eş-geçiş sayımı kök düzeyinde mekanik."
+  },
+  {
+   "no": 87,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "A'râf Rab-baskın (Rab > Allah) tek sûre; 7:172 sorusu Rab'la soruluyor.",
+   "olcu": "Sûre başına Rab ve Allah token sayıları ve Rab/(Allah+Rab) payının sûre uzunluğundan beklenene sapması; birim: sûre",
+   "veri": "veri/morph.txt (ROOT:أله/ربب), tablolar/rab_gonderge.json, tablolar/nuzul.json",
+   "null": "kelime sayısıyla orantılı binom beklenti / Allah-Rab etiketlerinin token permütasyonu",
+   "yon": "tek yönlü: geç Mekkî anlatı sûrelerinde Rab payı fazla",
+   "dislanan": "7 (bütün sûre: aday A'râf sayımından doğdu); 7:172",
+   "belirsizlik": "#51 ile aynı ölçü altyapısı (sûre bazlı Allah/Rab oranı) — ön-kayıtta tek test ailesinde birleştirilmesi düşünülmeli; genellenecek sûre sınıfının tanımı",
+   "gerekce": "Sayım mekanik; ancak aday tek sûrenin uçta olmasından doğdu, doğrulayıcı test genellemeyle Nisâ/A'râf dışında yapılmalı."
+  },
+  {
+   "no": 88,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Allah lafzının geçmediği uzun koridorlar boşluk değil, Rab'ın yoğunlaştığı eksen devri bölgeleri.",
+   "olcu": "Allah tokenı içermeyen ve ≥L kelime süren koridorlarda Rab token yoğunluğu (Rab / kelime) ile koridor dışı yoğunluğun karşılaştırması; birim: token",
+   "veri": "veri/morph.txt (ROOT:أله, ROOT:ربب, konum), tablolar/rab_gonderge.json",
+   "null": "Rab tokenlarının sûre içinde konum permütasyonu (Allah konumları sabit) ya da dairesel kaydırma",
+   "yon": "tek yönlü: Allah-sessiz koridorlarda Rab fazla",
+   "dislanan": "7:140-158; Bakara'daki 385 kelimelik koridor",
+   "belirsizlik": "Koridor eşik uzunluğu L; Rab'ın yalnız Allah'a gönderen geçişlerinin seçimi (rab_gonderge)",
+   "gerekce": "Koridor ve yoğunluk tamamen konum/kök sayımıyla tanımlanabilir."
+  }
+ ]
+}

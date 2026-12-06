@@ -1,0 +1,435 @@
+{
+ "parti": "parti_06",
+ "kodlayici": "A",
+ "kararlar": [
+  {
+   "no": 228,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Aynı sûrede iki farklı konuşanın birebir aynı cümleyi kurması ('kalıtsal ifade'; 12:40/12:67, 12:18/12:77).",
+   "gerekce": "Sûre-içi tekrar eden n-gramlar mekanik bulunabilir ama 'farklı konuşan' ayrımı için konuşan etiketi verilerde yok; konuşanlar elle etiketlenirse tekrarların konuşan-sınırını geçme oranı test edilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 229,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Aynı yöntem (yüke bir şey koymak) iki sahnede zıt amaçla kullanılıyor (12:62 / 12:70).",
+   "gerekce": "'Yöntem', 'amaç' ve 'sonuç' anlatı okuması gerektirir; verilerde karşılığı yok. Olay-amaç etiketlemesiyle ancak teste çevrilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 230,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "12:78'de üç yanlış-pozitif esmâ (عزيز unvan, كبير yaşlılık, أحد sayı) tek ayette.",
+   "gerekce": "Metne dair hipotez değil, esmâ defterinin ölçüm artefaktı; P0 düzeltme borcunun doğrulama vakası olarak kayıtlı.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "test: aday 215/220 doğrulama vakası, P0 esmâ düzeltmesi (ölçüm artefaktı)"
+  },
+  {
+   "no": 231,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Yûsuf'ta çok uzun sûre-içi vaad/rüya-gerçekleşme yayları (96 ve 74 ayet); başka sûrelerde benzeri var mı.",
+   "gerekce": "Yayın başlangıç ve kapanış ayetini belirlemek anlatı yorumu ister; yaylar elle işaretlenirse uzunluk dağılımı karşılaştırılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 232,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Gömlek (قميص) sûrede üç kez, her defasında farklı epistemik işlevde (yalan, delil, şifa).",
+   "gerekce": "Nesnenin 'işlevi' anlam okumasıyla belirlenir; geçişler elle işlev-etiketlenirse çok-işlevli nesne oranı sınanabilir. Ekteki dikey ölçüm başka bir iddia (Allah-mesafesi).",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 233,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Aynı üstünlük olgusu iki farklı fâile atfedilince (12:8 baba, 12:91 Allah) yargı tersine dönüyor.",
+   "gerekce": "Olgu özdeşliği, fâil ve yargı işareti metin yorumuyla belirlenir; çiftler elle etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 234,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Kaynak bildirimlerinin (gayb haberi/kıssa anlatıyoruz) anlatıya göre konumu: Yûsuf'ta iki uçta, Hûd'da hep sonra.",
+   "gerekce": "Anlatı sınırları ve 'kaynak bildirimi' cümleleri verilerde hazır alan değil; elle işaretlenirse konum dağılımı test edilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 235,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Sûrelerin iç Allah/Rab eksen profilleri birbirinden farklı (monoton, U, makas, düzensiz); profil çeşitliliği ve anlatı yoğunluğuyla ilişkisi.",
+   "olcu": "Her sûrede ardışık bloklara (ör. ~20 ayet) düşen Allah lafzı ve Rab token yoğunluğu (100 kelimede); sûre içi bloklar-arası varyans/eğim ve A-R ilişki deseni.",
+   "veri": "veri/morph.txt (LEM:اللَّه, ROOT:ربب / LEM رَبّ), tablolar/rab_gonderge.json, konum (sûre:ayet)",
+   "null": "Konum-eşli null: blok sınırları sabit tutularak sûre içinde ayetlerin karıştırılması",
+   "yon": "tek yönlü: bloklar-arası eksen dalgalanması null'dan fazla",
+   "dislanan": "sûre 9, 10, 11, 12 (profili doğuran sûreler)",
+   "belirsizlik": "Blok uzunluğu/sınırları; profil türlerinin (U, makas vb.) adlandırılması elle; 'anlatı yoğunluğu' için ayrı bir tanım gerekir.",
+   "gerekce": "Yoğunluk ve konum tamamen morfolojiden sayılabilir; yalnız profil tiplendirmesi yerine varyans/eğim ölçüsü konursa mekanik olur."
+  },
+  {
+   "no": 236,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Ardışık sûrelerde Allah/Rab eksen oranı salınıyor ve Ra'd'da korpus ortalamasına yaklaşıp duruluyor.",
+   "olcu": "Sûre başına A/R oranı (ve her eksenin korpus oranına göre katı); ardışık sûreler arasındaki |log oran| farkının dizisi ve ortalamaya yakınsama.",
+   "veri": "veri/morph.txt (Allah lemma, rbb kökü), tablolar/nuzul.json (nüzul sırası), Mushaf sırası",
+   "null": "Sûre sırasının permütasyonu (Mushaf ve nüzul sırası ayrı ayrı); uzunluk-eşli",
+   "yon": "iki yönlü: ardışık sûre oranları bağımlı (otokorelasyon / sönümlenme) mı",
+   "dislanan": "sûre 9-13 (keşif dizisi)",
+   "belirsizlik": "'Duruluyor' iddiasının işlemselleştirilmesi (yakınsama ölçüsü); Yûsuf Rab sayımı düzeltmesi (aday 225) bekleniyor.",
+   "gerekce": "Sayımlar ve sıralar verilerde hazır; sıra permütasyonuyla mekanik test edilebilir."
+  },
+  {
+   "no": 237,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Mukattaa ile açılan sûrelerin ilk ayetinde kitaba verilen sıfat bir dizi izliyor; harf kümesi ile sıfat kökü ilişkili mi.",
+   "olcu": "29 mukattaa sûresinin açılış ayet(ler)inde كتاب/قرآن lemmasını izleyen sıfat (ADJ) var mı, varsa kökü; harf kümesi (الر, الم, حم …) ile sıfat kökü arasındaki ilişki.",
+   "veri": "veri/kuran_veri.json (mukattaa alanı), veri/morph.txt (LEM, POS ADJ, ROOT)",
+   "null": "Harf kümesi etiketlerinin mukattaa sûreleri arasında permütasyonu",
+   "yon": "iki yönlü",
+   "dislanan": "10:1, 11:1, 12:1, 13:1",
+   "belirsizlik": "Sıfatın kitaba mı içeriğe mi ait olduğu (13:1 gibi) ve 'açılış ayeti' kapsamı (ilk 1-2 ayet) karar ister.",
+   "gerekce": "Kitap lemmasına bağlı ADJ tespiti morfolojik kuralla yapılabilir; n küçük ama mekanik."
+  },
+  {
+   "no": 238,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Ra'd'da hiç mühür çifti yok; ama 13:9 gibi gerçek çiftler konum kuralı yüzünden kaçırılıyor olabilir.",
+   "gerekce": "Kayıt kendisi mühür tespit kuralının yanlış-negatif ürettiğini söylüyor ve P0 düzeltmesine bağlıyor; ölçüm aracı sorunu.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "test: 'P0'a EK … YAPILACAKLAR P0'a bağlı' (ölçüm artefaktı)"
+  },
+  {
+   "no": 239,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "13:17'de aynı ölçüt (köpük gider, yararlı kalır) doğal ve yapay iki alanda örnekleniyor.",
+   "gerekce": "Meselin alanlarının 'doğal/yapay' sınıflanması ve ölçütün özdeşliği yorum ister; mesel ayetleri elle etiketlenirse sıklık sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 240,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Soru-cevap ayetlerinde soru Rab adıyla, cevap Allah lafzıyla veriliyor (13:16).",
+   "olcu": "قُلْ/مَن… soru ve ardından gelen قُلِ ٱللَّهُ tipi cevap içeren ayetlerde, soru bölütündeki Rab tokenları ile cevap bölütündeki Allah tokenlarının oranı; soru bölütünde Rab olasılığı vs cevap bölütünde.",
+   "veri": "veri/morph.txt (INTG etiketi, LEM قال, Allah/rbb), tablolar/rab_gonderge.json",
+   "null": "Aynı ayetlerde eksen adlarının soru/cevap bölütleri arasında konum-eşli karıştırılması",
+   "yon": "tek yönlü: soru bölütünde Rab, cevap bölütünde Allah fazla",
+   "dislanan": "13:16",
+   "belirsizlik": "Soru ile cevap bölütünün sınırının kurala bağlanması (ikinci قل'dan sonrası cevap gibi); örnek sayısı az olabilir.",
+   "gerekce": "Soru edatı ve قل dizilişi morfolojiden mekanik çıkarılabilir; eksen adları sayılabilir."
+  },
+  {
+   "no": 241,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Ra'd'da aynı mucize talebine dört kez farklı katmandan (görev, mekanizma, ölçek, izin) cevap veriliyor.",
+   "gerekce": "Cevap 'katmanı' tamamen yorumsal sınıflama; mucize talebi ayetleri elle sınıflanırsa sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 242,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Ra'd'ın iki bloğu eksen bakımından ters (Rab baskın → Allah baskın), makas ortada kesişiyor.",
+   "gerekce": "Aynı partideki 235 ile aynı hipotez (sûre-içi eksen profili sınıflandırması); kayıt kendisi birleştirileceğini yazıyor.",
+   "ayni_hipotez": 235,
+   "kapanis_kaynagi": "test: 'aday 155, 178, 206, 211, 235, 236 ile BİRLEŞTİRİLECEK'"
+  },
+  {
+   "no": 243,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "13:20-22 ile 13:25 aynı sırayla karşıt bir üçlü kuruyor (ahdi tutmak/bozmak, birleştirmek/kesmek, + bozgunculuk).",
+   "gerekce": "Karşıt kutup eşleşmesi ve 'aynı sıra' kök eşleşmesiyle kısmen bulunabilir ama zıtlık/karşıtlık ilişkisi verilerde yok; elle eşleştirilirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 244,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "İltifât yokluğu ile anlatı/peygamber adı yokluğu birlikte gidiyor; nidâ ve yasak yokluğu da aynı kümede mi.",
+   "olcu": "114 sûrede: iltifât sayısı, özel isim (PN) aktör sayısı ve peygamber adı sayısı, nidâ (VOC) sayısı, yasak (lā+jussive) sayısı; aralarındaki sıra korelasyonu, sûre uzunluğu kontrollü.",
+   "veri": "veri/morph.txt (PN, VOC, PRO/NEG + MOOD:JUS, şahıs özellikleri), tablolar/aktor_tablosu.json, pn_turleri.json, okuma motorunun iltifât (ilt) çıktısı",
+   "null": "Uzunluk-eşli sûre permütasyonu / kısmi korelasyon (uzunluk sabit)",
+   "yon": "tek yönlü: iltifât sayısı ile adlı aktör sayısı pozitif ilişkili",
+   "dislanan": "sûre 13 (ve 11, 12 karşılaştırma sûreleri)",
+   "belirsizlik": "İltifât tespitinin kuralı (motor çıktısı) ve 'peygamber' listesi; uzunluk etkisi baskın olabilir.",
+   "gerekce": "Tüm değişkenler morfoloji/tablolardan mekanik sayılabiliyor."
+  },
+  {
+   "no": 245,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Ra'd'da üç kez tek fâile bağlı, tek cümlede zıt fiil çifti (genişlet/daralt, saptır/hidayet, sil/sabitle); asimetri sistematik mi.",
+   "gerekce": "Fiillerin zıt anlamlı olması için bir antonim sözlüğü yok; simetri/koşulluluk okuması da yorumsal. Zıt çiftler elle listelenirse tarama yapılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 246,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Yıldız formülü kozmolojik içerikli ayetleri (10:5, 13:2, 13:41 …) yakalamıyor; mercek tetiklenmiyor.",
+   "gerekce": "Metin hakkında değil, yıldız formülünün ölçüm aracı eksikliği; kayıt P0 düzeltme borcuna bağlıyor ve 'formüle dokunulmayacak' diyor.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "test: 'YAPILACAKLAR P0'a bağlı' — ölçüm aracı notu (artefakt)"
+  },
+  {
+   "no": 247,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "كيل kökü Yûsuf'ta beş sahnede beş farklı pazarlık konumunda, terim sabit.",
+   "gerekce": "Kaydın kendi ifadesiyle (b) işlev değişimi testi 232 ile 'aynı sınıf/ortak test'; (a) terim yığılması ise kayıtta bulgu değil anlatı-yığılması beklentisi olarak nitelenmiş.",
+   "ayni_hipotez": 232,
+   "kapanis_kaynagi": "test: 'aday … 232 (gömlek üç işlev) ile aynı sınıf. Ortak test'"
+  },
+  {
+   "no": 248,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "Elçi-dil ilişkisi ardışık üç sûrede tikelden (12:2, 13:37) tümel kurala (14:4) ilerliyor.",
+   "gerekce": "'Tikel/tümel' ayrımı ve dil-elçi ifadelerinin işlevi yorumla belirlenir; geçişler elle etiketlenirse sıralama sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 249,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Bitişik ve ters yönlü iltifât çiftleri (14:49-50, 11:96-97) şans üstü sıklıkta.",
+   "olcu": "İltifât geçen ayetler arasında, bitişik iki ayetin ters yönlü (a>b ardından b>a) iltifât taşıdığı çiftlerin sayısı.",
+   "veri": "Okuma motorunun ilt alanı (ayet başına şahıs geçişi; morph.txt şahıs özelliklerinden türetilir)",
+   "null": "Sûre içinde iltifâtlı ayet konumlarının ve yönlerinin karıştırılması (iltifât sayısı sabit)",
+   "yon": "tek yönlü: bitişik ters-yönlü çift fazla",
+   "dislanan": "11:96-97, 14:49-50",
+   "belirsizlik": "İltifât tespit kuralının güvenilirliği; 'bitişik' tanımı (0 ya da 1 ayet ara).",
+   "gerekce": "İltifât yön alanı mevcut; çift sayımı ve permütasyon mekanik."
+  },
+  {
+   "no": 250,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "İbrâhim'de esmâ mühür çiftleri ortak üyeler üzerinden zincir (kenetli) oluşturuyor; Hûd'da ayrık.",
+   "olcu": "Her sûrede mühür çiftlerinden kurulan grafın bağlı bileşen yapısı: ortak üyeli çift sayısı / en büyük bileşen boyutu.",
+   "veri": "tablolar/muhur_formulleri.json, tablolar/esma_kayit.json",
+   "null": "Sûre içi esmâ adlarının çiftler arasında karıştırılması (ad frekansları sabit) ya da sûre etiketlerinin permütasyonu",
+   "yon": "tek yönlü: ortak üyeli çift null'dan fazla",
+   "dislanan": "14:1, 14:4, 14:8",
+   "belirsizlik": "P0 esmâ düzeltmesi öncesi çift sayımı güvenilir değil (aday 238).",
+   "gerekce": "Çiftler tabloda hazır; graf ölçüsü mekanik."
+  },
+  {
+   "no": 251,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "14:20'de عزيز 'zor' anlamında (ilâhî nitelik değil) ama defter esmâ sayıyor.",
+   "gerekce": "Esmâ defterinin yanlış-pozitif artefaktı; P0 doğrulama setine bağlı. 230 ile aynı tür kayıt (esmâ yanlış-pozitif vakası).",
+   "ayni_hipotez": 230,
+   "kapanis_kaynagi": "test: 'YAPILACAKLAR P0'a bağlı' (ölçüm artefaktı)"
+  },
+  {
+   "no": 252,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Hûd'da iki kavme dağılan iki itiraz (beşer olmak, delil yok) İbrâhim'de tek ayette birleşiyor.",
+   "gerekce": "İtiraz modüllerinin özdeşliği ve 'birleşme' yorumsal; itiraz-cevap kalıpları elle etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 253,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Rab yoğunluğu tepeleri dua bölümleriyle (münâdâ / zamirli Rab) çakışıyor.",
+   "olcu": "Bloklar ya da ayetler düzeyinde Rab token yoğunluğu ile vokatif/zamir-ekli (rabbi, rabbanā) Rab formlarının oranı arasındaki ilişki; Rab tepesi olan bloklarda dua-biçimli Rab oranı.",
+   "veri": "veri/morph.txt (ROOT ربب, VOC, PRON ekleri, durum), tablolar/lafiz_vokatif.json, tablolar/rab_gonderge.json",
+   "null": "Konum-eşli null: Rab tokenlarının biçim etiketlerinin (dua/dua-dışı) korpus içinde karıştırılması, blok sınırları sabit",
+   "yon": "tek yönlü: Rab tepeleri dua-biçimli Rab ile pozitif ilişkili",
+   "dislanan": "14:35-41, 11:90",
+   "belirsizlik": "'Dua biçimi'nin morfolojik tanımı (yâ'sız vokatif QAC'de işaretli olmayabilir; 1. şahıs ekli Rab kullanılabilir). Profil-tipi iddiası 235 ailesine ait.",
+   "gerekce": "Ana yeni hipotez (Rab tepesi ↔ münâdâ) biçimsel işaretlerle sayılabilir."
+  },
+  {
+   "no": 254,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "İki mübalağa sıfat çifti sûre içinde zıt değerde (صبّار شكور ↔ ظلوم كفّار).",
+   "gerekce": "Vezin kalıbı biçimden bulunabilir ama olumlu/olumsuz değer ve 'alıcı koşulu' bağlamı yorum ister; elle etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 255,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "14:24/14:26 karşıt meselde simetri eksik: olumlu kol yapıyla, olumsuz kol yoklukla (ve edilgenle) tanımlanıyor.",
+   "gerekce": "Mesel kollarının ve 'öge sayısının' sınırlanması elle yapılmalı; kollar etiketlenirse öge sayısı/edilgen oranı karşılaştırılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 256,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "لا تحسبنّ kalıbı iki yanlış çıkarımı (gaflet, vaadden cayma) düzeltiyor.",
+   "gerekce": "Kalıp mekanik bulunur ama 'düzeltilen yanlış çıkarım' sınıflaması yorum; sınanacak yönlü bir iddia yok, elle sınıflanırsa betimlenebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 257,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Gömlek/örtü işlevi dördüncü vakada (14:50 sarâbîl, azap).",
+   "gerekce": "Kayıt kendisi 232'nin devamı; aynı işlev-çokluğu hipotezi örtü terimlerine genişletiliyor.",
+   "ayni_hipotez": 232,
+   "kapanis_kaynagi": "test: 'aday 232'nin devamı'"
+  },
+  {
+   "no": 258,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Hicr'in Allah yoğunluğu okunan sûrelerin en düşüğü; 15:1-68 en uzun Allah-sessiz dizi.",
+   "olcu": "Sûre başına Allah lafzı yoğunluğu (token/kelime) ve en uzun Allah-sız ardışık ayet dizisi; uzunluk ve Mekkî/Medenî ile ilişkisi.",
+   "veri": "veri/morph.txt (LEM:اللَّه), tablolar/nuzul.json (Mekkî/Medenî)",
+   "null": "Sessizlik dizisi için sûre içi ayet karıştırma; yoğunluk için uzunluk-eşli sûre karşılaştırması",
+   "yon": "iki yönlü (sessizlik dizisi için tek yönlü: null'dan uzun)",
+   "dislanan": "sûre 15",
+   "belirsizlik": "",
+   "gerekce": "Tüm nicelikler lemma sayımı; Hicr'in sırası betimleme, ilişkiler mekanik test edilebilir."
+  },
+  {
+   "no": 259,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Karşı tarafın sözlerinde (qālū sonrası) edilgen yapı oranı yüksek; fâil siliniyor.",
+   "olcu": "قالوا/قال (3. şahıs) fiilinden sonra ayet sonuna kadar olan alıntı bölütlerinde edilgen fiil (PASS) ve ism-i mef'ûl oranı vs anlatı geneli.",
+   "veri": "veri/morph.txt (LEM:قال, şahıs-sayı, PASS etiketi)",
+   "null": "Aynı uzunlukta, qāla ile başlamayan bölütler (konum-eşli) ya da sûre içi bölüt karıştırma",
+   "yon": "tek yönlü: alıntılanan söylemde edilgen fazla",
+   "dislanan": "15:6, 15:15",
+   "belirsizlik": "'Karşı taraf' konuşanı ayrımı ve alıntının sınırı insan kararı ister; yalnız 3MP qālū ile yaklaştırılabilir.",
+   "gerekce": "Edilgen etiketi ve qāla konumu morfolojide var; konuşan kimliği yaklaşık kalır."
+  },
+  {
+   "no": 260,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "حفظ kökü Hicr'de iki farklı nesneye (zikir/metin ve gök) bağlanıyor, ikisinde de fâil 1P.",
+   "gerekce": "Nesnenin sınıfı (metin/mekân/kişi/namus) yorum ister; fâil şahsı mekanik olsa da nesne sınıfı elle etiketlenmeli.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 261,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "15:16-19 kozmolojik blok yine yıldız=0; uzay merceği açılmıyor.",
+   "gerekce": "246 ile aynı ölçüm aracı eksikliği (yıldız formülü); kayıt aynı düzeltmeye bağlıyor.",
+   "ayni_hipotez": 246,
+   "kapanis_kaynagi": "test: 'aday 129/160/246 ile birlikte' — P0 borç #2 (ölçüm artefaktı)"
+  },
+  {
+   "no": 262,
+   "sinif": "M",
+   "guven": "yuksek",
+   "ozet": "Hicr-Sâd arasında yedi ayetlik blok ikizliği ve Zâriyât'la üç ayet; blok ikizliklerinin korpus dağılımı.",
+   "olcu": "Tam-ayet ikizi çiftlerinden ardışık (her iki sûrede sıralı) blokların uzunluğu; sûre çiftlerine göre dağılım.",
+   "veri": "veri/kuran_veri.json (ar_saf ayet metni) ya da morph.txt bölüt dizileri",
+   "null": "İkiz ayet konumlarının sûre içinde karıştırılması (ikiz sayısı sabit) altında ardışık blok uzunluğu dağılımı",
+   "yon": "tek yönlü: uzun bloklar null'dan fazla",
+   "dislanan": "15:29-40 ↔ 38:72-83, 15:45-58 ↔ 51:15-32",
+   "belirsizlik": "Tam ikizlik eşiği (birebir mi, küçük farka izinli mi).",
+   "gerekce": "Metin eşleşmesi ve konum tamamen mekanik."
+  },
+  {
+   "no": 263,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "صلصال من حمإ مسنون tamlaması Hicr'de üç farklı konuşanın ağzında birebir.",
+   "gerekce": "228 ile aynı hipotez: aynı sûrede farklı konuşanların birebir aynı ifadeyi tekrarlaması.",
+   "ayni_hipotez": 228,
+   "kapanis_kaynagi": "aynı partide aday 228"
+  },
+  {
+   "no": 264,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "منظرين Hicr'de iki kez ters kutupta: kâfirlere mühlet yok, İblîs'e mühlet var.",
+   "gerekce": "Olumsuzluk mekanik ama muhatap sınıfı (insan/gayb) elle etiket ister; geçiş sayısı çok küçük, esasen tekil gözlem.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 265,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "زيّن fiili Hicr'de iki karşıt fâile (1P/gök ve İblîs/yer) bölünüyor.",
+   "gerekce": "Fâilin ilâhî/şeytanî/insanî sınıfı ve alanı (gök/yer/amel) yorumla belirlenir; elle etiketlenirse fâil-alan eşleşmesi test edilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 266,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "سوّى/نفخ/روح(ruh)/سجد dizisi korpusta birlikte ve bu sırayla görünüyor; 15:29 üçünü tek ayette taşıyor.",
+   "olcu": "Ayet ya da ±n ayet penceresinde سوي (bab II), نفخ, روح (ruh anlamı) ve سجد köklerinin birlikte ve sıralı görülme sayısı.",
+   "veri": "veri/morph.txt (ROOT, bab), tablolar/kavram_katalogu.json / kavram_ad (ruh-rüzgâr ayrımı)",
+   "null": "Konum-eşli kök permütasyonu (kök frekansları sabit)",
+   "yon": "tek yönlü: birlikte görülme fazla",
+   "dislanan": "15:29, 38:72",
+   "belirsizlik": "Pencere genişliği; روح'un ruh/rüzgâr ayrımı kavram_ad'a bağlı; aranarak bulunduğu için keşif bulaşması.",
+   "gerekce": "Kök birlikte-görülmesi tamamen mekanik sayılabilir."
+  },
+  {
+   "no": 267,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "روح kökü tek sorgulanınca ruh ve rüzgâr birleşiyor, sahte komşuluk çıkıyor; kavram düzeyinde ayrışıyor.",
+   "gerekce": "Metin hipotezi değil ölçüm aracı notu (kök birleşmesi artefaktı); önerilen iş yeniden ölçüm denetimi.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "aday metni: 'ÖLÇÜM ARACI NOTU' (artefakt)"
+  },
+  {
+   "no": 268,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Hapaks kökler Allah'a uzak duruyor (لقح en uzak çeper).",
+   "gerekce": "Kayıtta O4 konum-eşli yeniden ölçümüyle aday testinin (399 hapaks kök) yapıldığı yazıyor.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "O4_konum_esli_2026_12_06: aday testi yapıldı (keşif/bulaşmalı)"
+  },
+  {
+   "no": 269,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "معلوم Hicr'de üç farklı nesneyle (yazı, ölçü, vakit), hepsinde bilen belirtilmiyor.",
+   "gerekce": "İsm-i mef'ûl biçimi zaten fâilsizdir; asıl değişken nesne sınıfı yorumsal. Nesneler elle sınıflanırsa betimlenebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 270,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Bütünlük sözcüğü (كل/أجمعين) ardından gelen إلّا istisnasıyla deliniyor; Hicr'de zincir ve iç içe istisna.",
+   "olcu": "Ayet ya da ardışık iki ayet içinde كل/أجمع/جميع lemması ile istisna edatı إلّا (EXP) birlikte görülme oranı; iç içe istisna (istisna kümesinin ardışık ayette yeniden istisnası) sayısı.",
+   "veri": "veri/morph.txt (LEM كُلّ, أَجْمَع, جَمِيع; EXP etiketi), konum",
+   "null": "Sûre içi ayet karıştırma (lemma frekansları sabit); Hicr dışı korpus oranına karşı",
+   "yon": "tek yönlü: birlikte görülme fazla",
+   "dislanan": "15:30-31, 15:39-42, 15:58-60",
+   "belirsizlik": "Hicr kendini doğuran sûre; 'Hicr vs korpus' karşılaştırması dışlanan ayetler çıkarılarak yapılmalı. İç içe istisnanın tanımı karar ister.",
+   "gerekce": "Lemma ve istisna edatı morfolojide; pencere sayımı mekanik."
+  },
+  {
+   "no": 271,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "QASEM etiketinin bir kısmı قسم'ın 'paylaştırma' anlamından gelen sahte yemin.",
+   "gerekce": "Kayıt kendisi 'ÖLÇÜM ARTEFAKTI' diyor; önerilen iş etiket denetimi, metin hipotezi değil.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "aday metni: 'ÖLÇÜM ARTEFAKTI — QASEM'"
+  }
+ ]
+}

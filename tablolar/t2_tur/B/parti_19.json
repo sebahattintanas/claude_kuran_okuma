@@ -1,0 +1,388 @@
+{
+ "parti": "parti_19",
+ "kodlayici": "B",
+ "kararlar": [
+  {
+   "no": 889,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "kuran_veri.json'daki harf/fHz/sesli/ebced/mod19/bits alanları 112 besmele-gömülü ayette kirli; harf istatistiğe giriyor.",
+   "gerekce": "Veri kirliliği envanteri ve onarım kaydı; metin hakkında sınanacak bir hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 890,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "harf alanının üretici kuralı bilinmiyor; düz harf sayımından sabit +2,94 fazla; yalnız besmele katkısı çıkarılabildi.",
+   "gerekce": "Alan tanımı/belgeleme borcu; metin hakkında hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 893,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "esit alanına 0,85-0,95 'benzer' kademesi eklendi; eşik örneklemeyle doğrulanmadı.",
+   "gerekce": "Araç kalibrasyonu; 0,85-0,88 bandının paraphrase mı ortak formül mü olduğu ancak çiftler elle etiketlenerek denetlenebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 894,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "esit2 sûre 27'de dokuz yeni ayet açtı; Lût bölütü başka sûrelerdeki paralel anlatımlarla eşleşiyor.",
+   "gerekce": "Yeni alanın tek sûredeki çıktısının betimlemesi; bağımsız sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 897,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Çıpa için beş kademeli (L0-L4) tanım yazıldı; sûre 27'de L4 sıfır.",
+   "gerekce": "Tanım/kodlama şeması ve tek sûrelik insan yerleştirmesi; sınanacak hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 899,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Okuma dikkatinden türeyen genellemeler taraflı örneklem üretir; protokole tam sayım kuralı eklendi.",
+   "gerekce": "Yöntemsel ilke/protokol kuralı; metin hakkında iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 901,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "27:88 sûre 27'nin tek L3 çıpası; ★★★'ını hapakslardan alıyor.",
+   "gerekce": "Tek ayetlik insan kodlama kararı; tekil gözlem.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 904,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "esit2 eşiği kalibre değil; ≥10 kelime ortak iskeletli 111 çiftin yalnız 31'ini görüyor.",
+   "gerekce": "Araç duyarlılık ölçümü (tam sayımla zaten yapılmış); metin hakkında Bonferroni testine girecek hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 905,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "adsiz2 envanteri altı okuma çıpasından türemiş; akrabalıkla ve ism-i mevsûlle anılan aktörleri kaçırıyor.",
+   "gerekce": "Alan envanteri eksikliği/onarım önerisi; metin hakkında hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 906,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Lemma katmanı olsaydı nakarat2 28:5↔28:41 ve 28:30↔28:46 çiftlerini görürdü iddiası.",
+   "gerekce": "Ana iddia kayıtta düşürülmüş (iki vakada da yanlış); korunan kısım lemma borcu notu.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "dusuruldu: onarım 17 (aday 942)"
+  },
+  {
+   "no": 908,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Esmâ mühür bayrağı geçerlilik için yeterli ama gerekli değil; aynı token (وارِث) aynı sûrede zıt hüküm; orta konum artefakt üretiyor olabilir.",
+   "gerekce": "Geçerlilik gönderge çözümlemesi (insan yargısı) gerektiriyor; mühür × konum × geçerli tablosu tokenler elle etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 912,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "fig envanterinde karşılaştırma (ism-i tafdîl + مِن) etiketi yok; sûre 28'de beş vaka.",
+   "gerekce": "Envanter boşluğu kaydı; önerilen sayım betimleyici, karşılaştırılacak null/hipotez yok ('dönüm noktası' iddiası yorum).",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 917,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Yeni eklenen kökler eski sûrelerde iki karşılıksız Arapça anma açığa çıkardı.",
+   "gerekce": "Kayıtta bu oturumda düzeltildiği yazıyor; onarım borcu kapanmış.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "test_notu: 'Bu oturumda düzeltildi'"
+  },
+  {
+   "no": 923,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Çıpa taramasında yanlış pozitiflerin önemli kısmı lemma kusurundan; lemma katmanı kesinliği yükseltir.",
+   "gerekce": "Tarayıcı v4 ile ölçülmüş, sayılar düşürülüp düzeltilmiş, yön tutmuş; zaten sınanmış.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "dusuruldu/tazeleme: tarayıcı v4 (aday 944)"
+  },
+  {
+   "no": 929,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "esit2 'yakin' kademesi ilk kez tetiklendi; korpus kademe dağılımı tam/benzer/yakin; bazı ayetler iki hedefe aynı oranla bağlanıyor.",
+   "gerekce": "Araç dağılım betimlemesi; formül kümesi sayımı bir sayım, null'a karşı sınanacak hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 930,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Mühür bayrağı token düzeyinde ayrım yapamıyor; شَهِيد ikinci vaka.",
+   "gerekce": "Aday 908 ile aynı hipotez (token düzeyinde ayrım yapılamaz, mühür yeterli ama gerekli değil).",
+   "ayni_hipotez": 908,
+   "kapanis_kaynagi": "ayni_hipotez"
+  },
+  {
+   "no": 932,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Sûre başına Allah/Rab oranı (A/R) büyük dalgalanıyor; sûre uzunluğu ya da nüzul sırasıyla ilişkisi sorulabilir.",
+   "olcu": "Her sûre için lafza-i celâl lemma tokeni / (lafza-i celâl + Rab lemma tokeni) payı; bu payın nüzul sırası ve sûre ayet sayısıyla sıra korelasyonu",
+   "veri": "veri/morph.txt (LEM: اللَّه, رَبّ); tablolar/nuzul.json; veri/kuran_veri.json (ayet sayısı)",
+   "null": "sûre etiketlerinin permütasyonu (nüzul sırası karıştırma)",
+   "yon": "iki yönlü",
+   "dislanan": "27, 28, 29",
+   "belirsizlik": "Rab'ın ilâhî gönderge dışı kullanımları (ör. 'efendi') dahil edilsin mi — tablolar/rab_gonderge.json ile süzme kararı; payı A/(A+R) mi ham oran mı",
+   "gerekce": "Lemma sayımı ve nüzul sırası depoda hazır; ölçü mekanik kurulabiliyor."
+  },
+  {
+   "no": 934,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "P0 #5 (lemma katmanı) sınama kümesine sûre 29'dan dört vaka; عود fiil/özel ad çifti.",
+   "gerekce": "Gloss/lemma onarım borcu için vaka toplama; metin hakkında hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 936,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 29'un adlı aktör profili dağınık, sûre 28'inki yoğun; 29:39 sûre 28 kadrosunu topluyor.",
+   "gerekce": "Yoğunlaşmanın 'anlatı türü' ile ilişkisi anlatı türü elle etiketlenirse sınanabilir; korpus dağılımı tek başına betimleme.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 948,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Çıpa tarayıcısı sûre 30'da çöktü (anma 2/9); kaçan çıpaların hepsi düz haber cümlesi.",
+   "gerekce": "Araç değerlendirmesi; çıpa tabanı tek okuyucunun kararı — düz haber/söz eylemi ve çıpa ayetleri elle etiketlenirse sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 950,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "esit2'de ardışık ayet çifti başka sûredeki ardışık ayet çiftine sırasıyla bağlanıyor (30:52-53 ↔ 27:80-81); böyle bölüt eşleşmeleri sayılabilir.",
+   "olcu": "esit2 bağlarında (i→j) ve (i+1→j+1) biçimindeki ardışık-ardışık bağ çiftlerinin sayısı",
+   "veri": "ciktilar/defter.json esit2 alanı (tablolar/esit2_tur.json)",
+   "null": "bağ hedeflerinin, bağ sayısı korunarak rastgele yeniden atanması (hedef ayet permütasyonu)",
+   "yon": "tek yönlü: ardışık-ardışık bağ fazla",
+   "dislanan": "30:52-53, 27:80-81",
+   "belirsizlik": "Bölüt eşleşmesinin tanımı (yalnız +1 mi, ±1 ve boşluklu mu); tam (mukattaa/nakarat) bağlar dahil mi",
+   "gerekce": "Mevcut alandan mekanik sayılabilir; kayıt da 'ek ölçüm gerektirmeden' yazılabileceğini söylüyor."
+  },
+  {
+   "no": 952,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Yıldız formülü en büyük |z|'yi alıyor, toplamıyor; iki+ ölçütü eşik üstü 89 ayet ek ağırlık almıyor.",
+   "gerekce": "Formül tasarım kararı; metin hakkında hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 953,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "say alanı بضع'u ve sıralı dizileri görmüyor.",
+   "gerekce": "Alan kapsam eksiği/onarım önerisi; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 954,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "P0 #5 sınama kümesine sûre 30'dan altı vaka; tek ayette iki anlam taşıyan kökler.",
+   "gerekce": "Aday 934 ile aynı borç/iddia (kök düzeyi lemma/gloss katmanı yetersiz); yalnız yeni vakalar.",
+   "ayni_hipotez": 934,
+   "kapanis_kaynagi": "ayni_hipotez"
+  },
+  {
+   "no": 955,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Çıpa merdiveninde karşılaştırmalı sıralama ve değişmezlik için basamak yok; olgu bayrağının tanım açığı.",
+   "gerekce": "Kodlama şemasının tanım boşlukları; sınanacak metin hipotezi yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 957,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Sûre 30 profili; A/R dalgalanması rastgele değil, ardışık sûrelerde kümeleniyor.",
+   "olcu": "Mushaf sırasında ardışık sûreler arasındaki lafız payı A/(A+R) farkının ortalaması (gecikme-1 otokorelasyon)",
+   "veri": "veri/morph.txt (LEM: اللَّه, رَبّ)",
+   "null": "114 sûrenin sırasının rastgele permütasyonu",
+   "yon": "tek yönlü: ardışık sûreler birbirine daha benzer",
+   "dislanan": "27-30",
+   "belirsizlik": "Küçük paydalı sûrelerin ağırlıklandırılması; Rab göndergesi süzmesi",
+   "gerekce": "Kümeleşme iddiası lemma sayımı ve sûre sırasıyla mekanik sınanabilir; 932'den farklı (nüzul/uzunluk değil komşuluk)."
+  },
+  {
+   "no": 959,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Tarayıcı v4 sûre 31'de sıfır anma; söz-eylemi varsayımına ikinci olumsuz veri.",
+   "gerekce": "Aday 948 ile aynı hipotez (tarayıcı düz haber çıpalarını kaçırır).",
+   "ayni_hipotez": 948,
+   "kapanis_kaynagi": "ayni_hipotez"
+  },
+  {
+   "no": 960,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Hapaks ★★★'ı otomatik tetikliyor; üç yeni vaka, içerikten gelen ★★★ yok.",
+   "gerekce": "Yıldız formülünün tasarım borcu; metin hipotezi değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 961,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Esmâ mührü iki hata türü üretiyor: ilâhî olmayan sıfatı esmâ sayma ve tekil gerçek esmâyı mühürsüz bırakma.",
+   "gerekce": "Hata türleri gönderge (insan yargısı) ile belirleniyor; tokenler elle etiketlenirse oranlar sınanabilir; araç değerlendirmesi.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 962,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Kafiye kırığı kuralı fâsıla geçiş bölgelerinde ardışık çift işaret koyuyor; kırıkların ne kadarı geçiş bölgesinde sayılmalı.",
+   "olcu": "Kırık işaretli ayetlerden komşusu da kırık işaretli olanların oranı (ayet)",
+   "veri": "veri/kuran_veri.json fasila_tipi (kırık kuralı bunun üzerinden yeniden üretilir)",
+   "null": "sûre içi fâsıla dizisinin karıştırılması ve kuralın yeniden uygulanması",
+   "yon": "tek yönlü: ardışık kırık çifti fazla",
+   "dislanan": "31:14-15",
+   "belirsizlik": "'Geçiş bölgesi'nin tanımı (baskın sınıf değişimi penceresi)",
+   "gerekce": "Kural ve fâsıla alanı mekanik; geçiş kaynaklı çift işaret sayılabilir (araç arızası niteliğinde, düşük güven)."
+  },
+  {
+   "no": 963,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Sûre 31 ve 32 A/R ekseninin iki ucunda; korpus çapında A/R dağılımı gerekli.",
+   "gerekce": "Aday 932 ile aynı hipotez (sûreler arası A/R dağılımı); kayıt kendisini 'tek başına iddia değil' diyor.",
+   "ayni_hipotez": 932,
+   "kapanis_kaynagi": "ayni_hipotez"
+  },
+  {
+   "no": 966,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Tarayıcı v4 sûre 32'de tam isabet; başarı sûrenin üslûbuna bağlı.",
+   "gerekce": "Aday 948 ile aynı hipotez (işaretli çıpalar bulunur, düz haber çıpalar kaçar).",
+   "ayni_hipotez": 948,
+   "kapanis_kaynagi": "ayni_hipotez"
+  },
+  {
+   "no": 967,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Morfolojide هُودًا ('Yahudi') üç ayette peygamber Hûd olarak etiketlenmiş.",
+   "gerekce": "Kaynak veri hatası; düzeltme borcu, hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 968,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Morfolojide ٱلسَّمَٰوَٰت nesne konumunda ACC/GEN tutarsız etiketli.",
+   "gerekce": "Kaynak veri hatası (zaten sayılmış); hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 969,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "سمو kökü hem 'gök' hem 'isim' kullanımlarını içeriyor; kök düzeyi sayımlar kirli.",
+   "gerekce": "Sayım tuzağı/yöntem notu; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 970,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "LEM إِنسان çoğul biçimleri de kapsıyor (71 = 65 + 6).",
+   "gerekce": "Kapsam/tanım notu; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 971,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "EXP/RES etiketi istisnayı güvenilir ayırmıyor (11:11).",
+   "gerekce": "Etiket güvenilirliği notu; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 972,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Köksüz özel adlar ikili alanında görünmez (21:81 ↔ 34:12).",
+   "gerekce": "Alan açığı/onarım önerisi; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 976,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Protokoldeki dokum.py depoda yok.",
+   "gerekce": "Protokol/depo tutarsızlığı; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 978,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "'O'na yükseliş' kalıbı iki süre veriyor (1.000 / 50.000 yıl); ışık yılı dış yorumu testi.",
+   "gerekce": "Dış yorum testi yapılmış (p=0,448, rastgeleden ayırt edilemez); metin içi yapı betimleyici.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "olculen.isik_yili_testi: test yapıldı, p=0,448"
+  },
+  {
+   "no": 980,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "okuma_metni.json'da altı sûrenin 1. ayet ar alanında besmele kalıntısı.",
+   "gerekce": "Kayıt kirliliği; tam sayım yapılmış, hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 981,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "say alanı zevc ('eş') ve a'adde ('hazırladı') gibi sayı olmayan kullanımları sayı işareti sayıyor.",
+   "gerekce": "Araç kesinlik sorunu; zevc'in sayı/eş ayrımı ancak elle etiketlenerek sayılabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 982,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "mm2 yalnız bitişik mef'ûl-i mutlakı yakalıyor (33:10, 33:41 kaçıyor).",
+   "gerekce": "Araç kapsam açığı; bitişik olmayan vakalar elle etiketlenirse ölçülebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 983,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Sûre 33'teki ★★★'ların hepsi otomatik tetikleyicilerden (hapaks, allah, pas, n); içerikten yok.",
+   "gerekce": "Aday 960 ile aynı hipotez/borç (#7: yıldızın otomatik ★★★ tetikleyicileri).",
+   "ayni_hipotez": 960,
+   "kapanis_kaynagi": "ayni_hipotez"
+  }
+ ]
+}

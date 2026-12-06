@@ -987,3 +987,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) T2 triyaj turu — başlatma onayı (2026-12-06 19:07) — kullanıcı: "evet".** Protokol `notlar/T2_TRIYAJ_PROTOKOL.md` olduğu gibi
       (taslak ibaresi bu onayla kalkar): 20 parti × 2 bağımsız kodlayıcı (dalga 1: A, dalga 2: B; en çok 20 eşzamanlı), ayrışmalar uyum
       ajanlarına; κ + taslak örtüşmesi raporlanır; ajanlar ölçüm koşmaz.
+    - **(d) T2 triyaj turu — SONUÇ (2026-12-06 akşam).** 40 kodlayıcı (A, B) + 20 uyum ajanı; çıktılar `tablolar/t2_tur/{A,B,U}/`, özet
+      `tablolar/t2_tur/uyum_ozet.json`, birleşim `tablolar/t2_triyaj.json` (`betikler/t2_triyaj_birlestir.py hazirla | birlestir`).
+      Sınıf uyumu: κ = 0,791, yüzde uyum %87,1 (n = 877); A K 186 · M 220 · Y 471, B K 189 · M 259 · Y 429; en büyük ayrışma A=Y / B=M
+      (52). Parti κ 0,39 (parti_01) – 0,97 (parti_06); 0,50 altı iki parti (01, 18). Uyuma giden 315 öğe: ayrışma 113 + M–M 202.
+      Değişiklik / taslak örtüşmesi (M–M 202): aynı 111 · benzer 86 · farklı 5; uyum hiçbir M–M'yi M dışına almadı. Ayrışmaların
+      çözümü: YM→Y 36, YM→M 14, YK→K 19, KY→Y 9, KY→K 8, MY→M 7, MY→Y 7, öteki 13.
+      **Son sınıflar: K 195 · M 230 · Y 452** (562 A=B, 315 uyum). Y'nin 198'i "el etiketiyle sınanabilir", 254'ü değil.
+      M'nin 227 / 230'unda tanımda insan kararı gereken nokta (`belirsizlik`) yazılı; güven yüksek 7 · orta 124 · düşük 99.
+      Hiçbir ölçüm koşulmadı. Sıradaki: M sınıfının ön-kayıt kapsamı (kullanıcı kararı).

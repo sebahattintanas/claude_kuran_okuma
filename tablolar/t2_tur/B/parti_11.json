@@ -1,0 +1,442 @@
+{
+ "parti": "parti_11",
+ "kodlayici": "B",
+ "kararlar": [
+  {
+   "no": 447,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "أتي fiilinin doğrudan-ACC nesneli kuruluşu (ör. 'yeri getirmek') belirli bir söz edimiyle (tehdit/uyarı) ilişkili mi.",
+   "olcu": "أتي (bab I) fiilinin geçişlerini doğrudan-ACC / بـ / إلى kuruluşuna ayır (morfolojide fiilden sonraki bölütün POS+ACC / P etiketi); her ayetin söz-edimi/cümle tipi etiketine göre kuruluş × edim çapraz tablosu (birim: fiil geçişi)",
+   "veri": "veri/morph.txt (ROOT:أتي, VF, ACC, P); defter edim alanı ya da kuran_veri.json cumle_tip",
+   "null": "edim etiketlerinin أتي geçişleri arasında permütasyonu (sûre tipi tabakalı)",
+   "yon": "iki yönlü",
+   "dislanan": "13:41, 21:44",
+   "belirsizlik": "edim/cümle tipi alanının 'tehdit/uyarı' kategorisini ne kadar güvenilir taşıdığı; 'hemen ardından ACC' sözdizimsel nesne ölçütü olarak kaba",
+   "gerekce": "Geçişlilik profili ve edim ilişkisi morfoloji + hazır edim alanıyla mekanik kurulabilir; n=2'lik أرض gözlemi kendisi sınanamaz."
+  },
+  {
+   "no": 448,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "طرف 'uç' lemmasında ucun türü (zaman/mekân-topluluk) ile uca uygulanan eylemin sınıfı (ibadet koyma / parça alma) eşleşiyor; genelleştirilmiş 'uç' kökleriyle sınanacak.",
+   "gerekce": "Ucun türü ve uygulanan eylemin sınıfı anlam okuması gerektiriyor; testin kendisi kör elle sınıflandırma öngörüyor, verilerde hazır alan yok.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 449,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "'Eksiltme' anlam alanındaki kökler (نقص, بخس, خسر, قلل, طفف) ölçme/kayıt terimleriyle beklenenden sık birlikte geçiyor mu.",
+   "olcu": "eksiltme kökü taşıyan ayetlerde en az bir ölçme/kayıt kökü bulunan ayet oranı (birim: ayet)",
+   "veri": "veri/morph.txt ROOT; kayıt-terimi listesi tablolar/kavram_katalogu.json 'ölçme' kümesinden bağımsız tanımlanmalı",
+   "null": "ayet uzunluğuna (kelime sayısı) eşlenmiş rastgele ayet örneklemi",
+   "yon": "tek yönlü: eksiltme ayetlerinde kayıt terimi fazla",
+   "dislanan": "13:41, 21:44",
+   "belirsizlik": "kayıt-terimi listesi vakaya bakılarak seçildi; ön-kayıtta bağımsız bir kaynaktan yeniden tanımlanmalı. Eksiltme kök listesi de insan seçimi.",
+   "gerekce": "Kök birlikte-geçişi ve uzunluk-eşli null tamamen mekanik; tek insan kararı terim listelerinin sabitlenmesi."
+  },
+  {
+   "no": 450,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Bölüt ikizleri (5+ kelime/lemma özdeş, tam ayet olmayan ayet çiftleri) genel tarama: ikizlerde çerçeve/kapanış farklılaşıyor mu ve bir sonraki ayet de paralel devam ediyor mu.",
+   "olcu": "lemma n-gram taramasıyla 5+ lemmalık özdeş bölüt taşıyan ayet çiftleri; her çift için (a) sonraki ayet çiftinin ortak lemma oranı, (b) farklılaşan öğenin POS/kip sınıfı (birim: ayet çifti)",
+   "veri": "veri/morph.txt (LEM, POS, MOOD); defter xref/esit alanları",
+   "null": "aynı uzunlukta rastgele ayet çiftleri (sonraki-ayet ortaklığı için); farklılaşan öğe için bölüt dışı rastgele konum",
+   "yon": "tek yönlü: ikizlerin sonraki ayeti de paralel (fazla)",
+   "dislanan": "13:41/21:44, 21:81-82/38:36-37, 21:92-93/23:52-53, 23:5-8/70:29-32, 23:23-39 iç ikizler",
+   "belirsizlik": "'5+ kelime' eşiği ve formül/nakarat (donmuş kalıp) ayrımı; INTG+لم+JUS / INTG+لا+IND çerçeve karşılaştırması n=4 ile yalnız betimsel",
+   "gerekce": "Özdeş bölüt taraması ve sonraki ayet benzerliği lemma verisinden mekanik çıkarılabilir; bu aday bölüt-ikizi kümesinin ilk (en küçük numaralı) kaydı."
+  },
+  {
+   "no": 451,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Dikey katmanda نقص ▸ ömür ×156,1 zenginleşmesi iki ayetten gelen jackknife-kırılgan bir yapaylık; araç onarımı önerisi.",
+   "gerekce": "Bulgu değil, araç kırılganlık kaydı/onarım borcu; Bonferroni testine girecek bir hipotez taşımıyor.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 452,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Dikey katman kök düzeyinde çalışıp lemma ayırmadığı için طرف satırında ilgisiz 'bakış-kısan' imzası çıkıyor; araç onarımı.",
+   "gerekce": "Araç hatası kaydı; sınanacak bir dilbilimsel iddia yok, onarım işi.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 453,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Özel adlar (ör. İbrâhim) fâsıla konumuna yerleşmeye eğilimli mi; kafiye harfi sapmaları özel ad varlığıyla ilişkili mi.",
+   "olcu": "(1) özel ad (PN) tokenlerinin ayet içi normalize konumu (konum/n), fâsıla (son kelime) olma oranı (birim: PN token); (2) sûre baskın fâsıla harfinden sapan ayetlerde PN'li fâsıla oranı vs sapmayanlar (birim: ayet)",
+   "veri": "veri/morph.txt (POS PN, konum); veri/kuran_veri.json ar / fasila_tipi; tablolar/pn_lemma_listesi.json",
+   "null": "(1) ayet uzunluğuna eşlenmiş rastgele konum; (2) sûre-içi ayet permütasyonu (sûre uzunluğu ve baskın harf sabit)",
+   "yon": "iki yönlü",
+   "dislanan": "21:60, 21:62, 21:69",
+   "belirsizlik": "fonolojik zorunluluk (adın son harfi kafiye harfiyle aynı) ile konum seçimi ayrımı; 'baskın fâsıla harfi' tanımı",
+   "gerekce": "Konum, POS ve son harf verilerden mekanik alınır; ters nedensellik uyarısı yorum sorunu ama ölçü tanımlanabilir."
+  },
+  {
+   "no": 454,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Peygamberlere 'veriş' kalıplarında verilenin ortak/tekil oluşu alıcı sayısıyla ilişkili mi (21:79'da hüküm-ilim ortak, fehm tekil).",
+   "gerekce": "Adlı aktörün mef'ûl olduğu veriş ayetlerinin ve 'ortak/tekil veriliş'in belirlenmesi sözdizimsel-anlamsal elle kodlama gerektiriyor; hazır alan yok.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 455,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Allah lafzı tokenleri anlatıcı sesinde mi aktör konuşmasında mı toplanıyor (sûre 21'de yarısı İbrâhim'in ağzında); 446'nın yerine geçen ön-kayıt.",
+   "gerekce": "Konuşur (anlatıcı/aktör/hitap) sınıflaması anlam okuması ister; test kör elle sınıflandırma öngörüyor.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 456,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "21:92-93 ↔ 23:52-53 ardışık bölüt ikizi; bölüt-ikizi genel taramasına eklenen örnek.",
+   "gerekce": "Kayıt kendini açıkça aday 450'nin genel bölüt-ikizi taramasına bağlıyor; aynı hipotez. Ayrıca ön-kayıttaki 'fark tam olarak imperatifte' beklentisi 476 ile yanlışlandı.",
+   "ayni_hipotez": 450,
+   "kapanis_kaynagi": "test: ADAY 450'NİN GENEL BÖLÜT-İKİZİ TARAMASINA EKLENDİ"
+  },
+  {
+   "no": 457,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "21:81-82 ↔ 38:36-37 üçüncü ardışık bölüt ikizi.",
+   "gerekce": "Aynı partideki 450 ile aynı genel tarama hipotezi (ikizlerde sonraki ayetin paralel sürmesi).",
+   "ayni_hipotez": 450,
+   "kapanis_kaynagi": "test: ADAY 450'NİN GENEL TARAMASINA EKLENDİ"
+  },
+  {
+   "no": 458,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Zünnûn = Yûnus kelime köprüsü zinciri; künye envanteri ve aynı aktörün iki sûrede dış olay / iç hâl katmanından anlatılması.",
+   "gerekce": "Kimlik çıkarımı tefsir hükmü; ölçülebilir kısım (dış olay vs iç hâl kökleri) kör elle sınıflandırma gerektiriyor.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 459,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Bir kökün aynı sûrede 3+ kez ve hepsi fâsıla konumunda geçmesi (Enbiyâ'da وصف) beklenenden sık mı.",
+   "olcu": "her sûre × kök için fâsıla (ayetin son kelimesi) konumundaki geçiş sayısı; 3+ geçişin tamamı fâsılada olan sûre-kök çiftleri (birim: sûre×kök)",
+   "veri": "veri/morph.txt (ROOT, kelime konumu, ayetin kelime sayısı); kuran_veri.json fasila_tipi",
+   "null": "kökün sûredeki toplam geçişi verildiğinde fâsılaya düşme olasılığı (hipergeometrik), kafiye sınıfı/son harf sabit tutularak",
+   "yon": "tek yönlü: fâsıla toplanması fazla",
+   "dislanan": "sûre 21 (artık olarak raporlanır)",
+   "belirsizlik": "kafiye uyumu nedeniyle fâsılaya düşme (ters nedensellik) kontrolünün nasıl yapılacağı; 453 ile birlikte kurulmalı",
+   "gerekce": "Kök, konum ve son harf morfolojiden mekanik; null hipergeometrik."
+  },
+  {
+   "no": 460,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "22:15'teki lâmü'l-emr zinciri bir 'meydan okuma' (yapılamaz eylem) örneği; göğe çıkış kalıplarında sonuç imkânsızlık bildiriyor mu.",
+   "gerekce": "'Yapılabilir/yapılamaz' ve 'imkânsızlık' sınıflaması yorum; test kör elle sınıflandırma öngörüyor. Kök ikilileri tekil gözlem.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 461,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Esmâ tablosunda مؤمن lemmasının 202 tokeninin 201'i yanlış pozitif; esmâ tablosu onarım ölçütleri (P0).",
+   "gerekce": "Araç hatası kaydı; onarım işi, Bonferroni testine girecek bir hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 462,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Aktör tablosu topluluk adlarını isim/fiil biçimine göre tutarsız sayıyor; dar/orta/geniş tanım kararı.",
+   "gerekce": "Araç tasarım kararı; sınanacak bir dilbilimsel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 463,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Sûre içinde 3+ kez tekrarlanan lemma dizilerinde son geçiş çatı (etken/edilgen) ya da bağlam değiştirme eğiliminde mi (ذكر اسم الله dizisi).",
+   "olcu": "sûre içi 3+ tekrar eden lemma 3+-gram kümeleri; her kümede son geçişin çatısının (PASS özelliği) önceki geçişlerden farklı olma oranı (birim: tekrar kümesi)",
+   "veri": "veri/morph.txt (LEM, PASS/ACT, konum); tablolar/nakarat.json karşılaştırma için",
+   "null": "küme içinde geçiş sırasının permütasyonu (son geçişin farklılaşması rastgele sıraya göre)",
+   "yon": "tek yönlü: son geçiş daha sık farklılaşıyor",
+   "dislanan": "22:28, 22:34, 22:36, 22:40",
+   "belirsizlik": "'bağlam değişimi' kısmı insan kararı gerektirir — teste yalnız çatı alınmalı; dizi uzunluğu eşiği",
+   "gerekce": "Tekrar taraması ve çatı etiketi morfolojiden mekanik; araç (nakarat alanı) sorusu ayrı bir denetim."
+  },
+  {
+   "no": 464,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Ardışık ayetlerin xref hedefleri tek bir sûrede toplanma eğiliminde mi (22:61-65 → sûre 31); mühür yoğunluğuyla ilişkisi.",
+   "olcu": "3+ ardışık ayetlik pencerelerde xref hedeflerinin sûre dağılımının entropisi (birim: pencere); ikinci soru için mühürlü/mühürsüz diziler karşılaştırması",
+   "veri": "defter xref alanı (lemma 3-gram eşleşmesi); tablolar/muhur_formulleri.json",
+   "null": "xref bağlantılarının derece dağılımı korunarak rastgele yeniden bağlanması",
+   "yon": "tek yönlü: düşük entropi (toplanma) fazla",
+   "dislanan": "22:61-65",
+   "belirsizlik": "donmuş kalıp/formül ayrımı (aday 437) yapılmadan ortak formül bağ sayılabilir; mühür kısmı esmâ onarımı sonrasına bağlı",
+   "gerekce": "Entropi ve yeniden bağlama null'u mevcut xref alanından mekanik hesaplanır."
+  },
+  {
+   "no": 465,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "23:5-8 ↔ 70:29-32 korpusun en uzun (4 ayet) ardışık tam-ayet ikizi.",
+   "gerekce": "Kayıt kendini 'bölüt ikizleri' taramasına (450, 456, 457) bağlıyor; aynı partideki 450 ile aynı hipotez.",
+   "ayni_hipotez": 450,
+   "kapanis_kaynagi": "test_notu: YENİ TARAMA İŞİ 'bölüt ikizleri' kalemine bağlanır"
+  },
+  {
+   "no": 466,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Uzun sûrelerin tamamen tek kafiye sınıfında kalması (sûre 23: 118/118) şansa göre seyrek mi.",
+   "olcu": "her sûrede baskın kafiye sınıfının ayet payı / tek-sınıflı olma durumu, sûre uzunluğuna göre (birim: sûre)",
+   "veri": "veri/kuran_veri.json fasila_tipi (ya da ayet son harfi)",
+   "null": "uzunluk-kontrollü null: korpus fâsıla sınıfı dağılımından (ya da komşu sûrelerden) bağımsız çekim; sûre uzunluğu sabit",
+   "yon": "tek yönlü: uzun tek-sınıflı sûre beklenenden fazla",
+   "dislanan": "sûre 23 (artık olarak)",
+   "belirsizlik": "kafiye sınıfı tanımı (ن/م aynı sınıf mı) sabitlenmeli; ayetler arası bağımlılık nedeniyle bağımsız çekim null'u fazla liberal olabilir",
+   "gerekce": "Sınıf ve uzunluk veri alanlarından mekanik."
+  },
+  {
+   "no": 467,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Sûre 23'te esmâ yanlış pozitif oranı %67; mühürsüz sûrede hata oranı tavan; ölçüt (a)/(b) çatışması.",
+   "gerekce": "Aynı partideki 461'in esmâ tablosu araç hatasının yeni vakası ve onarım notu; ayrı bir hipotez değil.",
+   "ayni_hipotez": 461,
+   "kapanis_kaynagi": "aday: '461/444 kümesine'"
+  },
+  {
+   "no": 468,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Yıldız formülü mercek kapsamını çarpıtıyor: biyolojik yoğun 23:14 yıldız almıyor, 23:16 alıyor.",
+   "gerekce": "Araç/protokol sapma vakası kaydı; sınanacak dilbilimsel iddia değil, mercek çıpası tanımı insan yargısı.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 469,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Sıfat zincirleri (ön-kayıtlı altı örnek) ortak yapısal özellikler taşıyor mu: kapanış halkası yeni kök getirmiyor, kapanışta isim→fiil geçişi, harf-i cer çeşitliliği.",
+   "olcu": "her zincir için kapanış halkasında yeni kök oranı ve isim/fiil yüklem geçişinin konumu (birim: halka); zincirler önceden listelenmiş",
+   "veri": "veri/morph.txt (ROOT, POS, VF); zincir sınırları ön-kayıtlı listeden",
+   "null": "zincir içi halka sırası permütasyonu",
+   "yon": "tek yönlü: kapanışta tekrar kök fazla",
+   "dislanan": "23:1-9",
+   "belirsizlik": "zincir ve halka sınırları elle belirlenmiş; n=6 örnek çok küçük",
+   "gerekce": "Halka sınırları ön-kayıtta sabitse kök tekrarı ve POS geçişi mekanik sayılır; ön-kayıtlı test henüz yapılmamış."
+  },
+  {
+   "no": 470,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Allah/Rab oranı komşu sûrelerde salınıyor (21-22-23 U dönüşü); sûre dizisinde A/R oranı ardışık olarak zıt yönde değişme eğiliminde mi.",
+   "olcu": "sûre başına Allah lafzı / Rab lemma token oranı; ardışık sûreler arası işaret değişimi sayısı (birim: sûre)",
+   "veri": "veri/morph.txt (LEM الله, رب); tablolar/rab_gonderge.json; nuzul.json / tip",
+   "null": "sûre sırası permütasyonu, Mekkî/Medenî tipi tabakalı",
+   "yon": "iki yönlü",
+   "dislanan": "21, 22, 23",
+   "belirsizlik": "Rab göndergesinin (ilâhî/insan) sayıma dahil edilmesi; test hipotezi kayıtta açık değil",
+   "gerekce": "Oranlar lemma sayımıyla mekanik; ancak iddia betimsel, hipotez gevşek."
+  },
+  {
+   "no": 471,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "زكو ile فعل'in doğrudan sözdizimsel eşleşmesi korpusta yalnız 23:4'te.",
+   "gerekce": "Tekil gözlem (hapaks benzeri eşleşme); sınanacak genel bir iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 472,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Yıldız (★★★) formülü yoğunluk tabanlı z kullandığı için kısa ayetlere kayıyor.",
+   "olcu": "★★★ alan ayetlerin uzunluk (kelime sayısı) dağılımı vs tüm ayetler; uzunluk ile ★★★ olasılığı ilişkisi (birim: ayet)",
+   "veri": "defter/okuma motoru yıldız çıktısı (z kaynakları); veri/morph.txt kelime sayısı",
+   "null": "uzunluk-eşli null: z değerlerinin aynı uzunluk sınıfındaki ayetler arasında permütasyonu",
+   "yon": "tek yönlü: kısa ayetlerde ★★★ fazla",
+   "dislanan": "sûre 23 (artık)",
+   "belirsizlik": "",
+   "gerekce": "Araç özelliği ama tamamen mekanik ölçülebilir: yıldız ve uzunluk hazır alanlar."
+  },
+  {
+   "no": 473,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "Sûre 23'te Nûh döngüsü (23:23-30) ile adsız elçi döngüsü (23:31-41) dört yerde birebir örtüşen paralel kıssa iskeleti.",
+   "gerekce": "Sûre-içi paralel döngü betimlemesi; genel kısmı 450 bölüt-ikizi taramasına bağlı, kalan farklılaşan öğe sınıfları (ad/adsız, suç türü) elle kodlama ister.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 474,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "جنن kökünde lemma karışması (جِنَّة delilik / cennet) — 452 sınıfının yeni vakası.",
+   "gerekce": "Aynı partideki 452 ile aynı araç hatası (dikey katmanın lemma ayırmaması); kayıt '452 ile birlikte' onarılacağını yazıyor.",
+   "ayni_hipotez": 452,
+   "kapanis_kaynagi": "oncelik: P0 — 452 ile birlikte"
+  },
+  {
+   "no": 475,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "23:36'da i'râb kaydı boş (çekimsiz isim-fiil); i'râb tabanlı profillerde n eksik olabilir.",
+   "gerekce": "Tekil gözlem / araç notu; sınanacak bir hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 476,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "456'nın düzeltmesi: 21:92 ↔ 23:52 farkı yalnız imperatifte değil, bağlaçta da; ikinci ayette ayrışma geniş.",
+   "gerekce": "Kayıt 456'yı düzeltiyor (durum: 456 DÜZELTİLDİ); hipotez 450 bölüt-ikizi taramasıyla aynı.",
+   "ayni_hipotez": 450,
+   "kapanis_kaynagi": "durum: ACIK — 456 DÜZELTİLDİ"
+  },
+  {
+   "no": 477,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Sûre 23'te ikinci (Rab eksenli) sıfat zinciri 23:57-61; ön-kayıtlı sıfat-zinciri testine sûre içi ikinci örnek.",
+   "gerekce": "Aynı partideki 469 ile aynı ön-kayıtlı sıfat-zinciri testinin verisi.",
+   "ayni_hipotez": 469,
+   "kapanis_kaynagi": "durum: ON KAYITLI TESTIN VERISI; test_notu: 469 ile birlikte"
+  },
+  {
+   "no": 478,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Bölüt ikizinde düşen öğenin kökü kısa mesafede (aynı sûrede) geri geliyor mu (21:93 رجع → 23:60).",
+   "olcu": "bölüt ikizlerinde bir tarafta olup ötekinde bulunmayan köklerin, eksik taraf sûresinde k ayet içinde yeniden geçme oranı (birim: düşen kök)",
+   "veri": "veri/morph.txt (ROOT, konum); bölüt ikizi listesi (450 taraması)",
+   "null": "aynı kök frekansına sahip rastgele kökün aynı k ayet penceresinde geçme olasılığı",
+   "yon": "tek yönlü: düşen kök geri dönüşü fazla",
+   "dislanan": "21:93, 23:53, 23:60",
+   "belirsizlik": "k mesafe eşiği; yaygın köklerin (رجع n=104) etkisi frekans eşlemeyle kontrol edilmeli",
+   "gerekce": "Düşen öğe lemma farkından, geri dönüş konumdan mekanik çıkarılabilir."
+  },
+  {
+   "no": 479,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "حَتَّىٰ حِينٍ kalıbı sûre 23'te taraf değiştiriyor (inkârcıların buyruğu / elçiye buyruk).",
+   "gerekce": "Söyleyen tarafın (inkârcı/anlatıcı) belirlenmesi anlam okuması; konuşur etiketlenirse envanter üzerinde sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 480,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "سمر kökünde kok_turkce tek karşılık veriyordu (Sâmirî / sâmir); görüntü katmanı düzeltmesi.",
+   "gerekce": "Araç/karşılık tablosu düzeltme kaydı; sınanacak hipotez yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 481,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "سرع + خير çifti beş ayet arayla karşıt kutuplarda (reddedilen sanı / onaylanan nitelik).",
+   "gerekce": "Doğruluk değeri/kutup (red-onay) yorum gerektirir; elle etiketlenirse kısa mesafede karşıt kutup tekrarı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 482,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "نصر kökü sûre 23'te iki kez istenen, bir kez reddedilen.",
+   "gerekce": "Tek sûrelik kök seyri betimlemesi; genel sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 483,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Ayet başındaki munkatı'a أَمْ INTG etiketi almıyor (sûre 23'te 3/3); aday 438 araç hatasının vakası.",
+   "gerekce": "Araç etiketleme hatası kaydı ve onarım doğrulama vakası; dilbilimsel hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 484,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Üstünlük ismi + ism-i fâil çoğulu kalıbı (أحسن الخالقين, خير المنزلين, خير الرازقين) esmâ tablosunda tutarsız sayılıyor.",
+   "gerekce": "Aynı partideki 461 esmâ tablosu araç hatasıyla aynı onarım kümesi ('461/467 ile birlikte').",
+   "ayni_hipotez": 461,
+   "kapanis_kaynagi": "oncelik: P0 — 461/467 ile birlikte"
+  },
+  {
+   "no": 485,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Aynı açılışla (وَهُوَ ٱلَّذِى vb.) başlayan ardışık ayet üçlüleri beklenenden sık mı.",
+   "olcu": "ilk iki kelimesi (lemma dizisi) aynı olan 3+ ardışık ayet dizilerinin sayısı (birim: dizi)",
+   "veri": "veri/morph.txt (LEM, konum)",
+   "null": "sûre içi ayet sırası permütasyonu",
+   "yon": "tek yönlü: ardışık özdeş açılış fazla",
+   "dislanan": "23:78-80",
+   "belirsizlik": "açılış uzunluğu (2 mi 3 kelime mi); 'Allah-sessizliği içinde zamirle adlandırma' kısmı tanımsız ve teste alınmamalı",
+   "gerekce": "Açılış eşleşmesi ve permütasyon mekanik."
+  },
+  {
+   "no": 486,
+   "sinif": "K",
+   "guven": "dusuk",
+   "ozet": "23:84-89 üçlü soru-cevap nakaratında kalıp sabit, son kapanış olumsuzlamayı düşürüp edilgene geçiyor.",
+   "gerekce": "Sınanabilir çekirdeği (tekrar kümesinin son geçişinde çatı değişimi) aynı partideki 463'ün hipoteziyle aynı; geri kalanı 450 bölüt taramasına eklenmiş.",
+   "ayni_hipotez": 463,
+   "kapanis_kaynagi": "test_notu: bölüt ikizi taramasına eklenir; nakarat sınıfı"
+  },
+  {
+   "no": 487,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Korpus 23:87 ve 23:89'da لِلَّهِ okuyor, yaygın Hafs baskılarında ٱللَّهُ; korpusun kıraat tabanı sorusu.",
+   "gerekce": "Kaynak/kıraat doğrulama sorusu; basılı mushafla karşılaştırma gerektirir, istatistik testi değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 488,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Ardışık رَبِّ nidâ çağrılarında çağrının ayet içi konumu kayıyor mu.",
+   "olcu": "nidâ (VOC) رَبِّ tokeninin ayet içi kelime sırası; ardışık nidâ ayetleri arasında konum farkının sıfırdan farklı olma oranı (birim: ardışık ayet çifti)",
+   "veri": "veri/morph.txt (LEM رب, VOC/özellikler, konum); tablolar/lafiz_vokatif.json",
+   "null": "konum-eşli permütasyon (aday 435): nidâ konumlarının ayet uzunluğu korunarak karıştırılması",
+   "yon": "iki yönlü",
+   "dislanan": "23:93-98",
+   "belirsizlik": "'konum kayması' ölçüsü kayıtta tanımlanmamış; hipotez yönü belirsiz",
+   "gerekce": "Nidâ konumu morfolojiden mekanik; hipotez zayıf ama ölçü tanımlanabilir."
+  },
+  {
+   "no": 489,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Aynı kökün tek ayette hem etken hem edilgen çatıda geçmesi beklenenden sık mı (23:88 جور).",
+   "olcu": "aynı kökü hem etken hem edilgen fiil olarak taşıyan ayet sayısı (birim: ayet)",
+   "veri": "veri/morph.txt (ROOT, PASS, POS V)",
+   "null": "kök başına çatı etiketlerinin korpus çapında permütasyonu (kök frekansı ve ayet içi kök tekrarı sabit)",
+   "yon": "tek yönlü: fazla",
+   "dislanan": "23:88, 23:18, 23:72",
+   "belirsizlik": "'tek kök iki karşıt konum' sınıfının (ölçü/yeti, istenen/verilen) çatı dışı kısımları anlam ister — teste yalnız çatı alınmalı",
+   "gerekce": "Çatı ve kök morfolojide hazır; null mekanik."
+  },
+  {
+   "no": 490,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Sûre 23'ün tek KELLA'sı 23:100'de, ölüm anı isteğini reddediyor.",
+   "gerekce": "Tekil gözlem ve yapı yorumu; sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  }
+ ]
+}

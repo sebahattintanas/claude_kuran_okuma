@@ -1,0 +1,428 @@
+{
+ "parti": "parti_08",
+ "kodlayici": "B",
+ "kararlar": [
+  {
+   "no": 316,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "Nahl'de üç sahnenin merkezinde dilbilgisel dişil var; 2FS yalnız arı sahnesinde.",
+   "gerekce": "Test bir envanter (2FS muhatapları, dişil benzetmeler) öneriyor, yönlü bir iddia yok; 'sahnenin merkezi' ve muhatap türü (insan/hayvan/soyut) okumayla belirlenir.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 317,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Nahl'de sekiz 'tek değişkenli ikiz' ayet çifti var; tek sûrede bu yoğunluk anormal olabilir, fark büyüklüğü mesafeyle ilişkili olabilir.",
+   "olcu": "Sûre içi yakın-ikiz ayet çiftleri (hizalama ile kelime/biçimbirim düzeyinde küçük fark eşiği altındaki çiftler) sayısı, sûre uzunluğuna göre normalize; ikincil: fark büyüklüğü ile iki ayet arası mesafe korelasyonu",
+   "veri": "veri/kuran_veri.json ar_saf; veri/morph.txt (biçimbirim/lemma dizileri)",
+   "null": "Çift sayısının sûre uzunluğuyla beklenen dağılımı (ayetleri sûreler arasında uzunluk-eşli yeniden dağıtma); korelasyon için mesafe permütasyonu",
+   "yon": "tek yönlü: Nahl'de yakın-ikiz fazla; korelasyon iki yönlü",
+   "dislanan": "sûre 16 içindeki motive eden çiftler (16:19/23, 25/59, 28/32, 33/118, 35/82, 75/76, 84/89, 110/119)",
+   "belirsizlik": "'Yakın ikiz' fark eşiği (kaç kelime/biçimbirim) önceden sabitlenmeli",
+   "gerekce": "Hizalama ve sayım kurallarıyla tamamen mekanik kurulabilir."
+  },
+  {
+   "no": 318,
+   "sinif": "Y",
+   "guven": "dusuk",
+   "ozet": "أمة kökü Nahl'de çoğuldan tek kişiye (16:120) daralarak kapanıyor; bu kapanış kalıbı başka sûrelerde aranabilir.",
+   "gerekce": "'Tek kişiye yüklenme' ve 'çoğuldan tekile daralma' anlam okuması gerektiriyor; verilerde hazır alan yok.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 319,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Aynı kök hem insana yasak (NEHY) hem ilâhî edim olarak geçiyor ve bu iki kullanım ardışık ayetlerde kümeleniyor.",
+   "olcu": "Hem NEHY (لا + 2. şahıs JUS) hem ilâhî fâilli etken (1P ya da Allah/Rab özneli 3MS) geçişi olan kökler; bu köklerde NEHY ayeti ile ilâhî edim ayetinin ardışık (mesafe=1) olma oranı",
+   "veri": "veri/morph.txt (ROOT, kip/şahıs, PASS), tablolar/rab_gonderge.json",
+   "null": "Konum-eşli null: aynı köklerin geçiş ayetlerini sûre içinde karıştırma; ardışıklık oranı karşılaştırılır",
+   "yon": "tek yönlü: ardışıklık fazla",
+   "dislanan": "15:16,19,39; 16:8,63,74,75,88,115,116",
+   "belirsizlik": "İlâhî fâilin mekanik tanımı (1P zamiri her zaman ilâhî mi) önceden sabitlenmeli",
+   "gerekce": "Kip ve şahıs morfolojide var; ilâhî fâil yaklaşık mekanik tanımlanabilir."
+  },
+  {
+   "no": 320,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "مَعَ + Allah lafzında yön (lafız mecrur / lafız özne) bağlamla sistematik ayrışıyor; komşu sûre kapanışları sözcük paylaşıyor.",
+   "olcu": "مع + الله geçişlerinde sıra (مع önce: lafız GEN / lafız önce: إن الله مع) ile ayette şirk kök kümesinin (أله 'ilah ahar', شرك, جعل+إله, دعو) bulunması arasındaki 2x2 ilişki; ek: komşu sûrelerin son ayetleri arası lemma paylaşımı",
+   "veri": "veri/morph.txt (konum, LEM, ROOT, durum)",
+   "null": "Çapraz tablo için Fisher kesin testi; kapanış bağı için rastgele sûre çifti son ayetleri",
+   "yon": "tek yönlü: مع الله (GEN) şirk köküyle fazla",
+   "dislanan": "15:96; 16:128",
+   "belirsizlik": "Şirk bağlam kök listesi önceden sabitlenmeli",
+   "gerekce": "Yön morfolojiden (sıra/durum) mekanik çıkar; bağlam kök listesiyle yaklaşık mekanik."
+  },
+  {
+   "no": 321,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "جعل kökü Nahl'de on beş etken geçişten sonra yükümlülük tartışmasında (16:124) ilk kez edilgen.",
+   "gerekce": "Çatı mekanik, ama hipotez edilgenin 'ihtilaf/yükümlülük' bağlamıyla ilişkisi; nesne/bağlam sınıflandırması elle etiket gerektirir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 322,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "وعظ ve جدل kökleri sûre içinde ilâhî fiilden muhatabın aracına geçiyor (16:125).",
+   "gerekce": "Fâilin ilâhî mi insan mı olduğu ve 'araç' rolü okumayla belirlenir; elle etiketlenen fâil sınıfıyla kök envanterine çevrilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 323,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "17:7'deki eksik şart cevabı ve mühür 17:104/108'de sûre sonunda tamamlanıyor; tamamlanma mührü ve cevap hazfi envanteri öneriliyor.",
+   "gerekce": "Morfolojide sözdizimi yok; şart cevabının hazfedilip edilmediği dilbilgisel yorum gerektirir. Elle etiketlenmiş şart cümleleriyle sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 324,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Simetrik şart kalıbı (şart edatı + aynı kök + iki farklı şahıs) korpusta 17 vaka; kök dağılımı mukabele anlam alanında yoğunlaşıyor olabilir.",
+   "gerekce": "Kalıp mekanik bulunmuş, fakat test edilen iddia anlam alanı (karşılıklılık) ve tamamlayıcı hazfi — elle etiket gerektirir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 325,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Sûre açılış ayetlerinde eksen adı (Allah/Rab) yoğunluğu farklı; سبحان الذي kalıbında özne adsız.",
+   "olcu": "Her sûrenin ilk ayetinde lafız ya da Rab tokenı bulunma oranı (sûre birimi); ek: سبحان + الذي geçişlerinde aynı ayette lafız/Rab bulunma",
+   "veri": "veri/morph.txt (LEM اللَّه / رَبّ, konum), tablolar/rab_gonderge.json",
+   "null": "Konum-eşli null: aynı sûrelerin ilk ayeti yerine uzunluk-eşli rastgele bir ayeti",
+   "yon": "iki yönlü",
+   "dislanan": "17:1",
+   "belirsizlik": "Mukattaa ile açılan sûrelerde 'ilk ayet' tanımı (mukattaa ayeti sayılsın mı) karara bağlanmalı",
+   "gerekce": "Lemma ve konumdan doğrudan sayılır."
+  },
+  {
+   "no": 326,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Kafiye kırıkları sûre sınırlarında (ilk/son ayet) yoğunlaşıyor olabilir; mevcut kural ilk ayeti kaçırıyor.",
+   "olcu": "Fâsıla sınıfı sûre-içi baskın sınıftan sapan ayetlerin sûre içi konumu: ilk ya da son ayette olma oranı",
+   "veri": "veri/kuran_veri.json fasila_tipi",
+   "null": "Sûre içi ayet karıştırma (sapma ayetlerinin konumlarının rastgele dağılımı)",
+   "yon": "tek yönlü: sınır ayetlerinde sapma fazla",
+   "dislanan": "17:1; 15:74,85; 16:70,77",
+   "belirsizlik": "Adayın ana içeriği bir araç düzeltmesi; 'baskın sınıftan sapma' tanımı (eşik) önceden sabitlenmeli",
+   "gerekce": "Fâsıla alanı mevcut; konum ölçütü mekanik. Asıl metin bir ölçüm hatası düzeltmesi olduğundan güven düşük."
+  },
+  {
+   "no": 327,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Mef'ûl-i mutlak (MM) etiketleme kuralı üç mekanizmayla vaka kaçırıyor; pencere boyutu kalibre edilmeli.",
+   "gerekce": "Korpus hakkında hipotez değil, bir etiketleme aracının onarım borcu (pencere seçimi elle denetimle kalibre edilecek).",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 328,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Tam-ayet ikizi sayısı sûreden sûreye değişiyor; fâsıla tekdüzeliği ile ikiz sayısı ilişkili olabilir.",
+   "olcu": "Sûre başına tam-ayet ikizi (korpusta birebir aynı ar_saf metni) sayısı ile sûrenin fâsıla tekdüzeliği (baskın fâsıla sınıfı payı) arasındaki sıra korelasyonu, uzunluk kontrollü",
+   "veri": "veri/kuran_veri.json (ar_saf, fasila_tipi)",
+   "null": "Sûre etiketlerinin permütasyonu (uzunluk tabakalı)",
+   "yon": "iki yönlü",
+   "dislanan": "sûre 15, 16, 17 (motive eden sayımlar)",
+   "belirsizlik": "Kısa formül ayetlerinin (ör. tek kelimelik) ikiz sayılıp sayılmayacağı",
+   "gerekce": "İkiz ve fâsıla alanları mekanik."
+  },
+  {
+   "no": 329,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Esmâ listesinde İsrâ'da yüksek sahte pozitif oranı; bağlam kuralı için doğrulama seti.",
+   "gerekce": "Araç/liste onarım borcu; sınanacak bir korpus hipotezi değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 330,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Birebir tekrar eden bir cümleyle açılıp kapanan ayet blokları (inclusio) korpusta beklenenden fazla.",
+   "olcu": "Aynı sûrede, k-kelimelik (ör. ≥5) birebir ortak dizi taşıyan ve arası belirli pencere (ör. 5-40 ayet) içinde kalan ayet çifti sayısı",
+   "veri": "veri/kuran_veri.json ar_saf; veri/morph.txt (lemma dizileri)",
+   "null": "Sûre içi ayet karıştırma ile aynı ortak-dizi çiftlerinin pencere içine düşme sayısı",
+   "yon": "tek yönlü: inclusio çiftleri fazla",
+   "dislanan": "17:22,39 (ve 146'nın Tevbe vakası)",
+   "belirsizlik": "Minimum dizi uzunluğu ve pencere önceden sabitlenmeli; 'blok' sınırı içerikle değil yalnız tekrarla tanımlanmalı",
+   "gerekce": "Birebir dizi eşleşmesi mekanik."
+  },
+  {
+   "no": 331,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Ayet sonunda ikili ism-i mef'ûl kapanışı fâsıla sınıfıyla (ا) ilişkili; İsrâ'da yoğun.",
+   "olcu": "Son iki kelimesi edilgen sıfat-fiil (PASS PCPL) olan ayetlerin oranı, fâsıla sınıfına göre",
+   "veri": "veri/morph.txt (PASS, PCPL, konum), veri/kuran_veri.json fasila_tipi",
+   "null": "Fâsıla sınıfı eşli: aynı fâsıla sınıfındaki ayetlerde oran / Fisher testi; sûre tabakalı",
+   "yon": "tek yönlü: ا fâsılasında ikili mef'ûl fazla",
+   "dislanan": "17:18,22,29,39",
+   "belirsizlik": "",
+   "gerekce": "Morfoloji ve fâsıla alanlarından mekanik."
+  },
+  {
+   "no": 332,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Aynı organ üçlüsü (işitme-görme-gönül) 16:78'de nimet, 17:36'da sorumluluk yükleminde.",
+   "gerekce": "Üçlünün sırası mekanik olsa da hipotez yüklem sınıfı (ihsan/sorumluluk); bu elle etiket ister. n=6 ve sıra zaten ölçülmüş (334).",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 333,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "سلطان adı gayb tarafında olumsuz, 17:33'te beşerî tarafa verilen yetki; kök geçişlerinin sahip × kutup sınıflaması.",
+   "gerekce": "Olumsuzlama mekanik bulunabilir ama sahip sınıfı (şeytan/insan/delil/hükümdarlık) okumayla belirlenir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 334,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "Organ üçlüsü korpusta altı ayette, sıra sabit, dördü şükürle kapanıyor; 17:36 tek sapma.",
+   "gerekce": "332 ile aynı hipotez (üçlü envanteri, sıra ve yüklem sınıfı); ölçüm ayrıca kayıtta yapılmış (toplam 6, sıra sabit). Kalan kısım terkip-dışı yeniden hesap, araç borcu.",
+   "ayni_hipotez": 332,
+   "kapanis_kaynagi": "aynı partide 332"
+  },
+  {
+   "no": 335,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "قتل kökü büyük-n'de 288'in modal komşuluk gözlemini doğruluyor; jackknife kontrol grubu olarak kullanılacak.",
+   "gerekce": "Bir metriğin sağlamlık kontrolü (jackknife) için metodolojik tasarım notu; yeni bir korpus hipotezi değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 336,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "سلطان kökünün olumsuzlanan ve قتل ile geçen kümeleri; İsrâ ikisini birden taşıyor.",
+   "gerekce": "Test metni '333'ün genişletilmiş hâli' — aynı sahip × kutup sınıflaması.",
+   "ayni_hipotez": 333,
+   "kapanis_kaynagi": "aynı partide 333"
+  },
+  {
+   "no": 337,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "'ما يزيدهم إلا' kalıbında amaç olumlu, sonuç olumsuz.",
+   "gerekce": "Kalıp envanteri mekanik ama amaç-sonuç tersliği ve kutup okuma ile belirlenir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 338,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "ضرب مثل fiilinde yasak → ilâhî kullanım → ihlâl üçlüsü; diğer köklerde üçüncü halka (ihlâl anlatısı) aranıyor.",
+   "gerekce": "'İhlâl anlatısı' halkası anlam okuması gerektirir; 319'un mekanik kısmının ötesinde.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 339,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "'ربك أعلم' kalıbında nesnenin ölçeği İsrâ'da iç → kişi → evren genişliyor.",
+   "gerekce": "Nesnenin ölçek sınıfı (iç/kişi/topluluk/evren) elle etiketlenmeli.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 340,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Karşı taraf suçlama terimleri üç komşu sûrede مجنون → مفتر → مسحور; söz edimi sınıfı soruluyor.",
+   "gerekce": "Terim envanteri betimleyici; söz edimi/konuşan sınıfı okuma ister. Yönlü bir iddia yok.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 341,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "صرّفنا في هذا القرآن kalıbının üç geçişinin üçü de olumsuz sonuçlu.",
+   "gerekce": "Kayıtta 'KAPANDI (18:54 okundu) — tahmin doğrulandı' yazıyor.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "aday metni: KAPANDI"
+  },
+  {
+   "no": 342,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "زيد + إلا kalıbının 14 geçişinin yedisi İsrâ ve Nûh'ta yığılmış.",
+   "olcu": "'زيد (fiil) + إلا' içeren ayet sayısının sûrelere dağılımı; en yoğun iki sûrenin payı / dağılım yoğunlaşma ölçüsü",
+   "veri": "veri/morph.txt (ROOT زيد, LEM إلا, konum)",
+   "null": "Geçişleri sûre uzunluğuyla orantılı rastgele dağıtma (konum-eşli/uzunluk ağırlıklı multinom)",
+   "yon": "tek yönlü: yoğunlaşma fazla",
+   "dislanan": "17:41,60,82; 71:6,21,24,28",
+   "belirsizlik": "Kalıp tanımı: زيد ile إلا arasındaki kelime penceresi",
+   "gerekce": "Kök/lemma ve konumdan mekanik sayılır. Kutup-özne bağı (352) ayrı ve elle etiket gerektirir."
+  },
+  {
+   "no": 343,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "نفر kökü İsrâ'da iki karşıt anlamda; dikey okuma anlam ayrılmadan koşulursa sahte komşuluk üretebilir.",
+   "gerekce": "Esas soru araç/kavram tablosu ayrımı (kavram_ad); anlam sınıflandırması elle yapılır. Korpus hipotezi değil, araç borcu.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 344,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Deve kıssasında suç fiili 17:59'da farklı (ظلم بـ); مبصرة sıfatı tek yerde canlıya takılmış.",
+   "gerekce": "Aynı olayın ayetlerini ve 'suç fiilini' belirlemek okuma gerektirir; büyük ölçüde tekil gözlem.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 345,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Âdem-İblîs sahnesi her sûrede farklı mimari (malzeme, kip, süre, istisna).",
+   "gerekce": "Kıssa öğelerinin sabit/değişken sınıflaması elle etiket ister.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 346,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "سلطان'ın verilen / olumsuzlanan / istenen üç konumu İsrâ'da bir arada.",
+   "gerekce": "Kayıtta '336'nın kapanışı'; 333/336 ile aynı sahip × kutup sınıflama hipotezinin uzantısı.",
+   "ayni_hipotez": 333,
+   "kapanis_kaynagi": "aynı partide 333"
+  },
+  {
+   "no": 347,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "وكيل İsrâ'da dört hukukî konumda; esmâ listesi insan kullanımı ayrımını yapıyor mu.",
+   "gerekce": "Sahip sınıfı (ilâhî/beşerî/yokluk) okuma ister; ikinci kısım esmâ listesi onarım borcu.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 348,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "قرآن lemması İsrâ'da on kez kitap adı, 17:78'de okuma edimi.",
+   "gerekce": "Anlam sınıflaması (kitap/edim) elle etiket gerektirir; aktör kataloğu denetimi araç borcu.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 349,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Uzun Allah-sessizliğinden sonra ilk lafız anlatıcı-dışı konuşanın sözünde geliyor.",
+   "gerekce": "Sessizlik mekanik bulunur ama konuşan sınıfı (anlatıcı/karşı taraf) elle etiket ister.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 350,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "İsrâ'da sûreyi neredeyse tamamen kapsayan üç farklı türden halka.",
+   "gerekce": "Halka türleri (eksilti kapanışı, yapı tekrarı) tanımı yoruma dayanıyor; elle etiketlenen halka envanteriyle sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 351,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Organ üçlüsü İsrâ'da sorumluluk / engel / yokluk üç hukukî çerçevede.",
+   "gerekce": "'Hukukî yüklem' sınıfı okuma ister; 332/334 ailesi, İsrâ'ya özgülük iddiası elle etiketle sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 352,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "زيد + HASR dizisinin olumlu vakalarında özne müminler; kutup-özne bağı.",
+   "gerekce": "342 ile aynı hipotez (342'nin testi 'kutup ile özne sınıfı arasında bağ var mı' diye soruyor; kayıt '342'nin kapanışı').",
+   "ayni_hipotez": 342,
+   "kapanis_kaynagi": "aynı partide 342"
+  },
+  {
+   "no": 353,
+   "sinif": "M",
+   "guven": "yuksek",
+   "ozet": "Ardışık sûrelerin son ve ilk ayetleri lafız/kalıp paylaşıyor; mushaf sırası nüzûl sırasından fazla bağ üretebilir.",
+   "olcu": "Her ardışık sûre sınırında, önceki sûrenin son ayeti ile sonrakinin ilk k (ör. 4) ayeti arasında ortak içerik lemması / ortak n-gram sayısı; mushaf ardışıklığı ile nüzûl ardışıklığı karşılaştırılır",
+   "veri": "veri/morph.txt (LEM, konum), tablolar/nuzul.json",
+   "null": "Rastgele sûre çiftleri (aynı son/ilk ayet konumları) ile bağ sayısı dağılımı",
+   "yon": "tek yönlü: mushaf sınırlarında bağ fazla",
+   "dislanan": "17:111; 18:1-4",
+   "belirsizlik": "k (kaç ilk ayet) ve 'bağ' eşiği (lemma / n-gram) sabitlenmeli",
+   "gerekce": "Lemma ve sıralama dosyalarından tamamen mekanik."
+  },
+  {
+   "no": 354,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Mühür (esmâ çifti) sayısı sûreden sûreye değişiyor; mühürsüz sûreler ortak özellik taşıyor olabilir.",
+   "olcu": "Sûre başına esmâ mühür çifti yoğunluğu (ayet başına) ile Allah/Rab lafız yoğunluğu, uzunluk ve fâsıla tekdüzeliği arasındaki ilişki (regresyon/sıra korelasyonu)",
+   "veri": "tablolar/muhur_formulleri.json, tablolar/esma_kayit.json, veri/morph.txt, veri/kuran_veri.json fasila_tipi",
+   "null": "Sûre etiketi permütasyonu",
+   "yon": "iki yönlü",
+   "dislanan": "sûre 18",
+   "belirsizlik": "'Anlatı yoğunluğu' değişkeni verilerde yok (elle etiket); esmâ sahte pozitifleri düzeltilmeden mühür sayımı güvenilmez",
+   "gerekce": "Mühür ve lafız sayımları mevcut tablolardan mekanik."
+  },
+  {
+   "no": 355,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Kehf'te sıfır kafiye kırığı, sıfır mühür ve yüksek sayı sözcüğü yoğunluğu bir arada; bu birliktelik rastlantı olmayabilir.",
+   "olcu": "Sûre düzeyinde üç ölçütün birlikteliği: kafiye kırığı oranı, mühür yoğunluğu, sayı sözcüğü (NUM POS) yoğunluğu arasındaki korelasyonlar",
+   "veri": "veri/kuran_veri.json fasila_tipi; tablolar/muhur_formulleri.json; veri/morph.txt (NUM)",
+   "null": "Sûre etiketlerinin her ölçüt için bağımsız permütasyonu (uzunluk tabakalı)",
+   "yon": "iki yönlü",
+   "dislanan": "sûre 18",
+   "belirsizlik": "Kırık tanımı (326 düzeltmesi) ve sayı sözcüğü listesi (أحد, قليل, عدة dahil mi) önceden sabitlenmeli",
+   "gerekce": "Üç ölçüt de mevcut alanlardan sayılabilir; tanım belirsizliği yüksek."
+  },
+  {
+   "no": 356,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "سلطان kökü güç ve delil olmak üzere iki anlama ayrışıyor; ayrım sözdizimsel çerçeveyle öngörülebilir olabilir.",
+   "gerekce": "Anlam etiketleri (güç/delil) elle verilirse çerçeve (بـ+sıfat / على+zamir) ile ilişkisi test edilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 357,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "'أعلم' kalıbında eksen adı Kehf'te iyelik daralmasıyla lafza geçiyor; konuşan sınıfı eksen seçimiyle bağlı olabilir.",
+   "gerekce": "Eksen adı mekanik, fakat konuşan sınıfı (anlatıcı/kişi) elle etiket ister.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 358,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "ضرب مثل fiili dört fâil-kip bileşiminde; bir kökün NEHY, IMPV ve ilâhî etken konumlarını birlikte doldurması.",
+   "olcu": "Her kök için NEHY, IMPV ve ilâhî fâilli etken geçiş var/yok matrisi; dört konumu birden dolduran kök sayısı",
+   "veri": "veri/morph.txt (ROOT, kip, şahıs), tablolar/rab_gonderge.json",
+   "null": "Kök frekansına göre beklenen doluluk (geçişlere kip/fâil etiketlerini kök içi permütasyonla yeniden dağıtma)",
+   "yon": "tek yönlü: dört konumu dolduran kök fazla",
+   "dislanan": "16:74,75; 17:48; 18:32",
+   "belirsizlik": "İlâhî fâil ve 'ihlâl' (karşı taraf 3MP) konumunun mekanik tanımı",
+   "gerekce": "Kip ve şahıs mekanik; ilâhî fâil yaklaşık tanımla mümkün."
+  },
+  {
+   "no": 359,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "İnsan yaratılışı malzeme terimleri; 18:37 tek çok-aşamalı dizi, aşama sayısı sûre tipiyle ilişkili olabilir.",
+   "gerekce": "Hangi ayetin insan yaratılışını anlattığı ve 'aşama' sayısı okuma gerektirir.",
+   "el_etiketiyle_sinanabilir": true
+  }
+ ]
+}

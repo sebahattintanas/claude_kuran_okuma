@@ -1,0 +1,381 @@
+{
+ "parti": "parti_17",
+ "kodlayici": "A",
+ "kararlar": [
+  {
+   "no": 763,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "سمع kökünün sûre 26'daki geçişlerinde özne katmanları (ilâhî, Firavun, putlar, şeytanlar, esmâ) bir yörünge çiziyor; ayrıca pas sayacı ism-i mef'ûlü görmüyor.",
+   "gerekce": "Özne katmanı için alan yok, beş geçiş elle kodlanmış; tek kökün sûre içi dizisi, genel bir iddia yok. Katmanlar elle etiketlenirse yörünge sınıfı test edilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 764,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "25:68 ile 26:213 aynı beş kelimelik 'Allah ile beraber başka ilâh' kalıbını farklı şahıs/kiple taşıyor; esit eşikleri için sınama vakası.",
+   "gerekce": "Tek ayet çifti; içerik bir araç eşiğinin (k-ardışık) kalibrasyon vakası, sınanacak korpus hipotezi değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 765,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Sayı dedektörü عشر kökünü (عشيرة) sayı sanıyor; aktör ve esmâ alanlarıyla aynı kök-düzeyi eşleşme hatası.",
+   "gerekce": "Araç hatası / onarım borcu; istatistiksel hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 766,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "تبع kökü sûre 26'da beş geçişte beş farklı değer taşıyor (niyet, uyarı, gerçekleşme, kusur, olumlu bağlılık).",
+   "gerekce": "'Değer' anlam okumasıdır, verilerde alanı yok; elle değer kodlamasıyla değer yörüngesi sınıfı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 767,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "عمل kökü sûre 26'da dört kez, dördü de fâsıla kelimesinde geçiyor; fâsıla kısıtı altında beklenenden fazla mı?",
+   "olcu": "Sûre 26'da fâsıla (son kelime) konumunda عمل kökünü taşıyan ayet sayısı (ayet birimi); genelleştirilmiş: bir kökün aynı sûrede fâsıla konumunda tekrar sayısı",
+   "veri": "veri/morph.txt (ROOT, konum: ayetin son kelimesi), veri/kuran_veri.json (fâsıla/fs alanı)",
+   "null": "Aynı fâsıla sınıfındaki (N, muzâri çoğul) ayetlerin son kelimeleri arasında sûre içi permütasyon / aynı fâsıla harfi ve kalıbındaki son kelimelerden rastgele örnekleme",
+   "yon": "tek yönlü: عمل fâsıla tekrarı beklenenden fazla",
+   "dislanan": "26:112, 26:168, 26:188, 26:216",
+   "belirsizlik": "'Dört konuşan dört tutum' kısmı yorum, teste girmez; fâsıla sınıfının (kalıp eşlemesi) nasıl tanımlanacağı karar ister.",
+   "gerekce": "Fâsıla konumunda kök tekrarı kök/konum alanlarından mekanik sayılır; kayıt null'ı kendisi tanımlıyor."
+  },
+  {
+   "no": 768,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "26:217'deki nakarat dışı yıldızsız عزيز|رحيم mührü, nakarattaki ★★★'ın kaynağının esmâ değil Rab oranı olduğunu gösteriyor.",
+   "gerekce": "Yıldız ölçüsünün bileşen davranışına dair tekil kontrollü karşılaştırma; korpus hipotezi değil, araç ayrıştırması (yıldızlar kanıt sayılmıyor).",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 769,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "قوم kökü sûre 26'da dört ayrı anlam alanında (kavim, kalkma, konum, doğruluk) geçiyor; dikey katman çok anlamlılığı ayırmıyor.",
+   "gerekce": "Araç (529 çok anlamlılık) onarım vakası; anlam ayrımı okumaya dayanıyor, sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 770,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "قلب kökü sûre 26'da 'kalp' ve 'dolaşma' anlamlarında; burada bab ayrımı çözüyor. سجد 26:46/26:219 yıldız farkı.",
+   "gerekce": "Çok anlamlılık onarımı için araç vakası ve tekil yıldız karşılaştırması; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 771,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 26'nın mühür envanteri: on (yeni alanla on bir) mühür, dokuzu عزيز|رحيم, bağımsız mühür sayısı 3.",
+   "gerekce": "Sûre envanteri / betimleme; mühür sinyali hipotezi başka adaylara (501/598) ait.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 772,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "نزل kökü 26:210 ve 26:221'de aynı bab ve özneyle olumsuzdan soruya geçiyor; sûrede beş halkalı bab zinciri.",
+   "gerekce": "Tekil sûre içi bab dizisi; 'kaynak→aracı→alıcı' okuması yorum, sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 773,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "أفك kökü üç geçişte üç ayrı göndergeye bağlanıyor; 26:222 terkibi 45:7 ile aynı (donmuş kalıp).",
+   "gerekce": "Üç geçişlik tekil gözlem; gönderge okuması yorum.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 774,
+   "sinif": "K",
+   "guven": "orta",
+   "ozet": "سمع kökünün altıncı geçişi (26:223) 763'ün 'dizi esmâ ile kapanıyor' yorumunu düşürüyor.",
+   "gerekce": "Aynı partideki 763 ile aynı (سمع özne katmanı dizisi) hipotezi taşıyor ve onun düzeltmesi.",
+   "ayni_hipotez": 763,
+   "kapanis_kaynagi": "durum: ACIK — 763 DÜZELTİLDİ; aynı hipotez 763"
+  },
+  {
+   "no": 775,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "شعر kökünün üçüncü geçişi 26:224'te azınlık anlamla geldi; ön-kayıt tuttu.",
+   "gerekce": "Ön-kayıtlı tahmin sınandı ve tuttu; ad-metin ilişkisi açıkça test dışı bırakılmış.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "durum: ÖN-KAYIT TUTTU; test_notu: ad-metin ilişkisi test dışı"
+  },
+  {
+   "no": 776,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Seyrek köklerin (n küçük) aşırı yüksek dikey komşuluk katları tek bir sahneden geliyor; 'aynı sahne' alanı olmadan kullanılamaz.",
+   "gerekce": "Dikey ölçünün geçerlik sorunu / araç onarım borcu; korpus hakkında sınanacak hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 777,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Sûre 26, ilk kıssada açtığı فعل kökü ile kapanıyor; üç fâsıla aynı kelime (يفعلون).",
+   "olcu": "Sûrenin ilk ve son bölütlerinde (ör. ilk/son %10 ayet) ortak kök sayısı; ayrıca فعل kökünün fâsıla konumundaki tekrar sayısı (ayet)",
+   "veri": "veri/morph.txt (ROOT, konum), veri/kuran_veri.json (fâsıla alanı)",
+   "null": "Sûre içi ayet karıştırma (baş/son ortaklığı için); fâsıla tekrarı için aynı fâsıla kalıbındaki son kelimelerin permütasyonu",
+   "yon": "tek yönlü: baş-son kök ortaklığı ve fâsıla tekrarı fazla",
+   "dislanan": "26:19, 26:20, 26:74, 26:226",
+   "belirsizlik": "'İlk kıssa' ve 'son bölüt' sınırlarının nasıl kesileceği insan kararı; fâsıla kalıp sınıfı tanımı.",
+   "gerekce": "Kök ve konum alanlarından mekanik ölçülebilir; kayıt null'ı tarif ediyor."
+  },
+  {
+   "no": 778,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "26:227 uç değerler: 3MP x14 rekoru, sûrenin ikinci en uzun ayeti, iki kök ikileniyor, قلب üçüncü anlam.",
+   "gerekce": "Rekor/uç değer betimlemesi ve araç (yıldız) vakası; sınanacak genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 779,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 26 kapanış bilançosu: ham sayımlar ve nakarat düzeltmeli sayımlar (yıldız, esmâ, iltifât, mühür).",
+   "gerekce": "Envanter / ölçü düzeltme borcu; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 780,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "Allah/Rab (A/R) oranı sûreden sûreye çok geniş değişiyor ve 'Mekkî ~0,57' kalıbını açıklamıyor; korpus çapında A/R'nin Mekkî/Medenî ile ilişkisi.",
+   "olcu": "Sûre başına A/R = lafzatullah token sayısı / رب lemma token sayısı (sûre birimi); Mekkî ve Medenî sûre grupları arasında karşılaştırma",
+   "veri": "veri/morph.txt (LEM: الله, رَبّ), tablolar/nuzul.json (Mekkî/Medenî)",
+   "null": "Mekkî/Medenî etiketlerinin sûreler arasında permütasyonu (uzunluk tabakalı)",
+   "yon": "iki yönlü",
+   "dislanan": "sûre 23-27 (adayı doğuran sûreler)",
+   "belirsizlik": "Rab'ın tüm biçimleri mi (rabb lemması) yoksa ilâhî göndergeli olanlar mı sayılacak; R=0 sûrelerin işlenmesi.",
+   "gerekce": "Lemma sayımı ve nüzul tablosuyla mekanik; eski 0,57 hipotezi düştü ama korpus çapında ilişki sorusu açık."
+  },
+  {
+   "no": 781,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 27 nakaratsız ve uzun ayetli; sûre 26 ile kısa ayet / yıldız payı yanlılığı için doğal kontrol çifti.",
+   "gerekce": "İki sûrelik karşılaştırma, yıldız ölçüsünün yanlılığı (araç) hakkında; yıldız sayıları kanıt değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 782,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Sûre 27 esmâ tokenlarının %39'u artefakt adayı (مبين, آخر, مؤمن); mühür çiftleri çeşitli.",
+   "gerekce": "Esmâ tablosunun araç hatası denetimi; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 783,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "27:3-5 üç ardışık ayette آخرة üç işlevle geçiyor ve üçü de esmâ artefaktı; artefaktlar kümeleniyor.",
+   "gerekce": "İşlev okuması yorum; esmâ kümelenmesi araç hatası deseni. Sınanacak korpus iddiası yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 784,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "حكم kökü üç ayette üç alma biçimiyle (bağışlandı / bağışla / katından alınmakta).",
+   "gerekce": "'Alma biçimi' alanı yok; elle kodlanırsa sınıf düzeyinde sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 787,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Sûre 27'de mühür çiftleri çeşitli; altı bağımsız mühür (sûre 26'da 3).",
+   "gerekce": "Sûre envanteri karşılaştırması; mühür sinyali hipotezi başka adayda.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 788,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "27:10'un altı 3-gramının altısı da 28:31'e düşüyor; 'xref yoğunluğu' adlı yeni ölçüt önerisi; جنن üçüncü anlam.",
+   "gerekce": "Tekil ayet çifti ve araç/ölçüt önerisi; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 789,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "Sûre 27'de beş ayet içinde üç ayrı mühür çifti; bağımsız gözlem.",
+   "gerekce": "Aynı partideki 787 ile aynı (sûre 27 mühür çeşitliliği) hipotez; kendisi '787'nin ilk verisi' diyor.",
+   "ayni_hipotez": 787,
+   "kapanis_kaynagi": "aynı hipotez 787"
+  },
+  {
+   "no": 790,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "27:12'de تسع ▸ نعج x948,5 katı tek sahneden (38:23) geliyor.",
+   "gerekce": "Aynı partideki 776 ile aynı (seyrek kök katı tek sahneden) hipotez, beşinci vakası.",
+   "ayni_hipotez": 776,
+   "kapanis_kaynagi": "aynı hipotez 776"
+  },
+  {
+   "no": 791,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "سحر 26:34 kişiden 27:13 olaya; 'هذا + isim + sıfat' kalıbı iki sûrede de esmâ artefaktı üretiyor.",
+   "gerekce": "Gönderge okuması yorum; esmâ kısmı araç hatası denetimi.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 792,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "يقن 27:3'te müminler (bab IV), 27:14'te inkârcılar (bab X) — aynı kök iki kutup.",
+   "gerekce": "Kutup okuması yorum; kutuplar elle etiketlenirse 'iki kutup' sınıfı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 793,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "'Verilen şey' yapısı 26:21, 26:83, 27:15'te; حكم ve علم sûre 27'de hem esmâ hem bağış.",
+   "gerekce": "Tekil üçlü betimlemesi ve esmâ gönderge sorununa not; genel iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 794,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "منطق الطير terkibi korpusta tek; طير korpusta ağırlıkla 'kuş biçimi' bağlamında; çıpa düzeyi düşük.",
+   "gerekce": "Hapaks terkip betimlemesi, çok anlamlılık ve çıpa notu; sınanacak iddia yok.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 795,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "'Toplanma' sûre 26'da جمع, sûre 27'de حشر ile; iki kök aynı anlam alanı, sûreler arası.",
+   "gerekce": "Sahne tipi alanı yok; sahne tipleri elle etiketlenirse kök seçimi sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 796,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "776'daki tahmin (ودي katı 27:18 karınca vadisinden) 27:18'de doğrulandı.",
+   "gerekce": "Ön-kayıtlı tahmin sınandı ve tuttu.",
+   "ayni_hipotez": null,
+   "kapanis_kaynagi": "durum: ÖN-KAYIT TUTTU"
+  },
+  {
+   "no": 797,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "27:19'da üç kök birden ikileniyor ve dokuz 3-gramın sekizi 46:15'e düşüyor.",
+   "gerekce": "Uç değer / tekil ayet betimlemesi ve xref yoğunluğu ölçüt önerisine veri.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 798,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "طير üç ayette üç ölçekte (yeti, topluluk, birey).",
+   "gerekce": "'Gönderge ölçeği' alanı yok; elle kodlanırsa ölçek yörüngesi sınıfı sınanabilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 799,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "27:16-20 bölütünde çıpası güçlü ayet yıldızsız, çıpasız ayetler ★★★ (kaynak hapaks): çıpa/yıldız ters ilişkisi.",
+   "gerekce": "Çıpa tanımı henüz yok ve insan yargısı gerektiriyor; çıpa elle etiketlenirse korelasyon test edilebilir.",
+   "el_etiketiyle_sinanabilir": true
+  },
+  {
+   "no": 802,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "Aktör 'imrae' alanının tam denetimi: 11 tokenin 7'si hatalı (eril ve kişi-dışı).",
+   "gerekce": "Araç hatası denetimi / onarım borcu; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 803,
+   "sinif": "Y",
+   "guven": "yuksek",
+   "ozet": "مبين esmâ artefaktı sûre 27'de okunan dört tokenin dördünde.",
+   "gerekce": "Esmâ tablosu araç hatası; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 804,
+   "sinif": "M",
+   "guven": "dusuk",
+   "ozet": "Sûre 27'de azınlık fâsıla harfi م altı mührün altısıyla örtüşüyor; genelleme: azınlık fâsıla harfi esmâ mührüne ayrılır.",
+   "olcu": "Her sûrede azınlık fâsıla harfli ayetler arasında mühürlü ayet oranı ile çoğunluk harfli ayetlerdeki oran (ayet birimi), sûreler arası birleştirilmiş",
+   "veri": "veri/kuran_veri.json (fâsıla/fs alanı), tablolar mühür/nakarat formülleri (mühür e_el alanı)",
+   "null": "Sûre içi fâsıla harfi etiketlerinin ayetler arasında permütasyonu",
+   "yon": "tek yönlü: azınlık harfli ayetlerde mühür fazla",
+   "dislanan": "sûre 27",
+   "belirsizlik": "Mühür esmâsı (عليم, حكيم, رحيم…) zaten فعيل vezninde ve م ile bitiyor — kısmen tanımsal bağ; 'azınlık harf' tanımı ve tek-harfli sûrelerin dışlanması karar ister.",
+   "gerekce": "Fâsıla harfi ve mühür alanı verilerde var; genelleme kayıtta açıkça sınanacak hipotez olarak yazılmış."
+  },
+  {
+   "no": 805,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "27:23 عرش عظيم (belirsiz) ↔ 27:26 العرش العظيم (belirli); esit iskelet eşiği için sınama vakası.",
+   "gerekce": "Tekil çift; esit eşik tanımı için araç kalibrasyon vakası.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 806,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "Dikey katmanda yüksek kat hedef kökün değil ortak kökün seyrekliğinden / katkı veren ayrı ayet sayısından geliyor; koruma yanlış değişkende.",
+   "gerekce": "Ölçü aracının koruma kuralına dair tasarım bulgusu ve eşik önerisi; korpus hipotezi değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 807,
+   "sinif": "M",
+   "guven": "orta",
+   "ozet": "3+ ardışık ayette Allah lafzı dizileri belli sûrelerde (Medenî / lafız-yoğun) toplanıyor; sûre 27 istisna olabilir.",
+   "olcu": "Sûre başına lafzatullah içeren 3+ ardışık ayet dizisi sayısı (sûre birimi); lafız yoğunluğu sabit tutularak kümelenme fazlalığı ve Mekkî/Medenî farkı",
+   "veri": "veri/morph.txt (LEM الله, konum), tablolar/nuzul.json",
+   "null": "Sûre içi ayet karıştırma (her sûrenin lafız sayısını koruyan konum permütasyonu)",
+   "yon": "tek yönlü: dizi sayısı karıştırmadan fazla (kümelenme); Mekkî/Medenî farkı iki yönlü",
+   "dislanan": "27:24-26",
+   "belirsizlik": "Dizi eşiği (3 mü) ve 'lafız-yoğun' tanımı; A/R ile çapraz kurulumun biçimi.",
+   "gerekce": "Lafız konumu morfolojiden mekanik; kayıt konum-eşli null'ı kendisi öneriyor."
+  },
+  {
+   "no": 808,
+   "sinif": "Y",
+   "guven": "orta",
+   "ozet": "سمو kökü 27:25 'gökler' ve 27:30 'ad' anlamlarında; dikey satır tek anlamı gösteriyor, otomatik çok anlamlılık ölçütü 2/5 çalışıyor.",
+   "gerekce": "Araç (çok anlamlılık tespiti) geçerlik vakası; hipotez değil.",
+   "el_etiketiyle_sinanabilir": false
+  },
+  {
+   "no": 809,
+   "sinif": "K",
+   "guven": "yuksek",
+   "ozet": "27:24 (güneş) yıldızsız, 27:25 ★★★ hapakstan: çıpa/yıldız ters ilişkisinin ikinci gösterimi.",
+   "gerekce": "Aynı partideki 799 ile aynı hipotez.",
+   "ayni_hipotez": 799,
+   "kapanis_kaynagi": "aynı hipotez 799"
+  }
+ ]
+}
