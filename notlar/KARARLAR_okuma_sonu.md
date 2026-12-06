@@ -1015,3 +1015,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
         A = ا / ى, R = ر, öteki harf kendisi (okuma ve adaylar bu sınıfla üretildi). Duyarlılık kolu: ن ile م ayrı. Düzeltme: U.json'daki
         "kuran_veri.json fasila_tipi" veri kaynağı yanlış (o alan vakıf türü: ârız 4615 / açık 1210 / çarpık 401 / ıvaz 10); ön-kayıtta
         kaynak `kafiye()` yazılır.
+      - **(2) Çeşitlilik ölçüsü (7, 427, 466, 509) — kullanıcı: "a".** Her aday kendi taslağındaki ölçüyü korur (7 ardışık paylaşım oranı ×
+        ayet sayısı Spearman; 427 entropi, uzunluk regresyonu artığı; 466 sınıf sayısı / baskın pay; 509 baskın dışı en uzun koşu);
+        ailede ortak olan: sınıf tanımı (1), null (3), kısa sûre kuralı (4). Not: 7'nin taslağındaki "fasila_tipi" (1)'e göre `kafiye()` sınıfıdır.
