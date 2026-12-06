@@ -1,0 +1,210 @@
+{
+ "''ayn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Çok anlamlı ad: organ 'göz' ile su kaynağı 'pınar' ayrı gönderimler; meallerde bağlam açık.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ind'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'Allah/Rab katında' soyut makam, 8:35 'Beyt'in yanında' mekânsal yakınlık; Türkçede tek kelime ikisini karşılamaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''iveç'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'yebğûnehâ ıvecen' kalıbında nesne açılımı 'eğri göstermek', ad kullanımında 'eğrilik'; aynı kavram, kök görünür.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'beyt'": {
+  "karar": "birlestir",
+  "secim": "Beyt (Kâbe gönderiminde); genel konutta 'ev' kalır",
+  "gerekce": "Kâbe aynı gönderimle 'Ev' (2:125, 2:127, 3:97) ve 'Beyt' (2:158, 8:35) diye iki adla geçiyor; okur iki ayrı yer sanabilir. 'evimi', 'ilk ev' (3:96 betimleyici), evler ve Ehl-i Beyt dokunulmadı.",
+  "degisiklik": [
+   {
+    "ayet": "2:125",
+    "eski": "Hani o Evi",
+    "yeni": "Hani Beyt'i"
+   },
+   {
+    "ayet": "2:127",
+    "eski": "İbrâhim Evin",
+    "yeni": "İbrâhim Beyt'in"
+   },
+   {
+    "ayet": "2:158",
+    "eski": "Beyti hac",
+    "yeni": "Beyt'i hac"
+   },
+   {
+    "ayet": "3:97",
+    "eski": "o evi haccetmesi",
+    "yeni": "Beyt'i haccetmesi"
+   }
+  ],
+  "emin": true
+ },
+ "'ecel'": {
+  "karar": "birlestir",
+  "secim": "ecel (ömür/ölüm vadesi); hukuki vade (iddet, borç) bağlamında 'süre' kalır",
+  "gerekce": "'süre' iddet ve borç vadesinde meşru; ancak ömür vadesi 'ecel-i müsemmâ' 6:2'de 'adı konmuş bir ecel', 6:60'ta 'belirlenmiş bir süre' — aynı kavram iki adla.",
+  "degisiklik": [
+   {
+    "ayet": "6:60",
+    "eski": "belirlenmiş bir süre tamamlansın",
+    "yeni": "belirlenmiş bir ecel tamamlansın"
+   }
+  ],
+  "emin": true
+ },
+ "'ehl'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kişinin 'ailesi' (7:83, 3:121) ile kasabanın 'halkı' (7:94-98) ayrı gönderim; 'kitap ehli' sabit terim. Bağlam karşılığı doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'esabnâ' / 'tusib'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'isabet et-', 'başına gel-', 'musibete uğrat-', 'eriştir-' aynı 'dokunma/erişme' anlamının özne-nesne yapısına göre Türkçe açılımları; okur ayrı kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'evvel'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'evvelu'l-muslimîn' → 'öncü' (sırada ilk), 'el-evvelûn' → 'evvelkiler/öncekiler' (geçmiş kuşaklar), 'evvele merra' → 'evvelce': farklı işlevler; 'evvelki/önceki' eşanlamlı ve karışıklık yaratmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'insân' / 'unâs'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'kullu unâsin' → 'her topluluk' (2:60, 7:160) belirli grup anlamı; 'en-nâs' → 'insanlar'. Bağlamdan geliyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kâfir'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Nesneli kullanımda (7:45 'âhireti inkâr edenler', 7:76) 'inkâr eden' zorunlu; mutlak kullanımda 'kâfir' ile 'inkâr eden' Türkçede eşanlamlı, okur ayrı kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'liqâ''": {
+  "karar": "birlestir",
+  "secim": "gün ile: 'karşılaşma'; Allah/Rab/âhiret ile: 'kavuşma'",
+  "gerekce": "Aynı 'liqâ'e yevmi(kum/him) hâzâ' kalıbı 6:130 ve 39:71'de 'karşılaşma', 7:51'de 'kavuşma'; kalıp birleştirildi. Allah'a kavuşma kullanımları dokunulmadı.",
+  "degisiklik": [
+   {
+    "ayet": "7:51",
+    "eski": "bu günlerine kavuşmayı unuttukları",
+    "yeni": "bu günleriyle karşılaşmayı unuttukları"
+   }
+  ],
+  "emin": true
+ },
+ "'misl'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'gibi' (benzetme), 'benzer' (meydan okuma), 'denk' (kısas/ceza karşılığı), 'misil' (kat) — farklı işlevler, bağlamdan geliyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'mursel'": {
+  "karar": "birlestir",
+  "secim": "ad kullanımı ('mine'l-murselîn') → 'elçi'; yüklem/sıfat-fiil (13:43, 7:75) → 'gönderilmiş' kalır",
+  "gerekce": "Aynı 'mine'l-murselîn' 7:77'de 'elçilerden', 2:252'de 'gönderilenlerden'; ad kullanımı birleştirildi.",
+  "degisiklik": [
+   {
+    "ayet": "2:252",
+    "eski": "gönderilenlerdensin",
+    "yeni": "elçilerdensin"
+   }
+  ],
+  "emin": true
+ },
+ "'musrif'": {
+  "karar": "birlestir",
+  "secim": "'aşırı giden'; yeme-içme/mal bağlamında 'israf eden' kalır",
+  "gerekce": "'israf eden' tüketim bağlamında (6:141, 7:31) meşru; ama 10:83 'haddi aşan' üçüncü bir karşılık ve 'haddi aşmak' başka lemmalara ayrılmış olabilir.",
+  "degisiklik": [
+   {
+    "ayet": "10:83",
+    "eski": "haddi aşanlardandı",
+    "yeni": "aşırı gidenlerdendi"
+   }
+  ],
+  "emin": true
+ },
+ "'nerzuqu' / 'razaqa'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kişi nesneli kullanımda 'rızıklandır-', şey nesneli ('mâ razaqnâ') kullanımda 'rızık olarak ver-'; 'rızık' kelimesi ikisinde de görünür, kavram ayrışmıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nezîdu' / 'zâde'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Soyut nitelikte 'artır-', iyilik edenlere vaatte 'daha fazla ver-' (2:58, 7:161 tutarlı); bağlam açılımı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qatta'nâ' / 'uqatti'a'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Topluluğu bölmede 'ayır-' (7:160, 7:168), uzuv/bağda 'kes-'; Türkçede 'ümmetlere kesmek' anlamsız olur.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'quvve'": {
+  "karar": "birlestir",
+  "secim": "'bi-quvve' + 'tut/al' kalıbı → 'sıkıca'; ad kullanımında 'kuvvet/güç' kalır",
+  "gerekce": "Aynı 'huz/huzû ... bi-quvve' 2:63, 2:93, 7:171'de 'sıkıca tutun', 7:145'te 'kuvvetle al'; kalıp birleştirildi.",
+  "degisiklik": [
+   {
+    "ayet": "7:145",
+    "eski": "onları kuvvetle al",
+    "yeni": "onları sıkıca tut"
+   }
+  ],
+  "emin": true
+ },
+ "'qâdir'": {
+  "karar": "birlestir",
+  "secim": "'gücü yeten'",
+  "gerekce": "Aynı 'qâdir alâ en yahluqa mislehum' 17:99'da 'gücü yeten', 36:81'de 'kadir'; meallerin çoğunluğu 'gücü yet-' kullanıyor.",
+  "degisiklik": [
+   {
+    "ayet": "6:65",
+    "eski": "kadirdir",
+    "yeni": "gücü yetendir"
+   },
+   {
+    "ayet": "36:81",
+    "eski": "kadir değil mi",
+    "yeni": "gücü yeten değil mi"
+   }
+  ],
+  "emin": true
+ },
+ "'qîle lehum'": {
+  "karar": "birlestir",
+  "secim": "'de-' (denince / denilen)",
+  "gerekce": "Hikâye ('denmişti') ve sıfat-fiil ('denilen') ayrımı meşru; ancak aynı 'kavlen ğayra'llezî qîle lehum' 2:59'da 'söylenen', 7:162'de 'denilen'.",
+  "degisiklik": [
+   {
+    "ayet": "2:59",
+    "eski": "kendilerine söylenen sözü",
+    "yeni": "kendilerine denilen sözü"
+   }
+  ],
+  "emin": true
+ }
+}

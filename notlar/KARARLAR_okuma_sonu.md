@@ -926,3 +926,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
          sayısı. E2 notu (açık bulgu, karar 55p'de): κ 0,827 yalnız karar etiketinin uyumu; iki ajanın da 'birleştir' dediği ögelerde
          önerilen meal değişikliklerinin ortaklığı Jaccard ≈ 0,44. 55l'deki "sûre 9–25 yalnız `_kapanis`" ve "`_sikistirilmis_eski`
          okuma metninde yok (eski iskele betikleri)" cümleleri 3. bentteki ESKI_KATMANLAR düzeltmesiyle daraltılmış sayılır.
+    - **(p) Denetim sonrası 3 — E2'de meal görülmeden kararlanan 40 öğe — kullanıcı: "a" (ajan turu), sonuç listesine "a".**
+      Girdi `betikler/e2c_tur_girdi.py` (lemma eşlemesi el; öğe başına en çok 10 meal, kayıttaki her Türkçe karşılığı içeren ayetler
+      önce); 2 parti × 20, ikisi de ikinci kodlayıcıya (tam çift kodlama). Ham girdi / çıktı `tablolar/e2c_tur/kaynak/`. Uyum: 33/40,
+      κ 0,658. Karar ayrışan 7 öğe (kâfir, evvel, verisu, qîle lehum, ğıll [birleştir / ayır — değişiklik aynı], söz, yol; son ikisinde iki
+      taraf da emin değil) → değişiklik yok, 'meşru' kalır (ğıll'ın 7:157 değişikliği iki tarafta ortak olduğu için uygulandı).
+      Uygulanan: iki kodlayıcının aynı ayette önerdiği 20 değişiklik (`betikler/e2c_tur_uygula.py`, `tablolar/e2c_meal_kararlari.json`):
+      Beyt (Kâbe) 2:125, 2:127, 2:158, 3:97 ('evimi' 2:125 Allah sözü olarak kalır); 6:60 ecel; 7:51 'günleriyle karşılaşma' (gün →
+      karşılaşma, Allah → kavuşma); 2:252 'elçilerdensin'; 10:83 'aşırı gidenlerdendi'; 7:145 'sıkıca tut'; 6:65, 36:81 qâdir 'gücü
+      yeten'; 7:126 'vefat ettir' (fail Allah); 7:128, 35:32, 19:63 'miras kıl-'; 2:40, 2:47 'hatırlayın' (nimet nesnesi); 7:157 'demir
+      halkaları' (ağlâl); 6:65, 19:69, 15:10 şî'a 'bölük'. Dışarıda: 4:97 (iki taraf önerdi; md. 55h fail melekler → 'canını al-').
+      Not: değişiklikler yalnız örnek meallerde; aynı lemmanın öbür ayetlerine yayılım yapılmadı.
