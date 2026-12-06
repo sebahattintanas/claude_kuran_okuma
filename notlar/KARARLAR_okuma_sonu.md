@@ -1236,3 +1236,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       n_s − L ≥ 3 koşulu eklenir (66f(a)'nın devamı); sağlamayan sûre / çekim 0 · **YENİ-8** 1042 kol 1: karıştırma sûre 2'nin bütün
       dizisiyle, maske yalnız sayımda · **YENİ-9** 1042 betimlemeleri: "her ayet farklı" koşusu = sınıf tekrarlanmayan en uzun bitişik dizi;
       uzunluk eşli karşılaştırma = n_s'si en yakın ±2 sûrenin oran ortalamasıyla fark, p yok.
+    - **(r) Sürüm 2'de bulunan açıklar (`ONKAYIT_U08.md` §13, 3 nokta) — toplu onay — kullanıcı: "evet".** Matematikçi eğilimleriyle:
+      **S2-1** mevcut bir kolun çekimlerinden türeyen betimlemeler (509 sûre başına mid-p, Σz, NPC-Fisher; keşif sûrelerinin tek başına
+      değerleri; 114 / 1042 sûre başına mid-p) numara almaz, kaynak kolun çekimlerini aynen kullanır · **S2-2** 1018 kol 6: L ≥ 5,
+      n_s − L ≥ 5, uygunluk n_s ≥ 10; kol 7: L ≥ 3, n_s − L ≥ 3, n_s ≥ 6, gösterge = koşunun sınıfının önceki kısımdaki payı < 0,10 ·
+      **S2-3** 1042 kol 1: sûre 2'nin oranı = maskelenmemiş pencerelerde m ≥ 4 olanlar / maskelenmemiş pencere sayısı; sûre 2'nin n_s ve
+      "≥ 4 sınıf" sayımı bütün diziyle.
