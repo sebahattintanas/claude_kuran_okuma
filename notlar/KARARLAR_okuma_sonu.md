@@ -678,3 +678,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       öteki iki geçişinde (21:35, 29:57) çıpa kaydı yok (eski okuma düzeni); toplu eşitlemede aynı kademe (L0) önerilir — ayrıca sorulacak.
     - **(c') 21:35 ve 29:57 — kullanıcı: "İlk soru evet".** Toplu eşitlemede L0 yazılır (3:185 ile aynı).
     - **(d) 4:28 've xuliqa'l-insânu da'îfâ' — kullanıcı: "ikinci b".** L1 (adlandırma + nitelik), olgu = evet (eski kayıt L0, onaya açıktı).
+    - **(e) 56:4 / 89:21 / 99:1 ayrışması ('izâ + edilgen + el-ard + mastar', kıyamet sahnesinde yerin sarsılması) — kullanıcı: "C".**
+      Üçü de ayrı etiket 'gaybî sahne olgusu' alır: doğa olgusu adlanıyor ama gelecek sahnede; çıpa merdivenine girmez, sayılır ve
+      raporlanır (51b 'gaybî ölçü' ile aynı mantık). 56:4 'L1 · olgu evet', 89:21 'olgu değil', 99:1 'L1' kayıtları toplu eşitlemede
+      bu etikete eşitlenir. Kıyamet/âhiret sahnelerindeki öteki doğa anmaları için genel kural olarak eşitleme evresinde taranır.
+    - K2 TAMAM (2026-12-06).

@@ -32,6 +32,7 @@ bir kısmı karara (K) bağlıdır.
 | Esmâ sınır vakası 100:7 | OKU_BENI_OTURUM 'Bekleyenler' |
 
 ### K2. Çıpa
+> Açık kalan yok — K2 TAMAM (md. 51a–e; kayıtlar toplu eşitleme evresinde).
 - 48:29 ve 57:20 (L4 adayı, teşbih içinde) — OKU_BENI_OTURUM 'Bekleyenler'.
 - 32:5 eski çıpa kaydı (L4, olgu evet) ↔ 70:4 (olgu=False) tutarsızlığı — aynı yer.
 - 3:185 ölüm bildirimi kademesi L0 / L1 (olgu=False yazıldı) — devir_3_200 md. 4.
