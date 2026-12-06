@@ -870,4 +870,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       24:54 aynı yapı ('qul atî'û … fe-in tevellev'), morph biri 3MP biri 2MP.
     - **(j) R2 vasıl yazımı ('min' / 'inne', 8 Kasım'da 3:32 ile sona bırakılmıştı) — kullanıcı: "A".** Tek biçim 'e': mina' → mine',
       inna' → inne' (fe-inna' dahil), 'llâha → 'llâhe (`betikler/e4d_r2_wasl.py`, `ciktilar/e4d_gunluk.json`). Yalnız transliterasyon.
-
+    - **(k) E4 ikil taraması (md. 52n) — kullanıcı: "B" (Claude okur), liste sonrası "A".** Mealinde ikil işareti olmayan 61 ayet okundu.
+      37 ayette ikillik en küçük değişiklikle geri getirildi ('onlar' → 'ikisi', 'siz' → 'ikiniz'; `betikler/e4e_ikil.py`,
+      eski/yeni `tablolar/e4e_ikil_kararlari.json`). Anlamı etkileyenler: 5:75 (İkisi de yemek yerdi), 7:189-190 (şirk ikil özneye),
+      20:123 ('Hepiniz' → 'İkiniz' inin; Arapça ikil), 20:49, 55:35 (sûrenin ikil hitabıyla uyum), 18:64-77 (Mûsâ ve kul; genç
+      anlatıdan çıkıyor), 4:35 (iki hakem mi eşler mi — ikil iki okumayı açık tutar). Dokunulmayan 22 ayet: ikiller adıyla anılmış
+      ya da önceki ayetten belli. 4:171, 5:77 لا تغلوا: 'Ey kitap ehli' çoğul hitap, morph 2D — `morph_duzeltme.json`'a 4 token
+      (2D → 2MP); meal zaten çoğul. E4 TAMAM.

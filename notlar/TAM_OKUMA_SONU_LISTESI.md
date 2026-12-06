@@ -144,7 +144,7 @@ kabul edilmez.
   Emsal satırlarındaki 'çakışma — tam okuma sonu' farkları da buraya girer.
 - **E3. Kök karşılıkları.** — TAMAM (O9 + md. 55d). جبت, ظلل, شجر, أدي (devir_4_70 md. 3); زبر, كلل (devir_4_176 md. 4, 7); önceki
   liste: أول, بغي, خيل ve ötekiler (protokol §8); sistematik gloss denetimi ertelenmişti.
-- **E4. Meal düzeltmeleri.** tevellev şahsı; R2 'min' / 'inne' meali; 'karşılık seçimi tam okuma sonu'
+- **E4. Meal düzeltmeleri.** — TAMAM (md. 55e-k; ikil taraması 37 ayet, md. 55k). tevellev şahsı; R2 'min' / 'inne' meali; 'karşılık seçimi tam okuma sonu'
   notlu maddeler — devir_3_179 md. 8; devir_4_70 md. 4.
   Not (md. 52l): 'esbât' peygamber listelerinde 'torunlar' dar (2:136, 2:140, 3:84, 4:163) — meal değişmedi, karşılık genişledi.
   Not (md. 52m): teveffî (وفي V. bab, 25 token) meal birliği — 3:55, 5:117 'vefat ettirme', 6:60 'vefat ettiren' (uyku), 39:42 'alır'.

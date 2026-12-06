@@ -2,8 +2,9 @@
  "_meta": {
   "karar": "KARARLAR md. 54k",
   "tarih": "2026-12-06",
-  "kayit": 26,
-  "kural": "morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz)."
+  "kayit": 30,
+  "kural": "morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz).",
+  "ek": "md. 55k: 4:171, 5:77 تغلوا 2D→2MP (4 token)"
  },
  "duzeltmeler": [
   {
@@ -239,6 +240,42 @@
    "yaz": "CONJ|",
    "neden": "'ve kelimetuhû' rasûl'e atıf",
    "kaynak": "md. 52i"
+  },
+  {
+   "token": "4:171:4:1",
+   "bicim": "تَغْلُو",
+   "etiket": "IMPF|VF:1|ROOT:غلو|LEM:تَغْلُو|2D|MOOD:JUS",
+   "cikar": "|2D|",
+   "yaz": "|2MP|",
+   "neden": "lâ tağlû: 'Ey kitap ehli' çoğul hitap; vav-elif çoğul eki ikil etiketlenmiş",
+   "kaynak": "E4 ikil taraması md. 55k"
+  },
+  {
+   "token": "4:171:4:2",
+   "bicim": "ا۟",
+   "etiket": "PRON|SUFF|2D",
+   "cikar": "|2D",
+   "yaz": "|2MP",
+   "neden": "aynı; çoğul zamir eki",
+   "kaynak": "E4 ikil taraması md. 55k"
+  },
+  {
+   "token": "5:77:5:1",
+   "bicim": "تَغْلُو",
+   "etiket": "IMPF|VF:1|ROOT:غلو|LEM:تَغْلُو|2D|MOOD:JUS",
+   "cikar": "|2D|",
+   "yaz": "|2MP|",
+   "neden": "lâ tağlû: 'Ey kitap ehli' çoğul hitap; vav-elif çoğul eki ikil etiketlenmiş",
+   "kaynak": "E4 ikil taraması md. 55k"
+  },
+  {
+   "token": "5:77:5:2",
+   "bicim": "ا۟",
+   "etiket": "PRON|SUFF|2D",
+   "cikar": "|2D",
+   "yaz": "|2MP",
+   "neden": "aynı; çoğul zamir eki",
+   "kaynak": "E4 ikil taraması md. 55k"
   }
  ]
 }
