@@ -18,6 +18,13 @@ for l in open(os.path.join(KOK, 'veri/morph.txt'), encoding='utf-8'):
     e = KL['%s|%s' % (r.group(1), m.group(1))]
     if not G2[key] or G2[key][-1][0] != w: G2[key].append([w, r.group(1), m.group(1), e.get('karsilik2', e['karsilik'])])
     R[key].add(r.group(1))
+# md. 63: kelime düzeyinde karşılık düzeltmesi (tablolar/gloss2_token_karsilik2.json; s:a:k → karşılık)
+TK = json.load(open(os.path.join(KOK, 'tablolar/gloss2_token_karsilik2.json'), encoding='utf-8'))
+for tk, kars in TK.items():
+    if tk == '_meta': continue
+    s_, a_, w_ = tk.split(':'); hit = [x for x in G2['%s:%s' % (s_, a_)] if x[0] == int(w_)]
+    assert len(hit) == 1, tk
+    hit[0][3] = kars
 # sınama
 for k in ('28:6', '28:8'): assert not any(x[1] == 'همن' for x in G2[k]), k
 assert not any(x[1] == 'لهم' for k, xs in G2.items() for x in xs if k != '91:8'), 'lahum'
@@ -42,7 +49,7 @@ for s in om:
                 if mm[1] not in ay and ('iskelet' in mm[2] or mm[1] in ('لهم', 'همن', 'رين')):
                     cakisma[mm[1]] += 1; cak_ornek.setdefault(mm[1], []).append(k)
 assert not eksik, eksik[:5]
-json.dump({'_meta': {'karar': 'KARARLAR md. 54p; v2 md. 55o (karsilik2); md. 61 (آمِن → güvende olan); md. 62 (أَعْلام → dağlar)', 'tarih': '2026-12-06', 'ayet': len(G2), 'token': sum(map(len, G2.values())),
+json.dump({'_meta': {'karar': 'KARARLAR md. 54p; v2 md. 55o (karsilik2); md. 61 (آمِن → güvende olan); md. 62 (أَعْلام → dağlar); md. 63 (token: Yûsuf 5 rabb → efendi)', 'tarih': '2026-12-06', 'ayet': len(G2), 'token': sum(map(len, G2.values())),
            'sinama': 'Hâmân, lahum, 28:81 fâsıla, 71:23 put adları — geçti; okuma metni kök listelerinin tümü gloss2\'de var'}, **G2},
           open(os.path.join(KOK, 'tablolar/gloss2_v2.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump({'not': "okuma metninde (değişmez) kalan iskelet çakışması anmaları: kök bu ayette yok ve anma 'iskelet' notlu ya da bilinen çakışma kökü",

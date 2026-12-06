@@ -1098,3 +1098,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     `gloss2_v2.json`'da yalnız bu 2 token değişti (diff ile doğrulandı). Geçmiş testler ve okuma metni değişmez; aday 1021 kaydı değiştirilmedi
     (token karşılığı düzeldi; aday ayrıca T2 sürecinde ele alınır).
 
+63. **Yûsuf sûresi 'rabb' token karşılıkları (2026-12-06 akşam) — kullanıcı: "bunlar efendi".** Soru: `rab_gonderge.json`'da 'efendi' olan
+    3 kelime (12:41:6 فَيَسْقِى رَبَّهُۥ, 12:42:9 ٱذْكُرْنِى عِندَ رَبِّكَ, 12:50:11 ٱرْجِعْ إِلَىٰ رَبِّكَ) ve 'tartismali' 2 kelime (12:23:17
+    إِنَّهُۥ رَبِّىٓ, 12:42:13 ذِكْرَ رَبِّهِۦ) gloss2_v2'de 'Rab'; öneri meal beşinde de 'efendi'. Seçenekler: (a) 3 'efendi' + 2 'Rab / efendi
+    (tartışmalı)', (b) yalnız 3 'efendi', (c) değişmesin. Yönetici okuması: kullanıcının sözü beş kelimenin tamamını kapsar (tartışmalı
+    ikisi dahil) — beşi de 'efendi'.
+    Uygulama: yeni dosya `tablolar/gloss2_token_karsilik2.json` (kelime düzeyi; s:a:k → karşılık); `betikler/o10_gloss2_v2.py` bunu lemma
+    karşılığından sonra uygular (her anahtar tam bir tokena düşmeli — assert). `gloss2_v2.json`'da yalnız bu 5 token 'Rab' → 'efendi'
+    (diff ile doğrulandı). `rab_gonderge.json` DEĞİŞMEDİ (12:23:17 ve 12:42:13 orada 'tartismali' kalır; gönderge tablosunu değiştirmek
+    ayrı karar — Rab sayımlarına ve testlere dokunur). `kok_lemma_turkce.json`, okuma metni ve meal değişmedi.
+
