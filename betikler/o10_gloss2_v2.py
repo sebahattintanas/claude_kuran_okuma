@@ -42,7 +42,7 @@ for s in om:
                 if mm[1] not in ay and ('iskelet' in mm[2] or mm[1] in ('لهم', 'همن', 'رين')):
                     cakisma[mm[1]] += 1; cak_ornek.setdefault(mm[1], []).append(k)
 assert not eksik, eksik[:5]
-json.dump({'_meta': {'karar': 'KARARLAR md. 54p; v2 md. 55o (karsilik2)', 'tarih': '2026-12-06', 'ayet': len(G2), 'token': sum(map(len, G2.values())),
+json.dump({'_meta': {'karar': 'KARARLAR md. 54p; v2 md. 55o (karsilik2); md. 61 (آمِن → güvende olan)', 'tarih': '2026-12-06', 'ayet': len(G2), 'token': sum(map(len, G2.values())),
            'sinama': 'Hâmân, lahum, 28:81 fâsıla, 71:23 put adları — geçti; okuma metni kök listelerinin tümü gloss2\'de var'}, **G2},
           open(os.path.join(KOK, 'tablolar/gloss2_v2.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump({'not': "okuma metninde (değişmez) kalan iskelet çakışması anmaları: kök bu ayette yok ve anma 'iskelet' notlu ya da bilinen çakışma kökü",

@@ -1081,3 +1081,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - Okurken / koşu sonrası fark edilen (bulgu değil): R'nin üstündeki tek kontrol ناس (insanlar) — hitap merkezli okuma fikri
       (kriptolog K-2) için ayrı ön-kayıt gerekir.
 
+61. **آمِن token karşılığı (2026-12-06 akşam; dilbilimci pilot ekip notu sırasında okurken fark edildi) — kullanıcı: "a".**
+    Sorun: `kok_lemma_turkce.json` 'أمن|آمِن' karşılığı 'iman' (kaynak kavram_tablosu) → `gloss2_v2.json`'da 16 token 'iman'; öneri meal
+    16 ayetin hepsinde 'güven' anlamında (ör. 2:126 بَلَدًا ءَامِنًا "güvenli bir belde", 3:97, 12:99, 15:82, 28:31, 41:40). Kardeş lemmalar
+    أَمِنَ / آمِنَة / أَمْن 'güvenlik', أَمِين 'güvenilir'. Seçenekler: (a) 'güvende olan', (b) 'güvenlik', (c) aday olarak bekle.
+    Uygulama (md. 55o usulü; eski alan korunur): `kok_lemma_turkce.json` 'أمن|آمِن' → `karsilik2` = 'güvende olan' (`karsilik` 'iman' kalır);
+    `betikler/o10_gloss2_v2.py` yeniden koşuldu (sınamalar geçti); `gloss2_v2.json`'da yalnız bu 16 token değişti (diff ile doğrulandı:
+    16 fark, hepsi آمِن 'iman' → 'güvende olan'). `gloss2.json`, okuma metni ve meal değişmedi.
+    Geçmiş testlere etkisi: kapı testindeki 'iman' kavramının 828 geçişi (âmene 537 + mü'min 202 + mü'mine 28 + îmân 45 + âmin 16) bu 16
+    kelimeyi içeriyor görünüyor; o test donmuş ve sonucu (null, p 0,250) değişmez — bilinen sınır olarak not edildi, yeniden koşu yok.
+
