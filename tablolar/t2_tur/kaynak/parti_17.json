@@ -1,0 +1,1467 @@
+[
+ {
+  "no": 763,
+  "aday": "سمع *(işitme)* — SÛREDE BEŞ GEÇİŞ, BEŞ ÖZNE KATMANI, VE SONUNCUSU ESMÂ. 26:15: إِنَّا مَعَكُم مُّسْتَمِعُونَ *(biz sizinle beraber işitenleriz)* — İLÂHÎ eşlik, bab X ism-i fâil. 26:25: أَلَا تَسْتَمِعُونَ *(işitmiyor musunuz)* — FİRAVUN'un alayı. 26:72: هَلْ يَسْمَعُونَكُمْ *(size işitiyorlar mı)* — PUTLARIN yetisi. 26:212: إِنَّهُمْ عَنِ ٱلسَّمْعِ لَمَعْزُولُونَ *(işitmekten uzaklaştırılmışlardır)* — ŞEYTANLARIN engellenmesi, masdar. 26:220: إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ *(o, işitendir, bilendir)* — İLÂHÎ SIFAT, esmâ. **Beş ayet, beş özne katmanı, ve sonuncusu bir MÜHÜR.** AYRICA ÖLÇÜ TANIMI EKSİĞİ: 26:212'de مَعْزُولُونَ edilgen ism-i mef'ûl ama fiil olmadığı için `pas` sayacı GÖRMÜYOR (aday 706'nın ikinci vakası).",
+  "olculen": {
+   "kok": "سمع",
+   "gecisler": [
+    {
+     "ayet": "26:15",
+     "ozne": "ilâhî",
+     "bicim": "bab X ism-i fâil"
+    },
+    {
+     "ayet": "26:25",
+     "ozne": "Firavun"
+    },
+    {
+     "ayet": "26:72",
+     "ozne": "putlar"
+    },
+    {
+     "ayet": "26:212",
+     "ozne": "şeytanlar",
+     "bicim": "masdar"
+    },
+    {
+     "ayet": "26:220",
+     "ozne": "ilâhî",
+     "bicim": "esmâ, mühür"
+    }
+   ],
+   "pas_eksigi": "مَعْزُولُونَ görülmüyor"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "okuma sırasında görüldü; ÖLÇÜ TANIMI EKSİĞİ içeriyor",
+  "test_notu": "648'İN TAMAMLANMASI (üç geçişten beşe). 'Aynı kök, özne katmanı yörüngesi' sınıfının EN ZENGİN vakası ve **sonuncusu bir esmâ olduğu için katman dizisi ilâhî→beşerî→cansız→gayb→ilâhî diye KAPANIYOR**. ÖLÇÜ TANIMI EKSİĞİ: 'özne katmanı' alanı YOK; beş geçiş elle kodlandı. Ve 706'nın `pas` eksiği ikinci vakasını aldı.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 764,
+  "aday": "25:68 ↔ 26:213 — LAFIZ VE SAHTE İLÂH AYNI AYETTE, İKİ SÛREDE, İKİ KİPTE. 25:68: وَلَا يَدْعُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ *(Allah ile beraber başka bir ilâha yalvarmazlar)* — 3MP BİLDİRİM, müminlerin niteliği. 26:213: وَلَا تَدْعُ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ فَتَكُونَ مِنَ ٱلْمُعَذَّبِينَ *(Allah ile beraber başka bir ilâha yalvarma; yoksa azaba uğratılanlardan olursun)* — 2MS EMİR, elçiye uyarı. **ORTAK: aynı kök ikilemesi (أله x2: lafız + sahte ilâh), aynı fiil (دعو), aynı إِلَٰهًا ءَاخَرَ.** Değişen: şahıs ve kip. esit YAKALAMIYOR (26:213'te devam cümlesi var). AYRICA fâsıla ٱلْمُعَذَّبِينَ 26:138'in بِمُعَذَّبِينَ'iyle aynı lemma.",
+  "olculen": {
+   "cift": [
+    "25:68",
+    "26:213"
+   ],
+   "ortak": [
+    "أله ikilemesi",
+    "دعو",
+    "إِلَٰهًا ءَاخَرَ"
+   ],
+   "degisen": {
+    "sahis": [
+     "3MP",
+     "2MS"
+    ],
+    "kip": [
+     "bildirim",
+     "emir"
+    ]
+   },
+   "esit": "yakalamıyor",
+   "fasila_cifti": {
+    "26:138": "بِمُعَذَّبِينَ",
+    "26:213": "ٱلْمُعَذَّبِينَ"
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "620'NİN (أله sahte-ilâh dizisi) SÛRELER ARASI GENİŞLEMESİ. aday 621'e ON ALTINCI sınama vakası: ortak parça BEŞ kelime ve bitişik (مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ) — **'k-ardışık' eşiği (aday 740) bunu YAKALAR.** Sınama kümesi artık üç eşik türünün üçünü de test edecek vakalara sahip.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 765,
+  "aday": "SAYI DEDEKTÖRÜNDE ÖLÇÜM ARTEFAKTI — عشر KÖKÜ 'ON' SANILDI. 26:214: وَأَنذِرْ عَشِيرَتَكَ ٱلْأَقْرَبِينَ *(en yakın aşiretini uyar)*. `say` alanı عشر *(on; aşiret)* kökünü AÇIK SAYI SÖZCÜĞÜ olarak işaretlemiş — oysa lemma عَشِيرَة *(aşiret)*, sayı değil. **Bu, aktör tablosundaki 'ferîk' (aday 641) ve 'nefer' (aday 462/579) artefaktlarıyla AYNI SINIF: kök düzeyinde eşleşme, lemma denetimi yok.** Yani ÜÇ AYRI ALAN (aktör, sayı, esmâ) aynı tasarım hatasını taşıyor.",
+  "olculen": {
+   "ayet": "26:214",
+   "alan": "say",
+   "kok": "عشر",
+   "tablo_hukmu": "açık sayı sözcüğü",
+   "dogru": "aşiret (sayı değil)",
+   "ayni_sinif": [
+    "aktör: ferîk (641)",
+    "aktör: nefer (462/579)",
+    "esmâ: lemma listesi (682/709)"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "araç hatası — okuma sırasında yakalandı",
+  "test_notu": "**YENİ VE ÖNEMLİ: ÜÇÜNCÜ ALAN AYNI TASARIM HATASINI TAŞIYOR.** Aktör tablosu (kök eşleşmesi), esmâ tablosu (lemma listesi, gönderge denetimi yok) ve şimdi sayı dedektörü (kök eşleşmesi). **ORTAK KÖK SEBEP: alanların hiçbiri LEMMA + BAĞLAM denetimi yapmıyor.** Bu, 529 kümesinin (dikey katman) ve 462/579/641 (aktör) ve 682/709 (esmâ) kümelerinin AYNI ONARIMA ihtiyaç duyduğunu gösteriyor. TUR SONU: `say` alanının tam denetimi — korpusta kaç yanlış pozitif var? SINAMA KÜMESİ: 26:214 عَشِيرَة (girmemeli), 26:54 قَلِيلُونَ (girmeli), 26:166 أَزْوَٰج (girmeli mi? tartışmalı).",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 766,
+  "aday": "تبع *(uyma, ardından gitme)* — SÛREDE BEŞ GEÇİŞ, BEŞ DEĞER. 26:40 لَعَلَّنَا نَتَّبِعُ ٱلسَّحَرَةَ *(büyücülere uyarız)* — NİYET, şarta bağlı. 26:52 إِنَّكُم مُّتَّبَعُونَ *(izleneceksiniz)* — UYARI, edilgen. 26:60 فَأَتْبَعُوهُم *(ardlarına düştüler)* — GERÇEKLEŞME, bab IV. 26:111 وَٱتَّبَعَكَ ٱلْأَرْذَلُونَ *(sana ayaktakımı uydu)* — KUSUR olarak sunuluyor. 26:215 لِمَنِ ٱتَّبَعَكَ مِنَ ٱلْمُؤْمِنِينَ *(sana uyan müminler)* — OLUMLU BAĞLILIK. **Beş ayet, beş değer, üç çatı.**",
+  "olculen": {
+   "kok": "تبع",
+   "gecisler": [
+    {
+     "ayet": "26:40",
+     "deger": "niyet"
+    },
+    {
+     "ayet": "26:52",
+     "deger": "uyarı",
+     "cati": "edilgen"
+    },
+    {
+     "ayet": "26:60",
+     "deger": "gerçekleşme"
+    },
+    {
+     "ayet": "26:111",
+     "deger": "kusur"
+    },
+    {
+     "ayet": "26:215",
+     "deger": "olumlu bağlılık"
+    }
+   ]
+  },
+  "durum": "SAYIM TAM — test tur sonunda",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "635/686'NIN TAMAMLANMASI (üçten dörde, dörtten beşe). 'Aynı kök, değer yörüngesi' ailesinin (628/635/639/671/686/727/742/761) en uzun vakası. **VE 761 ile birlikte İKİ TÜR YÖRÜNGE ayırt edilebiliyor: (a) BAB yörüngesi (نزل, otomatik çıkarılabilir), (b) DEĞER yörüngesi (تبع, elle kodlanıyor).** TUR SONU: bab yörüngeleri otomatik envanterlenecek; değer yörüngeleri için alan YOK.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 767,
+  "aday": "عمل *(iş, amel)* — SÛREDE DÖRT GEÇİŞ, DÖRT TUTUM. 26:112 (Nûh): وَمَا عِلْمِى بِمَا كَانُوا۟ يَعْمَلُونَ — BİLGİSİZLİK. 26:168 (Lût): إِنِّى لِعَمَلِكُم مِّنَ ٱلْقَالِينَ — ÖFKE. 26:188 (Şuayb): رَبِّى أَعْلَمُ بِمَا تَعْمَلُونَ — BİLGİYİ RABBE HAVALE. 26:216 (muhatap elçi): إِنِّى بَرِىٓءٌ مِّمَّا تَعْمَلُونَ *(yaptıklarınızdan uzağım)* — UZAK DURMA. **Dört konuşan, dört tutum; ve dördü de fâsılada عمل kökünü taşıyor** (يَعْمَلُونَ x2, تَعْمَلُونَ x2). 26:188 ve 26:216'nın fâsılası AYNI KELİME.",
+  "olculen": {
+   "kok": "عمل",
+   "gecisler": [
+    {
+     "ayet": "26:112",
+     "konusan": "Nûh",
+     "tutum": "bilgisizlik"
+    },
+    {
+     "ayet": "26:168",
+     "konusan": "Lût",
+     "tutum": "öfke"
+    },
+    {
+     "ayet": "26:188",
+     "konusan": "Şuayb",
+     "tutum": "bilgiyi havale"
+    },
+    {
+     "ayet": "26:216",
+     "konusan": "muhatap elçi",
+     "tutum": "uzak durma"
+    }
+   ],
+   "fasila_ayni": [
+    "26:188",
+    "26:216"
+   ]
+  },
+  "durum": "SAYIM TAM — test tur sonunda",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "726/742'NİN TAMAMLANMASI. UYARI (aday 600/643/663/750): dört geçişin dördü de fâsıla konumunda ve sûrenin fâsılası N sınıfı muzâri çoğul ağırlıklı; عمل bu kalıba doğal düşüyor. **Fâsıla kısıtı altında beklenen tekrar oranı hesaplanmadan kapatılmayacak.**",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 768,
+  "aday": "ADAY 745/602'NİN EN TEMİZ GÖSTERİMİ — MÜHÜR ÇİFTİ NAKARAT DIŞINDA VE YILDIZSIZ. عَزِيز|رَحِيم çifti sûrede DOKUZ kez: sekizi nakarat (26:9, 68, 104, 122, 140, 159, 175, 191) ve hepsi ★★★, rab z=3,94; **dokuzuncusu 26:217'de NAKARAT DIŞINDA (nakarat alanı 0) ve YILDIZSIZ.** Nakarat ayeti: وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ (n=5, rab VAR). 26:217: وَتَوَكَّلْ عَلَى ٱلْعَزِيزِ ٱلرَّحِيمِ (n=4, **rab YOK**). **FARK TEK VE ÖLÇÜLEBİLİR: sekiz ★★★'ın kaynağı esmâ çifti DEĞİL, ayetteki Rab oranıydı.** Mühür ikisinde de GEÇERLİ.",
+  "olculen": {
+   "cift": "عَزِيز|رَحِيم",
+   "nakarat_gecisi": 8,
+   "nakarat_yildiz": 3,
+   "nakarat_kaynak": "rab z=3,94",
+   "nakarat_disi": {
+    "ayet": "26:217",
+    "yildiz": 0,
+    "rab": 0
+   },
+   "sonuc": "yıldız kaynağı esmâ değil rab oranı"
+  },
+  "durum": "SAYIM TAM",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "**602'NİN (yıldız içeriği değil eksen oranını ölçüyor) VE 745'İN (mühür sinyali abartılı) EN TEMİZ GÖSTERİMİ.** Aynı esmâ çifti, aynı mühür konumu, iki yıldız durumu ve fark yalnız Rab varlığı. **BU, KONTROLLÜ BİR KARŞILAŞTIRMA GİBİ İŞLİYOR ve okumada bu netlikte ikinci bir vaka yok** (birincisi 26:62↔26:78, aday 654). TUR SONU: mühür sinyali (aday 501/598/745) NAKARAT DÜZELTMELİ yeniden hesaplanacak ve bu vaka kontrol grubu olarak kullanılacak.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 769,
+  "aday": "قوم *(kalkma; kavim; kıyamet)* — SÛREDE ÇOK GEÇİŞLİ VE 26:218'DE İLK KEZ 'KALKMA' ANLAMINDA. Kıssalarda hep 'kavim' anlamındaydı (26:10, 70, 105, 117, 160, 166, 214 çevresi…). 26:218: ٱلَّذِى يَرَىٰكَ حِينَ تَقُومُ *(kalktığında seni gören)* — 'kalkma' anlamı. AYRICA 26:58'de مَقَامٍ كَرِيمٍ *(değerli konum)* ve 26:182'de ٱلْمُسْتَقِيمِ *(dosdoğru)* — **aynı kökten dört ayrı anlam alanı: kavim / kalkma / konum / doğruluk.** 529 kümesine sûre 26'nın SEKİZİNCİ sûre-içi vakası ve ÇOK ANLAMLILIK BAKIMINDAN EN GENİŞİ.",
+  "olculen": {
+   "kok": "قوم",
+   "korpus_n": 660,
+   "anlamlar": [
+    {
+     "ayetler": [
+      10,
+      70,
+      105,
+      117,
+      160,
+      166
+     ],
+     "anlam": "kavim"
+    },
+    {
+     "ayet": 218,
+     "anlam": "kalkma"
+    },
+    {
+     "ayet": 58,
+     "anlam": "konum (مَقَام)"
+    },
+    {
+     "ayet": 182,
+     "anlam": "doğruluk (مُسْتَقِيم)"
+    }
+   ],
+   "sinif_vaka_sayisi": 8
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "araç hatası — okuma sırasında yakalandı",
+  "test_notu": "**529 KÜMESİNİN EN GENİŞ ÇOK ANLAMLILIK VAKASI: DÖRT anlam alanı, tek sûrede, n=660.** أيي (n=597, üç anlam) ve خلق (n=261, iki anlam) vakalarını geçiyor. **Bab girdisi çözmez** (dördü de farklı lemma ve bab), **lemma girdisi kısmen çözer** (قَوْم/مَقَام/مُسْتَقِيم farklı lemmalar ama تَقُومُ ve قَوْم ayrımı bağlam gerektirir). **Bu vaka, 697/705'in 'üçüncü katman zorunlu' sonucunu ÜÇÜNCÜ kez doğruluyor.**",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 770,
+  "aday": "قلب *(çevirme; kalp)* — SÛREDE DÖRT GEÇİŞ VE 26:219'DA İLK KEZ 'DOLAŞMA' ANLAMINDA. 26:89 بِقَلْبٍ سَلِيمٍ *(temiz kalple)* · 26:194 عَلَىٰ قَلْبِكَ *(senin kalbine)* · 26:200 فِى قُلُوبِ ٱلْمُجْرِمِينَ *(suçluların kalplerine)* — üçü de 'KALP'. 26:219: وَتَقَلُّبَكَ فِى ٱلسَّٰجِدِينَ *(secde edenler arasında dolaşman)* — 'DOLAŞMA, ÇEVRİLME', bab V masdar. **Aynı sûrede iki anlam; 529 kümesine DOKUZUNCU sûre-içi vaka.** AYRICA سجد *(secde)* 26:46'dan geri geliyor: orada büyücüler EDİLGEN secdeye kapanıyordu ve ayet ★★★ (pas z=5,38); burada topluluk adı ve YILDIZSIZ.",
+  "olculen": {
+   "kok": "قلب",
+   "korpus_n": 168,
+   "anlamlar": [
+    {
+     "ayetler": [
+      89,
+      194,
+      200
+     ],
+     "anlam": "kalp"
+    },
+    {
+     "ayet": 219,
+     "anlam": "dolaşma",
+     "bab": 5
+    }
+   ],
+   "sinif_vaka_sayisi": 9,
+   "sjd_cifti": {
+    "26:46": "edilgen, ★★★",
+    "26:219": "topluluk adı, yıldızsız"
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "araç hatası — okuma sırasında yakalandı",
+  "test_notu": "529 kümesine sûre 26'nın DOKUZUNCU sûre-içi vakası. **BU VAKADA BAB GİRDİSİ ÇÖZER** (bab V masdar / isim), yani 569/584'ün önerisi burada yeterli — 769'un (قوم) tersine. TUR SONU: 529 vakaları 'bab yeter / lemma yeter / bağlam gerekir' diye üçe ayrılacak; ilk sayım: bab yeter — صرف, قرن, رجو, طلق, سوي, قلب; lemma yeter — جنن, صلح, جبل; bağlam gerekir — أيي, خلق, لسن, نظر, قوم, ذكر, طوع.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 771,
+  "aday": "SÛRENİN İKİNCİ MÜHÜR ÇİFTİ 26:220'DE ÇIKIYOR — سَمِيع|عَلِيم. Sûrenin on mühründen dokuzu عَزِيز|رَحِيم (sekizi nakarat + 26:217), **onuncusu ve TEK FARKLI OLANI 26:220'de سَمِيع|عَلِيم** ve mühür GEÇERLİ. **Yani sûrenin mühür çeşitliliği ölçüldüğünde: iki çift, ama biri dokuz kez öteki bir kez.** AYRICA سمع *(işitme)* sûrede beşinci geçiş ve İLK KEZ ilâhî sıfat olarak (aday 763); önceki dördü ilâhî eşlik (fiil), Firavun'un alayı, putların yetisi, şeytanların engellenmesi.",
+  "olculen": {
+   "muhur_toplam": 10,
+   "cift_dagilimi": {
+    "عَزِيز|رَحِيم": 9,
+    "سَمِيع|عَلِيم": 1
+   },
+   "nakarat_disi": [
+    "26:217",
+    "26:220"
+   ],
+   "hepsi_gecerli": true,
+   "smc_besinci_gecis": true
+  },
+  "durum": "SAYIM TAM",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:211-220",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "**SÛRE 26'NIN MÜHÜR ENVANTERİ TAMAMLANDI: 10 mühür, 2 çift, hepsi GEÇERLİ (esmâ artefaktı YOK).** Aday 501/598'in mühür sinyali üçüncü sûrede de %100 tutuyor. **AMA UYARI (745): dokuzu tek çiftin tekrarı ve sekizi tek ayetin tekrarı; BAĞIMSIZ MÜHÜR SAYISI 10 DEĞİL 3** (26:9 tipi 1, 26:217, 26:220). Nakarat düzeltmeli mühür sinyali: 3/3 geçerli — hâlâ %100 ama örneklem çok küçük. TUR SONU: mühür sinyali korpus çapında nakarat düzeltmeli hesaplanacak.",
+  "O5_yeni_alanlar_2026_12_06": {
+   "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+   "sonuc": {
+    "sure26_muhur_ayet": 11,
+    "cift": {
+     "رَحْمٰن": 1,
+     "عَزِيز|رَحِيم": 9,
+     "سَمِيع|عَلِيم": 1
+    },
+    "26:217": [
+     "عَزِيز",
+     "رَحِيم"
+    ],
+    "26:220": [
+     "سَمِيع",
+     "عَلِيم"
+    ]
+   },
+   "ozet": "e_el mührüyle sûre 26'da 11 mühürlü ayet (eski 10): عَزِيز|رَحِيم 9, سَمِيع|عَلِيم 1 (26:220) + رَحْمٰن 1 (yeni). 'İki çift' cümlesi üç biçim olarak okunmalı."
+  },
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 772,
+  "aday": "نزل *(inme, indirme)* — 26:210 ↔ 26:221, AYNI KÖK AYNI BAB AYNI ÖZNE, OLUMSUZDAN SORUYA. 26:210: وَمَا تَنَزَّلَتْ بِهِ ٱلشَّيَٰطِينُ *(onu şeytanlar indirmedi)* — bab V, OLUMSUZ. 26:221: عَلَىٰ مَن تَنَزَّلُ ٱلشَّيَٰطِينُ *(şeytanlar kime iner)* — bab V, SORU. **Aynı kök, aynı bab, aynı özne, aynı fâsıla (ٱلشَّيَٰطِينُ); on bir ayet arayla.** VE 761'in kaynak zinciri artık BEŞ halkalı: 26:192 masdar (kaynak) → 26:193 bab I (aracı) → 26:198 bab II (farazî alıcı) → 26:210 bab V olumsuz (reddedilen) → 26:221 bab V soru (gerçek alıcı sorgusu). AYRICA نبأ *(haber)* sûrede ÜÇÜNCÜ geçiş: 26:6 tehdit, 26:69 anlatı, 26:221 soru.",
+  "olculen": {
+   "kok": "نزل",
+   "cift": [
+    "26:210",
+    "26:221"
+   ],
+   "bab": 5,
+   "ozne": "şeytanlar",
+   "zincir": [
+    {
+     "ayet": "26:192",
+     "bicim": "masdar"
+    },
+    {
+     "ayet": "26:193",
+     "bab": 1
+    },
+    {
+     "ayet": "26:198",
+     "bab": 2
+    },
+    {
+     "ayet": "26:210",
+     "bab": 5,
+     "olumsuz": true
+    },
+    {
+     "ayet": "26:221",
+     "bab": 5,
+     "soru": true
+    }
+   ],
+   "nba_gecis": 3
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:221-227",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "761'İN TAMAMLANMASI: kaynak zinciri beş halkalı ve **bab alanı (`vf`) hepsini otomatik veriyor** — elle kodlama gerektirmeyen yörünge vakası genişledi. TUR SONU: sûre 26'nın bütün bab yörüngeleri otomatik çıkarılıp en uzun olanları listelenecek.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 773,
+  "aday": "أفك *(iftira, uydurma (ifk); döndürülme)* — ÜÇ GEÇİŞ, ÜÇ GÖNDERGE, İKİ SÛRE. 25:4: إِنْ هَٰذَآ إِلَّآ إِفْكٌ ٱفْتَرَىٰهُ *(bu, onun uydurduğu bir yalandan başka bir şey değil)* — gönderge KUR'ÂN (itirazcıların iddiası). 26:45: تَلْقَفُ مَا يَأْفِكُونَ *(uydurduklarını yutuyor)* — gönderge BÜYÜCÜLERİN İŞİ. 26:222: عَلَىٰ كُلِّ أَفَّاكٍ أَثِيمٍ *(her günahkâr yalancıya)* — gönderge ŞEYTANLARIN İNDİĞİ KİŞİ. Aynı kök, üç gönderge. Tek xref 45:7'ye düşüyor ve terkip orada da aynı — donmuş kalıp adayı.",
+  "olculen": {
+   "kok": "أفك",
+   "korpus_n": 30,
+   "gecisler": [
+    {
+     "ayet": "25:4",
+     "gonderge": "Kur'ân"
+    },
+    {
+     "ayet": "26:45",
+     "gonderge": "büyücülerin işi"
+    },
+    {
+     "ayet": "26:222",
+     "gonderge": "şeytanların indiği kişi"
+    }
+   ],
+   "xref": [
+    "45:7"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma blok 26:221-227",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "630'UN TAMAMLANMASI (iki geçişten üçe). 'Aynı kök, gönderge çeşitliliği' sınıfı. UYARI (669/675/684 dersi): 26:222'nin terkibi 45:7 ile birebir aynı, yani donmuş kalıp; gönderge çeşitliliği kısmen korpus kalıbından gelebilir.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 774,
+  "aday": "سمع *(işitme)* — SÛREDE ALTI GEÇİŞ; DİZİ ESMÂDA KAPANMIYOR, GAYB'A DÖNÜYOR. 26:15 ilâhî eşlik · 26:25 Firavun'un alayı · 26:72 putların yetisi · 26:212 şeytanların engellenmesi · 26:220 İLÂHÎ SIFAT (esmâ, mühür) · **26:223 يُلْقُونَ ٱلسَّمْعَ *(kulak verirler)* — ŞEYTANLARIN kulak vermesi.** Aday 763'te 'dizi esmâ ile kapanıyor' demiştim; **YANLIŞTI — altıncı geçiş var ve dizi gayb'a dönüyor.** AYRICA 26:223 أَكْثَرُهُم'ün NAKARAT DIŞI TEK geçişi (aday 707'nin envanterinde 'farklı yapı' diye ayrılmıştı; doğru ayrılmış).",
+  "olculen": {
+   "kok": "سمع",
+   "gecis": 6,
+   "dizi": [
+    "ilâhî",
+    "Firavun",
+    "putlar",
+    "şeytanlar",
+    "ilâhî sıfat (esmâ)",
+    "şeytanlar"
+   ],
+   "763_duzeltmesi": "dizi kapanmıyor",
+   "eksrhm_nakarat_disi": "26:223"
+  },
+  "durum": "ACIK — 763 DÜZELTİLDİ",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:221-227",
+  "etiket": "kendi kaydımızın düzeltilmesi",
+  "test_notu": "**763'ÜN 'dizi kapanıyor' YORUMU DÜŞTÜ.** 26:220'de esmâ geldiğinde diziyi kapalı saymıştım; üç ayet sonra altıncı geçiş var. **DERS: bir dizi 'kapandı' denmeden önce sûrenin SONUNA kadar okunmalı** — 26:220'de sûrenin yedi ayeti kalmıştı. Bu, 554→570, 578→616, 650→728, 666→667 emsalleriyle aynı sınıf: kendi kaydım düştü ve düşürüldüğü belgelendi.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 775,
+  "aday": "ADAY 755'İN ÖN-KAYDI TUTTU — SÛRE ADI, SÛRE İÇİ ANLAMLA ÖRTÜŞMÜYOR. 26:202'de, 26:224 okunmadan önce şöyle yazmıştım: *'شعر kökünün üçüncü geçişi 26:224'te ٱلشُّعَرَآء *(şairler)* biçiminde olacak ve bu korpusta AZINLIK anlam; dolayısıyla sûre adı, sûrenin kendi içindeki iki geçişin anlamıyla ÖRTÜŞMEYECEK.'* **SONUÇ: 26:224 وَٱلشُّعَرَآءُ يَتَّبِعُهُمُ ٱلْغَاوُۥنَ; geçiş burada, biçim ٱلشُّعَرَآء.** Ve dikey satırı ▸önce بغت *(ansızın gelme)* x85,3 · مكر *(tuzak)* x21,5 veriyor — korpus komşuluğu 'farkına varma' bağlamı, 'şair' değil. Sûrenin iki önceki geçişi (26:113, 26:202) de 'farkına varma' anlamındaydı. **TAHMİN TUTTU.**",
+  "olculen": {
+   "tahmin": "üçüncü geçiş 26:224'te, azınlık anlam, sûre adı örtüşmeyecek",
+   "sonuc": "TUTTU",
+   "gecisler": [
+    {
+     "ayet": "26:113",
+     "anlam": "farkına varma"
+    },
+    {
+     "ayet": "26:202",
+     "anlam": "farkına varma"
+    },
+    {
+     "ayet": "26:224",
+     "anlam": "şairler"
+    }
+   ],
+   "dikey": "▸önce بغت x85,3 (farkına varma bağlamı)"
+  },
+  "durum": "ÖN-KAYIT TUTTU",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:221-227",
+  "etiket": "ön-kayıt sınaması — TUTTU",
+  "test_notu": "**DÖRDÜNCÜ ÖN-KAYIT BAŞARISI ve ÜÇÜNCÜSÜ ÇALIŞAN ALANA DAYANIYORDU** (720, 721, 755 tuttu; 722 düştü). 722'nin kuralı dördüncü kez doğrulandı. UYARI (688'in uyarısı aynen geçerli): sûre adları metnin kendisinden gelmemiş olabilir; **ad-metin ilişkisi bu projede TEST DIŞI.** Bu bulgu 'sûre adı metinle örtüşmüyor' diye YORUMLANMAYACAK; yalnız kök sıklık dağılımı olarak kaydediliyor.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 776,
+  "aday": "İKİ SEYREK KÖK, İKİ UÇ KOMŞULUK KATI — VE 735'İN UYARISI DÖRDÜNCÜ KEZ. 26:225: أَلَمْ تَرَ أَنَّهُمْ فِى كُلِّ وَادٍ يَهِيمُونَ *(görmez misin: her vadide başıboş dolaşırlar)*. هيم *(başıboş dolaşma; susuzluk)* korpusta İKİ geçişli: ▸önce شرب *(içme)* x297,4, ▸sonra listesi BOŞ. ودي *(vâdi)* korpusta 12 geçişli: ▸sonra نمل *(karınca)* **x534,8** — okumada görülen en yüksek İKİNCİ tek komşuluk (rekor 26:181'in x661,4'ü). **VE İKİ KAT DA ŞİŞKİN: نمل komşuluğu 27:18'deki karınca vadisi sahnesinden, شرب komşuluğu 56:55'teki susuz deve benzetmesinden geliyor — yani her iki kat da TEK BİR SAHNEDEN.**",
+  "olculen": {
+   "kokler": [
+    {
+     "kok": "هيم",
+     "n": 2,
+     "kat": 297.4,
+     "komsu": "شرب"
+    },
+    {
+     "kok": "ودي",
+     "n": 12,
+     "kat": 534.8,
+     "komsu": "نمل"
+    }
+   ],
+   "kaynak_sahneler": [
+    "27:18 karınca vadisi",
+    "56:55 susuz deve"
+   ],
+   "rekor": "26:181 x661,4"
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 26:221-227",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "**689/694/729/735 KÜMESİNİN DÖRDÜNCÜ VE EN AÇIK VAKASI.** Artık desen kesin ve sebebi de belli: seyrek köklerin zenginleşme katı TEK BİR SAHNEDEN geliyor. **TUR SONU ZORUNLU (729/735'in koşulu): 'bir kökün geçişlerinin kaçı aynı sahnede' alanı üretilecek; bu alan olmadan n<=25 köklerin dikey satırları KULLANILAMAZ.** Sûre 26'da bu vakalar: شحن (x301,6), غبر (x399,0), مطر (x502,7), كيل (x661,4), ودي (x534,8), هيم (x297,4), عجم (x472,7), قسطس (x554,4), سقط/كسف (x520/554) — DOKUZ vaka.",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 777,
+  "aday": "فعل *(yapma, işleme)* — SÛREDE BEŞ GEÇİŞ VE SÛRE İLK KISSADA AÇTIĞI KÖKLE KAPANIYOR. 26:19: وَفَعَلْتَ فَعْلَتَكَ ٱلَّتِى فَعَلْتَ *(ve yaptın o yaptığını)* — kök ÜÇ kez, Firavun'un suçlaması. 26:20: فَعَلْتُهَآ إِذًا *(onu o zaman yaptım)* — Mûsâ'nın itirafı. 26:74: كَذَٰلِكَ يَفْعَلُونَ *(böyle yapıyorlar)* — atalar geleneği. 26:226: يَقُولُونَ مَا لَا يَفْعَلُونَ *(yapmadıklarını söylerler)* — SÖZ-EYLEM UYUMSUZLUĞU. **Beş geçiş; ve 26:19, 26:74, 26:226'nın fâsılası AYNI KELİME (يَفْعَلُونَ).** Sûre, ilk kıssada açtığı kökle son bölütünde kapanıyor. AYRICA 26:226 yalnız İKİ kök taşıyor: قول *(söz söyleme)* ve فعل — karşı karşıya.",
+  "olculen": {
+   "kok": "فعل",
+   "gecis": 5,
+   "ayetler": [
+    19,
+    19,
+    19,
+    20,
+    74,
+    226
+   ],
+   "fasila_ayni": [
+    19,
+    74,
+    226
+   ],
+   "26_226_kok_sayisi": 2
+  },
+  "durum": "SAYIM TAM",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:221-227",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "614/650'NİN TAMAMLANMASI. 'Sûre açtığı kökle kapanıyor' iddiası ÖLÇÜLEBİLİR ama UYARI (aday 600): fâsıla kısıtı N sınıfı muzâri çoğul ağırlıklı; يَفْعَلُونَ bu kalıba doğal düşüyor ve üç fâsıla tekrarı kısıttan gelebilir. **Null zorunlu: fâsıla kısıtı altında bir kökün üç kez fâsıla olma olasılığı.**",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 778,
+  "aday": "26:227 — SÛRENİN SON AYETİ VE ÜÇ UÇ DEĞER. **3MP x14 — OKUMADA TEK ŞAHISTAN EN YÜKSEK SAYIM** (önceki rekor 26:49'un 2MP x10'uydu). n=19 — sûrenin ikinci en uzun ayeti (en uzunu 26:49, n=21). Simetri [3,12,15,1] — okumada en uzun ikinci bölüt. **VE İKİ KÖK BİRDEN İKİLENİYOR: ظلم *(zulüm, karanlık)* x2 ve قلب *(çevirme; kalp)* x2** — okumada ÜÇÜNCÜ vaka (26:118 فتح/بين, 26:189 عذب/يوم). AYRICA قلب sûrede beşinci ve son geçiş, üç anlam alanında: kalp (26:89, 194, 200) / dolaşma (26:219) / **devriliş** (26:227, bab VII). Ve sûrenin son lafzı burada; on üç lafzın hepsi 26:89'dan sonraydı (aday 665).",
+  "olculen": {
+   "ayet": "26:227",
+   "sahis_3MP": 14,
+   "onceki_rekor": {
+    "ayet": "26:49",
+    "sahis": "2MP x10"
+   },
+   "n": 19,
+   "simetri": [
+    3,
+    12,
+    15,
+    1
+   ],
+   "ikilenen_kokler": [
+    "ظلم",
+    "قلب"
+   ],
+   "qlb_anlamlar": 3,
+   "son_lafiz": true
+  },
+  "durum": "SAYIM TAM",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 26:221-227",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "693'ÜN ÜÇÜNCÜ VAKASI ('iki kök birden ikileniyor'). VE 770'in قلب vakası genişledi: üç anlam alanı, beş geçiş. UYARI: 26:227 sûrenin ikinci en uzun ayeti ve YILDIZSIZ — aday 602/632'nin karşı yönlü kanıtına yeni veri (26:49 de en uzun ve yıldızsızdı).",
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 779,
+  "aday": "SÛRE 26 KAPANIŞ BİLANÇOSU — HAM SAYIMLAR VE NAKARAT DÜZELTMESİ. HAM: 227 ayet · yıldız ★★★ 41 (%18,1) · ★★ 10 · ★ 16 · yıldızsız 160 · iltifât 15 · esmâ token 51 · esit dolu 44 ayet · nakarat alanı dolu 34 ayet · mühür 10. NAKARAT DÜZELTMELİ (aday 700/739/771): nakarat kümeleri 6 (26:8 tipi 6+2 gömülü, 26:9 tipi 8, 26:107 tipi 5, 26:108 tipi 8, 26:109 tipi 5, 26:153 tipi 2) → **34 standalone + 2 gömülü = 36 nakarat ayeti (%15,9)**. **★★★ 41'in 16'sı iki nakarattan → bağımsız ★★★ 25, düzeltilmiş pay (41-14)/227 = %11,9.** **Esmâ 51 tokenin en az 22'si nakarattan → bağımsız ≈29.** **İltifât 15'in en az 4'ü tek nakarattan → ≤11.** **Mühür 10'un bağımsız sayısı 3.** **esit 44'ün büyük kısmı nakarat kümelerinden.**",
+  "olculen": {
+   "ham": {
+    "ayet": 227,
+    "yildiz3": 41,
+    "yildiz2": 10,
+    "yildiz1": 16,
+    "yildizsiz": 160,
+    "iltifat": 15,
+    "esma": 51,
+    "esit": 44,
+    "nakarat": 34,
+    "muhur": 10
+   },
+   "duzeltilmis": {
+    "nakarat_ayet": 36,
+    "yildiz3_bagimsiz": 25,
+    "yildiz3_pay": 0.119,
+    "esma_bagimsiz": 29,
+    "iltifat_ust_sinir": 11,
+    "muhur_bagimsiz": 3
+   }
+  },
+  "durum": "SAYIM TAM — test tur sonunda",
+  "oncelik": "P0",
+  "kaynak": "sûre 26 kapanışı",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "**SÛRE 26'NIN MAKRO PROFİLİ BÜTÜNÜYLE YENİDEN YAZILMALI.** Ham sayımların BEŞİ de nakarat tekrarlarıyla şişmiş: ★★★ payı, esmâ, iltifât, esit, mühür. **VE ALTINCISI (aday 762): kök sayımları.** TUR SONU ZORUNLU: (a) nakarat eşiği tanımlanacak (2 üyeli küme nakarat mı?); (b) beş ölçüm nakarat düzeltmeli yeniden hesaplanacak; (c) aday 602'nin korpus taraması (r=-0,367) düzeltmeli yeniden koşulacak — öteki sûrelerin nakarat düzeltmesi yapılmadı ve sûre 26 sıralamada aşağı iner.",
+  "O5_yeni_alanlar_2026_12_06": {
+   "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+   "sonuc": {
+    "sure26": {
+     "ayet": 227,
+     "nakarat3_tam_ayet": 34,
+     "nakarat3_kume": 6,
+     "esit2_dolu_ayet": 61,
+     "esma_e_el_ilahi_token": 21,
+     "muhur_e_el_ayet": 11,
+     "muhur_cift": {
+      "رَحْمٰن": 1,
+      "عَزِيز|رَحِيم": 9,
+      "سَمِيع|عَلِيم": 1
+     }
+    }
+   },
+   "ozet": "Sûre 26 yeni alanlarla: esmâ (e_el ilâhî) 21 token (ham 51), esit2 dolu 61 ayet (eski 44), mühür 11 (eski 10), nakarat3 34. Yıldız sayıları kanıt değil (md. 54d)."
+  },
+  "_grup": "AG_furkan"
+ },
+ {
+  "no": 780,
+  "aday": "SÛRE 27 MAKRO — A/R ORANI TERSİNE DÖNÜYOR: OKUMADA İLK KEZ A/R > 1. Sûre 27: Allah 27 (korpus tabanının 0,67 katı) · رَبّ *(Rab)* 12 (0,82 kat) · **A/R = 2,25**. Karşılaştırma: sûre 23 → 0,57 · sûre 25 → 0,57 · sûre 26 → 0,36 · sûre 24 → Rab SIFIR (tanımsız) · **sûre 27 → 2,25**. 'Mekkî 0,57' hipotezi sûre 26'da düşmüştü (0,36); sûre 27 onu TERS YÖNDEN de düşürüyor. **Beş sûrede A/R: 0,57 · tanımsız · 0,57 · 0,36 · 2,25 — dağılım çok geniş ve 'sûre tipi' ile açıklanamıyor.** AYRICA ilk lafız 27:8'de (göreli konum 0,086); sûre 25'te 0,22, sûre 26'da 0,39 — **lafız gecikmesi de sûreye özgü.**",
+  "olculen": {
+   "sure": 27,
+   "ayet": 93,
+   "kelime": 1151,
+   "ort_kelime": 12.38,
+   "A": 27,
+   "R": 12,
+   "AR": 2.25,
+   "A_kat": 0.67,
+   "R_kat": 0.82,
+   "karsilastirma": {
+    "23": 0.57,
+    "25": 0.57,
+    "26": 0.36,
+    "27": 2.25
+   },
+   "ilk_lafiz_goreli": {
+    "25": 0.22,
+    "26": 0.39,
+    "27": 0.086
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "sûre 27 makro profili",
+  "etiket": "makro profil üretimi",
+  "test_notu": "**ADAY 527/601/665 KÜMESİNE KRİTİK VERİ.** 'Mekkî sûrelerde A/R ~0,57' hipotezi iki kez düştü (26: aşağı, 27: yukarı). **TUR SONU ZORUNLU: korpus çapında A/R dağılımı ve Mekkî/Medenî ayrımıyla ilişkisi — hipotez kurulmadan önce dağılım görülmeliydi.** DERS: dört sûrede görülen bir aralıktan hipotez kurmak erken oldu; beşinci sûre onu ikinci kez düşürdü.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 781,
+  "aday": "SÛRE 27 MAKRO — NAKARAT SIFIR VE KAFİYE KIRILMASI SIFIR: SÛRE 26'NIN DOĞAL KONTROLÜ. Sûre 27: **nakarat alanı dolu ayet 0**; `esit` dolu yalnız ÜÇ ayet (27:3 → 31:4 · 27:58 → 26:173 · 27:71 → beş ayet). **Fâsıla 93/93 N sınıfı ve KIRILMA SIFIR.** Sûre 26: nakarat 34 standalone + 2 gömülü (36 ayet, %15,9), esit 44 ayet, kırılma 4. **Yıldız: sûre 27 ★★★ 9 (%9,7) ve düzeltme GEREKMİYOR; sûre 26 ham %18,1, nakarat düzeltmeli %11,9.** Ve sûre 27 UZUN ayetli (12,38 kel/ayet), sûre 26 KISA (5,81).",
+  "olculen": {
+   "sure27": {
+    "nakarat": 0,
+    "esit_ayet": 3,
+    "kirik": 0,
+    "yildiz3": 9,
+    "pay": 0.097,
+    "ort_kelime": 12.38
+   },
+   "sure26": {
+    "nakarat": 36,
+    "esit_ayet": 44,
+    "kirik": 4,
+    "yildiz3_ham": 41,
+    "pay_ham": 0.181,
+    "pay_duzeltilmis": 0.119,
+    "ort_kelime": 5.81
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "sûre 27 makro profili",
+  "etiket": "makro profil üretimi",
+  "test_notu": "**ADAY 602/683/779 İÇİN DOĞAL KONTROL GRUBU.** Sûre 27 uzun ayetli + nakaratsız; sûre 26 kısa ayetli + nakarat yoğun. **İki sûre birlikte kısa ayet yanlılığı hipotezini doğrudan sınayabilir: sûre 27'nin ★★★ payı %9,7 ve düzeltme gerekmiyor; sûre 26'nın düzeltilmiş payı %11,9.** Yani ayet uzunluğu iki katına çıkınca ★★★ payı düşüyor — 602'nin yönüyle uyumlu. TUR SONU: iki sûre kontrollü karşılaştırma olarak kullanılacak.",
+  "O5_yeni_alanlar_2026_12_06": {
+   "not": "KARARLAR md. 54i; ciktilar/o5_nakarat_adaylar.json. Eski sayılar korunur.",
+   "sonuc": {
+    "sure27": {
+     "ayet": 93,
+     "nakarat3_tam_ayet": 0,
+     "nakarat3_kume": 0,
+     "esit2_dolu_ayet": 12,
+     "esma_e_el_ilahi_token": 13,
+     "muhur_e_el_ayet": 7,
+     "muhur_cift": {
+      "حَكِيم|عَلِيم": 1,
+      "عَزِيز|حَكِيم": 1,
+      "غَفُور|رَحِيم": 1,
+      "رَحْمٰن|رَحِيم": 1,
+      "غَنِيّ|كَرِيم": 1,
+      "عَزِيز|عَلِيم": 1,
+      "خَبِير": 1
+     }
+    },
+    "sure26": {
+     "ayet": 227,
+     "nakarat3_tam_ayet": 34,
+     "nakarat3_kume": 6,
+     "esit2_dolu_ayet": 61,
+     "esma_e_el_ilahi_token": 21,
+     "muhur_e_el_ayet": 11,
+     "muhur_cift": {
+      "رَحْمٰن": 1,
+      "عَزِيز|رَحِيم": 9,
+      "سَمِيع|عَلِيم": 1
+     }
+    }
+   },
+   "ozet": "Sûre 27: nakarat3 0, esit2 dolu 12 ayet (eski esit 3), mühür 7 ayet / 7 farklı biçim. '26'nın doğal kontrolü' karşıtlığı (nakarat 34 ↔ 0) duruyor; esit farkı 61 ↔ 12."
+  },
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 782,
+  "aday": "SÛRE 27 ESMÂ ÖN DENETİMİ — 33 TOKENİN 13'Ü ARTEFAKT ADAYI (%39). Dağılım: مُبِين 6 · آخِر 4 · مُؤْمِن 3 · عَزِيز 3 · حَكِيم 2 · عَلِيم 2 · رَحِيم 2 · كَرِيم 2 · غَفُور, رَحْمٰن, مَلِك, قَوِيّ, غَنِيّ, وَلِيّ, سَلام, بَرّ, خَبِير birer. **ARTEFAKT ADAYLARI: مُبِين (gönderge kitap/söz), آخِر (âhiret, zaman adı), مُؤْمِن (insanlar) — 13 token, %39.** İlk üç geçiş okundu ve üçü de artefakt çıktı (27:1 مُبِين/kitap, 27:2 مُؤْمِن/insanlar, 27:3-4-5 آخِر/âhiret). **Sûre 25'te hata oranı %36, sûre 26'da مُؤْمِن on beş token %100 artefakttı.** Mühürlü ayetler: 27:6, 9, 11, 30, 40, 78 ve **mühür çiftleri ÇEŞİTLİ** (حَكِيم|عَلِيم, عَزِيز|حَكِيم, غَفُور|رَحِيم, رَحْمٰن|رَحِيم…) — sûre 26'nın tersine tek çiftin tekrarı değil.",
+  "olculen": {
+   "token": 33,
+   "ayet": 26,
+   "muhur": 6,
+   "artefakt_adayi": 13,
+   "oran": 0.39,
+   "okunan_ilk_uc": "üçü de artefakt",
+   "muhur_cift_cesitliligi": "yüksek",
+   "sure25_hata": 0.36,
+   "sure26_mumin": "15/15 artefakt"
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "sûre 27 makro profili",
+  "etiket": "makro profil üretimi",
+  "test_notu": "**ADAY 461/598/682/709 KÜMESİNE ÜÇÜNCÜ SÛRE VERİSİ.** Ön tahmin: sûre 27'nin esmâ hata oranı ~%39 çıkacak. **VE MÜHÜR ÇEŞİTLİLİĞİ SÛRE 26'NIN TERSİ — bu, aday 745/771'in 'bağımsız mühür sayısı' sorununu sûre 27'de doğal olarak çözüyor: altı mühür, altı ayrı konum, tekrar yok.** Sûre 27, mühür sinyalini (aday 501/598) test etmek için sûre 26'dan çok daha uygun.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 783,
+  "aday": "27:3-4-5 — ÜÇ ARDIŞIK AYETTE آخِر *(âhiret)* VE ÜÇÜ DE ESMÂ ARTEFAKTI. 27:3: وَهُم بِٱلْءَاخِرَةِ هُمْ يُوقِنُونَ *(âhirete kesin inanırlar)* — müminlerin niteliği. 27:4: إِنَّ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْءَاخِرَةِ *(âhirete inanmayanlar)* — TERS KUTUP. 27:5: وَهُمْ فِى ٱلْءَاخِرَةِ هُمُ ٱلْأَخْسَرُونَ *(âhirette en çok ziyana uğrayanlar)* — sonuç. **Üç ardışık ayet, aynı kelime, üç işlev: yakîn / red / sonuç.** Ve sûrenin dört آخِر tokeninin ÜÇÜ bu üçlüde. AYRICA 26:181 ile خسر *(hüsran, ziyan)* karşılaştırması: orada ٱلْمُخْسِرِينَ *(eksiltenler)* ÖLÇÜDE HİLE, burada ٱلْأَخْسَرُونَ ÂHİRET HÂLİ — aynı kök, iki alan.",
+  "olculen": {
+   "uclu": [
+    "27:3",
+    "27:4",
+    "27:5"
+   ],
+   "kelime": "ٱلْءَاخِرَة",
+   "islevler": [
+    "yakîn",
+    "red",
+    "sonuç"
+   ],
+   "esma_artefakt": 3,
+   "sure_toplam_token": 4,
+   "hsr_cifti": {
+    "26:181": "ölçüde hile",
+    "27:5": "âhiret hâli"
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:1-10",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "'Üç ardışık ayet, aynı kelime, üç işlev' sınıfı — 26:54-56 ve 26:128-130 ile aynı aile (aday 637/699). ESMÂ İÇİN: üç token da artefakt ve üçü ardışık; **bu, esmâ hata oranının ayet düzeyinde KÜMELENDİĞİNİ gösteriyor** — hata rastgele dağılmıyor, bir kelimenin tekrarına bağlı. TUR SONU: esmâ artefaktlarının kümelenme deseni ölçülecek.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 784,
+  "aday": "لدن *(kat, nezd)* + حكم *(hüküm)* — 660'IN ÜÇÜNCÜ VAKASI, ÜÇÜNCÜ EDATLA. 26:21 (Mûsâ): فَوَهَبَ لِى رَبِّى حُكْما *(Rabbim bana hüküm bağışladı)* — وهب *(bağışlama)*, PERF. 26:83 (İbrâhîm): رَبِّ هَبْ لِى حُكْما *(Rabbim bana hüküm bağışla)* — وهب, IMPV. 27:6: وَإِنَّكَ لَتُلَقَّى ٱلْقُرْءَانَ مِن لَّدُنْ حَكِيمٍ عَلِيمٍ *(sen bu Kur'ân'ı hikmet sahibi ve bilen bir katından almaktasın)* — لدن ile ve EDİLGEN. **Üç ayet, aynı حكم kökü, üç farklı alma biçimi: bağışlandı / bağışla / (katından) alınmakta.** Ve dikey ölçüm لدن için ▸önce وهب x44,0 veriyor — **çift korpusta bağlı**, yani üçlü ayete özgü değil.",
+  "olculen": {
+   "kok": "حكم",
+   "gecisler": [
+    {
+     "ayet": "26:21",
+     "fiil": "وهب",
+     "kip": "PERF"
+    },
+    {
+     "ayet": "26:83",
+     "fiil": "وهب",
+     "kip": "IMPV"
+    },
+    {
+     "ayet": "27:6",
+     "edat": "لدن",
+     "cati": "edilgen"
+    }
+   ],
+   "dikey": "لدن ▸önce وهب x44,0"
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma blok 27:1-10",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "660'IN SÛRELER ARASI GENİŞLEMESİ. UYARI (669/675/684 dersi): لدن'in dikey satırı وهب ile bağlı olduğunu gösteriyor — üçlünün en az bir parçası korpus kalıbından geliyor. Test edilebilir öğe yalnız ALMA BİÇİMİ (bağış / istek / edilgen alım) ve o alan YOK.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 787,
+  "aday": "SÛRE 27'DE MÜHÜR ÇİFTLERİ ÇEŞİTLİ — SÛRE 26'NIN TERSİ. 27:6: حَكِيم|عَلِيم. 27:9: عَزِيز|حَكِيم. Üç ayet arayla İKİ FARKLI ÇİFT ve حَكِيم ikisinde de var. Sûrenin altı mührü: 27:6, 9, 11, 30, 40, 78 — ve makro dağılımına göre çiftler حَكِيم|عَلِيم, عَزِيز|حَكِيم, غَفُور|رَحِيم, رَحْمٰن|رَحِيم gibi çeşitli. **SÛRE 26'DA on mühürden DOKUZU tek çiftti (عَزِيز|رَحِيم) ve SEKİZİ tek ayetin tekrarıydı; bağımsız mühür sayısı 3'tü** (aday 771). **Sûre 27'de altı mühür, altı ayrı konum, tekrar YOK — bağımsız sayı 6.**",
+  "olculen": {
+   "sure27_muhur": 6,
+   "bagimsiz": 6,
+   "cift_cesitliligi": "yüksek",
+   "ilk_iki": [
+    "حَكِيم|عَلِيم",
+    "عَزِيز|حَكِيم"
+   ],
+   "sure26": {
+    "muhur": 10,
+    "bagimsiz": 3,
+    "tek_cift": 9
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:1-10",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "**ADAY 501/598/745/771'İN MÜHÜR SİNYALİ İÇİN SÛRE 27 ÇOK DAHA UYGUN BİR TEST ZEMİNİ:** altı bağımsız mühür, tekrar yok. Sûre 26'da örneklem 3'e düşmüştü. TUR SONU: sûre 27'nin altı mührü tek tek denetlenip mühür sinyali (mühürlü konumdaki esmâ artefakt olmaz) üçüncü kez sınanacak — bu kez örneklem iki katı.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 788,
+  "aday": "27:10 — ALTI 3-GRAM'IN ALTISI DA TEK BİR AYETE (28:31) DÜŞÜYOR. فَأَلْقِهَا فَلَمَّا رَءَاهَا تَهْتَزُّ كَأَنَّهَا جَآنٌّ وَلَّىٰ مُدْبِرا وَلَمْ يُعَقِّبْ. xref: ألقى+عصا+رأى · عصا+رأى+اهتزّت · رأى+اهتزّت+جانّ · اهتزّت+جانّ+ولّى · جانّ+ولّى+مدبر · ولّى+مدبر+يعقّب — **altısı da 28:31**. **Okumada bir ayetin tek bir ayete bu kadar çok bağla bağlandığı ilk yer** — donmuş kalıp adayı (aday 437) ve muhtemelen iki ayet neredeyse özdeş. AMA `esit` alanı BOŞ, yani tam ayet eşleşmesi yok. AYRICA 26:32 ile sözcük farkı: orada ثُعْبَانٌ مُّبِينٌ *(apaçık yılan)*, burada كَأَنَّهَا جَآنٌّ *(bir yılan gibi)* — **aynı olay, iki sözcük, ve burada bir BENZETME var**. Ve جنن *(cennet; cin)* burada ÜÇÜNCÜ anlamda (yılan/cin); sûre 26'da 'cennet' ve 'delilik'ti (aday 619).",
+  "olculen": {
+   "ayet": "27:10",
+   "xref_3gram": 6,
+   "hepsi": "28:31",
+   "esit": "boş",
+   "26_32_farki": {
+    "26:32": "ثُعْبَانٌ مُّبِينٌ",
+    "27:10": "كَأَنَّهَا جَآنٌّ"
+   },
+   "jnn_ucuncu_anlam": true
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:1-10",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "**ADAY 621'E YENİ BİR SINAMA TÜRÜ: `esit` boş ama ALTI 3-gram tek ayete düşüyor.** Bu, önerilen üç eşiğin (tam / n-1,n-2 / k-ardışık) hiçbirine tam uymuyor; **dördüncü bir ölçüt önerisi: 'xref yoğunluğu' — bir ayetin 3-gramlarının kaçı tek bir hedefe düşüyor.** Bu ölçüt `xref` alanından OTOMATİK çıkarılabilir. VE 529 kümesine: جنن üçüncü anlam (cennet / delilik / yılan-cin).",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 789,
+  "aday": "SÛRE 27'DE MÜHÜR ÇEŞİTLİLİĞİ — BEŞ AYET İÇİNDE ÜÇ AYRI ÇİFT. 27:6 حَكِيم|عَلِيم · 27:9 عَزِيز|حَكِيم · 27:11 غَفُور|رَحِيم. **Üç mühür, üç ayrı çift, tekrar yok; ve حَكِيم ilk ikisinde ortak.** Sûre 26'da on mühürden DOKUZU tek çiftti (عَزِيز|رَحِيم) ve SEKİZİ tek ayetin tekrarıydı; bağımsız mühür sayısı 3'tü (aday 771). **Sûre 27'de ilk üç mühür zaten üç bağımsız gözlem.** Üçü de GEÇERLİ (gönderge ilâhî).",
+  "olculen": {
+   "muhurler": [
+    {
+     "ayet": "27:6",
+     "cift": "حَكِيم|عَلِيم"
+    },
+    {
+     "ayet": "27:9",
+     "cift": "عَزِيز|حَكِيم"
+    },
+    {
+     "ayet": "27:11",
+     "cift": "غَفُور|رَحِيم"
+    }
+   ],
+   "bagimsiz": 3,
+   "gecerli": 3,
+   "sure26_karsilastirma": {
+    "muhur": 10,
+    "bagimsiz": 3,
+    "tek_cift": 9
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "787'NİN İLK VERİSİ. **Mühür sinyali (aday 501/598) sûre 27'de üçüncü kez ve bu kez BAĞIMSIZ örneklemle sınanıyor.** Şu ana kadar 3/3 geçerli. Sûre sonunda altı mührün altısı da denetlenecek; sûre 26'da örneklem 3'e düşmüştü, burada 6 olacak.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 790,
+  "aday": "OKUMADA GÖRÜLEN EN YÜKSEK KOMŞULUK KATI: x948,5 — VE TEK SAHNEDEN. 27:12'de تسع *(dokuz)* dikey ölçümü ▸sonra نعج *(dişi koyun)* **x948,5** veriyor. Önceki rekor 26:181'in كيل *(ölçme)* ▸sonra قسطس *(kıstas)* x661,4'üydü. **Kök korpusta YEDİ geçişli ve kat 38:23'teki 'doksan dokuz dişi koyun' sahnesinden geliyor** — yani tek bir sahne. **ADAY 776/735'İN BEŞİNCİ VE EN UÇ VAKASI.** Sûre 27'de şimdiden üç böyle vaka: تسع x948,5 · ودي x534,8 (27:18) · نمل x520,0 (27:18). AYRICA 27:12'de AÇIK SAYI SÖZCÜĞÜ var (تِسْعَ ءَايَٰتٍ *(dokuz âyet)*) ve dört xref 20:22, 28:32'ye düşüyor.",
+  "olculen": {
+   "kok": "تسع",
+   "korpus_n": 7,
+   "kat": 948.5,
+   "komsu": "نعج",
+   "kaynak_sahne": "38:23",
+   "onceki_rekor": {
+    "ayet": "26:181",
+    "kat": 661.4
+   },
+   "sure27_vakalar": [
+    {
+     "kok": "تسع",
+     "kat": 948.5
+    },
+    {
+     "kok": "ودي",
+     "kat": 534.8
+    },
+    {
+     "kok": "نمل",
+     "kat": 520.0
+    }
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "**689/694/729/735/776 KÜMESİNİN BEŞİNCİ VE EN UÇ VAKASI.** Desen kesin: n<=25 kökler tek bir sahnede kümelendiğinde kat yüzlerle ölçülüyor. **TUR SONU ZORUNLU: 'aynı sahne' alanı üretilmeden n<=25 köklerin dikey satırları KULLANILAMAZ.** ÇIPA NOTU: 27:12 bir SAYI veriyor (dokuz) ama neyin sayısı olduğu dışında ölçü yok; 26:205'in سِنِينَ vakasıyla aynı sınıf (aday 758) — çıpa sayılmadı.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 791,
+  "aday": "سحر *(büyü, sihir)* — 26:34 ↔ 27:13, KİŞİDEN OLAYA; VE İKİSİNDE DE مُبِين ARTEFAKT. 26:34 (Firavun): إِنَّ هَٰذَا لَسَٰحِرٌ عَلِيمٌ *(bu, bilgili bir büyücü)* — gönderge KİŞİ (elçi). 27:13 (Firavun'un kavmi): هَٰذَا سِحْرٌ مُّبِينٌ *(bu apaçık bir büyü)* — gönderge OLAY (âyetler). **Aynı kök, aynı هَٰذَا işaretiyle, kişiden olaya.** VE İKİSİNDE DE fâsıladaki esmâ ARTEFAKT: 26:34'te عَلِيم (gönderge büyücü), 27:13'te مُبِين (gönderge büyü). **İki sûre, aynı yapı, aynı ölçüm hatası.**",
+  "olculen": {
+   "kok": "سحر",
+   "cift": [
+    "26:34",
+    "27:13"
+   ],
+   "gondergeler": [
+    "kişi (elçi)",
+    "olay (âyetler)"
+   ],
+   "esma_artefakt": [
+    "عَلِيم",
+    "مُبِين"
+   ],
+   "ortak_yapi": "هَٰذَا + isim + sıfat"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "622'NİN SÛRELER ARASI GENİŞLEMESİ. **ESMÂ İÇİN ÖNEMLİ: aynı sözdizimsel kalıp (هَٰذَا + isim + sıfat) iki sûrede de artefakt üretiyor** — 690'ın (26:107 ↔ 26:115) sûreler arası karşılığı. Bu, artefaktın KALIBA bağlı olduğunu gösteriyor: fâsıla konumundaki sıfat, göndergesi ne olursa olsun esmâ sayılıyor. **SINAMA KÜMESİNE: هَٰذَا + isim + sıfat kalıbının korpus çapında esmâ hata oranı.**",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 792,
+  "aday": "يقن *(yakîn, kesin bilgi)* — 27:3 ↔ 27:14, AYNI SÛREDE İKİ KUTUP VE İKİNCİSİ BAB X. 27:3: وَهُم بِٱلْءَاخِرَةِ هُمْ يُوقِنُونَ *(âhirete kesin inanırlar)* — MÜMİNLER, bab IV. 27:14: وَجَحَدُوا۟ بِهَا وَٱسْتَيْقَنَتْهَآ أَنفُسُهُمْ *(içleri kesin olarak inanmışken inkâr ettiler)* — İNKÂRCILAR, bab X. **Aynı kök, iki kutup, iki bab; on bir ayet arayla.** Ve 27:14'te bir ÇELİŞKİ ölçülüyor: iç yakîn ile dış inkâr aynı öznede. جحد *(inkâr, bile bile reddetme)* korpusta 12 geçişli. Tek xref iki ayete düşüyor (7:86, 7:103).",
+  "olculen": {
+   "kok": "يقن",
+   "cift": [
+    "27:3",
+    "27:14"
+   ],
+   "kutuplar": [
+    "müminler",
+    "inkârcılar"
+   ],
+   "bablar": [
+    4,
+    10
+   ],
+   "aralik": 11,
+   "jhd_n": 12
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "'Aynı kök, aynı sûrede iki kutup' sınıfına sûre 27'nin ilk vakası — sûre 26'da bu sınıf altı vakaydı (aday 756). **BURADA FARK: anlam değil KUTUP değişiyor ve bab da değişiyor; yani 529 sınıfına GİRMİYOR** — kök anlamı korunuyor. TUR SONU: 'iki kutup' ve 'iki anlam' vakaları ayrı sınıflar olarak tutulacak.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 793,
+  "aday": "'VERİLEN ŞEY' — 26:21 · 26:83 · 27:15, ÜÇ AYET ÜÇ NESNE. 26:21 (Mûsâ): فَوَهَبَ لِى رَبِّى حُكْما *(Rabbim bana hüküm bağışladı)* — nesne HÜKÜM, PERF. 26:83 (İbrâhîm): رَبِّ هَبْ لِى حُكْما *(Rabbim bana hüküm bağışla)* — nesne HÜKÜM, IMPV. 27:15 (Dâvûd-Süleymân): وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ وَسُلَيْمَٰنَ عِلْما *(Dâvûd'a ve Süleymân'a ilim verdik)* — nesne İLİM, PERF, fâil 1P. **Aynı yapı (fiil + لِ/mef'ûl + soyut ad), üç ayet, iki nesne (hüküm/ilim), üç kip.** AYRICA 27:6'da مِن لَّدُنْ حَكِيمٍ عَلِيمٍ ile aynı iki kök (حكم, علم) esmâ olarak geçiyordu — **sûre 27'de aynı iki kök hem esmâ hem verilen şey.**",
+  "olculen": {
+   "gecisler": [
+    {
+     "ayet": "26:21",
+     "nesne": "hüküm",
+     "kip": "PERF"
+    },
+    {
+     "ayet": "26:83",
+     "nesne": "hüküm",
+     "kip": "IMPV"
+    },
+    {
+     "ayet": "27:15",
+     "nesne": "ilim",
+     "kip": "PERF",
+     "fail": "1P"
+    }
+   ],
+   "27_6_esma": "حَكِيم|عَلِيم",
+   "xref": [
+    "47:16"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "660/784'ÜN GENİŞLEMESİ. **YENİ GÖZLEM: aynı iki kök (حكم, علم) sûre 27'de hem MÜHÜR ESMÂSI (27:6) hem VERİLEN ŞEY (27:15) olarak geçiyor** — ilâhî sıfat ve beşerî bağış aynı kökten. Bu, esmâ tablosunun gönderge sorununa (aday 682/709/747) yeni bir açı: aynı kök iki katmanda ve tablo yalnız lemma bakıyor.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 794,
+  "aday": "27:16 — 'KUŞ DİLİ' TERKİBİ KORPUSTA TEK; VE ÇIPA DEĞERLENDİRMESİ. عُلِّمْنَا مَنطِقَ ٱلطَّيْرِ *(bize kuş dili öğretildi)*. نطق *(konuşma, söz söyleme)* korpusta 12 geçişli ve **مَنطِقَ ٱلطَّيْرِ terkibi korpusta TEK**. Ve طير *(kuş; uçan)* dikey ölçümü ▸önce şekil-biçim x474,2 veriyor — **kök korpusta ağırlıkla 'kuş biçimi verme' bağlamında (3:49, 5:110), burada gerçek kuşlar** (529 sınıfı adayı). **ÇIPA: ayet bir canlı sınıfını (kuş) ve bir yetiyi (dil) ADLANDIRIYOR; ne mekanizma, ne ölçü, ne sınıflandırma — 25:61 düzeyinde 'adlandırma + nitelik'. Ayet ★★ olduğu için mercek eşiği zaten aşılmıyor.**",
+  "olculen": {
+   "terkip": "مَنطِقَ ٱلطَّيْرِ",
+   "korpusta": "tek",
+   "ntq_n": 12,
+   "tyr_dikey": "▸önce şekil-biçim x474,2",
+   "cipa_duzeyi": "adlandırma + nitelik",
+   "yildiz": 2
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "ÇIPA TANIMI İŞİNE (468/561/646/736) SÛRE 27'NİN İLK VAKASI. **VE 529 ADAYI: طير korpusta 'kuş biçimi verme' bağlamında yoğun (x474,2), burada gerçek kuş.** Bu, aday 776'nın 'tek sahneden gelen kat' desenine de uyuyor: 3:49 ve 5:110 aynı sahne. TUR SONU: طير'in geçişlerinin kaçı 'kuş biçimi' sahnesinde.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 795,
+  "aday": "'TOPLANMA' İKİ AYRI KÖKLE — 26:38-39 ↔ 27:17, SÛRELER ARASI. 26:38: فَجُمِعَ ٱلسَّحَرَةُ *(büyücüler toplandı)* ve 26:39: هَلْ أَنتُم مُّجْتَمِعُونَ *(toplanıyor musunuz)* — جمع *(toplama, cem)* kökü. 27:17: وَحُشِرَ لِسُلَيْمَٰنَ جُنُودُهُۥ *(Süleymân'a orduları toplandı)* — حشر *(toplama, mahşer)* kökü. **İki ayrı kök, aynı 'toplanma' alanı, iki sûre.** Bu, 613/627/652/687'nin ('iki ayrı kök, aynı anlam alanı') **sûreler arası** ilk vakası — önceki dört vaka hep sûre içiydi. AYRICA 27:17'nin İKİ FİİLİ DE EDİLGEN (حُشِرَ, يُوزَعُونَ), oran 1,00 → pas z=5,38.",
+  "olculen": {
+   "kokler": [
+    "جمع",
+    "حشر"
+   ],
+   "ayetler": [
+    "26:38",
+    "26:39",
+    "27:17"
+   ],
+   "alan": "toplanma",
+   "sureler_arasi": true,
+   "27_17_pas": 1.0
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "613/627/652/687 KÜMESİNİN SÛRELER ARASI İLK VAKASI. **UYARI: iki sûre arasında kök seçimi farkı, aynı sûre içindeki fark kadar anlamlı değil** — farklı sûrelerin sözcük dağarcığı zaten farklı olabilir. **Test edilebilir öğe: aynı SAHNE tipinde (ordu/kalabalık toplanması) korpusta hangi kökün kullanıldığı.** ÖLÇÜ TANIMI EKSİĞİ: 'sahne tipi' alanı YOK.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 796,
+  "aday": "ADAY 776 DOĞRULANDI — 26:225'TEKİ TAHMİN 27:18'DE KARŞILIĞINI BULDU. 26:225'i okurken ودي *(vâdi)* dikey satırının ▸sonra نمل *(karınca)* x534,8 verdiğini görmüş ve *'kaynak 27:18'deki karınca vadisi sahnesi'* demiştim (aday 776). **27:18 okundu: حَتَّىٰٓ إِذَآ أَتَوْا۟ عَلَىٰ وَادِ ٱلنَّمْلِ *(karınca vadisine geldiklerinde)* ve نمل ▸önce vadi x520,0 — KARŞILIKLI BAĞ.** Ve üçüncü halka: سكن *(sükûn; mesken, konut)* ▸önce karınca x99,1. **ÜÇ KÖK BİRBİRİNE KİLİTLİ VE ÜÇÜ DE TEK AYETTE.** AYRICA نمل *(karınca)* — **sûrenin adını veren kök, tek ayette ÜÇ KEZ** (kök ikilemesi 3); korpusta yalnız DÖRT geçişli.",
+  "olculen": {
+   "tahmin": "26:225'in katı 27:18'den geliyor",
+   "dogrulandi": true,
+   "karsilikli": {
+    "ودي": "▸sonra نمل x534,8",
+    "نمل": "▸önce vadi x520,0",
+    "سكن": "▸önce karınca x99,1"
+   },
+   "nml_korpus_n": 4,
+   "nml_ikile": 3
+  },
+  "durum": "ÖN-KAYIT TUTTU",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "ön-kayıt sınaması — TUTTU",
+  "test_notu": "**BEŞİNCİ ÖN-KAYIT BAŞARISI (720, 721, 755, 775, 796) ve dördüncüsü ÇALIŞAN ALANA dayanıyordu.** Ve bu vaka **735/776'nın 'seyrek kök katı tek sahneden gelir' savını DOĞRUDAN doğruluyor**: üç kök birbirine kilitli ve üçü de tek ayette. **TUR SONU: 'aynı sahne' alanı üretildiğinde bu üçlü ilk sınama vakası olacak.**",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 797,
+  "aday": "27:19 — ÜÇ KÖK BİRDEN İKİLENİYOR (OKUMADA İLK KEZ) VE DOKUZ 3-GRAM SEKİZİ TEK AYETE. قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَٰلِحا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّٰلِحِينَ: **قول *(söz söyleme)* x2 · نعم *(nimet; davar)* x2 · صلح *(iyi, elverişli olma; ıslah)* x2 — OKUMADA İLK KEZ ÜÇ KÖK BİRDEN İKİLENİYOR** (önceki vakalar iki kökle: 26:118, 26:189, 26:227). Ve **dokuz 3-gram'ın SEKİZİ 46:15'e düşüyor** — 27:10'un altı bağını geçiyor. n=24, sûrenin okunan en uzun ayeti; 2MS x8 · 1S x7. Yıldızın tek kaynağı hapaks بسم *(gülümseme (tebessüm))*. AYRICA 26:83 ile dua yapısı: iki elçi, iki emir, AYNI FÂSILA (ٱلصَّٰلِحِينَ).",
+  "olculen": {
+   "ayet": "27:19",
+   "ikilenen_kokler": [
+    "قول",
+    "نعم",
+    "صلح"
+   ],
+   "sayi": 3,
+   "ilk_vaka": true,
+   "onceki": [
+    "26:118",
+    "26:189",
+    "26:227"
+   ],
+   "xref_3gram": 9,
+   "hedef": "46:15",
+   "hedefe_dusen": 8,
+   "n": 24,
+   "hapaks": "بسم"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "693'ÜN DÖRDÜNCÜ VE EN GENİŞ VAKASI (iki kökten üç köke). **VE 788'İN 'xref yoğunluğu' ÖLÇÜTÜNE İKİNCİ VERİ: dokuz 3-gramın sekizi tek hedefe.** Bu ölçüt `xref` alanından otomatik çıkarılabilir ve **iki vaka (27:10 altı/altı, 27:19 sekiz/dokuz) sûre 27'nin ilk iki bloğunda** — sûre 27'de xref yoğunluğu yüksek olabilir. TUR SONU: sûre başına xref yoğunluğu dağılımı.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 798,
+  "aday": "طير *(kuş; uçan)* — ÜÇ AYET, ÜÇ ÖLÇEK: DİL / TOPLULUK / BİREY. 27:16: عُلِّمْنَا مَنطِقَ ٱلطَّيْرِ *(bize kuş dili öğretildi)* — YETİ düzeyi. 27:17: وَحُشِرَ … مِنَ ٱلْجِنِّ وَٱلْإِنسِ وَٱلطَّيْرِ *(cinlerden, insanlardan ve kuşlardan toplandı)* — TOPLULUK düzeyi. 27:20: وَتَفَقَّدَ ٱلطَّيْرَ فَقَالَ مَا لِىَ لَآ أَرَى ٱلْهُدْهُدَ *(kuşları gözden geçirdi: neden hüdhüdü göremiyorum)* — BİREY düzeyi. **Üç ardışık-yakın ayet, aynı kök, üç ölçek: dil → topluluk → birey.** Ve 27:20'de hapaks هدهد *(hüdhüd (ibibik))* — korpusta TEK geçiş, dikey satırı iki listede de BOŞ.",
+  "olculen": {
+   "kok": "طير",
+   "korpus_n": 29,
+   "olcekler": [
+    {
+     "ayet": "27:16",
+     "olcek": "yeti (dil)"
+    },
+    {
+     "ayet": "27:17",
+     "olcek": "topluluk"
+    },
+    {
+     "ayet": "27:20",
+     "olcek": "birey"
+    }
+   ],
+   "hdhd_n": 1
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında görüldü",
+  "test_notu": "'Aynı kök, ölçek yörüngesi' — 656'nın (سقي, türden bireye) genişlemiş hâli ve okumada ilk kez ÜÇ ölçek. ÖLÇÜ TANIMI EKSİĞİ: 'gönderge ölçeği' (yeti/topluluk/birey) alanı YOK; üç geçiş elle kodlandı (496 kümesi).",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 799,
+  "aday": "ÇIPA TABLOSU — SÛRENİN BİYOLOJİYE EN YAKIN BÖLÜTÜNDE YILDIZ DAĞILIMI TERS. 27:16 (kuş dili — canlı sınıfı + yeti, 'adlandırma + nitelik') → **★★**, kaynak edilgenlik. 27:17 (üç sınıflı ordu: cin, ins, kuş) → **★★★**, kaynak edilgenlik. 27:18 (KARINCA VADİSİ — canlı sınıfı + yaşam alanı + davranış dizisi; **sûrenin en güçlü çıpa adayı**) → **YILDIZSIZ**. 27:19 (gülümseme, bir duygu ifadesi; çıpa yok) → **★★★**, kaynak hapaks. 27:20 (hüdhüd — bir kuş türü adı, betimleme yok) → **★★★**, kaynak hapaks. **Yani çıpası en güçlü ayet yıldızsız; çıpası olmayan iki ayet ★★★ ve ikisinin de kaynağı hapaks.**",
+  "olculen": {
+   "tablo": [
+    {
+     "ayet": "27:16",
+     "cipa": "adlandırma+nitelik",
+     "yildiz": 2,
+     "kaynak": "pas"
+    },
+    {
+     "ayet": "27:17",
+     "cipa": "yok",
+     "yildiz": 3,
+     "kaynak": "pas"
+    },
+    {
+     "ayet": "27:18",
+     "cipa": "davranış dizisi (en güçlü)",
+     "yildiz": 0
+    },
+    {
+     "ayet": "27:19",
+     "cipa": "yok",
+     "yildiz": 3,
+     "kaynak": "hapaks"
+    },
+    {
+     "ayet": "27:20",
+     "cipa": "adlandırma altı",
+     "yildiz": 3,
+     "kaynak": "hapaks"
+    }
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:11-20",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "**ADAY 599/602'NİN SÛRE 27'DEKİ İLK VE EN TEMİZ GÖSTERİMİ.** Sûre 26'da 41 ★★★'ın 40'ında çıpa yoktu (aday 779); burada beş ayetlik bir bölütte **ters ilişki doğrudan görülüyor**: çıpası en güçlü ayet yıldızsız. **TUR SONU: çıpa tanımı yazıldıktan sonra çıpa/yıldız korelasyonu iki sûre için birlikte hesaplanacak — 26 ve 27, kısa/uzun ayet ve nakaratlı/nakaratsız olarak zaten kontrollü bir çift (aday 781).**",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 802,
+  "aday": "ADSIZ AKTÖR 'imrae' ALANININ TAM KORPUS DENETİMİ — 11 TOKENİN 7'Sİ HATALI (%63,6). Alan kök düzeyinde eşleşiyor; مرأ kökü üç lemma taşıyor ve üçü de tek etikete iniyor. DOĞRU 4: 4:12 · 4:128 · 27:23 · 33:50 (lemma امْرَأَت, dişil, gerçek kişi). ERİL 6: 4:176 (امْرُؤٌا) · 24:11 · 52:21 · 70:38 · 74:52 · 80:37 (امْرِئ) — 'adam' dişil etiketle işaretlenmiş. KİŞİ DEĞİL 1: 4:4 (مَّرِيٓـًٔا, sıfat: 'afiyetli').",
+  "olculen": {
+   "toplam_token": 11,
+   "dogru": 4,
+   "eril_ters": 6,
+   "kisi_degil": 1,
+   "hata_orani": 0.636,
+   "dogru_ayetler": [
+    "4:12",
+    "4:128",
+    "27:23",
+    "33:50"
+   ],
+   "eril_ayetler": [
+    "4:176",
+    "24:11",
+    "52:21",
+    "70:38",
+    "74:52",
+    "80:37"
+   ],
+   "kisi_degil_ayetler": [
+    "4:4"
+   ],
+   "lemmalar": {
+    "امْرَأَت": 4,
+    "امْرِئ": 5,
+    "امْرُؤٌا": 1,
+    "مَرِيئ": 1
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "ararken bulundu (denetim istendi, tam sayıma genişletildi)",
+  "test_notu": "**Aday 765'in (dört alanın ortak lemma+bağlam eksiği) aktör ayağı için ilk TAM SAYIMLI vaka.** Önceki vakalar tekildi: نُفُورا→nefer (462/579), فِرْقٍ→ferîk (641). **Ve yeni bir hata sınıfı: CİNSİYET TERSİNMESİ** — sözcük kişi ama karşı cinsiyet; 11 tokenin 6'sı. Onarım: kök eşleşmesi yerine lemma eşleşmesi yeterli (üç lemma zaten ayrı), bağlam denetimi gerekmiyor. **Bu alan, dört alan içinde en ucuz onarılanı.** Daha önce bildirilen '%67 hata' tahmini doğrulandı (%63,6).",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 803,
+  "aday": "مُبِين ESMÂ ARTEFAKTI SÛRE 27'DE DÖRT/DÖRT — KAPATILAMAZ. Sûrenin altı مُبِين tokeninden okunan dördü de artefakt: 27:1 gönderge كِتاب · 27:13 gönderge سِحْر · 27:16 gönderge فَضْل · 27:21 gönderge سُلْطان. Dördünde de gönderge ilâhî değil; dördünde de fâsıla konumunda; dördü de mühürsüz.",
+  "olculen": {
+   "sure_toplam_token": 6,
+   "okunan": 4,
+   "artefakt": 4,
+   "okunmayan": [
+    "27:75",
+    "27:79"
+   ],
+   "gondergeler": {
+    "27:1": "كِتاب",
+    "27:13": "سِحْر",
+    "27:16": "فَضْل",
+    "27:21": "سُلْطان"
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "**KAPATILAMAZ — 27:75 ve 27:79 okunmadı** (ders 774). Sûre 26'da مُؤْمِن 15/15 artefakttı (682/709); burada مُبِين 4/4. **İki sûre, iki ayrı lemma, aynı desen: fâsıla konumundaki sıfat-esmâ lemması gönderge denetimi olmadan token üretiyor.** Esmâ gönderge sınıfları envanterine (aday 747) 'yapı/nesne niteliği' sınıfı için beş vaka birikti.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 804,
+  "aday": "SÛRE 27'DE AZINLIK KAFİYESİ م İLE MÜHÜR TAM ÖRTÜŞÜYOR. 93 ayetin 84'ü ن, 9'u م fâsılalı. **Altı mühür ayetinin ALTISI da م fâsılalı** (27:6, 9, 11, 30, 40, 78). Kalan üç م ayeti mühürsüz ve ÜÇÜ DE bu blokta: 27:23 (عَظِيم) · 27:26 (ٱلْعَظِيم) · 27:29 (كَرِيم). Dokuz م fâsılasının dokuzu da فَعِيل vezninde.",
+  "olculen": {
+   "sure": 27,
+   "ayet": 93,
+   "nun": 84,
+   "mim": 9,
+   "muhur": 6,
+   "muhur_mim": 6,
+   "mim_ayetler": [
+    6,
+    9,
+    11,
+    23,
+    26,
+    29,
+    30,
+    40,
+    78
+   ],
+   "mim_muhursuz": [
+    23,
+    26,
+    29
+   ],
+   "vezin": "hepsi فَعِيل"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "ararken bulundu (tam sûre sayımı koşuldu)",
+  "test_notu": "**Kafiye tarafı KAPALI: fs alanı çalışan alan, tam sayım koşuldu (9/9, 6/6).** **Mühür tarafı KAPATILAMAZ: 27:40 ve 27:78 okunmadı, mühür geçerliliği okuma denetiminden geçmedi** (esmâ tablosu güvenilmez, aday 444/461). ÖN-KAYIT: sûre sonuna kadar okuduğumuzda 27:40 ve 27:78'in mühürleri GEÇERLİ çıkacak; gerekçe okunan dört mührün dördünün de geçerli çıkmış olması. **Bu ön-kayıt ÇALIŞAN alan (fs) üzerine değil, EKSİK alan (esma_k) üzerine kuruluyor — aday 722'nin dersi gereği ZAYIF etiketiyle kaydedildi.** Sonraki sûrelerde sınanacak genelleme: 'azınlık fâsıla harfi esmâ mührüne ayrılır' — sûre 26'da fâsıla neredeyse tekdüzeydi, sınama için uygun değil.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 805,
+  "aday": "27:23 ↔ 27:26 — عَرْش + عَظِيم ÇİFTİ, BELİRSİZDEN BELİRLİYE. 27:23 عَرْشٌ عَظِيمٌ (belirsiz, kraliçenin tahtı, fâsıla) · 27:26 ٱلْعَرْشِ ٱلْعَظِيمِ (belirli, Rabbin arşı, fâsıla). Aynı iki kök, aynı sıra, aynı fâsıla konumu, üç ayet arayla. **`esit` alanı İKİSİNDE DE BOŞ.**",
+  "olculen": {
+   "ayetler": [
+    "27:23",
+    "27:26"
+   ],
+   "ortak_kokler": [
+    "عرش",
+    "عظم"
+   ],
+   "mesafe": 3,
+   "belirlilik": [
+    "INDEF",
+    "DEF"
+   ],
+   "fasila_konumu": true,
+   "esit_alani": [
+    [],
+    []
+   ],
+   "sure_ici_arş_ayetleri": [
+    23,
+    26,
+    38,
+    41,
+    42
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "**`esit`in yedi eşik türünden 'esit_yapi (iskelet)' türü için temiz sınama vakası** — mevcut sınama kümesindeki 26:90≈26:91 ve 26:64·66·172 üçlüsüne ek. Bu vakanın farkı: **kelime örtüşmesi iki kökle sınırlı ama belirlilik karşıtlığı anlamlı ve fâsıla konumu ortak.** Eşik tanımı yazılırken 'ortak kök sayısı' tek başına yetmiyor; 'fâsıla konumunda ortak' bir alt ölçüt adayı. NOT: sûre içi عرش beş ayette (23, 26, 38, 41, 42); üçü okunmadı, dizi KAPATILAMAZ.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 806,
+  "aday": "DİKEY KATMANDA YÜKSEK KAT, HEDEF KÖKÜN DEĞİL ORTAK KÖKÜN SEYREKLİĞİNDEN GELİYOR — MEVCUT KORUMA YANLIŞ DEĞİŞKENDE. Kural 'n<=25 köklerin yüksek katları güvenilmez' diyor ve hedef kökün n'sine bakıyor. Bu blokta n'si yüksek üç kök yine de çok yüksek kat verdi: عظم (n=128) ▸ مضغ ×69,8 · سجد (n=92) ▸ شطر ×43,3 · مرأ (n=38) ▸ عقر ×177,0. Ölçüldü: ortak kökün korpus sıklığı ve kaç AYRI ayetten geldiği belirleyici.",
+  "olculen": {
+   "vakalar": [
+    {
+     "hedef": "عظم",
+     "n_hedef": 128,
+     "ortak": "مضغ",
+     "n_ortak": 3,
+     "komsulukta": 2,
+     "ayri_ayet": 1,
+     "kaynak_ayet": [
+      "23:14"
+     ],
+     "kat": 69.8
+    },
+    {
+     "hedef": "سجد",
+     "n_hedef": 92,
+     "ortak": "شطر",
+     "n_ortak": 5,
+     "komsulukta": 3,
+     "ayri_ayet": 3,
+     "kaynak_ayet": [
+      "2:144",
+      "2:149",
+      "2:150"
+     ],
+     "kat": 43.3,
+     "not": "üç ayet ama tek sahne (kıble bölütü)"
+    },
+    {
+     "hedef": "مرأ",
+     "n_hedef": 38,
+     "ortak": "عقر",
+     "n_ortak": 8,
+     "komsulukta": 3,
+     "ayri_ayet": 3,
+     "kaynak_ayet": [
+      "3:40",
+      "19:5",
+      "19:8"
+     ],
+     "kat": 177.0
+    },
+    {
+     "hedef": "عرش",
+     "n_hedef": 33,
+     "ortak": "ستت",
+     "n_ortak": 8,
+     "komsulukta": 6,
+     "ayri_ayet": 6,
+     "kat": 145.0
+    },
+    {
+     "hedef": "شمس",
+     "n_hedef": 33,
+     "ortak": "قمر",
+     "n_ortak": 27,
+     "komsulukta": 21,
+     "ayri_ayet": 21,
+     "kat": 129.3,
+     "not": "YÜKSEK KAT AMA ARTEFAKT DEĞİL — çok sayıda ayrı ayetten"
+    },
+    {
+     "hedef": "ذبح",
+     "n_hedef": 9,
+     "ortak": "حيي",
+     "n_ortak": 189,
+     "komsulukta": 3,
+     "ayri_ayet": 3,
+     "kat": 232.7
+    }
+   ],
+   "ayirt_edici": "ortak kökün n'si ve katkı veren AYRI AYET sayısı"
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "okuma sırasında ölçüldü (dikey satır denetlenirken)",
+  "test_notu": "**P0 #2'nin ('aynı sahne' alanı) işlevsel tanımı buradan çıkıyor: alan hedef kökün n'sini değil, KATKI VEREN AYRI AYET SAYISINI saymalı.** شمس ▸ قمر ×129,3 yirmi bir ayrı ayetten geliyor ve gerçek bir birliktelik; عظم ▸ مضغ ×69,8 TEK ayetten (23:14) geliyor ve artefakt. **İkisi de mevcut n<=25 korumasının dışında kalıyor — koruma yanlış değişkeni hedefliyor.** Bu, biçim ihlâli önleminin ('blok boyu ON') aynı hatasının ölçüm tarafındaki karşılığı: doğru sonucu yanlış değişkenle korumak. ÖNERİLEN EŞİK (ön-kayıt, TUR SONU'nda sınanacak): katkı veren ayrı ayet sayısı <=2 ise satır yorumlanmaz; 3-5 ise 'tek sahne' uyarısı; >5 ise serbest. Sûre 26'nın dokuz vakası ve sûre 27'nin üç vakası bu eşikle yeniden etiketlenecek.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 807,
+  "aday": "27:24-25-26 — SÛRE 27'DE İLK KEZ ÜÇ ARDIŞIK AYETTE ALLAH LAFZI. Sûrenin ilk yirmi ayetinde üç lafız vardı ve üçü dağınıktı (27:8, 27:9, 27:15). Bu blokta dört lafız var ve üçü art arda (27:24, 25, 26). Okunan sûrelerde 3+ ardışık lafız dizisi 60 kez geçiyor ve hepsi on sûrede toplanıyor: 9, 10, 11, 12, 13, 14, 16, 18, 22, 24.",
+  "olculen": {
+   "dizi": [
+    24,
+    25,
+    26
+   ],
+   "sure_27_ilk_20_lafiz": [
+    8,
+    9,
+    15
+   ],
+   "blok_lafiz": [
+    24,
+    25,
+    26,
+    30
+   ],
+   "okunan_sürelerde_3plus_dizi": 60,
+   "dizi_bulunan_sureler": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    18,
+    22,
+    24
+   ],
+   "dizi_bulunmayan_okunan_sureler": [
+    1,
+    15,
+    17,
+    19,
+    20,
+    21,
+    23,
+    25,
+    26
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "ararken bulundu (okunan korpus taraması koşuldu)",
+  "test_notu": "Dizi bulunan on sûrenin tamamı ya Medenî ya lafız-yoğun; 27 Mekkî ve A/R = 2,25. **Sûre 27, ardışık lafız dizisi veren ilk Mekkî-anlatı sûresi olabilir — ama bu KAPATILAMAZ: dizi taraması yalnız okunan sûrelerde koşuldu, korpusun tamamında değil.** TUR SONU: tüm korpusta 3+ ardışık lafız dizisi taranıp Mekkî/Medenî ve A/R ile çapraz kurulacak. Konum-eşli null gerektirir (aday 435).",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 808,
+  "aday": "سمو KÖKÜ TEK BLOKTA İKİ ANLAM ALANINDA — 529 KÜMESİNİN BLOK İÇİ VAKASI. 27:25'te ٱلسَّمَٰوَٰت (gökler), 27:30'da ٱسْم (ad); beş ayet arayla, aynı blokta, aynı kök. Kök sözlüğünde iki anlam zaten yazılı ('ad; gök') ama dikey katman ikisini tek satırda topluyor ve iki ayetin سمو satırı BİRBİRİNİN AYNISI.",
+  "olculen": {
+   "kok": "سمو",
+   "n": 381,
+   "ayetler": [
+    "27:25",
+    "27:30"
+   ],
+   "anlamlar": [
+    "gökler",
+    "ad"
+   ],
+   "lemmalar": [
+    "سَماء",
+    "اسْم"
+   ],
+   "dikey_satiri_ayni": true,
+   "mesafe": 5
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "**529'un üç katmanlı onarımında 'lemma' katmanının temiz vakası** — سَماء ve اسْم ayrı lemmalar, bağlam denetimine gerek yok. جنن·صلح·جبل kümesine dördüncü vaka. **Ve bu vaka, otomatik tespit ölçütünün ('iki anlam da dikey satırında görünüyor') SINIRINI gösteriyor: burada ölçüt ÇALIŞMIYOR** — dikey satır 'mühlet ×13,9 · كسف ×11,1 · kandil ×18,5' veriyor, hepsi gök anlamından; 'ad' anlamı satırda hiç görünmüyor çünkü ٱسْم geçişleri sayıca ezilmiş. **Ölçüt dört vakada 2/4 çalışmıştı (طلع, ذكر çalıştı; لسن, نظر çalışmadı); bu beşinci vaka ve ÇALIŞMADI → 2/5.** Hipotez güçleniyor: ikinci anlamın korpus sıklığı belirleyici.",
+  "_grup": "AH_neml"
+ },
+ {
+  "no": 809,
+  "aday": "ÇIPA/YILDIZ TERS İLİŞKİSİ — SÛRE 27'DE İKİNCİ GÖSTERİM. 27:24 sûrenin okunan tek gök cismi ayeti (شمس, güneşe secde) → YILDIZSIZ. 27:25 hiçbir gök cismi anmıyor, bir süreç ve bir alan adlandırıyor → ★★★ ve kaynağı yalnız hapaks (خبأ). Birinci gösterim 27:16-20 bölütüydü (aday 799).",
+  "olculen": {
+   "tablo": [
+    {
+     "ayet": "27:24",
+     "icerik": "güneş (gök cismi) + secde yönü",
+     "cipa": "adlandırma",
+     "yildiz": 0
+    },
+    {
+     "ayet": "27:25",
+     "icerik": "gizli olanın çıkarılması + gökler/yer",
+     "cipa": "adlandırma+alan",
+     "yildiz": 3,
+     "kaynak": "hapaks"
+    },
+    {
+     "ayet": "27:26",
+     "icerik": "arş",
+     "cipa": "adlandırma",
+     "yildiz": 2,
+     "kaynak": "eksen"
+    },
+    {
+     "ayet": "27:29",
+     "icerik": "mektup",
+     "cipa": "yok",
+     "yildiz": 2,
+     "kaynak": "pas"
+    }
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma blok 27:21-30",
+  "etiket": "okuma sırasında ölçüldü",
+  "test_notu": "Aday 599/602/799 kümesine. **İki bağımsız bölütte aynı desen: sûre 27'de yıldız kaynakları hapaks, edilgenlik ve eksen; içerik hiçbirinde kaynak değil.** TUR SONU: çıpa tanımı yazıldıktan sonra 26 ve 27 için çıpa/yıldız korelasyonu birlikte hesaplanacak (aday 781'in kontrollü çifti). Aday 602'nin korpus taraması (r=-0,367) nakarat düzeltmeli yeniden koşulacak.",
+  "_grup": "AH_neml"
+ }
+]

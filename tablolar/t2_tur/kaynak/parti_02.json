@@ -1,0 +1,281 @@
+[
+ {
+  "no": 45,
+  "aday": "درج/درك çifti Nisâ'da iki yönlü ölçek: 4:95-96 yükselen dereceler, 4:145 en alt kat (ٱلدَّرْكِ ٱلْأَسْفَلِ).",
+  "test": "ölçek sözcüklerinin yön dağılımı",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 46,
+  "aday": "'aldatma/tuzak' fiiline üç farklı yanıt: 2:9 kendine dönüş (وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ), 3:54 karşı-işlem (وَمَكَرَ ٱللَّهُ), 4:142 karşı-işlem (وَهُوَ خَٰدِعُهُمْ).",
+  "test": "karşılıklı-fiil yapılarının taranması",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 47,
+  "aday": "شبه kökünün beş geçişi giderek somutlaşıyor: 2:25 meyve → 2:70 hayvan → 2:118 kalp → 3:7 metin → 4:157 olay.",
+  "test": "kavram seyri tablosundan doğrulama (kavram_seyri.json)",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 48,
+  "aday": "وَلِلَّهِ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ formülü 4:126-132 arasında beş kez; 4:131 aynı ayette hem gerekçe hem sonuç olarak kullanıyor.",
+  "test": "formül kümelenmesi; DP dağılım endeksiyle",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 49,
+  "aday": "أخذ kökünün Nisâ'daki dokuz 'yanlış edinme' geçişine karşılık tek olumlu geçişi 4:125 (وَٱتَّخَذَ ٱللَّهُ إِبْرَٰهِيمَ خَلِيلًا).",
+  "test": "اتخذ fiilinin özne-nesne dağılımı",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 50,
+  "aday": "كفي (yetmek) Nisâ'da sekiz geçiş, yedi farklı nesne: hesap görücü, velî, yardımcı, günah, cehennem, vekil, şahit. Bir yeterlilik operatörü.",
+  "test": "كفي *(yetme)* kökünün nesne dağılımı, korpus geneli",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 51,
+  "aday": "Nisâ Rab bakımından uç: 3747 kelimede 6 geçiş (beklenen 47.6), Allah/Rab oranı 38.2 (korpus 2.7). Ve altı Rab'ın hiçbiri hüküm cümlesinde değil — hepsi hitap ya da dua.",
+  "test": "sûre bazlı Allah/Rab oranı dağılımı; Nisâ uçta mı",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 52,
+  "aday": "Nakarat mimarisi iki farklı: sûre 55 tek cümleyi 31 kez, sûre 26 BEŞ ayrı cümleyi toplam 34 kez tekrarlıyor.",
+  "olculen": "26 nakarat kümesi, 119 ayet; 55:31, 26:34(5 küme), 37:13, 77:10, 54:7",
+  "test": "nakarat yapısının sûre tipiyle ilişkisi",
+  "_grup": "G_yeni_katmanlardan"
+ },
+ {
+  "no": 53,
+  "aday": "Dış-bağ derecesi Medenî sûrelerde yüksek, kısa Mekkî sûrelerde neredeyse sıfır. En bağlı: 48, 13, 4, 31, 5. En az: 90, 85, 80, 54, 89, 74.",
+  "test": "dış-bağ derecesi × tip (Mekkî/Medenî) — defterde her iki alan da var",
+  "_grup": "G_yeni_katmanlardan"
+ },
+ {
+  "no": 54,
+  "aday": "1651 kökün 670'i tek-bablı, 409'u tek-formlu. Kökün alabildiği biçim çeşitliliği ile anlam çeşitliliği (kavram_seyri) arasında ilişki olabilir.",
+  "test": "bab_cesit × kavram_sayisi korelasyonu",
+  "_grup": "G_yeni_katmanlardan"
+ },
+ {
+  "no": 55,
+  "aday": "Dağılım uçları: en yaygın أتي *(gelme, getirme)*, علم (DP 0.18); en kümelenmiş ألو (0.877), كيد, وصي, كفي *(yetme)*, قسم *(paylaştırma; yemin)*, سعي *(çaba)*. وصي'nin kümelenmesi 4:11-12'den geliyor.",
+  "test": "DP ile kavram türü (hukukî/anlatı/kozmoloji) ilişkisi",
+  "_grup": "G_yeni_katmanlardan"
+ },
+ {
+  "no": 56,
+  "aday": "En uzun ayet-içi simetri 4:12'de 24 kelimelik tekrar (miras: مِنۢ بَعْدِ وَصِيَّةٍ … أَوْ دَيْنٍ dört kez). Sonra 2:229 (15), 24:61 (12), 3:154 (10).",
+  "test": "simetri uzunluğu × söz edimi (hüküm mü anlatı mı)",
+  "_grup": "G_yeni_katmanlardan"
+ },
+ {
+  "no": 57,
+  "aday": "وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ formülü 5:44/45/47'de ÜÇ FARKLI hüküm adıyla kapanıyor: ٱلْكَٰفِرُونَ / ٱلظَّٰلِمُونَ / ٱلْفَٰسِقُونَ. Aynı cümle, üç sonuç.",
+  "test": "aynı şart cümlesinin farklı sonuçlarla tekrarı — korpus taraması",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 58,
+  "aday": "'Hüküm, sonra hemen kapı' figürü Mâide'de dört kez: 5:33→34 (hirâbe→tövbe), 5:38→39 (sirkat→tövbe), 5:73→74 (üçleme reddi→istiğfar), 5:115→118 (ceza eşiği→bağışlama şartı).",
+  "test": "ceza ayetinden hemen sonra istisna/tövbe gelme oranı, sûre bazlı",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 59,
+  "aday": "5:98 iki zıt mührü TEK AYETTE eşit konumda veriyor: شَدِيدُ ٱلْعِقَابِ + غَفُورٌ رَّحِيمٌ, aralarında sıralama yok (وَأَنَّ ile bağlı).",
+  "test": "zıt esmâ çiftlerinin aynı ayette bulunma sıklığı",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 60,
+  "aday": "غَفُور|حَلِيم çiftinin dört geçişi (2:225, 2:235, 3:155, 5:101) hep 'yapılmamış ama yapılabilecek' alanlarda: yemin, niyet, kaçış, soru. غَفُور|رَحِيم'den farklı bağlam kümesi.",
+  "test": "esmâ çifti × bağlam sınıfı; aday #14 ve #42 ile birleştirilecek",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 61,
+  "aday": "5:82 grup ayrımını ADA değil DAVRANIŞA bağlıyor (kibirsizlik: لَا يَسْتَكْبِرُونَ) — 5:51'deki blok velî yasağıyla karşıt, aynı sûrede.",
+  "test": "grup-nitelemelerinde ölçüt türü (ad / davranış) sınıflaması",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 62,
+  "aday": "5:64 iddiayı KENDİ LAFZIYLA çürütüyor: مَغْلُولَةٌ → غُلَّتْ أَيْدِيهِمْ. 2:13 (ٱلسُّفَهَآء) ve 3:54 (مكر *(tuzak)*) ile involüsyon figürünün üçüncü örneği.",
+  "test": "iddia-lafzının fâile geri döndürülmesi figürünün taranması",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 63,
+  "aday": "5:67 kısmî tebliği SIFIRA eşitliyor: وَإِن لَّمْ تَفْعَلْ فَمَا بَلَّغْتَ رِسَالَتَهُۥ. 2:85'teki kısmî iman eleştirisinin elçi tarafındaki karşılığı.",
+  "test": "'ya hep ya hiç' yapılarının taranması",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 64,
+  "aday": "2:62 ↔ 5:69 liste sırası terslenmiş (Nasârâ/Sâbiîn yer değiştiriyor). Aday #19'a altıncı örnek; 5:18↔5:40 (غفر/عذب *(azap)*) beşinci, 4:135↔5:8 (قوّامين/شهداء) dördüncü.",
+  "test": "iç sıra terslemesi taraması — artık 6 örnek var, sistematik test yapılabilir",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 65,
+  "aday": "5:110 ↔ 3:49: aynı beş mucize, şahıs çevrilmiş (Îsâ 1. şahıs → Allah 2. şahıs). Ve بِإِذْنِى dört kez (3:49'da بِإِذْنِ ٱللَّهِ iki kez) — kayıt iki katına çıkmış, iyileştirme de kayıtlanmış.",
+  "test": "aynı sahnenin iki anlatımı arasındaki kayıt farkları",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 66,
+  "aday": "5:101 bilgiyi MALİYET olarak kuruyor (sormayın, açıklanırsa üzülürsünüz) ve 5:102 örneğini veriyor. 2:67-71 sığır sorgusuyla doğrudan bağ: her soru bir kısıt daha getirmişti.",
+  "test": "soru-sonuç ilişkisi taranması",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 67,
+  "aday": "طمأن kökünün üç geçişi de (2:260 İbrâhim, 3:126 Uhud, 5:113 mâide) bir İŞARET TALEBİNİN gerekçesi. Aday #31 doğrulandı, örneklem 3'e çıktı.",
+  "durum": "GÜÇLENDİ",
+  "test": "kökün korpus geneli bağlam taraması",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 68,
+  "aday": "Mâide'de iki dörtlü HAPAKS kümesi, ikisi de hayvan listesi: 5:3 (خنق/وقذ/نطح/ذكو — haram edilen) ve 5:103 (بحيرة/سائبة/وصيلة/حام — haram edildiği sanılan). 2:61'in beş hapaksıyla aynı tip.",
+  "test": "hapaks kümelenmesi × ayet türü (liste/anlatı)",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 69,
+  "aday": "5:32 '1 = hepsi' ölçek eşitlemesi (bir cana kıyan bütün insanları öldürmüş gibi) — Nisâ'nın kesir sistemine karşıt hamle: orada paylar bölünüyordu, burada bölünemezlik.",
+  "test": "ölçek ifadelerinin sûre bazlı dağılımı",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 70,
+  "aday": "5:48 çoğulluğu KASITLI ilan ediyor (وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةً وَٰحِدَةً) ve işlevi لِّيَبْلُوَكُمْ. Aday #13'ün yeni biçimi: ayırt edici bir işaret değil, çokluğun kendisi.",
+  "test": "aday #13 ile birleştirilecek",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 71,
+  "aday": "عزز/ذلل çifti 5:54'te ERDEM olarak (أَذِلَّةٍ عَلَى ٱلْمُؤْمِنِينَ أَعِزَّةٍ عَلَى ٱلْكَٰفِرِينَ); 2:61 ve 3:112'de ceza, 3:123'te durum idi. Kökün dördüncü değeri.",
+  "test": "kavram_seyri.json'dan doğrulama",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 72,
+  "aday": "5:106-107 beş adımlı temyiz mekanizması (şahitlik→şüphe→yemin→hıyanet ortaya çıkarsa→karşı şahitlik→karşı yemin). 4:35'teki iki hakemden daha derin; 2:282 borç protokolünün şahitlik karşılığı.",
+  "test": "prosedür derinliği ölçümü (dallanma + geri besleme)",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 73,
+  "aday": "5:116'da tek yönlü bilgi ilişkisi açık formülle: تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ. 5:109 (لَا عِلْمَ لَنَآ) ve 5:99 ile aynı aile — sûre boyunca bilgi tek yönlü.",
+  "test": "bilgi-asimetrisi ifadelerinin taranması",
+  "_grup": "H_maide"
+ },
+ {
+  "no": 74,
+  "aday": "EKSEN-VARYANTI: aynı cümle bir yerde Allah lafzıyla, başka yerde Rab'la kuruluyor. En'âm'da altı örnek.",
+  "ornekler": [
+   "كَتَبَ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ: 6:12 (Allah) ↔ 6:54 (Rab)",
+   "لَّا مُبَدِّلَ لِكَلِمَٰت: 6:34 (Allah) ↔ 6:115 (Rab)",
+   "وَمَا … بِغَٰفِلٍ عَمَّا يَعْمَلُونَ: 2:74/85/140/144/149, 3:99 (Allah, 6 kez) ↔ 6:132 (Rab)",
+   "صِرَٰط مُّسْتَقِيم: 1:6 vd. (mutlak) ↔ 6:126 (رَبِّكَ) ↔ 6:153 (صِرَٰطِى, 1. şahıs)",
+   "ٱلْغَنِىّ: 2:263/267/273, 3:97, 4:131 (Allah) ↔ 6:133 (Rab)",
+   "haram-ruhsat mührü: 2:173, 5:3 (فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ) ↔ 6:145 (فَإِنَّ رَبَّكَ)",
+   "وَلَوْ شَآءَ ٱللَّهُ مَا فَعَلُوهُ: 6:112 (رَبُّكَ) ↔ 6:137 (ٱللَّهُ)"
+  ],
+  "onem": "En'âm korpusta okuduğumuz TEK Allah-seyrek + Rab-yoğun sûre (0.0285 / 0.0174). Eksen-varyantı bunun mekanizması olabilir.",
+  "test": "aynı lafzî kalıbın iki eksende geçtiği tüm çiftlerin taranması; sûre tipi (Mekkî/Medenî) ile ilişkisi",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 75,
+  "aday": "وَمَا يَـ… إِلَّآ أَنفُسَهُمْ وَمَا يَشْعُرُونَ kalıbı DÖRT fiille: 2:9 يَخْدَعُونَ, 3:69 يُضِلُّونَ, 6:26 يُهْلِكُونَ, 6:123 يَمْكُرُونَ. Son üç kelime dördünde de birebir aynı.",
+  "test": "kalıbın korpus taraması; fiil çeşitliliği",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 76,
+  "aday": "TEK YÖNLÜ İLİŞKİ figürü üç alanda: 5:116 bilgi (تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ), 6:14 besleme (يُطْعِمُ وَلَا يُطْعَمُ), 6:103 görme (لَّا تُدْرِكُهُ ٱلْأَبْصَٰرُ وَهُوَ يُدْرِكُ). Ve 6:136'da TERS kullanım: insanın uydurduğu tek yönlü akış, kınanıyor.",
+  "test": "asimetrik fiil çiftlerinin taranması",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 77,
+  "aday": "En'âm'ın BEŞ TÜMLÜK ÇİFTİ, hepsi farklı kök ikilisiyle aynı işlevde: 6:3 سِرَّكُمْ وَجَهْرَكُمْ, 6:59 رَطْبٍ وَلَا يَابِسٍ, 6:73 ٱلْغَيْبِ وَٱلشَّهَٰدَةِ, 6:120 ظَٰهِرَ ٱلْإِثْمِ وَبَاطِنَهُ, 6:151 مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.",
+  "test": "tümlük-çifti figürünün sûre bazlı dağılımı",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 78,
+  "aday": "6:76-78 ELEME PROSEDÜRÜ: üç aday (yıldız/ay/güneş) ARTAN büyüklükte, sabit ölçütle (أَفَلَ) eleniyor, sonra küme dışına çıkılıyor (6:79). 2:258'deki İbrâhim yöntemiyle aynı (orada ölçüt yön sabitliği).",
+  "test": "eleme yapılarının taranması",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 79,
+  "aday": "6:143-144 KOMBİNATORİK TÜKETME: 8 çift = 4 tür × 2 cinsiyet; her tür için üç seçenek sorulyor (erkek/dişi/dişinin taşıdığı) = 12 olasılık, hiçbiri gerekçelendirilemiyor. İddia içerikle değil olasılık uzayı tüketilerek çürütülüyor.",
+  "test": "tüketici sayım argümanlarının taranması",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 80,
+  "aday": "KOZMOLOJİ-EKSEN KARŞI-ÖRNEĞİ: 6:76-78 kozmolojik (yıldız/ay/güneş) ama Allah-SUZ ve altı Rab'lı. Aday #4'ün tersi (71:15-20 ve 2:164 Allah-yoğun kozmolojiydi).",
+  "durum": "ADAY #4 ÇATALLANDI — iki zıt örnek var",
+  "test": "kozmoloji pasajlarının eksen profili; anlatıcı sesi (beyan / replik) ayrımı eklenmeli",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 81,
+  "aday": "6:160 ASİMETRİK KARŞILIK açıkça sayıyla: iyilik ×10 (عَشْرُ أَمْثَالِهَا), kötülük ×1 (إِلَّا مِثْلَهَا). 2:261'deki 7×100 ve 5:45'teki birebir kısas arasında bir konum.",
+  "test": "karşılık-oranı ifadelerinin taranması",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 82,
+  "aday": "6:151-153 üç ayet, her biri ذَٰلِكُمْ وَصَّىٰكُم بِهِۦ لَعَلَّكُمْ ile bitiyor — üç kez birebir formül, üç farklı sonuç fiiliyle: تَعْقِلُونَ / تَذَكَّرُونَ / تَتَّقُونَ.",
+  "test": "aynı formülün farklı kuyruklarla tekrarı (5:44/45/47 ile aynı tip)",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 83,
+  "aday": "En'âm üç soruyla kendini çerçeveliyor, üç farklı rol: 6:14 أَغَيْرَ ٱللَّهِ أَتَّخِذُ وَلِيًّا, 6:114 أَفَغَيْرَ ٱللَّهِ أَبْتَغِى حَكَمًا, 6:164 أَغَيْرَ ٱللَّهِ أَبْغِى رَبًّا. Ve 6:1'in son cümlesi 6:150'de birebir dönüyor.",
+  "test": "sûre-içi çerçeve (inclusio) taraması — aday #34 ile birleştirilecek",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 84,
+  "aday": "زين (süsleme) kökü En'âm'da dört fâil konumunda: 6:43 şeytan, 6:108 biz, 6:122 edilgen (fâil belirtilmemiş), 6:137 ortaklar.",
+  "test": "aynı fiilin fâil dağılımı; edilgen kullanımın işlevi",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 85,
+  "aday": "6:105 aynı işlemi (نُصَرِّفُ ٱلْءَايَٰتِ) İKİ AMACA bağlıyor, ikisi de لِ ile: وَلِيَقُولُوا۟ دَرَسْتَ (itiraz) ve وَلِنُبَيِّنَهُۥ لِقَوْمٍ يَعْلَمُونَ (açıklama). Aday #13'ün en açık ifadesi — ayrışma amaç cümlesinde.",
+  "test": "aday #13 ile birleştirilecek",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 86,
+  "aday": "أُمَّة terimi beş kavram taşıyor: insan topluluğu (çoğunluk), zaman dilimi (11:8, 12:45), din/yol (43:22-23), TEK KİŞİ (16:120 İbrâhim), cin+ins (7:38, 46:18). Ve 6:38 HAYVANLAR için kullanılan TEK yer (أُمَمٌ أَمْثَالُكُم).",
+  "olculen": "أُمَّة 64 geçiş, 57 ayet",
+  "not": "Diğer 56 geçişte terim şu üçüyle bağlantılı: elçi gönderilir, ecel vardır, şahit çıkarılır. 6:38 bunlardan hiçbirini hayvanlar için tekrarlamıyor — yalnız kayıt (كِتَٰب) ve haşir söyleniyor.",
+  "test": "أمة geçen 57 ayette eşlik eden yüklemlerin dağılımı; 6:38 o dağılımın neresinde",
+  "_grup": "I_enam"
+ },
+ {
+  "no": 87,
+  "aday": "A'râf okunan TEK Rab-baskın sûre: Rab 65 > Allah 61 (0.0196 / 0.0184). Ve أَلَسْتُ بِرَبِّكُمْ (7:172) sorusu Rab'la soruluyor, Allah lafzıyla değil.",
+  "test": "sûre bazlı Allah/Rab oranı dağılımı; A'râf uçta mı",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 88,
+  "aday": "En derin Allah-sessizliği 424 kelime (7:140→7:158) — korpusta ölçülen en uzunu, Bakara'nın 385'ini geçiyor. Ve içinde 15 Rab var: sessizlik boşluk değil, EKSEN DEVRİ.",
+  "test": "Allah-sessiz koridorlarda Rab yoğunluğu; boşluk mu devir mi",
+  "_grup": "J_araf"
+ }
+]

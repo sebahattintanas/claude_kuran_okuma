@@ -1,0 +1,458 @@
+[
+ {
+  "no": 89,
+  "aday": "Dört peygamber kıssası BİREBİR kalıp: يَٰقَوْمِ ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ — Nûh 7:59, Hûd 7:65, Sâlih 7:73, Şuayb 7:85. Lût'ta (7:80) kalıp KIRILIYOR.",
+  "test": "kıssa kalıplarının sûre içi tutarlılığı; kırılma noktaları",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 90,
+  "aday": "Suçlama-red çifti AYNI KÖKLE: Nûh'a ضَلَٰل (7:60) → لَيْسَ بِى ضَلَٰلَةٌ (7:61); Hûd'a سَفَاهَة (7:66) → لَيْسَ بِى سَفَاهَةٌ (7:67). Kavim hangi kelimeyle suçlarsa peygamber aynı kelimeyle reddediyor.",
+  "test": "suçlama-red kök eşleşmesi taraması",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 91,
+  "aday": "7:16 ↔ 7:86: şeytanın planı (لَأَقْعُدَنَّ لَهُمْ صِرَٰطَكَ ٱلْمُسْتَقِيمَ) yetmiş ayet sonra insanların fiili olarak yasaklanıyor (وَلَا تَقْعُدُوا۟ بِكُلِّ صِرَٰطٍ). Aynı fiil, aynı nesne.",
+  "test": "şeytana atfedilen fiillerin insan fiili olarak dönmesi",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 92,
+  "aday": "FARK-YOKLUĞU figürünün altı geçişi: 2:6 (uyarsan da uyarmasan da), 5:61 (küfürle girip küfürle çıktılar), 6:4 (her âyet aynı sonuç), 7:132 (ne âyet getirirsen), 7:176 (köpek: yüklensen de bıraksan da solur), 7:193 (çağırsan da sussan da). Somutlaşma dizisi: soyut → hayvan meseli → put.",
+  "test": "sَوَاء kalıbının korpus taraması",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 93,
+  "aday": "7:143 6:103'teki ilkeyi DENEYE çeviriyor: لَّا تُدْرِكُهُ ٱلْأَبْصَٰرُ (ilke) → لَن تَرَىٰنِى وَلَٰكِنِ ٱنظُرْ إِلَى ٱلْجَبَلِ (aracı üzerinden dolaylı test). Ve رأي *(görme)*/نظر *(bakma; mühlet verme)* ayrılıyor: bakma serbest, görme kapalı.",
+  "test": "ilke-deney çiftlerinin taranması",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 94,
+  "aday": "7:187 aynı cümleyi TEK AYET İÇİNDE iki eksende kuruyor: إِنَّمَا عِلْمُهَا عِندَ رَبِّى … إِنَّمَا عِلْمُهَا عِندَ ٱللَّهِ. En'âm'ın altı eksen-varyantına (aday #74) ayet-içi örnek.",
+  "test": "aday #74 ile birleştirilecek",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 95,
+  "aday": "İKİ ORGAN LİSTESİ kısmî örtüşüyor: 7:179 insanda kalp/göz/kulak VAR ama işlemiyor; 7:195 putta ayak/el/göz/kulak YOK. Ortak iki organ: göz ve kulak. Ve 7:179 بَلْ هُمْ أَضَلُّ ile üç ölçek kuruyor: put, hayvan, insan.",
+  "test": "organ listelerinin dağılımı ve işlev/varlık ayrımı",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 96,
+  "aday": "MAZERET KAPATMA ilkesi dört yerde: 4:165 (لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى ٱللَّهِ حُجَّةٌ), 6:131 (halkı gafilken helâk yok), 7:164 (مَعْذِرَةً إِلَىٰ رَبِّكُمْ), 7:172-173 (mîsâk — en geriye giden hâli, iki mazereti birden kapatıyor).",
+  "test": "mazeret-kapatma yapılarının taranması",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 97,
+  "aday": "سمو *(ad; gök)* kökünün üç kaynağı: 2:31 Âdem'e ÖĞRETİLEN isimler, 7:71 insanların UYDURDUĞU isimler, 7:180 ALLAH'IN isimleri (ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ).",
+  "test": "kavram_seyri.json'dan doğrulama",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 98,
+  "aday": "ÂHİRET SAHNELERİNDE ARDIŞIKLIK: 7:38 (كلما دخلت أمة + حتى إذا ادّاركوا فيها جميعا + أخرىهم لأولىهم), 39:71-73 (زمرا — cehennem VE cennet için simetrik), 67:8 (كلما ألقي فيها فوج + sorgu). Üç model. ادّاركوا korpusta 3 geçiş; كلما cehennem bağlamında 5, cennet 1 (2:25).",
+  "test": "ardışıklık işaretçilerinin cehennem/cennet dağılımı — simetrik mi",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 99,
+  "aday": "عجل *(acele)* kökü 7:148 (عِجْل buzağı) ↔ 7:150 (أَعَجِلْتُمْ acele ettiniz) — iki ayet arayla aynı kök, iki kavram. Ve buzağı Bakara'nın dört geçişinde de bu kökten.",
+  "test": "kavram_seyri.json'dan doğrulama",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 100,
+  "aday": "أَخَذَتْهُمُ ٱلرَّجْفَةُ cezası üç kez: 7:78 Semûd, 7:91 Medyen, 7:155 İsrâiloğulları'nın yetmiş adamı. Üçüncüsü ilk kez MÜMİNLERE.",
+  "test": "ceza formüllerinin muhatap dağılımı",
+  "_grup": "J_araf"
+ },
+ {
+  "no": 109,
+  "aday": "İkiz açılışlı ayet çiftinde (8:52 / 8:54) eksen adı, fiil ve fâil birlikte değişiyor: كفر *(inkâr, nankörlük)* + آيات الله + zâhir fâil الله ↔ كذّب + آيات ربهم + 1.çoğul fâil.",
+  "olculen": {
+   "8:52": "A=[9,11,14], R=[], esmâ قَوِيّ",
+   "8:54": "A=[], R=[[9,'رَبّ']], fiiller أَهْلَكْنَا/أَغْرَقْنَا",
+   "dikey_referans": "tekzib medyan 23 vs null 15, p=0.002 UZAK · küfür medyan 9 vs null 9, p=0.75 NÖTR"
+  },
+  "test": "Korpus geneli 2x2: âyetlere karşı fiil كفر *(inkâr, nankörlük)* iken lafız Allah, كذّب iken Rab olma eğilimi. Permütasyon + Bonferroni. Bu çift MOTİVE EDEN gözlemdir, testten dışlanacak.",
+  "uyari": "Tek çift. Dikey ölçüm bağımsız olarak aynı yönü gösteriyor ama bu bir doğrulama değil, ikinci bir gözlem.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 110,
+  "aday": "Aynı sûrede tevekkülün mercii iki farklı eksen adı alıyor: 8:2 عَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ (mümin tanımı içinde), 8:49 وَمَن يَتَوَكَّلْ عَلَى ٱللَّهِ (münafık sözüne cevap içinde).",
+  "olculen": {
+   "8:2": "R konumlu, tanım bağlamı",
+   "8:49": "A=[14,16], polemik bağlamı",
+   "dikey_referans": "وكل medyan 3 vs null 10, p=0.000 YAKIN — kök zaten güçlü Allah-yakını"
+  },
+  "test": "وكل mercii korpus genelinde: Rab-mercili vs Allah-mercili geçişlerin bağlam sınıfı (tanım / polemik / dua). bulgu_rab_allah çift dissosiyasyonuyla birlikte.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 111,
+  "aday": "8:41 ve 8:60 biçimsel ayna: ikisi de n=33, ikisi de üç Allah lafzı, ikisi de emirle açılıyor, ikisinde de مَا … مِن شَىْءٍ kalıbı; içerik zıt yönlü (giren mal / çıkan mal).",
+  "olculen": {
+   "8:41": "n=33, A=[7,19,29], وَٱعْلَمُوٓا۟, مَا غَنِمْتُم مِّن شَىْءٍ",
+   "8:60": "n=33, A=[13,20,28], وَأَعِدُّوا۟, وَمَا تُنفِقُوا۟ مِن شَىْءٍ"
+  },
+  "test": "Aynı sûrede n eşit VE Allah sayısı eşit VE ortak kalıp paylaşan çift bulma olasılığı, permütasyonla. Sûre uzunluğuna göre normalize.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 112,
+  "aday": "رأي *(görme)* kökü altı ayette altı kez ve fâili sırayla değişiyor: Allah (8:43,44) → insan gösterişi (8:47) → taraflar (8:48) → şeytan (8:48 ×2).",
+  "olculen": {
+   "gecis": 6,
+   "ayet_araligi": "8:43-48",
+   "dikey_referans": "رأي medyan 15 vs null 13, p=0.206 NÖTR (korpus geneli)"
+  },
+  "test": "رأي *(görme)* yoğunluğu sûre bazında; Enfâl korpus ortalamasının üstünde mi? Fâil kimliğine göre dağılım.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 113,
+  "aday": "İki ABA yapısı aynı sûrede yirmi ayet içinde, biri kapanış- öteki açılış-eşlemesi: 8:42/44 aynı cümleyle kapanıyor (43 arada), 8:52/54 aynı ibareyle açılıyor (53 arada).",
+  "olculen": {
+   "8:42,44": "لِّيَقْضِىَ ٱللَّهُ أَمْرًۭا كَانَ مَفْعُولًۭا",
+   "8:52,54": "كَدَأْبِ ءَالِ فِرْعَوْنَ"
+  },
+  "test": "ABA (i ve i+2 eşleşiyor, i+1 eşleşmiyor) yapısının korpus sıklığı; nakarat düzeltmesinden sonra ayet grafında ölçülebilir.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 114,
+  "aday": "Fâsıla düzeni blok ortasında bozulup sonunda kilitleniyor: 8:47-52 arası altı ayette altı farklı kapanış sınıfı, 8:53-60 arası sekiz ardışık N.",
+  "olculen": {
+   "47-52": [
+    "ط",
+    "ب",
+    "N",
+    "ق",
+    "د",
+    "ب"
+   ],
+   "53-60": "N ×8"
+  },
+  "test": "Sûre içi fâsıla-blok uzunluğu dağılımı; 'menteşe saflığı sûre uzunluğuyla ters orantılı' adayıyla (no.7) birlikte.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 115,
+  "aday": "Metin, kendi verdiği açık bir sayısal oranı iki ayet sonra açıkça revize ediyor: 8:65'te 20↔200 ve 100↔1000 (oran 10), 8:66'da ٱلْـَٰٔنَ خَفَّفَ ٱللَّهُ ile 100↔200 ve 1000↔2000 (oran 2). Gerekçe de metnin içinde: عَلِمَ أَنَّ فِيكُمْ ضَعْفًۭا.",
+  "olculen": {
+   "8:65": "say=[عِشْرُون, أَلْف], A=[] (lafız yok)",
+   "8:66": "say=[أَلْف ×2], A=[3,23,24] (üç lafız)",
+   "oran": "10 → 2"
+  },
+  "test": "Korpusta açık sayısal değerin açıkça revize edildiği başka yer var mı? say alanı taraması + ٱلْـَٰٔنَ / خفف / نسخ bağlamı. Tek örnekse bulgu değil, betimleme kalır.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 116,
+  "aday": "Sûre 8'de ÜÇ ayrı ABA yapısı: 8:42/44 (kapanış-eşlemesi), 8:52/54 (açılış-eşlemesi), 8:72/74 (açılış-eşlemesi). Üçünde de orta terim eşleşmiyor ama konu bakımından ortaya ait.",
+  "olculen": {
+   "8:42,44": "لِّيَقْضِىَ ٱللَّهُ أَمْرًۭا كَانَ مَفْعُولًۭا",
+   "8:52,54": "كَدَأْبِ ءَالِ فِرْعَوْنَ",
+   "8:72,74": "ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟"
+  },
+  "test": "ABA sıklığının sûre bazında dağılımı; Enfâl üç ile aykırı mı? Nakarat düzeltmesi sonrası ayet grafından. aday no.113'ün genişletilmiş hâli.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 117,
+  "aday": "8:72 ile 8:74 ikizinde fark tek bir ekte: 72'de بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ var, 74'te yok. Uzun olan (n=45, sûrenin en uzun ayeti) hukuk kuruyor, kısa olan (n=18) hüküm veriyor (هُمُ ٱلْمُؤْمِنُونَ حَقًّۭا).",
+  "olculen": {
+   "8:72": "n=45, fig=ISTISNA, esmâ وَلِيّ+بَصِير, dugum.dis=9",
+   "8:74": "n=18, fig=[], esmâ مُؤْمِن+كَرِيم"
+  },
+  "test": "İkiz-ayet çiftlerinde uzunluk farkı ile söz edimi (şart/hukuk vs haber/hüküm) arasında ilişki var mı? Tam-ayet ikizi listesi (253 ayet) üzerinden.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 118,
+  "aday": "بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍ ibaresi 8:72 ve 8:73'te birebir aynı, biri müminler biri kâfirler için; 8:75'te aynı kalıp üçüncü kez, bu kez akrabalık için (بَعْضُهُمْ أَوْلَىٰ بِبَعْضٍۢ). Aynı ilişki biçimi üç farklı kümede.",
+  "olculen": {
+   "8:72": "ولي, بعض ×2",
+   "8:73": "ولي, بعض ×2",
+   "8:75": "ولي, بعض ×2",
+   "dikey_referans": "ولي 232 geçiş, medyan 8 vs null 10, p=0.134 NÖTR"
+  },
+  "test": "بعض *(bir kısım)* ×2 karşılıklılık kalıbının korpus dağılımı; taraf kimliğinden bağımsız mı?",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 119,
+  "aday": "ÖLÇÜM ARTEFAKTI, aday değil ama kayda geçiyor: esma_listesi.json bağlam ayırmadığı için toplam 2077 esmâ token'ının 898'i (%43) şüpheli lemmalardan geliyor — مُؤْمِن 202, آخِر 155, مُبِين 119, وَلِيّ 86, سَلام 42, كَبِير 40, نَصِير 35, كَرِيم 30.",
+  "olculen": {
+   "sure_8": "مُؤْمِن 10 kez esmâ sayıldı, hepsi 'mü'minler'",
+   "korpus": "898/2077 = %43.2"
+  },
+  "test": "ÖNCE DÜZELTME: esmâ tespiti lemma değil, ayet-içi bağlam (Allah lafzına bağlılık / haber konumu) üzerinden kurulmalı. Sonra 'esmâ katmanı eksen-nötr' bulgusu yeniden ölçülmeli — bu bulgu şu an risk altında.",
+  "durum": "YAPILACAKLAR.md P0 → ertelendi; okuma turu bitmeden yapılmayacak",
+  "O1_kapanis_2026_12_06": {
+   "not": "KARARLAR md. 54b. Bağlam düzeltmesi e_el ile yapıldı (2026-12-04). 'Esmâ katmanı eksen-nötr' iddiasının kaynağı hiçbir dosyada bulunamadı; yerine keşif ölçümü (ciktilar/o1_esma_eksen.json).",
+   "sonuc": {
+    "eski_lemma_tumu": {
+     "medyan": 7,
+     "p": 0.0,
+     "yon": "yakin",
+     "anlamli": true,
+     "gecis": 2203,
+     "null_medyan_medyani": 10
+    },
+    "e_el_ilahi": {
+     "medyan": 3,
+     "p": 0.0,
+     "yon": "yakin",
+     "anlamli": true,
+     "gecis": 1063,
+     "null_medyan_medyani": 9
+    },
+    "e_el_degil": {
+     "medyan": 11,
+     "p": 0.785,
+     "yon": "uzak",
+     "anlamli": false,
+     "gecis": 1140,
+     "null_medyan_medyani": 11
+    }
+   },
+   "ozet": "Konum-eşli null ile eski lemma kümesi (2203) bile nötr değil: medyan 7 vs 10, YAKIN (p<.0005). Ayrışınca: e_el ilâhî (1063) 3 vs 9 YAKIN; 'değil' (1140) 11 vs 11 nötr (p .79). Yani bağlamsız kümedeki nötr pay 'değil' tokenlerden geliyor. Döngüsellik: ilâhî kararları gönderge okunarak verildi — yakınlık kısmen tanımdan.",
+   "durum": "KAPANDI"
+  },
+  "O1_kaynak_duzeltme_55o": "O1 kapanış notundaki 'kaynağı hiçbir dosyada bulunamadı' ifadesi abartılı: iddianın izlenebilir kökü bulgu_allah_ekseni_dikey.json (GERÇEK_ÖRÜNTÜ; 'rahmet bile nötr') ve okuma_metni 1:1 atfı; YAPILACAKLAR.md bu kaynağı gösteriyor. O1 keşif ölçümü (esmâ kümesi YAKIN) bu iki kayıtla çelişir; kayıtlar değiştirilmedi.",
+  "_grup": "K_enfal"
+ },
+ {
+  "no": 120,
+  "aday": "Aynı üç maddelik koşul formülü (تَابُوا۟ + أَقَامُوا۟ ٱلصَّلَوٰةَ + ءَاتَوُا۟ ٱلزَّكَوٰةَ) altı ayet arayla iki kez, iki farklı sonuçla: 9:5 فَخَلُّوا۟ سَبِيلَهُمْ (olumsuzun kaldırılması), 9:11 فَإِخْوَٰنُكُمْ فِى ٱلدِّينِ (olumlunun verilmesi).",
+  "olculen": {
+   "9:5": "n=26, IMPV ×5, esmâ غَفُور|رَحِيم mühür",
+   "9:11": "n=13, Allah lafzı YOK"
+  },
+  "test": "Korpusta birebir tekrarlanan şart-formüllerinin sonuç çeşitliliği; aynı protaz, farklı apodoz sayımı.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 121,
+  "aday": "Dördüncü ABA: 9:8 ve 9:10 aynı ibareyi taşıyor (لَا يَرْقُبُوا۟ … إِلًّۭا وَلَا ذِمَّةًۭ), arada 9:9. Sûre 8'deki üçünden sonra bitişik sûrede dördüncü.",
+  "olculen": {
+   "9:8": "n=16, Allah YOK, soru+şart",
+   "9:9": "n=13, Allah 3, haber",
+   "9:10": "n=10, Allah YOK, haber"
+  },
+  "test": "aday no.116 ile birleşecek: ABA sıklığının sûre bazında dağılımı, ayet grafından.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 122,
+  "aday": "Bitişik iki Medenî sûrede söz edimi profili keskin ayrışıyor: Enfâl 75 ayette 1 soru, Tevbe 129 ayette 17 soru. Enfâl'de emir/şart baskın, Tevbe'de haber+soru.",
+  "olculen": {
+   "8": "şart 30 · haber 28 · emir 24 · nida 10 · yasak 7 · soru 1",
+   "9": "haber 55 · emir 38 · şart 33 · soru 17 · yasak 10 · nida 7"
+  },
+  "test": "114 sûrede soru yoğunluğu dağılımı; Mekkî/Medenî ayrımı ve sûre uzunluğu kontrollü.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 123,
+  "aday": "برأ kökü sûre sınırında devrediliyor: 8:48'de şeytanın sözü (إِنِّى بَرِىٓءٌۭ مِّنكُمْ), 9:1'de sûrenin açılış terimi (بَرَآءَةٌۭ مِّنَ ٱللَّهِ). Aynı kök, iki fâil, bitişik sûre.",
+  "olculen": {
+   "8:48": "برأ konum 14, şeytan fâil",
+   "9:1": "برأ konum 1, mübtedâ",
+   "dikey_referans": "برأ 31 geçiş, medyan 9 vs null 9, p=0.542 NÖTR"
+  },
+  "test": "Sûre sınırlarında son ayetin kökleri ile sonraki sûrenin ilk ayetinin kökleri arasında beklenenden fazla örtüşme var mı? 113 sınır, permütasyonla.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 124,
+  "aday": "Allah-yoğunluğu en yüksek altı sûre (8, 33, 48, 9, 4, 24) aynı zamanda Rab-yoğunluğu en düşük altı sûre; 24 ve 48'de Rab hiç geçmiyor, Tevbe'de 129 ayette 3.",
+  "olculen": {
+   "8": "A 0.0714 / R 0.0049",
+   "33": "0.0699 / 0.0023",
+   "48": "0.0696 / 0.0000",
+   "9": "0.0677 / 0.0012",
+   "4": "0.0611 / 0.0019",
+   "24": "0.0608 / 0.0000",
+   "kapsam": "n≥500 kelimelik sûreler"
+  },
+  "test": "Sûre düzeyinde Allah ve Rab yoğunlukları arasında negatif korelasyon; uzunluk ve Mekkî/Medenî kontrollü. UYARI: bu altı sûrenin hepsi Medenî — tür etkisi ayrıştırılmadan bulgu kurulamaz. bulgu_rab_allah ile birlikte.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 125,
+  "aday": "Tevbe'nin 129 ayetteki üç Rab geçişi kutuplaşmış: 9:21 bağlı رَبُّهُم (rahmet/müjde), 9:31 çoğul-bağsız أَرْبَابًۭا (sahte-rab söylemi), 9:129 bağlı رَبُّ ٱلْعَرْشِ (kapanış). Sûrenin Rab yoğunluğu korpusun 0.09 katı.",
+  "olculen": {
+   "9:21": "R=[[2,'رَبّ']], z(rab)=1.81, Allah lafzı YOK",
+   "9:31": "R=[[4,'رَبّ']], çoğul, HASR, Allah lafzı 7'de",
+   "9:129": "R=[[13,'رَبّ']]"
+  },
+  "test": "bulgu_rab_allah'ın erbâb maddesinin sûre düzeyinde sınanması: Rab-fakiri sûrelerde kalan geçişlerin bağlılık/çoğulluk dağılımı, korpus tabanına karşı.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 126,
+  "aday": "9:24-35 arasında (12 ayet) sûre 9'un sekiz hapaks ayetinden BEŞİ toplanıyor: كسد(24) وطن(25) نجس(28) ضهأ(30) جبه+كوي(35). 9:35'in hapaks-z'si 6.98 — çift hapaks.",
+  "olculen": {
+   "blok_9:21-40": "5 hapaks ayeti / 20 ayet",
+   "sûre_9": "8 hapaks ayeti / 129 ayet",
+   "beklenen_12_ayette": 0.74
+  },
+  "test": "Hapaks kümelenmesi: burstiness metriği sûre-içi pencerelerde; 12-ayetlik pencerede 5 hapaks ayeti rastlantı oranı, permütasyonla.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 127,
+  "aday": "Sûre 9'un tek ardışık fâsıla kırılması 9:38-39'da (ل ve R), 123/129 N baskınlığının içinde. İkisi de aynı köke dayanıyor (نفر *(topluluk; kaçış)*) ve ikisi de aynı emrin iki yüzü: 9:38 soru, 9:39 tehdit.",
+  "olculen": {
+   "sûre_9_fâsıla": "N 123 · R 4 (39,73,74,116) · ل 1 (38) · ب 1 (78)",
+   "ardışık_kırılma": "yalnız 38-39"
+  },
+  "test": "Fâsıla kırılmasının içerik sınırıyla örtüşmesi: kırılma noktalarında konu geçişi var mı? 114 sûrede kırılma-konu eşleşmesi, DP/CV ile.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 128,
+  "aday": "Özdeşlik dönüşümü figürü üçüncü kez ve bu kez nicelikli: 8:61 جَنَحُوا۟/فَٱجْنَحْ, 9:7 ٱسْتَقَٰمُوا۟/فَٱسْتَقِيمُوا۟, 9:36 قَٰتِلُوا۟ … كَآفَّةًۭ كَمَا يُقَٰتِلُونَكُمْ كَآفَّةًۭ. Üçünde de karşı tarafın eylemi aynı kökle geri veriliyor.",
+  "olculen": {
+   "8:61": "جنح ×2",
+   "9:7": "قوم ×2 (istikâme)",
+   "9:36": "قتل ×2 + كفف ×2"
+  },
+  "test": "Korpusta 'aynı kök, karşılıklı iki kip' kalıbının taranması; hukukî bağlam yoğunluğu ölçülecek.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 129,
+  "aday": "9:36 sûrenin en sayı-yoğun ayeti (dört sayı sözcüğü: عِدَّة, اثْنَيْن, عَشَر, أَرْبَعَة) ve tek astronomik çerçeveli ayeti (يَوْمَ خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ), ama yıldız formülü ona ★★ veriyor — hapaks ve Allah-z ağırlıklı formül sayı ve gök içeriğini görmüyor.",
+  "olculen": {
+   "9:36": "yildiz=2, z(n)=2.50, z(allah)=1.14, hapaks yok, say=4",
+   "9:35": "yildiz=3 (z(hapaks)=6.98)"
+  },
+  "test": "ÖLÇÜM ARACI SORUSU, hipotez değil: yıldız formülüne sayı-yoğunluğu ve kozmolojik-alan terimi eklenmeli mi? Uzay bilimci merceğinin tetiklenme kuralı yıldıza bağlı olduğu için bu formül merceğin kapsamını da belirliyor. Okuma turu bitmeden DEĞİŞTİRİLMEYECEK — YAPILACAKLAR P0'a.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 130,
+  "aday": "Bitişik iki ayette aynı fiil ve aynı iki küme, olumsuzun konumu değiştirilerek: 9:44 لَا يَسْتَـْٔذِنُكَ ٱلَّذِينَ يُؤْمِنُونَ (olumsuz yüklemde), 9:45 إِنَّمَا يَسْتَـْٔذِنُكَ ٱلَّذِينَ لَا يُؤْمِنُونَ (olumsuz öznede + hasr).",
+  "olculen": {
+   "9:44": "n=14, NEG ×1, Allah 5 ve 12",
+   "9:45": "n=14 (aynı), NEG ×1 + HASR, Allah 6"
+  },
+  "test": "Korpusta 'olumsuz-yüklem / hasr-özne' bitişik çifti kalıbının taranması; aynı fiil kökü ve aynı uzunluk koşuluyla.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 131,
+  "aday": "9:52'de iki taraf da bekliyor ve her iki beklenti kümesi iki elemanlı, ama bir tarafta ikisi de olumlu (إِحْدَى ٱلْحُسْنَيَيْنِ), öteki tarafta ikisi de olumsuz ve yalnız fâile göre ayrışıyor (مِّنْ عِندِهِۦٓ / بِأَيْدِينَا).",
+  "olculen": {
+   "9:52": "ربص ×4 (bloğun en yoğun ikilemesi), tesniye ٱلْحُسْنَيَيْنِ, sayı sözcüğü إِحْدَى"
+  },
+  "test": "Tesniye kalıplı ikili-küme ifadelerinin korpus taraması; simetrik yapı + asimetrik değer dağılımının sıklığı.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 132,
+  "aday": "İki bitişik sûrede iki dağıtım listesi: 8:41 humus altı kalem, 9:60 sadaka sekiz kalem. İkisi de hasr/kesinlik kipinde, ikisi de iki sınıfı paylaşıyor (مساكين, ابن السبيل). 9:60 blokta tek FİİLSİZ ayet.",
+  "olculen": {
+   "8:41": "n=33, GEN 14, A=[7,19,29]",
+   "9:60": "n=22, GEN 11, A=[14,19,20], fiil yok"
+  },
+  "test": "Korpusta dağıtım/pay listelerinin biçimsel profili: fiilsizlik, GEN yoğunluğu, hasr kullanımı. Küçük n, betimleme kalabilir.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 133,
+  "aday": "غور kökü sûre içinde kutup değiştiriyor: 9:40 مَغَار — Peygamber'i koruyan sığınak; 9:57 مَغَٰرَٰت — münafıkların bulamadığı kaçış yeri. Aynı nesne türü, bir kez bulunmuş bir kez bulunamamış.",
+  "olculen": {
+   "9:40": "غار, yıldız ★★★, Allah 5 lafız",
+   "9:57": "مَغَٰرَٰت, yıldız ★★★, Allah YOK"
+  },
+  "test": "Sûre içinde tekrarlanan somut nesne adlarının fâil kimliğine göre değer değiştirmesi; رأي (aday 112) ve برأ (aday 123) ile aynı sınıfa girer.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 134,
+  "aday": "İkili-seçenek kalıbı sûre içinde iki kez, ters işaretle: 9:41 خِفَافًۭا وَثِقَالًۭا (iki değer de kabul, emir geçerli), 9:53 طَوْعًا أَوْ كَرْهًۭا (iki değer de ret, emrin sonucu iptal). İkisi de emir kipinde, ikisi de zıt çiftle.",
+  "olculen": {
+   "9:41": "IMPV ×2, Allah 9, yalnız 2MP",
+   "9:53": "IMPV ×2, Allah YOK, edilgen 1"
+  },
+  "test": "'A veya A-değil, sonuç aynı' kalıbının korpus sıklığı ve sonucun işareti (kabul/ret) dağılımı.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 135,
+  "aday": "ÇİFT DÜZEYİNDE ABA: 9:67-68 (münafıklar) ve 9:71-72 (müminler) iki ayetlik ayna blokları, arada 9:69-70 (öncekiler). Aynalar birebir tekrar değil, TERS: 9:67 يَأْمُرُونَ بِٱلْمُنكَرِ وَيَنْهَوْنَ عَنِ ٱلْمَعْرُوفِ ↔ 9:71 tam tersi; 9:68 نَارَ جَهَنَّمَ ↔ 9:72 جَنَّٰتٍۢ, ikisi de وَعَدَ ٱللَّهُ ile açılıyor.",
+  "olculen": {
+   "9:67": "n=19, نفق ×3, بعض ×2, Allah 14",
+   "9:71": "n=24, بعض ×2, Allah 16,20,22",
+   "9:68": "n=16, Allah 2,13",
+   "9:72": "n=24, Allah 2,19",
+   "ara": "9:69 n=32 Allah YOK, 9:70 n=26 beş adlı aktör"
+  },
+  "test": "aday no.116 ve 121 ile birleşecek. Bu, ayet düzeyinde değil ÇİFT düzeyinde ABA — ayet grafında pencere boyu 2 ile ayrıca aranmalı. Ayna-ters (nesne değişimi) ile ayna-özdeş ayrımı da ölçülmeli.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 136,
+  "aday": "Sûre 9'da iki TAM AYET İKİZİ var ve ikisi de farklı sûrelerle eşleşiyor: 9:33 = 61:9, 9:73 = 66:9. Defter esit alanı doğruladı.",
+  "olculen": {
+   "9:33": "n=14, 61:9 ile birebir",
+   "9:73": "n=11, 66:9 ile birebir",
+   "sûre_9": "129 ayette 2 tam ikiz"
+  },
+  "test": "Korpus geneli tam-ayet ikizi ağı: hangi sûre çiftleri birbirine bağlanıyor? Ağ yoğunluğu ve nüzûl sırasıyla ilişkisi. 253 ikiz ayet listesi zaten var.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 137,
+  "aday": "Aynı sûrede açık sayı iki zıt işlevde: 9:65-66'da sayı sonucu belirliyor (20↔200, 100↔1000) ve açıkça revize ediliyor; 9:80'de سَبْعِينَ مَرَّةًۭ sayının artmasının sonucu değiştirmediğini göstermek için veriliyor.",
+  "olculen": {
+   "9:65-66": "oran 10 → 2, revizyon açık",
+   "9:80": "غفر ×4, سَبْعِين, sonuç لَن (kesin olumsuz)"
+  },
+  "test": "Korpusta açık sayıların işlev sınıflandırması: belirleyici / gösterişlik (etkisizlik vurgusu) / sayım. say alanı taraması. aday no.115 ile birlikte.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 138,
+  "aday": "Üç ayetlik nedensel zincir, nifakı bir özellik değil bir SONUÇ olarak tanımlıyor: 9:75 koşullu taahhüt (EMPH ×5, n=12) → 9:76 koşul gerçekleşince cayma (n=9, bloğun en kısası) → 9:77 فَأَعْقَبَهُمْ نِفَاقًۭا فِى قُلُوبِهِمْ.",
+  "olculen": {
+   "9:75": "EMPH ×5 — bloğun en yüksek pekiştirmesi",
+   "9:76": "n=9",
+   "9:77": "نِفَاق tek geçiş, süre sınırlı (إِلَىٰ يَوْمِ يَلْقَوْنَهُۥ)"
+  },
+  "test": "نفق (nifak) kökünün korpus geneli: nitelik olarak mı, sonuç olarak mı kuruluyor? Fiil-öncesi/sonrası konum sayımı.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 139,
+  "aday": "أذن kökü tek sûrede üç kavrama yayılıyor: ilân (9:3 أَذَان), izin (9:43, 44, 45, 49 — altı geçiş), kulak (9:61 أُذُن ×2). kok_anlam_tablosu üçünü ayırıyor.",
+  "olculen": {
+   "9:3": "أَذَان — kaynak Allah+Resûl",
+   "9:43-49": "izin — talep eden münafık",
+   "9:61": "أُذُن ×2 — yergi ve övgü aynı sözcükte"
+  },
+  "test": "Tek sûrede üçten fazla kavrama yayılan kök var mı? kok_anlam_tablosu üzerinden sûre-içi kavram çeşitliliği sayımı.",
+  "_grup": "L_tevbe"
+ },
+ {
+  "no": 140,
+  "aday": "9:87 ve 9:93 yakın ikiz, üç değişkende birlikte ayrışıyor: وَطُبِعَ عَلَىٰ قُلُوبِهِمْ (edilgen, fâil gizli, Allah lafzı YOK, فَهُمْ لَا يَفْقَهُونَ) ↔ وَطَبَعَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ (etken, fâil açık, Allah lafzı VAR, فَهُمْ لَا يَعْلَمُونَ).",
+  "olculen": {
+   "9:87": "n=11, edilgen 1, A=[]",
+   "9:93": "n=19, edilgen 0, A=[14]",
+   "dikey_referans": "طبع 11 geçiş, medyan 1 vs null 9, p=0.001 YAKIN — korpusun en Allah-yakın köklerinden"
+  },
+  "test": "Edilgen/etken çiftlerinde Allah lafzının varlığı: korpusta aynı fiilin iki kipte geçtiği yerlerde lafız dağılımı. 8:52/8:54 (aday 109) ile aynı sınıf — birlikte test edilecek.",
+  "_grup": "L_tevbe"
+ }
+]

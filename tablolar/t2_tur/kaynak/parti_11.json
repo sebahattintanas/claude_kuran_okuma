@@ -1,0 +1,2022 @@
+[
+ {
+  "no": 447,
+  "aday": "أَتَى *(gelme, getirme)* FİİLİNİN DOĞRUDAN MEF'ÛLÜ OLARAK 'YER' YALNIZ İKİ AYETTE. Korpusta أتي bab I fiilinin hemen ardından kök taşıyan bir ACC isim gelen 41 konum var. Kök dağılımı: بغت *(ansızın gelme)* 5 · فحش *(hayâsızlık)* 4 · رجل *(adam)* 4 · بيت *(ev)* 2 · **أرض *(yer, yeryüzü)* 2** · أمن *(güven; iman)* 2 · سلم *(selâmet, teslim)* 2 · طوع *(güç yetirme, itaat)* 2 · ve sekiz kök birer kez. أرض olan iki konum 13:41 ve 21:44 — yani aynı bölütün iki geçişi, başka örnek yok. Fiil korpusta ağırlıkla بـ ya da إِلَى ile geçişli; yerin doğrudan mef'ûl olması bu iki ayete özgü.",
+  "olculen": {
+   "dogrudan_ACC_nesne_konumu": 41,
+   "kok_dagilimi": {
+    "بغت": 5,
+    "فحش": 4,
+    "رجل": 4,
+    "بيت": 2,
+    "أرض": 2,
+    "أمن": 2,
+    "سلم": 2,
+    "طوع": 2
+   },
+   "arz_konumlari": [
+    [
+     13,
+     41
+    ],
+    [
+     21,
+     44
+    ]
+   ],
+   "13_41_ve_21_44_bolut_ozdes": true
+  },
+  "test": "ÖN-KAYIT. Soru: أتي fiilinin geçişlilik profili nedir — kaç geçişte بـ, kaç geçişte إِلَى, kaç geçişte doğrudan ACC? Ve doğrudan-ACC alt kümesinde nesnelerin anlam sınıfı (kişi / soyut / mekân) dağılımı nedir? Ölçüt: morfolojiden doğrudan sayım, null yok — betimsel. İkinci soru: 'gelme' fiilinin doğrudan-ACC kuruluşu belirli bir söz edimiyle (tehdit / uyarı) ilişkili mi? Ölçüt: defter'in edim alanı, 41 konum × edim tablosu, ki-kare. MOTİVE EDEN İKİ AYET (13:41, 21:44) DIŞLANIR — ama o zaman أرض örneği kalmaz; bu yüzden test 'أرض özel mi' sorusunu DEĞİL, 'doğrudan-ACC kuruluşu genel olarak ne yapıyor' sorusunu kuracak.",
+  "uyari": "ARANARAK BULUNDU — kullanıcı 21:44'ün ikinci yarısına derin bakış istedi, sözdizimi merak edilip korpus tarandı. n=2 ÇOK KÜÇÜK ve iki örnek aynı bölütün kopyası olduğu için BAĞIMSIZ DEĞİL; istatistiksel olarak tek gözlem sayılır.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 448,
+  "aday": "طَرَف *(uç, kenar)* LEMMASININ BEŞ GEÇİŞİ İKİYE AYRILIYOR VE AYRIM İSTİSNASIZ. Kök طرف korpusta 11 geçiş, iki lemma: طَرْف *(bakış, göz)* 6 geçiş (14:43 · 27:40 · 37:48 · 38:52 · 42:45 · 55:56) ve طَرَف *(uç, kenar)* 5 geçiş. Bu beş geçişte 'uç'un ne tür bir uzanıma ait olduğu ile o uca ne yapıldığı BİRE BİR eşleşiyor: (A) ZAMAN ucu → oraya İBADET konuyor — 11:114 أَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ *(gündüzün iki ucunda namazı kıl)* · 20:130 وَأَطْرَافَ ٱلنَّهَارِ فَسَبِّحْ *(gündüzün uçlarında tesbih et)*. (B) MEKÂN ya da TOPLULUK ucu → oradan PARÇA alınıyor — 3:127 لِيَقْطَعَ طَرَفًۭا مِّنَ ٱلَّذِينَ كَفَرُوٓا۟ *(inkâr edenlerden bir ucu kesmek için)*, قطع *(kesme)* · 13:41 ve 21:44 نَنقُصُهَا مِنْ أَطْرَافِهَا *(uçlarından eksiltiyoruz)*, نقص *(eksiltme, azaltma)*. 5/5, istisna yok. Çoğul أَطْرَاف biçimi yalnız üç yerde (13:41 · 20:130 · 21:44): ikisi yerin, biri gündüzün uçları.",
+  "olculen": {
+   "kok_toplam": 11,
+   "lemma_tarf_bakis": [
+    [
+     14,
+     43
+    ],
+    [
+     27,
+     40
+    ],
+    [
+     37,
+     48
+    ],
+    [
+     38,
+     52
+    ],
+    [
+     42,
+     45
+    ],
+    [
+     55,
+     56
+    ]
+   ],
+   "lemma_taraf_uc": [
+    [
+     3,
+     127
+    ],
+    [
+     11,
+     114
+    ],
+    [
+     13,
+     41
+    ],
+    [
+     20,
+     130
+    ],
+    [
+     21,
+     44
+    ]
+   ],
+   "A_zaman_ibadet": [
+    [
+     11,
+     114,
+     "صلو"
+    ],
+    [
+     20,
+     130,
+     "سبح"
+    ]
+   ],
+   "B_mekan_topluluk_parca": [
+    [
+     3,
+     127,
+     "قطع"
+    ],
+    [
+     13,
+     41,
+     "نقص"
+    ],
+    [
+     21,
+     44,
+     "نقص"
+    ]
+   ],
+   "cogul_atraf": [
+    [
+     13,
+     41
+    ],
+    [
+     20,
+     130
+    ],
+    [
+     21,
+     44
+    ]
+   ],
+   "istisna": 0
+  },
+  "test": "ÖN-KAYIT. n=5 ile hiçbir şey test edilemez; bu yüzden test GENİŞLETİLEREK kurulacak. Soru: 'uzanımın ucu' bildiren bütün kökler (طرف *(uç, kenar)* · حرف *(kenar, harf)* · جنب *(yan)* · حدد *(sınır, hudûd)* · قصو *(en uzak)* · دبر *(arka; tedbir)*) toplandığında, ucun türü (zaman / mekân / topluluk) ile o uca uygulanan fiilin sınıfı (koyma-ibadet / alma-eksiltme) arasında ilişki var mı? Ölçüt: iki sınıflı tablo, Fisher. Sınıflandırma KÖR yapılacak (ayet numarası gizli). MOTİVE EDEN BEŞ AYET DIŞLANIR.",
+  "uyari": "ARANARAK BULUNDU — 21:44 derin bakışında طرف envanteri çıkarıldı ve iki lemma ayrıldıktan sonra desen görüldü. n=5, YANİ HİÇBİR ŞEY. 'İstisna yok' ifadesi beş gözlem için anlamsızdır; kayıt yalnız desenin varlığını not eder. AYRICA ARAÇ NOTU: 11:114'te طَرَفَىِ biçimi morfolojide MD|NOM etiketli, oysa ikil izafet konumunda beklenen eğik hâldir — etiket kontrol edilecek, bu aday buna dayanmıyor.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 449,
+  "aday": "نقص *(eksiltme, azaltma)* AYETLERİNİN ÇOĞU BİR ÖLÇME YA DA KAYIT TERİMİ TAŞIYOR — 21:44 TAŞIMIYOR, İKİZİ 13:41 TAŞIYOR. Korpusta 10 نقص ayeti. Ölçme/kayıt/bilme kökü (كتب *(yazma)* · حسب *(hesap, sayma)* · علم *(bilme)* · حفظ *(koruma)* · حكم *(hüküm)* · ذكر *(anma, zikir)* · وفي *(tam verme, vefa)* · كيل *(ölçme (hacim))* · وزن *(tartı, mîzan)*) taşıyanlar: 7:130 (ذكر) · 11:84 (كيل · وزن) · 11:109 (وفي) · **13:41 (حسب · حكم)** · 35:11 (علم · كتب) · 50:4 (حفظ · علم · كتب) = 6/10. Taşımayanlar: 2:155 · 9:4 · **21:44** · 73:3 = 4/10. Yani bölüt ikizi olan iki ayet bu ölçütte AYRIŞIYOR: 13:41 eksiltmeyi bir hükme ve hesaba bağlıyor, 21:44 onun yerine bir üstünlük sorusu koyuyor (غلب *(üstün gelme, galibiyet)*).",
+  "olculen": {
+   "nqs_ayet": 10,
+   "kayit_terimi_tasiyan": [
+    [
+     7,
+     130
+    ],
+    [
+     11,
+     84
+    ],
+    [
+     11,
+     109
+    ],
+    [
+     13,
+     41
+    ],
+    [
+     35,
+     11
+    ],
+    [
+     50,
+     4
+    ]
+   ],
+   "tasimayan": [
+    [
+     2,
+     155
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     21,
+     44
+    ],
+    [
+     73,
+     3
+    ]
+   ],
+   "13_41_kapanis": [
+    "حكم",
+    "حسب",
+    "Allah lafzı VAR"
+   ],
+   "21_44_kapanis": [
+    "غلب",
+    "Allah lafzı YOK"
+   ]
+  },
+  "test": "ÖN-KAYIT. Soru: 'eksiltme/azaltma' anlam alanındaki kökler (نقص · بخس *(eksiltme, değerini düşürme)* · خسر *(hüsran, ziyan)* · قلل *(azlık)* · طفف) genel olarak ölçme/kayıt terimleriyle birlikte mi geçiyor? Ölçüt: bu köklerin geçtiği ayetlerde kayıt-terimi oranı ile korpus taban oranı (rastgele ayet başına kayıt-terimi bulunma olasılığı) karşılaştırılacak; null = ayet uzunluğuna göre eşlenmiş rastgele ayet örneklemi (n uzunluk artefaktını kapatmak için ZORUNLU — kayıt kökleri sık kökler). MOTİVE EDEN AYETLER (13:41, 21:44) DIŞLANIR. AYRI VE İKİNCİL SORU: bölüt ikizi taşıyan ayet çiftleri genel olarak farklı kapanışlarla mı geliyor? Bu ayrı bir ön-kayıt gerektirir.",
+  "uyari": "ARANARAK BULUNDU. Kayıt-terimi listesi BU VAKAYA BAKARAK seçildi — yani ölçüt motive eden gözlemden türetilmiştir, bu en tehlikeli aday türüdür. Test kurulmadan önce liste bağımsız bir gerekçeyle (ör. kavram_katalogu'ndaki 'ölçme' kümesi) YENİDEN tanımlanacak.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 450,
+  "aday": "AYNI BÖLÜT, KORPUSUN EN YAYGIN VE EN SEYREK GÖRME-SORUSU ÇERÇEVESİNDE. 21:44 ile 13:41'in ortak altı kelimesi iki farklı soru kalıbına takılıyor: 13:41 أَوَلَمْ يَرَوْا۟ *(görmediler mi)* = INTG + لَمْ *(-medi)* + MOOD:JUS, korpusta **53 ayet**. 21:44 أَفَلَا يَرَوْنَ *(görmüyorlar mı)* = INTG + لَا *(-mez)* + MOOD:IND, korpusta **yalnız 4 ayet**: 9:126 · 12:59 · 20:89 · 21:44. Fiil kökü aynı (رأي *(görme)*), fiil biçimi aynı (IMPF|VF:1|3MP); değişen yalnız olumsuzlama edatı ve kip — ve bununla birlikte zaman göndergesi (geçmişe bakan olumsuz soru ↔ şimdiye bakan olumsuz soru). Not: 20:89 bu okumada zaten okundu (Tâhâ, buzağı sahnesi).",
+  "olculen": {
+   "cerceve_A": {
+    "kalip": "INTG+لَم+JUS",
+    "n": 53,
+    "ornek": [
+     13,
+     41
+    ]
+   },
+   "cerceve_B": {
+    "kalip": "INTG+لا+IND",
+    "n": 4,
+    "ayetler": [
+     [
+      9,
+      126
+     ],
+     [
+      12,
+      59
+     ],
+     [
+      20,
+      89
+     ],
+     [
+      21,
+      44
+     ]
+    ]
+   },
+   "ortak_bolut_kelime": 6,
+   "fiil_bicimi": "IMPF|VF:1|ROOT:رأي|3MP"
+  },
+  "test": "ÖN-KAYIT. Soru: iki çerçevenin muhatap ve söz-edimi profilleri farklı mı? Ölçüt: 53 + 4 ayet için defter'in edim, sah, tip (Mekkî/Medenî) alanları karşılaştırılacak; n=4 nedeniyle kesin test kurulamaz, bu yüzden birincil test ÇERÇEVE A'nın kendi içinde ne yaptığı olacak ve B yalnız BETİMSEL olarak raporlanacak. İkinci ve daha güçlü soru: korpusta 'bölüt ikizi' (5+ kelime özdeş ama tam ayet değil) taşıyan çiftlerin kaçında ÇERÇEVE farklı? Bu genel soru için defter'in lemma 3-gram xref alanı taranıp 5+ kelimelik özdeş bölütler çıkarılacak — bu ayrı bir ölçüm işi, tur sonuna yazıldı.",
+  "uyari": "ARANARAK BULUNDU. n=4 ile B çerçevesi hakkında hiçbir hüküm kurulamaz. 'En seyrek' ifadesi bir SAYIMDIR, anlamlılık iddiası değildir.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 451,
+  "aday": "ARAÇ UYARISI — DİKEY KATMAN ZENGİNLEŞMESİNDE JACKKNIFE KIRILGANLIĞI: نقص ▸önce 'ömür' ×156,1. Kök نقص *(eksiltme, azaltma)* için komşuluk zenginleşmesi عمر *(ömür; imar etme)* kavramını ×156,1 ile birinci sıraya koyuyor (n=3 komşuluk geçişi). Bu üç geçiş yalnız İKİ ayetten geliyor: 21:44 (ٱلْعُمُرُ, نَنقُصُ'dan tam 6 kelime önce — bandın sınırında) ve 35:11 (عمر ×2: يُعَمَّرُ مِن مُّعَمَّرٍۢ وَلَا يُنقَصُ مِنْ عُمُرِهِۦ). Üstelik iki ayette عمر TERS rollerde: 21:44'te UZAYAN şey (طَالَ عَلَيْهِمُ ٱلْعُمُرُ *(ömür onlara uzun geldi)*), 35:11'de EKSİLTİLEN şey. Yani ×156,1 katı ne bir kolokasyon ne de bir anlam ilişkisi gösteriyor; iki ayrı kullanımın tesadüfî toplamı. 35:11 jackknife'ta çıkarılırsa geçiş 3→1 düşer ve gürültü eşiğinin (n≥3) altına iner — kat tamamen kaybolur.",
+  "olculen": {
+   "kok": "نقص",
+   "kavram": "ömür",
+   "kat": 156.1,
+   "komsuluk_n": 3,
+   "kaynak_ayetler": [
+    [
+     21,
+     44
+    ],
+    [
+     35,
+     11
+    ]
+   ],
+   "21_44_mesafe": 6,
+   "35_11_gecis": 2,
+   "jackknife_35_11_cikarilinca": {
+    "n": 1,
+    "esik_alti": true
+   },
+   "rol_farki": {
+    "21:44": "uzayan",
+    "35:11": "eksiltilen"
+   }
+  },
+  "test": "TUR SONU — kayıtlı jackknife borcuyla BİRLEŞTİRİLECEK (قدس ×118,3 vakasıyla aynı sınıf). Onarım: dikey_oku()'nun zenginlik() fonksiyonu her kavram için (a) katkıda bulunan AYRI AYET sayısını, (b) tek ayet çıkarıldığında katın ne kadar düştüğünü raporlayacak; ×kat yanında 'k ayet' bilgisi zorunlu alan olacak. Eşik önerisi: en az 3 AYRI ayetten gelmeyen zenginleşme yazılmayacak. Onarım ÖNCESİ ölçülecek: mevcut 154+ dikey satırındaki kaç zenginleşme kaydı bu ölçütü geçemiyor?",
+  "uyari": "BULGU DEĞİL, ARAÇ KIRILGANLIĞI KAYDIDIR. Okuma DURMADI. Bu vaka jackknife riskinin en temiz örneği: yüksek kat + n=3 + iki ayet + ters anlam rolleri. Aynı riskin ▽ satırlarının tamamında geçerli olduğu varsayılmalıdır.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 452,
+  "aday": "ARAÇ UYARISI — DİKEY KATMAN KÖK DÜZEYİNDE ÇALIŞIYOR, LEMMA AYIRMIYOR: طرف ▸önce 'bakış-kısan' ×564,8. 21:44'ün ▽ satırında طرف *(uç, kenar; göz kırpma)* kökü için birinci zenginleşme 'bakış-kısan' ×564,8 (n=3). Bu üç geçişin HİÇBİRİ ayetin lemmasıyla ilgili değil: kaynak قَٰصِرَٰتُ ٱلطَّرْفِ *(bakışlarını kısanlar)* kalıbı (37:48 · 38:52 · 55:56) ve oradaki lemma طَرْف *(bakış, göz)*, oysa 21:44'ün lemması طَرَف *(uç, kenar)*. Kök 11 geçiş, ikiye bölünüyor: 6 طَرْف *(bakış)* + 5 طَرَف *(uç)*. Yani dikey katman bu ayette okuyucuya kendi ayetiyle ilgisi olmayan bir imza gösteriyor. Genel risk: kok_anlam_tablosu.json zaten çok-anlamlı kökler için lemma ayrımı tutuyor (طرف maddesi yok ama ظهر *(sırt; zuhur)*, نشر *(yayma; diriltme)*, حبب *(sevgi; tane)* gibi maddeler var) — dikey_oku.py bu tabloyu kullanmıyor.",
+  "olculen": {
+   "kok": "طرف",
+   "gosterilen_kavram": "bakış-kısan",
+   "kat": 564.8,
+   "komsuluk_n": 3,
+   "kaynak_ayetler": [
+    [
+     37,
+     48
+    ],
+    [
+     38,
+     52
+    ],
+    [
+     55,
+     56
+    ]
+   ],
+   "kaynak_lemma": "طَرْف",
+   "ayet_lemma": "طَرَف",
+   "kok_gecis": 11,
+   "lemma_bolunmesi": {
+    "طَرْف": 6,
+    "طَرَف": 5
+   },
+   "kok_anlam_tablosu_kullanilmiyor": true
+  },
+  "test": "TUR SONU ONARIMI. dikey_oku.py'nin _hedef_indeksler() fonksiyonu kok= parametresiyle çağrıldığında kökün BÜTÜN lemmalarını topluyor. Onarım: okuma sırasında ▽ satırı, ayetin kendi lemmasıyla çağrılacak (dikey_oku zaten kavram_ad= parametresini destekliyor ve kok_anlam_tablosu üzerinden ayrılmış kavramları kabul ediyor). Onarım SONRASI ölçülecek: kok_anlam_tablosu'nda birden çok kavrama bölünen kaç kök var (ilk sayım: 430 maddenin bir bölümü), ve bu kökler mevcut ▽ satırlarının kaçında geçiyor? O satırların hepsi yeniden üretilecek. UYARI: bu, aday 435 (konum-eşli null) ile aynı sıradaki bir dikey-katman borcudur; ikisi birlikte koşulmalı ki satırlar iki kez üretilmesin.",
+  "uyari": "BULGU DEĞİL, ARAÇ HATASI KAYDIDIR. Etki alanı GENİŞ: sûre 20-21'in bütün ▽ satırları kök düzeyinde üretildi, yani çok-anlamlı köklerin hepsinde aynı karışım var. Bu blokta görünen öteki örnekler: نهر *(ırmak; gündüz)* (21:33, 21:42) · سبح *(tesbih; yüzme)* (21:33) · حبب *(sevgi; tane)* (21:47) · نور *(nûr; ateş)* (21:39). Okuma DURMADI; ölçüm satırlarındaki ham sayılar geçerli, YORUMLARI değil.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 453,
+  "aday": "SÛRENİN KAFİYE SAPMALARININ YARISI 'İBRÂHİM' ADI. Enbiyâ'nın 112 fâsılasından 106'sı ن, 6'sı م ile bitiyor; kafiye SINIFI hiçbirinde değişmiyor (112/112 N sınıfı). Altı م fâsılanın üçü doğrudan إِبْرَٰهِيم *(İbrâhim)* adı: 21:60 إِبْرَٰهِيمُ · 21:62 يَٰٓإِبْرَٰهِيمُ (nidâ) · 21:69 إِبْرَٰهِيمَ. Öteki üçü: 21:4 ٱلْعَلِيمُ *(bilen)* · 21:66 يَضُرُّكُمْ *(size zarar verir)* · 21:76 ٱلْعَظِيمِ *(büyük)*. Korpus çapında إِبْرَٰهِيم adının fâsıla konumunda bulunduğu 8 ayet var: 15:51 · 21:60 · 21:62 · 21:69 · 26:69 · 37:83 · 37:104 · 37:109. Bunların ÜÇÜ tek bir sûrede, Enbiyâ'da, ve on ayetlik bir aralıkta (21:60-69) toplanıyor.",
+  "olculen": {
+   "sure": 21,
+   "fasila_toplam": 112,
+   "nun": 106,
+   "mim": 6,
+   "kafiye_sinifi_N": 112,
+   "mim_fasilalar": [
+    [
+     21,
+     4,
+     "ٱلْعَلِيمُ"
+    ],
+    [
+     21,
+     60,
+     "إِبْرَٰهِيمُ"
+    ],
+    [
+     21,
+     62,
+     "يَٰٓإِبْرَٰهِيمُ"
+    ],
+    [
+     21,
+     66,
+     "يَضُرُّكُمْ"
+    ],
+    [
+     21,
+     69,
+     "إِبْرَٰهِيمَ"
+    ],
+    [
+     21,
+     76,
+     "ٱلْعَظِيمِ"
+    ]
+   ],
+   "ibrahim_fasila_korpus": [
+    [
+     15,
+     51
+    ],
+    [
+     21,
+     60
+    ],
+    [
+     21,
+     62
+    ],
+    [
+     21,
+     69
+    ],
+    [
+     26,
+     69
+    ],
+    [
+     37,
+     83
+    ],
+    [
+     37,
+     104
+    ],
+    [
+     37,
+     109
+    ]
+   ],
+   "korpus_toplam": 8,
+   "sure21_payi": 3,
+   "aralik": [
+    60,
+    69
+   ]
+  },
+  "test": "ÖN-KAYIT. İki ayrı soru. (1) Özel adlar genel olarak fâsıla konumunu mu seçiyor, yoksa kaçınıyor mu? Ölçüt: defter'in adli alanı kullanılarak her adlı aktör tokeninin ayet-içi konumu normalize edilecek (konum/n); null = ayet uzunluğuna eşlenmiş rastgele konum. Bu soru 21'den bağımsız kurulabilir. (2) Kafiye harfi sapmaları özel ad varlığıyla ilişkili mi? Ölçüt: sûre içi baskın fâsıla harfinden sapan bütün ayetler (korpus çapı) toplanıp, sapan ayetlerde özel ad oranı ile sapmayan ayetlerdeki oran karşılaştırılacak; null = sûre-içi permütasyon (sûre uzunluğu ve baskın harf sabit tutularak). MOTİVE EDEN ÜÇ AYET (21:60, 62, 69) DIŞLANIR. UYARI: bir adın kafiyeye uyması FONOLOJİK bir zorunluluk olabilir (إبراهيم zaten م ile biter) — bu yüzden test 'ad kafiyeyi bozuyor mu' değil, 'ad kafiye konumuna KONUYOR mu' sorusunu ölçmelidir; ikisi farklı sorulardır ve karıştırılırsa sonuç anlamsızdır.",
+  "uyari": "ARANARAK BULUNDU — 21:60'ta fâsıla harfinin م olduğu görülünce sûrenin fâsıla envanteri çıkarıldı, sonra korpus tarandı. TERSİNE NEDENSELLİK RİSKİ YÜKSEK: adın son harfi zaten م; ad kafiyeye uyduğu için mi oraya konmuş, yoksa oraya konduğu için mi kafiye sapmış — ölçüm bunu ayıramaz. Bu ayrım yapılmadan aday KAPATILAMAZ.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 454,
+  "aday": "حُكْمًۭا وَعِلْمًۭا *(hüküm ve ilim)* İKİLİSİ KORPUSTA DÖRT KEZ, İKİSİ SÛRE 21'DE BEŞ AYET ARAYLA. Tam dizi ءَاتَيْنَا/ءَاتَيْنَٰهُ + حُكْمًۭا وَعِلْمًۭا korpusta 4 ayette: 12:22 (Yûsuf) · 21:74 (Lût) · 21:79 (Dâvûd + Süleymân) · 28:14 (Mûsâ). Sûre 21'deki iki geçiş aynı blok içinde ve aralarında dört ayet var. AYRIM: 21:79'da ikili وَكُلًّۭا *(her birine)* ile ÇOĞULA dağıtılıyor (KELLA biçimi), öteki üçünde tek kişiye veriliyor. Ayrıca 21:79 aynı ayette bir de TEKİL veriş taşıyor: فَفَهَّمْنَٰهَا سُلَيْمَٰنَ *(onu Süleymân'a kavrattık)*, kök فهم *(kavratma, anlatma (fehm))*, korpusta HAPAKS. Yani tek ayette 'ortak verilen' (hüküm + ilim) ile 'tek kişiye verilen' (belirli bir meselenin kavranışı) yan yana ve dilbilgisel olarak ayrılmış.",
+  "olculen": {
+   "kalip": "ءَاتَى + حُكْم + عِلْم",
+   "korpus_gecis": 4,
+   "ayetler": [
+    [
+     12,
+     22
+    ],
+    [
+     21,
+     74
+    ],
+    [
+     21,
+     79
+    ],
+    [
+     28,
+     14
+    ]
+   ],
+   "sure21_gecis": 2,
+   "aralik": 5,
+   "21_79_dagitim": "وَكُلًّا (KELLA, çoğul)",
+   "otekiler": "tek kişi",
+   "21_79_hapaks": "فهم",
+   "21_79_bab": "II (tef'îl)",
+   "21_79_nesne": "3FS zamir (hüküm)"
+  },
+  "test": "ÖN-KAYIT. Soru: peygamber-aktörlere atfedilen 'veriş' kalıplarında verilen şeyin TEKİL mi ORTAK mı olduğu, alıcı sayısıyla ilişkili mi? Ölçüt: ءَاتَى/وَهَبَ/عَلَّمَ fiillerinin adlı aktör mef'ûlü olan bütün ayetler toplanacak; her biri için (a) alıcı sayısı (tekil / ikil / çoğul), (b) verilen şeyin sayısı ve i'râbı, (c) KELLA biçiminin varlığı kodlanacak. n bilinmiyor, önce sayılacak. MOTİVE EDEN İKİ AYET DIŞLANIR. İKİNCİL: hapaks bir fiilin (فهم) tam da 'ayırt edici veriş'i taşıması bir desen mi, yoksa tek gözlem mi? Tek gözlem — test edilemez, yalnız kaydedildi.",
+  "uyari": "ARANARAK BULUNDU — 21:74 ve 21:79'un xref alanları birbirini gösterince kalıp korpusta arandı. n=4, hiçbir şey. 'Ortak veriliş / tekil veriliş ayrımı' YORUMDUR; dilbilgisel ayrım (KELLA vs tekil mef'ûl) ölçümdür.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 455,
+  "aday": "ADAY 446 DOĞRULANDI VE KAPANDI — SÛRE 21'İN ALTI ALLAH LAFZININ ÜÇÜ İBRÂHİM'İN AĞZINDA, VE İKİSİ AYNI KALIPTA. 21:66 ve 21:67 okundu; ikisi de İbrâhim'in kavmine hitabı ve ikisi de aynı terkibi taşıyor: مِن دُونِ ٱللَّهِ *(Allah'ı bırakıp)*, ard arda iki ayette. Üçüncüsü 21:57'nin yemini: وَتَٱللَّهِ *(Allah'a yemin olsun)*. Nihai dağılım: 21:22 ×2 (anlatıcı sesi, şart cümlesi) · 21:57 ×1 (İbrâhim, yemin) · 21:66 ×1 ve 21:67 ×1 (İbrâhim, hitap — aynı kalıp) · 21:98 ×1 (henüz okunmadı). Yani sûrenin lafız tokenlerinin yarısı tek bir aktörün 11 ayetlik bölütünde (21:57-67) ve İKİ farklı söz ediminde: bir yemin, iki soru/kınama. Karşılaştırma: aynı bölütte Rab yalnız 21:56'da (×2) ve o da İbrâhim'in ağzında — yani 21:56-67 aralığı sûrenin hem lafız hem Rab tepesini tek konuşurda topluyor.",
+  "olculen": {
+   "sure": 21,
+   "allah_token": 6,
+   "dagilim": {
+    "21:22": 2,
+    "21:57": 1,
+    "21:66": 1,
+    "21:67": 1,
+    "21:98": 1
+   },
+   "ibrahim_agzinda": 3,
+   "oran": 0.5,
+   "kalip_66_67": "مِن دُونِ ٱللَّهِ (ard arda iki ayet)",
+   "kalip_57": "وَتَٱللَّهِ (yemin, QASEM etiketi VERİLMEDİ — aday 443)",
+   "rab_ayni_bolutte": [
+    [
+     21,
+     56,
+     2
+    ]
+   ],
+   "bolut": [
+    56,
+    67
+   ],
+   "okunmamis": [
+    [
+     21,
+     98
+    ]
+   ]
+  },
+  "test": "ÖN-KAYIT (446'nın yerine geçer). Soru: lafız tokenleri anlatıcı sesinde mi yoksa aktör konuşmasında mı toplanıyor, ve bu sûrenin lafız yoğunluğuna bağlı mı? Ölçüt: her lafız tokeni 'anlatıcı' / 'aktör konuşması' / 'muhataba hitap' diye sınıflanacak (defter'in edim + sah alanları + aktör tablosu); sınıflandırma KÖR yapılacak. Null: KONUM-EŞLİ permütasyon (aday 435 — düz null kullanılamaz). MOTİVE EDEN SÛRE dışlanamaz (tek örnek), bu yüzden 21'in konumu ARTIK olarak raporlanacak. ÖN KOŞUL: aday 443'ün QASEM onarımı yapılmadan 'yemin' alt sınıfı sayılamaz.",
+  "uyari": "446 numaralı kayıt bu maddeyle YERİNİ BIRAKTI (kısmi ölçümdü, 66-67 okunmamıştı). 21:98 hâlâ okunmadı; oran 3/6 kesin, ama 98'in konuşuru doğrulanmadı. 'Tek konuşurda toplanma' bir SAYIMDIR; anlamlılık iddiası değildir ve tek sûreden kurulamaz.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 456,
+  "aday": "21:92-93 ↔ 23:52-53 — ARDIŞIK İKİ AYETLİK BÖLÜT İKİZİ, BİRİNCİSİ NEREDEYSE ÖZDEŞ. 21:92 إِنَّ هَٰذِهِۦٓ أُمَّتُكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَأَنَا۠ رَبُّكُمْ فَٱعْبُدُونِ *(bu tek bir ümmet olarak sizin ümmetinizdir; ben Rabbinizim, bana kulluk edin)* ile 23:52 وَإِنَّ هَٰذِهِۦٓ أُمَّتُكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَأَنَا۠ رَبُّكُمْ فَٱتَّقُونِ *(…benden sakının)* arasında YALNIZ İKİ FARK var: açılış edatı (إِنَّ / وَإِنَّ) ve kapanış imperatifi (فَٱعْبُدُونِ *(bana kulluk edin)* / فَٱتَّقُونِ *(benden sakının)*). Aradaki altı kelime birebir aynı. HEMEN ARDINDAN 21:93 ile 23:53 ortak bir AÇILIŞ paylaşıyor — فَتَقَطَّعُوٓا۟ أَمْرَهُم بَيْنَهُمْ *(işlerini aralarında parça parça ettiler)* — ve sonra tamamen ayrılıyor: 21:93 كُلٌّ إِلَيْنَا رَٰجِعُونَ *(hepsi bize döner)*, 23:53 كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ *(her hizip kendi elindekiyle sevinir)*. Yani iki sûrede ARDIŞIK İKİ AYET: birincisi neredeyse özdeş, ikincisi yalnız açılışta ortak. AYRICA: 21:93'ün fiili bab V (تَقَطَّعُوا۟) ve sûre 21'de bab V taşıyan TEK ayet.",
+  "olculen": {
+   "cift_1": {
+    "ayetler": [
+     [
+      21,
+      92
+     ],
+     [
+      23,
+      52
+     ]
+    ],
+    "ortak_kelime": 6,
+    "farklar": {
+     "acilis": [
+      "إِنَّ",
+      "وَإِنَّ"
+     ],
+     "kapanis": [
+      "فَٱعْبُدُونِ",
+      "فَٱتَّقُونِ"
+     ]
+    }
+   },
+   "cift_2": {
+    "ayetler": [
+     [
+      21,
+      93
+     ],
+     [
+      23,
+      53
+     ]
+    ],
+    "ortak_acilis": "فَتَقَطَّعُوٓا۟ أَمْرَهُم بَيْنَهُمْ",
+    "ayrilma": {
+     "21:93": "كُلٌّ إِلَيْنَا رَٰجِعُونَ",
+     "23:53": "كُلُّ حِزْبٍ بِمَا لَدَيْهِمْ فَرِحُونَ"
+    }
+   },
+   "21_93_bab": "V (sûre 21'de tek)",
+   "sinif": "ardışık bölüt ikizi (aday 450, 457 ile aynı sınıf)"
+  },
+  "test": "ÖN-KAYIT — ADAY 450'NİN GENEL BÖLÜT-İKİZİ TARAMASINA EKLENDİ. Bu, sınıfın EN GÜÇLÜ örneği: 450'de tek ayetlik bölüt, 457'de iki ayetlik kısmi paralel, burada iki ayetlik TAM dizi. Genel tarama soruları: (1) korpusta 5+ kelimelik özdeş bölüt taşıyan ayet çiftleri kaç tane? (2) Bunların kaçında BİR SONRAKİ ayet de ortak lemma taşıyor? (3) Farklılaşan öğe hangi sınıftan — bu vakada İKİSİ DE İMPERATİF (عبد *(kul, kulluk)* / وقي *(sakınma, takvâ)*), yani fark tam olarak buyruğun kendisinde. Null: aynı uzunlukta rastgele ayet çiftleri. MOTİVE EDEN ÜÇ ÇİFT (450, 456, 457) DIŞLANIR.",
+  "uyari": "Ölçüm katmanından geldi — 21:92 ve 21:93'ün xref alanları kendiliğinden 23:52 ve 23:53'ü gösterdi; ARANARAK BULUNMADI. UYARI: sûre 23 HENÜZ OKUNMADI; 23:52-53'ün kendi bağlamı okunmadan 'aynı öncül, iki ayrı buyruk' yorumu KURULAMAZ. Kayıt, sûre 23 okumasına devredildi. AYRICA bu kayıt oturum sırasında GECİKMELİ açıldı: okuma metninde 'aday 456' diye referanslanmış ama kaydı unutulmuştu (aynı hata 459'da da oldu) — DERS: metinde aday numarası verildiği anda kayıt AÇILMALI.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 457,
+  "aday": "21:81-82 ↔ 38:36-37 — ÜÇÜNCÜ ARDIŞIK BÖLÜT İKİZİ (aday 450 ve 456 ile aynı sınıf). Dizi تَجْرِى بِأَمْرِهِۦ *(buyruğuyla akar)* korpusta TAM İKİ ayette: 21:81 ve 38:36. Her iki ayette de konu Süleymân'a verilen rüzgâr; her ikisinde de BİR SONRAKİ ayet şeytanlara geçiyor ve غوص *(dalma (suya))* kökünü kullanıyor — 21:82 يَغُوصُونَ *(dalarlar)* fiil, 38:37 غَوَّاصٍۢ *(dalgıç)* ism-i mübalağa. Kök غوص korpusta TOPLAM 2 geçişli ve ikisi de bu çiftte. FARKLAR: 21:81 rüzgârı عَاصِفَةًۭ *(fırtınalı)* diye niteliyor, 38:36 رُخَآءً *(yumuşak)* diye — TERS nitelik; 21:81 varış yeri veriyor (ٱلْأَرْضِ ٱلَّتِى بَٰرَكْنَا فِيهَا *(bereketli kıldığımız yer)*), 38:36 حَيْثُ أَصَابَ *(dilediği yere)* diyor; 38:38 üçüncü bir grup ekliyor (وَءَاخَرِينَ مُقَرَّنِينَ فِى ٱلْأَصْفَادِ *(zincirlerle bağlanmış başkaları)*), 21:82 bunun yerine gözetim cümlesi koyuyor (وَكُنَّا لَهُمْ حَٰفِظِينَ *(onları gözetenler bizdik)*).",
+  "olculen": {
+   "ortak_dizi": "تَجْرِى بِأَمْرِهِۦ",
+   "korpus_gecis": 2,
+   "ayetler": [
+    [
+     21,
+     81
+    ],
+    [
+     38,
+     36
+    ]
+   ],
+   "gows_kok_gecis": 2,
+   "gows_ayetler": [
+    [
+     21,
+     82
+    ],
+    [
+     38,
+     37
+    ]
+   ],
+   "ruzgar_niteligi": {
+    "21:81": "عَاصِفَة (fırtınalı)",
+    "38:36": "رُخَاء (yumuşak)"
+   },
+   "ucuncu_ayet": {
+    "38:38": "مُقَرَّنِينَ فِى ٱلْأَصْفَاد",
+    "21:82": "حَٰفِظِينَ"
+   },
+   "sinif": "ardışık bölüt ikizi (aday 450, 456 ile aynı)"
+  },
+  "test": "ÖN-KAYIT — ADAY 450'NİN GENEL TARAMASINA EKLENDİ. Sûre 21 üç ayrı ardışık-bölüt-ikizi örneği verdi (41↔6:10 tam ayet; 81-82↔38:36-37; 92-93↔23:52-53). Genel soru: korpusta 5+ kelimelik özdeş bölüt taşıyan ayet çiftleri kaç tane, ve bunların kaçında İKİNCİ ayet de paralel devam ediyor? Ölçüt: lemma n-gram taraması ile bütün 5+ kelimelik özdeş bölütler çıkarılacak; her çift için bir sonraki ayetin de ortak lemma oranı ölçülecek; null = aynı uzunlukta rastgele ayet çiftleri. AYRICA ölçülecek: bölüt ikizlerinde FARKLILAŞAN öğe hangi sınıftan (nitelik / muhatap / kapanış / imperatif)? Motive eden üç çift dışlanır.",
+  "uyari": "Kullanıcının 21:82 sorusu üzerine ARANARAK BULUNDU. Ters nitelik (fırtınalı / yumuşak) gözlemi ÖLÇÜMDÜR; bunun anlamlı olup olmadığı test edilmemiştir. غوص'in n=2 olması küçük sayıdır; 'kelime yalnız bu bağlamda var' ifadesi bir SAYIMDIR.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 458,
+  "aday": "ذَا ٱلنُّونِ (21:87) KİMLİĞİ KORPUSTA AÇIKÇA VERİLMİYOR — ÜÇ HALKALI KELİME KÖPRÜSÜ ZİNCİRİ. Halka 1: ذَا ٱلنُّونِ *(balık sahibi)* ↔ صَاحِبِ ٱلْحُوتِ *(balık sahibi)* (68:48) — نون *(balık (nûn))* HAPAKS, olağan kelime حوت *(balık)* (5 geçiş); iki ayette de ndi kökü نَادَىٰ *(seslendi)* ve bir sıkıntı hâli (21:88 غَمّ *(gam)* / 68:48 مَكْظُوم *(tıkanmış)*). Halka 2: صَاحِبِ ٱلْحُوتِ ↔ 37:139-148 bölütü — köprü عَرَآء *(çıplak açıklık)*: kök عري korpusta 3 geçiş, ikisi 37:145 ve 68:49 ve İKİSİ DE نبذ *(atma)* fiiliyle; üçüncüsü (20:118) ilgisiz. Halka 3: 37:139'da ad AÇIK — يُونُس *(Yûnus)*. EK KÖPRÜLER: سبح *(tesbih, tenzih)* — 21:87 سُبْحَٰنَكَ ve 37:143 مِنَ ٱلْمُسَبِّحِينَ, ikisi de kurtuluşun gerekçesi konumunda; kendini suçlama — 21:87 مِنَ ٱلظَّٰلِمِينَ *(zalimlerden)* ve 37:142 مُلِيمٌۭ *(kınanacak durumda)*; 68:50 مِنَ ٱلصَّٰلِحِينَ *(salihlerden)* ile 21:86 fâsılası aynı ve 21:86 tam 21:87'nin ÖNCEKİ ayeti. AYRICA: 37:140-142 üç ARDIŞIK ayette ÜÇ HAPAKS taşıyor — أبق *(kaçma)* · سهم *(kura çekme)* · لقم *(yutma)*.",
+  "olculen": {
+   "nun_kok_gecis": 1,
+   "hut_kok_gecis": 5,
+   "hut_ayetler": [
+    [
+     7,
+     163
+    ],
+    [
+     18,
+     61
+    ],
+    [
+     18,
+     63
+    ],
+    [
+     37,
+     142
+    ],
+    [
+     68,
+     48
+    ]
+   ],
+   "ari_kok_gecis": 3,
+   "ari_ayetler": [
+    [
+     20,
+     118
+    ],
+    [
+     37,
+     145
+    ],
+    [
+     68,
+     49
+    ]
+   ],
+   "nbz_ari_birlikte": [
+    [
+     37,
+     145
+    ],
+    [
+     68,
+     49
+    ]
+   ],
+   "yunus_lemma_ayetleri": [
+    [
+     4,
+     163
+    ],
+    [
+     6,
+     86
+    ],
+    [
+     10,
+     98
+    ],
+    [
+     37,
+     139
+    ]
+   ],
+   "ardisik_hapaks_37": [
+    [
+     37,
+     140,
+     "أبق"
+    ],
+    [
+     37,
+     141,
+     "سهم"
+    ],
+    [
+     37,
+     142,
+     "لقم"
+    ]
+   ],
+   "kimlik_korpusta_acik": false,
+   "cikarim_halkasi": 3
+  },
+  "test": "ÖN-KAYIT — İKİ AYRI SORU. (1) BETİMSEL: korpusta künye ile anılan (ذو/صاحب + isim) kaç aktör var, ve bunların kaçının adı başka bir yerde açıkça veriliyor? Ölçüt: pn_lemma_listesi + adsız aktör alanı taranarak künye envanteri çıkarılacak. Sûre 21 bu bakımdan zengin: ذَا ٱلْكِفْلِ (21:85) ve ذَا ٱلنُّونِ (21:87) iki ayrı künye, ikisi de aktör tablosuna GİRMİYOR — yani araç künyeyi ad saymıyor (bu bir ölçüm sınırı kaydıdır, ayrı bir araç notu). (2) ÖLÇÜLEBİLİR: aynı aktörün anlatısı iki sûrede farklı KATMANDAN mı veriliyor? 21:87 hiçbir dış olay öğesi taşımıyor (gemi, kura, yutulma, kıyıya atılma yok) — yalnız iç dizi: gitme · yanlış tahmin · seslenme. 37:139-148 ise ağırlıkla dış olay. Ölçüt: ortak aktör taşıyan ayet kümeleri için 'dış olay kökü' ve 'iç hâl kökü' oranı hesaplanacak; sınıflandırma KÖR. Motive eden aktör dışlanamaz, ARTIK olarak raporlanır.",
+  "uyari": "Kullanıcının 'Zünnûn kim' sorusu üzerine ARANARAK BULUNDU. KRİTİK: 'Zünnûn = Yûnus' bir ÇIKARIMDIR, ÖLÇÜM DEĞİLDİR — korpus bunu hiçbir yerde söylemiyor. Zincir üç ayrı kelime köprüsüne dayanıyor ve her halka ayrı ayrı doğrulanabilir olsa da toplamı bir tefsir hükmüdür. Bu ayrım okuma metnine açıkça yazıldı. Ayrıca aktör tablosunun künyeleri saymaması bağımsız bir araç sınırıdır.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 459,
+  "aday": "SÛRE 21'İN KENDİ ÇERÇEVESİ: وصف *(niteleme, vasıf)* KÖKÜ ÜÇ KEZ VE ÜÇÜ DE FÂSILA. Enbiyâ'da kök üç ayette geçiyor ve üçünde de ayetin SON kelimesi: 21:18 تَصِفُونَ *(nitelersiniz)* 2MP · 21:22 يَصِفُونَ *(niteliyorlar)* 3MP · 21:112 تَصِفُونَ 2MP. Korpusta kök 14 geçişli (6:100 · 6:139 · 12:18 · 12:77 · 16:62 · 16:116 · 21:18 · 21:22 · 21:112 · 23:91 · 23:96 · 37:159 · 37:180 · 43:82); üç geçiş taşıyan TEK sûre 21'dir (öteki sûrelerde en çok iki). AYRICA iki uç nokta eksen tepeleriyle çakışıyor: 21:22 sûrenin lafız ile Rab'ı bir arada taşıyan TEK ayeti (aday 441), 21:112 ise Rab yoğunluğunun tepesi (z=3,94). Şahıs sırası 2MP → 3MP → 2MP.",
+  "olculen": {
+   "kok": "وصف",
+   "sure21_gecis": 3,
+   "ayetler": [
+    [
+     21,
+     18
+    ],
+    [
+     21,
+     22
+    ],
+    [
+     21,
+     112
+    ]
+   ],
+   "hepsi_fasila": true,
+   "sahis_sirasi": [
+    "2MP",
+    "3MP",
+    "2MP"
+   ],
+   "korpus_gecis": 14,
+   "korpus_ayetler": [
+    [
+     6,
+     100
+    ],
+    [
+     6,
+     139
+    ],
+    [
+     12,
+     18
+    ],
+    [
+     12,
+     77
+    ],
+    [
+     16,
+     62
+    ],
+    [
+     16,
+     116
+    ],
+    [
+     21,
+     18
+    ],
+    [
+     21,
+     22
+    ],
+    [
+     21,
+     112
+    ],
+    [
+     23,
+     91
+    ],
+    [
+     23,
+     96
+    ],
+    [
+     37,
+     159
+    ],
+    [
+     37,
+     180
+    ],
+    [
+     43,
+     82
+    ]
+   ],
+   "uc_gecisli_tek_sure": 21,
+   "21_22": "lafız+Rab birlikte (tek ayet)",
+   "21_112": "rab z=3,94 (sûre tepesi)"
+  },
+  "test": "ÖN-KAYIT. İki soru. (1) BETİMSEL: korpusta bir kökün aynı sûrede üç ya da daha fazla kez ve HEPSİ fâsıla konumunda geçmesi ne kadar sık? Ölçüt: her sûre × kök için fâsıla-konumlu geçiş sayımı; null = kökün sûredeki toplam geçişi verildiğinde fâsılaya düşme olasılığı (hipergeometrik). Kafiye kısıtı ZORUNLU kontrol: fâsıla konumu kafiye harfine bağlı olduğu için kök bazlı sayım kafiye sınıfı sabit tutularak yapılmalı — Enbiyâ tek sınıflı (N) olduğu için bu sûrede kısıt en güçlü. (2) İkincil: bir sûrenin eksen tepelerinin (lafız/Rab z maksimumları) ortak kök taşıması bir desen mi? MOTİVE EDEN SÛRE DIŞLANAMAZ; korpus tabanı çıkarılıp 21'in konumu ARTIK olarak raporlanacak.",
+  "uyari": "ARANARAK BULUNDU — 21:112 okunurken fâsılanın 21:22 ile aynı kök olduğu fark edildi, sonra korpus tarandı. TERSİNE NEDENSELLİK RİSKİ: تصفون/يصفون zaten ن ile bitiyor, yani sûrenin baskın kafiyesine uyuyor; kök fâsılaya kafiye yüzünden mi düşüyor yoksa konum seçilmiş mi — ölçüm bunu ayıramaz. Aday 453 ile AYNI risk sınıfı; ikisi birlikte kurulmalı.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 460,
+  "aday": "22:15 — ÜÇ LÂMÜ'L-EMR TEK AYETTE VE KORPUSTA TEK 'MEYDAN OKUMA' ÖRNEĞİ. Lâmü'l-emr (morfolojide IMPV|PREF) taşıyan ayet korpusta 55; ÜÇ veya daha fazlasını taşıyan yalnız BEŞ ayet: 2:282 (borç yazımı) · 4:9 (söz söyleme) · 4:102 (korku namazı düzeni) · 18:19 (şehre adam gönderme) · 22:15. İlk dördü PRATİK TALİMAT; 22:15 ise yapılabilirliği sınanmayan bir eylem zinciri kuruyor (فَلْيَمْدُدْ … ثُمَّ لْيَقْطَعْ … فَلْيَنظُرْ *(uzatsın… kessin… baksın)*). Ayrıca soru içinde te'kid nûnu var: يُذْهِبَنَّ (EMPH|SUFF) + هَلْ (INTG) — korpusta INTG ile EMPH|SUFF'u aynı ayette taşıyan 21 ayet. Ve لْيَقْطَعْ MEF'ÛLSÜZ: neyin kesileceği yazılmamış. KORPUS BAĞLAMI: سبب *(sebep, uzatılan ip)* isim olarak dokuz geçiş; ÜÇÜ göğe çıkış bağlamında — 22:15 · 38:10 (فَلْيَرْتَقُوا۟ فِى ٱلْأَسْبَٰبِ *(sebeplerde yükselsinler)*, yine lâmü'l-emr) · 40:37 (أَسْبَٰبَ ٱلسَّمَٰوَٰتِ *(göklerin sebepleri)*, Firavun). 40:37 ayrıca 22:15 ile aynı kelimeyle kapanıyor: كيد *(tuzak, düzen)*. Ve قطع + سبب ikilisi korpusta iki yerde: 22:15 ve 2:166 (تَقَطَّعَتْ بِهِمُ ٱلْأَسْبَابُ *(bağları kesildi)*). Ve ذهب + غيظ ikilisi korpusta iki yerde: 22:15 ve 9:15 (وَيُذْهِبْ غَيْظَ قُلُوبِهِمْ *(kalplerindeki öfkeyi giderir)*) — fâiller ters.",
+  "olculen": {
+   "lamul_emr_ayet": 55,
+   "uc_plus": [
+    [
+     2,
+     282
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     4,
+     102
+    ],
+    [
+     18,
+     19
+    ],
+    [
+     22,
+     15
+    ]
+   ],
+   "INTG_EMPH_ayet": 21,
+   "sbb_isim_gecis": 9,
+   "sbb_goge_cikis": [
+    [
+     22,
+     15
+    ],
+    [
+     38,
+     10
+    ],
+    [
+     40,
+     37
+    ]
+   ],
+   "qt_sbb_ikilisi": [
+    [
+     2,
+     166
+    ],
+    [
+     22,
+     15
+    ]
+   ],
+   "zhb_gyz_ikilisi": [
+    [
+     9,
+     15
+    ],
+    [
+     22,
+     15
+    ]
+   ],
+   "lyqta_mefulsuz": true,
+   "saqf_kok_gecis": 4
+  },
+  "test": "ÖN-KAYIT. (1) Lâmü'l-emr zincirinin işlevi ölçülebilir mi? Ölçüt: 55 ayetin her biri için defter'in edim alanı + zincirin nesnesinin YAPILABİLİR olup olmadığı KÖR sınıflandırılacak (ayet numarası gizli, yalnız fiil zinciri + tümleçler verilecek). n=55 küçük; test betimsel kalacak. (2) 'Göğe çıkış' kalıbı: سبب · رقي · صرح · سلّم *(merdiven)* köklerinin gök bağlamındaki geçişleri toplanıp, hepsinde sonucun boşluk/imkânsızlık bildirip bildirmediği sayılacak — sınıflandırma KÖR. MOTİVE EDEN AYET (22:15) DIŞLANIR. (3) İki-yerli kök çiftleri (قطع+سبب, ذهب+غيظ) tek gözlemdir, test edilemez; yalnız kaydedildi.",
+  "uyari": "Kullanıcının 22:15 sorusu üzerine ARANARAK BULUNDU. 'Meydan okuma' ve 'imkânsızlık' YORUMDUR; ölçüm olan şey lâmü'l-emr sayımı, INTG+EMPH birlikteliği, mef'ûl eksikliği ve kök birlikte-geçişleridir. AYRICA: ٱلسَّمَآء *(gök)* ile neyin kastedildiği ayetten ölçülemez; korpusta 'tavan' için ayrı kelime bulunması (سقف *(tavan, çatı)*, 4 geçiş, biri 21:32) bir yorumu KANITLAMAZ, yalnız iki kelimenin ayrı olduğunu ölçer.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 461,
+  "aday": "ARAÇ HATASI — TEK BİR LEMMA ESMÂ TABLOSUNUN ONDA BİRİNİ ÜRETİYOR VE NEREDEYSE TAMAMI YANLIŞ. Korpusta esmâ token toplamı 2077. En sık lemma مُؤْمِن *(mü'min)* ile **202 token = %9,7**. Oysa مُؤْمِن ilâhî ad olarak korpusta YALNIZ BİR yerde geçiyor: 59:23 (ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَٰمُ ٱلْمُؤْمِنُ ٱلْمُهَيْمِنُ *(Melik, Kuddûs, Selâm, Mü'min, Müheymin)*). Kalan 201 geçişte gönderge İNSANLARDIR. Yani bu lemma için hata oranı **201/202 = %99,5** ve tek başına esmâ tablosunun %9,7'sini bozuyor. Sûre 21'de saptanan iki yanlış pozitif (21:88, 21:94) bu 201'in ikisiydi. İKİNCİ ARAÇ ASİMETRİSİ: مُؤْمِن esma_listesi.json'da VAR ama pn_lemma_listesi.json'da YOK; buna karşılık مُسْلِم *(müslüman)* pn_lemma_listesi'nde VAR (tür 'kavim', 39 ayet) ama esma_listesi'nde YOK. İki tablo aynı anlam alanını ters yönde bölüyor. AYNI RİSK altındaki öteki yüksek sayılı lemmalar: آخِر *(son)* 155 (dünya/âhiret çiftinin ucu — 22:11 ve 22:15'te yanlış pozitif saptandı) · مُبِين *(apaçık)* 119 (sıfat — 21:54 ve 22:11'de yanlış) · وَلِيّ *(velî)* 86 · أَحَد *(bir)* 74 · سَلام *(selâm)* 42 (21:69'da yanlış) · كَبِير *(büyük)* 40 (20:71, 21:58, 21:63'te yanlış).",
+  "olculen": {
+   "korpus_esma_token": 2077,
+   "mumin_token": 202,
+   "mumin_pay": 0.097,
+   "mumin_gercek_ilahi_ad": [
+    [
+     59,
+     23
+    ]
+   ],
+   "mumin_hata_orani": 0.995,
+   "risk_lemmalar": {
+    "آخِر": 155,
+    "مُبِين": 119,
+    "وَلِيّ": 86,
+    "أَحَد": 74,
+    "سَلام": 42,
+    "كَبِير": 40
+   },
+   "tablo_asimetrisi": {
+    "مُؤْمِن": {
+     "esma": true,
+     "pn": false
+    },
+    "مُسْلِم": {
+     "esma": false,
+     "pn": true
+    }
+   },
+   "esma_lemma_sayisi": 72
+  },
+  "test": "TUR SONU ONARIMI — ADAY 444 VE 414 İLE BİRLEŞTİRİLDİ, P0'A YÜKSELTİLDİ. Onarım ölçütleri (sûre 20-22 gözlemlerinden türetildi): (a) gönderge testi — lemma bir zamir/işaretle Allah lafzına ya da Rab'be bağlanabiliyor mu; (b) çoğul testi — çoğul biçim esmâ maddesi olamaz; (c) sıfat testi — lemma bir isim tamlamasında NİTELEYEN konumda mı (ضَلَٰلٍ مُّبِينٍ); (d) çift-ucu testi — lemma bir karşıtlık çiftinin ucu mu (دنيا/آخرة, قريب/بعيد); (e) yergi testi — lemma bir yergi kalıbında mı (لَبِئْسَ ٱلْمَوْلَىٰ); (f) yüklem testi — lemma bir emir yükleminin parçası mı (بَرْدًا وَسَلَامًا). ÖNCE ölçülecek: bu altı ölçüt uygulandığında 2077 token kaça düşüyor? SONRA esmâ tabanlı bütün ölçümler yeniden koşulacak. ESMÂ TABANLI HİÇBİR BULGU ONARIM ÖNCESİ KAPATILAMAZ.",
+  "uyari": "ARANARAK BULUNDU — kullanıcının 22:17 aktör sorusu üzerine iki tablo karşılaştırıldı. BULGU DEĞİL, ARAÇ HATASI KAYDIDIR. Etki alanı ÇOK GENİŞ: makro profillerdeki bütün esmâ sayımları (sûre 1-22) bu hatayı taşıyor. Okuma DURMADI; okunan ayetlerin ölçüm satırlarında her esmâ tokeni ayrıca bağlam denetiminden geçirildi ve yanlış pozitifler işaretlendi.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 462,
+  "aday": "ARAÇ TASARIM SORUSU — AKTÖR TABLOSU İSİM İLE FİİL-TANIMINI AYIRIYOR, VE BU AYRIM TOPLULUKLARDA TUTARSIZ. Aktör tablosu pn_lemma_listesi.json'daki 106 lemmayı sözlüksel eşleştirmeyle buluyor (tür dağılımı: kisi 40 · yer 24 · kavim 13 · sahte-ilah 10 · gayb 8 · diger 6 · kitab 4 · ilahi 1). 22:17'de altı topluluk sayılıyor ama üçü kaydediliyor: صابِئ · نَصْرانِيّ · مَجُوس (üçü de tekil ad, üçü de listede); kaydedilmeyenler ٱلَّذِينَ ءَامَنُوا۟ · ٱلَّذِينَ هَادُوا۟ · ٱلَّذِينَ أَشْرَكُوٓا۟ (üçü de ism-i mevsûl + fiil). SORUN: يَهُود *(Yahudi)* zaten listede ve tür 'kavim'; lemma biçimiyle geçtiği 8 ayette aktör kaydediliyor (2:113 · 2:120 · 3:67 · 5:18 · 5:51 · 5:64 · 5:82 · 9:30), fiil biçimi هَادُوا۟ ile geçtiği 10 ayette kaydedilmiyor (2:62 · 4:46 · 4:160 · 5:41 · 5:44 · 5:69 · 6:146 · 16:118 · 22:17 · 62:6). Aynı topluluk, aynı kök, ayrı muamele — ayrımı yapan şey topluluğun kendisi değil cümlenin isim mi fiil mi kurulduğu.",
+  "olculen": {
+   "pn_lemma": 106,
+   "tur_dagilimi": {
+    "kisi": 40,
+    "yer": 24,
+    "kavim": 13,
+    "sahte-ilah": 10,
+    "gayb": 8,
+    "diger": 6,
+    "kitab": 4,
+    "ilahi": 1
+   },
+   "kavim_listesi": [
+    "إِسْرائِيل",
+    "ثَمُود",
+    "عاد",
+    "نَصْرانِيّ",
+    "مُسْلِم",
+    "مَدْيَن",
+    "يَهُود",
+    "صابِئ",
+    "سَبَإ",
+    "مَجُوس",
+    "رُوم",
+    "إِرَم",
+    "قُرَيْش"
+   ],
+   "22_17_toplam_grup": 6,
+   "22_17_kaydedilen": 3,
+   "yahud_lemma_ayet": [
+    [
+     2,
+     113
+    ],
+    [
+     2,
+     120
+    ],
+    [
+     3,
+     67
+    ],
+    [
+     5,
+     18
+    ],
+    [
+     5,
+     51
+    ],
+    [
+     5,
+     64
+    ],
+    [
+     5,
+     82
+    ],
+    [
+     9,
+     30
+    ]
+   ],
+   "hadu_fiil_ayet": [
+    [
+     2,
+     62
+    ],
+    [
+     4,
+     46
+    ],
+    [
+     4,
+     160
+    ],
+    [
+     5,
+     41
+    ],
+    [
+     5,
+     44
+    ],
+    [
+     5,
+     69
+    ],
+    [
+     6,
+     146
+    ],
+    [
+     16,
+     118
+    ],
+    [
+     22,
+     17
+    ],
+    [
+     62,
+     6
+    ]
+   ],
+   "muslim_lemma_ayet_sayisi": 39
+  },
+  "test": "TUR SONU KARAR + ONARIM. Üç seçenek ve her biri ölçüm sonucunu değiştirir: (a) DAR — topluluk adları listeden çıkarılır, aktör tablosu yalnız kişi/yer/gayb tutar; 22:17'de 3→0. (b) ORTA — topluluk adları kalır ve fiil biçimleri de eşlenir (هَادُوا۟ → يَهُود); 22:17'de 3→4. (c) GENİŞ — 'inanç-topluluğu' ayrı bir tür açılır ve ism-i mevsûl + fiil kalıpları (ٱلَّذِينَ ءَامَنُوا۟ · ٱلَّذِينَ كَفَرُوا۟ · ٱلَّذِينَ أَشْرَكُوا۟) da alınır; 22:17'de 3→6 ama korpus etkisi çok büyük. KARAR VERİLMEDİ. Seçim yapılmadan önce ölçülecek: her seçenekte korpus çapında aktör token sayısı kaça çıkıyor, ve aktör yoğunluğuna dayanan kayıtlı bulgular (sûre 21 makro profilindeki 'okumanın en aktör-yoğun sûresi' ifadesi dâhil) nasıl değişiyor? Karar verilene kadar aktör yoğunluğu KARŞILAŞTIRMALARI kullanılmayacak.",
+  "uyari": "Kullanıcının doğrudan sorusu üzerine kayda geçirildi: 'iman edenler bir aktör olabilir mi?' Mevcut ölçüte göre HAYIR, çünkü ölçüt lemma eşleşmesidir. Ama ölçütün kendisi tutarsızdır. Bu bir BULGU DEĞİL, ARAÇ TASARIM KARARIDIR ve karar okuma sırasında verilmez. Sûre 21 makro profilindeki 'okumanın en aktör-yoğun sûresi' ifadesi bu karara BAĞIMLIDIR ve şimdilik geçici sayılmalıdır.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 463,
+  "aday": "ذِكْرُ ٱسْمِ ٱللَّهِ *(Allah'ın adının anılması)* DİZİSİ KORPUSTA DOKUZ AYETTE, DÖRDÜ TEK BLOKTA. Lemma dizisi ذكر *(anma, zikir)* + سمو *(ad; gök)* + أله *(ilâh; lafza-i celâl)* korpusta 9 ayette: 5:4 · 6:118 · 6:119 · 6:121 · 6:138 · **22:28 · 22:34 · 22:36 · 22:40**. Dokuzun dördü sûre 22'de ve dördü de 22:28-40 aralığında. İlk üçü (28, 34, 36) kurban bağlamında ve ETKEN emir/amaç kipinde (يَذْكُرُوا۟ · فَٱذْكُرُوا۟); dördüncüsü (22:40) EDİLGEN (يُذْكَرُ) ve bağlam kurbandan MABEDE kayıyor (صَوَٰمِعُ *(manastırlar)* · بِيَعٌ *(kiliseler)* · صَلَوَٰت *(havralar)* · مَسَٰجِد *(mescitler)*). ARAÇ NOTU: defter'in nakarat alanı bu dört ayette de 0 — araç tekrarı görmüyor.",
+  "olculen": {
+   "dizi": "ذكر + سمو + أله",
+   "korpus_ayet": 9,
+   "ayetler": [
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     118
+    ],
+    [
+     6,
+     119
+    ],
+    [
+     6,
+     121
+    ],
+    [
+     6,
+     138
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     22,
+     34
+    ],
+    [
+     22,
+     36
+    ],
+    [
+     22,
+     40
+    ]
+   ],
+   "sure22_pay": 4,
+   "aralik": [
+    28,
+    40
+   ],
+   "catilar": {
+    "22:28": "etken (لِيَذْكُرُوا۟)",
+    "22:34": "etken (لِيَذْكُرُوا۟)",
+    "22:36": "etken emir (فَٱذْكُرُوا۟)",
+    "22:40": "EDİLGEN (يُذْكَرُ)"
+   },
+   "nakarat_alani": 0
+  },
+  "test": "ÖN-KAYIT + ARAÇ ÖLÇÜMÜ. (1) ARAÇ: defter'in nakarat alanı hangi ölçütle çalışıyor ve neden bu diziyi görmüyor? Önce ölçütün kendisi okunacak, sonra 'sûre içi 3+ tekrar eden lemma dizisi' taraması bağımsız kurulacak. (2) ÖN-KAYIT: bir sûre içinde 3+ kez tekrarlanan lemma dizileri korpusta kaç tane, ve tekrarların SON geçişi çatı ya da bağlam değiştirme eğiliminde mi? Ölçüt: her tekrar kümesi için son geçişin çatısı (etken/edilgen) ve komşuluk kökleri kodlanacak; sınıflandırma KÖR. Motive eden küme dışlanır.",
+  "uyari": "Ölçüm katmanından geldi — xref alanı dört ayette de birbirini gösterdi, ARANARAK BULUNMADI. 'Kurbandan mabede kayış' bir YORUMDUR; ölçüm olan şey çatı değişimi ve komşuluk köklerinin farklılaşmasıdır.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 464,
+  "aday": "22:61-65 — BEŞ ARDIŞIK AYETİN HER BİRİNİN SÛRE 31'E (LOKMAN) XREF'İ VAR. 22:61 → 31:29 · 22:62 → **31:30 (beş ayrı 3-gram, hepsi tek ayete)** · 22:63 → 31:16 (+35:27, 39:21) · 22:64 → 31:26 · 22:65 → 31:20 (+2:143, 14:32). Beş ayet, beş farklı Lokman ayeti; hedefler 31:16 · 20 · 26 · 29 · 30 — sıralı DEĞİL. Bu beş ayetin hepsi aynı zamanda MÜHÜR taşıyor (سَمِيع|بَصِير · عَلِيّ|كَبِير · لَطِيف|خَبِير · غَنِيّ|حَمِيد · رَءُوف|رَحِيم) ve yedi ardışık mühür kümesinin (22:59-65) beşini oluşturuyor. Yani bir yandan mühür yoğunlaşması, öte yandan tek bir sûreye yönelik xref yoğunlaşması aynı beş ayette çakışıyor.",
+  "olculen": {
+   "aralik": [
+    61,
+    65
+   ],
+   "xref_hedefleri": {
+    "22:61": [
+     [
+      31,
+      29
+     ]
+    ],
+    "22:62": [
+     [
+      31,
+      30
+     ],
+     [
+      40,
+      12
+     ]
+    ],
+    "22:63": [
+     [
+      31,
+      16
+     ],
+     [
+      35,
+      27
+     ],
+     [
+      39,
+      21
+     ]
+    ],
+    "22:64": [
+     [
+      31,
+      26
+     ]
+    ],
+    "22:65": [
+     [
+      31,
+      20
+     ],
+     [
+      2,
+      143
+     ],
+     [
+      14,
+      32
+     ]
+    ]
+   },
+   "31_hedef_ayetler": [
+    16,
+    20,
+    26,
+    29,
+    30
+   ],
+   "sirali": false,
+   "muhurler": {
+    "22:61": "سَمِيع|بَصِير",
+    "22:62": "عَلِيّ|كَبِير",
+    "22:63": "لَطِيف|خَبِير",
+    "22:64": "غَنِيّ|حَمِيد",
+    "22:65": "رَءُوف|رَحِيم"
+   },
+   "ardisik_muhur_kumesi": [
+    59,
+    65
+   ]
+  },
+  "test": "ÖN-KAYIT. İki soru. (1) Ardışık ayetlerin xref hedeflerinin TEK bir sûrede toplanması ne kadar sık? Ölçüt: korpusun tamamı için 3+ ardışık ayetlik pencereler taranıp, her pencerenin xref hedeflerinin sûre-entropisi hesaplanacak; null = xref bağlantılarının rastgele yeniden bağlanması (derece dağılımı korunarak). (2) Mühür yoğunlaşması ile xref yoğunlaşması ilişkili mi? Ölçüt: mühür taşıyan ayet dizileri ile taşımayanlar arasında xref sûre-entropisi karşılaştırılacak. ÖN KOŞUL: aday 461'in esmâ onarımı yapılmadan mühür sayımı GÜVENİLMEZ; bu yüzden (2) onarım sonrasına ertelendi. MOTİVE EDEN PENCERE (22:61-65) DIŞLANIR.",
+  "uyari": "Okuma sırasında beş ayetin xref alanları arka arkaya 31'i gösterince fark edildi — kısmen ARANARAK. UYARI: xref alanı lemma 3-gram eşleşmesine dayanıyor; sûre 31 ile sûre 22'nin ortak kalıpları paylaşması bir 'bağ' değil, ORTAK FORMÜL kullanımı olabilir. Donmuş kalıp ayrımı (aday 437) yapılmadan bu aday KAPATILAMAZ.",
+  "_grup": "AB_enbiya"
+ },
+ {
+  "no": 465,
+  "aday": "ARDIŞIK TAM-AYET İKİZİ — KORPUSUN EN UZUN DİZİSİ. 23:5-8 ile 70:29-32 dört ardışık ayet boyunca BİREBİR aynı: وَٱلَّذِينَ هُمْ لِفُرُوجِهِمْ حَٰفِظُونَ *(onlar ki ırzlarını korurlar)* / إِلَّا عَلَىٰٓ أَزْوَٰجِهِمْ أَوْ مَا مَلَكَتْ أَيْمَٰنُهُمْ فَإِنَّهُمْ غَيْرُ مَلُومِينَ *(eşleri ya da ellerinin altındakiler dışında; onlar kınanmazlar)* / فَمَنِ ٱبْتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُو۟لَٰٓئِكَ هُمُ ٱلْعَادُونَ *(kim bunun ötesini ararsa işte onlar haddi aşanlardır)* / وَٱلَّذِينَ هُمْ لِأَمَٰنَٰتِهِمْ وَعَهْدِهِمْ رَٰعُونَ *(onlar ki emanetlerini ve ahitlerini gözetirler)*. KORPUS TARAMASI (okuma sırasında ölçüldü, tur sonunda ön-kayıtla tekrarlanacak): defter.json 'esit' alanı üzerinden bütün ardışık ikiz dizileri çıkarıldı; uzunluk 4 olan TEK dizi bu. İkinci sıradakiler uzunluk 3: 15:36-38 ↔ 38:79-81 ve sûre 26 içi nakarat dizileri (26:107/125/143/162/178).",
+  "olculen": {
+   "dizi_uzunlugu": 4,
+   "cift": [
+    "23:5-8",
+    "70:29-32"
+   ],
+   "korpusta_uzunluk_4": 1,
+   "uzunluk_3_ornekleri": [
+    "15:36↔38:79",
+    "26:107↔26:125",
+    "26:143↔26:162"
+   ],
+   "yontem": "defter.json esit alani, ardisik uzatma"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:5-8",
+  "etiket": "ARANARAK BULUNDU (23:5 esit alani okumada gorulup korpus tarandi)",
+  "test_notu": "Null: aynı uzunlukta rastgele ayet çiftleri. YENİ TARAMA İŞİ 'bölüt ikizleri' kalemine bağlanır (adaylar 450, 456, 457).",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 466,
+  "aday": "TEK KAFİYE SINIFI — SÛRE 23 KORPUSUN EN UZUNU. Mü'minûn 118/118 ayet N sınıfında (son harf ن 114 · م 4), kafiye kırılması işaretli ayet SIFIR. 50+ ayetli tek-sınıflı sûreler: 23 (118) · 21 (112) · 18 (110) · 27 (93) · 54 (55) · 68 (52). Birinci ve ikinci sırada duran iki sûre (23 ve 21) KOMŞU değil, aralarında 10 kafiye sınıflı Hac (22) duruyor.",
+  "olculen": {
+   "sure23": {
+    "ayet": 118,
+    "sinif": "N",
+    "kirilma": 0
+   },
+   "tek_sinifli_50plus": {
+    "23": 118,
+    "21": 112,
+    "18": 110,
+    "27": 93,
+    "54": 55,
+    "68": 52
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma sure 23 makro",
+  "etiket": "ARANARAK BULUNDU",
+  "test_notu": "Uzunluk kontrollü null gerekir: uzun sûrenin tek sınıfta kalması şansa göre ne kadar seyrek? Kafiye sınıfı tanımı sabit tutulacak.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 467,
+  "aday": "ESMÂ HATA ORANI — MÜHÜRSÜZ SÛREDE TAVAN YAPIYOR (461/444 kümesine). Sûre 23'te esmâ 12 token / 11 ayet / MÜHÜR SIFIR. Bağlam denetimi: 8/12 kesin yanlış pozitif = %67 — okumada ölçülen EN YÜKSEK oran (20: %38 · 21: %47 · 22: %29). Yanlış pozitifler: 23:1 مُؤْمِن *(mü'minler)* · 23:10 وارِث *(vâris olanlar)* · 23:33 ve 23:74 آخِر *(âhiret — dünya/âhiret çift ucu)* · 23:38 مُؤْمِن *(inananlar)* · 23:45 مُبِين *(apaçık — sıfat)* · 23:99 أَحَد *(onlardan biri)* · 23:116 كَرِيم *(şerefli arş — sıfat)*. Geçerli: 23:51 عَلِيم · 23:92 عالِم · 23:116 مَلِك. ŞÜPHELİ: 23:14 خالِق — çoğul ٱلْخَٰلِقِينَ (ölçüt b dışlıyor) ama أَحْسَنُ ٱلْخَٰلِقِينَ *(yaratanların en güzeli)* tamlaması lafza bağlıyor (ölçüt a tutuyor) — İKİ ÖLÇÜT ÇATIŞIYOR, onarımda karar gerekiyor.",
+  "olculen": {
+   "token": 12,
+   "ayet": 11,
+   "muhur": 0,
+   "yanlis": 8,
+   "oran": 0.67,
+   "supheli": 1,
+   "sure_karsilastirma": {
+    "20": 0.38,
+    "21": 0.47,
+    "22": 0.29,
+    "23": 0.67
+   },
+   "muhur_karsilastirma": {
+    "22": 11,
+    "23": 0
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "okuma sure 23 makro",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Yedinci onarım ölçütü (mühür konumu bağlamı sabitliyor) TERSTEN doğrulandı: mühür 0 olan sûrede hata oranı tavan. Ölçüt (a) gönderge ile ölçüt (b) çoğul ÇATIŞABİLİYOR — onarımda öncelik sırası belirlenmeli.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 468,
+  "aday": "YILDIZ FORMÜLÜ MERCEK KAPSAMINI ÇARPITIYOR — YENİ VAKA (129/160/246 kümesine). Sûre 23 blok 1-20'de tek ★★★ ayet 23:16 (ثُمَّ إِنَّكُمْ يَوْمَ ٱلْقِيَٰمَةِ تُبْعَثُونَ *(sonra kıyamet günü diriltileceksiniz)*), yıldızın TEK kaynağı pas z=5,38 (n=5'te tek fiil ve edilgen). Ayette ne biyolojik ne astronomik çıpa var — iki mercek de YAZILMADI. Buna karşılık bloğun biyolojik olarak en yoğun ayeti 23:14 (نطفة *(nutfe)* · علقة *(alaka)* · مضغة *(çiğnem et)* · عظام *(kemikler)* · لحم *(et)*, kök ikilemesi خلق ×5, n=21) yıldız ALMIYOR (★ yok) — dolayısıyla protokol gereği biyolog merceği o ayette de yazılamıyor.",
+  "olculen": {
+   "blok": "23:1-20",
+   "yildiz3": [
+    16
+   ],
+   "yildiz3_kaynagi": {
+    "23:16": {
+     "pas_z": 5.38,
+     "n": 5
+    }
+   },
+   "biyolojik_yogun_ayet": {
+    "23:14": {
+     "yildiz": 0,
+     "kokler": [
+      "نطف",
+      "علق",
+      "مضغ",
+      "عظم",
+      "لحم"
+     ],
+     "n": 21
+    }
+   },
+   "mercek_atlandi": [
+    "23:16 biyolog",
+    "23:16 uzay"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:14, 23:16",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Sapma vakası sayısı artıyor. Tur sonu: yıldız ölçütleri ile mercek çıpası arasındaki örtüşme korpus çapında ölçülecek.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 469,
+  "aday": "SIFAT ZİNCİRİ 23:1-9 — HALKA SIRASI VE KAPANIŞ ÖLÇÜLDÜ (TEST EDİLMEDİ). Ön-kayıtlı 'sıfat-zinciri türü' testinin altı örneğinden biri (9:112, 23:1-9, 66:5, 70:22-34, 33:35, 25:63-76). ÖLÇÜM: altı halka — 23:2 فِى + صلو *(namaz)* · خشع *(huşû)* | 23:3 عَنْ + لغو *(boş söz)* · عرض *(yüz çevirme)* | 23:4 لِـ + زكو *(zekât)* · فعل *(yapma)* | 23:5 لِـ + فرج *(ırz)* · حفظ *(koruma)* | [ara 23:6-7 istisna+ihlâl] | 23:8 لِـ + أمن *(emanet)* · عهد *(ahit)* · رعي *(gözetme)* | 23:9 عَلَىٰ + صلو · حفظ. ÜÇ ÖLÇÜLEN OLGU: (1) HALKA-SIRASI: dört ayrı harf-i cer فِى · عَنْ · لِـ · عَلَىٰ, ve لِـ üç halkada üst üste. (2) HIFZ-KAPANIŞI: kapanış halkası 23:9 zincirin YENİ KÖK GETİRMEYEN TEK halkası — iki kökü de (صلو 23:2'den, حفظ 23:5'ten) daha önce kullanılmış. (3) ÜÇLÜ DÖNÜŞÜM: 23:9 aynı anda (a) yüklemi ism-i fâilden çekimli fiile çeviriyor (zincirin altı halkasında tek fiil, IMPF), (b) babı değiştiriyor (23:5 حَٰفِظُونَ bab I → 23:9 يُحَافِظُونَ bab III), (c) صَلَاة tekilini صَلَوَٰت çoğuluna çeviriyor.",
+  "olculen": {
+   "halka_sayisi": 6,
+   "edatlar": [
+    "فِى",
+    "عَنْ",
+    "لِـ",
+    "لِـ",
+    "لِـ",
+    "عَلَىٰ"
+   ],
+   "kapanis_yeni_kok": 0,
+   "kapanis_fiil": {
+    "ayet": "23:9",
+    "bab": 3,
+    "zaman": "IMPF"
+   },
+   "acilis_fiil": {
+    "ayet": "23:5",
+    "bicim": "ism-i fail",
+    "bab": 1
+   },
+   "salat_tekil_cogul": [
+    "23:2 صَلَاة",
+    "23:9 صَلَوَٰت"
+   ],
+   "ara_ayetler": [
+    "23:6 ism-i mef'ûl غَيْرُ مَلُومِينَ",
+    "23:7 şart cümlesi"
+   ]
+  },
+  "durum": "ACIK — ON KAYITLI TESTIN VERISI, TEST EDILMEDI",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:1-9",
+  "etiket": "on-kayitli test verisi",
+  "test_notu": "KATI KURAL: bu ölçüm okuma sırasında TEST EDİLMEDİ. Tur sonunda altı örnek birlikte, Bonferroni ile. Motive eden ayet (23:1-9) kendi testinden DIŞLANACAK.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 470,
+  "aday": "A/R ORANI ÜÇ KOMŞU SÛREDE U DÖNÜŞÜ. Enbiyâ (21) A/R = 0,43 (Allah 0,15x · Rab 0,95x) → Hac (22) A/R = 9,38 (Allah 1,69x · Rab 0,50x) → Mü'minûn (23) A/R = 0,57 (Allah 0,35x · Rab 1,72x). Hac tek başına bir tepe; 23 Enbiyâ'nın oranına dönüyor ama AYNI YERDEN DEĞİL: Enbiyâ'da hem lafız hem Rab düşük, Mü'minûn'da lafız düşük ve Rab okumada bugüne dek görülen EN YÜKSEK yoğunlukta (1,72x). Sûre 23'te en uzun Allah-sessizliği 23:39-84 = 46 ayet (sûrenin %39'u).",
+  "olculen": {
+   "21": {
+    "A_kat": 0.15,
+    "R_kat": 0.95,
+    "AR": 0.43
+   },
+   "22": {
+    "A_kat": 1.69,
+    "R_kat": 0.5,
+    "AR": 9.38
+   },
+   "23": {
+    "A_kat": 0.35,
+    "R_kat": 1.72,
+    "AR": 0.57,
+    "A_token": 13,
+    "R_token": 23,
+    "kelime": 1050
+   },
+   "allah_sessizligi_23": [
+    39,
+    84,
+    46
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma sure 23 makro",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Tip (Mekkî/Medenî) karışıyor: 21 Mekkî · 22 Medenî · 23 Mekkî. Tip sabit tutulmadan oran karşılaştırması kurulamaz.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 471,
+  "aday": "زكو + فعل EŞLEŞMESİ — 23:4 KORPUSTA TEK. زكو *(arınma, zekât)* korpusta 56 ayette geçiyor; birlikte geçtiği fiil kökleri: أتي *(verme)* 32 ayet · قوم *(kalkma, ikame)* 30 ayet · فعل *(yapma)* YALNIZ 3 ayet (21:73 · 23:4 · 58:13). Bu üçün ikisinde فعل zekâta bağlı DEĞİL: 21:73'te فِعْلَ ٱلْخَيْرَٰتِ … وَإِيتَآءَ ٱلزَّكَوٰةِ *(hayırlar işlemek… ve zekât vermek)* — فعل'in nesnesi خير, zekâtın fiili إيتاء; 58:13'te فَإِذْ لَمْ تَفْعَلُوا۟ *(madem yapmadınız)* ayrı cümlede. Zekâtın DOĞRUDAN فعل ile eşleştiği tek yer 23:4: لِلزَّكَوٰةِ فَٰعِلُونَ *(zekâtı işleyenler)*. NOT: 21:73 iki sûre önce okundu; iki ayette de aynı iki kök var, sözdizimsel eşleşme ters.",
+  "olculen": {
+   "زكو_ayet": 56,
+   "birlikte": {
+    "أتي": 32,
+    "قوم": 30,
+    "فعل": 3
+   },
+   "فعل_ayetleri": [
+    "21:73",
+    "23:4",
+    "58:13"
+   ],
+   "dogrudan_eslesme": [
+    "23:4"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:4",
+  "etiket": "ARANARAK BULUNDU (23:4 okunurken yuklem secimi olculdu)",
+  "test_notu": "Kök birlikteliği ayet düzeyinde ölçüldü; sözdizimsel bağlılık (hangi kelimenin nesnesi) ELLE okundu, betikle değil. Tur sonunda i'râb katmanından doğrulanmalı.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 472,
+  "aday": "YILDIZ FORMÜLÜ KISA AYETE KAYIYOR — SÛRE 23'TE ÖLÇÜLDÜ. Sûre 23'ün 16 ★★★ ayetinin TAMAMI n=4-12 aralığında; ★★★ ayetlerin ortalama uzunluğu 5,69 kelime, sûre ortalaması 8,90. Yıldızın kaynağı ayet ayet: pas 4 (16, 22, 36, 83) · rab 8 (26, 39, 58, 59, 86, 93, 94, 98) · allah 3 (85, 87, 89) · hapaks 1 (104). Sebep ölçülebilir: z değerleri YOĞUNLUK (kelime başına) üzerinden hesaplandığı için n=4-5'lik bir ayette TEK edilgen fiil ya da TEK Rab geçişi z=5,38 / z=3,94 üretiyor. Korpus geneli ★★★ kaynak dağılımı farklı: hapaks 337 · rab 183 · pas 148 · allah 121 · n 91 — yani sûre 23'te baskın kaynak (rab) korpus dağılımından sapıyor ve hapaks kaynağı neredeyse yok (sûrede tek hapaks ayeti var).",
+  "olculen": {
+   "sure23_yildiz3": 16,
+   "n_araligi": [
+    4,
+    12
+   ],
+   "yildiz3_ort_n": 5.69,
+   "sure_ort_n": 8.9,
+   "kaynak_sure23": {
+    "rab": 8,
+    "pas": 4,
+    "allah": 3,
+    "hapaks": 1
+   },
+   "kaynak_korpus": {
+    "hapaks": 337,
+    "rab": 183,
+    "pas": 148,
+    "allah": 121,
+    "n": 91
+   },
+   "ornek": {
+    "23:22": {
+     "n": 4,
+     "pas_z": 5.38
+    },
+    "23:36": {
+     "n": 4,
+     "pas_z": 5.38
+    },
+    "23:26": {
+     "n": 5,
+     "rab_z": 3.94
+    }
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:22, 23:26, 23:36, 23:39",
+  "etiket": "ARANARAK BULUNDU (blokta üç ★★★ ayetin de aynı z kaynağını taşıdığı görülüp sûre taranmıştır)",
+  "test_notu": "468 ile aynı kümede (129/160/246). Yoğunluk-tabanlı z ayet uzunluğuna göre düzeltilmediği için kısa ayet yanlılığı var. Tur sonunda: uzunluk-eşli null ile ★ dağılımı yeniden üretilecek.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 473,
+  "aday": "SÛRE 23'TE İKİ PARALEL KISSA DÖNGÜSÜ — DÖRT SÛRE-İÇİ BÖLÜT İKİZİ. 23:23-30 (Nûh, adlı) ile 23:31-41 (adsız elçi) aynı iskeleti tekrarlıyor ve dört yerde BİREBİR ya da neredeyse birebir örtüşüyor: (1) ÇAĞRI — ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥٓ أَفَلَا تَتَّقُونَ *(Allah'a kulluk edin; O'ndan başka ilâhınız yok; sakınmaz mısınız)* 23:23 = 23:32, sekiz kelime birebir; aynı kalıp korpusta ayrıca 7:59 · 7:65 · 7:73 · 7:85 · 11:50 · 11:61 · 11:84. (2) BİRİNCİ İTİRAZ — مَا هَٰذَآ إِلَّا بَشَرٌۭ مِّثْلُكُمْ *(bu ancak sizin gibi bir beşer)* 23:24 = 23:33, birebir. (3) İKİNCİ İTİRAZ — إِنْ هُوَ إِلَّا رَجُلٌ *(o bir adamdan başkası değil)* 23:25 = 23:38, beş kelime birebir, devamı ayrışıyor: 23:25 بِهِۦ جِنَّةٌ *(kendisinde delilik var)* (hâl, edilgin) / 23:38 ٱفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا *(Allah'a karşı yalan uydurdu)* (fiil, bab VIII, iradî). (4) KAPANIŞ — قَالَ رَبِّ ٱنصُرْنِى بِمَا كَذَّبُونِ *(Rabbim, yalanlamalarına karşı bana yardım et)* 23:26 = 23:39, TAM AYET İKİZİ (defter 'esit'). ÖLÇÜLEN FARKLAR: elçi birinci döngüde ADLI (نُوح *(Nûh)*), ikincide ADSIZ (رَسُولًا مِّنْهُمْ *(kendilerinden bir elçi)*); birinci döngüde nidâ var (يَٰقَوْمِ *(ey kavmim)*), ikincide yok; kapanış cümlesine kadar araya giren itiraz sayısı 3 → 4.",
+  "olculen": {
+   "dongu1": [
+    23,
+    30
+   ],
+   "dongu2": [
+    31,
+    41
+   ],
+   "ortak_bolut": [
+    [
+     "23:23",
+     "23:32",
+     8
+    ],
+    [
+     "23:24",
+     "23:33",
+     5
+    ],
+    [
+     "23:25",
+     "23:38",
+     5
+    ],
+    [
+     "23:26",
+     "23:39",
+     "tam ayet"
+    ]
+   ],
+   "elci_adi": {
+    "dongu1": "نُوح",
+    "dongu2": "adsız"
+   },
+   "nida": {
+    "dongu1": true,
+    "dongu2": false
+   },
+   "itiraz_sayisi": {
+    "dongu1": 3,
+    "dongu2": 4
+   },
+   "cagri_kalibi_korpus": [
+    "7:59",
+    "7:65",
+    "7:73",
+    "7:85",
+    "11:50",
+    "11:61",
+    "11:84",
+    "23:23",
+    "23:32"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:23-40",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "YENİ TARAMA İŞİ 'bölüt ikizleri' kalemine bağlanır (adaylar 450, 456, 457, 465). Bu vaka sûre-İÇİ ve dört katmanlı — farklılaşan öğenin sınıfı (ad/adsız · nidâ · suç türü) kodlanacak. Null: aynı sûre içinde eşit uzunlukta rastgele bölüt çiftleri.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 474,
+  "aday": "جنن KÖKÜNDE LEMMA KARIŞMASI — YENİ VAKA (aday 452 sınıfı). 23:25'te إِنْ هُوَ إِلَّا رَجُلٌۢ بِهِۦ جِنَّةٌۭ *(kendisinde delilik olan bir adam)*; lemma جِنَّة *(delilik)*, ama kavram katmanı bu kök için 'cennet' veriyor ve dikey satırı جنن *(örtme, gizleme; cennet; cin)* için cennet komşuluğunu (تحت *(alt, altında)* ×22,6 · nehir ×21,9 · عنب *(üzüm)* ×20,3) getiriyor. Aynı hata 7:184'te BELGELİYDİ (OKUMA_STANDARDI ölçüm borçları listesi) — yani bilinen bir vaka ikinci kez, farklı sûrede tekrar etti. Korpusta جِنَّة *(delilik)* lemması ayrı sayılmadığı sürece جنن kökünün her dikey satırı üç anlamı (cennet · cin · delilik) karıştırıyor.",
+  "olculen": {
+   "ayet": "23:25",
+   "lemma": "جِنَّة",
+   "kavram_ciktisi": "cennet",
+   "onceki_vaka": "7:184",
+   "kok_n": 201
+  },
+  "durum": "ACIK",
+  "oncelik": "P0 — 452 ile birlikte",
+  "kaynak": "okuma 23:25",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "435 + 452 tek geçişinde onarılacak; kok_anlam_tablosu.json'a جِنَّة ayrımı eklenmeli. Onarım öncesi جنن içeren HİÇBİR dikey satırı bulgu olarak kapatılamaz.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 475,
+  "aday": "23:36 — İ'RÂB KAYDI BOŞ TEK AYET (blokta). ۞ هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ *(ne uzak, ne uzak size vaat edilen)*: n=4, defterde irab={} — ayette îrablanan isim yok, çünkü هَيْهَاتَ çekimsiz isim-fiil ve tek çekimli öğe edilgen fiil تُوعَدُونَ *(size vaat edilir)*. Ayrıca bloğun TEK-KÖKLÜ tek ayeti (yalnız وعد *(vaat)*). Yıldız ★★★ ve kaynağı yine pas z=5,38 (aday 472).",
+  "olculen": {
+   "ayet": "23:36",
+   "n": 4,
+   "irab": {},
+   "kok_sayisi": 1,
+   "kok": "وعد",
+   "yildiz": 3,
+   "pas_z": 5.38,
+   "hizb_isareti": true
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:36",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Korpusta irab kaydı boş kaç ayet var? Taranmadı — tur sonuna bırakıldı. Bu ayetin ölçümü hiçbir i'râb dağılımına katkı vermiyor, dolayısıyla i'râb tabanlı sûre profillerinde n eksik sayılıyor olabilir.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 476,
+  "aday": "ADAY 456 DÜZELTİLDİ — 21:92-93 ↔ 23:52-53 BÖLÜT İKİZİ ÖLÇÜLDÜ, ÖN-KAYIT YANLIŞTI. Ön-kayıt (aday 456) 'farkın TAM OLARAK imperatifte olduğu'nu bekliyordu. ÖLÇÜM: birinci ayette İKİ fark var. (1) AÇILIŞ: 21:92 إِنَّ *(muhakkak)* / 23:52 وَإِنَّ *(ve muhakkak)* — bir bağlaç eklenmiş. (2) KAPANIŞ: 21:92 فَٱعْبُدُونِ *(bana kulluk edin)*, kök عبد *(kul, kulluk)*, bab I / 23:52 فَٱتَّقُونِ *(benden sakının)*, kök وقي *(sakınma, koruma)*, bab VIII. Arada kalan ALTI kelime birebir özdeş: هَٰذِهِۦٓ أُمَّتُكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَأَنَا۠ رَبُّكُمْ *(bu sizin ümmetiniz, tek bir ümmet; ben de sizin Rabbinizim)*. İKİNCİ ayette ayrışma çok daha geniş: 21:93 وَتَقَطَّعُوٓا۟ / 23:53 فَتَقَطَّعُوٓا۟ (bağlaç farkı) · ortak gövde yalnız أَمْرَهُم بَيْنَهُمْ *(işlerini aralarında)* · 23:53'te زُبُرًۭا *(parçalara)* EKLENMİŞ · ikinci yarılar TAMAMEN farklı: 21:93 كُلٌّ إِلَيْنَا رَٰجِعُونَ *(hepsi bize dönecek)* / 23:53 كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ *(her hizip elindekiyle sevinir)*. İki ikinci yarı da كُلّ *(her)* ile açılıp ism-i fâil çoğuluyla kapanıyor — kalıp korunuyor, içerik karşıtlaşıyor (dönüş / yerinde kalma).",
+  "olculen": {
+   "cift": [
+    [
+     "21:92",
+     "23:52"
+    ],
+    [
+     "21:93",
+     "23:53"
+    ]
+   ],
+   "ayet1_ortak_kelime": 6,
+   "ayet1_farklar": [
+    "baglac وَ",
+    "imperatif عبد bab I → وقي bab VIII"
+   ],
+   "ayet2_ortak_kelime": 2,
+   "ayet2_farklar": [
+    "baglac وَ → فَ",
+    "زُبُرًۭا eklenmis",
+    "ikinci yari tamamen farkli"
+   ],
+   "on_kayit_iddiasi": "fark TAM OLARAK imperatifte",
+   "olcum_sonucu": "fark imperatifte VE bir baglacta"
+  },
+  "durum": "ACIK — 456 DÜZELTİLDİ",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:52-53",
+  "etiket": "on-kayitli beklentinin olcumle duzeltilmesi",
+  "test_notu": "Aday 456'nın metni bu kayıtla değiştirilmelidir. DERS: 'tam olarak X'te fark' iddiaları ön-kayıtta bağlaç/edat düzeyinde de belirtilmeli, yoksa ölçüm iddiayı otomatik yanlışlar. Bölüt ikizi taramasında (450, 456, 457, 465, 473) farklılaşan öğe sınıflarına BAĞLAÇ eklenmeli.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 477,
+  "aday": "SÛRE 23'TE İKİ SIFAT ZİNCİRİ — İKİNCİSİ RAB EKSENLİ (aday 469 ile aynı ön-kayıtlı test kümesinde). Birinci zincir 23:2-9, ikinci zincir 23:57-61: ikisi de aynı kalıbı kullanıyor — (وَ)ٱلَّذِينَ هُمْ *(onlar ki)* + mecrur + ism-i fâil, fiilsiz. ÖLÇÜLEN EKSEN FARKI: birinci zincirin halkaları EYLEMLERE bağlı (صلو *(namaz)* · لغو *(boş söz)* · زكو *(zekât)* · فرج *(ırz)* · أمن+عهد *(emanet ve ahit)* · صلو); ikinci zincirin halkaları RAB'be bağlı — 23:57, 23:58, 23:59, 23:60'ın DÖRDÜNDE de رَبّ geçiyor (n=7, 5, 5, 10'da birer kez), üçünde rab z ≥ 1,81 ve ikisi bu yüzden ★★★. İKİNCİ FARK: ism-i fâilden çekimli fiile geçiş birinci zincirde KAPANIŞTA (23:9 يُحَافِظُونَ), ikinci zincirde İKİNCİ HALKADA (23:58 يُؤْمِنُونَ). ÜÇÜNCÜ FARK: ikinci zincirin dört halkasının üçü aynı duygu alanından — خشي *(haşyet)* · شفق *(içi titreyerek korkma)* · وجل *(ürperme)*; dikey ölçüm خشي ▸sonra işfak-korku ×45,3 veriyor, yani ilk iki kök korpusta zaten eşleşiyor. 23:58 ↔ 23:59 ayrıca bitişik ikiz kalıp: aynı uzunluk (n=5), aynı bab (IV), aynı zaman (IMPF); tek fark لَا *(değil)* parçacığı.",
+  "olculen": {
+   "zincir1": {
+    "ayetler": [
+     2,
+     9
+    ],
+    "eksen": "eylem",
+    "fiil_gecisi": "kapanis 23:9",
+    "rab": 0
+   },
+   "zincir2": {
+    "ayetler": [
+     57,
+     61
+    ],
+    "eksen": "Rab",
+    "fiil_gecisi": "ikinci halka 23:58",
+    "rab": 4,
+    "rab_z": {
+     "23:57": 2.72,
+     "23:58": 3.94,
+     "23:59": 3.94,
+     "23:60": 1.81
+    },
+    "yildiz": {
+     "23:57": 2,
+     "23:58": 3,
+     "23:59": 3,
+     "23:60": 1
+    }
+   },
+   "korku_kokleri": [
+    "خشي",
+    "شفق",
+    "وجل"
+   ],
+   "ikiz_kalip": [
+    "23:58",
+    "23:59"
+   ]
+  },
+  "durum": "ACIK — ON KAYITLI TESTIN VERISI, TEST EDILMEDI",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:57-60",
+  "etiket": "on-kayitli test verisi",
+  "test_notu": "469 ile birlikte, 'sıfat-zinciri türü' testinin altı örneği (9:112, 23:1-9, 66:5, 70:22-34, 33:35, 25:63-76) arasına SÛRE İÇİ İKİNCİ zincir olarak girer. Motive eden ayetler kendi testlerinden dışlanacak. NOT: 23:61 bu blokta okunmadı, zincirin kapanışı sonraki blokta ölçülecek.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 478,
+  "aday": "21:93'ÜN DÜŞEN İKİNCİ YARISI SÛRE 23'TE YEDİ AYET SONRA GERİ GELİYOR. 23:53, 21:93'ün ikinci yarısını (كُلٌّ إِلَيْنَا رَٰجِعُونَ *(hepsi bize dönecek)*) atıp yerine كُلُّ حِزْبٍۭ بِمَا لَدَيْهِمْ فَرِحُونَ *(her hizip elindekiyle sevinir)* koyuyor. Atılan رجع *(dönme, geri döndürme)* kökü 23:60'ta geri dönüyor: إِلَىٰ رَبِّهِمْ رَٰجِعُونَ *(Rablerine dönecekler)* — aynı ism-i fâil çoğulu, aynı harf-i cer yapısı, ama gönderge birinci çoğuldan (إِلَيْنَا *(bize)*) Rab tamlamasına (إِلَىٰ رَبِّهِمْ) geçmiş, ve özne inkârcılardan mü'minlere.",
+  "olculen": {
+   "kaynak": "21:93",
+   "dusen": "كُلٌّ إِلَيْنَا رَٰجِعُونَ",
+   "yerine": "23:53 كُلُّ حِزْبٍۭ … فَرِحُونَ",
+   "geri_donus": "23:60 إِلَىٰ رَبِّهِمْ رَٰجِعُونَ",
+   "ara_ayet": 7,
+   "kok": "رجع"
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:53, 23:60",
+  "etiket": "ARANARAK BULUNDU (23:53 okunurken 21:93 ile karşılaştırıldı, رجع kökü sonraki ayetlerde izlendi)",
+  "test_notu": "Ters nedensellik riski var: رجع korpusta yaygın kök (n=104), yedi ayet içinde tekrar geçmesi şansa da bağlanabilir. Null: bölüt ikizinde DÜŞEN öğenin kökü, aynı sûre içinde k ayet mesafesinde ne sıklıkla geri geliyor?",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 479,
+  "aday": "حَتَّىٰ حِينٍ *(bir süreye kadar)* KALIBI SÛRE 23'TE TARAF DEĞİŞTİRİYOR. 23:25'te reddedenlerin elçi hakkındaki buyruğu: فَتَرَبَّصُوا۟ بِهِۦ حَتَّىٰ حِينٍۢ *(bir süreye kadar onu gözetleyin)*, fiil ربص *(bekleyip gözetme)* bab V. 23:54'te aynı zaman kalıbı elçiye verilen buyrukta: فَذَرْهُمْ فِى غَمْرَتِهِمْ حَتَّىٰ حِينٍ *(onları gafletleri içinde bir süreye kadar bırak)*, fiil وذر *(bırakma)* bab I. Aynı üç kelimelik belirsiz süre kalıbı, iki karşıt fiille ve iki karşıt taraf tarafından. Ayrıca 23:40'ta cevap عَمَّا قَلِيلٍۢ *(az sonra)* ile aynı belirsizliği kısa uçtan veriyordu.",
+  "olculen": {
+   "gecisler": [
+    {
+     "ayet": "23:25",
+     "fiil": "ربص",
+     "bab": 5,
+     "soyleyen": "reddedenler",
+     "yon": "gozetleme"
+    },
+    {
+     "ayet": "23:54",
+     "fiil": "وذر",
+     "bab": 1,
+     "soyleyen": "anlatici",
+     "yon": "birakma"
+    }
+   ],
+   "ilgili": "23:40 عَمَّا قَلِيلٍۢ"
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:54",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "حَتَّىٰ حِينٍ korpus envanteri çıkarılmadı — tur sonuna bırakıldı. Kalıbın kaç geçişinde söyleyen taraf inkârcı, kaç geçişinde anlatıcı?",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 480,
+  "aday": "سمر KÖKÜNDE KARŞILIK EKSİKLİĞİ — kok_turkce 'Sâmirî' veriyordu, 23:67'nin lemması سَامِر *(gece sohbeti eden)*. Kök korpusta DÖRT geçişli: 20:85 · 20:87 · 20:95 سامِرِيّ *(Sâmirî, özel ad)* ve 23:67 سامِر *(gece sohbeti)*. Tablo tek karşılık taşıdığı için dikey satırı 23:67'de 'Sâmirî' basıyordu. Karşılık okuma sırasında GENİŞLETİLDİ ('Sâmirî; gece sohbeti (sâmir)') — bu bir ARAÇ ONARIMI DEĞİL, karşılık tablosunun bir maddesinin düzeltilmesidir; kok_turkce görüntü katmanıdır ve turkce_denetim'in kapsamındadır.",
+  "olculen": {
+   "kok": "سمر",
+   "gecis": 4,
+   "ozel_ad": [
+    "20:85",
+    "20:87",
+    "20:95"
+   ],
+   "cins": [
+    "23:67"
+   ],
+   "eski_karsilik": "Sâmirî",
+   "yeni_karsilik": "Sâmirî; gece sohbeti (sâmir)"
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:67",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "452/474 sınıfının GÖRÜNTÜ tarafı: kok_turkce'de tek karşılık taşıyan çok anlamlı kökler taranmalı. Tur sonu: kok_anlam_tablosu'nda 2+ anlam taşıyan kaç kökün kok_turkce karşılığı tek anlam veriyor?",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 481,
+  "aday": "سرع + خير ÇİFTİ SÛRE 23'TE İKİ KUTUPTA. 23:56 نُسَارِعُ لَهُمْ فِى ٱلْخَيْرَٰتِ *(onlara hayırlarda koşuyoruz)* — birinci çoğul, IDRAB ile REDDEDİLEN bir sanı. 23:61 أُو۟لَٰٓئِكَ يُسَٰرِعُونَ فِى ٱلْخَيْرَٰتِ *(işte onlar hayırlarda koşarlar)* — üçüncü çoğul, ONAYLANAN bir nitelik. Aynı kök çifti, aynı sıra, aynı bab (III), beş ayet arayla; değişen şahıs ve doğruluk değeri. سرع korpusta 23 geçişli.",
+  "olculen": {
+   "ayetler": [
+    "23:56",
+    "23:61"
+   ],
+   "kokler": [
+    "سرع",
+    "خير"
+   ],
+   "bab": 3,
+   "ara": 5,
+   "23:56": {
+    "sahis": "1P",
+    "fig": "IDRAB",
+    "deger": "reddedilen"
+   },
+   "23:61": {
+    "sahis": "3MP",
+    "fig": null,
+    "deger": "onaylanan"
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:61",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Aynı kök çiftinin kısa mesafede karşıt kutupta tekrarı: korpusta kaç örnek? Null gerekli — sûre içi kök tekrarı zaten yüksek.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 482,
+  "aday": "نصر KÖKÜ SÛRE 23'TE ÜÇ KEZ, ÜÇÜNCÜSÜ REDDEDİLİŞ. 23:26 ve 23:39 قَالَ رَبِّ ٱنصُرْنِى *(Rabbim bana yardım et)* — iki elçinin ağzında emir kipinde istek, ikisi de tam-ayet ikizi ve ikisi de ★★★. 23:65 إِنَّكُم مِّنَّا لَا تُنصَرُونَ *(bizden yardım görmezsiniz)* — edilgen ve olumsuz, muhatap inkârcılar. Aynı kök, aynı sûre: iki kez istenen, bir kez reddedilen; istek etken-emir, ret edilgen-olumsuz.",
+  "olculen": {
+   "gecisler": [
+    {
+     "ayet": "23:26",
+     "kip": "IMPV",
+     "cati": "etken",
+     "soyleyen": "elci"
+    },
+    {
+     "ayet": "23:39",
+     "kip": "IMPV",
+     "cati": "etken",
+     "soyleyen": "elci"
+    },
+    {
+     "ayet": "23:65",
+     "kip": "NEG",
+     "cati": "edilgen",
+     "soyleyen": "anlatici",
+     "muhatap": "inkarcilar"
+    }
+   ],
+   "kok_n": 158
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:65",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Sûre içi kök seyri; ters nedensellik riski yok ama null gerekli (نصر n=158, yaygın kök).",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 483,
+  "aday": "ADAY 438'E DOĞRUDAN VAKA — أَمْ DİZİSİ SÛRE 23'TE ÖLÇÜLDÜ. 23:68-72 arasında dört أَمْ geçişi var. ÖLÇÜM: 23:68'de أَمْ ayet İÇİNDE (muttasıla, seçenek bağlıyor) ve ayet INTG etiketi ALIYOR — ama INTG'yi veren أَفَلَمْ *(…mediler mi)* açılışı, أَمْ değil. 23:69, 23:70 ve 23:72 ayet BAŞINDA أَمْ (munkatı'a, yeni soru açıyor) ve ÜÇÜ DE 'haber' etiketli, hiçbiri INTG almıyor. Yani bu sûrede munkatı'a أَمْ'in 3/3'ü kaçırılmış. Bu, aday 438'in korpus ölçümüyle (ayet başında أَمْ geçen 61 ayetin yalnız 4'ü INTG) birebir uyumlu ve okuma içinden gelen ilk temiz vaka kümesi.",
+  "olculen": {
+   "ayetler": {
+    "23:68": {
+     "konum": "ayet ici",
+     "edim": [
+      "soru"
+     ],
+     "INTG": 1,
+     "kaynak": "أَفَلَمْ"
+    },
+    "23:69": {
+     "konum": "ayet basi",
+     "edim": [
+      "haber"
+     ],
+     "INTG": 0
+    },
+    "23:70": {
+     "konum": "ayet basi",
+     "edim": [
+      "haber"
+     ],
+     "INTG": 0
+    },
+    "23:72": {
+     "konum": "ayet basi",
+     "edim": [
+      "haber"
+     ],
+     "INTG": 0
+    }
+   },
+   "munkatia_kacirilan": "3/3",
+   "korpus_referansi": "aday 438: 61 ayetin 4'u INTG"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1 — 438 ile birlikte",
+  "kaynak": "okuma 23:68-72",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "438'in onarımı bu dört ayetle test edilebilir: onarım sonrası 23:69, 23:70, 23:72 INTG almalı; 23:68'in INTG'si أَفَلَمْ'den geldiği için değişmemeli. Onarım öncesi hiçbir söz-edimi bulgusu kapatılmayacak.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 484,
+  "aday": "ÜSTÜNLÜK TAMLAMASI KALIBI SÛRE 23'TE ÜÇ KEZ — HEP AYNI YAPIDA. أَحْسَنُ ٱلْخَٰلِقِينَ *(yaratanların en güzeli)* 23:14 · خَيْرُ ٱلْمُنزِلِينَ *(indirenlerin en hayırlısı)* 23:29 · خَيْرُ ٱلرَّٰزِقِينَ *(rızık verenlerin en hayırlısı)* 23:72. Üçü de üstünlük ismi + belirli ism-i fâil ÇOĞULU; üçü de bir ayetin kapanışında ya da kapanışına yakın. Üç fiil alanı: yaratma · indirme · rızık. NOT: 23:14'ün ٱلْخَٰلِقِينَ'i esmâ tablosunda خالِق olarak sayılıyor ve aday 467'de ŞÜPHELİ işaretlendi (ölçüt b çoğulu dışlıyor / ölçüt a göndergeyi lafza bağlıyor); 23:29 ve 23:72'nin çoğulları esmâ sayılmıyor. Yani AYNI YAPININ üç örneğinden biri esmâ sayılıp ikisi sayılmıyor — tablo tutarsızlığının temiz bir vakası.",
+  "olculen": {
+   "ornekler": [
+    {
+     "ayet": "23:14",
+     "kalip": "أَحْسَنُ ٱلْخَٰلِقِينَ",
+     "esma_sayiliyor": true
+    },
+    {
+     "ayet": "23:29",
+     "kalip": "خَيْرُ ٱلْمُنزِلِينَ",
+     "esma_sayiliyor": false
+    },
+    {
+     "ayet": "23:72",
+     "kalip": "خَيْرُ ٱلرَّٰزِقِينَ",
+     "esma_sayiliyor": false
+    }
+   ],
+   "yapi": "ustunluk ismi + belirli ism-i fail cogulu"
+  },
+  "durum": "ACIK",
+  "oncelik": "P0 — 461/467 ile birlikte",
+  "kaynak": "okuma 23:72",
+  "etiket": "ARANARAK BULUNDU (23:72 okunurken önceki iki kalıp geri izlendi)",
+  "test_notu": "Esmâ tablosu onarımında bu üçlü BİRLİKTE karara bağlanmalı: ya üçü de esmâ, ya hiçbiri. Şimdiki durum (1/3) savunulamaz. Korpus çapında 'üstünlük ismi + ism-i fâil çoğulu' envanteri çıkarılmalı.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 485,
+  "aday": "وَهُوَ ٱلَّذِى *(O'dur ki)* — SÛRE 23'TE ÜÇ ARDIŞIK AYET. 23:78 · 23:79 · 23:80 aynı beş harfli açılışla başlıyor ve üçü de bir ilâhî fiil sayıyor: duyuların inşası (نشأ *(inşâ etme)*) · yeryüzünde yayma ve toplama (ذرأ *(yaratıp yayma)* + حشر *(toplama, mahşer)*) · diriltme-öldürme ve gece-gündüz (حيي *(hayat)* + موت *(ölüm)* + خلف *(ardından gelme)*). Üçünün de kapanışı muhataba dönük: تَشْكُرُونَ *(şükredersiniz)* · تُحْشَرُونَ *(toplanırsınız)* · تَعْقِلُونَ *(akledersiniz)* — ikisi soru/ünlem, biri edilgen haber. Sûrenin Allah-sessizliği (23:39-84, 46 ayet) tam bu üçlünün üstünden geçiyor: lafız yok, ama üç ayet boyunca fâil zamirle adlandırılıyor.",
+  "olculen": {
+   "ayetler": [
+    "23:78",
+    "23:79",
+    "23:80"
+   ],
+   "acilis": "وَهُوَ ٱلَّذِى",
+   "fiiller": [
+    [
+     "نشأ"
+    ],
+    [
+     "ذرأ",
+     "حشر"
+    ],
+    [
+     "حيي",
+     "موت",
+     "خلف"
+    ]
+   ],
+   "kapanislar": [
+    "تَشْكُرُونَ",
+    "تُحْشَرُونَ",
+    "تَعْقِلُونَ"
+   ],
+   "allah_sessizligi": "23:39-84 icinde"
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:78-80",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "وَهُوَ ٱلَّذِى korpus envanteri ÇIKARILMADI — tur sonuna bırakıldı. Ardışık üçlü diziler ne sıklıkta? Ayrıca 'Allah-sessizliği içinde zamirle adlandırma' ölçüsü tanımlanmadı; 435'in konum-eşli null'una bağımlı.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 486,
+  "aday": "23:84-89 ÜÇLÜ SORU-CEVAP NAKARATI — KALIP SABİT, KAPANIŞ ÜÇ KEZ DEĞİŞİYOR. Üç döngü: 23:84 قُل لِّمَنِ ٱلْأَرْضُ *(de ki: yer kimindir)* → 23:85 سَيَقُولُونَ لِلَّهِ ۚ قُلْ أَفَلَا تَذَكَّرُونَ *(diyecekler: Allah'ındır. De ki: düşünmez misiniz)* | 23:86 قُلْ مَن رَّبُّ ٱلسَّمَٰوَٰتِ ٱلسَّبْعِ *(yedi göğün Rabbi kim)* → 23:87 … أَفَلَا تَتَّقُونَ *(sakınmaz mısınız)* | 23:88 قُلْ مَنۢ بِيَدِهِۦ مَلَكُوتُ كُلِّ شَىْءٍ *(her şeyin egemenliği kimin elinde)* → 23:89 … فَأَنَّىٰ تُسْحَرُونَ *(nasıl büyüleniyorsunuz)*. ÖLÇÜLEN: (a) SORULARIN KAPSAMI GENİŞLİYOR — yer (n=8) → gökler ve arş (n=8) → her şey (n=14). (b) CEVAP AYETLERİ n=5, 5, 5 ve ilk üç kelimesi BİREBİR aynı; yalnız son fiil değişiyor. (c) SON FİİLLERİN BAB'I FARKLI: تذكّر bab V · اتّقى bab VIII · سحر bab I. (d) ÜÇÜNCÜ KAPANIŞ İKİ YERDE AYRIŞIYOR: olumsuzlama düşüyor (أَفَلَا → فَأَنَّىٰ) ve fiil EDİLGENE geçiyor (تُسْحَرُونَ) — üçlünün tek edilgeni; muhatap özne olmaktan çıkıyor. (e) ŞART KAPANIŞI إِن كُنتُمْ تَعْلَمُونَ *(biliyorsanız)* üç sorudan İKİSİNDE (23:84, 23:88), ortancada YOK. (f) Üç cevap ayetinin üçü de ★★★ ve üçünün de tek yıldız kaynağı allah z=3,47 (aday 472).",
+  "olculen": {
+   "dongular": [
+    [
+     "23:84",
+     "23:85"
+    ],
+    [
+     "23:86",
+     "23:87"
+    ],
+    [
+     "23:88",
+     "23:89"
+    ]
+   ],
+   "soru_n": [
+    8,
+    8,
+    14
+   ],
+   "cevap_n": [
+    5,
+    5,
+    5
+   ],
+   "kapanis_fiil": [
+    {
+     "fiil": "تَذَكَّرُونَ",
+     "bab": 5,
+     "cati": "etken",
+     "olumsuzlama": "أَفَلَا"
+    },
+    {
+     "fiil": "تَتَّقُونَ",
+     "bab": 8,
+     "cati": "etken",
+     "olumsuzlama": "أَفَلَا"
+    },
+    {
+     "fiil": "تُسْحَرُونَ",
+     "bab": 1,
+     "cati": "EDILGEN",
+     "olumsuzlama": "yok, فَأَنَّىٰ"
+    }
+   ],
+   "sart_kapanisi": [
+    "23:84",
+    "23:88"
+   ],
+   "sart_yok": [
+    "23:86"
+   ],
+   "yildiz": {
+    "23:85": 3,
+    "23:87": 3,
+    "23:89": 3
+   },
+   "yildiz_kaynagi": "allah z=3,47"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "okuma 23:84-89",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Nakarat sınıfına girer (nakarat.json ile karşılaştırılacak). Bölüt ikizi taramasına (450, 456, 457, 465, 473, 476) SÛRE-İÇİ ÜÇLÜ olarak eklenir. Farklılaşan öğe sınıfı: bab + çatı + olumsuzlama tipi.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 487,
+  "aday": "KAYNAK METİN NOTU — 23:87 ve 23:89'da سَيَقُولُونَ'in nesnesi. Korpus (mustafa0x/quran-morphology, morph.txt) üç ayette de لِلَّهِ okuyor: 23:85 (75152-75153), 23:87 (75176-75177), 23:89 — hepsinde P+PN|GEN, yani harf-i cer + mecrur özel ad. Yaygın Hafs an Âsım baskılarında ise 23:85 لِلَّهِ *(Allah'ındır)*, 23:87 ve 23:89 ٱللَّهُ *(Allah)* merfû okunur. GEREKÇE ÖLÇÜLEBİLİR: 23:86'nın sorusu مَن رَّبُّ *(kim Rabbidir)*, 23:88'inki مَنۢ بِيَدِهِۦ *(kimin elindedir)* — ikisi de 'kim' sorusu ve merfû cevap ister; yalnız 23:84'ün لِمَنِ *(kimin)* sorusu mecrur cevabı gerektirir. Korpusun okuyuşu 23:87 ve 23:89'da soru-cevap uyumsuzluğu üretiyor. ETKİ ALANI: (a) bu iki ayetin i'râb sayımı (GEN vs NOM), (b) 23:84-89 nakarat ölçümünün 'üç cevap birebir aynı' iddiası (aday 486 madde b), (c) korpusun hangi kıraati taşıdığı sorusu — DAHA ÖNCE HİÇ SORULMADI.",
+  "olculen": {
+   "korpus_okuyusu": {
+    "23:85": "لِلَّهِ P+PN|GEN",
+    "23:87": "لِلَّهِ P+PN|GEN",
+    "23:89": "لِلَّهِ P+PN|GEN"
+   },
+   "hafs_baskisi_iddiasi": {
+    "23:85": "لِلَّهِ",
+    "23:87": "ٱللَّهُ",
+    "23:89": "ٱللَّهُ"
+   },
+   "soru_bicimleri": {
+    "23:84": "لِمَنِ (mecrur cevap ister)",
+    "23:86": "مَن رَّبُّ (merfu)",
+    "23:88": "مَنۢ بِيَدِهِۦ (merfu)"
+   },
+   "kaynak": "morph.txt sat.75152-75153, 75176-75177",
+   "dogrulama": "BASILI MUSHAFLA YAPILMADI"
+  },
+  "durum": "ACIK — DOĞRULANMADI",
+  "oncelik": "P0",
+  "kaynak": "okuma 23:85-89",
+  "etiket": "okuma sirasinda gorulen; KAYNAK SORUSU",
+  "test_notu": "nuzul.json ve varlik_katalog zaman alanıyla AYNI STATÜDE: bu ayetlere dayanan hiçbir bulgu, basılı bir mushafla doğrulama yapılmadan kapatılamaz. TUR SONU İŞİ: korpusun kıraat tabanı belirlenmeli ve kıraat farkı taşıyan ayetler taranmalı. Bu, projenin 'kontrol korpusu yok' eksiğiyle aynı sınıfta bir kaynak sorusu.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 488,
+  "aday": "SÛRE 23'TE DÖRT ARDIŞIK رَبِّ ÇAĞRISI VE KONUM KAYMASI. 23:93 قُل رَّبِّ *(de ki: Rabbim)* — Rab 2. sırada · 23:94 رَبِّ فَلَا تَجْعَلْنِى *(Rabbim, beni kılma)* — Rab 1. sırada, ayetin İLK kelimesi · 23:97 وَقُل رَّبِّ أَعُوذُ *(de ki: Rabbim, sığınırım)* — Rab 2. sırada · 23:98 وَأَعُوذُ بِكَ رَبِّ *(sana sığınırım Rabbim)* — Rab 3. sırada, cümle ORTASINA gömülü. Her çift aynı yapıyı taşıyor: birinci ayette çağrı başta, ikincisinde konum kayıyor. İlk çiftte öne (2→1), ikinci çiftte arkaya (2→3). Dördünün de rab z ≥ 2,72; ikisi ★★★ (23:93, 23:94, 23:98) — üçü ★★★ biri ★★. Ayrıca sûrede رَبِّ nidâ çağrısı toplam ALTI: 23:26, 23:39 (iki elçinin ağzında, tam-ayet ikizi), 23:93, 23:94, 23:97, 23:98 (dördü bu blokta) ve 23:99 (ölüm anında) = yedi.",
+  "olculen": {
+   "cagrilar": [
+    {
+     "ayet": "23:93",
+     "konum": 2,
+     "rab_z": 3.23,
+     "yildiz": 3
+    },
+    {
+     "ayet": "23:94",
+     "konum": 1,
+     "rab_z": 3.23,
+     "yildiz": 3
+    },
+    {
+     "ayet": "23:97",
+     "konum": 2,
+     "rab_z": 2.72,
+     "yildiz": 2
+    },
+    {
+     "ayet": "23:98",
+     "konum": 3,
+     "rab_z": 3.94,
+     "yildiz": 3
+    }
+   ],
+   "sure_toplam_rabbi_nidasi": [
+    "23:26",
+    "23:39",
+    "23:93",
+    "23:94",
+    "23:97",
+    "23:98",
+    "23:99"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:93-98",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "'Konum kayması' ölçüsü tanımlanmadı — nidâ çağrısının ayet içi konumu korpus çapında çıkarılmalı. 435'in konum-eşli null'una BAĞIMLI: konum ölçümleri düz null ile yorumlanamaz.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 489,
+  "aday": "جور KÖKÜ 23:88'DE TEK AYETTE ETKEN VE EDİLGEN. وَهُوَ يُجِيرُ وَلَا يُجَارُ عَلَيْهِ *(O korur, kendisine karşı korunulmaz)* — aynı kök (جور *(komşuluk; sığınak verme, koruma)*, bab IV) iki kez, biri etken biri edilgen, aralarında tek bağlaç. Kök korpusta 13 geçişli ve baskın anlamı 'komşu' (4:36 ×2, 8:48); 'sığınak verme' işlevi yalnız 9:6 ve 23:88'de. Yani seyrek işlev tek ayette iki çatıda birden görünüyor. YAPI KARŞILAŞTIRMASI: sûrede aynı hamle 23:18'de de var — قدر *(ölçü, güç yetirme)* kökü bir ayette hem ölçü hem yeti; ve 23:72'de خرج *(çıkma, çıkarma)* hem istenen hem verilen ücret. Üç örnek de 'tek kök, iki karşıt konum' sınıfında.",
+  "olculen": {
+   "ayet": "23:88",
+   "kok": "جور",
+   "gecis_sayisi": 2,
+   "catilar": [
+    "etken",
+    "edilgen"
+   ],
+   "bab": 4,
+   "kok_n": 13,
+   "siginak_islevi": [
+    "9:6",
+    "23:88"
+   ],
+   "ayni_sinif": [
+    {
+     "ayet": "23:18",
+     "kok": "قدر"
+    },
+    {
+     "ayet": "23:72",
+     "kok": "خرج"
+    }
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:88",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "'Tek ayette aynı kök iki karşıt çatıda' korpus envanteri ÇIKARILMADI. defter.json 'ikile' alanı kök tekrarını sayıyor ama ÇATI ayrımı yapmıyor — onarım gerekebilir, tur sonuna bırakıldı.",
+  "_grup": "AE_muminun"
+ },
+ {
+  "no": 490,
+  "aday": "SÛRENİN TEK KELLA'SI 23:100'DE. 118 ayetlik sûrede biçim etiketi KELLA yalnız bir kez: 23:100'de كَلَّآ *(hayır!)*, ölüm anındaki geri dönüş isteğini reddediyor. Ayetin yapısı ölçülebilir: istek (لَعَلِّىٓ أَعْمَلُ صَٰلِحًۭا *(belki iyi bir iş yaparım)*) + red (كَلَّآ) + gerekçe (إِنَّهَا كَلِمَةٌ هُوَ قَآئِلُهَا *(o, onun söylediği bir sözdür)*) + engel (بَرْزَخٌ *(berzah)*). Gerekçe DİL üzerinden veriliyor: istek eylem olarak değil SÖZ olarak sınıflanıyor ve söyleyeni ism-i fâille işaretleniyor. Ve istenen iş 23:51'in elçilere verilen emriyle aynı kelimelerle: عمل *(iş, amel)* + صلح *(iyi, elverişli olma; ıslah)* — orada buyruk, burada geciktirilmiş dilek. برزخ *(berzah)* korpusta üç geçişli (23:100 · 25:53 · 55:20) ve komşuluğunda eşik üstü kavram yok.",
+  "olculen": {
+   "ayet": "23:100",
+   "kella_sure_toplami": 1,
+   "sure_ayet": 118,
+   "yapi": [
+    "istek",
+    "KELLA red",
+    "dil-gerekcesi",
+    "berzah engeli"
+   ],
+   "ortak_kelimeler_23_51": [
+    "عمل",
+    "صلح"
+   ],
+   "berzah_gecis": 3
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "okuma 23:100",
+  "etiket": "okuma sirasinda gorulen",
+  "test_notu": "Korpusta KELLA 38 ayette (defter.py çıktısı). Tek-KELLA'lı sûrelerde KELLA'nın konumu (sûre içi yüzde) çıkarılmadı — tur sonuna bırakıldı.",
+  "_grup": "AE_muminun"
+ }
+]

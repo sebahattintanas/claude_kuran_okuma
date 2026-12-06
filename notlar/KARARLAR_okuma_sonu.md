@@ -978,3 +978,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Defter düzeltmesi (md. 54a geriye dönük değiştirilmez): 54a'daki "dikey_oku.anlamlilik_konum_esli" ifadesi Müzzemmil için
       doğru değil — Müzzemmil 73:1-19 / 73:20 dilim yoğunluğu (her kelimenin dilimindeki lafız oranı) + Poisson ile ölçüldü
       (`betikler/o4_kalan_konum_esli.py` docstring'i doğru).
+    - **(b) T2 — aday havuzu toplu testi — kullanıcı: "a".** Yol: triyaj ajan turu (K kapalı / mükerrer · M mekanik teste
+      çevrilebilir + ölçü-null-yön taslağı · Y yorum) → M sınıfı için toplu ön-kayıt → dondurma onayı → tek koşu. Payda md. 29(2)
+      gereği 1040, eşik 0,05 / 1040 = 0,0000481; triyaj paydayı küçültmez (md. 30(16), md. 45); K ve Y "koşulmadı" diye raporlanır.
+      Triyaja giren 877 aday (numaralı 1034 − KAPALI 90 − KAPATILAMAZ 60 [T7] − 1039–1042 [T3] − 1025/1027/1032 [T4 tamam]);
+      `betikler/t2_triyaj_girdi.py` → `tablolar/t2_tur/kaynak/` (20 parti). Protokol taslağı `notlar/T2_TRIYAJ_PROTOKOL.md`;
+      tur başlatma onayı bekliyor.

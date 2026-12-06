@@ -1,0 +1,512 @@
+[
+ {
+  "no": 184,
+  "aday": "Hûd fâsıla bakımından okunanların EN ÇOK SINIFLI sûresi: 8 sınıf (N 61 · د 23 · ب 13 · R 11 · ط 4 · ظ 3 · ل 2 · ز 2). Yûnus'ta 2 sınıf (108/109 N), Tevbe'de 4 sınıf (123/129 N) vardı. İlk yirmi ayette bile üç sınıf değişiyor: 1-5 ر, 6-8 ن, 9-11 ر, 12 ل, 13-20 ن.",
+  "olculen": {
+   "10": "N 108 / ل 1",
+   "9": "N 123 / R 4 / ل 1 / ب 1",
+   "11": "8 sınıf"
+  },
+  "test": "aday 7 (menteşe saflığı × uzunluk) ve aday 114/127 ile birleşecek: fâsıla sınıf çeşitliliği ile sûre uzunluğu, tür ve anlatı yoğunluğu (adlı aktör sayısı) arasındaki ilişki. Hûd'da 16 adlı aktör var — en yüksek.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 185,
+  "aday": "11:18 blokta tek çift-eksenli ayet ve iki ad İŞLEVE GÖRE ayrışıyor: iftira ALLAH'a karşı (ٱفْتَرَىٰ عَلَى ٱللَّهِ … لَعْنَةُ ٱللَّهِ), sunulma ve yalan söyleme RAB'be karşı (يُعْرَضُونَ عَلَىٰ رَبِّهِمْ … كَذَبُوا۟ عَلَىٰ رَبِّهِمْ). Dört kök ikilemesi (ظلم *(zulüm)*, أله *(ilâh; lafza-i celâl)*, ربب *(rab, terbiye etme)*, كذب *(yalan; yalanlama)*).",
+  "olculen": {
+   "11:18": "A=[6,21] z=1.21, R=[11,18] z=1.53, n=23"
+  },
+  "test": "aday 176 ile birleşecek: aynı ayette iki eksen adının fiil türüne göre dağılımı. Burada hipotez şu yönde: iftira/lânet → Allah, sunulma/hesap → Rab. Korpus taraması, fiil kökü × eksen adı çapraz tablosu.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 186,
+  "aday": "11:12'de karşı tarafın TALEP listesi ile 11:31'de elçinin RET listesi örtüşüyor: لَوْلَآ أُنزِلَ عَلَيْهِ كَنزٌ أَوْ جَآءَ مَعَهُۥ مَلَكٌ (talep) ↔ عِندِى خَزَآئِنُ ٱللَّهِ … إِنِّى مَلَكٌ (ret). İkisi de aynı sûrede, on dokuz ayet arayla ve ikisi de aynı iki nesne: hazine ve melek.",
+  "olculen": {
+   "11:12": "n=27, yıldız ★★, iki talep",
+   "11:31": "n=31, YILDIZ ★★★, NEG ×5, hapaks زري, Allah ×3",
+   "ek": "11:31'de dördüncü ret farklı türden: başkaları hakkında hüküm vermeme"
+  },
+  "test": "Talep-ret örtüşmesinin korpus taraması: mucize talepleri (6:8, 6:50, 17:90-93, 25:7-8) ile elçi ret beyanları arasındaki nesne örtüşmesi. 6:50 xref zaten aynı listeyi veriyor.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 187,
+  "aday": "Çift-eksenli ayet kalıbı üçüncü ve dördüncü vaka: 11:29 (ücret ALLAH'a / buluşma RAB'be), 11:34 (irade ALLAH'a / sahiplik RAB'be). 10:85 (tevekkül ALLAH'a / dua RAB'be) ve 11:18 (iftira ALLAH'a / sunulma RAB'be) ile birlikte dört vaka.",
+  "olculen": {
+   "10:85": "bildirim/talep",
+   "11:18": "iftira-lânet / sunulma-yalan",
+   "11:29": "ücret / buluşma",
+   "11:34": "irade / sahiplik"
+  },
+  "test": "aday 176 ve 185 ile BİRLEŞTİRİLECEK. Aynı ayette iki eksen adının geçtiği tüm ayetler; her geçiş için fiil kökü, sözdizimsel rol ve söz edimi kaydı. Ön-hipotez: Allah → dış/işlemsel merci, Rab → aidiyet/hitap mercii. bulgu_rab_allah'ın merkezî sınaması.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 188,
+  "aday": "11:31'de aynı fiil dört kez olumsuzlanıp beşinci kez fâili değiştirilerek olumlanıyor: وَلَآ أَقُولُ ×3 + وَلَآ أَعْلَمُ, sonra ٱللَّهُ أَعْلَمُ. Yetki reddi dört kalemde ve dördüncüsü tür değiştiriyor — ilk üçü kendi hakkında, dördüncüsü BAŞKALARI hakkında.",
+  "olculen": {
+   "11:31": "NEG ×5, قول ×3, علم ×2, أله ×3, hapaks زري, n=31, ★★★"
+  },
+  "test": "'Ben demiyorum / Allah bilir' kalıbının korpus taraması; elçi beyanlarında yetki reddi listelerinin uzunluğu ve kalem türleri.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 189,
+  "aday": "Duyu çifti (سمع *(işitme)*/بصر *(görme)*) üç farklı biçimde ve üç ayette: 10:42-43 iki ayrı ayette iki özdeş denklem (n=11 eşit), 11:20 tek cümlede olumsuz kip, 11:24 çapraz mesel olarak tam simetri (kör-sağır / gören-işiten).",
+  "olculen": {
+   "10:42-43": "ayrı denklemler, INTG + COND",
+   "11:20": "NEG ×4 içinde",
+   "11:24": "tesniye ×2 (ٱلْفَرِيقَيْنِ, يَسْتَوِيَانِ), dört terim iki kutba"
+  },
+  "test": "aday 166'nın genişletilmiş hâli. Duyu çiftinin korpus taraması: hangi sözdizimsel biçimlerde ve hangi bağlamlarda? 2:7, 2:18, 2:171, 6:39, 8:22 vb.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 190,
+  "aday": "11:40'ta yükleme emri ÜÇ FARKLI ÖLÇÜTLÜ kümeyle veriliyor: tür (مِن كُلٍّۢ زَوْجَيْنِ ٱثْنَيْنِ), akrabalık (وَأَهْلَكَ), inanç (وَمَنْ ءَامَنَ). Ve iki istisna: aileden çıkarılan ve iman edenlerin azlığı. Sayı iki kez — biri kesin (ikişer çift), öteki belirsiz (قَلِيل).",
+  "olculen": {
+   "11:40": "n=26, ÜÇ sayı sözcüğü (زَوْج, اثْنَيْن, قَلِيل), HASR ×2, fâsıla ل kırılması"
+  },
+  "test": "Korpusta üç farklı ölçütle tanımlanan küme birleşimleri; ve kesin/belirsiz sayının aynı ayette birlikte kullanılması. say alanı taraması.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 191,
+  "aday": "11:56'da iki eksen adı KARŞIT DEĞİL İÇ İÇE: ٱللَّهِ رَبِّى وَرَبِّكُم — Allah lafzı mevsûf, Rab sıfat ve iki iyelikle çekiliyor. Sûrenin en yüksek Rab-z değeri (3.23) ve ayette üç Rab geçişi var.",
+  "olculen": {
+   "11:56": "A=[4], R=[5,6,15], z(rab)=3.23, ربب ×3, YILDIZ ★★★, n=18",
+   "karşılaştırma": "10:3 çapraz (رَبَّكُمُ ٱللَّهُ … ٱللَّهُ رَبُّكُمْ), 10:32 ٱللَّهُ رَبُّكُمُ ٱلْحَقُّ"
+  },
+  "test": "aday 156, 162, 176, 185, 187 ile BİRLEŞTİRİLECEK. İki eksen adının aynı ayette geçtiği tüm ayetler; sözdizimsel ilişki türü (izâfet / sıfat / mevsûf / ayrı yüklem) sınıflandırması. bulgu_rab_allah'ın merkezî sınaması.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 192,
+  "aday": "11:44 sûrenin en yüksek hapaks-z'si (6.98, çift hapaks بلع+قلع) VE en yüksek edilgen sayısı (4, z=2.93) aynı ayette. Sahnenin tamamı fâilsiz: iki nidâ cansız nesneye, sonra dört edilgen fiil üst üste (غِيضَ, قُضِىَ, ٱسْتَوَتْ, قِيلَ).",
+  "olculen": {
+   "11:44": "n=17, hapaks ×2, edilgen 4, VOC ×2, IMPV ×2, Allah lafzı YOK, Rab YOK"
+  },
+  "test": "Hapaks yoğunluğu ile edilgen yoğunluğunun birlikte yükseldiği ayetler: korpus taraması. Anlatı doruk noktalarında fâil gizleme sistematik mi? pas + hapaks z-skorları korelasyonu.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 193,
+  "aday": "Aynı cümle iki peygamberde, MERCİ FARKLI ADLANDIRILIYOR: 11:29 Nûh إِنْ أَجْرِىَ إِلَّا عَلَى ٱللَّهِ (lafızla), 11:51 Hûd إِنْ أَجْرِىَ إِلَّا عَلَى ٱلَّذِى فَطَرَنِى (sıfat cümlesiyle). Kalıp birebir aynı, yalnız merciin adlandırma biçimi değişiyor.",
+  "olculen": {
+   "11:29": "A=[10], HASR, أجر ×2",
+   "11:51": "Allah lafzı YOK, HASR, أجر ×2, فطر"
+  },
+  "test": "'Ücretim ancak … aittir' kalıbının korpus taraması (26:109, 26:127, 26:145, 26:164, 26:180, 34:47, 42:23): merci her defasında nasıl adlandırılıyor? Lafız / Rab / sıfat cümlesi dağılımı.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 194,
+  "aday": "Aynı çağrı sûre içinde üç kez ve söz edimi değişiyor: 11:2 أَلَّا تَعْبُدُوٓا۟ إِلَّا ٱللَّهَ (yasak, sûre açılışı), 11:26 aynı (yasak, Nûh), 11:50 ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥ (emir, Hûd). Olumsuzdan olumluya. xref 11:50 için SEKİZ yerde aynı üçlüyü buluyor.",
+  "olculen": {
+   "11:2": "NEG + HASR",
+   "11:26": "PRO + HASR + NEHY",
+   "11:50": "IMPV + NEG ×2 + HASR, dugum dis=6"
+  },
+  "test": "ٱعْبُدُوا۟ ٱللَّهَ / لَا تَعْبُدُوٓا۟ إِلَّا ٱللَّهَ kalıplarının korpus dağılımı; peygamber anlatılarında hangi biçim hangi sıklıkta? Söz edimi ile anlatı konumu ilişkisi.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 195,
+  "aday": "İki helâk anlatısı aynı formülle mühürleniyor ama özgülleşerek: 11:44 بُعْدًۭا لِّلْقَوْمِ ٱلظَّٰلِمِينَ (nitelik), 11:60 بُعْدًۭا لِّعَادٍۢ قَوْمِ هُودٍۢ (özel ad + peygamber adı). Genel kalıp özelleştirilerek tekrarlanıyor. 11:95'te üçüncü kez.",
+  "olculen": {
+   "11:44": "edilgen 4, hapaks ×2",
+   "11:60": "edilgen 1, üç adlı aktör, أَلَآ ×2",
+   "11:95": "(okunmadı)"
+  },
+  "test": "بُعْدًۭا formülünün korpus taraması (11:44, 11:60, 11:68, 11:95, 23:41): nitelik mi özel ad mı? Anlatı sırasıyla özgülleşme var mı?",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 196,
+  "aday": "İstiğfar-tövbe ikilisi Hûd'da ÜÇ kez birebir aynı sırayla (ٱسْتَغْفِرُوا۟ … ثُمَّ تُوبُوٓا۟ إِلَيْهِ) ve her defasında farklı bir karşılık/gerekçeyle: 11:3 süreli geçimlik + orantılı fazlalık, 11:52 bol yağmur + kuvvete kuvvet, 11:61 topraktan inşa + imar ettirme (gerekçe, karşılık değil).",
+  "olculen": {
+   "11:3": "Rab 3, ACC 7, متع ×2 فضل ×2",
+   "11:52": "Rab 3, قوي ×2, NEHY",
+   "11:61": "Allah 8 + Rab 25, IMPV ×3, dugum dis=6, esmâ قَرِيب|مُجِيب"
+  },
+  "test": "استغفر + تاب ardışık ikilisinin korpus taraması; karşılık cümlelerinin türü (maddî/manevî/gerekçe) ve kavim bağlamıyla ilişkisi. Kalıp sabitliği ölçülecek.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 197,
+  "aday": "قَرِيب lemması üç ayet arayla iki zıt işlevde: 11:61 إِنَّ رَبِّى قَرِيبٌۭ مُّجِيبٌۭ (ilâhî nitelik, güvence, mühür çifti) ve 11:64 عَذَابٌۭ قَرِيبٌۭ (azabın niteliği, tehdit). Aynı mesafe terimi bir kez yakınlık güvencesi, bir kez yakınlık tehdidi.",
+  "olculen": {
+   "11:61": "esmâ mühür, z(allah)=0.21",
+   "11:64": "esmâ (P0), z(allah)=1.82",
+   "dikey_referans": "قرب 96 geçiş — ayrı ölçüm gerekli"
+  },
+  "test": "قريب lemmasının korpus taraması: ilâhî nitelik / zaman-mekân yakınlığı / azap sıfatı dağılımı. P0 düzeltmesi için doğrudan örnek: aynı lemma, bağlama göre esmâ veya değil.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 198,
+  "aday": "بُعْدًۭا helâk mührü Hûd'da üç kez ve HER TEKRARDA KISALIYOR: 11:44 لِّلْقَوْمِ ٱلظَّٰلِمِينَ (nitelik), 11:60 لِّعَادٍۢ قَوْمِ هُودٍۢ (kavim + peygamber), 11:68 لِّثَمُودَ (yalnız kavim adı). 11:95'te dördüncü kez.",
+  "olculen": {
+   "11:44": "n=17, edilgen 4, hapaks ×2",
+   "11:60": "n=17, üç adlı aktör, أَلَآ ×2",
+   "11:68": "n=12, iki adlı aktör, أَلَآ ×2",
+   "11:95": "(okunmadı)"
+  },
+  "test": "aday 195'in genişletilmiş hâli. بُعْدًۭا formülünün korpus taraması ve uzunluk dizisi; anlatı sırasıyla kısalma sistematik mi?",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 199,
+  "aday": "11:28 (Nûh) ve 11:63 (Sâlih) aynı koşul cümlesini BİREBİR kuruyor (إِن كُنتُ عَلَىٰ بَيِّنَةٍۢ مِّن رَّبِّى وَءَاتَىٰنِى … رَحْمَةً) ama farklı çıkarım yapıyor: 11:28 'zorla kabul ettirir miyiz' (karşı tarafa dönük), 11:63 'O'na karşı gelirsem beni kim korur' (kendine dönük). Aynı öncül, iki yönlü sonuç.",
+  "olculen": {
+   "11:28": "INTG ×2, edilgen 1, 2MP 5",
+   "11:63": "INTG + COND ×2, 1S 9, fâsıla kırılması",
+   "kalıp": "عَلَىٰ بَيِّنَةٍۢ مِّن رَّبِّ sûrede DÖRT kez: 11:17, 11:28, 11:63, 11:88"
+  },
+  "test": "Aynı öncülden farklı çıkarım yapan ayet çiftlerinin taranması; peygamber anlatılarında ortak kalıp + farklı sonuç yapısının sıklığı.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 200,
+  "aday": "Hûd'un peygamber döngüsünde İTİRAZ GEREKÇESİ her kavimde değişiyor: Nûh'a 'seni bizim gibi bir insan GÖRÜYORUZ' (11:27, رأي *(görme)* ×4 — gözlem), Hûd'a 'bize apaçık DELİL getirmedin' (11:53, NEG ×3 — kanıt), Sâlih'e 'bundan önce sen aramızda UMUT BAĞLANANDIN' (11:62 — geçmiş beklenti).",
+  "olculen": {
+   "11:27": "n=29, رأي ×4, HASR ×2 + IDRAB",
+   "11:53": "n=15, NEG ×3, esmâ مُؤْمِن",
+   "11:62": "n=21, عبد ×2, DIKKAT, INTG"
+  },
+  "test": "Peygamber anlatılarında itiraz türlerinin sınıflandırılması: gözlem / kanıt talebi / geçmiş beklenti / atalar. 7. sûredeki paralel döngüyle (7:59-93) karşılaştırma.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 201,
+  "aday": "11:90 okunan tüm blokların EN YÜKSEK Rab-z değeri (4.41): dokuz kelimede iki Rab ve Allah lafzı yok. İstiğfar-tövbe kalıbının dördüncü geçişi ve mühür dizisi mesafeden sevgiye ilerliyor: (yok) → (yok) → قَرِيب|مُجِيب (11:61) → رَحِيم|وَدُود (11:90).",
+  "olculen": {
+   "11:3": "mühür yok",
+   "11:52": "mühür yok",
+   "11:61": "قَرِيب|مُجِيب, Allah 8 + Rab 25",
+   "11:90": "رَحِيم|وَدُود, Allah YOK, Rab ×2, z(rab)=4.41, n=9, ★★★"
+  },
+  "test": "aday 196'nın devamı. Tekrarlanan emir kalıplarında mühür çiftinin varlığı/türü anlatı sırasıyla değişiyor mu? وَدُود korpusta yalnız 2 geçiş (11:90, 85:14) — nadir mühür konumu.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 202,
+  "aday": "Sûrenin İKİ İLTİFÂTI bitişik ve TERS YÖNLÜ: 11:96 (3>1, Mûsâ gönderiliyor) ve 11:97 (1>3, Firavun'a). Ve 11:96 aynı zamanda tam ayet ikizi (40:23) ve bloğun en kısa ayeti (n=6).",
+  "olculen": {
+   "11:96": "ilt 3>1, n=6, esit=[[40,23]], yalnız 1P",
+   "11:97": "ilt 1>3, n=10, فِرْعَوْن ×3"
+  },
+  "test": "Bitişik ters-yönlü iltifât çiftlerinin korpus taraması; ilt alanı üzerinden. 9:113 (2>3) ve 10:91 (13>2) ile karşılaştırma — tek iltifâtlı sûrelerde konum, çift iltifâtlı sûrelerde yön ilişkisi.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 203,
+  "aday": "11:89 sûrenin ilk üç helâk anlatısını tek ayette özetleyip dördüncüyü FARKLI BİR EKSENLE ekliyor: Nûh/Hûd/Sâlih kavimleri 'yahut' ile zaman-örneği olarak, Lût kavmi ise MESAFE ile ('sizden uzak değil'). Üçü zamanda örnek, dördüncüsü mekânda komşu.",
+  "olculen": {
+   "11:89": "n=23, DÖRT adlı peygamber, قوم ×5 — sûrenin en yoğun tek-kök ikilemesi",
+   "karşılaştırma": "11:83'te aynı 'uzak değildir' ifadesi AZAP için kullanılmıştı"
+  },
+  "test": "Peygamber anlatılarının özet ayetlerinde sıralama ölçütü: zaman mı, mekân mı, tür mü? 7. ve 26. sûrelerdeki paralel döngülerle karşılaştırma.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 204,
+  "aday": "11:98 ve 11:99 birebir aynı yapıyı tekrarlıyor ve her biri kendi kökünü ikileyerek kapanıyor: بِئْسَ ٱلْوِرْدُ ٱلْمَوْرُودُ (ورد ×3) / بِئْسَ ٱلرِّفْدُ ٱلْمَرْفُودُ (رفد ×2). Aynı ölçü, aynı fâsıla, yalnız kök değişiyor.",
+  "olculen": {
+   "11:98": "n=9, ورد ×3 (fiil + isim + ism-i mef'ûl)",
+   "11:99": "n=9, رفد ×2, edilgen 1 (z=2.52)"
+  },
+  "test": "بِئْسَ + ism-i mef'ûl kalıbının korpus taraması; aynı kökün fiil/isim/ism-i mef'ûl üçlemesi olarak kullanıldığı yerler (cinâs-ı iştikak). vf + irab alanları üzerinden.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 205,
+  "aday": "P0 İÇİN EN ZENGİN VAKA KÜMESİ — 11. sûrede BEŞ lemma aynı sûre içinde hem gerçek hem sahte esmâ olarak geçiyor: قَرِيب (11:61 ilâhî / 11:64 azap / 11:81 sabah), مُحِيط (11:84 gün / 11:92 ilâhî), حَفِيظ (11:57 ilâhî / 11:86 olumsuzlanan insan), عَزِيز (11:66 mühür / 11:91 insan), حَلِيم (11:75 İbrâhim / 11:87 alaylı).",
+  "olculen": {
+   "toplam": "5 lemma, 10 geçiş, aynı sûre içinde",
+   "sûre_11_esmâ": "49 token — düzeltilmiş tahmin ≈ 20-25"
+  },
+  "test": "YAPILACAKLAR P0'a bağlı; okuma turu bitmeden yapılmayacak. Bu küme düzeltme algoritmasının DOĞRULAMA SETİ olarak kullanılabilir: aynı sûre, aynı lemma, farklı merci — bağlam-duyarlı tespitin ayırt etmesi gereken en zor vakalar. aday 119, 154 ve 183 ile birleşecek.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 206,
+  "aday": "Hûd'da iki eksen TERS YÖNLÜ ilerliyor ve makas açılıyor: Allah monoton azalıyor (0.79 → 0.75 → 0.43 → 0.68 → 0.37 → 0.37), Rab yükseliyor ve kapanışta doruğa çıkıyor (1.09 → 1.03 → 2.85 → 1.33 → 1.53 → 3.04). Üç sûrede üç farklı iç profil: Tevbe monoton azalan Allah + Rab yok, Yûnus düz Allah + U biçimli Rab, Hûd açılan makas.",
+  "olculen": {
+   "9": "A monoton azalan (2.30→0.75x), R = 3 geçiş",
+   "10": "A düz (0.98/0.91/1.25/0.98/0.77), R U biçimli (1.66/…/0.24/1.59)",
+   "11": "A azalan (0.79→0.37), R yükselen (1.09→3.04)"
+  },
+  "test": "aday 155, 178 ve 181 ile BİRLEŞTİRİLECEK. Sûre-içi eksen profillerinin sınıflandırılması ve iki eksenin korelasyonu; konum-eşli null ZORUNLU. 114 sûre, blok boyu normalize.",
+  "O2_rab_gonderge_2026_12_06": {
+   "not": "O2 (KARARLAR md. 54c): rabb göndergesi (tablolar/rab_gonderge.json) ile duyarlılık; dondurulmuş Rab sayımı değişmedi.",
+   "A_R": {
+    "9": "A 169 / R 3 → 2 (9:31 erbâb): 56,3 → 84,5",
+    "10": "A 61 / R 24: 2,54 değişmedi",
+    "11": "A 38 / R 44: 0,86 değişmedi",
+    "12": "A 44 / R 19 → 13 (efendi 3 + erbâb 1 + tartışmalı 2 hariç) ya da 15 (tartışmalılar dahil): 2,32 → 3,38 / 2,93"
+   },
+   "ozet": "Hûd ve Yûnus profilleri değişmedi; Tevbe'de R 3 → 2."
+  },
+  "_grup": "N_hud"
+ },
+ {
+  "no": 207,
+  "aday": "Karşılıklı bekleme figürü BEŞ geçişte sistemli olarak SADELEŞİYOR: 9:52 (n=22, ربص ×4, asimetrik ödeme) → 10:20 (n=16) → 10:102 (n=15, beklenen adlandırılıyor) → 11:93 (n=19, çift fiil çifti) → 11:122 (n=3, tümüyle çıplak, sûrenin en kısa ayeti).",
+  "olculen": {
+   "9:52": "n=22",
+   "10:20": "n=16",
+   "10:102": "n=15",
+   "11:93": "n=19",
+   "11:122": "n=3"
+  },
+  "test": "Tekrarlanan figürlerin uzunluk dizisi: korpusta aynı figürün geçişleri arasında sistematik kısalma/uzama var mı? بُعْدًۭا (aday 198) ve meydan okuma ölçeği (aday 182) ile aynı sınıf — üçü birlikte 'figür evrimi' başlığı altında test edilecek.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 208,
+  "aday": "Hûd'da ÇİFT EKSENLİ AYET sayısı okunan sûrelerin en yükseği: SEKİZ ayette Allah ve Rab birlikte (11:18, 29, 34, 41, 61, 63, 88, 92, 101, 123 — on geçiş) ve her birinde işlev ayrışıyor. Örnek: 11:101 terk edilen ALLAH / gelen emir RAB'den; 11:123 mülkiyet ve kulluk ALLAH'a / gözetim RAB'be.",
+  "olculen": {
+   "11:18": "iftira-lânet ALLAH / sunulma-yalan RAB",
+   "11:29": "ücret ALLAH / buluşma RAB",
+   "11:34": "irade ALLAH / sahiplik RAB",
+   "11:41": "hareketin adı ALLAH / güvence RAB",
+   "11:56": "ٱللَّهِ رَبِّى وَرَبِّكُم — İÇ İÇE (sıfat)",
+   "11:63": "karşı gelinen ALLAH / delil RAB'den",
+   "11:88": "başarı-tevekkül ALLAH / delil-rızık RAB",
+   "11:92": "karşılaştırma ALLAH / kuşatma RAB",
+   "11:101": "terk edilen ALLAH / emir RAB'den",
+   "11:123": "mülkiyet-kulluk ALLAH / gözetim RAB"
+  },
+  "test": "aday 176, 185, 187, 191 ile BİRLEŞTİRİLECEK — artık on vaka var. Çapraz tablo: fiil kökü × eksen adı × sözdizimsel rol. Ön-hipotez: Allah → işlemsel/dış merci (ücret, iftira, terk, mülkiyet), Rab → aidiyet/gözetim/kaynak (buluşma, sunulma, delil, rızık, gözetim). bulgu_rab_allah'ın merkezî sınaması; Bonferroni sonrası ayrı bulgu dosyası açılacak.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 209,
+  "aday": "11:107 ve 11:108 ikiz ayetlerde süre formülü aynı (خَٰلِدِينَ فِيهَا مَا دَامَتِ ٱلسَّمَٰوَٰتُ وَٱلْأَرْضُ إِلَّا مَا شَآءَ رَبُّكَ) ama olumlu tarafa fazladan bir cümle ekleniyor: عَطَآءً غَيْرَ مَجْذُوذٍۢ (kesintisiz bağış). İstisna korunuyor, sonucu olumsuzlanıyor.",
+  "olculen": {
+   "11:107": "n=15, Rab ×2, z(rab)=2.52, ek cümle YOK",
+   "11:108": "n=18, Rab ×1, ek cümle VAR, edilgen 1"
+  },
+  "test": "aday 161 ile birleşecek (10:26-27 asimetrik ödül). Cennet/cehennem ikiz tasvirlerinde ek cümle asimetrisi: korpus taraması, AMMA çiftleri üzerinden.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 210,
+  "aday": "Hûd'da BEŞ peygamber döngüsü aynı iskeletle işliyor ve her modülün tekrar sayısı farklı: gönderme (5), çağrı ٱعْبُدُوا۟ ٱللَّهَ (4: Nûh yasak kipinde, Hûd/Sâlih/Şuayb emir), itiraz (5, her kavimde farklı gerekçe), جَآءَ أَمْرُنَا (4), kurtarma+helâk (5), بُعْدًۭا mührü (4, her tekrarda biçim değişiyor), istiğfar-tövbe (4).",
+  "olculen": {
+   "çağrı": "11:26, 11:50, 11:61, 11:84",
+   "emir_kalıbı": "11:40, 11:58, 11:66, 11:82, 11:94",
+   "بعدا": "11:44, 11:60, 11:68, 11:95",
+   "istiğfar": "11:3, 11:52, 11:61, 11:90",
+   "itiraz": "11:27 gözlem, 11:53 kanıt, 11:62 geçmiş beklenti, 11:87 kapsam genişletme, 11:91 güç"
+  },
+  "test": "7. ve 26. sûrelerdeki paralel peygamber döngüleriyle modül-modül karşılaştırma: hangi modüller sabit, hangileri değişken? Modül sayısı ile sûre uzunluğu ilişkisi. aday 200 ile birleşecek.",
+  "_grup": "N_hud"
+ },
+ {
+  "no": 211,
+  "aday": "Yûsuf, okunan sûreler içinde İKİ EKSENİN DE korpus ortalamasının altında olduğu ilk sûre: Allah 0.71×, Rab 0.84×, oran 2.32 (korpus 2.7). Dört sûrelik dizi: Tevbe 56.3 → Yûnus 2.5 → Hûd 0.9 → Yûsuf 2.32 — oran ortalamaya dönüyor ama mutlak yoğunluk düşük kalıyor.",
+  "olculen": {
+   "9": "A 1.94x / R 0.09x",
+   "10": "A 0.95x / R 1.03x",
+   "11": "A 0.57x / R 1.81x",
+   "12": "A 0.71x / R 0.84x",
+   "allah_sessizliği": "%21.7 → %55.0 → %73.2 → %69.4"
+  },
+  "test": "aday 157, 178, 181, 206 ile BİRLEŞTİRİLECEK. Anlatı-yoğun sûrelerde iki eksenin birlikte düşmesi: adlı aktör sayısı / anlatı oranı ile eksen yoğunluğu arasındaki ilişki. Konum-eşli null zorunlu.",
+  "O2_rab_gonderge_2026_12_06": {
+   "not": "O2 (KARARLAR md. 54c): rabb göndergesi (tablolar/rab_gonderge.json) ile duyarlılık; dondurulmuş Rab sayımı değişmedi.",
+   "A_R": {
+    "9": "A 169 / R 3 → 2 (9:31 erbâb): 56,3 → 84,5",
+    "10": "A 61 / R 24: 2,54 değişmedi",
+    "11": "A 38 / R 44: 0,86 değişmedi",
+    "12": "A 44 / R 19 → 13 (efendi 3 + erbâb 1 + tartışmalı 2 hariç) ya da 15 (tartışmalılar dahil): 2,32 → 3,38 / 2,93"
+   },
+   "ozet": "Yûsuf'ta Rab yoğunluğu daha da düşük (19 → 13/15); A/R 2,32 → 3,38 / 2,93 — 'oran ortalamaya dönüyor' (korpus 2,7) cümlesi duyarlılık kolunda ortalamanın ÜSTÜ."
+  },
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 212,
+  "aday": "Yûsuf okunan sûrelerin EN HAPAKS-YOĞUNU: 12 ayette 14 hapaks kök (Yûnus 0, Hûd 5, Tevbe 9). Ve 14 ★★★ ayet — okunanların en yükseği; yıldız formülü hapaks-z ağırlıklı olduğu için ikisi doğrudan bağlı.",
+  "olculen": {
+   "12": "14 hapaks kök / 111 ayet; ★★★ = 14",
+   "11": "5 kök / 123 ayet; ★★★ = 7",
+   "10": "0 kök / 109 ayet; ★★★ = 5",
+   "blok_1-20": "3 hapaks ayeti (12:9 طرح, 12:12 رتع, 12:20 درهم+زهد)"
+  },
+  "test": "Hapaks yoğunluğu ile anlatı türü ilişkisi: tek-anlatı sûrelerinde somut nesne/eylem adları arttığı için hapaks artıyor mu? aday 158 ve 126 ile birleşecek; yıldız formülü sorunu (aday 129, 160) burada ters yönde çalışıyor — formül anlatı sûrelerini AŞIRI işaretliyor.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 213,
+  "aday": "Âyet-alıcı koşulu Yûsuf'ta DURUM'dan EYLEM'e geçiyor: Yûnus'ta dört yeti (يَعْلَمُونَ, يَتَّقُونَ, يَتَفَكَّرُونَ, يَسْمَعُونَ — hepsi hâl bildiriyor), 12:7'de لِّلسَّآئِلِينَ (soranlar — aktif arayış).",
+  "olculen": {
+   "10:5,6,24,67": "dört yeti, durum",
+   "12:7": "لِّلسَّآئِلِينَ, eylem",
+   "12:111": "لِّأُو۟لِى ٱلْأَلْبَٰبِ (okunmadı)"
+  },
+  "test": "لِّقَوْمٍۢ / لِّـ + ism-i fâil kapanış formüllerinin korpus taraması: alıcı koşulu durum mu eylem mi? aday 175'in devamı.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 214,
+  "aday": "12:20'de bedel iki kez nitelendiriliyor ve ikisi de aşağı yönlü: بِثَمَنٍۭ بَخْسٍۢ (nitelik) ve دَرَٰهِمَ مَعْدُودَةٍۢ (nicelik). SAYILABİLİRLİK burada azlığın ölçüsü — 11:104'te de مَعْدُود süre sınırıydı, 9:126'da مَرَّة أَوْ مَرَّتَيْنِ belirsizlik aralığıydı.",
+  "olculen": {
+   "12:20": "çift hapaks (درهم, زهد), z(hapaks)=6.98, iki sayı sözcüğü",
+   "11:104": "لِأَجَلٍۢ مَّعْدُودٍۢ",
+   "2:80": "أَيَّامًۭا مَّعْدُودَةً (okunmadı)"
+  },
+  "test": "معدود kökünün korpus taraması: 'sayılı' nitelemesinin azlık mı sınırlılık mı bildirdiği; bağlam sınıflandırması (süre / miktar / gün).",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 215,
+  "aday": "P0 İÇİN YENİ SINIF — Yûsuf'ta مَلِك (5) ve عَزِيز (4) Mısır'ın KRALI ve VEZİRİNİN UNVANLARI olarak geçiyor ve esmâ sayılıyor. Yanlış-pozitif artık yalnız sıfat değil, İNSAN UNVANI. Dokuz token, sûre esmâ toplamının (50) %18'i.",
+  "olculen": {
+   "مَلِك": "5 geçiş — Mısır kralı",
+   "عَزِيز": "4 geçiş — Mısır azizi/vezir",
+   "ek": "12:4 أَحَد sayı ('on bir'), 12:1/5/8 مُبِين üç farklı özneye"
+  },
+  "test": "YAPILACAKLAR P0'a bağlı. aday 119, 154, 183, 205 ile birleşecek — düzeltme algoritması artık ÜÇ sınıf ayırmak zorunda: (a) ilâhî nitelik, (b) insan/nesne sıfatı, (c) İNSAN UNVANI. Yûsuf (c) sınıfının tek zengin örneği.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 216,
+  "aday": "12:26 ve 12:27 tam simetrik bir KARAR TABLOSU kuruyor: aynı şart yapısı, tek değişken ters çevrilmiş (قُبُل / دُبُر) ve iki sonuç yer değiştirmiş. İki durum, iki sonuç, üçüncü ihtimal yok. Kanıt beyandan değil, fizikî izin YÖNÜNDEN okunuyor.",
+  "olculen": {
+   "12:26": "n=19, COND, şهد ×2, edilgen 1",
+   "12:27": "n=10, COND, edilgen 1 (z=1.57)",
+   "dikey_referans": "قدد 5 geçiş, medyan 61 vs null 21, p=0.018 UZAK · قمص 6 geçiş, medyan 62, p=0.009 UZAK"
+  },
+  "test": "Korpusta iki ayetlik tam simetrik şart çiftlerinin taranması: aynı protaz yapısı + tek değişken ters + sonuçlar yer değiştirmiş. Nadir kalıp mı?",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 217,
+  "aday": "'Tevil' Yûsuf'un taşıyıcı yayı ve DÖRT durakta ilerliyor: 12:6 vaad (Rab öğretecek) → 12:21 gerekçe (öğretelim diye) → 12:36 talep (bize haber ver) → 12:37 uygulama (haber veririm). Vaad ile uygulama arasında 31 ayet.",
+  "olculen": {
+   "12:6": "Rab ×2, mühür عَلِيم|حَكِيم",
+   "12:21": "Allah 24, yıldız ★★",
+   "12:36": "yıldız ★★★, hapaks خبز",
+   "12:37": "Allah 22 + Rab 15, çift eksen",
+   "dikey_referans": "أول 125 geçiş, medyan 35 vs null 14, p=0.000 UZAK"
+  },
+  "test": "Sûre-içi uzun yaylar: bir kökün vaad→uygulama olarak izlendiği başka örnekler. 12:15→12:89 (vahyedilen vaad) ile birlikte; anlatı sûrelerine özgü mü?",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 218,
+  "aday": "12:31'de savunma bir DENEY olarak kuruluyor: eleştirenler aynı koşula sokuluyor, araçlar veriliyor (sofra, bıçak) ve tepki fizikî iz olarak ölçülüyor (ellerini kesme). Sonuç sözle değil bedenle veriliyor; ardından sınıflandırma değiştiriliyor ('insan değil, melek').",
+  "olculen": {
+   "12:31": "n=32 (z=2.08), 3FP 14 — sûrenin en yoğun tek şahsı, HASR + DIKKAT, Allah 24",
+   "12:30": "eleştiri, iltifât 1 (2>13), hapaks شغف"
+  },
+  "test": "Korpusta 'karşı tarafı aynı koşula sokma' figürünün taranması; tepki ölçümünün fizikî iz üzerinden verildiği yerler.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 219,
+  "aday": "Kulluk çağrısı (ٱعْبُدُوا۟ ٱللَّهَ / لَا تَعْبُدُوٓا۟ إِلَّا) BEŞİNCİ kez ve ilk kez bir ZİNDANDA, iki kişiye söyleniyor: 11:2 (sûre açılışı, yasak), 11:26 (Nûh), 11:50 (Hûd), 11:61 (Sâlih), 11:84 (Şuayb) — hepsi KAVME; 12:40 iki zindan arkadaşına. Kalıp kavimden bireye iniyor.",
+  "olculen": {
+   "11:2-84": "beş geçiş, hepsi kavme",
+   "12:39-40": "iki kişiye, nidâ يَٰصَىٰحِبَىِ ٱلسِّجْنِ",
+   "12:40": "n=32, NEG ×5, iltifât 1 (1>23), HASR"
+  },
+  "test": "aday 194'ün devamı. Kulluk çağrısının muhatap ölçeği: kavim / grup / birey dağılımı; anlatı türüyle ilişkisi.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 220,
+  "aday": "YENİ ÖLÇÜM BORCU (P0'dan farklı sınıf): 12:23'te رَبِّىٓ 'efendim' (Mısır azizi) anlamında okunabiliyor ve defter bunu EKSEN GEÇİŞİ sayıyor. Aynı sorun 12:42 ve 12:50'de tekrarlanacak. Yûsuf'un 19 Rab geçişinin kaçının 'efendi' olduğu denetlenmeli — Rab sayımı şişkin olabilir.",
+  "olculen": {
+   "12:23": "R=[[17,'رَبّ']], bağlam: إِنَّهُۥ رَبِّىٓ أَحْسَنَ مَثْوَاىَ",
+   "sûre_12": "19 Rab geçişi",
+   "karşılaştırma": "12:39 أَرْبَاب çoğul-bağsız, sahte-rab — bu doğru sayılıyor"
+  },
+  "test": "P0'a EK BORÇ: esmâ tespiti gibi EKSEN ADI tespiti de bağlam gerektiriyor. رَبّ'in 'efendi/sahip' anlamındaki geçişleri (12:23, 12:41, 12:42, 12:50) ayrıştırılmalı. Bu düzeltme aday 181, 206, 211'deki tüm eksen ölçümlerini etkiler — Yûsuf'un Rab yoğunluğu düşecek. YAPILACAKLAR P0'a eklenecek.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 221,
+  "aday": "12:43 ve 12:46 arasında rüya BİREBİR aktarılıyor: aynı sıra, aynı üç 'yedi', aynı dört sıfat (سِمَان, عِجَاف, خُضْر, يَابِسَات) — hiçbir ayrıntı düşmüyor, eklenmiyor.",
+  "olculen": {
+   "12:43": "n=24, سَبْع ×3, رأي ×3, esmâ مَلِك (P0)",
+   "12:46": "n=22, سَبْع ×3; fark yalnız hitap ve amaç cümlesi",
+   "dikey": "سبع 28 geçiş medyan 51 vs null 12, p=0.000 UZAK · سنبل 5 geçiş medyan 62, p=0.000 UZAK"
+  },
+  "test": "Korpusta birebir aktarım örnekleri: bir konuşmanın başkası tarafından tekrarlandığı yerler; ne kadarı korunuyor? Anlatı sûrelerine özgü mü?",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 222,
+  "aday": "Rüyanın yorumu simgeyi FİİLİ KORUYARAK çeviriyor: rüyada zayıf inekler semizleri 'yiyor' (يَأْكُلُهُنَّ), yorumda çetin yıllar biriktirileni 'yiyor' (يَأْكُلْنَ). Ve iki döngüde de aynı istisna kalıbı: إِلَّا قَلِيلًۭا.",
+  "olculen": {
+   "12:43": "يَأْكُلُهُنَّ (simge)",
+   "12:48": "يَأْكُلْنَ (yorum)",
+   "12:47/48": "iki kez إِلَّا قَلِيلًۭا",
+   "12:49": "rüyada OLMAYAN üçüncü dönem"
+  },
+  "test": "Rüya-yorum çiftlerinde fiil korunumu: 12:4→12:100, 12:36→12:41, 12:43→12:47-49. Üç çift üzerinden.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 223,
+  "aday": "12:21 ve 12:56 BİREBİR aynı cümleyle açılıyor (وَكَذَٰلِكَ مَكَّنَّا لِيُوسُفَ فِى ٱلْأَرْضِ) ama iki zıt konumda: köle olarak satılmış / hazineleri yönetiyor. Amaç da değişiyor (öğretim / serbest hareket).",
+  "olculen": {
+   "12:21": "Allah 24, yıldız ★★, amaç تَأْوِيلِ ٱلْأَحَادِيثِ",
+   "12:56": "Allah YOK, amaç يَتَبَوَّأُ … حَيْثُ يَشَآءُ",
+   "dikey": "مكن 18 geçiş medyan 38 vs null 17, p=0.019 UZAK"
+  },
+  "test": "Sûre içinde birebir tekrarlanan anlatı cümlelerinin bağlam kutbu. aday 145 (9:25/9:118) ile aynı sınıf.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 224,
+  "aday": "برأ zinciri YEDİNCİ durakta YÖN DEĞİŞTİRİYOR: ilk altı geçiş 'ben ondan uzağım' (başkasından ayrılma); 12:53'te وَمَآ أُبَرِّئُ نَفْسِىٓ 'kendimi temize çıkarmıyorum' — kendinden ayrılMAma.",
+  "olculen": {
+   "12:53": "n=15, yıldız ★★, Rab ×2 (z=2.52), mühür غَفُور|رَحِيم, NEG + HASR",
+   "önceki_altı": "8:48, 9:1, 9:114, 10:41, 11:35, 11:54 — hepsi olumlu, hepsi başkası hakkında"
+  },
+  "test": "aday 123, 146, 168'in devamı. برأ kökünün korpus taraması: olumlu/olumsuz ve özne/nesne dağılımı.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 225,
+  "aday": "12:50 EKSEN ADI BELİRSİZLİĞİNİN EN NET VAKASI: tek ayette رَبّ iki kez ve iki farklı merci — 'efendine dön' (kral) ve 'Rabbim bilir' (ilâhî). Defter ikisini de eksen geçişi sayıyor.",
+  "olculen": {
+   "12:50": "R=[[11,'رَبّ'],[20,'رَبّ']], z(rab)=1.62",
+   "diğer": "12:23, 12:41, 12:42 ×2 — toplam en az BEŞ 'efendi' / 19 Rab",
+   "etki": "sûre Rab sayımı ≥%26 şişkin"
+  },
+  "test": "aday 220'nin doğrulama vakası. YAPILACAKLAR P0'a bağlı; düzeltmeden sonra aday 181/206/211'deki sûre-arası eksen karşılaştırmaları yeniden ölçülecek.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 226,
+  "aday": "12:12'deki koruma vaadi 12:63'te BİREBİR tekrarlanıyor (وَإِنَّا لَهُۥ لَحَٰفِظُونَ) — aynı konuşanlar, farklı kardeş, ve ilk vaad tutulmamıştı. Cevap vaadi kabul etmiyor, devrediyor: فَٱللَّهُ خَيْرٌ حَٰفِظًۭا (12:64) — aynı kök ism-i tafdille aşılıyor.",
+  "olculen": {
+   "12:12": "n=8, YILDIZ ★★★, hapaks رتع",
+   "12:63": "n=16, edilgen 1",
+   "12:64": "Allah 12, أمن ×2, رحم ×2, ism-i tafdil ×2"
+  },
+  "test": "Sûre içinde tutulmamış bir vaadin birebir tekrarı: korpusta başka örnek var mı? Ve tekrar edilen vaade verilen cevabın kalıbı (aynı kök + ism-i tafdil ile devir).",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 227,
+  "aday": "كيد kökü Yûsuf'ta BEŞ durakta ve son geçişte DEĞER İŞARETİ TERSİNE DÖNÜYOR: 12:5 kardeşlerin tuzağı, 12:28 ve 12:33-34 kadınların tuzağı, 12:52 hainlerin tuzağı (genel kural), 12:76 كِدْنَا لِيُوسُفَ — ilk kez olumlu fâille.",
+  "olculen": {
+   "12:5": "baba uyarıyor",
+   "12:28": "aziz teşhis ediyor",
+   "12:33-34": "savılması isteniyor ve savılıyor",
+   "12:52": "genel kural",
+   "12:76": "n=33, yıldız ★★, Allah 24, GEN 12",
+   "dikey": "كيد 35 geçiş, medyan 23 vs null 21, p=0.425 NÖTR"
+  },
+  "test": "كيد kökünün korpus taraması: fâil kimliğine göre değer dağılımı (insan tuzağı / ilâhî düzen). 3:54, 7:99, 27:50, 86:15-16 ile birlikte. aday 112 (رأي *(görme)* kutup değişimi) ile aynı sınıf.",
+  "_grup": "O_yusuf"
+ }
+]

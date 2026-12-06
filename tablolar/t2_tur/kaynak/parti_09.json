@@ -1,0 +1,912 @@
+[
+ {
+  "no": 360,
+  "aday": "LAFIZ İLE RAB'IN AYNI CÜMLEDE ÖZDEŞLENMESİ: 18:38 لَّٰكِنَّا۠ هُوَ ٱللَّهُ رَبِّى — sekiz kelimede üç eksen adı, ve lafız ile Rab BİRBİRİNE YÜKLEM. z_rab=5.01, 17:108 ile eşit ve okumanın en yükseği. Okunan sûrelerde eksen adlarının bu biçimde özdeşlendiği ilk yer; genelde biri ya da öteki kullanılıyor.",
+  "olculen": {
+   "n": 8,
+   "A": 1,
+   "R": 2,
+   "z_rab": 5.01,
+   "yapi": "هُوَ ٱللَّهُ رَبِّى (mübtedâ-haber)",
+   "onceki_ayet": "18:36 inkâr edenin ağzında رَبِّى"
+  },
+  "test": "Kayıtlı bulgu 'Rab %99.4 bağlı' ve 'Allah-ekseni iki iplikli' ile birleşik: lafız ve Rab'ın AYNI ayette geçtiği vakaların envanteri ve sözdizimsel ilişkileri (özdeşleme / izâfet / ayrı cümle). Özdeşleme kaç yerde? Ve 303'teki 'eksen değişimi' gözlemiyle karşılaştırma.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 361,
+  "aday": "KEHF'İN SÛRELER ARASI EŞLEŞME YOĞUNLUĞU: 18:41-60 arasında ALTI ayet İsrâ/Nahl'de ölçülmüş cümlelerin birebir ya da tek değişkenle dönmüş hâli — 18:54↔17:41/17:89 · 18:55↔17:94 · 18:56↔17:105 · 18:57↔17:46 (VE 6:25) · 18:58↔16:61/35:45 · 18:48↔17:51. Yirmi ayetlik bir pencerede altı sûre-aşırı eşleşme.",
+  "olculen": {
+   "pencere": "18:41-60",
+   "eslesme": 6,
+   "birebir": [
+    [
+     18,
+     57
+    ]
+   ],
+   "tek_degisken": [
+    [
+     18,
+     55
+    ],
+    [
+     18,
+     56
+    ],
+    [
+     18,
+     58
+    ]
+   ],
+   "ucluk_kapanan": [
+    [
+     18,
+     54
+    ]
+   ]
+  },
+  "test": "294/318 ile birleşik: sûre-aşırı tekrarın YOĞUNLUK haritası — ardışık sûreler arasında eşleşme sayısı mesafeyle azalıyor mu? Kehf-İsrâ çifti anormal mi? Konum-eşli null ile; ve defter'in esit alanı yalnız tam eşleşme gördüğü için xref dizileri üzerinden ölçülecek.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 362,
+  "aday": "أحصى FİİLİNİN ÜÇ YETERLİLİK DERECESİ: 16:18 insanlar nimeti SAYAMAZ (لَا تُحْصُوهَا) · 18:12 iki grup süreyi saymakta YARIŞIR (أَىُّ ٱلْحِزْبَيْنِ أَحْصَىٰ) · 18:49 kitap küçük büyük hiçbirini bırakmadan SAYAR. Aynı fiil, üç özne (insan / grup / kayıt), yetersizden eksiksize giden bir ölçek.",
+  "olculen": {
+   "16:18": "olumsuz, insan",
+   "18:12": "karşılaştırmalı, grup",
+   "18:49": "eksiksiz, kitap",
+   "kok": "حصي"
+  },
+  "test": "حصي kökünün korpus envanteri ve öznesinin sınıflandırması (insan / ilâhî / kayıt). Yeterlilik derecesi ile özne sınıfı arasında sistematik bağ var mı? Ve 'sayma' fiilleri ailesi (عدّ, حصي, حسب) arasındaki iş bölümü.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 363,
+  "aday": "ÂDEM-İBLÎS SAHNESİNİN DÖRDÜNCÜ ANLATIMI KÖKENİ VERİYOR (345 genişledi): 18:50 كَانَ مِنَ ٱلْجِنِّ — İblîs'in aidiyeti yalnız burada söyleniyor; Hicr, Nahl, İsrâ'da yok. Ve RED FİİLİNİN ADI da her anlatımda farklı: أَبَىٰ (15:31, reddetti) · ءَأَسْجُدُ soru (17:61) · فَفَسَقَ عَنْ أَمْرِ رَبِّهِ (18:50, emirden çıktı). Sabit olan yalnız secde emri ve reddin kendisi.",
+  "olculen": {
+   "koken": [
+    [
+     18,
+     50
+    ]
+   ],
+   "red_fiili": {
+    "15:31": "أَبَىٰ",
+    "17:61": "soru",
+    "18:50": "فَسَقَ"
+   },
+   "malzeme": {
+    "15": "صلصال",
+    "16": "نطفة",
+    "17": "طين",
+    "18": "تراب+نطفة"
+   }
+  },
+  "test": "345'in kapanışı. Aynı kıssanın anlatımları arasında SABİT ve DEĞİŞKEN öğelerin tam matrisi: secde emri, red, malzeme, red fiili, köken, mühlet, istisna ölçütü. Hangi öğe kaç anlatımda var? Değişkenlik sûrenin ölçüm profiliyle ilişkili mi?",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 364,
+  "aday": "DAĞLARIN İKİ KARŞIT İŞLEMİ: 15:19 وَأَلْقَيْنَا فِيهَا رَوَٰسِىَ ve 16:15 وَأَلْقَىٰ فِى ٱلْأَرْضِ رَوَٰسِىَ أَن تَمِيدَ بِكُمْ — dağlar SABİTLEYİCİ olarak atılıyor; 18:47 وَيَوْمَ نُسَيِّرُ ٱلْجِبَالَ — YÜRÜTÜLÜYOR. Aynı nesne, karşıt işlem, aynı 1P/3MS fâil. Ve ikisi arasında bir amaç farkı var: biri sarsılmayı önlemek için, öteki bir günün tarifi.",
+  "olculen": {
+   "sabitleme": [
+    [
+     15,
+     19
+    ],
+    [
+     16,
+     15
+    ]
+   ],
+   "yurutme": [
+    [
+     18,
+     47
+    ]
+   ],
+   "amac": "أَن تَمِيدَ بِكُمْ / يَوْمَ"
+  },
+  "test": "جبل *(dağ)* ve رواسي köklerinin korpus envanteri ve yüklem sınıflandırması (sabitleme / yürütme / yontma / parçalama). 'Sabit' ve 'hareketli' yüklemler zaman kipine göre mi ayrışıyor (dünya hâli / kıyamet hâli)?",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 365,
+  "aday": "1P FİİLİNİN ÖZNE SINIFLANDIRMASI — BAZI KÖKLER İLÂHÎ 1P'YE KAPALI: 18:80 فَخَشِينَآ, خشي kökünün korpustaki 40 fiil geçişi içinde TEK 1P vakası. Ve 'korku/üzüntü' anlam ailesi 1P'ye büyük ölçüde kapalı: خوف (87 geçiş) 1P HİÇ almıyor · رجو (25) hiç · حزن (37) hiç · عجب (19) hiç. Buna karşılık 18:81 فَأَرَدْنَآ: أَرَدْنَا korpusta altı geçiş, ÜÇÜ ilâhî (16:40, 17:16, 21:17), ikisi insan alıntısı (4:62, 9:107). Yani AYNI İKİ AYETTEKİ İKİ 1P FİİLİ korpus profilinde TERS YÖNLERE düşüyor.",
+  "olculen": {
+   "خشي_toplam": 40,
+   "خشي_1P": 1,
+   "خوف_1P": 0,
+   "رجو_1P": 0,
+   "حزن_1P": 0,
+   "أردنا_toplam": 6,
+   "أردنا_ilahi": 3,
+   "أردنا_insan": 2,
+   "n>=25 olup 1P hiç almayan kök": 56
+  },
+  "test": "1P özne alan ve almayan fiil köklerinin tam envanteri; 'ilâhî 1P'ye kapalı' bir anlam sınıfı var mı (duygu, acz, ihtiyaç)? n≥25 olup 1P hiç almayan 56 kökün anlam sınıflandırması. Bu ölçüt, belirsiz 1P geçişlerinde özne sınıfını daraltmak için araç olabilir. NOT: 18:80-81'in kendisi motive eden vaka olduğu için testten DIŞLANACAK.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 366,
+  "aday": "AYNI KONUŞMACIDA ARDIŞIK ŞAHIS KAYMASI VE AÇIK REDDİYE: 18:79-82'de tek konuşmacı üç açıklama veriyor ve fâil üç kez değişiyor — أَرَدتُّ (1S) → خَشِينَا/أَرَدْنَا (1P) → أَرَادَ رَبُّكَ (3MS-Rab) — ardından 1S ile açık bir reddiye geliyor: وَمَا فَعَلْتُهُۥ عَنْ أَمْرِى, ve kapsamı ÜÇ olayın hepsi. Dizi eylemin ağırlığıyla aynı yönde ilerliyor (mala zarar → cana kıyma → gizli iyilik).",
+  "olculen": {
+   "18:79": "1S",
+   "18:80": "1P (خشي)",
+   "18:81": "1P (أراد)",
+   "18:82": "3MS Rab + 1S reddiye",
+   "kaynak": "18:65 ilim (emir DEĞİL)"
+  },
+  "test": "Tek konuşmacının ardışık cümlelerinde şahıs kayması — korpus envanteri; kayma yönü (tekil→çoğul→üçüncü) sistematik mi? Ve iltifât alanı (defter'in ilt) bu tür KONUŞMACI-İÇİ kaymaları yakalıyor mu, yoksa yalnız anlatıcı iltifâtını mı sayıyor? Kaçırıyorsa alan genişletilecek. YORUM NOTU: 'kul kendi mi karar verdi' sorusu metinde ayırt edici veri olmadığı için ölçümle çözülmüyor; üç okuma (vasıtalı fâillik / kademeli devir / bilerek çözülmemiş sınır) kayda geçirildi, aralarında seçim YAPILMADI.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 367,
+  "aday": "KADEMELİ TEKRAR: 18:67 → 18:72 → 18:75'te aynı cümle her seferinde UZUYOR ve hiçbir sözcük çıkmıyor: إِنَّكَ لَن تَسْتَطِيعَ مَعِىَ صَبْرًۭا (n=6) → أَلَمْ أَقُلْ + aynı (n=8) → أَلَمْ أَقُل لَّكَ + aynı (n=9). Hüküm → hatırlatma → hatırlatmaya muhatap eki.",
+  "olculen": {
+   "18:67": 6,
+   "18:72": 8,
+   "18:75": 9,
+   "eklenen": [
+    "أَلَمْ أَقُلْ",
+    "لَّكَ"
+   ]
+  },
+  "test": "294/318'in üçüncü türü: 'tek değişkenli ikiz'in KADEMELİ biçimi — aynı cümlenin sûre içinde artan uzunlukla tekrarı. Korpusta kaç örnek? Ve artışın hep EKLEME yönünde mi olduğu (çıkarma vakası var mı) ölçülecek.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 368,
+  "aday": "KEHF BAŞTAN SONA SAYIM/ÖLÇÜ EKSENİNDE KURULU: 18:11 سِنِينَ عَدَدًۭا (belirsiz sayı) · 18:12 أَىُّ ٱلْحِزْبَيْنِ أَحْصَىٰ (sayım yarışması) · 18:19 كَمْ لَبِثْتُمْ (yanlış tahmin) · 18:22 dokuz sayı sözcüğü (üç rakip sayım) · 18:25 üç yüz + dokuz (kesin sayı) · 18:26 ٱللَّهُ أَعْلَمُ (bilgi devri) · 18:34 أَكْثَرُ مِنكَ مَالًۭا (mal karşılaştırması) · 18:49 أَحْصَىٰهَا (eksiksiz kayıt) · 18:105 وَزْن tutulmaması · 18:109 tükenmeyen kelimeler. Ve sûrede sayı sözcüğü 14 ayette — okumanın en yükseği.",
+  "olculen": {
+   "sayi_ayet": 14,
+   "18:22_sayi": 9,
+   "olcum_ayetleri": [
+    11,
+    12,
+    19,
+    22,
+    25,
+    26,
+    34,
+    49,
+    105,
+    109
+   ]
+  },
+  "test": "Sûre düzeyinde 'tema' ölçümü: sayı sözcüğü + ölçme/sayma kökleri (عدد, حصي, حسب, وزن, كيل *(ölçme (hacim))*, نفد *(tükenme)*) yoğunluğunun sûre bazında dağılımı. Kehf istatistiksel olarak ayrışıyor mu, konum-eşli null ile? 355 ile birleşik.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 369,
+  "aday": "AYNI SÖZCÜK FÂSILADA TERS YÜKLEMLE — KEHF'TE İKİ KEZ: مُرْتَفَق (18:29 بِئْسَ ٱلشَّرَابُ وَسَآءَتْ / 18:31 نِعْمَ ٱلثَّوَابُ وَحَسُنَتْ) ve نُزُل (18:102 cehennem kâfirlere / 18:107 Firdevs müminlere). İki çift de iki ayet arayla ve ikisi de fâsıla konumunda.",
+  "olculen": {
+   "مرتفق": [
+    [
+     18,
+     29
+    ],
+    [
+     18,
+     31
+    ]
+   ],
+   "نزل": [
+    [
+     18,
+     102
+    ],
+    [
+     18,
+     107
+    ]
+   ],
+   "aralik": 2
+  },
+  "test": "'Aynı fâsıla sözcüğü, karşıt değerlendirme' kalıbının korpus envanteri. Kehf'in iki vakası anormal mi? Ve bu kalıp fâsıla tekdüzeliğiyle (Kehf 110/110) ilişkili mi — tek sınıflı kafiye sözcük tekrarını zorunlu mu kılıyor?",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 370,
+  "aday": "OKUMANIN EN UZUN VE EN KISA AYETİ AYNI SÛREDE: 18:19 (38 kelime) ve 18:85 (2 kelime). Ve 18:85/89/92 üçlüsü (2-3-3 kelime) anlatı düğümlerini sözcük düzeyinde eşitliyor; 18:89↔18:92 esit alanında SÛRE İÇİ tam-ayet ikizi — okumada ilk vaka.",
+  "olculen": {
+   "en_uzun": [
+    [
+     18,
+     19
+    ],
+    38
+   ],
+   "en_kisa": [
+    [
+     18,
+     85
+    ],
+    2
+   ],
+   "ucluk": [
+    [
+     18,
+     85
+    ],
+    [
+     18,
+     89
+    ],
+    [
+     18,
+     92
+    ]
+   ],
+   "esit_ici": [
+    [
+     18,
+     89
+    ],
+    [
+     18,
+     92
+    ]
+   ]
+  },
+  "test": "Sûre içi ayet uzunluğu varyansının dağılımı: en uzun/en kısa oranı hangi sûrelerde en yüksek? Ve esit alanının sûre içi çiftleri — korpusta kaç tane? defter'in esit alanı sûre içi eşleşmeyi sistematik olarak buluyor mu, yoksa 18:89/92 istisna mı?",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 371,
+  "aday": "KEHF'İN ÜÇLÜ DİZİLERİ: sûre en az beş üçlü taşıyor ve hepsi kip/konum değişimiyle ilerliyor — (a) إِن شَآءَ ٱللَّهُ: emir (24) → sitem (39) → uygulama (69); (b) 'daha iyi bilir' eksen kayması: رَبُّكُمْ → رَّبُّهُمْ → رَّبِّىٓ → ٱللَّهُ (19,21,22,26); (c) فَٱنطَلَقَا ×3 (71,74,77), üçüncüde kalıp kırılıyor; (d) أَتْبَعَ سَبَبًا ×3 (85,89,92); (e) شرك *(ortak koşma)*+ربّ+أحد *(bir, hiç kimse)*: iman sözü → pişmanlık → buyruk (38,42,110).",
+  "olculen": {
+   "ucluk_sayisi": 5,
+   "tur": [
+    "formül kullanımı",
+    "eksen kayması",
+    "anlatı düğümü",
+    "anlatı düğümü",
+    "kip değişimi"
+   ]
+  },
+  "test": "Sûre içi üçlü dizilerin envanteri ve türleri; üçlü yapı Kehf'e mi özgü yoksa kıssa-yoğun sûrelerin genel özelliği mi? Ve üçüncü halkanın 'kalıbı kırma' oranı (18:77 gibi) ölçülecek.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 372,
+  "aday": "MERYEM KORPUSUN RAHMÂN SÛRESİ: ٱلرَّحْمَٰن 16 token — korpustaki 57 esmâ geçişinin %28'i tek sûrede. Sûre bazında dağılım: 19 (16) · 43 (7) · 25 (5) · 20/21/36/67 (4) · 1 (2). Ve sûrenin Allah lafzı yalnız 8; yani Rahmân, lafzın İKİ KATI.",
+  "olculen": {
+   "korpus_toplam": 57,
+   "meryem": 16,
+   "oran": 0.281,
+   "allah_lafzi": 8,
+   "rab": 23,
+   "ikinci_sure": [
+    43,
+    7
+   ]
+  },
+  "test": "ٱلرَّحْمَٰن'ın sûre bazında dağılımı ve yoğunlaşmanın anlamı: Rahmân yoğun sûreler ortak özellik taşıyor mu (Mekkî, kıssa yoğunluğu, Allah/Rab oranı)? Ve Rahmân ile Allah lafzının aynı sûrede ters yönlü mü hareket ettiği — konum-eşli null ile.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 373,
+  "aday": "ÜST ÜSTE İKİ MÜHÜRSÜZ SÛRE (354 genişledi): Kehf ve Meryem'in İKİSİNDE DE esmâ mühür çifti sıfır. Ve iki sûrenin Rab yoğunluğu neredeyse eşit: 1.90x ve 1.89x — okunanların en yüksek ikisi. Karşılaştırma: Nahl 8 mühür, İsrâ 5, Hicr 3.",
+  "olculen": {
+   "kehf": {
+    "muhur": 0,
+    "rab_kat": 1.9
+   },
+   "meryem": {
+    "muhur": 0,
+    "rab_kat": 1.89
+   },
+   "nahl": 8,
+   "isra": 5,
+   "hicr": 3
+  },
+  "test": "354'ün genişletilmiş testi: mühür sayısı ile Rab yoğunluğu arasında ters ilişki var mı? Korpus çapında sûre bazında korelasyon; ve mühürsüz sûrelerin tam envanteri. Kıssa yoğunluğu kontrol değişkeni olarak.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 374,
+  "aday": "AYNI SORU, İKİ KİŞİ, İKİ İMKÂNSIZLIK: 19:8 ve 19:20'de أَنَّىٰ يَكُونُ لِى غُلَٰمٌ birebir aynı beş kelime — Zekeriyyâ ve Meryem. Gerekçeler karşıt sınıftan: biri YAŞ VE KISIRLIK (وَكَانَتِ ٱمْرَأَتِى عَاقِرًۭا وَقَدْ بَلَغْتُ مِنَ ٱلْكِبَرِ), öteki TEMAS YOKLUĞU (وَلَمْ يَمْسَسْنِى بَشَرٌۭ). Ve ikisine de aynı cevap veriliyor (هُوَ عَلَىَّ هَيِّنٌ, 19:9 ve 19:21).",
+  "olculen": {
+   "ortak": "أَنَّىٰ يَكُونُ لِى غُلَٰمٌ",
+   "19:8": "yaş+kısırlık",
+   "19:20": "temas yokluğu",
+   "ortak_cevap": "هُوَ عَلَىَّ هَيِّنٌ"
+  },
+  "test": "294/318'in dördüncü türü: AYNI CÜMLE, İKİ FARKLI KONUŞAN, aynı sûre içinde. Korpus taraması: kaç örnek? Ve gerekçe/devam cümlesinin farklılaşma biçimi sınıflandırılacak.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 375,
+  "aday": "بَرّ LEMMASININ ÜÇÜNCÜ ANLAMI VE P0'A YENİ SINIF: İsrâ'da بَرّ üç kez 'kara' (deniz karşıtı: 17:67, 68, 70), Meryem'de 19:14 وَبَرًّۢا بِوَٰلِدَيْهِ 'ana babaya iyilik'. İkisi de esmâ listesinde sayılıyor. Yani tek lemma iki bambaşka anlam alanında ve ikisi de sahte pozitif.",
+  "olculen": {
+   "isra": [
+    [
+     17,
+     67
+    ],
+    [
+     17,
+     68
+    ],
+    [
+     17,
+     70
+    ]
+   ],
+   "meryem": [
+    [
+     19,
+     14
+    ]
+   ],
+   "anlamlar": [
+    "kara",
+    "iyilik/itaat"
+   ],
+   "esma_listesinde": true
+  },
+  "test": "272/291/329 doğrulama setine ekleniyor. بَرّ lemmasının korpus envanteri ve anlam sınıflandırması (kara / iyilik / esmâ). Bağlam kuralı üçünü de ayırabiliyor mu?",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 376,
+  "aday": "DÖRT DEĞİŞKENLİ AYNALAMA — İKİ AYET ÇİFTİ: 19:14-15 (Yahyâ) ↔ 19:32-33 (Îsâ). Değişen dört öğe: (a) şahıs 3MS↔1S · (b) ebeveyn İKİL (بِوَٰلِدَيْهِ) ↔ TEKİL anne (بِوَٰلِدَتِى) · (c) sıfat عَصِيًّۭا↔شَقِيًّۭا · (d) selâm BELİRSİZ (سَلَٰمٌ عَلَيْهِ) ↔ BELİRLİ (ٱلسَّلَٰمُ عَلَىَّ). On sekiz ayet arayla, sabit kalan: yapı, sıra, kafiye.",
+  "olculen": {
+   "cift1": [
+    [
+     19,
+     14
+    ],
+    [
+     19,
+     15
+    ]
+   ],
+   "cift2": [
+    [
+     19,
+     32
+    ],
+    [
+     19,
+     33
+    ]
+   ],
+   "degisken": 4,
+   "mesafe": 18
+  },
+  "test": "294/318/374 ailesinin beşinci türü: TEK AYET değil AYET ÇİFTİ aynalanması. Korpus taraması: ardışık iki ayetin başka bir yerde ardışık iki ayetle eşleştiği vakalar. defter'in esit alanı yalnız tek ayet bakıyor — çift-ayet ölçütü eklenmeli.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 377,
+  "aday": "SÛRE İÇİ İKİZ 44 AYET ARAYLA: 19:4 وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّۭا (Zekeriyyâ, PERF olumsuz) ↔ 19:48 عَسَىٰٓ أَلَّآ أَكُونَ بِدُعَآءِ رَبِّى شَقِيًّۭا (İbrâhim, gelecek/umut). Aynı üç kelimelik kapanış (بدعاء ربّ شقيّا), iki zaman kipi, iki kişi — biri geçmişin tespiti, öteki geleceğin umudu.",
+  "olculen": {
+   "19:4": "PERF + NEG, 2MS iyelik (رَبِّ)",
+   "19:48": "عَسَىٰ + SUBJ, 1S iyelik (رَبِّى)",
+   "mesafe": 44
+  },
+  "test": "Sûre içi uzak ikizlerin envanteri: aynı sûrede 30+ ayet arayla tekrarlanan üç ve daha fazla kelimelik diziler. Ve kip değişiminin yönü (geçmiş→gelecek) sistematik mi?",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 378,
+  "aday": "وَٱذْكُرْ فِى ٱلْكِتَٰبِ FORMÜLÜ SÛRENİN YAPI İSKELETİ: beş kez — 19:16 Meryem · 19:41 İbrâhim · 19:51 Mûsâ · 19:54 İsmâîl · 19:56 İdrîs. Ve tanıtım kalıbı da sabit (إِنَّهُۥ كَانَ + iki sıfat); 19:41 ile 19:56 BİREBİR aynı iki sıfatı taşıyor (صِدِّيقًۭا نَّبِيًّۭا). Sûre 18 ayrı ad taşıyor — okumanın en ad-yoğun sûresi.",
+  "olculen": {
+   "formul": 5,
+   "ayetler": [
+    16,
+    41,
+    51,
+    54,
+    56
+   ],
+   "birebir_tanitim": [
+    [
+     19,
+     41
+    ],
+    [
+     19,
+     56
+    ]
+   ],
+   "adli_aktor": 18
+  },
+  "test": "Sûre içi yapı formüllerinin envanteri (ٱذْكُرْ فِى ٱلْكِتَٰبِ, أَمَّا …, فَٱنطَلَقَا gibi): kaç sûre böyle bir iskelet taşıyor ve formül sayısı sûre uzunluğuyla ilişkili mi? 371 (Kehf'in beş üçlüsü) ile aynı aile.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 379,
+  "aday": "TAACCÜB KALIBI TERS SIRA VE TERS ÖZNEDE: 18:26 أَبْصِرْ بِهِۦ وَأَسْمِعْ (görme önce, özne O) ↔ 19:38 أَسْمِعْ بِهِمْ وَأَبْصِرْ (işitme önce, özne ONLAR). İki sûrede iki kez, hem sıra hem merci çevrilmiş. Ve سمع *(işitme)*/بصر *(görme)* çifti okumada beş konumda: verilen nimet (16:78) · sorulacak (17:36) · iptal (17:97) · taaccüb ×2 (18:26, 19:38) · tapılanın eksikliği (19:42).",
+  "olculen": {
+   "18:26": "بصر *(görme)*→سمع *(işitme)*, özne ilâhî",
+   "19:38": "سمع *(işitme)*→بصر *(görme)*, özne beşerî",
+   "cift_konum": 6
+  },
+  "test": "332/334 ile birleşik: سمع *(işitme)*/بصر *(görme)* çiftinin korpus envanteri, sıra (hangisi önce) ve özne sınıflandırması. Sıra sabit mi yoksa özneye göre mi değişiyor? Sabitse 18:26/19:38 çifti anormaldir.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 380,
+  "aday": "SÛRE 19'UN ENDER FÂSILA İKİZLERİ VE YARI-KÖPRÜLERİ. Sûre 19'un fâsıla kelimeleri taranınca 13 ayrı kelimenin korpusta TAM İKİ geçişi olduğu ve İKİSİNİN DE sûre 19'da bulunduğu görülüyor: وَلِيًّۭا *(velî)* 5↔45 · سَمِيًّۭا *(adaş)* 7↔65 · عِتِيًّۭا *(son sınır)* 8↔69 · وَعَشِيًّۭا *(ve akşam)* 11↔62 · صَبِيًّۭا *(çocuk)* 12↔29 · عَصِيًّۭا *(âsi)* 14↔44 · بَغِيًّۭا *(iffetsiz)* 20↔28 · مَّقْضِيًّۭا *(hükmedilmiş)* 21↔71 · عَلِيًّۭا *(yüce)* 50↔57 · جِثِيًّۭا *(diz çökmüş)* 68↔72 · عَهْدًۭا *(ahit)* 78↔87 · فَرْدًۭا *(tek başına)* 80↔95 · عَدًّۭا *(sayım)* 84↔94. Bunlardan BEŞİ anlatı yarısında (1-58) içsel, DÖRDÜ söylem yarısında (59-98) içsel, DÖRDÜ ise iki yarıyı BAĞLIYOR: 7↔65, 8↔69, 11↔62, 21↔71 — ve dört köprünün de söylem-ucu 19:62-71 aralığında, yani tek bir yirmi ayetlik dilimde. Anlatı-ucu ise dördünde de 19:7-21 aralığında, yani Zekeriyyâ–Meryem müjde bölümünde.",
+  "olculen": {
+   "ikiz_kelime": 13,
+   "anlati_ici": 5,
+   "soylem_ici": 4,
+   "yari_koprusu": 4,
+   "koprulerin_soylem_ucu": [
+    62,
+    65,
+    69,
+    71
+   ],
+   "koprulerin_anlati_ucu": [
+    7,
+    8,
+    11,
+    21
+   ],
+   "sure19_tek_gecisli_fasila": 37,
+   "sure19_fasila_A_sinifi": 89
+  },
+  "uyari": "ARANARAK BULUNDU — fâsıla kelimeleri kasten tarandı. Motive eden ayetler (19:62,65,69,71) kendi testinden dışlanmalı.",
+  "test": "Ön-kayıtlı: her sûre için 'korpusta tam iki geçişi olan ve ikisi de o sûrede bulunan fâsıla kelimesi' sayısı hesaplanır; sûre uzunluğu ve fâsıla sınıfı saflığı ile normalize edilir (sûre 19 fâsıla saflığı 89/98 A sınıfı — çok yüksek, ikiz üretimini kendiliğinden artırabilir). Asıl soru ikizlerin VARLIĞI değil, YARIYA GÖRE DAĞILIMI: köprülerin söylem-uçlarının tek bir 20 ayetlik dilimde kümelenmesi konum-eşli null altında beklenen mi? Null: aynı sûre içinde aynı sayıda ikiz çifti rastgele konumlara yerleştir, köprü-uçlarının maksimum 20-ayetlik pencere yoğunluğunu karşılaştır.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 381,
+  "aday": "BORÇ 5 DOĞRUDAN VAKASI — 19:9 ↔ 19:67 TEK BİÇİMBİRİM FARKI. مِن قَبْلُ وَلَمْ تَكُ شَيْـًۭٔا *(daha önce hiçbir şey değilken)* ile مِن قَبْلُ وَلَمْ يَكُ شَيْـًۭٔا korpusta yalnız bu iki yerde ve ikisi de sûre 19'da. Fark tek harf: تَ (2MS) → يَ (3MS). Öncesindeki fiil de aynı kökten ve aynı yönde değişiyor: خَلَقْتُكَ *(seni yarattım)* → خَلَقْنَٰهُ *(onu yarattık)*. `esit` alanı ikisinde de boş.",
+  "olculen": {
+   "korpus_gecis": 2,
+   "ikisi_de_sure": 19,
+   "aralik_ayet": 58,
+   "fark": "tek biçimbirim (şahıs)",
+   "esit_alani": "boş"
+  },
+  "test": "borç 5(a) ve 5(d) ile birleşik: kelime dizisi hizalaması + fark büyüklüğü ölçeği kurulduğunda bu çift ilk doğrulama vakası olacak. Ayrıca aynı önermenin iki söz edimine (teselli / delil) bağlanması: korpusta 'aynı ifade, farklı söz edimi' çiftlerinin envanteri.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 382,
+  "aday": "BORÇ 1 DOĞRULAMA SETİNE İKİ YENİ VAKA. MM (mef'ûl-i mutlak) kuralı bu blokta iki kez daha düştü: 19:75 فَلْيَمْدُدْ لَهُ ٱلرَّحْمَٰنُ مَدًّۭا *(Rahmân ona mühleti uzattıkça uzatsın)* — fiil ile mastar arasında iki kelime; 19:79 وَنَمُدُّ لَهُۥ مِنَ ٱلْعَذَابِ مَدًّۭا *(azabını uzattıkça uzatacağız)* — üç segment. İkisi de aynı kök (مدد *(uzatma, destekleme)*), aynı kalıp, aynı sûre, dört ayet arayla. Doğrulama seti artık: 17:11, 17:19, 17:63, 17:80 (×2), 17:91, 17:106, 17:111, 18:99, 18:100, 19:3, **19:75, 19:79**.",
+  "olculen": {
+   "yeni_vaka": 2,
+   "ayetler": [
+    "19:75",
+    "19:79"
+   ],
+   "araya_giren": [
+    2,
+    3
+   ],
+   "dogrulama_seti_toplam": 13
+  },
+  "test": "borç 1 onarımı: segment değil KELİME düzeyinde bitişiklik + pencere genişliği kalibrasyonu. Ölçülmüş mesafe dağılımı: 0 kelime→134 · 1→96 · 2→37 · 3→23.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 383,
+  "aday": "KELLA KURALINDA SAHTE POZİTİF — 19:49. fig alanı 19:49'a KELLA etiketi veriyor ama ayette كَلَّا *(hayır, asla)* yok; وَكُلًّۭا جَعَلْنَا نَبِيًّۭا *(her birini peygamber kıldık)* içindeki وَكُلًّۭا *(her birini)* hareke silindikten sonra كلا'ya düşüyor. Sûre 19'un gerçek KELLA'ları yalnız 19:79 ve 19:82.",
+  "olculen": {
+   "sure19_kella_etiketi": 3,
+   "gercek": 2,
+   "sahte": [
+    "19:49"
+   ]
+  },
+  "test": "KELLA kuralı korpus çapında taranmalı: كل *(hep, bütün)* kökünün mansûb tenvinli biçimleri (كُلًّا) ile كَلَّا ayrımı harekeye bağlı. Kaç KELLA etiketi bu yolla sahte? Kural harekeli metne veya POS etiketine bağlanmalı.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 384,
+  "aday": "ESMÂ BAĞLAM KURALINDA YENİ SAHTE POZİTİF — سَلام *(esenlik)* 19:62. لَّا يَسْمَعُونَ فِيهَا لَغْوًا إِلَّا سَلَٰمًۭا *(orada boş söz işitmezler, ancak selâm)* — burada سَلَٰم ilâhî isim değil, cennette işitilen selâmlama. esmâ alanı konum 6'da isim sayıyor. Borç 3'ün doğrulama setine ek: سَلام zaten listede, bu onun Meryem'deki somut vakası.",
+  "olculen": {
+   "ayet": "19:62",
+   "lemma": "سَلام",
+   "konum": 6,
+   "gercek_anlam": "esenlik, selâmlama"
+  },
+  "test": "borç 3: 'zamir + iki belirli sıfat' kalıbı (aday 283) ayırıcı olarak sınanacak. سَلام için ek ölçüt: إِلَّا *(ancak)* sonrası mansûb tenvinli konum + işitme fiili bağlamı.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 385,
+  "aday": "İLTİFÂT KURALI ORTAK ARKA-PLAN ZAMİRİ YÜZÜNDEN KÖR — 19:71. Ayet 19:70'te şahıs kümesi {1P, 3MP, 3FS}, 19:71'de {2MP, 3FS, 3MS, 2MS}. Gerçek geçiş 3. şahıstan doğrudan hitaba (وَإِن مِّنكُمْ *(içinizden)*), üstelik aynı ayet içinde 2MP'den 2MS'ye de geçiyor (رَبِّكَ *(Rabbin)*). Ama iki küme 3FS'te (هَا *(o dişil = cehennem)*) kesiştiği için 'ayrık küme' koşulu sağlanmıyor ve ilt=0 kalıyor.",
+  "olculen": {
+   "ayet": "19:71",
+   "onceki_kume": [
+    "1P",
+    "3MP",
+    "3FS"
+   ],
+   "bu_kume": [
+    "2MP",
+    "3FS",
+    "3MS",
+    "2MS"
+   ],
+   "kesisim": [
+    "3FS"
+   ],
+   "ilt": 0
+  },
+  "test": "iltifât kuralına iki ek ölçüt: (a) BASKIN şahıs değişimi (yalnız ayrıklık değil), (b) ayet-içi şahıs geçişi. Ayrıca arka-plan zamirlerinin (nesneye gönderen 3FS/3MS) küme dışında tutulması. Korpusta kaç iltifât bu yolla kaçıyor?",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 386,
+  "aday": "QASEM KURALI DOĞRU POZİTİF — 19:68 فَوَرَبِّكَ *(Rabbine yemin olsun)*. Yemin vâvı + mecrur isim kalıbı doğru yakalanmış; sûre 19'un tek yemini ve blokun vurgu tepesi (EMPH ×4). Borç 2'nin reçetesindeki 'yemin harfleri و/تَ/لَ + lafız|GEN isim' kanadını destekleyen olumlu vaka.",
+  "olculen": {
+   "ayet": "19:68",
+   "yemin_harfi": "و",
+   "mecrur": "رَبّ",
+   "emph": 4,
+   "sure19_qasem_sayisi": 1
+  },
+  "test": "borç 2 onarımı: قسم *(paylaştırma; yemin)* bab IV ayrımı + yemin harfi kanadı birlikte. Bu vaka onarım sonrası KORUNMALI (yanlış negatife dönmemeli).",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 387,
+  "aday": "18:46 ↔ 19:76 FORMÜLÜNÜN KARŞI-TERİMİ İKİ SÛREDE TERS SIRADA. Aynı formül (ٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًۭا وَخَيْرٌۭ *(kalıcı iyi işler Rabbinin katında sevapça daha hayırlı ve daha iyidir)*) korpusta iki kez, yalnız son kelimesi farklı: 18:46 أَمَلًۭا *(ümit)*, 19:76 مَّرَدًّۭا *(varış, dönüş yeri)*. Formülün karşısına konan dünyevî çift de iki yerde aynı ama KONUMU ters: 18:46'da formülden ÖNCE (ٱلْمَالُ وَٱلْبَنُونَ *(mal ve oğullar)*, aynı ayette), 19:77'de formülden SONRA (مَالًۭا وَوَلَدًا *(mal ve çocuk)*, bir sonraki ayette).",
+  "olculen": {
+   "formul_gecis": 2,
+   "farkli_kelime": 1,
+   "karsi_terim_18": "18:46 önce",
+   "karsi_terim_19": "19:77 sonra",
+   "xref_ucgen_sayisi": 5
+  },
+  "test": "borç 5(e) ile birleşik (kalıp birleştirme): tekrarlanan formüllerin ÇEVRESİNDEKİ bağlam öğelerinin konumu sabit mi? Envanter: korpusta iki-üç kez geçen uzun formüller + her geçişte komşu ayetlerdeki ortak kök kümeleri.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 388,
+  "aday": "AYNI AYETTE BİR KÖKÜN İKİ AYRI ANLAMDA GEÇMESİ — blokta sekiz ayet arayla iki vaka. 19:65: سمو *(ad; gök)* hem ٱلسَّمَٰوَٰت *(gökler)* hem سَمِىّ *(adaş)*. 19:73: أيي *(âyet, işaret)* hem ءَايَٰت *(âyetler)* hem أَىّ *(hangi)*. İkisi de `ikile` alanında 'kök ikilemesi' olarak sayılıyor, ama ikileme burada SES tekrarı değil ANLAM ÇATALLANMASI.",
+  "olculen": {
+   "vaka": 2,
+   "ayetler": [
+    "19:65",
+    "19:73"
+   ],
+   "kokler": [
+    "سمو *(ad; gök)*",
+    "أيي *(âyet, işaret)*"
+   ],
+   "ikile_alani": "ikisini de sayıyor"
+  },
+  "test": "`ikile` alanı iki sınıfa ayrılmalı: (a) aynı anlamda tekrar (pekiştirme), (b) farklı anlamda tekrar (cinâs). Ayrım kavram() üzerinden kurulabilir. Korpusta (b) kaç ayette var ve fâsıla/simetri alanlarıyla ilişkili mi?",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 389,
+  "aday": "DENETİM ARACININ KAPSAM AÇIĞI — turkce_denetim.py yalnız okuma_metni.json'u tarıyor. OKUMA_STANDARDI'nın 2026-08-20 maddesi kuralın kapsamını 'ayet ölçüm satırları, mercek metinleri, dikey okuma özetleri, aday_bulgular kayıtları ve okuma_baglantilari notları' diye tanımlıyor; betik ise yalnız birincisini deniyor. Bu blokta elle yapılan tarama okuma_baglantilari.json + aday_bulgular.json içinde 173 karşılıksız kök anması buluyor (6'sı bu oturumun Y_meryem kayıtlarındaydı, düzeltildi → 167 kaldı). İki kaynak: (a) yapısal `olculen` alanları hiç denetlenmemiş, (b) kok_turkce.json bu oturumda 274→302 köke çıktı, yeni 28 kök geçmiş kayıtlarda geriye dönük açık yarattı (okuma_metni'ndeki 12 vaka onarıldı, öteki iki dosyadakiler onarılmadı).",
+  "olculen": {
+   "denetlenen_dosya": 1,
+   "kural_kapsamindaki_dosya": 3,
+   "elle_bulunan_ihlal": 173,
+   "bu_oturumda_yazilan": 6,
+   "kalan": 167,
+   "kok_turkce_kapsam_once": 274,
+   "kok_turkce_kapsam_sonra": 302,
+   "okuma_metni_geriye_donuk_onarilan": 12
+  },
+  "not": "Okuma sırasında ölçüm/denetim aracı DEĞİŞTİRİLMEDİ — borç olarak yazıldı.",
+  "test": "Tur sonunda: turkce_denetim.py'ye dosya kapsamı eklenir (özyinelemeli JSON gezinme, string yaprakları denetlenir), 171 vaka onarılır. Ayrıca kok_turkce.json her genişlediğinde tüm kalıcılık dosyalarının yeniden denetlenmesi bir adım olarak sabitlenmeli.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 390,
+  "aday": "BORÇ 3'ÜN EN YOĞUN VAKASI — MERYEM'İN ESMÂ ENVANTERİ: 31 etiketin 15'i SAHTE, oranı %48. Sûre 19'un esmâ alanı 31 etiket veriyor; 16'sı رَحْمٰن *(rahmet, merhamet)* (hepsi gerçek), kalan 15'inin TAMAMI sahte pozitif: سَلام *(esenlik)* 19:15/33/47/62 (üçü selâmlama formülü, biri cennette işitilen söz) · وَلِيّ *(dost, velî)* 19:5 (ٱلْمَوَٰلِى *(mîrasçı yakınlar)* — LEMMA hatası, مَوْلَى çoğulu وَلِيّ'ye eşleşmiş) ve 19:45 (şeytanın dostu) · بَرّ *(iyilik)* 19:14/32 (anne babaya iyi davranan) · جَبّار *(zorba)* 19:14/32 (zorba insan) · أَحَد *(bir, tek)* 19:26/98 ('hiç kimse') · عَلِيّ *(yüce)* 19:50 (لِسَانَ صِدْقٍ عَلِيًّۭا *(yüce bir doğruluk dili)*) ve 19:57 (مَكَانًا عَلِيًّا *(yüce bir mekân)*) · مُبِين *(apaçık)* 19:38 (ضَلَٰلٍۢ مُّبِينٍ *(apaçık sapkınlık)*). Ayırıcı belirti: 15 sahte etiketin 13'ü BELİRSİZ (tenvinli), biri (19:33 ٱلسَّلَٰمُ) belirli ama selâmlama formülünde, biri (19:5) lemma eşleşme hatası. Buna karşılık 16 رَحْمٰن geçişinin hepsi ٱلرَّحْمَٰن ya da لِلرَّحْمَٰن — belirli.",
+  "olculen": {
+   "toplam_etiket": 31,
+   "Rahman": 16,
+   "diger": 15,
+   "sahte": 15,
+   "sahte_orani": 0.48,
+   "belirsiz_sahte": 13,
+   "belirli_sahte": 1,
+   "lemma_hatasi": 1
+  },
+  "test": "borç 3: belirlilik (DET öneki ya da لِ+DET) ayırıcı olarak sınanacak — korpus çapında esmâ etiketlerinin kaçı belirsiz ve bu belirsizler ne oranda sahte? Ayrıca 19:5 ayrı bir hata sınıfı: مَوْلَى/مَوَٰلِى lemma kümesinin وَلِيّ'ye karışması — esma_listesi.json'un lemma anahtarları korpustan yeniden üretilmeli (LEMMA ANAHTARI KURALI).",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 391,
+  "aday": "BORÇ 1 — MERYEM TEK BAŞINA ÜÇ MEKANİZMAYI DA VE MESAFE MERDİVENİNİ VERİYOR. Sûre 19'da beş MM kaçağı, mesafe sırasıyla: **0 kelime** 19:83 تَؤُزُّهُمْ أَزًّۭا *(kışkırttıkça kışkırtırlar)* ve 19:94 عَدَّهُمْ عَدًّۭا *(onları saydı, tek tek saydı)* — araya YALNIZ zamir eki segmenti giriyor, mekanizma (b) · **1 kelime** 19:84 نَعُدُّ لَهُمْ عَدًّۭا *(onlar için sayıp duruyoruz)*, mekanizma (c) · **2 kelime** 19:75 فَلْيَمْدُدْ لَهُ ٱلرَّحْمَٰنُ مَدًّۭا · **3 kelime** 19:79 نَمُدُّ لَهُۥ مِنَ ٱلْعَذَابِ مَدًّۭا. Beşi de fig alanında MM etiketi almadı. 19:83 ve 19:94 en sıkı testler: kelime düzeyine geçiş tek başına bunları çözmeli.",
+  "olculen": {
+   "yeni_vaka": 5,
+   "mesafe_0": [
+    "19:83",
+    "19:94"
+   ],
+   "mesafe_1": [
+    "19:84"
+   ],
+   "mesafe_2": [
+    "19:75"
+   ],
+   "mesafe_3": [
+    "19:79"
+   ],
+   "dogrulama_seti_toplam": 16,
+   "morfoloji_kaniti": "19:83:8 = تَؤُزُّ(V) + هُمْ(PRON SUFF), 19:83:9 = أَزًّا(N masdar) — kelime indisleri ardışık, segment indisleri değil"
+  },
+  "test": "borç 1 onarımı kelime düzeyinde yapılınca mesafe-0 vakaları (19:83, 19:94) tek başına düzelmeli; 1-3 kelime aralığı pencere kalibrasyonu gerektiriyor. Ölçülmüş korpus dağılımı: 0→134 · 1→96 · 2→37 · 3→23.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 392,
+  "aday": "SÛRE 19'UN HAPAKS DAĞILIMI SON BÖLÜMDE KÜMELENİYOR VE HEPSİ FÂSILA KONUMUNDA. Sûrede dokuz hapaks var: 19:4 شعل *(alevlenme)* · 19:13 حنن *(şefkat)* · 19:23 مخض *(doğum sancısı)* · 19:71 حتم *(kesinleşmiş hüküm)* · 19:82 ضدد *(karşıtlık)* · 19:85 وفد *(konuk heyeti)* · 19:89 أدد *(iğrenç, ağır)* · 19:90 هدد *(yıkılıp çökme)* · 19:98 ركز *(fısıltı)*. Beşi son 18 ayette (19:81-98), yani sûrenin %18'lik son diliminde. Ve dokuzunun tamamı ayetin SON kelimesi, yani fâsıla konumunda.",
+  "olculen": {
+   "hapaks": 9,
+   "son_18_ayette": 5,
+   "son_dilim_orani": 0.18,
+   "fasila_konumunda": 9,
+   "sure_fasila_safligi": "89/98 A sınıfı"
+  },
+  "uyari": "ARANARAK BULUNDU — hapaks konumları kasten tarandı.",
+  "test": "Ön-kayıtlı, iki ayrı soru: (a) hapaksların fâsıla konumunda olması korpus çapında beklenenden yüksek mi? Null: her hapaksı bulunduğu ayet içinde rastgele konuma yerleştir (konum-eşli). Kafiye zorunluluğu ender kelime çekebileceği için bu bir MEKANİZMA hipotezi, süs değil. (b) Sûre-içi kümelenme: 380 ile aynı aile — sûre sonuna doğru artış korpusta genel bir eğilim mi?",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 393,
+  "aday": "MERYEM'İN EKSENİ ALLAH LAFZI DEĞİL RAHMÂN. Sûre 19: 961 kelime, Allah lafzı 8 (yoğunluk 0.0083 — korpus ortalaması 0.0349'un dörtte biri), Rab 23 (0.0239 — korpus 0.0127'nin neredeyse iki katı), رَحْمٰن 16. Allah lafzı sekiz ayette (30, 35, 36, 48, 49, 58, 76, 81) ve bunların çoğu İsâ polemiği ile put reddi bağlamında. Buna karşılık رَحْمٰن sûrenin tamamına yayılmış ve son bölümde dört ayette üst üste (88, 91, 92, 93).",
+  "olculen": {
+   "kelime": 961,
+   "Allah": 8,
+   "Allah_yogunluk": 0.0083,
+   "korpus_ort": 0.0349,
+   "Rab": 23,
+   "Rab_yogunluk": 0.0239,
+   "korpus_ort_rab": 0.0127,
+   "Rahman": 16,
+   "Allah_ayetleri": [
+    30,
+    35,
+    36,
+    48,
+    49,
+    58,
+    76,
+    81
+   ]
+  },
+  "test": "Ön-kayıtlı ölçüt 1 (eksen) kapsamında: sûre başına Allah/Rab/Rahmân üçlüsünün profili. Meryem bir uç değer mi, yoksa Rahmân-yoğun sûreler (19, 43, 55, 67) ayrı bir sınıf mı? Rahmân sayımı esmâ alanından geliyor ve o alan sûre 19'da %48 hatalı (aday 390) — ancak رَحْمٰن kaleminde hata YOK, o yüzden bu ölçüm ayakta.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 394,
+  "aday": "SÛRE 19'UN İKİ YARISI KAPANIŞTA ADLANDIRILIYOR. 19:97 sûrenin işlevini iki yönlü tanımlıyor: لِتُبَشِّرَ بِهِ ٱلْمُتَّقِينَ *(takvâ sahiplerini müjdeleyesin)* + وَتُنذِرَ بِهِۦ قَوْمًۭا لُّدًّۭا *(inatçı bir topluluğu uyarasın)*. Sûrenin yapısı da bu ikiye bölünmüş: 1-58 altı adlı peygamber anlatısı (müjde dizisi — Zekeriyyâ-Yahyâ, Meryem-İsâ, İbrâhîm, Mûsâ, İsmâîl, İdrîs) · 59-98 uyarı. Kafiye de bölünmeyi izliyor: tek sapma bölgesi 19:34-40 (N sınıfı, yedi ayet) tam da anlatı ile söylem arasındaki İsâ polemiği. Ve çerçeve duyulabilirlik ekseninde kapanıyor: 19:3 نِدَآءً خَفِيًّۭا *(gizli çağrı)* ↔ 19:98 رِكْزًۭا *(fısıltı)*, ikisi de korpusta tek geçişli.",
+  "olculen": {
+   "anlati": "1-58",
+   "soylem": "59-98",
+   "adli_peygamber": 6,
+   "kafiye_sapma_bolgesi": "34-40",
+   "kafiye_A": 89,
+   "kafiye_N": 7,
+   "cerceve_kelimeleri": [
+    "خَفِيًّۭا",
+    "رِكْزًۭا"
+   ],
+   "ikisi_de_korpus_hapaks_fasila": true
+  },
+  "uyari": "Yapı tespiti YORUM katmanındadır; ölçülen kısım kafiye dağılımı, adlı aktör sayımı ve iki çerçeve kelimesinin korpus sıklığıdır.",
+  "test": "378 (ٱذْكُرْ فِى ٱلْكِتَٰبِ formülü) ve 371 (Kehf'in beş üçlüsü) ile aynı aile: sûre-içi yapı formüllerinin envanteri. Ek soru: kafiye sınıfı sapma bölgeleri sûre-içi bölüm sınırlarıyla örtüşüyor mu? Bu ölçülebilir ve borç 4 (kafiye kırığı kuralı) ile doğrudan bağlantılı — şu anki kural yalnız önceki ayete bakıyor, blok sınırını göremiyor.",
+  "_grup": "Y_meryem"
+ },
+ {
+  "no": 395,
+  "aday": "SÜRE PROFİLİ METNE BAĞLI, PERDE VE ŞİDDET DAHA GEVŞEK BAĞLI. Rahmân (55) tek kārî = Husarî (murattal), ayet-ayet kayıt (everyayah, 78/78). Nakarat (n=31, harfi harfine aynı metin, mora=31, tek ritim_kod) ile kontrol ayetleri (n=46, 55:1 hariç) mora başına süre CV'si karşılaştırıldı: CV(nakarat)=0,0364 · CV(kontrol)=0,1395 · oran=0,261 · p<0,0001 (10.000 permütasyon, tek yönlü). Aynı ölçüm F0 için oran=0,577 p=0,016 · RMS için oran=0,583 p=0,0006. Yorum SINIRI: sıralama süre < perde/şiddet, yani metnin en sıkı buyurduğu boyut süre. Ön-kayıt ölçümden ÖNCE yazıldı (ON_KAYIT_nakarat.md), sanity kontrolü (31 nakaratın mora ve ritim_kod tekliği) geçti.",
+  "sinir": "TEK KĀRÎ — genellenemez. Kārî: Husarî (murattal). Nakarat ile kontrol arasında konum eşleşmesi kabaca sağlanıyor ama tam değil. mp3 kayıplı sıkıştırma (süre/F0 için sorunsuz, tını için değil). Bonferroni öncesi.",
+  "dosya": "bulgular/bulgu_nakarat_prozodi.json",
+  "_grup": "Z_ses_prozodi"
+ },
+ {
+  "no": 396,
+  "aday": "NAKARAT SÜRÜKLENMESİ (POST-HOC, KEŞİF). Rahmân'ın 31 nakarat tekrarında süre, tekrar sırasıyla birlikte artıyor: eğim +0,022 sn/tekrar, r=+0,49. F0'da aynı yönde zayıf eğilim: +0,387 Hz/tekrar, r=+0,25. İlk beş tekrar 10,48–11,06 sn, son beş 10,83–11,60 sn.",
+  "sinir": "POST-HOC — hipotez ölçümden sonra doğdu, kendi verisiyle test edilemez. Tek kārî (Husarî, murattal), tek sûre. Sınanacaksa BAĞIMSIZ kārî/sûre gerekir (aday: Şuarâ 26, 6 nakarat kümesi).",
+  "dosya": "bulgular/bulgu_nakarat_prozodi.json",
+  "_grup": "Z_ses_prozodi"
+ },
+ {
+  "no": 397,
+  "aday": "KAFİYE SINIFI İLE FÂSILA TİPİ BÜYÜK ÖLÇÜDE AYNI ŞEYİ ÖLÇÜYOR. defter.json fs[2] × kuran_veri.json fasila_tipi çapraz tablosu: N sınıfı 3722/3774 ârız (%98,6) · A sınıfı 1133/1161 açık (%97,6). AYRIŞAN TEK SINIF R: 335 ârız / 115 çarpık. H sınıfı ağırlıkla çarpık (120/169) + ıvaz'ın 9'u burada. Sonuç: iki alan bağımsız katman değil; kadans ile kafiye harfini ayırmak isteyen her tasarım R sınıfını kullanmalı.",
+  "sinir": "Betimsel çapraz tablo, test değil. fs alanı defter.py'nin sınıflandırmasına, fasila_tipi kuran_veri.json'a bağlı — iki bağımsız üretim, ama ikisi de aynı metinden.",
+  "dosya": "ciktilar/kafiye_seslendirme/kafiye_setleri.json",
+  "_grup": "Z_ses_prozodi"
+ },
+ {
+  "no": 398,
+  "aday": "ELLE YAZILMIŞ ARAPÇA ANAHTARLAR SİSTEMATİK OLARAK BOZULUYOR — ÜÇ AYRI MEKANİZMA. varlik_katalog.py'nin 91 kayıtlık KATALOG listesi denetlendi: 9 kayıt sessizce sıfır dönüyor. (1) Latin karakter sızması: قدr son harfi U+0072 (1 kayıt, 132 geçiş kaybı). (2) bare elif ا yerine hemzeli elif أ olması gereken yerde: امن/ارض/امر + ياجوج|ماجوج deseni (4 kayıt, 1.588 geçiş + 2 ayet). (3) hareke SIRASI: Eyyûb أَيُّوب'ta shadda ile damme sırası korpusun tersi — aynı 7 kod noktası, farklı sıra, NFC eşitliyor (1 kayıt). Ayrıca 3 kayıt (Tûr, نَحْل, هُدْهُد) korpusta PN etiketli değil: katalog kararı ile morfoloji kararı çelişiyor. Bu bir bulgu değil VERİ BÜTÜNLÜĞÜ TESPİTİ — aynı denetim kok_anlam_tablosu.json, kok_anlam_istisna.json, kavram_katalogu.json ve kok_turkce.json'a uygulanmalı.",
+  "sinir": "Tek dosya denetlendi. Diğer elle yazılmış anahtar dosyaları HENÜZ denetlenmedi — kapsam bilinmiyor. Düzeltme tur sonuna ertelendi (araç değiştirme yasağı).",
+  "dosya": "notlar/YAPILACAKLAR.md — VARLIK KATALOĞU DENETİMİ bölümü",
+  "_grup": "Z_ses_prozodi"
+ },
+ {
+  "no": 399,
+  "aday": "zaman_of() KÖK KÜMELERİ EKSİK ÇALIŞIYOR — 18/34 ANAHTAR TUTMUYOR. varlik_makinesi.py sat.48-50 ve kavram_arac.py sat.46-48 (kopyalı) GECMIS/GELECEK/SIMDI kümeleri. Ölçülen kayıp: ءمن → أمن 879 · ايي → أيي 597 · اخر → أخر 250 · امر → أمر 248 = 1.974 geçiş, dördü de hamzesiz elif. Kaybedilenler SIMDI kümesinin en yüksek frekanslı üyeleri. Ayrıca 14 anahtar (نوح/ابر/موسي/فرعن/عاد/لوط/ارسل/نار/ساع/تقو/ثمد/قيم…) korpusta kök olarak hiç yok — özel/cins isim, kök ile lemma karıştırılmış. ETKİ: varlik_katalog.json'daki 40 kavramın zaman profili eksik veriyle üretilmiş; bu alana dayanan çıkarımlar düzeltmeden kullanılamaz. TARİH KANITI: varlik_katalog.py 5 Ağustos'ta geldi, hiç değişmedi; turkce_denetim.py 21 Ağustos'ta yazıldı. Bozulma denetim öncesi dönemin ürünü.",
+  "sinir": "Bu bir BULGU DEĞİL, veri bütünlüğü tespiti. Betiğin düzeltme önerileri (ثمد → أمد, قيم → أيم) YANLIŞ, elle doğrulanacak. Düzeltme tur sonuna ertelendi (araç değiştirme yasağı).",
+  "dosya": "betikler/anahtar_denetim.py — notlar/YAPILACAKLAR.md ANAHTAR DENETİMİ bölümü",
+  "_grup": "Z_ses_prozodi"
+ },
+ {
+  "no": 400,
+  "aday": "TÂHÂ OKUMANIN EN RAB-BASKIN SÛRESİ: Allah lafzı 6 (0.0045 = korpusun 0.13x), Rab 27 (0.0202 = 1.59x), A/R = 0.22. Önceki en düşükler: Meryem 0.35, Kehf 0.30. Üç sûre art arda ve üçü de aynı yönde.",
+  "olculen": {
+   "allah": 6,
+   "rab": 27,
+   "a_r": 0.22,
+   "allah_yog": 0.0045,
+   "rab_yog": 0.0202,
+   "kelime": 1335,
+   "onceki": {
+    "kehf": 0.3,
+    "meryem": 0.35
+   }
+  },
+  "test": "Sûre bazında A/R oranının korpus dağılımı; 18-19-20 ardışıklığı rastlantı mı? Mushaf sırasında üç ardışık sûrenin dağılımın alt kuyruğunda toplanma olasılığı — permütasyon. Kıssa yoğunluğu ve Mekkî/Medenî kontrol değişkeni. KONUM-EŞLİ NULL zorunlu.",
+  "_grup": "AA_taha"
+ },
+ {
+  "no": 401,
+  "aday": "ÜST ÜSTE ÜÇ MÜHÜRSÜZ SÛRE (373 genişledi): Kehf(18), Meryem(19) ve Tâhâ(20) — üçünde de esmâ mühür çifti SIFIR. Tâhâ'nın 13 esmâ tokenının hiçbiri fâsılada değil, hepsi cümle içi. Karşılaştırma: Nahl 8 mühür, İsrâ 5, Hicr 3.",
+  "olculen": {
+   "kehf": 0,
+   "meryem": 0,
+   "taha": 0,
+   "taha_esma_token": 13,
+   "taha_esma_ayet": 12,
+   "taha_rab_kat": 1.59,
+   "nahl": 8,
+   "isra": 5,
+   "hicr": 3
+  },
+  "test": "373'ün genişletilmiş hâli. Korpus çapında mühürsüz sûrelerin tam envanteri; ardışık üçlünün olasılığı. Mühür sayısı ile Rab yoğunluğu arasındaki ters ilişki hipotezi (373) bu üçüncü veri noktasıyla test edilecek — Tâhâ'nın Rab katı 1.59, Kehf/Meryem'in 1.90/1.89'undan DÜŞÜK, yani ilişki tek yönlü değil.",
+  "_grup": "AA_taha"
+ },
+ {
+  "no": 402,
+  "aday": "TÂHÂ'DA 46 AYETLİK ALLAH-SESSİZLİĞİ (20:15-60), Mûsâ kıssasının gövdesiyle örtüşüyor. Allah lafzı yalnız 6 ayette: 8, 14, 61, 73, 98, 114. Diğer boşluklar 24 (74-97), 21 (115-135), 15 (99-113), 11 (62-72).",
+  "olculen": {
+   "allah_ayetleri": [
+    8,
+    14,
+    61,
+    73,
+    98,
+    114
+   ],
+   "en_uzun_bosluk": [
+    15,
+    60,
+    46
+   ],
+   "diger": [
+    [
+     74,
+     97,
+     24
+    ],
+    [
+     115,
+     135,
+     21
+    ],
+    [
+     99,
+     113,
+     15
+    ],
+    [
+     62,
+     72,
+     11
+    ]
+   ],
+   "sure_ayet": 135
+  },
+  "test": "Allah-sessizliği uzunluklarının korpus dağılımı; 46 ayet nerede duruyor? Ve sessizliğin anlatı bölütüyle örtüşmesi — bu bir GENRE etkisi mi (kıssa anlatısında lafız seyrelir) yoksa sûreye özgü mü? UYARI: Allah-mesafesi gradyanı bir kez tam bu karışıklıktan geri çekildi; test anlatı/anlatı-dışı ayrımını kontrol etmeden kurulamaz.",
+  "_grup": "AA_taha"
+ },
+ {
+  "no": 403,
+  "aday": "ARANARAK BULUNDU — YER ÖNCE, GÖK SONRA: أرض (yer) ve سمو (gök) aynı ayette geçtiğinde korpusta 203 kez gök önce, 21 kez YER önce. O 21'in ikisi Tâhâ'da: 20:4 (ٱلْأَرْضَ وَٱلسَّمَٰوَٰتِ ٱلْعُلَى) ve 20:53. Tam liste: 2:22, 2:29, 3:5, 5:17, 6:6, 6:35, 10:61, 11:44, 14:38, 14:48, 17:95, 20:4, 20:53, 22:65, 29:22, 34:2, 35:40, 35:44, 39:67, 40:64, 46:4.",
+  "olculen": {
+   "sema_once": 203,
+   "arz_once": 21,
+   "toplam": 224,
+   "oran": 0.094,
+   "arz_once_liste": [
+    [
+     2,
+     22
+    ],
+    [
+     2,
+     29
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     17
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     35
+    ],
+    [
+     10,
+     61
+    ],
+    [
+     11,
+     44
+    ],
+    [
+     14,
+     38
+    ],
+    [
+     14,
+     48
+    ],
+    [
+     17,
+     95
+    ],
+    [
+     20,
+     4
+    ],
+    [
+     20,
+     53
+    ],
+    [
+     22,
+     65
+    ],
+    [
+     29,
+     22
+    ],
+    [
+     34,
+     2
+    ],
+    [
+     35,
+     40
+    ],
+    [
+     35,
+     44
+    ],
+    [
+     39,
+     67
+    ],
+    [
+     40,
+     64
+    ],
+    [
+     46,
+     4
+    ]
+   ]
+  },
+  "test": "ARANARAK BULUNDU — 20:4 motive eden ayettir ve testten DIŞLANACAK. Soru: 21 yer-önce ayetin ortak bir sözdizimsel/anlamsal özelliği var mı (mecrur konum, fiilin türü, sıfatın hangi ada bağlandığı)? Kalan 20 ayet üzerinde kurulacak.",
+  "_grup": "AA_taha"
+ }
+]

@@ -1,0 +1,1291 @@
+[
+ {
+  "no": 984,
+  "aday": "★★ FÂSILA: SÛRE 33'ÜN 73 AYETİNİN 72'Sİ A SINIFI, TEK İSTİSNA 33:4 (es-sebîl). Aynı lemma 33:67'de uzatma elifiyle (es-sebîlâ) ayet sonunda.",
+  "olculen": {
+   "sure_73": {
+    "A": 72,
+    "ل": 1
+   },
+   "istisna": "33:4",
+   "ayni_lemma_elifli": "33:67",
+   "kaynak": "defter fs alanı, TAM SAYIM"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 33 okuması — okurken fark edildi, sonra sayıldı",
+  "etiket": "okuma gözlemi",
+  "test_notu": "Korpus çapında: aynı lemmanın aynı sûrede hem elifli hem elifsiz fâsıla olduğu kaç vaka var? Sayılmadan iddia kurulmaz.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 985,
+  "aday": "★★★ ÖN-KAYIT §4.3 MÜHÜR TANIMI KONUM SÜZGECİ UYGULAMIYOR — son-üç içerik lemmasında esmâ lemması varsa mühür sayılıyor; göndergenin Allah olup olmadığına bakılmıyor.",
+  "olculen": {
+   "sure_33_1_20": {
+    "muhur_43": 7,
+    "gecerli": 5,
+    "yanlis": 2
+   },
+   "yanlis": {
+    "33:11": "mü'min (insanlar)",
+    "33:17": "velî + nasîr ÇİFT ('Allah'tan başka')"
+   },
+   "blok": {
+    "1-10": "5/5 geçerli",
+    "11-20": "0/2 geçerli"
+   },
+   "sinif_etkisi": "33:11 e_oto ile E sınıfı, e_el ile 0 sınıfı",
+   "sinama_kumesine_ek": [
+    "33:6 mü'min ×2 + velî",
+    "33:11 mü'min",
+    "33:17 velî + nasîr"
+   ],
+   "kaynak": "esma_kayit.json + esma_el.py"
+  },
+  "guncelleme_21_30": {
+   "sure_33_1_30": {
+    "muhur_43": 11,
+    "gecerli": 8,
+    "yanlis": 3
+   },
+   "blok_21_30": "4 mühür, 3 geçerli; yanlış: 33:21 âhir (âhiret günü)",
+   "kaynak": "blok_bilanco.py"
+  },
+  "guncelleme_31_40": {
+   "sure_33_1_40": {
+    "muhur_43": 16,
+    "gecerli": 11,
+    "yanlis": 5
+   },
+   "blok_31_40": "5 mühür, 3 geçerli; yanlış: 33:31 kerîm (rızık), 33:36 mübîn (sapıklık)",
+   "E_sinifi": {
+    "oto": [
+     "33:11",
+     "33:32"
+    ],
+    "el": [],
+    "not": "sûre 33'te 40 ayette E sınıfının ikisi de esmâ yanlış pozitifinden; okuyucu kararıyla E sınıfı BOŞ"
+   }
+  },
+  "guncelleme_41_50": {
+   "sure_33_1_50": {
+    "muhur_43": 21,
+    "gecerli": 14,
+    "yanlis": 7
+   },
+   "blok_41_50": "5 mühür, 3 geçerli; yanlış: 33:44 selâm+kerîm (ÇİFT), 33:47 kebîr",
+   "cift_ve_ton_kirliligi": "33:43 tek gerçek esmâ (rahîm) ama son-üçteki nûr ve mü'min yüzünden 'ÇİFT' ve ton 'karma' — cift/ton alanları da e_el üzerinden tanımlanmalı",
+   "E_sinifi": {
+    "oto": [
+     "33:11",
+     "33:32",
+     "33:43",
+     "33:44"
+    ],
+    "el": [
+     "33:43"
+    ],
+    "not": "50 ayette okuyucu kararıyla tek E: 33:43 (özne zamir, rahîm yüklem)"
+   }
+  },
+  "guncelleme_51_60": {
+   "sure_33_1_60": {
+    "muhur_43": 28,
+    "gecerli": 19,
+    "yanlis": 9
+   },
+   "blok_51_60": "7 mühür, 5 geçerli; yanlış: 33:57 âhir, 33:58 mübîn",
+   "E_sinifi": {
+    "oto_ek": [
+     "33:58"
+    ],
+    "el_ek": [],
+    "sure_33_1_60_el": [
+     "33:43"
+    ]
+   }
+  },
+  "guncelleme_61_70": {
+   "sure_33_1_70": {
+    "muhur_43": 31,
+    "gecerli": 19,
+    "yanlis": 12
+   },
+   "blok_61_70": "3 mühür, 0 geçerli: 33:63 karîb, 33:65 velî+nasîr (ÇİFT), 33:68 kebîr",
+   "R_sinifi": [
+    "33:67",
+    "33:68"
+   ],
+   "E_sinifi": {
+    "oto_ek": [
+     "33:65"
+    ],
+    "sure_33_1_70_el": [
+     "33:43"
+    ]
+   }
+  },
+  "guncelleme_sure_sonu": {
+   "sure_33": {
+    "muhur_43": 32,
+    "gecerli": 20,
+    "yanlis": 12,
+    "yanlis_ayet": [
+     11,
+     17,
+     21,
+     31,
+     36,
+     44,
+     47,
+     57,
+     58,
+     63,
+     65,
+     68
+    ]
+   },
+   "E_sinifi": {
+    "oto": 6,
+    "el": 1
+   },
+   "esma_token": {
+    "oto": 65,
+    "ilahi": 29
+   },
+   "kaynak": "ahzab_kapanis.py → esma_kayit.json _profil_33"
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "esmâ kaydı, sûre 33",
+  "etiket": "ön-kayıt dondurma öncesi karar noktası (4)",
+  "test_notu": "Karar: mühür ve sınıf e_oto üzerinden mi e_el üzerinden mi tanımlanır? Dondurma §9 doldurulmadan kapanmalı. Sonuca bakılmadan karar verilmeli.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 987,
+  "aday": "★★★ KÖK GLOSSU KÖKÜN BASKIN ANLAMINI TAŞIMIYOR — belâ 'eskiyip yıpranma' (baskın anlam sınama), devr 'yurt, ev' (33:19 dönmek), velî 'dost, veli' (33:15 arka çevirmek).",
+  "olculen": {
+   "bela": {
+    "gloss": "eskiyip yıpranma",
+    "envanter": "sınama lemmaları baskın; yıpranma lemması 2 kez"
+   },
+   "devr": {
+    "gloss": "yurt, ev",
+    "33:19": "dönmek (fiil)"
+   },
+   "veli": {
+    "gloss": "dost, veli; velâyet",
+    "envanter": "tevellâ 78 · vellâ 30 (çevirmek/yüz çevirmek)"
+   },
+   "blok": "33:11-20"
+  },
+  "guncelleme_51_60": {
+   "hayy": {
+    "gloss": "diri olma, hayat",
+    "tasimayan": "istihyâ (utanmak; envanterde 9+1) — 33:53 ×2 · tahiyye (selamlama; 6) — 33:44"
+   },
+   "karar_ayni": "kaydedildi, onarılmadı"
+  },
+  "guncelleme_61_70": {
+   "nur": {
+    "gloss": "nûr, ışık",
+    "envanter": "nâr 145 · nûr 43 · münîr 6",
+    "33:66": "fi'n-nâr (ateş)",
+    "not": "gloss baskın lemmanın tersini gösteriyor — belâ ile aynı tür"
+   },
+   "sedd": {
+    "gloss": "set",
+    "33:70": "kavlen sedîdâ (doğru söz)"
+   },
+   "sure_33_toplam_kok": [
+    "بلو",
+    "دور",
+    "ولي",
+    "حيي",
+    "نور",
+    "سدد"
+   ]
+  },
+  "karar_D5": {
+   "tarih": "2026-09-28",
+   "yapilan": "6 kök glossu çok anlamlı yapıldı (yama_gloss_duzeltme_987.py); eski gloss tablolar/kok_gloss_duzeltme.json",
+   "kalan": "1112 kökün sistematik taraması — borç P1"
+  },
+  "durum": "KISMEN KAPALI",
+  "oncelik": "P1",
+  "kaynak": "sûre 33 okuması, blok 11-20",
+  "etiket": "borç #5b'nin kök düzeyi eşi",
+  "test_notu": "belâ glossu daha önce okunan her ayette yanlış anlam basmış olabilir. Onarım retroaktif gloss turu ister; özgün gloss korunup 'duzeltildi' alanı eklenmeli.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 989,
+  "aday": "TARAYICI v4 SÛRE 33 ARA BİRİKİM (1-20) — iki aday (33:9 G_bakış, 33:16 A_şart), ikisi de çıpa değil; L4 çıpa 0. Anma 0/0 · kesinlik 0/2.",
+  "olculen": {
+   "aday": [
+    "33:9",
+    "33:16"
+   ],
+   "cipa_L4": [],
+   "anma": "0/0",
+   "kesinlik": "0/2",
+   "kademe_isaretli": {
+    "33:4": "L1 olgu",
+    "33:9": "L0 olgu",
+    "33:10": "L0",
+    "33:13": "L3-benzeri, olgu değil",
+    "33:19": "L1"
+   },
+   "dizi": {
+    "27": "4/4",
+    "28": "3/3",
+    "29": "3/3",
+    "30": "2/9",
+    "31": "0/3",
+    "32": "2/2"
+   }
+  },
+  "guncelleme_21_30": {
+   "aday": [
+    "33:9",
+    "33:16",
+    "33:28"
+   ],
+   "cipa_L4": [],
+   "anma": "0/0",
+   "kesinlik": "0/3"
+  },
+  "guncelleme_31_40": {
+   "aday": [
+    "33:9",
+    "33:16",
+    "33:28",
+    "33:35",
+    "33:37"
+   ],
+   "cipa_L4": [],
+   "anma": "0/0",
+   "kesinlik": "0/5"
+  },
+  "guncelleme_41_50": {
+   "aday": [
+    "33:9",
+    "33:16",
+    "33:28",
+    "33:35",
+    "33:37",
+    "33:43",
+    "33:49",
+    "33:50"
+   ],
+   "cipa_L4": [],
+   "anma": "0/0",
+   "kesinlik": "0/8"
+  },
+  "guncelleme_51_60": {
+   "aday_ek": [
+    "33:51",
+    "33:52",
+    "33:53",
+    "33:59"
+   ],
+   "toplam_aday": 12,
+   "cipa_L4": [],
+   "anma": "0/0",
+   "kesinlik": "0/12"
+  },
+  "guncelleme_61_70": {
+   "aday_ek": [],
+   "toplam_aday": 12,
+   "cipa_L4": [],
+   "anma": "0/0",
+   "kesinlik": "0/12"
+  },
+  "guncelleme_sure_sonu": {
+   "sure_33": {
+    "aday": 12,
+    "cipa_L4": 0,
+    "anma": "0/0",
+    "kesinlik": "0/12"
+   },
+   "dizi": {
+    "27": "4/4",
+    "28": "3/3",
+    "29": "3/3",
+    "30": "2/9",
+    "31": "0/3 (kesinlik 0/7)",
+    "32": "2/2",
+    "33": "0/0 (kesinlik 0/12)"
+   },
+   "not": "Sûre 33'te hiç L4 çıpa yok ve tarayıcı 12 aday verdi: kesinlik sûreler arasında en düşük. Ölçüt DEĞİŞTİRİLMEDİ; karar tam okuma bitince."
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "sûre 33 okuması",
+  "etiket": "aday 948 birikimi (ara)",
+  "test_notu": "Sûre bitince bu kayıt sûre toplamıyla güncellenir. Ölçüt DEĞİŞTİRİLMEDİ.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 992,
+  "aday": "★★ SAY ALANI YANLIŞ NEGATİFİ — 33:30 di'fayn ('iki kat', ikili sayı) ayetteki tek gerçek sayı ifadesi ve say alanı onu YAKALAMIYOR; aynı blokta kesîr, zevc ve a'adde'yi yakalıyor.",
+  "olculen": {
+   "yanlis_negatif": "33:30 ضعف (yudâ'af · di'fayn)",
+   "sure_33_1_30_yanlis_pozitif": {
+    "zevc": [
+     "33:4",
+     "33:6",
+     "33:28"
+    ],
+    "a'adde": [
+     "33:8",
+     "33:29"
+    ],
+    "kesîr": [
+     "33:21"
+    ]
+   },
+   "tartismali": {
+    "qalîl": [
+     "33:16",
+     "33:18",
+     "33:20"
+    ]
+   }
+  },
+  "guncelleme_31_40": {
+   "yanlis_negatif_ek": "33:31 merrateyn (iki kere) — 33:30 di'fayn ile ardışık",
+   "kok_duyarliligi": "a'adde (عدد) işaretleniyor, aynı anlamdaki a'tednâ (عتد, 33:31) işaretlenmiyor: alan anlama değil köke bakıyor",
+   "yanlis_pozitif_ek": {
+    "zevc": [
+     "33:37 ×3"
+    ]
+   },
+   "tartismali_ek": {
+    "ehad": [
+     "33:32",
+     "33:39",
+     "33:40"
+    ]
+   }
+  },
+  "guncelleme_41_50": {
+   "dogru_pozitif": "33:49 'idde ta'teddûnehâ (عدد: sayma)",
+   "ayni_kok_yanlis_pozitif": "a'adde (عدد: hazırlama) dört kez — 33:8, 33:29, 33:35, 33:44",
+   "sonuc": "kök düzeyinde eşleşme aynı kökün iki anlamını ayıramıyor; lemma düzeyi gerekli"
+  },
+  "guncelleme_61_70": {
+   "yanlis_negatif_ek": "33:68 di'fayn (azabın iki katı)",
+   "sure_33_ikil": {
+    "gercek": [
+     "33:30",
+     "33:31",
+     "33:68"
+    ],
+    "isaretli": 0
+   },
+   "a'adde_toplam": {
+    "ayet": [
+     "33:8",
+     "33:29",
+     "33:35",
+     "33:44",
+     "33:57",
+     "33:64"
+    ],
+    "isaretli": 6,
+    "dogru": 0
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 33 okuması, blok 21-30",
+  "etiket": "borç #13 (aday 981'in eşi)",
+  "test_notu": "say alanı bir sözcük listesiyle çalışıyor; sayısal içerik (ikil, kat, oran) sözcük listesinde değilse görünmüyor. Kesinlik ve anma ayrı ayrı ölçülmeden alan kullanılamaz.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 993,
+  "aday": "★ ESMÂ TON ETİKETİ 'KARMA' İKİ DURUMU AYIRMIYOR — 33:25 kavî + azîz: kavî katalog-dışı, azîz katalogda cemâl; esma_kayit 'karma' yazıyor. Ayrıca azîz'in cemâl sınıfında olması katalog kararı, gerekçesi kayıtta yok.",
+  "olculen": {
+   "vaka": "33:25",
+   "kavi": "katalog-dışı",
+   "aziz": "cemâl",
+   "etiket": "karma"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "esmâ kaydı, sûre 33",
+  "etiket": "aday 986 ailesi (ton kapsamı)",
+  "test_notu": "H2 için 'karma' yalnız iki farklı TON varken kullanılmalı; eksik ton ayrı bir değer ('eksik') almalı. Dondurmadan önce tanım netleşmeli — veri toplanmaya devam ediyor, etiket ham lemma listesiyle birlikte kayıtlı olduğundan sonradan yeniden türetilebilir.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 994,
+  "aday": "★★ İLTİFÂT ALANI AYET İÇİ CİNSİYET/SAYI GEÇİŞİNİ GÖRMÜYOR — 33:33 hitap 2FP (11 kez) ile başlıyor ve ehl-el-beyt kısmında 2MP'ye (iki kez) geçiyor; ilt alanı 0.",
+  "olculen": {
+   "vaka": "33:33",
+   "sahis": {
+    "2FP": 11,
+    "2MP": 2,
+    "3MS": 4
+   },
+   "ilt": 0,
+   "kaynak": "olcum_bicim şahıs dökümü"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 33 okuması, blok 31-40",
+  "etiket": "alan arızası (iltifât tanımı)",
+  "test_notu": "İltifât tanımı yalnız kişi (1/2/3) değişimini sayıyorsa cinsiyet ve sayı değişimleri tanım dışında kalır — bu bir karar, hata değil olabilir; tanım belgesiyle karşılaştırılmalı. Korpus çapında 2FP→2MP ayet içi geçiş sayısı bilinmiyor.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 995,
+  "aday": "SÛRE 33 KAPANIŞ BİLANÇOSU (TAM SAYIM) — 73 ayet · 1287 kelime · lafız 90 (51 ayet) · Rab 3 (33:2, 67, 68) → A/R = 30,0 · fâsıla 72 A + 1 ل (33:4) · ★★★ 14 · ★★ 16 · ★ 12 · yıldızsız 31 · yıldızlı 42 ayetin kaynakları: lafız 22 · uzunluk 8 · hapaks 5 · edilgenlik 5 · Rab 2 · İÇERİK 0.",
+  "olculen": {
+   "kaynak": "ahzab_kapanis.py → okuma_metni['33']['_bilanco_sure']",
+   "edilgen_ayet": 11,
+   "iltifat": [
+    45,
+    46
+   ],
+   "hapaks_ayet": [
+    4,
+    18,
+    19,
+    23,
+    26,
+    37
+   ],
+   "mm2_ayet": 12,
+   "en_uzun": "33:53 (69 kelime)",
+   "cipa": {
+    "L4": 0,
+    "tarayici": "0/12"
+   }
+  },
+  "durum": "KAYIT",
+  "oncelik": "P2",
+  "kaynak": "sûre 33 tur sonu",
+  "etiket": "kapanış bilançosu",
+  "test_notu": "Sûre 32 ile karşılaştırma: A/R 0,1 → 30,0 (sûre 31: 16,0). Üç sûre arka arkaya kutup değiştiriyor; bu okuma gözlemi, test değil.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 996,
+  "aday": "SÛRE 33 ESMÂ PROFİLİ (KAYIT, ölçüm değil) — sınıf e_oto: A 50 · AR 1 · E 6 · R 2 · 0 14; e_el: A 50 · AR 1 · E 1 · R 2 · 0 19. Esmâ tokeni 65, ilâhî 29. §4.3 mühür 32, geçerli 20, yanlış 12. Geçerli mühürlerin tonu: cemâl 13 · katalog-dışı 5 · karma 2.",
+  "olculen": {
+   "kaynak": "esma_kayit.json → _profil_33",
+   "bant": "KAPI_KAPALI",
+   "esma_listesi_sha256": "19fb1b12d6745b1c…"
+  },
+  "guncelleme_D3": {
+   "tarih": "2026-09-28",
+   "ton_kaynagi": "esma_ton.json (§4.3.1) — katalog bırakıldı",
+   "ton_gecerli_muhur": {
+    "denge": 8,
+    "cemâl": 7,
+    "celâl": 3,
+    "karma": 2
+   },
+   "onceki_katalog_tonu": {
+    "cemâl": 13,
+    "katalog-dışı": 5,
+    "karma": 2
+   }
+  },
+  "durum": "KAYIT",
+  "oncelik": "P0",
+  "kaynak": "ön-kayıt esmâ takibi, ilk sûre",
+  "etiket": "ONKAYIT_esma_katmanlari §6 sûre profili",
+  "test_notu": "H1-H4 KOŞULMADI. Tek sûrelik profil, dondurma öncesi beş karar noktasının (nakarat2/3 · Hâdî/Hayy · ton kapsamı · §4.3'ün e_oto/e_el tanımı · kök glossu) hepsinin de gerçek veride nasıl çalıştığını gösteriyor: e_oto ile e_el arasında E sınıfında 6 → 1, 0 sınıfında 14 → 19 fark var; mühürlerin %37,5'i (12/32) yanlış.",
+  "_grup": "AR_ahzab"
+ },
+ {
+  "no": 998,
+  "aday": "MÜHÜR SIRASI — rahîm ile gafûr korpusta 72 ayette bitişik (içerik lemması dizisi); 71'inde gafûr önce, YALNIZ 34:2'de rahîm önce.",
+  "olculen": {
+   "gafur_rahim": 71,
+   "rahim_gafur": 1,
+   "ters_ayet": "34:2",
+   "yontem": "morph.txt, kökü olan lemmaların kelime sırası, ardışık çift (TAM SAYIM)"
+  },
+  "durum": "KAYIT",
+  "oncelik": "-",
+  "kaynak": "sûre 34 okuması, blok 1-10",
+  "etiket": "gözlem — TAM SAYIM, yorum yok",
+  "test_notu": "Sayım tam; 'neden' iddiası kurulmadı. Ayetin konusu (yer/gök hareket tablosu) ile sıra arasında bağ aranırsa KAPATILAMAZ (tek vaka, boş model yok).",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 999,
+  "aday": "ESMÂ SINIR VAKASI — tamlama içinde ad olarak esmâ: 34:6 sırâtı'l-azîzi'l-hamîd. İsimler yüklem/sıfat değil muzâfun ileyh; göndergesi Allah. Okuyucu kararı 'ilahi'.",
+  "olculen": {
+   "ayet": "34:6",
+   "kelime": [
+    15,
+    16
+   ],
+   "e_el": "ilahi",
+   "muhur_43": "ÇİFT, ton karma"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 34 okuması, blok 1-10",
+  "etiket": "ön-kayıt veri toplama (e_suzgec geliştirme kümesi)",
+  "test_notu": "Ön-kayıt §4.2 'yüklem/sıfat konumu' diyor; bu konum türü tanımda yok. Ön-kayıt DEĞİŞTİRİLMEDİ (dondurulmuş); karar esma_el'de gerekçesiyle, süzgeç kodlanırken bu tür ayrıca ele alınacak. Sapma değil, tanımın kapsamadığı durumun kaydı.",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1000,
+  "aday": "GLOSS BASKINLIĞI (aday 987 ailesi) — iki ek vaka: أخر 'geciktirme' glossu, baskın lemma âhir 155 / fiil ahhara 15 (34:1, 34:8 âhira); حدد 'demir; sınır koyma', baskın hudûd 14 / hadîd 6 (sıra ters, anlam mevcut).",
+  "olculen": {
+   "أخر": {
+    "آخِر": 155,
+    "آخَر": 70,
+    "أَخَّرَ": 15
+   },
+   "حدد": {
+    "حُدُود": 14,
+    "حَدِيد": 6
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 34 okuması, blok 1-10",
+  "etiket": "987 kalan: 1112 kökün gloss taraması",
+  "test_notu": "Onarılmadı (araç dondurması). Ölçüm etkisi yok; dikey ve kök satırlarında görüntü.",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1001,
+  "aday": "BİLANÇO ETİKET ARIZASI (kendi aracım) — blok_bilanco.yildiz_kaynagi en büyük |z|'yi kaynak diye yazıyor, eşiği geçmese de. Formül (22_hapaks_onarim): kafiye kırığı ★'ı YALNIZ diğer bileşenlerin hepsi |z| ≤ 1,5 iken veriyor; bu ayetlerde kaynak kafiye kırığıdır.",
+  "olculen": {
+   "vaka": {
+    "31": [
+     14
+    ],
+    "32": [
+     23
+    ],
+    "33": [],
+    "34": [
+     18,
+     19
+    ]
+   },
+   "yanlis_etiket": {
+    "34:18": "allah -0,53",
+    "34:19": "rab 0,80"
+   },
+   "etki": "sûre 33 kapanış bilançosu etkilenmedi (0 vaka); 31 ve 32 tur sonu kaynak sayımlarında birer vaka",
+   "yontem": "defter.json z2 + yildiz2, |z| ≤ 1,5 iken ★ > 0 olan ayetler (TAM SAYIM, sûre 31-34)"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 34 okuması, blok 11-20",
+  "etiket": "araç açığı — kendi bilanço betiğim (aday 924: metin hakkında kanıt değil)",
+  "test_notu": "Onarılmadı (araç dondurması; okumayı bloke etmiyor). Okumada bu ayetlerin ★ kaynağı elle 'kafiye kırığı' diye yazılıyor. Ayrıca borç #15'in sınırı netleşti: kırık yıldıza toplanmıyor, yalnız başka işaret yoksa ★ veriyor.",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1002,
+  "aday": "ÇIPA TANIM AÇIĞI — L4 BİÇİMLİ AMA OLGUSUZ: 34:12 rüzgârın sabah gidişi bir ay, akşam dönüşü bir ay (süre birimi) ama iddia Süleyman'a verilen tasarruf, doğal düzenlilik değil.",
+  "olculen": {
+   "ayet": "34:12",
+   "kademe": "L4-biçim",
+   "olgu": false,
+   "cipa": false,
+   "tarayici": "aday vermedi"
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "sûre 34 okuması, blok 11-20",
+  "etiket": "965 ailesi (çıpa merdiveni tanım açıkları)",
+  "test_notu": "Eşik (onarim 18) L4'ü tanımlıyor ama olgu koşulunu çıpa kararına açıkça bağlamıyor. 27:39-40 (ifrît, göz açıp kapama) birimsiz olduğu için L1'di; burada birim var. Karar: çıpa verilmedi, tanım borcu kaydedildi.",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1003,
+  "aday": "KENDİ OKUMA HATAM + ARAÇ AÇIĞI — 34:3 merceğinde nakarat3'ün 7 kelimelik kalıbı 10:61'e bağlandı; kalıp SÛRE İÇİ (34:3 ↔ 34:22). Ölçüm satırı nakarat3 için eş ayeti basmıyor, yalnız 'N ayet, tür ic' yazıyor; eş xref ile karıştırıldı.",
+  "olculen": {
+   "yanlis": "34:3 mercek: 'nakarat3 10:61 ile 7 kelime'",
+   "dogru": "7 kelimelik kalıp yalnız 34:3 ve 34:22; 10:61 ile bağ xref + عزب",
+   "10:61_farki": "10:61'de 'fi'l-ard ve lâ fi's-semâ' — sıra ters, kalıp yok",
+   "diger_kontrol": "34:1-20'deki öteki nakarat3 anmaları eşleriyle tarandı: 34:5↔34:38, 34:7↔34:19, 34:9↔34:19 ve 34:24, 34:2↔34:22 — eş ADI verilen anmalar doğru"
+  },
+  "durum": "KAYIT",
+  "oncelik": "P2",
+  "kaynak": "sûre 34 okuması, blok 21-30",
+  "etiket": "kendi kaydım düştü — duzeltildi alanı (duzeltme_34.py); özgün mercek korundu",
+  "test_notu": "Bundan sonra nakarat3 eşi yazılmadan önce defterden (nakarat3 kalıbı → ayet listesi) koşulacak. olcum_bicim'in eşi basmaması araç açığı; dondurma nedeniyle onarılmadı.",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1004,
+  "aday": "SAY ALANI (981 ailesi) — 'ekser' her zaman yanlış pozitif değil: 34:35'te GERÇEK karşılaştırmalı nicelik iddiası ('mal ve evlatça daha çoğuz'), 34:28 ve 34:36'da nicelik belirteci ('insanların çoğu'). Aynı lemma iki işlev.",
+  "olculen": {
+   "34:35": "karşılaştırma (nahnu ekseru emvâlen ve evlâden) — doğru pozitif sayılabilir",
+   "34:28": "belirteç — yanlış pozitif",
+   "34:36": "belirteç — yanlış pozitif"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 34 okuması, blok 31-40",
+  "etiket": "981/992 say alanı — yanlış pozitif sayımına düzeltme girdisi",
+  "test_notu": "981'in 'a'adde 6/6 yanlış pozitif' sayımı gibi ekser için de ayrım gerek: ekser + temyiz (ACC isim) = karşılaştırma; ekser + muzâfun ileyh (en-nâs) = belirteç. Kural önerisi — kodlanmadı (dondurma).",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1005,
+  "aday": "SAY ALANI GERÇEK SAYI AYETİ (981/1004 ailesi, doğru pozitif ve yanlış negatif): 34:45 mi'şâr (onda bir, lemma korpusta tek ayet) doğru pozitif; 34:46 vâhide + mesnâ doğru, furâdâ (teker teker) YAKALANMIYOR.",
+  "olculen": {
+   "34:45": {
+    "mi'şâr": "doğru pozitif — kesir 1/10"
+   },
+   "34:46": {
+    "yakalanan": [
+     "vâhide",
+     "mesnâ"
+    ],
+    "kaçırılan": [
+     "furâdâ (6:94, 34:46)"
+    ]
+   },
+   "sure34_say_toplam": "blok bilançolarından sûre kapanışında koşulacak"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 34 okuması, blok 41-50",
+  "etiket": "981 — say alanının kesinlik/duyarlılık girdisi",
+  "test_notu": "Sûre 34'teki say işaretleri tek tek sınıflandı: qalîl ×2 ve ekser ×3 belirteç (yanlış pozitif), ekser 34:35 karşılaştırma (sınır), mi'şâr ve vâhide/mesnâ doğru; ikil 'iki bahçe' (34:15-16), 'bir ay' (34:12), furâdâ yanlış negatif.",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1006,
+  "aday": "TARAYICI v4 SAYI TETİKLEMESİ (948 birikimi) — 34:46'da aday, doğal olgu yok; tetikleyici sayı kelimeleri. Sûre 34'te üç aday (34:9, 34:14, 34:46), çıpa 0.",
+  "olculen": {
+   "adaylar": [
+    "34:9",
+    "34:14",
+    "34:46"
+   ],
+   "cipa_L4": 0,
+   "kesinlik": "0/3 (sûre 34, 1-50)"
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "sûre 34 okuması, blok 41-50",
+  "etiket": "948 tarayıcı borcu — sûre 33: 0/0, kesinlik 0/12 birikimine ek",
+  "test_notu": "Sûre kapanışında 51-54 eklenerek son sayı koşulacak.",
+  "_grup": "AS_sebe"
+ },
+ {
+  "no": 1007,
+  "aday": "HAMD AÇILIŞI ARDIŞIK ÇİFT — ilk kelimesi hamd kökü olan sûreler korpusta dört (6, 18, 34, 35); ardışık olan tek çift 34-35.",
+  "olculen": {
+   "sureler": [
+    6,
+    18,
+    34,
+    35
+   ],
+   "ardisik": "34-35",
+   "yontem": "morph.txt, her sûrenin 1. ayet 1. kelimesinin kökü (TAM SAYIM); Fâtiha'da hamd 1:2'de, sayılmadı"
+  },
+  "durum": "KAYIT",
+  "oncelik": "-",
+  "kaynak": "sûre 35 okuması, blok 1-10",
+  "etiket": "gözlem — TAM SAYIM, yorum yok",
+  "test_notu": "Dört sûrenin dizilişi hakkında 'neden' iddiası kurulmadı; mushaf sırası ile tertip arasında bağ aranırsa KAPATILAMAZ (tek dizilim, boş model yok).",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1008,
+  "aday": "SAY ALANI DOĞRU POZİTİF — 35:1 mesnâ · sülâs · rubâ' üçü de yakalandı. Üçlü korpusta yalnız 4:3 ve 35:1'de; mesnâ ayrıca 34:46'da.",
+  "olculen": {
+   "35:1": [
+    "mesnâ",
+    "sülâs",
+    "rubâ'"
+   ],
+   "uclu_ayet": [
+    "4:3",
+    "35:1"
+   ],
+   "mesna_ayet": [
+    "4:3",
+    "34:46",
+    "35:1"
+   ]
+  },
+  "durum": "KAYIT",
+  "oncelik": "-",
+  "kaynak": "sûre 35 okuması, blok 1-10",
+  "etiket": "981/1004/1005 say alanı — doğru pozitif girdisi",
+  "test_notu": "981 ailesinin yanlış pozitif/negatif sayımına karşı kolon: dağıtıcı sayı sıfatları (fu'âl/mef'al) doğru yakalanıyor. furâdâ (34:46) hâlâ yanlış negatif.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1009,
+  "aday": "★★★ KAYNAĞI EDİLGEN — 35:4 (11 kelime, 3 fiilin 2'si edilgen) ★★★ tek kaynak pas z=3,48; hapaks değil, uzunluk değil.",
+  "olculen": {
+   "ayet": "35:4",
+   "z2": {
+    "pas": 3.48,
+    "n": -0.15,
+    "allah": 1.29
+   },
+   "yildiz2": 3
+  },
+  "durum": "KAYIT",
+  "oncelik": "P1",
+  "kaynak": "sûre 35 okuması, blok 1-10",
+  "etiket": "983 birikimi — ★★★ otomatik kaynak dağılımı",
+  "test_notu": "983: sûre 34'te ★★★ 4/4 hapakstan. Burada kısa ayette iki edilgen z'yi uca taşıyor; pas z'nin fiil sayısına duyarlılığı (2/3 küçük payda) ★★★'ı şişiriyor olabilir — KAPATILAMAZ, tur sonunda pas kaynaklı ★★★'ların fiil sayısı dağılımı TAM SAYIMLA.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1010,
+  "aday": "ÇIPA MERDİVENİ — AYNI OLGU, ÜÇ KADEME: rüzgâr → bulut → yağmur/dirilme 30:24'te L2 (iki aşama), 30:48'de L4 (ara durumlar adlı), 35:9'da L2 (ara durum yalnız bulut). Kademe olgunun değil anlatımın ayrıntısını ölçüyor.",
+  "olculen": {
+   "30:24": "L2",
+   "30:48": "L4 (mekanizma kolu)",
+   "35:9": "L2",
+   "olcut": "ara durumların adlandırılması (bulut, parça, yağmur, çıkış yeri)"
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "sûre 35 okuması, blok 1-10",
+  "etiket": "965 ailesi (çıpa merdiveni tanımı) — gözlem, tanım değişikliği değil",
+  "test_notu": "Tanım değiştirilmedi. Çıpa/olgu ilişkisi analiz edilirken birim 'ayet' olduğu için aynı olgu farklı kademelerle birden çok kez sayılıyor; olgu kümesi ayrıca tutulmalı mı sorusu tur sonuna.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1011,
+  "aday": "İKİ AYETLİK TEKRAR — 35:16-17 = 14:19'un son cümlesi + 14:20'nin tamamı, aynı sırayla. esit2 yalnız 35:17'yi (14:20, TAM 1,0000) yakalıyor; 35:16 yalnız xref'te (üç üçlü → 14:19).",
+  "olculen": {
+   "35:16": "xref 3/3 → 14:19 (son cümle)",
+   "35:17": "esit2 → 14:20 oran 1,0000 TAM",
+   "ardisik": "14:19-20 ↔ 35:16-17"
+  },
+  "durum": "KAYIT",
+  "oncelik": "P2",
+  "kaynak": "sûre 35 okuması, blok 11-20",
+  "etiket": "bağ alanları ayet birimli: ardışık ayet bloğu tekrarı tek alanda görünmüyor",
+  "test_notu": "Araç açığı değil, birim seçimi sonucu. Tur sonunda: esit2/xref ile ardışık iki ayeti aynı ardışık çifte bağlayan kaç blok var — TAM SAYIM. Okurken bulunan örnek kanıt değil.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1012,
+  "aday": "★★★ KISA AYET LAFIZ ŞİŞMESİ (983 ailesi) — 35:15 (10 kelime, 2 lafız) ve 35:17 (5 kelime, 1 lafız) aynı allah z=3,47 ile ★★★; z lafız/kelime oranından geliyor, iki ayette oran aynı (0,2).",
+  "olculen": {
+   "35:15": {
+    "n": 10,
+    "lafiz": 2,
+    "allah_z": 3.47,
+    "yildiz2": 3
+   },
+   "35:17": {
+    "n": 5,
+    "lafiz": 1,
+    "allah_z": 3.47,
+    "yildiz2": 3
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 35 okuması, blok 11-20",
+  "etiket": "983 — ★★★ otomatik kaynak; uzunluk karıştırıcısı (827/837 ailesinin ters yönü)",
+  "test_notu": "Onarılmadı (dondurma). 827/837'de uzun ayette lafız seyreliyordu; burada kısa ayette tek lafız uca çıkıyor. KAPATILAMAZ — tur sonunda allah-kaynaklı ★★★'ların n dağılımı TAM SAYIMLA.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1013,
+  "aday": "TARAYICI v4 TERKİP DUYARSIZLIĞI (948 ailesi) — 31:29 ve 35:13 aynı dört kök (ولج ليل نهر سخر, korpusta yalnız bu iki ayette) ve aynı kademe (L1); tarayıcı 31:29'da aday verdi (G_bakış: 'e lem tera'), 35:13'te vermedi.",
+  "olculen": {
+   "31:29": "aday, G_bakış, L1",
+   "35:13": "aday değil, L1",
+   "ortak_kok": 4
+  },
+  "durum": "ACIK",
+  "oncelik": "P0",
+  "kaynak": "sûre 35 okuması, blok 11-20",
+  "etiket": "948 tarayıcı kesinlik/duyarlılık — olgu değil işaret kelimesi tetikliyor",
+  "test_notu": "Kesinlik birikimine (0/19) ek olarak duyarlılık tarafı: tetik, olgunun kendisine değil çerçeve kelimesine bağlı. Onarılmadı.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1014,
+  "aday": "ÇIPA L4 SINIFLAMA KOLU — ÖLÇÜT İKİ EMSALDE FARKLI İFADE EDİLMİŞ: 30:22 'sınıflar adlandırılmıyor → L1', 29:40 'türler ayrı adlandırılıp ayrı gruplara eşlendi → L4'. 35:27'de sınıflar ADLI (beyaz, kırmızı, siyah) ama üye eşlemesi yok; 35:12'de iki sınıf adlı ve nitelikli, eşleme yok. İkisi de eşleme ölçütüyle L4 dışında tutuldu.",
+  "olculen": {
+   "30:22": "L1 (sınıf adı yok)",
+   "29:40": "L4 (adlandırma + eşleme)",
+   "35:12": "L1 (adlı, eşleme yok)",
+   "35:27": "L2 (nedensellik; sınıflar adlı, eşleme yok)"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 35 okuması, blok 21-30",
+  "etiket": "965 ailesi (çıpa merdiveni tanımı) — tanım DEĞİŞTİRİLMEDİ",
+  "test_notu": "Okuma sırasında sabit ölçüt: eşleme (29:40). Kendi kaydım düştü: 35:12 gerekçesi 'ölçütsüz, 27:61 emsali' yanlıştı → DUZELTME (kademe aynı). Tam okuma sonunda 'adlı sınıf, eşlemesiz' ayetler ayrı sayılmalı; eşik analizinde iki okuma da raporlanmalı (duyarlılık).",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1015,
+  "aday": "GLOSS TARAMASI GİRDİLERİ (987/1000) — sûre 35'te okunan anlamı taşımayan gloss'lar: ملك (melek, 35:1), عذب (tatlı su, 35:12), ظلم (karanlık, 35:20; zulumât 23 ayet), ظلل (gölge, 35:21; BASKIN lemma zıll 14 — gloss azınlık anlamını veriyor), جدد (çizgi/yol, 35:27).",
+  "olculen": {
+   "ظلل": {
+    "zıll": 14,
+    "zalle": 9,
+    "zulle": 6
+   },
+   "ظلم": {
+    "zulumât": 23
+   },
+   "kaynak": "kok_envanteri.json lemmalar"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 35 okuması, blok 1-30",
+  "etiket": "987/1000 — gloss baskın lemmayı karşılamıyor",
+  "test_notu": "Onarılmadı (araç dondurma; gloss yazımı yalnız yeni kökte). ظلل en ağır vaka: baskın lemma gloss'ta hiç yok. Tur sonu tarama: her kökün gloss'u baskın lemmayı içeriyor mu — TAM SAYIM.",
+  "ek": {
+   "blok 31-40": "ذهب 'gitme, götürme' — 35:33 zeheb (altın, lemma 8) gloss'ta yok"
+  },
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1016,
+  "aday": "KÖK YOĞUNLUĞU TEPESİ — 35:39'da كفر kökü 6 token (24 kelime); korpusta bu kökün bir ayette geçtiği en yüksek sayı. Sonraki 3 (2:89, 2:102, 4:137, 9:37).",
+  "olculen": {
+   "35:39": 6,
+   "sonraki": 3,
+   "ayetler_3": [
+    "2:89",
+    "2:102",
+    "4:137",
+    "9:37"
+   ],
+   "yontem": "morph.txt ROOT:كفر token sayımı, ayet başına (TAM SAYIM)"
+  },
+  "durum": "KAYIT",
+  "oncelik": "-",
+  "kaynak": "sûre 35 okuması, blok 31-40",
+  "etiket": "gözlem — TAM SAYIM; kök ikilemesi alanının uç değeri",
+  "test_notu": "Okurken görüldü, sonra sayıldı. Ayet içi kök tekrarının korpus dağılımı (her kök için ayet-başı tepe) ölçülmeden 'olağanüstü' denemez — bu yalnız bir kökün tepesi. KAPATILAMAZ değil: tur sonunda tüm kökler için tepe dağılımı TAM SAYIMLA.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1017,
+  "aday": "ŞAHIS SAYIMI KONUŞMACIYI AYIRMIYOR — 35:37'de 'biz' (1P 7) iki konuşmacıya ait: cehennem ehlinin alıntılanan sözü ('Rabbimiz, bizi çıkar') ve Allah'ın cevabı ('sizi yaşatmadık mı'). sahset/baskın tek havuzda sayıyor; ayrıca 35:34-35'te cennet ehlinin 'biz'i.",
+  "olculen": {
+   "35:37": {
+    "1P": 7,
+    "konusmaci": [
+     "cehennem ehli (alıntı)",
+     "Allah"
+    ]
+   },
+   "35:34-35": "1P cennet ehli (alıntı)"
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "sûre 35 okuması, blok 31-40",
+  "etiket": "sah/sahset/ilt alanları — alıntı sınırı yok (517 ile komşu)",
+  "test_notu": "Araç açığı, metin hakkında kanıt değil (aday 924). Onarılmadı. İltifât ve baskın şahıs alanları alıntı içeren ayetlerde karışık; analizde alıntılı ayetler ayrı raporlanmalı.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1018,
+  "aday": "FÂSILA SINIFI GEÇİŞİ SÛRE SONUNDA — 35:39-45 yedi ayet kesintisiz ا sınıfı (hasârâ, ğurûrâ, ğafûrâ, nufûrâ, tahvîlâ, qadîrâ, basîrâ); 35:1-38'de ا fâsıla yok. kafiye_kirik alanı bu yedi ayetin hiçbirini işaretlemiyor; sûrede kırık sayılanlar 35:8 (ن), 35:12 (ن), 35:27 (د), 35:35 (ب).",
+  "olculen": {
+   "A_sinifi": [
+    "35:39",
+    "35:40",
+    "35:41",
+    "35:42",
+    "35:43",
+    "35:44",
+    "35:45"
+   ],
+   "A_oncesi": 0,
+   "kafiye_kirik": [
+    "35:8",
+    "35:12",
+    "35:27",
+    "35:35"
+   ],
+   "kaynak": "ölçüm satırı fâsıla alanı, 45/45"
+  },
+  "durum": "KAYIT",
+  "oncelik": "P2",
+  "kaynak": "sûre 35 okuması, blok 41-45",
+  "etiket": "kafiye alanı tanımı — kırık komşu-göreli; blok geçişi ile tekil kırık ayrımı yok",
+  "test_notu": "Araç açığı değil, tanım sonucu: sürekli yeni sınıfa geçiş 'kırık' sayılmıyor, tek ayetlik sapma sayılıyor. Sûre sonu fâsıla geçişinin korpus sıklığı ölçülmedi — KAPATILAMAZ değil, tur sonunda sûre-son-blok fâsıla sınıfı dağılımı TAM SAYIMLA.",
+  "_grup": "AT_fatir"
+ },
+ {
+  "no": 1019,
+  "aday": "ESMÂ TANIM DIŞI — RAHMÂN BAĞIMSIZ AD: 36:11 (haşiye'r-rahmân, nesne) ve 36:15 (enzele'r-rahmân, özne). e_el 'ilahi' tanımı (kâne/inne haberi, kefâ temyizi, Allah'ın ya da O'na dönen zamirin sıfatı) bu kullanımı kapsamıyor; okuyucu gönderge ölçütüyle 'ilahi' verdi (999 emsali).",
+  "olculen": {
+   "36:11": "nesne",
+   "36:15": "özne (inkârcıların sözünde)",
+   "e_el": "ilahi ×2",
+   "emsal": "999 (34:6, 35:14, 36:5 — tamlama içinde ad)"
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 36 okuması, blok 11-20",
+  "etiket": "999 ailesi — e_suzgec tanımı; ön-kayıt DONDURULMUŞ, tanım değiştirilmedi",
+  "test_notu": "Süzgeç kodlanırken (tam okuma sonrası) 'esmâ özel ad olarak' sınıfı açıkça karar verilmeli: lafız gibi mi sayılır, esmâ mı? Geriye dönük e_el turunda Rahmân'ın ad kullanımları (sûre 19, 20, 21, 25…) TAM SAYIMLA bulunmalı.",
+  "guncelleme_36_21_30": "Üçüncü vaka 36:23 'in yuridni'r-rahmân' — şart cümlesinde özne, konuşan şehrin ucundan gelen adam; e_el 'ilahi' (gönderge ölçütü). Sûrede Rahmân bağımsız ad ×3 (36:11, 36:15, 36:23). Tanım değiştirilmedi.",
+  "_grup": "AU_yasin"
+ },
+ {
+  "no": 1020,
+  "aday": "★★★ KISA AYET RAB ŞİŞMESİ (1012'nin Rab karşılığı) — 36:16: 6 kelimede 1 Rab, rab z=3,23, ★★★ tek kaynak.",
+  "olculen": {
+   "36:16": {
+    "n": 6,
+    "rab": 1,
+    "rab_z": 3.23,
+    "yildiz2": 3
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 36 okuması, blok 11-20",
+  "etiket": "983/1012 — ★★★ otomatik kaynak; uzunluk karıştırıcısı",
+  "test_notu": "Onarılmadı. Tur sonunda allah- ve rab-kaynaklı ★★★'ların n dağılımı birlikte TAM SAYIMLA (1012 ile tek test).",
+  "guncelleme_36_21_30": {
+   "36:25": {
+    "n": 4,
+    "rab": 1,
+    "rab_z": 5.01,
+    "yildiz": 3,
+    "kaynak": "rab (tek)"
+   },
+   "36:27": {
+    "n": 7,
+    "rab": 1,
+    "rab_z": 2.72,
+    "yildiz": 2,
+    "kaynak": "rab (tek)"
+   },
+   "not": "İkinci ★★★ vaka (36:25) ve aynı ailede ★★ (36:27); kafiye kırığı yok, kaynak etiketi doğru (1001 dışı). Onarılmadı."
+  },
+  "_grup": "AU_yasin"
+ },
+ {
+  "no": 1021,
+  "aday": "GLOSS TARAMASI — SÛRE 36 GİRDİLERİ (1015 ailesi): okunan ayetteki anlam kökün gloss'unda yok. (a) نهر 'ırmak' — BASKIN lemma nehâr (gündüz) yok: TAM SAYIM 113 token, nehâr 57 · nehar 54 · tenher 2 (36:37, 36:40). (b) حبب 'sevgi, sevme' — habb/habbe (tane) yok: 12/95 (36:33). (c) سبح 'tesbih, tenzih' — yüzme lemmaları (yesbah 2, sabh 2, sâbiha 1) yok: 5/92 (36:40). (d) حسر 'yorgunluk' — pişmanlık lemmaları (hasra, hasrat, hasratâ) yok: 9/12, baskın (36:30).",
+  "olculen": {
+   "نهر": {
+    "toplam": 113,
+    "nehâr": 57,
+    "nehar": 54,
+    "tenher": 2
+   },
+   "حبب": {
+    "toplam": 95,
+    "tane": 12
+   },
+   "سبح": {
+    "toplam": 92,
+    "yüzme": 5
+   },
+   "حسر": {
+    "toplam": 12,
+    "pişmanlık": 9,
+    "yorgunluk": 3
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 36 okuması, blok 21-30 ve 31-40",
+  "etiket": "987/1000/1015 ailesi — gloss taraması; araç dondurulmuş, gloss DEĞİŞTİRİLMEDİ",
+  "test_notu": "Tam okuma sonrası sistematik gloss taramasında baskın lemması gloss'ta olmayan kökler TAM SAYIMLA listelenmeli (ظلل ve نهر iki baskın-lemma vakası). Dikey okumadaki komşu etiketleri gloss'tan geldiği için bu köklerin ▽ satırları yanlış anlamla etiketli olabilir — test öncesi kontrol.",
+  "guncelleme_36_51_60": {
+   "بني": {
+    "toplam": 184,
+    "akrabalık (benî 80, ibn 63, bint 17)": 160,
+    "yapı (binâ 11, bunyân 7, binâ' 2)": 20,
+    "ayet": "36:60",
+    "not": "BASKIN anlam gloss'ta yok — ظلل ve نهر ile üçüncü baskın-lemma vakası"
+   },
+   "ظلم": "36:37 karanlık / 36:54 zulüm (1015 kaydı)",
+   "ظلل": "36:56 zılâl (1015 kaydı)"
+  },
+  "_grup": "AU_yasin"
+ },
+ {
+  "no": 1022,
+  "aday": "ÖLÇÜM SATIRI ESMÂ ALANI ↔ ESMÂ KAYDI AYRIŞMASI: ölçüm satırının 'esmâ' alanı D2 eşlemesine giren ya da esmâ listesindeki bazı lemmaları yazmıyor, esma_kayit e_oto=1 sayıyor — 36:70 hayy ('men kâne hayyen', ölçüm 'esmâ yok') ve 36:79 evvel ('evvele merratin', ölçüm yalnız alîm). Okuyucu kararları ölçüm satırından toplanınca iki token kararsız kaldı; esma_kayit çıktısı ve eksik denetimi (e_oto var, e_el yok) ile yakalandı.",
+  "olculen": {
+   "36:70": {
+    "lemma": "hayy",
+    "olcum_esma": "yok",
+    "e_oto": 1,
+    "e_el": "degil"
+   },
+   "36:79": {
+    "lemma": "evvel",
+    "olcum_esma": "yalnız alîm",
+    "e_oto": 1,
+    "e_el": "degil"
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "sûre 36 okuması, blok 61-70 ve 71-83",
+  "etiket": "esmâ ön-kaydı veri toplama süreci; ön-kayıt DONDURULMUŞ, tanım değiştirilmedi",
+  "test_notu": "Süreç kuralı (araç değil): esmâ el kararları her blokta esma_kayit çıktısından ve 'e_oto var, e_el yok' eksik denetiminden toplanır. Geriye dönük: önceki sûrelerde e_el boş kalmış e_oto tokenleri TAM SAYIMLA listelenmeli (geriye dönük e_el turu öncesi).",
+  "_grup": "AU_yasin"
+ },
+ {
+  "no": 1023,
+  "aday": "NULL — HAL GEÇİŞİ ADAYI DÜŞTÜ. Rastgele 10 aralıkta (tohum 2026+2027) başlangıç ve bitiş lafzının hali 9'unda farklıydı (beklenti 6,5; şans olasılığı ≈0,08). TAM SAYIM: 2.614 aralıkta farklı hal oranı 0,591 — bağımsızlık beklentisi 0,646'nın ALTINDA; ardışık lafızlar beklenenden SIK aynı halde. Geçiş matrisi simetrik (NOM→GEN 384 / GEN→NOM 382; NOM→ACC 184 / ACC→NOM 192; ACC→GEN 196 / GEN→ACC 208): yön bilgisi yok.",
+  "olculen": {
+   "farkli_gozlenen": 0.591,
+   "farkli_bagimsizlik": 0.646,
+   "diyagonal": {
+    "NOM": 379,
+    "ACC": 189,
+    "GEN": 500
+   },
+   "ornek": "9/10"
+  },
+  "durum": "DÜŞTÜ",
+  "oncelik": "P2",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "küçük örneklem yanılgısı — null kaydı",
+  "test_notu": "Düşük farklı-hal oranı (aynı hal yığılması) ayrı bir aday DEĞİL; konum-eşli null olmadan yorumlanamaz (aynı ayetteki lafızlar aynı kalıbı paylaşır).",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1024,
+  "aday": "TAŞIYICI PROFİLİ — lafız susunca Rab ve 1. çoğul uzun aralıklarda korpus ortalamasının üstünde: >10 ayetlik 58 aralığın 57'sinde Rab ya da 1P var; Rab/100 kelime 0,38 (aynı ayet) → 0,80 → 1,67 → 1,92 (>10 ayet), korpus 1,26; 1P 1,62 → 6,70, korpus 4,03.",
+  "olculen": "ciktilar/aralik_olcum.json → tasiyici",
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "sûre karıştırıcısı — uzun aralıklar Rab-yoğun Mekkî sûrelerde yığılıyor",
+  "test_notu": "Tur sonu: sûre- ve konum-eşli null. 1P etiketi tanrısal 'Biz'i insan 1P'sinden ayırmıyor — test öncesi ya ayrıştırılmalı ya da duyarlılık analizi olarak raporlanmalı.",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1026,
+  "aday": "ESMÂ İKİ İŞLEV — GÖNDERGE ve YÜKLEM: 26:217 تَوَكَّلْ عَلَى ٱلْعَزِيزِ ٱلرَّحِيمِ (gönderge, edat ardında GEN) / 26:220 إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ (yüklem). Lafız ve Rab'sız ayetlerde belirli+GEN esmâ taraması (ham 146 token, gürültülü) elle süzülünce ≈34 ayet: Rahmân ≈26 (19:11 ayet, 43:6…), تَقْدِيرُ ٱلْعَزِيزِ ٱلْعَلِيمِ ×3 (6:96, 36:38, 41:12 — üçü kozmik), تَنزِيل kalıbı ×2 (36:5, 41:2), tekil: 20:111, 22:24, 26:217. Bir emir fiilinin doğrudan nesnesi olan tek çıplak esmâ 26:217. 'Nakarat eğitimi' açıklaması (sekiz وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ'den sonra Rab düşüyor) 26:217 için mümkün, genel DEĞİL: 36:5 sûre başında, eğitim yok.",
+  "olculen": {
+   "ham_token": 146,
+   "suzulmus_ayet": "≈34 (elle)",
+   "rahman": "≈26",
+   "takdir": [
+    "6:96",
+    "36:38",
+    "41:12"
+   ],
+   "tenzil": [
+    "36:5",
+    "41:2"
+   ],
+   "tekil": [
+    "20:111",
+    "22:24",
+    "26:217"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "999/1019 ailesi — esmâ ön-kaydı DONDURULMUŞ, tanım değiştirilmedi",
+  "test_notu": "Süzgeç kodlanırken gönderge/yüklem ayrımı açıkça karar verilmeli; mühür bayrağı yalnız yüklem işlevini tanımlıyor. Elle süzme okuma kararıdır — tam sayım tur sonunda.",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1028,
+  "aday": "ARTEFAKT — AYET İÇİ KONUM ASİMETRİSİ: ayet sınırını geçen 1.736 aralıkta başlangıç lafzı ayetin sonlarında (medyan 0,69), bitiş lafzı önde (0,40). Seçim etkisi: baş lafzı tanım gereği o ayetin SON lafzı, bitiş lafzı İLK lafzı.",
+  "olculen": {
+   "n": 1736,
+   "bas_medyan": 0.69,
+   "son_medyan": 0.4
+  },
+  "durum": "ARTEFAKT",
+  "oncelik": "P3",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "tanım sonucu — test edilmeyecek",
+  "test_notu": "Yalnız konum-eşli null ile anlam taşıyabilir; şimdilik kayıt.",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1030,
+  "aday": "ARAÇ — اللَّهُمَّ AYRI LEMMA: morfoloji Allâhümme'yi LEM:اللَّهُمَّ (kök أله, PN, ACC + VOC eki) olarak ayırıyor; 5 token: 3:26, 5:114, 8:32, 10:10, 39:46. LEM=اللَّه tanımı (2.699 token) bunları dışarıda bırakıyor; aralık tanımında iki rastgele örnek (10:6→10, 3:23→28) içinde 'Allah'ım' geçtiği halde 'sessiz' sayıldı. betikler/ içinde اللَّهُمَّ hiç geçmiyor.",
+  "olculen": {
+   "token": [
+    "3:26:2:1",
+    "5:114:5:1",
+    "8:32:3:1",
+    "10:10:4:1",
+    "39:46:2:1"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "araç tanımı — okumayı BLOKE ETMİYOR, onarılmadı",
+  "test_notu": "Aday 435 ve defter lafız alanı (allah z, eksen) bu beş tokeni nasıl sayıyor — test öncesi kontrol. Karar: vokatif lafız lafız mı sayılır?",
+  "guncelleme_10_10": "Kısmi cevap (ağır okuma 10:6→10): defter LAFIZ alanı Allâhümme'yi SAYMIYOR (10:10'da yalnız 12. sıradaki lafız); AKTÖR alanı onu 'adlı اللَّهُمَّ, sınıf diger, rol meful' olarak alıyor; kök ikilemesi أله ×2 kök düzeyinde ikisini de görüyor. Üç alan aynı tokene üç farklı statü veriyor.",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1031,
+  "aday": "ESMÂ YANLIŞ TAŞIYICI — gönderge denetimsiz esmâ sayımı lafızsız aralıkları 'taşıyıcılı' gösteriyor: 12:30 ٱلْعَزِيز (Mısır'ın azîzi), 9:128 رَءُوفٌ رَّحِيمٌ (elçi), 35:19 ٱلْبَصِير (insan), 35:20 ٱلنُّور (ışık), ayrıca kitaba sıfat: ٱلْكِتَٰبِ ٱلْحَكِيمِ (10:1, 31:2), ٱلْقُرْءَانِ ٱلْمَجِيدِ (50:1). 35:18→22 aralığı gerçekte tamamen sessiz; esmâ alanı iki taşıyıcı görüyor.",
+  "olculen": {
+   "vakalar": [
+    "12:30",
+    "9:128",
+    "35:19",
+    "35:20",
+    "10:1",
+    "31:2",
+    "36:2",
+    "50:1"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "§4.3 yanlış mühür ailesi — ön-kayıt DONDURULMUŞ",
+  "test_notu": "Aralık/mesafe ölçümünde esmâ taşıyıcı olarak ancak e_el = ilahi ise sayılır (35:19, 35:20 zaten YANLIŞ MÜHÜR kayıtlı).",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1035,
+  "aday": "DİKEY BAĞIN BÖLÜNMESİ — korpus körlüğü sağırlığa sıkı bağlıyor (عمي ▸önce صمم ×93,1 · ▸sonra ×62,1, tek-sahne etiketi yok); 35:18→22 bu çifti iki uca bölüyor: körlük açılışta (35:19), işitmeme kapanışta (35:22 وَمَآ أَنتَ بِمُسْمِعٍ مَّن فِى ٱلْقُبُورِ), صمم kökü hiç geçmiyor.",
+  "olculen": {
+   "dikey": "ciktilar/blok_dikey_35_18_22.json",
+   "عمي_صمم": [
+    93.1,
+    62.1
+   ],
+   "سمع_sonra_صمم": 27.1
+  },
+  "durum": "ACIK",
+  "oncelik": "P3",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "dikey katman + okuma",
+  "test_notu": "Tam sayım mümkün: عمي geçişlerinin kaçında ±N kelimede صمم yok ama aynı birimde سمع olumsuzu var. Pencere önce önkayıtla sabitlenmeli.",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1036,
+  "aday": "KORPUS SAYIMI — ظُلُمَة lemması 23/23 token ÇOĞUL, نُور 43/43 token TEKİL. Karanlık hep çok, ışık hep bir.",
+  "olculen": {
+   "ظُلُمَة": {
+    "çoğul": 23
+   },
+   "نُور": {
+    "tekil": 43
+   }
+  },
+  "durum": "KAYIT",
+  "oncelik": "P3",
+  "kaynak": "aralık okuması 2026-10-05 (ayrı oturum)",
+  "olcum_betigi": "betikler/aralik_olcum.py",
+  "etiket": "bulunurken bulundu; tam sayım — dış literatürde bilinen gözlem",
+  "test_notu": "Test gerektirmiyor (istisnasız sayım). Gloss: ظلم kökünün gloss'u 'zulüm' — zulumât anlamı yok (aday 1000/1015 ailesi).",
+  "_grup": "X_aralik"
+ },
+ {
+  "no": 1037,
+  "aday": "MORFOLOJİ ETİKET TUTARSIZLIĞI — mâte 'mit-' biçimi: korpusta mâte fiilinin kesreli 'mit-' biçimi 8 token; 6'sı PASS etiketli (23:35, 23:82, 37:16, 37:53, 50:3, 56:47 — hepsi 'e-izâ mitnâ/mittum … turâben ve izâmen' itiraz kalıbında), 2'si etken (19:23, 19:66 'mittu'). defter2 'pas' alanı PASS etiketini sayıyor; bu 6 ayetin 5'inde ★/★★ kaynağı pas (23:35 ★, 23:82 ★, 37:16 ★★; 37:53 ★★, 50:3 ★★ defter alanı, henüz okunmadı; 56:47 yıldız yok). Okumada 37:16 ★★ kaynağı incelenirken bulundu (TAM SAYIM morph.txt üzerinden).",
+  "olculen": {
+   "mit_bicimi_token": 8,
+   "PASS": [
+    "23:35",
+    "23:82",
+    "37:16",
+    "37:53",
+    "50:3",
+    "56:47"
+   ],
+   "etken": [
+    "19:23",
+    "19:66"
+   ],
+   "yildiz_kaynagi_pas": [
+    "23:35",
+    "23:82",
+    "37:16",
+    "37:53",
+    "50:3"
+   ]
+  },
+  "durum": "ACIK",
+  "oncelik": "P1",
+  "kaynak": "sûre 37 okuması, blok 11-20",
+  "etiket": "araç açığı (aday 924): metin hakkında kanıt DEĞİL; araç geliştirme dondurulmuş, onarım tam okuma sonrası (1009 ailesine komşu)",
+  "ek_vaka": [
+   {
+    "ayet": "37:47",
+    "not": "ters yön: 'yunzefûn' (IV. bab, fethalı = edilgen biçim) PASS etiketsiz, edilgen alanı 0; aynı lemmanın 56:19 kesreli 'yunzifûn' biçimi etken. Edilgen etiketi biçimle iki yönde uyuşmuyor (fazla: mâte mit-; eksik: 37:47).",
+    "blok": "37:41-50"
+   }
+  ],
+  "_grup": "AV_saffat"
+ },
+ {
+  "no": 1038,
+  "aday": "MORFOLOJİ İ'RÂB TUTARSIZLIĞI — gayr-i munsarif özel ad mecrur konumda ACC: 37:114 ve 37:120 'alâ mûsâ ve hârûn' — harf-i cerden sonra atıfla mecrur Hârûn ACC etiketli (Mûsâ GEN). Aynı dizge 'rabbi mûsâ ve hârûn' 7:122'de Hârûn GEN, 26:48'de ACC; 40:24 'ilâ fir'avne ve hâmâne ve qârûn' — Fir'avn GEN, Hâmân ACC, Qârûn GEN. Aktör alanı rolü i'râb etiketinden türetiyor (aktor.py: ACC → 'meful'), bu yüzden 37:114 ve 37:120'de Hârûn 'rol meful' yazılıyor. Korpusta Hârûn 20 token: GEN 7, ACC 10, NOM 3 (morph.txt).",
+  "olculen": {
+   "harun_token": 20,
+   "GEN": 7,
+   "ACC": 10,
+   "NOM": 3,
+   "mecrur_konumda_ACC": [
+    "26:48",
+    "37:114",
+    "37:120"
+   ],
+   "ayni_dizge_farkli_etiket": {
+    "7:122": "GEN",
+    "26:48": "ACC"
+   },
+   "ayni_ayette_karisik": {
+    "40:24": {
+     "fir'avn": "GEN",
+     "hâmân": "ACC",
+     "qârûn": "GEN"
+    }
+   }
+  },
+  "durum": "ACIK",
+  "oncelik": "P2",
+  "kaynak": "sûre 37 okuması, blok 111-120",
+  "etiket": "araç açığı (aday 924): metin hakkında kanıt DEĞİL; rol alanı (adlı aktör) etkileniyor; araç geliştirme dondurulmuş, onarım tam okuma sonrası (1037 ailesine komşu: morfoloji etiketi)",
+  "ek_vaka": [
+   {
+    "ayet": "37:123",
+    "not": "ters yön: 've inne ilyâse le-mine'l-murselîn' — İlyâs inne'nin ismi (mansub), morfoloji GEN etiketliyor; rol alanı 'mecrur' yazıyor. Gayr-i munsarif adın fethası i'râb etiketine iki yönde yanlış yansıyor (mecrur→ACC: Hârûn; mansub→GEN: İlyâs).",
+    "blok": "37:121-130"
+   },
+   {
+    "ayet": "37:139",
+    "not": "'ve inne yûnuse le-mine'l-murselîn' — Yûnus inne'nin ismi (mansub), morfoloji GEN; rol 'mecrur'. Aynı kalıp üç ayette: 37:123 İlyâs GEN (rol mecrur), 37:133 Lût ACC (rol meful; munsarif, tenvinli), 37:139 Yûnus GEN (rol mecrur) — yalnız munsarif ad doğru etiketli. Yûnus korpusta 4 token: 4:163 GEN, 6:86 ACC, 10:98 GEN, 37:139 GEN (morph.txt).",
+    "blok": "37:131-140"
+   }
+  ],
+  "_grup": "AV_saffat"
+ }
+]

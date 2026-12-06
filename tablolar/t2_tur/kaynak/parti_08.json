@@ -1,0 +1,1075 @@
+[
+ {
+  "no": 316,
+  "aday": "DİŞİL ODAK ÜÇLÜSÜ: Nahl'de üç ayrı sahnenin merkezinde dilbilgisel dişil var — 16:58-59 kız çocuğu (ٱلْأُنثَىٰ) · 16:68-69 arı (2FS emirler: ٱتَّخِذِى, كُلِى, فَٱسْلُكِى) · 16:92 iplik büken kadın (كَٱلَّتِى نَقَضَتْ). Sûrede 2FS'in kullanıldığı tek yer arı sahnesi; sûrenin tek benzetmesi ise kadın.",
+  "olculen": {
+   "16:58": "ٱلْأُنثَىٰ, edilgen müjde",
+   "16:68-69": "2FS ×7, vahiy muhatabı",
+   "16:92": "كَٱلَّتِى, tek benzetme",
+   "16:97": "أُنثَىٰ, koşuldan çıkarılan ayrım"
+  },
+  "test": "2FS kipinin korpus envanteri: kaç ayette, hangi muhataplarla (insan / hayvan / soyut)? Ve dişil özneli benzetmelerin dağılımı. NOT: bu aday yalnız DİLBİLGİSEL cinsiyet üzerinden kurulmuştur; toplumsal yorum içermez.",
+  "_grup": "T_nahl"
+ },
+ {
+  "no": 317,
+  "aday": "318 TAMAMLANDI — Nahl'de 'tek değişkenli ikiz' SEKİZ vaka ve sekizi de farklı sınıftan. Sonuncusu en geniş: 16:110↔16:119 ÇERÇEVE ikizi, değişen bir kelime değil üç fiillik ARA BÖLÜM. Ölçek şöyle: tek edat (84↔89) → tek fiil (25↔59) → tek hâl sözcüğü (28↔32) → şahıs (19↔23, 33↔118) → sayı (75↔76) → üç değişken (35↔82) → ara bölüm (110↔119).",
+  "olculen": {
+   "vaka": 8,
+   "en_ince": "tek edat مِن/فِى",
+   "en_genis": "üç fiillik ara bölüm",
+   "ek": [
+    "16:92↔94 birebir tekrar",
+    "16:120↔123 olumsuzluk edatı",
+    "16:62↔116 iyelik"
+   ]
+  },
+  "test": "294/318 taraması: eşleşmeyi hizalama ile kurup FARK BÜYÜKLÜĞÜNÜ ölçeklendir (harf → biçimbirim → kelime → öbek). Nahl'in sekiz vakası tek sûrede toplanma açısından anormal mi? Ve fark büyüklüğü ile iki ayet arasındaki mesafe arasında ilişki var mı?",
+  "_grup": "T_nahl"
+ },
+ {
+  "no": 318,
+  "aday": "أمة DİZİSİ TEKİLE İNİYOR: kök Nahl'de sekiz kez ve son geçişi bir TEK KİŞİYE yükleniyor — إِنَّ إِبْرَٰهِيمَ كَانَ أُمَّةً (16:120). Dizi: her ümmete elçi (36) → ümmetlerin eceli (61) → her ümmetten şahit (84, 89) → bir ümmet ötekinden kalabalık (92) → tek ümmet yapılabilirdi (93) → bir kişi bir ümmet (120). Sûrenin çokluk-teklik ekseni burada kapanıyor.",
+  "olculen": {
+   "gecis": 8,
+   "ayetler": [
+    36,
+    61,
+    84,
+    89,
+    92,
+    93,
+    120
+   ],
+   "son": "tek kişi = ümmet"
+  },
+  "test": "أمة kökünün korpus envanteri ve 'tek kişiye yüklenme' vakalarının sayımı; 16:120 tek mi? Ve sûre içinde bir kavramın çoğuldan tekile daralarak kapanması kalıbı — başka sûrelerde var mı (konum ölçütü: son geçiş sûrenin son %15'inde).",
+  "_grup": "T_nahl"
+ },
+ {
+  "no": 319,
+  "aday": "'İLÂHÎ EDİM / İNSANA YASAK' KALIBI DÖRT VAKAYA ÇIKTI ve İKİSİ ARDIŞIK AYETTE: مدد (15:19 / 16:88) · زين (15:16, 16:8 / 15:39, 16:63) · ضرب (16:74 yasak → 16:75 icra) · HARAM KILMA (16:115 sayım → 16:116 yasak). Son iki vakada yasak ve icra ARDIŞIK — biri yasaktan icraya, öteki icradan yasağa.",
+  "olculen": {
+   "vaka": 4,
+   "ardisik": [
+    "16:74→75",
+    "16:115→116"
+   ],
+   "yon": "yasak→icra ve icra→yasak"
+  },
+  "test": "305'in genişletilmiş hâli: aynı kökün hem NEHY hem ilâhî etken fâille geçtiği vakaların envanteri, ARDIŞIKLIK ayrı etiketlenerek. Bu bir üslup kalıbı mı yoksa rastlantı mı — ardışıklık için konum-eşli null.",
+  "_grup": "T_nahl"
+ },
+ {
+  "no": 320,
+  "aday": "SÛRELER ARASI KAPANIŞ HALKASI: مَعَ edatı iki komşu sûrenin son lafız bağlamında TERS YÖNDE. 15:96 (Hicr'in son Allah lafzı) يَجْعَلُونَ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ — insanlar 'Allah ile birlikte' başkasını koyuyor. 16:128 (Nahl'in son ayeti ve son lafzı) إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَوا۟ — Allah onlarla birlikte. Aynı edat, özne ve nesne yer değiştirmiş.",
+  "olculen": {
+   "15:96": "مَعَ ٱللَّهِ, insan fâil, şirk",
+   "16:128": "ٱللَّهَ مَعَ, lafız özne, beraberlik",
+   "konum": "ikisi de sûre kapanışında"
+  },
+  "test": "مَعَ + Allah lafzı kalıbının korpus envanteri ve yön sınıflandırması (lafız mecrur = şirk bağlamı / lafız özne = beraberlik bağlamı). Bu ayrım sistematik mi? Ve komşu sûrelerin kapanış ayetleri arasında sözcük düzeyinde bağ sıklığı — konum-eşli null.",
+  "_grup": "T_nahl"
+ },
+ {
+  "no": 321,
+  "aday": "جعل *(kılma, var etme)* SÛREDE İLK KEZ EDİLGEN, TAM DA YÜKÜMLÜLÜK TARTIŞMASINDA: kök Nahl'de on beş kez etken geçtikten sonra (16:5, 8, 12, 15, 20, 72 ×2, 78, 80 ×2, 81 ×3, 91, 93) 16:124'te edilgen oluyor — إِنَّمَا جُعِلَ ٱلسَّبْتُ. Koyanın adı, bir yükümlülüğün kime ait olduğu tartışılırken siliniyor.",
+  "olculen": {
+   "etken": 15,
+   "edilgen": 1,
+   "ayet": "16:124",
+   "baglam": "Sebt yükümlülüğü + ihtilaf"
+  },
+  "test": "جعل *(kılma, var etme)* kökünün çatı dağılımı korpus çapında; edilgen geçişlerin nesne sınıflandırması (yükümlülük / nitelik / yer). Edilgen çatı ile 'ihtilaf' bağlamı arasında ilişki var mı? İsm-i mef'ûl dizisi (281) ile birlikte okunacak.",
+  "_grup": "T_nahl"
+ },
+ {
+  "no": 322,
+  "aday": "İLÂHÎ FİİLDEN MUHATABIN ARACINA: iki kök sûre içinde bu geçişi yapıyor. وعظ — 16:90'da ilâhî fiil ve kapanış kipi (يَعِظُكُمْ), 16:125'te davetin aracı (ٱلْمَوْعِظَةِ ٱلْحَسَنَةِ). جدل *(tartışma)* — 16:111'de nefsin kendini savunması, 16:125'te muhataba emredilen en güzel tartışma. İkisi de 16:125'te birleşiyor.",
+  "olculen": {
+   "وعظ": "16:90 ilâhî → 16:125 araç",
+   "جدل": "16:111 nefs → 16:125 emir",
+   "birlesme": "16:125"
+  },
+  "test": "Bir kökün aynı sûre içinde ilâhî fâilden insan fâile geçtiği vakaların envanteri; 305/325'in (yasak kalıbı) tersi — orada fiil insana YASAK, burada insana EMANET. İki kalıbın kök kümeleri örtüşüyor mu?",
+  "_grup": "T_nahl"
+ },
+ {
+  "no": 323,
+  "aday": "İKİ VAAT, İKİ KİP MİMARİSİ (17:5 ↔ 17:7): açılışlar birebir aynı (فَإِذَا جَآءَ وَعْدُ …) ama birincide PERF asıl fiil + PERF sonuç + 'yerine getirilmiş vaat' mührü var; ikincide ASIL FİİL YOK, yalnız üç لِـ+MOOD:SUBJ amaç cümlesi, mühür de yok. Şartın cevabı (cevâbü'ş-şart) dilbilgisel olarak eksik. || REVİZE (17:104 bulundu): 17:7'nin eksik cevabı sûrenin SONUNDA veriliyor. 17:104 فَإِذَا جَآءَ وَعْدُ ٱلْءَاخِرَةِ جِئْنَا بِكُمْ لَفِيفًۭا — aynı şart, ve bu kez asıl fiil VAR ve PERF. Ayrıca 17:5'in mührü (وَعْدًۭا مَّفْعُولًۭا) 17:108'de dönüyor (وَعْدُ رَبِّنَا لَمَفْعُولًۭا), bu kez ilim verilenlerin ağzında. Yani 'ikinci vaat mühürsüz' tespiti AYET DÜZEYİNDE doğru, SÛRE DÜZEYİNDE değil — her iki eksik de sûre sonunda kapanıyor.",
+  "olculen": {
+   "17:5": [
+    "جَآءَ PERF",
+    "بَعَثْنَا PERF 1P",
+    "فَجَاسُوا۟ PERF",
+    "وَكَانَ وَعْدًۭا مَّفْعُولًۭا"
+   ],
+   "17:7": [
+    "جَآءَ PERF",
+    "لِيَسُۥٓـُٔوا۟ SUBJ",
+    "وَلِيَدْخُلُوا۟ SUBJ",
+    "وَلِيُتَبِّرُوا۟ SUBJ",
+    "asıl fiil YOK",
+    "mühür YOK"
+   ],
+   "not": "إِذَا + PERF Arapçada düzenli olarak geleceğe gönderme yapar; asimetri kipte değil KAPANIŞTA.",
+   "17:104": "فَإِذَا جَآءَ وَعْدُ ٱلْءَاخِرَةِ + جِئْنَا (PERF asıl fiil) — 97 ayet arayla",
+   "مفعول_korpus": [
+    [
+     4,
+     47
+    ],
+    [
+     8,
+     42
+    ],
+    [
+     8,
+     44
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     17,
+     108
+    ],
+    [
+     33,
+     37
+    ],
+    [
+     73,
+     18
+    ]
+   ]
+  },
+  "test": "Korpus taraması: (a) 'كَانَ وَعْدًۭا مَّفْعُولًۭا' benzeri tamamlanma mühürlerinin envanteri ve hangi vaatlere eklendiği; (b) فَإِذَا/إِذَا şart cümlelerinde cevabın hazfedildiği vakalar — kaç tane, ve hazif ile mühür yokluğu birlikte mi görülüyor? UYARI: bu ölçüm hiçbir olayı TARİHLEMİYOR; metin özel isim, tarih ve yer vermiyor, fâiller adsız (عِبَادًۭا لَّنَآ). Tarihleme ve güncel uygulama yorum katmanıdır ve bu projede yapılmıyor.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 324,
+  "aday": "عود *(geri dönme)* FİİLİNİN TAMAMLAYICI HAZFİ VE KUTBU: 17:8 وَإِنْ عُدتُّمْ عُدْنَا — neye dönüleceği söylenmiyor. Korpusta عود *(geri dönme)* 58 ayette geçiyor ve tamamlayıcı (إلى/فى/لـ) neredeyse hiç almıyor; aldığı DÖRT yerde (7:88, 7:89, 14:13, 18:20) فِى مِلَّة alıyor. Kutbu ise BEŞ ayette ٱنتهاء karşıtlığıyla belirleniyor (2:275, 6:28, 8:19, 8:38, 58:8). 8:19 وَإِن تَعُودُوا۟ نَعُدْ 17:8'in birebir yapı ikizi.",
+  "olculen": {
+   "عود_ayet": 58,
+   "tamamlayicili": 4,
+   "نهي_karsitligi": 5,
+   "yapi_ikizi": "8:19",
+   "simetrik_sart_toplam": 17,
+   "عود_olanlar": [
+    [
+     8,
+     19
+    ],
+    [
+     17,
+     8
+    ]
+   ]
+  },
+  "test": "SİMETRİK ŞART KALIBI (şart edatı + aynı kök + iki farklı şahıs) korpusta 17 vaka bulundu: 2:137(أمن *(güven; iman)*) 2:145(أتي *(gelme, getirme)*) 2:191(قتل *(öldürme)*) 2:194(عدو) 3:184(كذب *(yalan; yalanlama)*) 6:40(أتي *(gelme, getirme)*) 6:150(شهد *(şahitlik)*) 8:19(عود *(geri dönme)*) 14:21(هدي *(yol gösterme)*) 17:8(عود *(geri dönme)*) 22:42/29:18/35:4/35:25(كذب *(yalan; yalanlama)*) 47:7(نصر *(yardım)*) 59:7(نهي) 59:11(خرج *(çıkma, çıkarma)*). Test: bu kalıbın kök dağılımı rastgele mi, yoksa belirli anlam alanlarında mı yoğunlaşıyor (mukabele/karşılıklılık)? Ve kaçında tamamlayıcı hazfedilmiş?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 325,
+  "aday": "SÛRENİN AÇILIŞ AYETİNDE EKSEN ADI YOK: 17:1'de ne Allah lafzı ne Rab geçiyor; özne bir ilgi zamiri (سُبْحَٰنَ ٱلَّذِى). Ve şahıs cümle içinde üç kez kayıyor: أَسْرَىٰ 3MS → بَٰرَكْنَا/ءَايَٰتِنَا 1P → إِنَّهُۥ هُوَ 3MS. Merci adı bir kez bile anılmadan üç dilbilgisel konumdan geçiyor.",
+  "olculen": {
+   "A": 0,
+   "R": 0,
+   "ozne": "ٱلَّذِى",
+   "sahis_kaymasi": [
+    "3MS",
+    "1P",
+    "3MS"
+   ],
+   "muhur": "سَمِيع|بَصِير"
+  },
+  "test": "Sûre açılış ayetlerinde eksen adı yoğunluğu: kaç sûre ilk ayetinde lafız/Rab taşıyor? Ve 'سُبْحَٰنَ + ٱلَّذِى' kalıbının korpus envanteri; bu kalıpta özne hep adsız mı? KONUM-EŞLİ null gerekli (ilk ayetler özel konum).",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 326,
+  "aday": "İSRÂ'NIN FÂSILA TEKDÜZELİĞİ VE KIRIĞIN KONUMU: 111 ayetin 110'u ا ile bitiyor (A sınıfı); tek istisna 17:1 (ٱلْبَصِيرُ, ر) ve bu SÛRENİN İLK AYETİ. Hicr'de iki kırık ortadaydı (74, 85), Nahl'de ikisi de قَدِير'den geliyordu (70, 77). ÖLÇÜM HATASI: kafiye_kirik alanı 17:1'i işaretlemiyor çünkü kural önceki ayete bakıyor ve ilk ayette öncesi yok.",
+  "olculen": {
+   "A": 110,
+   "R": 1,
+   "kirik_ayet": 1,
+   "kafiye_kirik_alani": "boş",
+   "hicr": [
+    74,
+    85
+   ],
+   "nahl": [
+    70,
+    77
+   ]
+  },
+  "test": "287/307 ile birleşik: kafiye kırığı tespit kuralına 'sûre-içi baskın sınıftan sapma' ölçütü eklenmeli (şu anki kural yalnız yerel/ardışık karşılaştırma yapıyor). Düzeltilince korpusta kaç yeni kırık çıkıyor, ve kaçı ilk/son ayette?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 327,
+  "aday": "MM KAÇIRMA — MEKANİZMA DÜZELTİLDİ (327 revize). Önce '17:11 ve 17:19 belirlilik yüzünden kaçırılıyor' demiştim; YANLIŞTI. Gerçek sebep ARAYA GİREN KELİME: 17:11 يَدْعُ ٱلْإِنسَٰنُ بِٱلشَّرِّ دُعَآءَهُۥ (araya 2 kelime), 17:19 سَعَىٰ لَهَا سَعْيَهَا (araya 1 kelime). 17:26 تُبَذِّرْ تَبْذِيرًا ise BİTİŞİK ve belirsiz — MM etiketi alıyor. Yani kural üç ayrı sebeple düşüyor: (a) ٱل segmenti (15:85), (b) zamir eki segmenti (17:12 فَصَّلْنَٰهُ تَفْصِيلًا, 17:16 دَمَّرْنَٰهَا تَدْمِيرًا), (c) araya giren kelime (17:11, 17:19).",
+  "olculen": {
+   "mesafe_dagilimi_korpus": {
+    "0 kelime": 134,
+    "1 kelime": 96,
+    "2 kelime": 37,
+    "3 kelime": 23,
+    "toplam": 290
+   },
+   "mevcut_MM_etiketi": 3,
+   "17_vakalari": [
+    4,
+    7,
+    11,
+    12,
+    15,
+    16,
+    19,
+    23,
+    26,
+    28,
+    29,
+    40,
+    43,
+    45,
+    80,
+    91,
+    106,
+    111
+   ],
+   "tutan": "17:26 (bitişik + belirsiz)",
+   "dusen_sebep": [
+    "ٱل segmenti",
+    "zamir eki segmenti",
+    "araya giren kelime"
+   ]
+  },
+  "test": "282'nin düzeltmesi ÜÇ mekanizmayı da kapsamalı: kelime düzeyine geç VE araya giren kelimeye izin ver. Ama kaç kelimelik pencere? Korpusta V + aynı kökten ACC/VN isim mesafe dağılımı: 0→134, 1→96, 2→37, 3→23 ayet (toplam 290). Pencere seçimi elle örneklenmiş denetimle kalibre edilecek — 3 kelimelik pencerede yanlış pozitif oranı ölçülmeli.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 328,
+  "aday": "İSRÂ'DA TAM-AYET İKİZİ SIFIR. Hicr 11 ikiz (yedisi Sâd ile ardışık blok), Nahl 2, İsrâ 0 — üç komşu sûrede 11 → 2 → 0. Buna karşılık İsrâ'nın xref (kısmî dizi) bağı yüksek: 17:12 tek başına beş dizi taşıyor.",
+  "olculen": {
+   "hicr_ikiz": 11,
+   "nahl_ikiz": 2,
+   "isra_ikiz": 0,
+   "isra_xref_ornek": "17:12 → 5 dizi"
+  },
+  "test": "Tam-ayet ikizi sayısının sûre bazında dağılımı ve sıfır olan sûrelerin ortak özellikleri (uzunluk, fâsıla tekdüzeliği, nüzûl sırası). İsrâ'nın fâsıla tekdüzeliği (110/111) ile ikiz yokluğu arasında ilişki var mı — tekdüze kafiye ikizlenmeyi kolaylaştırır mı zorlaştırır mı?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 329,
+  "aday": "ESMÂ SAHTE POZİTİFİ İSRÂ'DA EN YÜKSEK ORANDA: 49 tokenın en az 22'si esmâ değil — آخِر ×7 ('âhiret'), كَبِير ×6 (çoğu 'büyük'), مُؤْمِن ×3, بَرّ ×3 (17:67, 68, 70 — 'kara'), أَحَد, حَسِيب (17:14, NEFSİN sıfatı), شَكُور (17:3, NÛH'un sıfatı). Yani listedeki tokenların yaklaşık %45'i.",
+  "olculen": {
+   "token": 49,
+   "sahte_en_az": 22,
+   "oran": 0.45,
+   "yeni_sinif": "بَرّ = 'kara' (deniz karşıtı), 17:67/68/70"
+  },
+  "test": "272/291 ile birleşik doğrulama seti: Hûd 5 lemma + Hicr 3 + Nahl 1 (آخِر) + İsrâ 7 lemma. esma_listesi.json bağlam kuralıyla yeniden kurulduğunda bu 22 tokenın hepsi elenmeli; elenmezse kural yetersizdir.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 330,
+  "aday": "İSRÂ BUYRUK BLOKU BİR İNCLUSİO İLE SINIRLANMIŞ: 17:22 ve 17:39 aynı yasağı BİREBİR taşıyor (لَا تَجْعَلْ مَعَ ٱللَّهِ إِلَٰهًا ءَاخَرَ) ve arada on altı ayetlik bir emir-yasak dizisi var. Sonuç cümlesi değişiyor: فَتَقْعُدَ (etken) → فَتُلْقَىٰ فِى جَهَنَّمَ (EDİLGEN). Ve blokun içeriği kapanışta 'hikmet' diye adlandırılıyor (مِنَ ٱلْحِكْمَةِ).",
+  "olculen": {
+   "acilis": [
+    17,
+    22
+   ],
+   "kapanis": [
+    17,
+    39
+   ],
+   "uzunluk": 18,
+   "allah_lafzi_blokta": [
+    22,
+    33,
+    39
+   ],
+   "sonrasi": "17:40-91 = 52 ayetlik Allah-sessizliği",
+   "fig_blokta": "HASR 4, NEHY 6"
+  },
+  "test": "Korpus taraması: birebir tekrarlanan bir cümleyle açılıp kapanan ayet blokları (inclusio) — kaç tane, hangi uzunlukta, ve tekrarda değişen öğe hangi dilbilgisel sınıftan? 146 (Tevbe inclusio'su) ile aynı aile; ikisi tek testte birleştirilebilir.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 331,
+  "aday": "İSM-İ MEF'ÛL ÇİFTİ KALIBI — DÖRT AYET, BEŞ SÖZCÜK: 17:18 مَذْمُومًۭا مَّدْحُورًۭا · 17:22 مَذْمُومًۭا مَّخْذُولًۭا · 17:29 مَلُومًۭا مَّحْسُورًۭا · 17:39 مَلُومًۭا مَّدْحُورًۭا. Beş sözcük (مذموم, مدحور, مخذول, ملوم, محسور) dört farklı çift oluşturuyor; hiçbir çift tekrarlanmıyor. İsrâ'nın ppc yoğunluğu zaten korpusun 3.2 katı.",
+  "olculen": {
+   "ciftler": [
+    [
+     17,
+     18
+    ],
+    [
+     17,
+     22
+    ],
+    [
+     17,
+     29
+    ],
+    [
+     17,
+     39
+    ]
+   ],
+   "sozcuk": 5,
+   "ppc_oran": 0.0225,
+   "korpus": 0.0071
+  },
+  "test": "İkili ism-i mef'ûl kapanışlarının korpus envanteri; İsrâ'nın fâsıla tekdüzeliği (110/111 ا) bu kalıbı zorunlu mu kılıyor — yani kafiye kısıtı sözcük seçimini daraltıyor mu? Fâsıla sınıfı ile son iki sözcüğün biçimi arasındaki ilişki ölçülecek.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 332,
+  "aday": "AYNI ORGAN ÜÇLÜSÜ, İKİ HUKUKÎ KONUM: 16:78'de ٱلسَّمْع + ٱلْأَبْصَٰر + ٱلْأَفْـِٔدَة insana VERİLEN nimetler (şükür gerekçesi); 17:36'da ٱلسَّمْع + ٱلْبَصَر + ٱلْفُؤَاد hepsinden SORULACAK olanlar. Aynı üçlü, aynı sıra, iki komşu sûrede ihsan ve sorumluluk.",
+  "olculen": {
+   "16:78": "جَعَلَ لَكُمُ … لَعَلَّكُمْ تَشْكُرُونَ",
+   "17:36": "كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًۭا",
+   "sira": "işitme → görme → gönül, ikisinde de aynı"
+  },
+  "test": "Bu üçlünün korpus envanteri ve her geçişte aldığı yüklem sınıfı (ihsan / sorumluluk / mühürlenme / yokluk). Sıra hep aynı mı? Sıra sabitse bu bir donmuş terkiptir ve 320'deki 'sabit terkip' ayrıştırmasına girer.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 333,
+  "aday": "سُلْطَٰن ADININ TARAF DEĞİŞTİRMESİ: 15:42 ve 16:99-100'de şeytanın insanlar üzerindeki hâkimiyeti (hep OLUMSUZ ya da sınırlı); 17:33'te öldürülenin velisine VERİLEN yetki (olumlu, 1P fâil: جَعَلْنَا لِوَلِيِّهِۦ سُلْطَٰنًۭا). Aynı ad, gayb tarafından beşerî-hukukî tarafa geçiyor.",
+  "olculen": {
+   "15:42": "لَيْسَ لَكَ عَلَيْهِمْ سُلْطَٰنٌ",
+   "16:99": "لَيْسَ لَهُۥ سُلْطَٰنٌ",
+   "16:100": "إِنَّمَا سُلْطَٰنُهُۥ",
+   "17:33": "جَعَلْنَا لِوَلِيِّهِۦ سُلْطَٰنًۭا"
+  },
+  "test": "سلط kökünün korpus envanteri ve sahip sınıflandırması (şeytan / insan / delil / hükümdarlık). Kaçı olumsuzlanmış, kaçı verilmiş? Ve olumsuzlananların hepsi gayb tarafında mı?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 334,
+  "aday": "DONMUŞ ÜÇLÜ VE TEK SAPMA: سمع *(işitme)* + بصر *(görme)* + فؤاد üçlüsü korpusta ALTI ayette geçiyor ve sıra altısında da aynı (işitme → görme → gönül). Kapanışlar: DÖRDÜ تَشْكُرُونَ (16:78, 23:78, 32:9, 67:23), biri يَسْتَهْزِءُونَ (46:26, organlar fayda vermedi), ve 17:36 TEK BAŞINA مَسْـُٔولًۭا (hukukî sorumluluk).",
+  "olculen": {
+   "toplam": 6,
+   "sükür": 4,
+   "faydasizlik": 1,
+   "sorumluluk": 1,
+   "sira": "sabit",
+   "فأد_dikey_شكر": 22.9,
+   "aciklama": "فأد'ın sonrası zenginleşmesindeki شكر ×22.9'un tamamı bu dört ayetten geliyor"
+  },
+  "test": "320 ile birleşik: sabit terkip envanterine bu üçlü de eklenecek ve zenginleşme skorları terkip-dışı geçişler üzerinden yeniden hesaplanacak. Ayrıca: donmuş terkiplerin kapanış yükleminin dağılımı — kaç terkip tek bir yüklem sınıfına bağlı, kaçı sapma gösteriyor? 17:36 gibi TEK sapmalar korpusta ne sıklıkta?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 335,
+  "aday": "288 İÇİN İLK BÜYÜK-N DOĞRULAMASI: قتل *(öldürme)* kökü 170 geçişli (önceki yedi vaka n=3–59 arasındaydı) ve modal komşuluğunun dört üyesi 17:31–33 arasına yayılmış: خطأ ×6.1 (17:31), حرم ×4.5 ve سلط ×4.6 ve قتل (17:33). Yani 'okunan ayet kökün modal komşuluğunu taşıyor' gözlemi küçük örneklem artefaktına indirgenemiyor.",
+  "olculen": {
+   "n": 170,
+   "komsu_kat": {
+    "شهر": 6.3,
+    "fırka": 6.2,
+    "أذي": 5.6,
+    "سلط": 4.6,
+    "haram": 4.5,
+    "خطأ": 6.1
+   },
+   "allah_medyan": 7,
+   "null_ref": 11,
+   "17:33_lafiz_mesafe": 4
+  },
+  "test": "288/295/301'in jackknife testinde قتل *(öldürme)* KONTROL GRUBU olarak kullanılacak: büyük-n köklerde tek ayet çıkarıldığında skor ne kadar düşüyor? Eğer büyük-n'de skor sağlam kalıyorsa, küçük-n vakaları ayrı bir sınıf olarak işaretlenmeli ve yalnız onlar geri çekilmeli.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 336,
+  "aday": "سُلْطَٰن ADININ İKİ KÜMESİ VE İSRÂ'NIN İKİSİNİ BİRDEN TAŞIMASI: (a) ليس *(değil)* ile olumsuzlanan — 15:42, 16:99, 17:65, 22:71, öznesi hep gayb tarafı; (b) قتل *(öldürme)* ile geçen — 4:90, 4:91, 17:33. 4:90-91'de 'aleyhlerine yol yok' (yine olumsuz), 17:33'te ise 1P fâille VERİLEN yetki. İsrâ tek sûrede hem verileni (17:33) hem alınanı (17:65) taşıyor.",
+  "olculen": {
+   "olumsuz": [
+    [
+     15,
+     42
+    ],
+    [
+     16,
+     99
+    ],
+    [
+     17,
+     65
+    ],
+    [
+     22,
+     71
+    ]
+   ],
+   "قتل_ile": [
+    [
+     4,
+     90
+    ],
+    [
+     4,
+     91
+    ],
+    [
+     17,
+     33
+    ]
+   ],
+   "dikey_سلط": {
+    "n": 39,
+    "oncesi_ليس": 6.9,
+    "sonrasi_قتل": 4.8,
+    "allah_medyan": 11
+   }
+  },
+  "test": "333'ün genişletilmiş hâli: سلط kökünün 39 geçişinin tam sınıflandırması — sahip (şeytan / insan / delil / hükümdarlık) × kutup (verilen / olumsuzlanan). Olumsuzlananların hepsi gayb tarafında mı? Ve 'delil' anlamındaki سلطان (سُلْطَٰنٍۢ مُّبِينٍۢ) ayrı bir küme mi?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 337,
+  "aday": "'ARTAN ŞEY' KALIBI — aynı sözdizimi, üç farklı artan: 17:41 وَمَا يَزِيدُهُمْ إِلَّا نُفُورًۭا · 17:60 فَمَا يَزِيدُهُمْ إِلَّا طُغْيَٰنًۭا كَبِيرًۭا · 17:82 إِلَّا خَسَارًۭا. Üçünde de HASR, üçünde de aynı fiil (زيد *(artırma)*), ve üçünde de amaç olumlu (tezekkür / korkutma / şifâ) ama sonuç olumsuz.",
+  "olculen": {
+   "17:41": "نُفُور (amaç: لِيَذَّكَّرُوا۟)",
+   "17:60": "طُغْيَٰن كَبِير (amaç: نُخَوِّفُهُمْ)",
+   "17:82": "خَسَار (okunacak)",
+   "ortak": "زيد + HASR"
+  },
+  "test": "'مَا يَزِيدُهُمْ إِلَّا' kalıbının korpus envanteri: kaç geçiş, artan şeylerin sözlüğü, ve her geçişte amacın olumlu olup olmadığı. Amaç-sonuç tersliği kalıbın zorunlu parçası mı?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 338,
+  "aday": "ضرب *(vurma; mesel getirme)* مثل *(benzer, mesel)* FİİLİNİN ÜÇ FÂİLİ, İKİ SÛREDE: 16:74 yasak (لَا تَضْرِبُوا۟ لِلَّهِ ٱلْأَمْثَالَ, 2MP) → 16:75 ilâhî edim (ضَرَبَ ٱللَّهُ مَثَلًا, ardışık ayette) → 17:48 İHLÂL (ضَرَبُوا۟ لَكَ ٱلْأَمْثَالَ, karşı taraf, nesnesi MUHATAP). Aday 305'teki 'ilâhî edim / insana yasak' kalıbı burada üçüncü halkayla kapanıyor: yasak, ilâhî kullanım, ve yasağın çiğnenmesi.",
+  "olculen": {
+   "yasak": [
+    16,
+    74
+   ],
+   "ilahi": [
+    16,
+    75
+   ],
+   "ihlal": [
+    17,
+    48
+   ],
+   "305_diger_kokler": [
+    "مدد",
+    "زين",
+    "بسط"
+   ]
+  },
+  "test": "305'in genişletilmiş testi: 'yasak + ilâhî edim' çifti bulunan köklerde ÜÇÜNCÜ bir halka (ihlâl anlatısı) var mı? Dört kök (ضرب *(vurma; mesel getirme)*, مدد *(uzatma, destekleme)*, زين *(süsleme)*, بسط *(açma, yayma)*) için tam tarama; üçlü tamamlanan kaç tane?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 339,
+  "aday": "رَبُّكَ/رَبُّكُمْ أَعْلَمُ KALIBI VE GENİŞLEYEN NESNE: 17:25 بِمَا فِى نُفُوسِكُمْ (iç) → 17:54 بِكُمْ (kişi) → 17:55 بِمَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ (evren). Üç geçiş, üç ölçek, ve 54-55 ARDIŞIK. Kapsam her adımda büyüyor.",
+  "olculen": {
+   "17:25": "نُفُوسِكُمْ",
+   "17:54": "بِكُمْ",
+   "17:55": "مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+   "ardisik": [
+    54,
+    55
+   ]
+  },
+  "test": "'رَبُّ + أَعْلَمُ' kalıbının korpus envanteri ve nesnesinin ölçek sınıflandırması (iç / kişi / topluluk / evren). Sûre içinde ölçek monoton artıyor mu, yoksa bu İsrâ'ya özgü mü?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 340,
+  "aday": "KARŞI TARAF SUÇLAMASININ ÜÇ TERİMİ, ÜÇ KOMŞU SÛREDE: مَجْنُون (15:6) → مُفْتَرٍ (16:101) → مَّسْحُور (17:47). Üçü de HASR ya da nidâ ile kuruluyor. Ve مَّسْحُور 15:15'te inkârcıların KENDİLERİ hakkında kullandığı sözcüktü (بَلْ نَحْنُ قَوْمٌۭ مَّسْحُورُونَ) — aynı ism-i mef'ûl, biri kendi hâli biri muhatabın niteliği.",
+  "olculen": {
+   "15:6": "مَجْنُون (akıl)",
+   "16:101": "مُفْتَرٍ (kaynak)",
+   "17:47": "مَّسْحُور (etki altında)",
+   "15:15": "مَّسْحُورُون, KENDİLERİ için"
+  },
+  "test": "Elçiye yöneltilen suçlama terimlerinin korpus envanteri (مجنون, مفتر, ساحر, مسحور, شاعر, كاهن) ve her terimin geçtiği söz ediminin sınıfı. 259/298 (karşı taraf söylemi) ile birleşik.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 341,
+  "aday": "صَرَّفْنَا فِى هَٰذَا ٱلْقُرْءَانِ ('bu Kur'ân'da türlü türlü açıkladık') kalıbı korpusta ÜÇ geçiş ve ÜÇÜNDE DE olumsuz sonuç: 17:41 نُفُور (kaçış) · 17:89 فَأَبَىٰٓ أَكْثَرُ ٱلنَّاسِ (çoğu direndi) · 18:54 أَكْثَرَ شَىْءٍۢ جَدَلًا (en çok tartışan). صرف kökü 29 ayette geçiyor ama yalnız bu üçü metne bağlanıyor; ikisi İsrâ'da. || KAPANDI (18:54 okundu): üçüncü geçiş de olumsuz — أَكْثَرَ شَىْءٍۢ جَدَلًۭا. Kalıbın üç geçişinin ÜÇÜ DE olumsuz sonuç taşıyor; tahmin doğrulandı.",
+  "olculen": {
+   "صرف_toplam": 29,
+   "صرف+قرآن": [
+    [
+     17,
+     41
+    ],
+    [
+     17,
+     89
+    ],
+    [
+     18,
+     54
+    ],
+    [
+     20,
+     113
+    ],
+    [
+     46,
+     29
+    ]
+   ],
+   "kalip_ucu": [
+    [
+     17,
+     41
+    ],
+    [
+     17,
+     89
+    ],
+    [
+     18,
+     54
+    ]
+   ],
+   "sonuclar": [
+    "نفور",
+    "إباء",
+    "جدل"
+   ],
+   "18:54": "جَدَل (tartışma)"
+  },
+  "test": "Kalıbın üç geçişinde de olumsuz sonuç gelmesi rastlantı mı? 'açıklama/çeşitlendirme fiili + sonuç cümlesi' yapısının korpus envanteri (صرف, فصّل, بيّن) ve sonuç kutbunun dağılımı. Motive eden 17:41 dışlanarak.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 342,
+  "aday": "زيد *(artırma)* + إلّا KALIBININ İKİ SÛREDE YIĞILMASI: korpusta 14 ayet; İsrâ 3 (41 نُفُور, 60 طُغْيَٰن كَبِير, 82 خَسَار), Nûh 4 (6 فِرَار, 21 خَسَار, 24 ضَلَٰل, 28 تَبَار). On dört vakanın YEDİSİ iki sûrede. Ve 13'ü olumsuz; tek olumlu vaka 33:22 (مَا زَادَهُمْ إِلَّآ إِيمَٰنًۭا وَتَسْلِيمًۭا) — yani kalıp zorunlu olarak olumsuz DEĞİL.",
+  "olculen": {
+   "toplam": 14,
+   "isra": [
+    41,
+    60,
+    82
+   ],
+   "nuh": [
+    6,
+    21,
+    24,
+    28
+   ],
+   "olumsuz": 13,
+   "olumlu": [
+    [
+     33,
+     22
+    ]
+   ],
+   "diger": [
+    [
+     9,
+     47
+    ],
+    [
+     35,
+     39
+    ],
+    [
+     35,
+     42
+    ],
+    [
+     42,
+     23
+    ],
+    [
+     74,
+     31
+    ],
+    [
+     78,
+     30
+    ]
+   ]
+  },
+  "test": "337'nin ölçülmüş hâli. Test: kalıbın sûre bazında dağılımı konum-eşli null'a göre anormal mi? Ve olumlu tek vakanın (33:22) öznesi müminler — kutup ile özne sınıfı arasında bağ var mı?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 343,
+  "aday": "نفر *(topluluk; kaçış)* KÖKÜ İSRÂ'DA ÜÇ KEZ VE İKİ KARŞIT ANLAMDA: 17:6 أَكْثَرَ نَفِيرًۭا ('sayıca daha çok', toplanma, bir nimet sayımı içinde) ↔ 17:41 ve 17:46 نُفُورًۭا ('kaçış', dağılma, bir başarısızlığın adı). Kök korpusta 16 ayette geçiyor; hiçbir sûre üç taşımıyor.",
+  "olculen": {
+   "toplam_ayet": 16,
+   "isra": [
+    6,
+    41,
+    46
+   ],
+   "anlam": {
+    "17:6": "نَفِير = kalabalık/sayı",
+    "17:41": "نُفُور = kaçış",
+    "17:46": "نُفُور = kaçış"
+   }
+  },
+  "test": "267/320 ile aynı aile: tek kökün karşıt anlamlarda kullanımı. نفر *(topluluk; kaçış)* kökünün 16 geçişinin anlam sınıflandırması (toplanma / dağılma / seferberlik) ve dikey okuma bu ayrım YAPILMADAN koşulduğunda sahte komşuluk üretiyor mu? kavram_ad ayrımı gerekli mi?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 344,
+  "aday": "DEVE (ناقة) — YEDİ AYET, ÜÇ KATEGORİ ADI, VE 17:59'UN İKİ TEKİLLİĞİ. Adlandırmalar: ءَايَة (7:73, 11:64) · فِتْنَة (54:27) · مُبْصِرَة (17:59). TEKİLLİK 1: deveye yapılan eylem beş ayette عقر (7:77, 11:65, 26:157, 54:29, 91:14), 17:59'da ise فَظَلَمُوا۟ بِهَا — farklı kök VE بِ edatıyla, doğrudan nesne almadan. TEKİLLİK 2: مُبْصِرَة sıfatı korpusta gündüze (10:67, 17:12, 27:86, 40:61) ya da soyut âyetlere (27:13) takılıyor; 17:59 onu bir CANLIYA takan tek ayet. Ve İsrâ sıfatın iki anlamını (17:12 gündüz, 17:59 deve) birden taşıyan tek sûre.",
+  "olculen": {
+   "ناقة_ayet": [
+    [
+     7,
+     73
+    ],
+    [
+     7,
+     77
+    ],
+    [
+     11,
+     64
+    ],
+    [
+     17,
+     59
+    ],
+    [
+     26,
+     155
+    ],
+    [
+     54,
+     27
+    ],
+    [
+     91,
+     13
+    ]
+   ],
+   "عقر_deve": [
+    [
+     7,
+     77
+    ],
+    [
+     11,
+     65
+    ],
+    [
+     26,
+     157
+    ],
+    [
+     54,
+     29
+    ],
+    [
+     91,
+     14
+    ]
+   ],
+   "عقر_kisir": [
+    [
+     3,
+     40
+    ],
+    [
+     19,
+     5
+    ],
+    [
+     19,
+     8
+    ]
+   ],
+   "مبصر_gunduz": [
+    [
+     10,
+     67
+    ],
+    [
+     17,
+     12
+    ],
+    [
+     27,
+     86
+    ],
+    [
+     40,
+     61
+    ]
+   ],
+   "مبصر_ayet": [
+    [
+     27,
+     13
+    ],
+    [
+     17,
+     59
+    ]
+   ],
+   "ثمود_ayet": 25
+  },
+  "test": "(a) Kıssa anlatımında suç fiilinin sûreden sûreye değişmesi: aynı olay için kullanılan fiil setinin envanteri (عقر *(kısırlık; (deve) kesme)*/ظلم *(zulüm)*/كذّب/عتا) ve dağılımı; 17:59'un sapması sistematik mi (İsrâ genelinde fiil seçimi farklı mı)? (b) مبصر/مبصرة sıfatının nesne sınıflandırması. (c) BİYOLOG NOTU: deve, korpusta bir bireyin KAYNAK PAYLAŞIMIYLA tanımlandığı tek canlı (26:155 شِرْب bölüşümü, 91:13 سُقْيَا, 11:64 otlanma izni); Nahl'de أَنْعَٰم insan-faydası kalemleriyle tanımlanıyordu (16:5-8). İki farklı dilbilgisel muamele — norm çıkarılmadı.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 345,
+  "aday": "ÂDEM-İBLÎS SAHNESİ ÜÇ SÛREDE, HER SEFERİNDE FARKLI MİMARİ. Malzeme: صَلْصَٰل مِنْ حَمَإٍ مَّسْنُون (15:26/28/33) → نُطْفَة (16:4, insan yaratılışı) → طِين (17:61) — 292'nin dördüncü terimi. İtiraz kipi: haber (15:33 لَمْ أَكُن لِّأَسْجُدَ) → soru (17:61 ءَأَسْجُدُ). Mühlet fiili: أَنظِرْنِى (15:36) → أَخَّرْتَنِ (17:62). Süre: يَوْمِ يُبْعَثُونَ → يَوْمِ ٱلْقِيَٰمَةِ. İstisna ölçütü: NİTELİK (ٱلْمُخْلَصِين, 15:40) → SAYI (قَلِيل, 17:62). Program: İblîs ilan ediyor (15:39) → İblîs'e SÖYLENİYOR (17:64, dört IMPV).",
+  "olculen": {
+   "malzeme": 4,
+   "itiraz_kipi": [
+    "haber",
+    "soru"
+   ],
+   "muhlet_fiili": [
+    "نظر",
+    "أخر"
+   ],
+   "sure": [
+    "يوم يبعثون",
+    "يوم القيامة"
+   ],
+   "istisna": [
+    "nitelik",
+    "sayı"
+   ],
+   "program": [
+    "ilan",
+    "emir"
+   ]
+  },
+  "test": "Aynı kıssanın sûreden sûreye değişen öğelerinin sistematik envanteri: hangi öğeler sabit (secde emri, İblîs'in reddi), hangileri değişken (malzeme, kip, süre, istisna ölçütü)? Değişkenlik sûrenin genel ölçüm profiliyle (ortalama ayet uzunluğu, söz edimi dağılımı) ilişkili mi? 344'teki deve vakasıyla aynı aile.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 346,
+  "aday": "سُلْطَٰن ÜÇ KONUM TEK SÛREDE (336 tamamlandı): 17:33 velîye VERİLEN (جَعَلْنَا لِوَلِيِّهِۦ) · 17:65 İblîs'te OLMAYAN (لَيْسَ لَكَ) · 17:80 muhatap için İSTENEN (وَٱجْعَل لِّى مِن لَّدُنكَ). Verme fiili birinci ve üçüncüde aynı (جعل *(kılma, var etme)*), biri gerçekleşmiş biri talep.",
+  "olculen": {
+   "17:33": "verilen, 1P PERF",
+   "17:65": "olumsuz, ليس",
+   "17:80": "istenen, IMPV",
+   "سلط_toplam": 39
+  },
+  "test": "336'nın kapanışı. Ek soru: سلطان'ın 'verilen / olumsuzlanan / istenen' üçlü konumu başka sûrelerde de bir arada bulunuyor mu, yoksa İsrâ'ya mı özgü?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 347,
+  "aday": "وَكِيل ADI İSRÂ'DA DÖRT KONUMDA: 17:2 'benden başka vekil edinmeyin' (yasak) · 17:54 'seni vekil göndermedik' (görev reddi) · 17:65 'vekil olarak Rabbin yeter' (yeterlilik) · 17:68 'vekil bulamazsınız' (yokluk). Dört ayet, dört farklı hukukî konum; sûrede beş token.",
+  "olculen": {
+   "konumlar": [
+    [
+     17,
+     2
+    ],
+    [
+     17,
+     54
+    ],
+    [
+     17,
+     65
+    ],
+    [
+     17,
+     68
+    ]
+   ],
+   "token": 5,
+   "esma_listesinde": "وَكِيل sayılıyor — bazıları P0 (insan için kullanım)"
+  },
+  "test": "وكل kökünün korpus envanteri ve 'vekil' adının sahip sınıflandırması (ilâhî / beşerî / yokluk). Esmâ listesi bu ayrımı yapıyor mu? 329'daki İsrâ P0 setine ekleniyor.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 348,
+  "aday": "قُرْءَان SÖZCÜĞÜNÜN İKİ ANLAMI: İsrâ'da on bir geçişin onunda KİTABIN ADI (17:9, 41, 45, 46, 60, 82, 88, 89, 106...), 17:78'de ise OKUMA EYLEMİNİN adı: قُرْءَانَ ٱلْفَجْرِ (fecrin okuması), ve tek ayette iki kez. Aynı lemma, metin ve edim.",
+  "olculen": {
+   "isra_toplam": 11,
+   "eylem_anlami": [
+    [
+     17,
+     78
+    ]
+   ],
+   "aktor_listesi": "قُرْءان 11 kez — okunan sûrelerin en yoğunu"
+  },
+  "test": "قرأ *(okuma)* kökünün korpus envanteri ve قُرْءان lemmasının anlam sınıflandırması (kitap adı / okuma edimi). Kaç geçiş edim anlamında? Ve aktör kataloğu (varlik_katalog) bu ayrımı yapıyor mu — yapmıyorsa 'kitab' etiketi yanlış atanmış olabilir.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 349,
+  "aday": "İSRÂ'NIN LAFIZ MİMARİSİ: 10 Allah lafzı 3 + 52 ayet sessizlik + 7 olarak dağılmış. İlk üçü (22, 33, 39) BUYRUK BLOKUNUN sınırlarında ve ortasında; 40-91 arası tam sessizlik; son yedisi kapanış bölümünde. VE sessizliği kıran lafız (17:92) KARŞI TARAFIN TALEBİ içinde (تَأْتِىَ بِٱللَّهِ), 17:94'te yine karşı tarafın sözünde (أَبَعَثَ ٱللَّهُ). Hicr 15:69 (bir insanın hitabı) ve Nahl 16:96 (şirkin tarifi) ile aynı kalıp.",
+  "olculen": {
+   "lafiz": [
+    22,
+    33,
+    39,
+    92,
+    94,
+    96,
+    97,
+    99,
+    110,
+    111
+   ],
+   "sessizlik": [
+    [
+     40,
+     52
+    ],
+    [
+     1,
+     21
+    ],
+    [
+     23,
+     10
+    ],
+    [
+     100,
+     10
+    ]
+   ],
+   "kirilma_konumu": "karşı tarafın talebi"
+  },
+  "test": "276'nın genişletilmiş hâli: uzun Allah-sessizliği (>30 ayet) sonrası ilk lafzın KONUŞAN-SINIFI dağılımı, korpus çapında. Üç sûrede üç kez anlatıcı-dışı konum çıktı — bu oran null'a göre anormal mi? Motive eden üç sûre dışlanarak.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 350,
+  "aday": "İSRÂ'NIN ÜÇ HALKASI: (1) وَعْدُ ٱلْءَاخِرَة — 17:7 cevapsız şart ↔ 17:104 cevap (97 ayet). (2) مَّفْعُول — 17:5 anlatıcının mührü ↔ 17:108 ilim verilenlerin sözü (103 ayet). (3) ٱلَّذِى ile adsız özne — 17:1 ↔ 17:111 (110 ayet). Üç halka da sûrenin neredeyse tamamını kapsıyor ve üçü de farklı türden (sözdizimsel eksilti, sözcük tekrarı, özne yapısı).",
+  "olculen": {
+   "halka1": [
+    [
+     17,
+     7
+    ],
+    [
+     17,
+     104
+    ]
+   ],
+   "halka2": [
+    [
+     17,
+     5
+    ],
+    [
+     17,
+     108
+    ]
+   ],
+   "halka3": [
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     111
+    ]
+   ],
+   "mesafe": [
+    97,
+    103,
+    110
+   ]
+  },
+  "test": "284 (Nahl halkası) ile birleşik: sûre-içi halka yapılarının envanteri ve türlerin sınıflandırması (cümle tekrarı / eksilti kapanışı / yapı tekrarı). Halka uzunluğunun sûre uzunluğuna oranı — İsrâ'da üçü de %87 üzeri; bu tipik mi?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 351,
+  "aday": "ORGAN ÜÇLÜSÜNÜN ÜÇ HUKUKÎ KONUMU TEK SÛREDE (334'ün İsrâ ayağı): 17:36 سمع *(işitme)*/بصر *(görme)*/فؤاد SORULACAK · 17:46 kalp ve kulak KAPATILMIŞ (أَكِنَّة, وَقْر) · 17:97 عمي *(körlük)*/بكم/صمّ İPTAL. Sorumluluk → engel → yokluk. Ve 334'e göre üçlü korpusta altı ayette, dördü şükür bağlamında; İsrâ üçlüyü üç ayrı hukukî çerçevede kullanan tek sûre.",
+  "olculen": {
+   "17:36": "مَسْـُٔولًۭا",
+   "17:46": "أَكِنَّة + وَقْر",
+   "17:97": "عُمْيًۭا وَبُكْمًۭا وَصُمًّۭا",
+   "korpus_uclu": 6
+  },
+  "test": "334 ile birleşik. Ek: 'organ + hukukî yüklem' kalıbının korpus taraması — sorumluluk / engel / yokluk üçlüsü başka sûrelerde de tam mı, yoksa İsrâ'ya mı özgü?",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 352,
+  "aday": "زيد *(artırma)* + HASR DİZİSİ İSRÂ'DA BEŞ KEZ VE SONUNCUSU OLUMLU: نُفُور (41) · طُغْيَٰن (60) · خَسَار (82) · سَعِير (97, alev) · خُشُوع (109, huşû). Dördü olumsuz, beşincisi olumlu ve sûrenin SON زيد *(artırma)* geçişi — ayrıca secde ayeti (۩). 342'de korpus çapında 14 vakadan 13'ü olumsuzdu; İsrâ tek başına hem dört olumsuz hem tek olumluyu taşıyor.",
+  "olculen": {
+   "isra_zeyd": [
+    41,
+    60,
+    82,
+    97,
+    109
+   ],
+   "kutup": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "+"
+   ],
+   "korpus_olumlu": [
+    [
+     33,
+     22
+    ],
+    [
+     17,
+     109
+    ]
+   ]
+  },
+  "test": "342'nin kapanışı. Korpusta 'زيد *(artırma)* + إلّا' olumlu vakalar yalnız 33:22 ve 17:109 — ikisinde de özne MÜMİNLER/ilim verilenler. Kutup ile özne sınıfı arasındaki bağ ki-kare ile ölçülecek.",
+  "_grup": "U_isra"
+ },
+ {
+  "no": 353,
+  "aday": "SÛRE SINIRI BAĞI (17→18): İsrâ'nın SON ayeti ve Kehf'in İLK ayeti aynı formülle açılıyor (ٱلْحَمْدُ لِلَّهِ ٱلَّذِى). Ve İsrâ'nın kapanış olumsuzlaması لَمْ يَتَّخِذْ وَلَدًۭا, Kehf'in dördüncü ayetinde KARŞI TARAFIN İDDİASI olarak dönüyor: ٱتَّخَذَ ٱللَّهُ وَلَدًۭا. Aynı fiil, aynı nesne, iki sûre sınırının iki yanında.",
+  "olculen": {
+   "17:111": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى + لَمْ يَتَّخِذْ وَلَدًۭا",
+   "18:1": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى",
+   "18:4": "ٱتَّخَذَ ٱللَّهُ وَلَدًۭا",
+   "mesafe": "4 ayet"
+  },
+  "test": "Sûre sınırı bağlarının korpus taraması: ardışık sûrelerin son/ilk ayetleri arasında lafız ya da kalıp paylaşımı — kaç sınırda var? Mushaf sırası mı nüzûl sırası mı daha çok bağ üretiyor? 289 (komşu sûre karşıtlığı) ile aynı aile ama TERS yön: orada karşıtlık, burada süreklilik.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 354,
+  "aday": "MÜHÜRSÜZ SÛRE: Kehf'te esmâ mühür çifti SIFIR. Okunan on sekiz sûrede ilk kez. Ve esmâ token sayısı yalnız 20; bunun 10'u أَحَد (P0, 'hiç kimse/biri'), 4'ü وَلِيّ, 2'si مُؤْمِن — gerçek esmâ ≈ 6 token (ظاهِر, مُقْتَدِر, غَفُور, مَلِك). Karşılaştırma: Nahl 8 mühür, İsrâ 5, Hicr 3.",
+  "olculen": {
+   "muhur": 0,
+   "token": 20,
+   "P0": 16,
+   "gercek": 6,
+   "nahl": 8,
+   "isra": 5,
+   "hicr": 3
+  },
+  "test": "Mühür sayısının sûre bazında dağılımı ve mühürsüz sûrelerin ortak özellikleri (uzunluk, fâsıla sınıfı, Allah/Rab oranı, anlatı yoğunluğu). Kehf ağırlıkla KISSA sûresi — mühür yokluğu anlatı yoğunluğuyla ilişkili mi? 299 (mühür bağlamı) ile birleşik.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 355,
+  "aday": "KEHF'İN ÜÇ AYKIRILIĞI BİR ARADA: (1) fâsıla 110/110 tek sınıf, HİÇ KIRIK YOK — İsrâ 110/111, Hicr 97/99, Nahl 126/128. (2) mühür sıfır. (3) sayı sözcüğü 14 ayette, 18:22 tek başına SEKİZ tane (ثلاثة/رابع/خمسة/سادس/سبعة/ثامن/عدّة/قليل/أحد *(bir, hiç kimse)*) — okumanın en yükseği. Ayrıca kıssanın çerçevesi baştan ölçüm üzerine kuruluyor (18:12 أَىُّ ٱلْحِزْبَيْنِ أَحْصَىٰ).",
+  "olculen": {
+   "fasila_kirik": 0,
+   "muhur": 0,
+   "sayi_ayet": 14,
+   "18:22_sayi": 8,
+   "18:19_n": 38,
+   "18:85_n": 2
+  },
+  "test": "(a) Kafiye kırığı sıfır olan sûrelerin envanteri ve uzunlukla ilişkisi — 326'daki düzeltilmiş kuralla yeniden hesaplanacak. (b) Sayı sözcüğü yoğunluğunun sûre dağılımı; 18:22 korpusun en sayı-yoğun ayeti mi? (c) Bu üç ölçütün birlikte görülmesi rastlantı mı — konum-eşli null.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 356,
+  "aday": "سُلْطَٰن'IN DÖRDÜNCÜ ANLAMI: İsrâ'da üç konum ölçülmüştü (17:33 verilen yetki · 17:65 olmayan hâkimiyet · 17:80 istenen güç). 18:15'te dördüncü: بِسُلْطَٰنٍۭ بَيِّنٍۢ — hâkimiyet değil DELİL/KANIT. Yani kök iki ayrı anlam alanına yayılıyor: güç ve ispat.",
+  "olculen": {
+   "17:33": "verilen",
+   "17:65": "olmayan",
+   "17:80": "istenen",
+   "18:15": "DELİL",
+   "sلط_korpus": 39
+  },
+  "test": "336/346'nın genişletilmiş hâli: سلط kökünün 39 geçişinin anlam sınıflandırması — güç/hâkimiyet vs delil/kanıt. İki anlam sözdizimsel olarak ayrışıyor mu (بِسُلْطَٰن + sıfat = delil; عَلَىٰ + zamir = hâkimiyet)? Ayrışıyorsa kavram tablosuna ayrı giriş açılmalı (267 ile aynı aile).",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 357,
+  "aday": "'DAHA İYİ BİLİR' KALIBINDA EKSEN KAYMASI: Kehf'te sekiz ayette dört geçiş ve her seferinde adlandırma değişiyor — رَبُّكُمْ (18:19) → رَّبُّهُمْ (18:21) → رَّبِّىٓ (18:22) → ٱللَّهُ (18:26). İyelik zamiri كم → هم → ى diye daralıyor, dördüncüde iyelik TAMAMEN DÜŞÜP lafza geçiliyor. Ve dördü de KİŞİLERİN ağzında; İsrâ'daki dört geçiş (17:25, 54, 55, 84) ise dördü de anlatıcının cümlesiydi.",
+  "olculen": {
+   "kehf": [
+    [
+     18,
+     19
+    ],
+    [
+     18,
+     21
+    ],
+    [
+     18,
+     22
+    ],
+    [
+     18,
+     26
+    ]
+   ],
+   "eksen": [
+    "رَبُّكُمْ",
+    "رَّبُّهُمْ",
+    "رَّبِّىٓ",
+    "ٱللَّهُ"
+   ],
+   "isra": [
+    [
+     17,
+     25
+    ],
+    [
+     17,
+     54
+    ],
+    [
+     17,
+     55
+    ],
+    [
+     17,
+     84
+    ]
+   ],
+   "isra_konusan": "anlatıcı ×4",
+   "kehf_konusan": "kişiler ×4"
+  },
+  "test": "339 ile birleşik: 'أَعْلَمُ + eksen adı' kalıbının korpus envanteri; konuşan sınıfı (anlatıcı / kişi) ile eksen adı seçimi (Rab / lafız) arasında bağ var mı? Ve iyelik daralması (كم → هم → ى→∅) başka dizilerde de görülüyor mu?",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 358,
+  "aday": "ضرب *(vurma; mesel getirme)* مثل *(benzer, mesel)* FİİLİNİN DÖRDÜNCÜ FÂİLİ VE KİPİ (338 genişledi): 16:74 لَا تَضْرِبُوا۟ (2MP, YASAK) → 16:75 ضَرَبَ ٱللَّهُ (lafız, ilâhî edim) → 17:48 ضَرَبُوا۟ لَكَ (karşı taraf, İHLÂL) → 18:32 وَٱضْرِبْ لَهُم (muhatap, EMİR). Aynı fiil dört ayrı fâil-kip bileşimi; ve yasaklanan edim iki sûre sonra emrediliyor.",
+  "olculen": {
+   "16:74": "yasak/2MP",
+   "16:75": "ilâhî/3MS",
+   "17:48": "ihlâl/3MP",
+   "18:32": "emir/2MS"
+  },
+  "test": "305/338'in kapanışı. Korpus taraması: bir kökün hem NEHY hem IMPV hem ilâhî etken olarak geçtiği vakalar — kaç kök bu dört konumu birden dolduruyor? Fâil-kip matrisinin tam envanteri.",
+  "_grup": "V_kehf"
+ },
+ {
+  "no": 359,
+  "aday": "YARATMA MALZEMESİNİN BEŞİNCİ TERİMİ VE TEK İKİ AŞAMALI DİZİSİ: صَلْصَٰل مِنْ حَمَإٍ مَّسْنُون (15:26) · نُطْفَة (16:4) · طِين (17:61) · تُرَاب ثُمَّ نُطْفَة (18:37). Sonuncusu tek çok-aşamalı dizi; öteki üçünde tek terim. Ve 18:37 سَوَّىٰكَ ile 15:29 سَوَّيْتُهُۥ aynı düzenleme fiilini paylaşıyor ama zincirler farklı: سوّى → نفخ *(üfleme)*→سجد (Hicr) vs تراب → نطفة → سوّى → رجل (Kehf).",
+  "olculen": {
+   "terimler": [
+    "صلصال",
+    "نطفة",
+    "طين",
+    "تراب+نطفة"
+   ],
+   "aşamali": [
+    [
+     18,
+     37
+    ]
+   ],
+   "ortak_fiil": "سوّى",
+   "zincirler": 2
+  },
+  "test": "292/345 ile birleşik: insan yaratılışı malzeme terimlerinin TAM envanteri (تراب, طين *(çamur)*, صلصال, حمإ, نطفة, علقة, ماء, سلالة) ve her ayette kaç aşama sayıldığı. Aşama sayısı ile sûre tipi/uzunluğu ilişkili mi? Ve سوّى fiilinin zincir içindeki konumu sabit mi?",
+  "_grup": "V_kehf"
+ }
+]

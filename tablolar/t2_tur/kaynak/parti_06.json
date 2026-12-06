@@ -1,0 +1,569 @@
+[
+ {
+  "no": 228,
+  "aday": "12:40'ta Yûsuf'un ZİNDANDA söylediği إِنِ ٱلْحُكْمُ إِلَّا لِلَّهِ cümlesi 12:67'de babası Yakub'un ağzında BİREBİR geçiyor — iki kuşak, aynı ifade, birbirinden habersiz iki sahne.",
+  "olculen": {
+   "12:40": "n=32, iltifât 1 (1>23), NEG ×5, HASR",
+   "12:67": "n=27, HASR + NEHY, وكل ×3, Allah 16 ve 22"
+  },
+  "test": "Sûre içinde iki farklı kişinin birebir aynı cümleyi kurduğu yerler; anlatı sûrelerinde 'kalıtsal ifade' olgusu var mı? 12:18/12:77 (وَٱللَّهُ … مَا تَصِفُونَ) ile birlikte — iki vaka.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 229,
+  "aday": "12:62 ve 12:70'te AYNI YÖNTEM ters amaçla kullanılıyor: yüke bir şey koymak. İlkinde sermaye (geri çağırma amacı, işe yarıyor), ikincisinde su kabı (alıkoyma amacı, işe yarıyor). Aynı fiil, aynı nesne türü (رَحْل), zıt sonuç.",
+  "olculen": {
+   "12:62": "IMPV, iki 'belki', n=14",
+   "12:70": "haber, EMPH, n=15",
+   "12:65": "ilk yöntemin sonucu — YILDIZ ★★★, hapaks مِير"
+  },
+  "test": "Anlatı sûrelerinde tekrarlanan yöntem-figürleri: aynı eylem iki farklı amaçla. 12:26-27 karar tablosu (aday 216) ile aynı yapısal aile.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 230,
+  "aday": "12:78 blokta P0 yoğunluğunun doruğu: TEK AYETTE ÜÇ yanlış-pozitif esmâ — عَزِيز (Mısır vezirinin unvanı), كَبِير (babanın yaşlılığı), أَحَد (sayı, 'bizden biri'). Üçü de esmâ_k'de 'orta' konumda kayıtlı.",
+  "olculen": {
+   "12:78": "n=15, esma=[عَزِيز, كَبِير, أَحَد], hepsi orta konumda",
+   "sûre_12": "50 esmâ token; مَلِك 5 + عَزِيز 4 = 9 unvan"
+  },
+  "test": "aday 215 ve 220'nin doğrulama vakası. Tek ayette üçlü yanlış-pozitif korpusta kaç kez? Düzeltme algoritmasının en zorlu test vakalarından.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 231,
+  "aday": "Yûsuf'ta İKİ UZUN YAY kapanıyor: 12:4 rüya → 12:100 gerçekleşme (96 ayet) ve 12:15 vahyedilen vaad → 12:89 gerçekleşme (74 ayet). Korpusta bu uzunlukta sûre-içi vaad-gerçekleşme yayı başka var mı?",
+  "olculen": {
+   "12:4": "n=15, rüya, ACC 7, رأي ×2",
+   "12:100": "n=46 — sûrenin en uzunu (z=3.57), YILDIZ ★★★, Rab ×2, mühür عَلِيم|حَكِيم",
+   "12:15": "n=17, DIKKAT, EMPH ×2",
+   "12:89": "n=10, INTG"
+  },
+  "test": "Sûre-içi anlatı yaylarının uzunluk dağılımı: bir olayın kurulup kapandığı ayet aralığı. Yûsuf aykırı mı? 18. ve 28. sûrelerdeki anlatılarla karşılaştırma.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 232,
+  "aday": "GÖMLEK sûrede ÜÇ kez ve her defasında farklı işlevde: 12:18 sahte kanla YALAN aracı, 12:26-27 yırtığın yönüyle DELİL, 12:93 şifa ARACI. Aynı somut nesne, üç epistemik rol.",
+  "olculen": {
+   "12:18": "بِدَمٍۢ كَذِبٍۢ, IDRAB",
+   "12:26-27": "قُبُل/دُبُر karar tablosu (aday 216)",
+   "12:93": "يَأْتِ بَصِيرًۭا, IMPV ×3",
+   "dikey": "قمص 6 geçiş, medyan 62 vs null 21, p=0.009 UZAK"
+  },
+  "test": "Anlatı sûrelerinde tek bir somut nesnenin çok-işlevli kullanımı; korpusta başka örnek var mı? (asâ, tabut, gömlek).",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 233,
+  "aday": "12:8 ve 12:91 aynı ÜSTÜNLÜĞÜ iki farklı fâile atfediyor ve itiraz kalkıyor: 12:8 'Yûsuf babamıza bizden daha sevimli' (haksızlık iddiası), 12:91 'Allah seni bize üstün kıldı' (kabul). Olgu sabit, fâil değişince yargı tersine dönüyor.",
+  "olculen": {
+   "12:8": "ism-i tafdil أَحَبّ, esmâ مُبِين (P0), n=15",
+   "12:91": "n=9, YILDIZ ★★★, z(allah)=3.92 — SÛRENİN EN YÜKSEĞİ, أله ×2, ism-i tafdil آثَرَ"
+  },
+  "test": "Aynı olgunun iki farklı fâile atfedildiği çiftlerin taranması; fâil değişiminin yargı işaretine etkisi. 9:70, 10:44, 11:101 (fâil düzeltmesi) ile aynı aile.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 234,
+  "aday": "Kaynak bildirimi Yûsuf'ta anlatının İKİ UCUNDA: 12:3 (anlatı ÖNCESİ, 'kıssaların en güzelini anlatıyoruz') ve 12:102 (anlatı SONRASI, 'gayb haberlerindendir'). Hûd'da üç kez ve hepsi anlatı SONRASI (11:49, 11:100, 11:120).",
+  "olculen": {
+   "12:3": "n=16, DIKKAT, قصص ×2",
+   "12:102": "n=14, NEG",
+   "11": "üç kez, hepsi sonra"
+  },
+  "test": "Kaynak bildirimlerinin anlatı içindeki konumu: önce / sonra / ortada. Anlatı sûrelerinde konum ile anlatı bütünlüğü ilişkisi.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 235,
+  "aday": "Yûsuf'un blok profilinde ÖRÜNTÜ YOK: Allah 0.22 → 0.67 → 0.19 → 0.96 → 1.15 (kapanışa doğru yükselen ama düzensiz), Rab 0.61 → 1.23 → 1.83 → 0.00 → 0.66 (dalgalı, bir blokta sıfır). Dört sûrede dört farklı iç profil: Tevbe monoton azalan, Yûnus U, Hûd makas, Yûsuf düzensiz.",
+  "olculen": {
+   "9": "monoton azalan A + R yok",
+   "10": "düz A + U biçimli R",
+   "11": "azalan A + yükselen R (makas)",
+   "12": "düzensiz"
+  },
+  "test": "aday 155, 178, 206, 211 ile BİRLEŞTİRİLECEK. Sûre-içi eksen profillerinin sınıflandırılması ve anlatı yoğunluğuyla ilişkisi; Yûsuf tek-anlatı sûresi olduğu için profil kırılıyor olabilir. Konum-eşli null ZORUNLU.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 236,
+  "aday": "Beş sûrelik eksen salınımı Ra'd'da korpus ortalamasında duruluyor: Tevbe 56.3 → Yûnus 2.5 → Hûd 0.9 → Yûsuf 2.32 → Ra'd 2.62 (korpus 2.7). Ve Ra'd, iki eksenin de ortalamanın hafif üstünde olduğu ilk sûre (A 1.14×, R 1.20×).",
+  "olculen": {
+   "9": "A 1.94x / R 0.09x",
+   "10": "A 0.95x / R 1.03x",
+   "11": "A 0.57x / R 1.81x",
+   "12": "A 0.71x / R 0.84x",
+   "13": "A 1.14x / R 1.20x",
+   "allah_sessizliği": "%21.7 → %55.0 → %73.2 → %69.4 → %46.5"
+  },
+  "test": "aday 157, 178, 181, 206, 211, 235 ile BİRLEŞTİRİLECEK. Ardışık sûrelerde eksen oranının salınımı: rastgele mi, düzenli mi? Mushaf sırası ve nüzûl sırası ayrı ayrı test edilecek; konum-eşli null zorunlu. UYARI: Yûsuf'un Rab sayımı düzeltme bekliyor (aday 225).",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 237,
+  "aday": "DÖRT ARDIŞIK MUKATTAA SÛRESİNDE kitabın sıfatı bir dizi izliyor: 10:1 ٱلْحَكِيم (hikmet), 11:1 أُحْكِمَتْ … حَكِيمٍ خَبِيرٍ (hikmet+haber), 12:1 ٱلْمُبِين (açıklık), 13:1 SIFATSIZ — ve sıfat kitaptan içeriğe kayıyor (وَٱلَّذِىٓ أُنزِلَ … ٱلْحَقُّ). Üçü الٓر, dördüncüsü الٓمٓر.",
+  "olculen": {
+   "10:1": "n=5, esmâ حَكِيم (P0, kitabın sıfatı)",
+   "11:1": "n=10, YILDIZ ★★★, edilgen 2 (z=5.38), mühür حَكِيم|خَبِير",
+   "12:1": "n=5, esmâ مُبِين (P0)",
+   "13:1": "n=15, yıldız ★★, Rab 9, edilgen 1"
+  },
+  "test": "Mukattaa harfleriyle açılan 29 sûrenin açılış ayetlerinde kitap nitelemesi: sıfat var mı, hangi kök? Harf kümesi ile sıfat arasında ilişki var mı? Mushaf sırası kontrollü.",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 238,
+  "aday": "Ra'd'da HİÇ MÜHÜR ÇİFTİ YOK — okunan sûreler içinde ilk. 15 esmâ token, 13 lemma ve hepsi tekil. Karşılaştırma: Hûd 7 çift (hepsi farklı), Yûsuf 4 çift, Yûnus 3, Tevbe 6.",
+  "olculen": {
+   "13": "0 çift / 15 token / 43 ayet",
+   "13:9": "عالِم + كَبِير GERÇEKTEN ilâhî ama konum kuralı nedeniyle çift sayılmıyor (son konum 4/5)",
+   "13:16": "beş kayıt, üçü sahte ikisi gerçek"
+  },
+  "test": "P0'a EK: mühür tespiti konum kuralına dayanıyor (ayet sonu). 13:9 gibi kısa ayetlerde kural yanlış negatif üretiyor olabilir. Esmâ düzeltmesiyle birlikte mühür tespiti de gözden geçirilecek. YAPILACAKLAR P0'a bağlı.",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 239,
+  "aday": "13:17'de aynı ölçüt İKİ BAĞIMSIZ ALANDA doğrulanıyor: akan suyun köpüğü (doğal) ve eriyen madenin köpüğü (insan yapımı). İkisinde de üste çıkan gidiyor, yararlı olan kalıyor. Ayırt edici görünürlük değil KALICILIK.",
+  "olculen": {
+   "13:17": "n=42 (z=3.14), YILDIZ ★★★, hapaks جفأ, زبد ×3, ضرب ×2, AMMA, Allah 25 ve 41",
+   "yapı": "iki süreç → tek ölçüt → AMMA çifti → genelleme"
+  },
+  "test": "Korpusta aynı meselin iki bağımsız alandan örneklendiği yerler; 'doğal + yapay' çifti nadir mi? ضرب *(vurma; mesel getirme)* مثل *(benzer, mesel)* kalıbının yapısal analizi.",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 240,
+  "aday": "13:16'da SORU Rab ile soruluyor, CEVAP Allah lafzıyla veriliyor: قُلْ مَن رَّبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ قُلِ ٱللَّهُ. İki eksen adı soru-cevap çiftinde bölüşülüyor.",
+  "olculen": {
+   "13:16": "A=[7,31,39], R=[[3]], n=45 (z=3.46), YILDIZ ★★★, dugum dis=10 — sûrenin en bağlantılısı, قول ×5",
+   "karşılaştırma": "10:31'de dört soru + cevap 'Allah' ama soru مَن يَرْزُقُكُم (Rab yok)"
+  },
+  "test": "aday 176, 185, 187, 191, 208 ile BİRLEŞTİRİLECEK — çift-eksenli ayetler artık on birden fazla. Soru-cevap yapısında eksen adı dağılımı ayrı bir alt sınıf: soru hangi adla, cevap hangi adla?",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 241,
+  "aday": "Aynı mucize talebi Ra'd'da DÖRT kez ve her defasında FARKLI KATMANDAN cevap: 13:7 görev daraltması (konuşanın sınırı), 13:27 seçim mekanizması (işleyişin kuralı), 13:31 ölçek aşımı (talebin en uç hâli karşı-olgusal olarak), 13:38 izin koşulu (yetki).",
+  "olculen": {
+   "13:7": "n=15, إِنَّمَآ أَنتَ مُنذِرٌ",
+   "13:27": "n=19, Allah 12 + Rab 9, dugum dis=6",
+   "13:31": "n=51 — sûrenin en uzunu (z=4.10), YILDIZ ★★★, Allah ×4, IDRAB",
+   "13:38": "n=21, HASR, رسل ×3"
+  },
+  "test": "Aynı itirazın tek sûrede çok katmanlı cevaplanması: korpusta başka örnek var mı? Mucize talebi ayetlerinin (6:37, 10:20, 20:133, 29:50) cevap türü sınıflandırması.",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 242,
+  "aday": "Ra'd'ın iki bloğu eksen bakımından TAM TERS: 1-20 Rab baskın (A 0.88× / R 1.68×), 21-43 Allah baskın (A 1.40× / R 0.73×). Makas sûrenin ortasında kesişiyor. Hûd'da makas açılıyordu, burada kesişiyor.",
+  "olculen": {
+   "13:1-20": "kelime 423, A 13, R 9",
+   "13:21-43": "kelime 430, A 21, R 4",
+   "kesişme": "13:21 çift eksenli (emir ALLAH'tan, korku RAB'be)"
+  },
+  "test": "aday 155, 178, 206, 211, 235, 236 ile BİRLEŞTİRİLECEK. Sûre-içi eksen profil sınıflandırması artık altı sûre üzerinden: monoton / U / açılan makas / düzensiz / kesişen makas. Konum-eşli null ZORUNLU.",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 243,
+  "aday": "13:20-22 ile 13:25 TAM KARŞIT ÜÇLÜ kuruyor ve aynı sırayla: ahdi yerine getirmek ↔ bozmak, birleştirmek ↔ kesmek, ve üçüncü öge yalnız olumsuz tarafta (bozgunculuk). Kapanış da aynı terimle: عُقْبَى ٱلدَّارِ ↔ سُوءُ ٱلدَّارِ.",
+  "olculen": {
+   "13:20-22": "üç ayet, dört nitelik",
+   "13:25": "n=23, tek ayet, üç yüklem",
+   "xref": "13:25 → 2:27 ile DOKUZ ayrı üçlü, neredeyse birebir"
+  },
+  "test": "Karşıt üçlü yapıların korpus taraması: aynı fiil kümesinin olumlu ve olumsuz kutuplarda ardışık kullanımı. 2:27 ile karşılaştırma zorunlu.",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 244,
+  "aday": "Ra'd, okunan sûreler içinde İLTİFÂTSIZ (0) VE PEYGAMBER ADI GEÇMEYEN ilk sûre. Dört adlı aktörün hiçbiri kişi değil: جَهَنَّم, عَدْن, قُرْءان, جَنَّة. Karşılaştırma: Hûd 16 adlı aktör (10 peygamber), Yûsuf 25 kez يُوسُف.",
+  "olculen": {
+   "13": "ilt 0, adlı 4, peygamber 0, nidâ 0, yasak 0",
+   "11": "ilt 2, adlı 16",
+   "12": "ilt 2, adlı 7"
+  },
+  "test": "İltifât yokluğu ile anlatı yokluğu arasındaki ilişki: adlı aktör sayısı ile ilt alanı korelasyonu; 114 sûre üzerinden. Nidâ ve yasak yokluğu da aynı kümede mi?",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 245,
+  "aday": "Ra'd'da İKİLİ ZIT İŞLEM yapısı üç kez: 13:26 genişletme/daraltma (rızık), 13:27 şaşırtma/hidayet (yol), 13:39 silme/sabitleme (kayıt). Üçü de tek fâile, üçü de tek cümlede ve üçü de farklı alanda.",
+  "olculen": {
+   "13:26": "يَبْسُطُ … وَيَقْدِرُ, fâsıla ع (sûrede tek)",
+   "13:27": "يُضِلُّ … وَيَهْدِىٓ — ama asimetrik: hidayet koşullu (مَنْ أَنَابَ)",
+   "13:39": "يَمْحُوا۟ … وَيُثْبِتُ, n=8"
+  },
+  "test": "Tek cümlede zıt fiil çifti kalıbının korpus taraması: fâil dağılımı ve simetri/asimetri. 13:27'nin asimetrisi (bir kol koşullu) sistematik mi?",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 246,
+  "aday": "YILDIZ FORMÜLÜ SAPMASI — ÜÇÜNCÜ ve en geniş vaka kümesi. Okunan sûrelerde kozmolojik/fiziksel içerikli YEDİ ayet yıldız=0 alıyor ve dolayısıyla uzay bilimci merceği hiç tetiklenmiyor: 10:5 (güneş ziyâ / ay nûr / menâzil / hesap), 10:6 (gece-gündüz ihtilâfı), 10:67 (gece sükûn / gündüz mubsır), 13:2 (direksiz gökler / istivâ / güneş-ay musahhar / ecel-i müsemmâ), 13:3 (yerin uzatılması / revâsî / çiftler), 13:12 (şimşek-bulut), 13:41 (yerin uçlarından eksiltilmesi).",
+  "olculen": {
+   "13:41": "yildiz=0; z_hapaks=-0.23, z_allah=0.72, z_n=0.38 — hiçbir bileşen eşiği geçmiyor",
+   "21:44": "aynı ibare (نَنقُصُهَا مِنْ أَطْرَافِهَا), yildiz=0, z_allah=-0.53",
+   "10:5": "z_hapaks=-0.23, z_n=1.12, say=1 → yildiz=0",
+   "13:2": "z_n=1.44, say=0 → yildiz=0",
+   "karşılaştırma": "9:36 yildiz=2 (say=4, z_n=2.50) ve 11:7 yildiz=1 (z_n=1.97) — ikisi de UZUNLUK ve SAYI SÖZCÜĞÜ sayesinde eşiği geçiyor, içerik sayesinde değil",
+   "tanı": "Formül hapaks-z + Allah-z + uzunluk ağırlıklı. Kozmolojik içeriğin hiçbir göstergesi formülde yok: gök cismi adları (شمس, قمر, كوكب, سماء), ölçü terimleri (منازل, حساب, قدر), hareket fiilleri (جري, سخّر, استوى) sayılmıyor."
+  },
+  "test": "aday 129 (9:36) ve aday 160 (10:5) ile BİRLEŞTİRİLECEK — artık dokuz vaka var. YAPILACAKLAR P0'a bağlı; okuma turu bitmeden formüle DOKUNULMAYACAK. Düzeltme önerisi (tur sonuna): yıldıza bir 'alan göstergesi' bileşeni eklenmesi — kavram_katalogu'ndaki kozmoloji/biyoloji kümelerinin ayet-içi yoğunluğu. UYARI: bu düzeltme mercek TETİKLEMESİNİ değiştirir, mercek İÇERİĞİNİ değil — tetiklense bile 13:41'de yapılabilecek gözlem sınırlıdır (aşağıdaki not).",
+  "not_epistemik": "13:41 vakası ayrıca merceğin KENDİ sınırını gösteriyor. Mercek tetiklense bile 'yerin uçlarından eksiltilmesi' ibaresinin göndergesi metinden belirlenemiyor: toprak kaybı, hâkimiyet alanının daralması ve nüfus/âlim eksilmesi okumaları birbirini dışlamıyor ve ayet hiçbirini seçmiyor. Bunu bir fizikî/jeolojik sürece bağlamak, OKUMA_STANDARDI'nın açıkça yasakladığı 'bilimsel öngörü' hamlesi olurdu. Yani burada iki ayrı eksiklik var ve karıştırılmamalı: (a) ÖLÇÜM ARACI eksikliği — formül alanı görmüyor (düzeltilebilir), (b) METİN belirsizliği — gönderge seçilmemiş (düzeltilemez, kaydedilir). Merceğin çalışmaması (a) yüzünden; çalışsaydı (b) yüzünden yine sessiz kalırdı.",
+  "_grup": "P_rad"
+ },
+ {
+  "no": 247,
+  "aday": "كيل *(ölçme (hacim))* kökü Yûsuf'ta BEŞ sahnede beş farklı PAZARLIK KONUMU taşıyor ve terim sabit kalıyor: 12:59 güven beyanı (أُوفِى ٱلْكَيْلَ), 12:60 baskı aracı (فَلَا كَيْلَ لَكُمْ), 12:63 engel (مُنِعَ مِنَّا ٱلْكَيْلُ — edilgen, fâil yok), 12:65 teşvik (نَزْدَادُ كَيْلَ بَعِيرٍ), 12:88 yalvarış (فَأَوْفِ لَنَا ٱلْكَيْلَ وَتَصَدَّقْ عَلَيْنَآ — hak edilen ve hak edilmeyen birlikte). Ve zincir Yûsuf'ta başlamıyor: 11:84-85'te aynı kök Şuayb'ın kavmine EMRETTİĞİ ölçüt.",
+  "olculen": {
+   "gecis_sayisi": "korpusta 16; Yûsuf'ta 5 (%31) — oysa Yûsuf korpusun %2.3'ü",
+   "dikey": "كيل 16 geçiş, medyan 14 vs null 18, p=0.301 — ANLAMSIZ (nötr)",
+   "karsilastirma_dikey": "وزن 23 geçiş, medyan 85, p=0.000 UZAK · قدر 132 geçiş p=0.518 nötr · ثقل p=0.090",
+   "11:84-85": "yasak → olumlu emir + ölçüt (بِٱلْقِسْطِ)",
+   "12:59": "n=17, soru biçiminde kanıt muhatabın gözlemine bırakılıyor",
+   "12:60": "n=10, NEHY, iki olumsuzlama giderek genişliyor (mal → temas)"
+  },
+  "test": "İKİ AYRI TEST GEREKİYOR ve karıştırılmamalı: (a) TERİM YIĞILMASI — Yûsuf'taki %31 yığılma anlatı-terim yığılmasıdır, eksen bulgusu DEĞİL; kontrol için diğer anlatı-özgü terimlerin (قميص 12'de 3/6, جبّ 12'de 2/2) yığılma oranıyla karşılaştırılmalı. Beklenti: tek-anlatı sûrelerinde somut nesne adları yığılır (aday 212 ile aynı aile). (b) İŞLEV DEĞİŞİMİ — aynı terimin sahne içinde pazarlık konumu değiştirmesi; aday 112 (رأي *(görme)* kutup değişimi), 197 (قَرِيب), 227 (كيد), 232 (gömlek üç işlev) ile aynı sınıf. Ortak test: bir kökün tek sûre içinde işlev/değer değiştirdiği vakaların korpus taraması. UYARI: dikey ölçüm كيل *(ölçme (hacim))* için p=0.301 — eksen mesafesi açısından NÖTR, yani bu bir Allah-ekseni bulgusu değil, sözcük-işlevi bulgusudur.",
+  "_grup": "O_yusuf"
+ },
+ {
+  "no": 248,
+  "aday": "ELÇİ-DİL İLİŞKİSİ üç ardışık sûrede tikelden tümele: 12:2 قُرْءَٰنًا عَرَبِيًّۭا (okunacak metin, amaç: akletme), 13:37 حُكْمًا عَرَبِيًّۭا (uygulanacak metin), 14:4 وَمَآ أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِۦ لِيُبَيِّنَ لَهُمْ (TÜMEL kural, amaç: açıklama).",
+  "olculen": {
+   "12:2": "n=6, ACC 4",
+   "13:37": "n=19, fâsıla ق kırılması",
+   "14:4": "n=19, HASR, mühür عَزِيز|حَكِيم, رسل ×2"
+  },
+  "test": "Dil/lisan kökünün korpus taraması: 'kavminin diliyle' kuralının başka geçişleri (19:97, 41:44, 44:58) ve tikel-tümel dağılımı. Nüzûl sırası kontrollü.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 249,
+  "aday": "İbrâhim'de İKİ İLTİFÂT BİTİŞİK ve TERS YÖNLÜ: 14:49 (3>2) ve 14:50 (2>3). Hûd'da 11:96-97 tam aynı yapıdaydı (3>1 / 1>3). İki sûrede iki kez, ikisi de bitişik ve ters.",
+  "olculen": {
+   "14:49-50": "ilt 3>2 ve 2>3",
+   "11:96-97": "ilt 3>1 ve 1>3",
+   "karşılaştırma": "9:113 tek (2>3), 10:30 tek (2>13), 10:40 tek (1>23), 10:91 tek (13>2), 12:30 ve 12:40 ayrı"
+  },
+  "test": "aday 202'nin doğrulama vakası — artık iki örnek var. Bitişik ters-yönlü iltifât çiftlerinin korpus taraması; ilt alanı üzerinden. Tek iltifâtlı sûrelerde konum, çift iltifâtlı sûrelerde bitişiklik ve yön ilişkisi.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 250,
+  "aday": "İbrâhim'de esmâ mühür ÇİFTLERİ KENETLİ: عَزِيز|حَمِيد (14:1), عَزِيز|حَكِيم (14:4), غَنِيّ|حَمِيد (14:8). عَزِيز iki farklı çiftte, حَمِيد iki farklı çiftte — dört ad, üç çift, zincir biçiminde bağlanıyor.",
+  "olculen": {
+   "14:1": "عَزِيز|حَمِيد",
+   "14:4": "عَزِيز|حَكِيم",
+   "14:8": "غَنِيّ|حَمِيد",
+   "dördüncü": "غَفُور|رَحِيم (bağımsız)",
+   "karşılaştırma": "Hûd'da 7 çift ve hepsi ayrık; İbrâhim'de kenetli"
+  },
+  "test": "Esmâ çiftlerinin sûre içi ağ yapısı: ortak üyeli çiftler zincir oluşturuyor mu? UYARI: P0 düzeltmesi öncesi çift sayımı güvenilir değil (aday 238); ama bu üç çiftin dördü de GERÇEK ilâhî nitelik — düzeltmeden etkilenmiyor.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 251,
+  "aday": "14:20'de عَزِيز 'güç/zor' anlamında ve İLÂHÎ NİTELİK DEĞİL (وَمَا ذَٰلِكَ عَلَى ٱللَّهِ بِعَزِيزٍۢ), oysa aynı sûrede 14:1 ve 14:4'te mühür çiftinin üyesi. Aynı lemma, aynı sûre, biri özneyi biri işlemi niteliyor — ve defter üçünü de esmâ sayıyor.",
+  "olculen": {
+   "14:1": "عَزِيز|حَمِيد mühür",
+   "14:4": "عَزِيز|حَكِيم mühür",
+   "14:20": "n=5, YILDIZ ★★★, z(allah)=3.47 — sûrenin en yükseği, TAM AYET İKİZİ 35:17",
+   "sûre_14": "عَزِيز 4 geçiş; en az biri sahte"
+  },
+  "test": "aday 205 (Hûd'un beş lemması) ve 215 (Yûsuf'un unvanları) ile aynı doğrulama seti. YAPILACAKLAR P0'a bağlı. Bu vaka özel: yanlış-pozitif MÜHÜR sayımını değil, tekil token sayımını bozuyor — ve tam ayet ikizi (35:17) olduğu için düzeltme iki yere birden yansıyacak.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 252,
+  "aday": "Hûd'da İKİ AYRI KAVME dağılan iki itiraz İbrâhim'de TEK AYETTE birleşiyor: 11:27 'bizim gibi bir insansın' (Nûh'a) + 11:53 'delil getirmedin' (Hûd'a) → 14:10 إِنْ أَنتُمْ إِلَّا بَشَرٌۭ مِّثْلُنَا … فَأْتُونَا بِسُلْطَٰنٍۢ مُّبِينٍۢ. Ve cevap da tek ayette birleşiyor (14:11).",
+  "olculen": {
+   "11:27": "رأي ×4, n=29",
+   "11:53": "NEG ×3, n=15",
+   "14:10": "n=33 (z=2.19), yıldız ★★, dugum dis=9 — bloğun en bağlantılısı",
+   "14:11": "Allah ×3, HASR, izin koşulu"
+  },
+  "test": "Peygamber anlatılarında itiraz-cevap kalıplarının sıkışması: dağıtık anlatıdan (Hûd, beş kavim) toplu anlatıya (İbrâhim, anonim 'resûller') geçerken kaç modül birleşiyor? aday 200 ve 210 ile birleşecek.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 253,
+  "aday": "İbrâhim'de YENİ BİR EKSEN PROFİLİ: Allah DÜZ (1.24 → 1.25 → 1.45), Rab ORTA BLOKTA ZİRVE (1.13 → 2.28 → 1.14). Zirvenin nedeni yapısal: 14:35-41 dua bölümünde yedi ayette dokuz Rab, hepsi münâdâ yahut bağlı. Yedi sûrede altıncı profil türü.",
+  "olculen": {
+   "14:1-20": "A 1.24x / R 1.13x",
+   "14:21-40": "A 1.25x / R 2.28x",
+   "14:41-52": "A 1.45x / R 1.14x",
+   "dua_bölümü": "14:35, 36, 37 ×2, 38, 39, 40 ×2, 41 = dokuz geçiş / yedi ayet",
+   "zirve": "14:40 z(rab)=4.41 — 11:90 ile aynı değer ve ikisi de dokuz kelime"
+  },
+  "test": "aday 155, 178, 206, 211, 235, 236, 242 ile BİRLEŞTİRİLECEK. Profil sınıflandırması artık yedi sûre: monoton azalan / U / açılan makas / düzensiz / kesişen makas / düz+tepe. HİPOTEZ: Rab tepeleri DUA bölümleriyle çakışıyor — münâdâ konumu sayımı ile blok profili korelasyonu ölçülecek. Konum-eşli null ZORUNLU.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 254,
+  "aday": "İki mübalağa sıfat çifti sûre içinde TERS KUTUPTA: 14:5 لِّكُلِّ صَبَّارٍۢ شَكُورٍۢ (âyetlerin alıcı koşulu), 14:34 إِنَّ ٱلْإِنسَٰنَ لَظَلُومٌۭ كَفَّارٌۭ (insanın genel niteliği). Aynı kalıp (iki mübalağa ismi), zıt değer.",
+  "olculen": {
+   "14:5": "alıcı koşulu, olumlu",
+   "14:34": "genel yargı, olumsuz",
+   "kalıp": "her ikisi de فَعَّال/فَعُول vezninde çift"
+  },
+  "test": "Mübalağa ismi çiftlerinin korpus taraması: olumlu/olumsuz dağılım ve alıcı koşulu bağlamındaki kullanım. 14:5 ile 10:5/10:6/10:24/10:67 (tek yetili alıcı koşulları) karşılaştırması — aday 175 ve 213 ile birleşecek.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 255,
+  "aday": "14:24 ve 14:26 KARŞIT MESEL kuruyor ama simetri EKSİK: güzel ağaç İKİ UÇLA tanımlanıyor (أَصْلُهَا ثَابِتٌۭ + فَرْعُهَا فِى ٱلسَّمَآءِ — kök ve dal, aşağı ve yukarı), kötü ağaç TEK OLUMSUZLAMAYLA (ٱجْتُثَّتْ + مَا لَهَا مِن قَرَارٍۢ). Olumlu tarafta yapı, olumsuz tarafta yokluk.",
+  "olculen": {
+   "14:24": "n=15, YILDIZ ★★★, hapaks فرع, طيب ×2",
+   "14:26": "n=13, YILDIZ ★★★, hapaks جثث, edilgen 1 (z=5.38), خبث ×2",
+   "asimetri": "iki uç vs tek olumsuzlama; ve 14:26'da fiil EDİLGEN (söken belirtilmiyor)"
+  },
+  "test": "Karşıt mesel çiftlerinde simetri ölçümü: olumlu ve olumsuz kolun öge sayısı, edilgen/etken dağılımı. aday 161 (10:26-27 asimetrik ödül) ve 209 (11:107-108 ek cümle) ile aynı aile — üç vaka artık.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 256,
+  "aday": "لَا تَحْسَبَنَّ ٱللَّهَ kalıbı sûrede İKİ kez ve iki farklı YANLIŞ ÇIKARIMI düzeltiyor: 14:42 غَٰفِلًا (gecikme = gaflet sanma), 14:47 مُخْلِفَ وَعْدِهِۦ (gecikme = cayma sanma). Aynı olgu (erteleme), iki yanlış yorum, aynı kalıpla düzeltme.",
+  "olculen": {
+   "14:42": "n=13, dugum dis=6 — bloğun en bağlantılısı, NEG + EMPH",
+   "14:47": "n=11, YILDIZ ★★★, z(allah)=3.11, أله ×2",
+   "üçüncü_bağ": "14:22'de şeytan caymayı İTİRAF ediyor — aynı kök, karşı taraf"
+  },
+  "test": "لا تحسبنّ / لا تحسبن kalıbının korpus taraması: düzeltilen yanlış çıkarımların sınıflandırılması. 3:169, 3:178, 3:188, 8:59, 24:57 vb.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 257,
+  "aday": "GÖMLEK/ÖRTÜ işlevi DÖRDÜNCÜ vakasında: 12:18 sahte kan (YALAN), 12:26-27 yırtık yönü (DELİL), 12:93 yüze bırakma (ŞİFA), 14:50 katrandan sarâbîl (AZAP). Son geçişte sözcük değişiyor (قميص → سربال) ama işlev sınıfı aynı: giyilen örtü.",
+  "olculen": {
+   "12:18": "بِدَمٍۢ كَذِبٍۢ",
+   "12:26-27": "قُبُل/دُبُر karar tablosu",
+   "12:93": "يَأْتِ بَصِيرًۭا",
+   "14:50": "سَرَابِيلُهُم مِّن قَطِرَانٍۢ, ilt 2>3",
+   "dikey": "قمص 6 geçiş, medyan 62 vs null 21, p=0.009 UZAK"
+  },
+  "test": "aday 232'nin devamı. Giyilen örtü terimlerinin (قميص, سربال, لباس, ثياب) korpus taraması ve işlev sınıflandırması: koruma / gizleme / delil / azap.",
+  "_grup": "R_ibrahim"
+ },
+ {
+  "no": 258,
+  "aday": "Hicr, okunan on beş sûrenin EN DÜŞÜK Allah yoğunluğuna sahip: 0.0031 = korpusun 0.09 katı; 99 ayette yalnız iki lafız (15:69, 15:96). 15:1-68 arası 68 ayetlik kesintisiz Allah-sessizliği — okunan korpustaki en uzunu.",
+  "olculen": {
+   "A": 2,
+   "R": 9,
+   "A/R": 0.22,
+   "yogunluk": 0.0031,
+   "korpus": 0.0349,
+   "sessizlik": "15:1-68"
+  },
+  "test": "Sûre düzeyinde Allah yoğunluğunun uzunluk, Mekkî/Medenî ve söz edimi dağılımıyla ilişkisi; Hicr'in tüm korpustaki sırası (99+ ayetlik sûreler içinde).",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 259,
+  "aday": "Blokun tek iki ★★ ayeti (15:6, 15:15) yıldızı AYNI ölçütten alıyor: z_pas=2.52. İkisi de karşı tarafın SÖZÜ ve ikisinde de edilgen yapı fâili siliyor (نُزِّلَ / سُكِّرَتْ + مَّسْحُورُون).",
+  "olculen": {
+   "15:6": "نُزِّلَ, pas=1, z_pas=2.52",
+   "15:15": "سُكِّرَتْ + مَّسْحُورُون, pas=1, z_pas=2.52"
+  },
+  "test": "Korpus taraması: karşı taraf söyleminde (قالوا sonrası) edilgen oranı vs anlatı geneli. Motive eden iki ayet dışlanarak kurulacak.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 260,
+  "aday": "حفظ *(koruma)* kökü Hicr'de iki nesneye bağlanıyor, sekiz ayet arayla: 15:9 ٱلذِّكْر (metin) ve 15:17 ٱلسَّمَاء (mekân). Her ikisinde de fâil 1P.",
+  "olculen": {
+   "dikey_حفظ": "44 geçiş, Allah'a medyan 16 (rastgele ref ~11), etiket 'orta'",
+   "oncesi_zengin": "ırz ×62.8, oruç ×51.6, sadaka ×27.9, gök ×3.2",
+   "sonrasi_zengin": "zikir ×2.45, emir ×2.04, rahmet ×1.54"
+  },
+  "test": "حفظ *(koruma)* kökünün nesne sınıflandırması (metin / mekân / kişi / namus / emanet); nesne sınıfı ile fâil şahsı arasındaki bağ.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 261,
+  "aday": "P0 BORÇ #2 YENİ VAKA: 15:16-19 dört ayetlik kozmolojik-yer bilimsel blok (بُرُوج burçlar, زيّن süsleme, شِهَاب alev, مدّ uzatma, رَوَاسِي sabit dağlar, مَّوْزُون tartılı) — DÖRDÜ DE yıldız 0. Uzay bilimci merceği yine açılamıyor.",
+  "olculen": {
+   "15:16": "yildiz 0",
+   "15:17": "yildiz 0",
+   "15:18": "yildiz 0",
+   "15:19": "yildiz 0, n=11 z=-0.15"
+  },
+  "test": "Yıldız formülüne içerik terimleri (gök cismi adları, ölçü terimleri, hareket fiilleri) eklenmesi — tur sonunda, aday 129/160/246 ile birlikte.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 262,
+  "aday": "Hicr–Sâd arasında YEDİ ayetlik blok ikizliği: 15:29/30/34/36/37/38/40 ↔ 38:72/73/77/79/80/81/83. Ayrıca 15:45↔51:15, 15:57↔51:31, 15:58↔51:32 (Zâriyât'la üç ayet). Toplam 11 tam-ayet ikizi.",
+  "olculen": {
+   "38_blok": 7,
+   "51_blok": 3,
+   "23:43": 1,
+   "sure_toplam_ikiz": 11
+  },
+  "test": "Blok-ikizliğinin (ardışık çoklu tam-ayet eşleşmesi) korpustaki dağılımı; hangi sûre çiftleri blok paylaşıyor, ikizlik uzunluğunun null dağılımı.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 263,
+  "aday": "صَلْصَٰلٍ مِّنْ حَمَإٍ مَّسْنُونٍ tamlaması Hicr'de ÜÇ kez, harfi harfine aynı, ÜÇ FARKLI AĞIZDAN: 15:26 anlatıcı (1P) · 15:28 Rab (1S, alıntı) · 15:33 İblîs (2MS'e atıf). Konuşan değişiyor, sözcük değişmiyor.",
+  "olculen": {
+   "15:26": "خَلَقْنَا ٱلْإِنسَٰنَ, 1P",
+   "15:28": "إِنِّى خَٰلِقٌۢ بَشَرًۭا, 1S",
+   "15:33": "لِبَشَرٍ خَلَقْتَهُۥ, 2MS",
+   "korpus_disi": "55:14 (yalnız صلصال, tamlama eksik)"
+  },
+  "test": "Korpus taraması: çok kelimeli tamlamaların aynı sûre içinde farklı konuşanlarca tekrarı; 'donmuş formül' davranışının anlatı/diyalog sınırını geçme oranı.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 264,
+  "aday": "مُنظَرِين lemması Hicr'de iki kez ve TERS KUTUPTA: 15:8 وَمَا كَانُوٓا۟ إِذًۭا مُّنظَرِينَ (kâfirlere mühlet YOK) ↔ 15:37 فَإِنَّكَ مِنَ ٱلْمُنظَرِينَ (İblîs'e mühlet VAR). 29 ayet arayla, aynı sûre.",
+  "olculen": {
+   "15:8": "NEG, 3MP",
+   "15:37": "olumlu, 2MS, مِنَ + belirli çoğul",
+   "kok": "نظر bab IV, ism-i mef'ûl"
+  },
+  "test": "نظر *(bakma; mühlet verme)* bab IV ism-i mef'ûl biçiminin korpus dağılımı ve kutup (olumlu/olumsuz) ile muhatap sınıfı (insan/gayb) arasındaki ilişki.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 265,
+  "aday": "زيّن (bab II) Hicr'de iki fâile bölünüyor: 15:16 1P + gök (لِلنَّٰظِرِينَ için) ↔ 15:39 İblîs + yer (لَهُمْ için). Aynı fiil, karşıt fâil, karşıt alan; ikisinde de bir GÖZLEMCİ/ALICI datifi var.",
+  "olculen": {
+   "15:16": "وَزَيَّنَّٰهَا لِلنَّٰظِرِينَ",
+   "15:39": "لَأُزَيِّنَنَّ لَهُمْ فِى ٱلْأَرْضِ",
+   "dikey_زين": "blok sonunda ölçülecek"
+  },
+  "test": "زين *(süsleme)* kökünün fâil sınıflandırması (ilâhî / şeytanî / insanî) ve alan (gök / yer / amel) eşleşmesi; korpus geneli.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 266,
+  "aday": "روح *(ruh; rüzgâr)* kavramı (kök ayrımlı, 24 geçiş) korpus çapında نفخ (×73.9), سوّى/düzenleme (×59.1) ile ÖNCE, secde (×18.5) ile SONRA zenginleşiyor. 15:29 bu üç komşuluğun ÜÇÜNÜ birden tek ayette taşıyor. UYARI: aranarak bulundu — 15:29 okunduğu için ölçüldü.",
+  "olculen": {
+   "ruh_gecis": 24,
+   "oncesi": "destekleme ×131.4, نفخ ×73.9, düzenleme ×59.1, melek ×10.1",
+   "sonrasi": "قدس ×118.3, secde ×18.5, كلم ×11.8",
+   "allah_medyan": 26,
+   "null_ref": 11,
+   "etiket": "UZAK"
+  },
+  "test": "madde→ruh zinciri taraması (YAPILACAKLAR'daki ertelenmiş madde): سوّى/نفخ *(üfleme)*/روح *(ruh; rüzgâr)*/سجد *(secde)* dizisinin korpustaki tam ve kısmî örnekleri; 15:29 ve 38:72 motive eden ayetler olarak DIŞLANARAK.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 267,
+  "aday": "ÖLÇÜM ARACI NOTU: روح *(ruh; rüzgâr)* kökü tek başına sorgulandığında (57 geçiş) 'ruh' ve 'rüzgâr' birleşiyor ve sonrası zenginleşmede صرصر/fırtına ×116 çıkıyor — sahte komşuluk. kavram_ad ile ayrıldığında ruh 24 / rüzgâr 29 geçişe bölünüyor ve profiller tamamen ayrışıyor. Hicr bu iki anlamı 7 ayet arayla kullanıyor (15:22 rüzgâr, 15:29 ruh).",
+  "olculen": {
+   "kok_روح": 57,
+   "ruh": 24,
+   "ruzgar": 29,
+   "kok_medyan": 19,
+   "ruh_medyan": 26,
+   "ruzgar_medyan": 15
+  },
+  "test": "Tur sonunda: kök-düzeyi dikey okuma yapılmış TÜM adayların kavram-düzeyinde yeniden ölçülmesi. Kaç aday kök birleşmesinden etkilenmiş?",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 268,
+  "aday": "لقح *(aşılama)* korpusta HAPAKS (tek geçiş, 15:22) ve çoğul İSM-İ FÂİL olarak رياح'ı niteliyor — yani rüzgâra taşıyıcılık değil fâillik yükleniyor, fiilin nesnesi ise dilde boş. Allah'a mesafe 178 kelime (rastgele ref 11) = korpusun en uzak çeperi.",
+  "olculen": {
+   "gecis": 1,
+   "bicim": "ism-i fâil çoğul, لَوَٰقِح",
+   "allah_mesafe": 178,
+   "null_ref": 11,
+   "yildiz": "★★★ z_hapaks=3.38"
+  },
+  "test": "Hapaks köklerin Allah-mesafesi dağılımı, KONUM-EŞLİ null ile (düz null geçersiz — P0). 358 hapaks içeren ayet üzerinden.",
+  "O4_konum_esli_2026_12_06": {
+   "not": "O4 yeniden ölçümü (2026-12-06, KARARLAR md. 54a): konum-eşli null, keşif/bulaşmalı. Ayrıntı ciktilar/o4_kalan_konum_esli.json.",
+   "sonuc": {
+    "لقح": {
+     "medyan": 178,
+     "p": 0.032,
+     "yon": "uzak",
+     "anlamli": true,
+     "gecis": 1,
+     "null_medyan_medyani": 10
+    },
+    "hapaks_tumu": {
+     "medyan": 25,
+     "p": 0.0,
+     "yon": "uzak",
+     "anlamli": true,
+     "gecis": 399,
+     "null_medyan_medyani": 17,
+     "tanim": "akışta tek tokenli kökler (399 kök)"
+    }
+   },
+   "ozet": "لقح tek token: p .032 (n=1, anlamsız ölçek). Aday testi — bütün hapaks kökleri (399) birlikte: medyan 25, konum-eşli null 17, p < .0005 UZAK."
+  },
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 269,
+  "aday": "مَعْلُوم Hicr'de üç kez, üç farklı nesneye: 15:4 كِتَابٌ مَّعْلُومٌ (yazı) · 15:21 بِقَدَرٍ مَّعْلُومٍ (ölçü) · 15:38 ٱلْوَقْتِ ٱلْمَعْلُومِ (vakit). Üçünde de BİLEN söylenmiyor — sıfat edilgen, fâili boş.",
+  "olculen": {
+   "15:4": "belde eceli",
+   "15:21": "iniş ölçüsü",
+   "15:38": "mühlet sonu",
+   "bicim": "ism-i mef'ûl, üçünde de"
+  },
+  "test": "معلوم/مقدور gibi edilgen 'bilinen/ölçülen' sıfatlarının nesne sınıflandırması ve fâil-hazfi oranı; korpus geneli.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 270,
+  "aday": "İSTİSNA ZİNCİRİ: Hicr'de bütünlük iddiası + إِلَّا kalıbı DÖRT kez, ve dördüncüsü kendi içinde bir kez daha deliniyor. 15:30-31 (melekler−İblîs) → 15:39-40 (insanlar−muhlaslar) → 15:42 (kullar−uyanlar) → 15:58-59 (suçlu kavim−Lût ailesi) → 15:60 (Lût ailesi−karısı). Üç kez أَجْمَعِين/كُلّ ile bütünlük vurgulanıp hemen ardından deliniyor.",
+  "olculen": {
+   "HASR_ayet": [
+    4,
+    8,
+    11,
+    18,
+    21,
+    31,
+    40,
+    42,
+    56,
+    59,
+    60,
+    85
+   ],
+   "ajmain": [
+    30,
+    39,
+    43,
+    59
+   ],
+   "ic_ice": "15:59 içindeki küme 15:60'ta yeniden bölünüyor"
+  },
+  "test": "Bütünlük sözcüğü (كلّ/أجمع/جميع) ile إِلَّا istisnasının ardışık ayetlerde birlikte görünme oranı; korpus geneli vs Hicr. Ve iç içe istisna (istisnanın istisnası) vakalarının sayımı.",
+  "_grup": "S_hicr"
+ },
+ {
+  "no": 271,
+  "aday": "ÖLÇÜM ARTEFAKTI — QASEM: Hicr'in üç QASEM etiketinden İKİSİ sahte. 15:44 مَّقْسُوم ve 15:90 ٱلْمُقْتَسِمِين قسم *(paylaştırma; yemin)* kökünden (paylaştırma), yemin değil. defter5.py satır ~59: 'قسم *(paylaştırma; yemin)*/حلف kökü varsa QASEM ekle' kuralı anlamı ayırmıyor. Gerçek yemin yalnız 15:92 (فَوَرَبِّكَ).",
+  "olculen": {
+   "QASEM_etiketli": [
+    44,
+    90,
+    92
+   ],
+   "gercek": [
+    92
+   ],
+   "sahte": [
+    44,
+    90
+   ],
+   "kural": "defter5.py: kök tabanlı, kavram() kullanmıyor"
+  },
+  "test": "Korpus çapında QASEM etiketinin denetimi: kaç tanesi قسم *(paylaştırma; yemin)* kökünün 'paylaştırma' anlamından geliyor? 71 QASEM ayetinin tam taraması. kavram_ad ile yeniden kurulmalı.",
+  "_grup": "S_hicr"
+ }
+]

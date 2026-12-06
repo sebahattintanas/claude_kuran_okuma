@@ -1,0 +1,363 @@
+[
+ {
+  "no": 1,
+  "aday": "Ardışık sûrelerde Allah-lafzı seyrekliği kümeleniyor olabilir (69:1, 70:1, sonra 71:7≈bek 7.9, 72:10≈bek 9.9).",
+  "test": "sûre sırasında Allah-yoğunluğu otokorelasyonu",
+  "_grup": "A_onceki_oturum_69_74"
+ },
+ {
+  "no": 2,
+  "aday": "73-74 ikiz mimari: aynı açılış ölçüsü (mora 18, harf 30, 2 kelime, hapaks kök زمل/دثر), tek dev ayet (73:20 %39, 74:31 %22), Allah lafzının o ayette toplanması, فمن شاء + tezkire kapanışı, غفر köküyle bitiş.",
+  "test": "açılış-ölçüsü eşitliğinin korpus nadirliği; tek-ayet-oranı dağılımında 73 ve 74",
+  "_grup": "A_onceki_oturum_69_74"
+ },
+ {
+  "no": 3,
+  "aday": "Çatallanma yapısı (aynı işaret, iki grupta zıt sonuç) başka lafızlarla da kuruluyor olabilir.",
+  "olculen": "'ماذا أراد الله بهذا مثلا' korpusta tam 2 ayet: 2:26 ve 74:31",
+  "test": "zıt-sonuç kalıbı taraması",
+  "_grup": "A_onceki_oturum_69_74"
+ },
+ {
+  "no": 4,
+  "aday": "İki yaratılış kaydı zıt eksen davranışı gösteriyor: antropolojik sahne Allah-sessiz, kozmolojik beyan Allah-yoğun.",
+  "kanit_biriken": [
+   "71:15-20 kozmoloji: Allah lafzı 15,17,19'da (üç çift, her biri lafızla açılıyor) ve kafiyenin ر'yı bıraktığı alt-blokla tam çakışıyor",
+   "2:29 yedi gök: Allah-SUZ (özne هو)",
+   "2:30-39 Âdem sahnesi: Allah-suz, 385 kelimelik koridorun içinde",
+   "2:164 kozmoloji: Allah lafzı var (kelime 19)"
+  ],
+  "durum": "örneklem büyüyor, hâlâ aday",
+  "test": "yaratılış pasajlarını iki sınıfa ayırıp konum-eşli nullle karşılaştırma",
+  "_grup": "A_onceki_oturum_69_74"
+ },
+ {
+  "no": 5,
+  "aday": "Ruhsat/muafiyet ayetleri Allah lafzına, emir ayetleri Rab'a yakın olabilir.",
+  "lehte": [
+   "73: emir kısmı Rab'lı (8,9,19), muafiyet 20'de yedi Allah lafzı",
+   "2:173 haram listesi + ruhsat → غفور رحيم",
+   "2:178 kısas + af → تخفيف من ربكم"
+  ],
+  "aleyhte": [
+   "2:196 dört dallı ruhsat zinciri şَدِيدُ ٱلْعِقَابِ ile kapanıyor"
+  ],
+  "durum": "karşı-örnek var",
+  "test": "ruhsat işaretçili ayetlerin eksen profili",
+  "_grup": "A_onceki_oturum_69_74"
+ },
+ {
+  "no": 6,
+  "aday": "ذوق kökü saf iman ayetlerinde 0, saf inkâr ayetlerinde 19 — tam ayrışma. Başka tam-ayrışan kök var mı?",
+  "test": "tam-ayrışan kök taraması + Bonferroni",
+  "_grup": "A_onceki_oturum_69_74"
+ },
+ {
+  "no": 7,
+  "aday": "Fâsıla-menteşesi saflığı sûre uzunluğuyla ters orantılı.",
+  "olculen": {
+   "69": "51/52, p<0.0005",
+   "70": "38/44",
+   "74": "54/56 (5 blok), p<0.001",
+   "2": "246/286 tek sınıf — blok yapısı YOK"
+  },
+  "test": "114 sûrede menteşe-saflığı x uzunluk korelasyonu",
+  "_grup": "A_onceki_oturum_69_74"
+ },
+ {
+  "no": 8,
+  "aday": "أَنْعَمْتَ (1:7, 2MS — kul Allah'a sesleniyor) ↔ أَنْعَمْتُ (2:40, 2:47, 1S — Allah kendi söylüyor). Aynı fiil, aynı ek, şahıs çevrilmiş.",
+  "test": "نعم kökünün şahıs dağılımı; başka köklerde benzer çevrim var mı",
+  "_grup": "B_fatiha"
+ },
+ {
+  "no": 9,
+  "aday": "غضب kökünün üç aşamalı somutlaşması: 1:7 مَغْضُوب (edilgen, fâilsiz, korpusta tek geçiş) → 2:61 بِغَضَبٍ مِّنَ ٱللَّهِ (kaynak anılmış) → 2:90 غَضَبٍ عَلَىٰ غَضَبٍ (katmerlenmiş).",
+  "test": "kökün korpus geneli seyri",
+  "_grup": "B_fatiha"
+ },
+ {
+  "no": 10,
+  "aday": "ندد kökü Allah eksenine aşırı yakın: 6 geçiş, medyan mesafe 1, konum-eşli null medyanı 13, p=0.000. Ölçtüğüm en yakın kök (حمد *(hamd, övgü)* 3'ten de yakın). Bakara'daki iki geçişi (2:22, 2:165) de Allah lafzına bitişik.",
+  "uyari": "n=6 — çok küçük örneklem",
+  "test": "küçük-n köklerin dikey ölçümünde güç analizi",
+  "_grup": "B_fatiha"
+ },
+ {
+  "no": 11,
+  "aday": "Yanlış-takas figürü Bakara'nın en ısrarlı yapısı olabilir.",
+  "olculen": {
+   "شري": [
+    16,
+    41,
+    79,
+    86,
+    90,
+    102,
+    102,
+    174,
+    175,
+    207
+   ],
+   "بدل": [
+    59,
+    61,
+    108,
+    181,
+    181,
+    211
+   ],
+   "ثمن": [
+    41,
+    79,
+    174
+   ],
+   "ربو": [
+    265,
+    275,
+    275,
+    275,
+    276,
+    276,
+    278
+   ]
+  },
+  "duzeltme": "Okuma sırasında bu figürü '12., 13., 14. geçiş' diye saymıştım — o sayım kökleri karıştırıyordu ve YANLIŞTI. Doğru sayılar yukarıda, kök bazında ayrı.",
+  "not": "شري'nin 10 geçişinden yalnız 1'i olumlu yönde (2:207, يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ)",
+  "test": "takas figürünün sûre bazlı yoğunluğu; Bakara uçta mı",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 12,
+  "aday": "قلب *(çevirme; kalp)* kökünün Bakara boyunca aşamalı seyri.",
+  "olculen": "13 geçiş: 2:7 mühürlü, 2:10 hasta, 2:74 katı, 2:88 kılıflı, 2:93 buzağı içirilmiş, 2:97 indirmenin hedefi, 2:118 benzeşmiş, 2:143/144 (انقلب/تقلّب — farklı türev), 2:204 şahit tutulan, 2:225 hesap yeri, 2:260 yatışmak isteyen, 2:283 günahkâr",
+  "uyari": "'Aşamalı seyir' bir OKUMA; sıra ayet numarasından geliyor, metnin bir iddiası değil",
+  "test": "kökün nitelik dağılımının sûre içi konumla ilişkisi",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 13,
+  "aday": "İşaret ayırt eder, birleştirmez — aynı mekanizmanın dört ifadesi.",
+  "ornekler": [
+   "2:26 mesel (فأما... وأما)",
+   "74:31 sayı",
+   "2:143 kıble (لِنَعْلَمَ مَن يَتَّبِعُ ... مِمَّن يَنقَلِبُ)",
+   "2:213 kitap (ihtilaf kitaptan SONRA ve kitabı ALANLAR arasında)"
+  ],
+  "test": "ayırt-etme işlevi açıkça belirtilen ayetlerin taranması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 14,
+  "aday": "Esmâ mührü kayda göre değişiyor.",
+  "olculen": {
+   "Bakara ardışık esmâ çiftleri": {
+    "سميع عليم": 7,
+    "عزيز حكيم": 6,
+    "غفور رحيم": 6,
+    "تواب رحيم": 4,
+    "واسع عليم": 4,
+    "ولي نصير": 2,
+    "غفور حليم": 2
+   }
+  },
+  "gozlem": "تواب رحيم 4 geçişin dördü de TÖVBE sahnesi (2:37 Âdem, 2:54 Mûsâ kavmi, 2:128 İbrâhim, 2:160 istisna); غفور رحيم ağırlıkla HÜKÜM bloğunda (2:173, 182, 192, 199); غني 3 geçişin üçü de MAL bloğunda (2:263, 267, 273)",
+  "test": "esmâ çifti x bağlam sınıfı çapraz tablosu, ki-kare",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 15,
+  "aday": "2:282 (كتب *(yazma, kitap)* ×9) korpusta tek ayette ikinci en yoğun kök tekrarı.",
+  "olculen": [
+   "24:61 بيت ×10",
+   "2:282 كتب ×9",
+   "2:233 ولد ×8",
+   "73:20 أله ×7",
+   "4:92 أمن ×7",
+   "4:12 وصي ×7"
+  ],
+  "not": "Kur'an'ın en uzun ayeti bir YAZMA emri, ve en yoğun kökü كتب *(yazma, kitap)*",
+  "test": "yok — bu bir ölçüm, doğrulandı; buraya kayıt amaçlı yazıldı",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 16,
+  "aday": "2:14 ↔ 2:76 iskelet tekrarı: aynı yapı 62 ayet arayla, tek fark ikinci sahnedeki muhatap.",
+  "test": "sûre içi iskelet tekrarlarının sistematik taranması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 17,
+  "aday": "عبد *(kul, kulluk)* kökü aynı önermeyi üç farklı sözdizimiyle kuruyor: 1:5 kasr zamiri (إِيَّاكَ نَعْبُدُ), 2:21 emir (ٱعْبُدُوا۟), 2:83 hasr (لَا تَعْبُدُونَ إِلَّا ٱللَّهَ).",
+  "test": "aynı önermenin sözdizimsel varyantlarının dağılımı",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 18,
+  "aday": "Bakara'nın iki uzun sessizliği.",
+  "olculen": {
+   "Allah-suz": "2:28 → 2:55 arası 385 kelime; Âdem sahnesi (2:30-39) tümüyle içinde ve Rab'la çerçeveli (2:30, 2:37)",
+   "Rab-suz": "2:216 → 2:237 arası 22 ayet; tam hüküm bloğu; aynı blokta esmâ 34 geçiş"
+  },
+  "test": "eksen-sessizliği x söz edimi ilişkisi",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 19,
+  "aday": "2:47→2:122 ve 2:48→2:123 çift tekrarı; ikinci çiftte iç sıra ters çevrilmiş (şefaat–fidye → fidye–şefaat).",
+  "not": "Projedeki esmâ-mühür ters-sıra bulgusunun hüküm listesindeki olası karşılığı",
+  "test": "tam-ayet ikizlerinde iç sıra değişimi taraması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 20,
+  "aday": "ٱلْمَشْرِقِ وَٱلْمَغْرِبِ Bakara'da dört geçiş, dört ayrı işlev: 2:115 mülkiyet, 2:142 hidâyet, 2:177 birr-reddi, 2:258 imkânsızlık testi. Ayrıca 73:9'da Rab'a, 70:40'ta çoğul olarak bağlı.",
+  "test": "sabit terkiplerin işlev çeşitliliği",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 21,
+  "aday": "Üç infak meselinin (2:264, 265, 266) zemin–yağış–sonuç yapısında sistematik varyasyon: kaygan taş→sıfır, tepedeki bahçe→çift verim (alt sınırı da pozitif), yaşlının bahçesi→geç yıkım.",
+  "test": "mesel yapılarının biçimsel sınıflandırması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 22,
+  "aday": "2:93 سَمِعْنَا وَعَصَيْنَا ↔ 2:285 سَمِعْنَا وَأَطَعْنَا — aynı ilk fiil, zıt ikinci fiil, 192 ayet arayla, sûrenin iki ucunda.",
+  "test": "sûre-içi zıt-eşleşme taraması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 23,
+  "aday": "لَا تُكَلَّفُ نَفْسٌ إِلَّا وُسْعَهَا (2:233, edilgen) → لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا (2:286, Allah özne). Aynı ilke, iki çatı, 53 ayet arayla.",
+  "baglanti": "bulgu_iki_yol'daki fâil/edilgen asimetrisi",
+  "test": "aynı önermenin etken/edilgen varyantlarının dağılımı",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 24,
+  "aday": "ربو kökü 2:276'da kendisine karşı kullanılıyor: ٱلرِّبَوٰا۟ (faiz) ve يُرْبِى (artırır) aynı ayette, zıt yönde.",
+  "test": "kök-içi zıtlık kullanımının taraması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 25,
+  "aday": "2:257 tam-simetrik involüsyon: aynı fiil (يُخْرِجُ), iki fâil, ters yön. 2:26'daki tek-fâilli çatallanmanın iki-fâilli hâli. 2:268'de (وعد *(vaat)*) aynı yapı tekrar ediyor.",
+  "test": "simetrik-zıt ayet çiftlerinin taranması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 26,
+  "aday": "Bakara'nın sayı işlemleri: 2:196 (3+7=10, 'عَشَرَةٌ كَامِلَةٌ'), 2:261 (7x100=700). Korpusta açıkça verilen toplam ve çarpım.",
+  "test": "açık aritmetik işlem içeren ayetlerin taranması",
+  "_grup": "C_bakara"
+ },
+ {
+  "no": 27,
+  "aday": "AMMA taksimi sûreye göre çok farklı yoğunlukta: Bakara 1 (2:26), Âl-i İmrân 5 (3:7, 56-57, 106-107), Nisâ 2 (4:173, 175). Ve ayrım ölçütü her seferinde başka: tepki / tutum / sonuç / görünüş.",
+  "test": "AMMA taksimlerinin korpus dağılımı ve ayrım-ölçütü sınıflaması",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 28,
+  "aday": "3:7 asimetrik taksim: فَأَمَّا bir kol açıyor, karşı kol وَأَمَّا ile DEĞİL sadece وَ ile geliyor. 2:26 ve 3:56-57 simetrikti.",
+  "test": "AMMA yapılarında kol simetrisi",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 29,
+  "aday": "'كَـ + أَشَدَّ + masdar' karşılaştırma kalıbı üç iç durumda: 2:165 sevgi, 2:200 zikir, 4:77 korku.",
+  "test": "kalıbın korpus taraması; başka masdarlar var mı",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 30,
+  "aday": "3:124-126 sayı-işlev ayrımı: 3.000 → 5.000 melek veriliyor, hemen ardından sayının müjde ve yatışma için olduğu, yardımın kaynağının başka olduğu söyleniyor. 74:30-31'deki aynı hamle.",
+  "test": "sayı verilen ayetlerde ardından işlev açıklaması geliyor mu",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 31,
+  "aday": "لِتَطْمَئِنَّ قُلُوبُ figürünün iki geçişi de (2:260 İbrâhim, 3:126 Uhud) bir İŞARET TALEBİNİN ardından geliyor.",
+  "test": "طمأن kökünün bağlam taraması",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 32,
+  "aday": "3:169/178/180/188 — وَلَا تَحْسَبَنَّ kalıbı beş kez, hepsi bir DEĞER YANILGISINI düzeltiyor (ölü sanma, mühleti hayır sanma, cimriliği hayır sanma, kurtulacağını sanma).",
+  "test": "حسب kökünün 'yanlış hesap' kullanımının dağılımı",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 33,
+  "aday": "سرع kökü üç yönde: 3:114 hayırlarda, 3:133 mağfirete, 3:176 küfürde. Aynı hız, ölçüt yön.",
+  "test": "hareket-hızı köklerinin yön dağılımı",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 34,
+  "aday": "3:9 ↔ 3:194 (لَا يُخْلِفُ ٱلْمِيعَادَ) ve 3:122 ↔ 3:160 (وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ) — sûre içi iki çerçeve.",
+  "test": "sûre-içi çerçeve (inclusio) taraması",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 35,
+  "aday": "أَرْبَاب çoğulunun 3:64 ve 3:80'deki iki geçişi de اتخذ fiiliyle. Mevcut erbâb bulgusunu destekleyen bağımsız veri.",
+  "test": "erbâb bulgusunun doğrulaması",
+  "_grup": "E_al_i_imran"
+ },
+ {
+  "no": 36,
+  "aday": "4:11-12 koşullu kesir ağacı — Kur'an'ın en derin dallanma yapısı; iki ayette on üç açık sayı, sekiz farklı kesir. Ve 4:11 gerekçeyi insanın hesap yapamamasına bağlıyor (لَا تَدْرُونَ أَيُّهُمْ أَقْرَبُ).",
+  "test": "koşullu dallanma derinliği ölçümü, korpus geneli",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 37,
+  "aday": "Miras ayetleri ADSIZ aktörlerle kuruluyor (4:12: racül + imrae, ikisi de nekre). Hukuk kişiyi adlandırmıyor, konumla tanımlıyor.",
+  "test": "hüküm ayetlerinde adlı/adsız aktör oranı vs anlatı ayetleri",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 38,
+  "aday": "Nisâ'nın dört minimum birimi: مِثْقَالَ ذَرَّةٍ (4:40), فَتِيلًا (4:49,77), نَقِيرًا (4:53,124), قِطْمِيرًا. Kesir sistemine paralel bir ALT-SINIR sistemi.",
+  "test": "minimum-birim sözcüklerinin korpus dağılımı",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 39,
+  "aday": "4:3 ↔ 4:129: adalet koşulu konuluyor (sağlanamazsa teke in), sonra 126 ayet sonra koşulun ULAŞILMAZ olduğu ilan edilip yeni alt sınır veriliyor (كُلَّ ٱلْمَيْلِ yasak).",
+  "test": "eşik konulup sonra imkânsız ilan edilen hükümlerin taranması",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 40,
+  "aday": "نَصِيبًا مَّفْرُوضًا ifadesi 4:7 (miras payı) ve 4:118 (şeytanın kullardan alacağı pay) — aynı iki kelime, iki zıt alan.",
+  "test": "sûre-içi lafız yankılarının taranması",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 41,
+  "aday": "4:48 ↔ 4:116 aynı ayet, iki farklı sonuç cümlesiyle (ٱفْتَرَىٰٓ إِثْمًا عَظِيمًا / ضَلَّ ضَلَٰلًۢا بَعِيدًا), 68 ayet arayla.",
+  "test": "neredeyse-ikiz ayetlerde kuyruk değişimi",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 42,
+  "aday": "عَفُوّ|غَفُور çiftinin Nisâ'daki iki geçişi de RUHSAT ayeti (4:43 teyemmüm, 4:99 hicret edemeyenler). Esmâ-bağlam eşleşmesi için temiz örnek.",
+  "test": "esmâ çifti × bağlam sınıfı çapraz tablosu",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 43,
+  "aday": "'≥' kuralı iki farklı alanda aynı biçimde: 2:106 nesh (بِخَيْرٍ مِّنْهَآ أَوْ مِثْلِهَا), 4:86 selam (بِأَحْسَنَ مِنْهَآ أَوْ رُدُّوهَا). Monoton azalmayan kural.",
+  "test": "'daha iyisi ya da eşiti' kalıbının taranması",
+  "_grup": "F_nisa"
+ },
+ {
+  "no": 44,
+  "aday": "شفع kökü Bakara'da reddedilen kanal (2:48,123,254,255), Nisâ'da (4:85) pay üreten insan fiili. Yön değiştirme.",
+  "test": "kök yön-değiştirmelerinin sistematik taranması",
+  "_grup": "F_nisa"
+ }
+]
