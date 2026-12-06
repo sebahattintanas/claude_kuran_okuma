@@ -631,3 +631,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       1.141). Üç 'zidnâ' (16:88, 17:97, 18:13) aynı hatayı taşır ama T1P olarak zaten çapa; etkisiz.
     - **(g) K3 mühür kolu — kullanıcı: "A".** Bütün mühür tokenleri katmanın çapasındaysa (K3) mühür kolu koşulur ama 'korunuyor'
       alanına 'ozdes' (bilgi taşımaz) yazılır.
+    - **(h) Dışlanan kavram tokeni sayım önceliği — kullanıcı: "Evet".** Çapa → ölçüm dışı (çapa değilse) → köksüz (ikisi de değilse);
+      her token tek hanede; yalnız raporlama.
