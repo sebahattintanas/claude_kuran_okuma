@@ -2,7 +2,7 @@
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 4 — YENİDEN DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
+**Durum:** SÜRÜM 4 (+ md. 66v) — YENİDEN DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
 noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı. Sürüm 3'ün denetimi
 (`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Açık: §14.
 Sıra (md. 66, son bent): sürüm 4 → yeniden denetim → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
@@ -456,7 +456,9 @@ Açık nokta kalmadı.
 
 ---
 
-## §14 Sürüm 4'te bulunan açıklar (dondurmadan önce karar gerekir)
+## §14 Sürüm 4 açıkları — KAPANDI (md. 66v; kullanıcı: "a")
+
+**Karar (md. 66v):** 114 kol 6 / 7 ve 1042 kol 7 / 8 ana null (çift koruyan) + md. 66h birleştirmesi (sûre başına mid-p, ortak null, mid-p ortalaması); betimleme, payda dışı. Aşağıdaki metin tarihsel.
 
 1. **[S4-1] 114 kol 6 / 7 ve 1042 kol 7 / 8'in null'u ve birleştirmesi.** md. 66u C6 yalnız 1042 kol 6'yı ("ana null; sûre başına mid-p +
    ortalama"), C8 yalnız 1018 kol 6 / 7'yi ("ana null") yazdı. 114'ün pencere kolları (6, 7) ve 1042'nin k = 3 / 5 kolları (7, 8) için null ve

@@ -1263,3 +1263,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       olmayan sûre sayısı raporlanır · **Aday 7 notu** koşudan önce: D_s–n_s ilişkisine yapısal etkiler (tavan, varyans) katkı yapabilir;
       sonuç "saflık ile uzunluk ilişkili" diye okunur; yorumun yeri kontrol korpusu (md. 53d).
     - Not (denetçi): `anahtar_denetim` 74 bozuk / taban 70 — fark YAPILACAKLAR'daki 4 BOZUK borcuyla örtüşür; bu belgeden değil.
+    - **(v) S4-1 — 114 kol 6 / 7 ve 1042 kol 7 / 8'in null'u ve birleştirmesi — kullanıcı: "a".** Seçenekler: (a) hepsi ana null (çift
+      koruyan) + md. 66h birleştirmesi (C6 ile aynı) · (b) yalnız sûre başına değerler, birleştirilmiş p yok. Karar (a); betimleme, payda dışı.
