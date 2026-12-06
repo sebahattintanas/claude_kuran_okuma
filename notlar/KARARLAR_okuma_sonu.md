@@ -1201,3 +1201,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       P − E · **20** ana kolda alt sınır yok; n ≥ 10 ayrı duyarlılık kolu (kol 5) · **22** 509: sûre başına mid-p 420.000 çekimin tamamına
       karşı (gözlenen dahil); korpus p'si ortalamanın küçük ucu · **23** ana null'un sabitlediği istatistikler raporda tek cümle; denetçi
       ana istatistiğin değişkenliğini yapay veride sınar.
+    - **(k) 20:1 (طه) mukattaa listesi — kullanıcı: "b".** (Açık nokta 1.) md. 65'in 19'luk listesi yalnız "ٓ" sınıfına düşenlerdi; 20:1 medde
+      taşımadığı için H sınıfında kalmıştı. Seçenekler: (a) liste aynen, 20:1 içeride · (b) 20:1 de dışlanır (ölçüt ayet türü, sınıf değil) ·
+      (c) ana (a), duyarlılık (b). Karar (b): mukattaa listesi **20 ayet** — 2:1, 3:1, 7:1, 19:1, 20:1, 26:1, 28:1, 29:1, 30:1, 31:1, 32:1, 36:1,
+      40:1–46:1, 42:2. md. 65'in metninden kapsam düzeltmesi (sapma kaydı). Teyit (yönetici, yalnız metin; sınıf / sayı hesaplanmadı):
+      besmele hariç yalnız mukattaa harflerinden oluşan ayetler tam olarak bu 20'si; 13:1, 27:1, 38:1, 50:1, 68:1 gibi mukattaa ile açılan
+      öteki ayetler devam eden metin taşır, ayrı ayet değildir.
