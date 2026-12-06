@@ -1171,3 +1171,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       "bitişik toplanma" bağımsız permütasyon kolunda yalnız betimleme · (b) 509'da ana null bağımsız permütasyon (md. 57(3)'ten sapma),
       kayıttaki iddia · (c) 509 T2'den çıkar. Karar (a). Ön-kayda: hipotez kayıttaki iddiadan dardır; runs yalnız betimleme
       (ana null altında sabit).
+    - **(h) Aday 509 — sûreler arası birleştirme — kullanıcı: "c".** Seçenekler: (a) ortak null + standartlaştırılmış toplam Σz ·
+      (b) Fisher / Stouffer analitik · (c) ortak null + sûre başına mid-p ortalaması (Pesarin NPC / Edgington tipi; matematikçi eğilimi).
+      Karar (c). Teknik (matematikçi kartı): sûreler eşit ağırlık; ortak null 420.000 tur (r. tur = her sûrenin r. çekimi); tohum
+      `default_rng([509, sûre_no, kol])`, `PYTHONHASHSEED=0`; mukattaa çıkarılan yerde dizi bitişik; her kolda ≥3 sınıf kolun kendi sınıf
+      tanımıyla yeniden sayılır; değişkenliği olmayan sûre 0,5 verir. Paydaya (0,05/1040) yalnız ana kolun tek korpus p'si girer.
+      Betimleme (payda dışı): sûre başına mid-p, Σz ve NPC-Fisher, runs, bağımsız permütasyon kolu, 59 sûre kolu, ham `kafiye()` kolu,
+      ن / م ayrı kolu, sûre 24 tek başına ("hipotezi doğuran gözlem").
+    - **U08 tanım kararları TAMAM** (md. 57, 65, 66a–h). Sıradaki: `notlar/ONKAYIT_U08.md` → denetçi → dondurma (Seviye 3) → tek koşu (Seviye 3).
