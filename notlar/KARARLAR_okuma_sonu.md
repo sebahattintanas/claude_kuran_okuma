@@ -856,4 +856,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       'ihtiyat tedbiri', 4:84 'Mü'minler', 14:4 'elçi', E2 uyumlu inan- → iman et- (4:57, 4:65, 24:2, 2:256), tanık → şahit (24:2).
       Ajan notları (madde dışı): E2 birleştirmeleri yalnız ajanların gördüğü ayetlere uygulanmış — 4:122, 4:135, 4:159, 4:166, 48:28 vb.
       kalan 'inan-' / 'tanık' biçimleri; 'ecr' ecir / ödül; 'yüz çevir-' sadd / i'râd. E4'ün 157 maddesi TAMAM.
+    - **(g) E2 / E4 birleştirmelerinin korpus geneline yayılımı — kullanıcı: "A" (lemma denetimli).** `betikler/e4c_yayilim.py`, çekim
+      tablosu `tablolar/girdi/e4c_cekim.json` (Claude, elle: inan 88 biçim, tanık 19, alıkoy 27, vahyolun 3). Koşul: kayıtta ilgili lemma
+      (أمن IV / mu'min sayısı ≥ biçim; شهد ≥ biçim; نهي var ve صدد yok; وحي var). Uygulanan: inan- → iman et- 308, tanık → şahit 42,
+      (nehy) alıkoy- → men et- 8, vahyolun- → vahyedil- 5 — 313 kayıt. Atlanan (lemma koşulu tutmadı): inan 35, alıkoy 45 (sadd ayetleri
+      — E2 sadd için birleştirme kararı vermedi). Kuru çalıştırma örneklemi (38 kayıt) Claude okudu, çekim hatası yok. Günlük
+      `ciktilar/e4c_gunluk.json`. Kalan E2 birleştirmeleri (tezekkür, hidâyet, süslen-) yayılımda değil — ayrı karar.
 
