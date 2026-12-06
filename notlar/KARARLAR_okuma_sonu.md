@@ -729,4 +729,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(a) oturum_* yardımcı betikleri — kullanıcı: "A".** Onaylandı, yerinde kalır. Salt-okur, ölçüm / kayıt üretmez → araç dondurma
       kuralını ihlal etmedi (2026-10-12 'onaya açık' kaydı kapandı). Belge: `betikler/README_OTURUM_YARDIMCI.md` (S2 notu dahil:
       `oturum_tetik.py` فلك'i kısıtsız tarar, betik değiştirilmedi; yeniden kullanımda S2 uygulanır).
+    - **(b) `okuma_metni.json` bölünmesi — kullanıcı: "A".** Tek dosya kalır (kalıcı). 41 MB; 1.201 betik ve 1P girdi zinciri (`p1_girdi.py`)
+      adıyla okur. Koruma: `betikler/boyut_denetim.py` (40 MB üstünü listeler, 50 MB'ı aşan varsa çıkış 1; commit öncesi koşulur).
+      Toplu eşitleme evresinde dosya tek seferde yazılıp commit edilir (geçmiş şişmesini azaltmak için).
 
