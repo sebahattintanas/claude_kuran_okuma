@@ -1207,3 +1207,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       40:1–46:1, 42:2. md. 65'in metninden kapsam düzeltmesi (sapma kaydı). Teyit (yönetici, yalnız metin; sınıf / sayı hesaplanmadı):
       besmele hariç yalnız mukattaa harflerinden oluşan ayetler tam olarak bu 20'si; 13:1, 27:1, 38:1, 50:1, 68:1 gibi mukattaa ile açılan
       öteki ayetler devam eden metin taşır, ayrı ayet değildir.
+    - **(l) Ham `kafiye()` duyarlılık kolu — kullanıcı: "b".** (Açık nokta 2.) Seçenekler: (a) md. 57(1) tam (U+0653 silinmez ve mukattaa
+      içeride) · (b) tek etken: U+0653 silinmez, mukattaa (20 ayet, 66k) yine dışarıda · (c) ikisi ayrı kol. Karar (b) (md. 27(14c) tek etkenli
+      kol). Kol 3 = yalnız medde açığının etkisi.
