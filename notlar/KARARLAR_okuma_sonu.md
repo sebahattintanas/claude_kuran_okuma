@@ -641,4 +641,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     küçük değişikliklerden sonra yeniden denetim yapılmadı — Ek A / denetim 19 emsali; koşu sonrası denetim bunları da kapsar).
     Dondurulan: `betikler/ek435_B.py` SHA-256 59dadc467f5693dd86b0b4dd503def0363b7f668204d33dd364eb2d70b86bfee; `notlar/ONKAYIT_435_ek.md` (bu madde yazılmadan önce) SHA-256 4fdd9e42bd05ce3c96ae1859b8590ed68a50c4ea8184ab4fbed8fe76df3b2271.
     Koşu: `cd calisma && python3 ek435_B.py --kos` (tek koşu; P = 100.000).
-    - Koşu yapıldı (07:36:58Z – 07:48:00Z, 660 sn); sonuç `ONKAYIT_435_ek.md` §8.6; koşu sonrası bağımsız denetim (24) bekliyor.
+    - Koşu yapıldı (07:36:58Z – 07:48:00Z, 660 sn); sonuç `ONKAYIT_435_ek.md` §8.6. Denetim 24: KOŞU GEÇERLİ (yeniden üretim birebir); §8.6a düzeltmeleri.
