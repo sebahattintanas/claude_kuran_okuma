@@ -22,10 +22,11 @@ gösteriyorsa B ver.
    konuşan belirmedikçe ('qâle', 'qâlû', 'qul' … yoksa) metnin kendi "ben / biz"i Tanrı'dır. Örn. 15:9 'innâ nahnu nezzelnâ',
    75:1 'lâ uqsimu'. Mercekte "konuşan 1P (adsız)" yazması tek başına belirsizlik sayılmaz. Tefsirde Tanrı mı melekler mi diye
    tartışmalı olanlar Kural 5'e gider (örn. 50:16 'nahnu akrabu').
-1. **Kıssa içinde Tanrı'nın sözü** → T. Örn. 20:12 'innî ene rabbuke' ("Ben, ben senin Rabbinim").
+1. **Kıssa ya da sahne içinde (ahiret sahneleri dahil) Tanrı'nın sözü** → T. Örn. 20:12 'innî ene rabbuke' ("Ben, ben senin Rabbinim");
+   50:28 'lâ texteşimû ladayya … qaddamtu'; 23:108 'lâ tukellimûn'.
 2. **'Qul' (de ki) altında Peygamber'in kendini kastetmesi** → D. Örn. 6:14 'qul innî umirtu'. Aynı 'qul' altında Tanrı'yı gösteren
    kelime → T. Örn. 39:53 'qul yâ 'ibâdî' ("kullarım").
-3. **Melek, peygamber, insan, cin, şeytan, ahiret sahnesi konuşanları** → D. Örn. 37:164 'minnâ' (melekler), 14:22 'va'adtukum'
+3. **Melek, peygamber, insan, cin, şeytan ve ahiret sahnesindeki TANRI DIŞI konuşanlar** → D. Örn. 37:164 'minnâ' (melekler), 14:22 'va'adtukum'
    (şeytan), 2:30 'nahnu nusebbihu' (melekler).
 4. **Dualarda kulların kendini anışı** ('rabbenâ' ‑nâ, 'rabbî' ‑î, ‑nâ'lı dua fiilleri) → D. Örn. 2:286 sonu.
 5. **Göndergenin Tanrı mı Tanrı dışı mı olduğu metinden, mercekten, mealden karara bağlanamıyorsa** → B. Yalnız Tanrı / Tanrı dışı

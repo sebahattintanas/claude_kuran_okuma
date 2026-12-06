@@ -570,3 +570,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       - Soru 1 — adı verilmeyen anlatıcı sesi — kullanıcı: "A" → **Kural 0:** ayet dışından konuşan anlatıcı sesinin birinci şahsı
         (örn. 15:9 'nezzelnâ', 75:1 'uqsimu') → T; kıssa / alıntı içinde başka konuşan belirmedikçe ('qâle', 'qâlû', 'qul' yoksa) metnin
         kendi "ben / biz"i Tanrı'dır. Tefsirde Tanrı / melek tartışmalı olanlar (örn. 50:16 'nahnu akrabu') Kural 5 ile B olabilir.
+      - Soru 2 — Kural 3 netleştirmesi — kullanıcı: "Evet" → "ahiret sahnesindeki TANRI DIŞI konuşanlar → D"; ahirette Tanrı'nın sözü
+        Kural 1'e girer (kıssa / sahne içinde Tanrı'nın sözü → T; örn. 50:28 'ladayya', 'qaddamtu'; 23:108 'tukellimûn').
