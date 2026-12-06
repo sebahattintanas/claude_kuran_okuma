@@ -84,6 +84,7 @@ kabul edilmez.
   'in' muhaffefe COND; 'em' ve 'keyfe' etiketleri; م fâsılasında kırılma ölçütü; harekesiz sayımın
   'qâtilû' / 'qutilû' ayrımı; söz içi emrin ayet edimine sayılması; mecrur özel adların aktör sayılması;
   nakarat3 ↔ harekesiz sayım farkı — devir_3_179 md. 7; devir_3_200 md. 6; devir_4_28 md. 5; devir_4_70 md. 6.
+  Ek (2026-12-06, 1P turu ve Ek B): birinci şahıs / edilgen etiket hataları — 'ءَاتَىٰ' IMPF 1S (7:190 ×2, 9:75, 65:7), 4:105 'arâke', 9:74 'ağnâhum', 42:51 'verâ'i', 79:32 'ersâhâ'; sahte PASS 3:159, 17:35, 26:21, 39:73 ve 'zidnâ' (16:88, 17:97, 18:13) — aday 1037 ailesi (`OTURUM_2026-12-06_KAPANIS.md`).
 - **O8. Kardeş proje.** `kuran_veri.json`'daki besmele bulaşmış alanlar (harf, fHz, sesli, ebced, mod19,
   bits) Kuran Fonetik Analiz tarafında denetlenecek; `dis_sinav.py` ve `genelleme.py` temiz alanla yeniden.
 
@@ -98,7 +99,7 @@ kabul edilmez.
   H1-H4'ü değiştirmez). SONUÇ: mekanik ölçütle p = 0,021 (κ = 0,65, ölçüt yetersiz); bağımsız el etiketiyle
   p = 0,121 — **aday, doğrulanmadı**. Yan ürün: sûre 1 ve 9–32'nin 804 esmâ el kararı
   (`yamalar/esma_dogrulama/`; 2026-12-04'te `esma_kayit.json`'a işlendi — ön-kayıt §8.8). Kararlar: `notlar/KARARLAR_okuma_sonu.md`.
-  **T1 SONUÇ (2026-12-05, tek koşu; `ONKAYIT_esma_katmanlari.md` §8.15, §8.15a):** H1 desteklendi (p = 0,0000024; yalnız sûreler arası değişkenlik olarak okunur), H4 desteklenmedi (p = 0,52); H2a (p = 0,033), H2b (p = 0,0102) ve H3 hükümsüz — H3'ün etkisi tanımsal örtüşme. Aday 435 ekleri ve tanrısal 1P turu açık. H1 kontrol sorusu (başka sık kelimelerde yayılım) — BEKLİYOR, ön-kayıt gerekir (`notlar/KESIF_h1_sonrasi.md`).
+  **T1 SONUÇ (2026-12-05, tek koşu; `ONKAYIT_esma_katmanlari.md` §8.15, §8.15a):** H1 desteklendi (p = 0,0000024; yalnız sûreler arası değişkenlik olarak okunur), H4 desteklenmedi (p = 0,52); H2a (p = 0,033), H2b (p = 0,0102) ve H3 hükümsüz — H3'ün etkisi tanımsal örtüşme. Aday 435 ekleri ve tanrısal 1P turu 2026-12-06'da tamamlandı (T4). H1 kontrol sorusu (başka sık kelimelerde yayılım) — BEKLİYOR, ön-kayıt gerekir (`notlar/KESIF_h1_sonrasi.md`).
 - **T2. Aday havuzu** — `bulgular/aday_bulgular.json`: 1042 kayıt (1034 numaralı, numara 1–1042; 8 numarasız). Toplu test Bonferroni
   düzeltmesiyle; motive eden gözlem kendi testinden dışlanır. Sûre 2–8 yeniden okumasında yeni numara
   açılmadı (AX_* setleri boş).
@@ -106,6 +107,7 @@ kabul edilmez.
   kolu açık), 1040 (ardışık sûre / bölüm sınırı), 1041 (Allah ve insan için eş sözcük; bölüm içi ortak
   kök listeleri), 1042 (kısa pencerede fâsıla sınıfı çeşitliliği).
 - **T4. Aday 435 ek ön-kaydı** — `notlar/ONKAYIT_435_ek.md` (1027 / 1025 / 1032).
+  **T4 SONUÇ (2026-12-05 / 06):** Ek A + C (§8.4, §8.4a) ve tanrısal 1P turu + Ek B (§8.6, §8.6a) koşuldu, denetlendi — TAMAM. Özet: `notlar/OTURUM_2026-12-06_KAPANIS.md`.
 - **T5. Öbür ön-kayıt dosyaları** — `notlar/ON_KAYIT_*.md` ve `notlar/ONKAYIT_*.md` (20 dosya): dikey
   okuma, mercekler, yön testi, nakarat, insan üçlüsü, sıfat istisnası vb.
 - **T6. Eski takip testleri** (YAPILACAKLAR 'ÖN-KAYITLI TAKİP TESTLERİ'): kip ayrımı; esmâ-mühür düzeni;
