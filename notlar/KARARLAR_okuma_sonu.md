@@ -865,4 +865,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(h) teveffî meal birliği (52m notu) — kullanıcı: "A".** Bağlamsal üçlü kalır: fail Allah → 'vefat ettir-', melekler (ve 39:42
       Allah 'canları alır') → 'canını al-', edilgen → 'öl-'. Meal değişmedi. Not: 6:60 ve 39:42'de fiil uyku için de kullanılıyor
       (kök karşılığı 52m'de 'tam alma (ölümde ve uykuda)'). Tefsir tartışması bu kararın konusu değil.
+    - **(i) tevellev şahsı — kullanıcı: "B".** 14 yer ('in / fe-in / ve-in tevellev'; morph 3MP 11, 2MP 3) `tablolar/belirsiz_sahis_tevellev.json`'da
+      'belirsiz şahıs'; şahıs / hitap sayımlarında iki yönde. Meal değişmedi (bugün hepsi morfolojiye uyuyor). Örnek gerilim: 3:32 ve
+      24:54 aynı yapı ('qul atî'û … fe-in tevellev'), morph biri 3MP biri 2MP.
 
