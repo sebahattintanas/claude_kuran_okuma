@@ -520,3 +520,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 45. **Tanrısal 1P işaret turu — kapalı protokolün tanımsız noktaları (2026-12-06; `ONKAYIT_435_ek.md` §3 K1, §8.2; kullanıcı: "Devam").**
     Betimleme (morfoloji): birinci şahıs bölütü 6.347 (1P 4.383 · 1S 1.964), 4.880 kelime, 2.277 ayet; ◈A alanı 3.719 ayette.
     - **(a) "1P" kapsamı — kullanıcı: "A".** Birinci şahıs, tekil VE çoğul (ben / biz; bağımsız zamir, bitişik zamir, fiil şahıs eki).
+    - **(b) Karar birimi — kullanıcı: "A".** KELİME düzeyi: ajan ayeti okur, birinci şahıs işaretli her kelimeye ayrı karar verir
+      (Tanrı / değil / belirsiz). Ön-kayıttaki "konuşanı Tanrı olan ayetlerdeki" ifadesinden SAPMA (karışık konuşanlı ayetler, örn. 2:30).
