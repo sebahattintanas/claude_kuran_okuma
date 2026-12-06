@@ -90,3 +90,11 @@ Hüküm: **KOŞU GEÇERLİ.** Betik dondurmadan sonra değişmedi (SHA 1b188044�
 - **Kollar (48b):** ana, mühür hariç (987), nakarat hariç. **Nakarat aralıkları (48c):** her katmanın kendi çapa kümesiyle, 43d / 43j / 43k-1 / 43l kurallarıyla.
 - Ölçü, null, p, P = 100.000, tohum [20261204, 2, K, k, y], Bonferroni 280, 'korunuyor', vokatif: 48e (Ek A ile aynı).
 - **Ek B dondurma (md. 49, 2026-12-06 10:36):** `betikler/ek435_B.py` SHA-256 `59dadc467f5693dd86b0b4dd503def0363b7f668204d33dd364eb2d70b86bfee`. Ek değişiklikler: md. 48f (4 sahte PASS dışlandı — §3'ten sapma), 48g ('ozdes'), 48h-j.
+
+### 8.6 SONUÇ — Ek B (K1-K3) (2026-12-06, TEK KOŞU; 07:36:58Z – 07:48:00Z; 660 sn; betik 59dadc46…)
+Çıktı `ciktilar/ek435_B.json`, döküm `ciktilar/ek435_B_kosu.txt`. Bulaşma notu (§8.2) geçerli; ikincildir, kapıyı ve bantları değiştiremez. Eşik 0,05 / 280 = 0,000179; 280'lik aile şimdi tam (K0 70 + K1-K3 210; Rab'ın 6 testi tanımsız, payda küçülmedi). Koşu sonrası bağımsız denetim BEKLİYOR.
+- **Null medyanı katmanla küçülür** (çapa sıklaşır): K0 ~15-26 → K1 9 → K2 8 → K3 7. Medyanlar küçük tamsayılar; test kaba ve tutucu.
+- **Ana kolda eşiği geçen (yakın) testler:** K1 10 — hudûd ileri, hüküm geri, ilim geri, 'غفر' geri, hidâyet geri (0,00016), 'عبد' ileri (0,00012), 'دعو' ileri, 'رسل' geri, rahmet geri, âyet ileri (0,00014); K2 7 — hudûd, hüküm, ilim, 'غفر', hidâyet (0,00010), 'رسل', rahmet; K3 5 — hudûd, 'عبد' ileri, 'رسل' geri, 'كتب' geri, rahmet ileri (0,00016). Uzak yönde anlamlı test yok. Rab: K1-K3 tanımsız (bütün tokenleri çapa).
+- **Mühür kolu:** K1 ve K2'de hüküm, ilim, 'غفر', rahmet (ve K1'de 'عبد') eşiği aşar — korunmaz; hudûd, hidâyet, 'رسل', 'دعو', âyet korunur. K3'te mühür kolu ana kolla özdeş ('ozdes'). K3'te (esmâ çapa olunca) ilim (0,049) ve 'غفر' (0,35) anlamlılığını kaybeder, hüküm (0,00086) ve hidâyet (0,00076) eşiğin üstüne çıkar.
+- **Nakarat kolu:** bütün anlamlılar her katmanda korunur. İşaretli aralık K1 44 / 284 kelime, K2 43 / 247, K3 67 / 253.
+- **Katmanlar boyunca sağlam (K0-K3 hepsinde anlamlı):** yalnız hudûd ileri (yapısal 'ḥudūdu'llāh' tamlaması, §8.4a). 'رسل' geri K1-K3'te anlamlı, K0'da değil (0,0014).
