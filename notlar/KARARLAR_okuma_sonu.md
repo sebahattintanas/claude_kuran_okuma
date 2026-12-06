@@ -548,3 +548,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(g) Ajan düzeni.**
       - Bölme — sûre sırasıyla ~12 parti (~190 ayet); parti sûre ortasında bölünmez, boyut sûre sınırına göre oynar; her partiyi ayrı
         işaretçi ajan yapar. Kullanıcı: "Evet".
+      - Uyum örneklemi — ayrı, bağımsız ikinci ajan; birinci şahıslı 2.277 ayetten %15 (~340), `default_rng([20261206, 1])` ile betik
+        seçer; ikinci ajan işaretçi kararlarını görmez; kelime düzeyinde T / D / B üzerinden Cohen κ. Kullanıcı: "Evet".
