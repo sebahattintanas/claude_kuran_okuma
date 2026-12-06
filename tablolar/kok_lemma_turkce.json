@@ -13,7 +13,8 @@
    "karar": "KARARLAR md. 54n",
    "lemma": 1568,
    "emin_degil": 54
-  }
+  },
+  "ek_55o": "5 lemmada karsilik2 (eski karsilik korunur); gloss2_v2 bunu kullanır"
  },
  "أبب|أَبّ": {
   "karsilik": "çayır, otlak, hayvan otu (ebb; 1 ayet)",
@@ -2334,7 +2335,9 @@
  "بهم|بَهِيمَة": {
   "karsilik": "dilsizlik, belirsizlik",
   "kaynak": "kok_tek_lemma",
-  "n": 3
+  "n": 3,
+  "karsilik2": "dört ayaklı hayvan, davar (behîme)",
+  "karsilik2_neden": "md. 55o: kok_tek_lemma kaydı O9/E3 kök düzeltmesinden önce üretilmişti; lemma karşılığı güncel kok_turkce metninden"
  },
  "بوأ|باءَ": {
   "karsilik": "uğrama",
@@ -3178,7 +3181,9 @@
  "جبت|جِبْت": {
   "karsilik": "cibt ('el-cibt'); tâğût ile birlikte anılan batıl tapınç nesnesi, anlamı tartışmalı; 1 ayet",
   "kaynak": "kok_tek_lemma",
-  "n": 1
+  "n": 1,
+  "karsilik2": "cibt (tâğût ile birlikte anılan, anlamı tartışmalı ad; 1 ayet)",
+  "karsilik2_neden": "md. 55o: kok_tek_lemma kaydı O9/E3 kök düzeltmesinden önce üretilmişti; lemma karşılığı güncel kok_turkce metninden"
  },
  "جبر|جَبّار": {
   "karsilik": "zorbalık",
@@ -16551,7 +16556,9 @@
  "عوم|عام": {
   "karsilik": "yüzme",
   "kaynak": "kok_tek_lemma",
-  "n": 9
+  "n": 9,
+  "karsilik2": "yıl (âm)",
+  "karsilik2_neden": "md. 55o: kok_tek_lemma kaydı O9/E3 kök düzeltmesinden önce üretilmişti; lemma karşılığı güncel kok_turkce metninden"
  },
  "عون|أَعانَ": {
   "karsilik": "yardım",
@@ -17561,7 +17568,9 @@
  "فتل|فَتِيل": {
   "karsilik": "bükme, ip",
   "kaynak": "kok_tek_lemma",
-  "n": 3
+  "n": 3,
+  "karsilik2": "kıl kadar, en az miktar (fetîl: çekirdek yarığındaki ince iplik)",
+  "karsilik2_neden": "md. 55o: kok_tek_lemma kaydı O9/E3 kök düzeltmesinden önce üretilmişti; lemma karşılığı güncel kok_turkce metninden"
  },
  "فتن|فاتِن": {
   "karsilik": "saptıran, fitneye düşüren",
@@ -22213,7 +22222,9 @@
  "مطو|يَتَمَطَّى": {
   "karsilik": "uzatma, mühlet",
   "kaynak": "kok_tek_lemma",
-  "n": 1
+  "n": 1,
+  "karsilik2": "gerinerek, çalım satarak yürüme (temettî)",
+  "karsilik2_neden": "md. 55o: kok_tek_lemma kaydı O9/E3 kök düzeltmesinden önce üretilmişti; lemma karşılığı güncel kok_turkce metninden"
  },
  "معز|مَعْز": {
   "karsilik": "keçi (ma'z)",
