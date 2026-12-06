@@ -943,3 +943,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       (47:19, 48:5, 48:25, 57:12, 60:10 ×2, 60:12, 66:5, 71:28, 85:10, 5:5, 3:86, 3:90; 9:71 'Mümin' → 'Mü'min'). Kalan 'inan-' biçimi
       14 (hepsi يقن ya da 43:24 كافرون — doğru dışarıda). Açık: mealde 'mümin' yazımı 43 ayette, 'mü'min' 80+ — yazım eşitlemesi ayrı
       karar. Kayıt notu: e7f2b32 yalnız betiği taşıyor (ilk koşu 60:10 büyük harf eşleşmesinde durdu, hiçbir şey yazılmadı).
+    - **(r) Denetim sonrası 5 — varlik_katalog2 (54h) — kullanıcı: "a" (onar).** `betikler/o5_varlik_katalog2b.py` (PYTHONHASHSEED=0 ile
+      kendini yeniden başlatır; iki koşu md5 aynı): o5_varlik_katalog2.py'yi koşar, sonra her varlıkta ESKİ katalog kaydını alan alan
+      aynen korur (eski alan bozulan 0), yeniden hesaplananı 'v2' altına yazar; 197 varlık = 94 v2 (88 eski + 6 yeni varlık) + 103 yalnız eski
+      (`katalog2_not`; eski zaman alanı varsa `zaman_kullanilmaz`). Kök-anlam tablosunun kapsadığı varlıklarda `v2.ayet_sayisi_filtreli`
+      (okuma_motoru.py KAVRAM2AD kuralı) — eski katalogun 'kok_anlam_filtreli' sayımını yeniden üretiyor (nehir 51, ilim 655, rüzgâr 28,
+      kuş 22, gök 297 birebir; cennet 155 / eski 156; cin 30 / 29). 7 ayet_sayisi farkının her biri `v2_fark_aciklama`'da: cennet ve gök
+      v2'de katalog anahtarı 'kelime' araması (cennet yalnız tekil → 76; gök yalnız çoğul → 188), nehir / ilim / rüzgâr / kuş / hac v2'de
+      kök araması filtresiz (gündüz, âlem, ruh, uğursuzluk, tartışma dahil). Yan bulgu: kök-anlam tablosu حُجَّة (delil) ve حِجَج (yıllar)
+      lemmalarını 'hac' sayıyor (filtreli hac 16, eski 25) — tablo onarımı ayrı. 54h dosyasıyla v2 farkı yalnız 16 varlıkta komşu
+      listesinin 8. sıradaki eşitlik bozması. Elle işaretli `ciktilar/o5_zaman_orneklem.txt` korunur (betik geri yazar; ayet listesi
+      aynı olmazsa durur).
