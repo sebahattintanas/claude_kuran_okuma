@@ -1188,3 +1188,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ve 427 ↔ 413 birlikte test önerisi (açık nokta 4) düşer; 413 triyajdaki Y sınıfında kalır. U08 ana testleri: 7, 114, 509, 1018, 1042.
     - *Matematikçi taslağı yazarken md. 66(c) bendini istemeden gördü (taslak §0'da kayıtlı); 509 bölümü md. 66b, d, g, h'den aktarıldı.
       Dondurmadan önce denetçi 509 bölümünü md. 66 ile satır satır karşılaştırır.*
+    - **(j) Teknik açık noktalar — toplu onay (md. 42 usul eki) — kullanıcı: "onaylı".** `ONKAYIT_U08.md` sürüm 0 §11'de matematikçi
+      eğilimleriyle: **7** 114: pencereyi hemen izleyen maksimal koşu; birden çok pencerede en büyük; pencere yok / sûre pencereyle bitiyor → 0;
+      uygun sûre n ≥ 7 ve ≥ 5 sınıf (kol başına) · **11** 1018: döngüsel kaydırmanın baş–son yapay komşuluğu raporda sınır; 420.000 çekim;
+      çift koruyan duyarlılık son sembolü sabit tutar, kol aynen, raporda yazılır · **12** eşit en büyük sınıfların hepsi baskın ·
+      **13** etki = (gözlenen − null ort.) / null sd ve ham fark; %95 GA sûreler üzerinden 2.000 bootstrap (7'de ayrıca Fisher-z); betimleme ·
+      **14** tohum `default_rng([aday, sûre, kol])`; kol 0 ana, 1 keşif içeride, 2 null duyarlılığı, 3 ham `kafiye()`, 4 ن/م ayrı,
+      5 n ≥ 10, 6+ betimleme; bootstrap ayrı akış `[aday, 9000+kol]`; 509 md. 66h biçimi · **15** md. 66h'nin bitişik dizi ve kol başına
+      yeniden sayım ilkeleri ailenin hepsine; n_s = mukattaa çıkarılmış ayet sayısı · **16** `betikler/u08_sinif.py` → `tablolar/u08_sinif.json`
+      (`kafiye()` aynen + U+0653 silme), test betiğiyle birlikte dondurulur · **17** dondurmadan önce denetçi yalnız son karakter envanterini
+      (karakter → ayet sayısı; sûre / sınıf dağılımı yok) okur; açık çıkarsa yeni karar · **19** 7: E = Σ n_c(n_c−1) / (n(n−1)) kesin; istatistik
+      P − E · **20** ana kolda alt sınır yok; n ≥ 10 ayrı duyarlılık kolu (kol 5) · **22** 509: sûre başına mid-p 420.000 çekimin tamamına
+      karşı (gözlenen dahil); korpus p'si ortalamanın küçük ucu · **23** ana null'un sabitlediği istatistikler raporda tek cümle; denetçi
+      ana istatistiğin değişkenliğini yapay veride sınar.
