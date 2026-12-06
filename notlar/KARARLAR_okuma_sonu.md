@@ -830,4 +830,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       54 (kayıt, sapan yazım) çifti + aynı Arapça biçimi taşıyan ayetlere yayılım → 81 ayet, 198 değişim (`ciktilar/e1_translit_gunluk.json`).
       ض→d kuralı hizalama gürültüsü yüzünden uygulanmadı; ع (kesme işareti) uygulanmadı (hemze / ekleme belirsiz); noktalı harf yok.
       Kapsam sınırı: kelime sayısı eşit olmayan ◇ satırlı ayetlerde (yaklaşık 2.600) yayılım dışında düzeltme yok. E1 TAMAM.
+    - **(c) E2 meal karşılık çakışmaları — kullanıcı: "A" (ajan turu).** `betikler/e2_tur_girdi.py` → 249 öğe (karar_meal.py 'çakışma — tam
+      okuma sonu' kayıtları 242 + sûre 3-4 listesi 7), 10 parti + 2 uyum partisi; talimat ve ham çıktılar `tablolar/e2_tur/`.
+      Kararlar (`tablolar/e2_meal_kararlari.json`): meşru 169 · birleştir 78 · ayır 2. Uyum (n=49): %91,8, κ = 0,827.
+      Meal değişiklikleri `betikler/e2_tur_birlestir.py --uygula`: 99 uygulandı (eski parça mealde tek kez geçmeli; yinelenen 69 ayıklandı;
+      örtüşmede en uzun parça; emin değil 4 dışarıda). Claude incelemesiyle 3 öneri çıkarıldı (2:200 'âhirette → ahirette' yazım düzenine
+      aykırı; 5:93 'salih ameller işle-' → 'iyi işler yap-' anlam kaydırıyor). Başlıca birleştirmeler: inan- → iman et-, vahyolun- →
+      vahyedil-, düşün- (tezekkür) → öğüt al-, tanık → şahit, alıkoy- / yasakla- (nehy) → men et-, süslen- → süslü gösteril-,
+      yol göster- (hidâyet) → doğru yola ilet-. Günlük: `ciktilar/e2_gunluk.json`. E2 TAMAM.
 

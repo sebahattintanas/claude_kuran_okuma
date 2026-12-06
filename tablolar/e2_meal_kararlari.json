@@ -1,0 +1,2762 @@
+{
+ "_meta": {
+  "karar": "KARARLAR md. 55c",
+  "oge": 249,
+  "dagilim": {
+   "meşru": 169,
+   "birlestir": 78,
+   "ayir": 2
+  },
+  "kabul_degisiklik": 99,
+  "ret": {
+   "emin_degil": 4,
+   "yinelenen": 69,
+   "claude_cikardi": 3,
+   "ortusme_kisa_dustu": 12
+  }
+ },
+ "''adl'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'adl iki ayrı anlamda: 'adalet (sahibi)' ve 'denk/karşılık' (5:95 'bunun dengi oruç'); çokanlamlılık, bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''allemekumu' / ''allemtu' / ''allemtum' / 'tu'allimûnehunne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kök 'öğret-' ile tutarlı; 5:4'teki 'eğittikleriniz' mükellibîn karşılığı, 'allem değil.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''alîm'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Görünen meallerin hepsi 'bilen'; 'Alîm' esmâ adı kullanımı ile sıfat karşılığı ayrımı bilinçli, okuru yanıltmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''amel'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'amel 'iş' (5:90 şeytanın işi) ve 'amel' Türkçede eşanlamlı, ayrı kavram izlenimi vermez.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''amile' / ''amilu' / ''amilû' / 'ta'melû' / 'ta'melûn' / 'ya'melû'": {
+  "karar": "birlestir",
+  "secim": "yap- (bağlamsal 'davran-' 7:129 'kayfa ta'melûn' korunur)",
+  "gerekce": "Aynı 'amile / kânû ya'melûn kalıbı sûre 2-6'da 'yap-', başka yerlerde 'işle-' ile verilmiş; okur iki ayrı eylem sanabilir. Tek karşılık 'yap-'; 6:60 'işlediğiniz' cerh fiilidir, dokunulmaz.",
+  "degisiklik": [
+   {
+    "ayet": "6:54",
+    "eski": "bir kötülük işler",
+    "yeni": "bir kötülük yapar"
+   }
+  ],
+  "emin": true
+ },
+ "''amile' / ''amilu' / ''amilû' / 'ta'melûn' / 'ya'melû'": {
+  "karar": "birlestir",
+  "secim": "yap- (bağlamsal 'davran-' 7:129 'kayfa ta'melûn' korunur)",
+  "gerekce": "Aynı 'amile / kânû ya'melûn kalıbı sûre 2-6'da 'yap-', başka yerlerde 'işle-' ile verilmiş; okur iki ayrı eylem sanabilir. Tek karşılık 'yap-'; 6:60 'işlediğiniz' cerh fiilidir, dokunulmaz. 5:93 'amilû's-sâlihât, 2:277/5:69 emsaline göre 'iyi işler yap-'.",
+  "degisiklik": [
+   {
+    "ayet": "6:54",
+    "eski": "bir kötülük işler",
+    "yeni": "bir kötülük yapar"
+   },
+   {
+    "ayet": "5:93",
+    "eski": "salih ameller işleyenlere",
+    "yeni": "iyi işler yapanlara"
+   },
+   {
+    "ayet": "5:93",
+    "eski": "salih ameller işlesinler",
+    "yeni": "iyi işler yapsınlar"
+   }
+  ],
+  "emin": true
+ },
+ "''amile' / ''amilû' / ''melû' / 'ta'melûn' / 'ya'melûn'": {
+  "karar": "birlestir",
+  "secim": "yap- (bağlamsal 'davran-' 7:129 'kayfa ta'melûn' korunur)",
+  "gerekce": "Aynı 'amile / kânû ya'melûn kalıbı sûre 2-6'da 'yap-', başka yerlerde 'işle-' ile verilmiş; okur iki ayrı eylem sanabilir. Tek karşılık 'yap-'; 6:60 'işlediğiniz' cerh fiilidir, dokunulmaz.",
+  "degisiklik": [
+   {
+    "ayet": "6:54",
+    "eski": "bir kötülük işler",
+    "yeni": "bir kötülük yapar"
+   }
+  ],
+  "emin": true
+ },
+ "''amile' / 'ta'melûn' / 'ya'melûn'": {
+  "karar": "birlestir",
+  "secim": "yap- (bağlamsal 'davran-' 7:129 'kayfa ta'melûn' korunur)",
+  "gerekce": "Aynı 'amile / kânû ya'melûn kalıbı sûre 2-6'da 'yap-', başka yerlerde 'işle-' ile verilmiş; okur iki ayrı eylem sanabilir. Tek karşılık 'yap-'; 6:60 'işlediğiniz' cerh fiilidir, dokunulmaz.",
+  "degisiklik": [
+   {
+    "ayet": "6:54",
+    "eski": "bir kötülük işler",
+    "yeni": "bir kötülük yapar"
+   }
+  ],
+  "emin": true
+ },
+ "''amile' / 'ya'melûn'": {
+  "karar": "birlestir",
+  "secim": "yap- (bağlamsal 'davran-' 7:129 'kayfa ta'melûn' korunur)",
+  "gerekce": "Aynı 'amile / kânû ya'melûn kalıbı sûre 2-6'da 'yap-', başka yerlerde 'işle-' ile verilmiş; okur iki ayrı eylem sanabilir. Tek karşılık 'yap-'; 6:60 'işlediğiniz' cerh fiilidir, dokunulmaz.",
+  "degisiklik": [
+   {
+    "ayet": "6:54",
+    "eski": "bir kötülük işler",
+    "yeni": "bir kötülük yapar"
+   }
+  ],
+  "emin": true
+ },
+ "''amilu' / ''amilû' / 'na'mel' / 'na'mele' / 'ta'melûn' / 'ya'melûn'": {
+  "karar": "birlestir",
+  "secim": "yap- (bağlamsal 'davran-' 7:129 'kayfa ta'melûn' korunur)",
+  "gerekce": "Aynı 'amile / kânû ya'melûn kalıbı sûre 2-6'da 'yap-', başka yerlerde 'işle-' ile verilmiş; okur iki ayrı eylem sanabilir. Tek karşılık 'yap-'; 6:60 'işlediğiniz' cerh fiilidir, dokunulmaz. 'davran-' (7:129) meşru bağlam karşılığı; asıl sapma sûre 7'deki 'işlemekte oldukları' kalıbı.",
+  "degisiklik": [
+   {
+    "ayet": "7:43",
+    "eski": "işlemekte olduklarınızdan",
+    "yeni": "yapmakta olduklarınızdan"
+   },
+   {
+    "ayet": "7:53",
+    "eski": "işlemekte olduğumuzdan başkasını işleyelim",
+    "yeni": "yapmakta olduğumuzdan başkasını yapalım"
+   },
+   {
+    "ayet": "7:118",
+    "eski": "işlemekte oldukları boşa",
+    "yeni": "yapmakta oldukları boşa"
+   },
+   {
+    "ayet": "7:139",
+    "eski": "işlemekte oldukları şey",
+    "yeni": "yapmakta oldukları şey"
+   },
+   {
+    "ayet": "7:147",
+    "eski": "İşlemekte oldukları",
+    "yeni": "Yapmakta oldukları"
+   },
+   {
+    "ayet": "7:180",
+    "eski": "işlemekte olduklarıyla",
+    "yeni": "yapmakta olduklarıyla"
+   }
+  ],
+  "emin": true
+ },
+ "''amilu' / 'na'mel' / 'na'mele' / 'ta'melûn' / 'ya'melûn'": {
+  "karar": "birlestir",
+  "secim": "yap- (bağlamsal 'davran-' 7:129 'kayfa ta'melûn' korunur)",
+  "gerekce": "Aynı 'amile / kânû ya'melûn kalıbı sûre 2-6'da 'yap-', başka yerlerde 'işle-' ile verilmiş; okur iki ayrı eylem sanabilir. Tek karşılık 'yap-'; 6:60 'işlediğiniz' cerh fiilidir, dokunulmaz. 'davran-' (7:129) meşru bağlam karşılığı; asıl sapma sûre 7'deki 'işlemekte oldukları' kalıbı.",
+  "degisiklik": [
+   {
+    "ayet": "7:43",
+    "eski": "işlemekte olduklarınızdan",
+    "yeni": "yapmakta olduklarınızdan"
+   },
+   {
+    "ayet": "7:53",
+    "eski": "işlemekte olduğumuzdan başkasını işleyelim",
+    "yeni": "yapmakta olduğumuzdan başkasını yapalım"
+   },
+   {
+    "ayet": "7:118",
+    "eski": "işlemekte oldukları boşa",
+    "yeni": "yapmakta oldukları boşa"
+   },
+   {
+    "ayet": "7:139",
+    "eski": "işlemekte oldukları şey",
+    "yeni": "yapmakta oldukları şey"
+   },
+   {
+    "ayet": "7:147",
+    "eski": "İşlemekte oldukları",
+    "yeni": "Yapmakta oldukları"
+   },
+   {
+    "ayet": "7:180",
+    "eski": "işlemekte olduklarıyla",
+    "yeni": "yapmakta olduklarıyla"
+   }
+  ],
+  "emin": true
+ },
+ "''asâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'asâ: Allah/umut bağlamında 'umulur ki', ihtimal bildirdiğinde 'olabil-'; ikisi de doğru. 79:21 'karşı geldi' ayrı kök ('asâ/ʿṣy).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ayn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ayn eşsesli/çokanlamlı ad: göz ve pınar ayrı gerçek anlamlar.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''azîz'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Esmâ olarak 'azîz' (3:4, 5:118) korunuyor; insanlar için 'onurlu/üstün' bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ind'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'inde: Allah için 'kat', mekân (Beyt) için 'yan'; bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ind' / ''inde'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'inde: Allah/Rab için 'kat', mescid için 'yan' (7:29, 7:31); bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''iveç'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'iveç tek karşılık 'eğri'; 'eğri göstermek' bğy fiiliyle kurulan nesne açılımı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''tedeynâ' / ''tedâ' / 'ta'tedû' / 'ya'tedû'": {
+  "karar": "birlestir",
+  "secim": "sınırı aş-",
+  "gerekce": "İfti'âl 'tedâ aynı anlamda; 5:2 'aşırı git-' tek sapma, 5:87/2:190/5:107 'sınırı aş-'.",
+  "degisiklik": [
+   {
+    "ayet": "5:2",
+    "eski": "sizi aşırı gitmeye sürüklemesin",
+    "yeni": "sizi sınırı aşmaya sürüklemesin"
+   }
+  ],
+  "emin": true
+ },
+ "''tedâ' / 'ta'tedû' / 'ya'tedû'": {
+  "karar": "birlestir",
+  "secim": "sınırı aş-",
+  "gerekce": "İfti'âl 'tedâ aynı anlamda; 5:2 'aşırı git-' tek sapma, 2:178/5:94/5:87/2:190 'sınırı aş-'.",
+  "degisiklik": [
+   {
+    "ayet": "5:2",
+    "eski": "sizi aşırı gitmeye sürüklemesin",
+    "yeni": "sizi sınırı aşmaya sürüklemesin"
+   }
+  ],
+  "emin": true
+ },
+ "''ti' / ''tinâ' / 'etev' / 'i'tinâ' / 'te'ti' / 'te'tiye' / 'te'tî' / 'te'tûne' / 'ye'ti' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'ye'tû' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "etâ: yalın 'gel-', 'bi' ile 'getir-', fâhişe vb. nesneyle 'yap-', yönelmede 'yönel-'; Türkçe zorunlu bağlam karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ti' / ''tinâ' / 'etev' / 'i'tinâ' / 'te'ti' / 'te'tiye' / 'te'tî' / 'te'tûne' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'ye'tû' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "etâ: yalın 'gel-', 'bi' ile 'getir-', fâhişe vb. nesneyle 'yap-', yönelmede 'yönel-'; Türkçe zorunlu bağlam karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ti' / ''tinâ' / 'etev' / 'i'tinâ' / 'te'ti' / 'te'tiye' / 'te'tûne' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'ye'tû' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "etâ: yalın 'gel-', 'bi' ile 'getir-', fâhişe vb. nesneyle 'yap-', yönelmede 'yönel-'; Türkçe zorunlu bağlam karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ti' / ''tinâ' / 'i'tinâ' / 'te'ti' / 'te'tiye' / 'te'tûne' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'ye'tû' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "etâ: yalın 'gel-', 'bi' ile 'getir-', fâhişe vb. nesneyle 'yap-', yönelmede 'yönel-'; Türkçe zorunlu bağlam karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ti' / ''tinâ' / 'i'tinâ' / 'te'tiye' / 'te'tûne' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'ye'tû' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "etâ: yalın 'gel-', 'bi' ile 'getir-', fâhişe vb. nesneyle 'yap-', yönelmede 'yönel-'; Türkçe zorunlu bağlam karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ti' / ''tinâ' / 'i'tinâ' / 'te'tûne' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'ye'tû' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "etâ: yalın 'gel-', 'bi' ile 'getir-', fâhişe vb. nesneyle 'yap-', yönelmede 'yönel-'; Türkçe zorunlu bağlam karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''ti' / ''tinâ' / 'i'tinâ' / 'te'tûne' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'etâ' fiili: yalın 'gel-', 'bi' ile 'getir-'; 7:53'teki 'işleyelim' 'amel karşılığıdır. Karşılıklar edat/nesne yapısından geliyor, okur yanlış kavram kurmuyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''tinâ' / 'i'tinâ' / 'te'tûne' / 'ye'tiye' / 'ye'tiyenne' / 'ye'tî' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'etâ' fiili: yalın 'gel-', 'bi' ile 'getir-'; 7:53'teki 'işleyelim' 'amel karşılığıdır. Karşılıklar edat/nesne yapısından geliyor, okur yanlış kavram kurmuyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "''tinâ' / 'i'tinâ' / 'te'tûne' / 'ye'tiyenne' / 'ye'tî' / 'âtiyenne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'etâ' fiili: yalın 'gel-', 'bi' ile 'getir-'; 7:53'teki 'işleyelim' 'amel karşılığıdır. Karşılıklar edat/nesne yapısından geliyor, okur yanlış kavram kurmuyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'a'dilû' / 'ta'dil' / 'ya'dilûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Üç ayrı anlam: 'bi-rabbihim ya'dilûn' = denk tutmak (6:1, 6:150), 'ta'dil kulle 'adl' = fidye ödemek (6:70), 'bihî ya'dilûn' = adaletle davranmak (7:159, 7:181). Karşılıklar anlamı doğru veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'aqîmû' / 'eqâmu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'aqîmû es-salâte' 'kıl-'; 7:29 'aqîmû vucûhekum' yüzü doğrultmak — nesne farklı anlam veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ard'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'gökler ve yer' ikilisinde 'yer', yerleşme/gezme bağlamında 'yeryüzü'; aynı kavramın Türkçede doğal bağlam karşılıkları, okur ayrı kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'asleha' / 'aslih'": {
+  "karar": "birlestir",
+  "secim": "düzelt-",
+  "gerekce": "'asleha/aslih' aynı anlam (düzeltmek, ıslah etmek); mealin çoğu 'düzelt-' (5:39, 6:54, 7:35) ve 'bozguncu' karşıtlığıyla örtüşüyor. 'ıslah et-' ayrı kavram izlenimi veriyor.",
+  "degisiklik": [
+   {
+    "ayet": "7:142",
+    "eski": "ve ıslah et;",
+    "yeni": "ve düzelt;"
+   }
+  ],
+  "emin": true
+ },
+ "'ağnâ' / 'yağnev'": {
+  "karar": "birlestir",
+  "secim": "'ağnâ 'an' = 'yarar sağla-'; 'ğaniye fî' = 'yaşa-' (7:92) ve 'ağnâ' = 'zengin et-' (53:48) bağlam karşılığı olarak kalır",
+  "gerekce": "'fayda ver-'/'yaşa-' ayrımı meşru (aynı kök, ayrı anlam). Ama 'mâ ağnâ 'an' üç biçimde verilmiş: 'fayda ver-' (7:48), 'fayda sağla-' (40:82), 'yarar sağla-' (69:28, 111:2). 'fayda ver-' meal genelinde nefa'a karşılığı (6:71, 6:158); çakışmayı önlemek için ağnâ 'an = 'yarar sağla-'.",
+  "degisiklik": [
+   {
+    "ayet": "7:48",
+    "eski": "size fayda vermedi",
+    "yeni": "size yarar sağlamadı"
+   },
+   {
+    "ayet": "40:82",
+    "eski": "hiçbir fayda sağlamadı",
+    "yeni": "hiçbir yarar sağlamadı"
+   }
+  ],
+  "emin": true
+ },
+ "'be'asnâ' / 'yeb'asenne' / 'yub'asûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ba'ase iki ayrı anlam taşır: elçi/temsilci 'gönder-' (5:12, 7:103), ölüleri 'dirilt-' (yevmi yub'asûn: 7:14, 37:144, 38:79). Karşılıklar bağlamı doğru veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'be'asnâ' / 'yub'asûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ba'ase iki ayrı anlam taşır: elçi/temsilci 'gönder-' (5:12, 7:103), ölüleri 'dirilt-' (yevmi yub'asûn: 7:14, 37:144, 38:79). Karşılıklar bağlamı doğru veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'beddele' / 'beddelnâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "beddele: 'X'in yerine Y'yi getir-' (7:95, mekâne yapısı) ile 'benzerleriyle değiştir-' (76:28) aynı 'yerine koyma' anlamının yapıya bağlı Türkçe karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'belağnâ' / 'beleğ' / 'yebluğa'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'eriş-' ve 'ulaş-' eş anlamlı; 'rüşde eriş-' (6:152) ve 'ecele/kimseye ulaş-' (6:19, 6:128) Türkçe deyimsel kullanım. Birleştirme 'ulaş-'ın w-s-l (6:136) ile çakışmasını artırır.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'beyt'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'beyt' genel ev; 'el-Beyt' Kâbe özel adı. Özel ad ayrımı okura doğru bilgi veriyor. Meal verilmedi, değişiklik yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'beyyine'": {
+  "karar": "birlestir",
+  "secim": "açık kanıt",
+  "gerekce": "beyyine tek kavram; 'apaçık delil' / 'delil' / 'açık kanıt' ayrı kavram izlenimi veriyor, ayrıca 'apaçık' mubîn karşılığı (5:110 'apaçık bir büyü'). 2:87 ve 5:110 'açık kanıt' ile zaten uyumlu; 'apaçık delil'/'delil' geçen ayetlerin meali girdide yok, onlarda değişiklik yazılmadı.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ' / 'ce'alâ' / 'ic'al' / 'tec'al'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ' / 'ce'alû' / 'tec'alûne' / 'yec'al' / 'yec'alu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ' / 'ic'al' / 'tec'al'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ' / 'tec'al'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ' / 'tec'alûne' / 'yec'al'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ' / 'yec'al'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alnâ' / 'yec'ale'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ce'ale çok anlamlı: iki nesneli 'kıl-', tek nesneli 'var et-', 'alâ ile 'koy-', lâm+pay ile 'ver-'/'ayır-'. Bu gruptaki mealler bu ayrımla uyumlu; tek nesneli 'kıl-' sapmaları (6:97, 6:125, 40:79, 8:10) diğer anahtarlarda düzeltildi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ce'ale' / 'ce'alne' / 'ce'alnâ' / 'ce'alû' / 'tec'alûne' / 'yec'al'": {
+  "karar": "birlestir",
+  "secim": "tek nesne: 'var et-'; 'alâ ile: 'koy-'; iki nesne: 'kıl-'",
+  "gerekce": "Okumanın kendi ölçütü (nesne yapısı) 6:1, 7:10, 7:189'da tek nesneli ce'ale'yi 'var et-', 6:25'te 'alâ ile 'koy-' veriyor. 6:97 (yıldızları) tek nesneli ve 6:125 (er-ricse 'alâ) 'alâ yapılı olduğu hâlde 'kıl-' almış; Türkçede de yüklemsiz 'kıl-' bozuk.",
+  "degisiklik": [
+   {
+    "ayet": "6:97",
+    "eski": "size yıldızları kılandır",
+    "yeni": "size yıldızları var edendir"
+   },
+   {
+    "ayet": "6:125",
+    "eski": "pisliği böyle kılar",
+    "yeni": "pisliği böyle koyar"
+   }
+  ],
+  "emin": true
+ },
+ "'ce'ale' / 'yec'al'": {
+  "karar": "birlestir",
+  "secim": "iki nesne: 'kıl-'; tek nesne: 'var et-'",
+  "gerekce": "8:10 'ce'alehu bushrâ' iki nesneli, 8:29 'yec'al lekum furqânâ' ile aynı yapı; 'yap-' ayrı fiil izlenimi veriyor, 'kıl-' olmalı. 40:79 'ce'ale lekumu l-en'âm' tek nesneli; 'kılan' yüklemsiz kalıyor, 6:1/7:189 gibi 'var et-'.",
+  "degisiklik": [
+   {
+    "ayet": "8:10",
+    "eski": "bir müjde olarak yaptı",
+    "yeni": "bir müjde olarak kıldı"
+   },
+   {
+    "ayet": "40:79",
+    "eski": "Davarları sizin için kılan",
+    "yeni": "Davarları sizin için var eden"
+   }
+  ],
+  "emin": true
+ },
+ "'ce'ale' / 'yec'al' / 'yec'ale'": {
+  "karar": "birlestir",
+  "secim": "iki nesne: 'kıl-'; 'alâ/fî ile: 'koy-'",
+  "gerekce": "8:10 'yap-' → 'kıl-' (değişiklik çift uygulanmasın diye yalnız 'ce'ale' / 'yec'al' anahtarında). 8:37 'ba'dahu 'alâ ba'd' ve 'fî cehennem' yapısı 'koy-' ile meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'cemî''": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "cemî' hâl/tekit; Türkçede ek yapısına göre 'hep/hepsi/hep birlikte/bütün' — tek kavram, okur ayrı sanmaz",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'cezeynâ' / 'neczi' / 'tuczevne' / 'yeczî' / 'yuczevne'": {
+  "karar": "birlestir",
+  "secim": "karşılık gör- / karşılığını ver- (c-z-y)",
+  "gerekce": "cezâ yansız 'karşılık'tır; aynı 'mâ tuczevne illâ mâ kuntum ta'melûn' kalıbı 37:39'da 'cezalandırıl-', 52:16/66:7'de 'karşılığını gör-' — okur iki ayrı kavram sanabilir; 'cezalandır-' Arapçada olmayan ceza yükü ekliyor",
+  "degisiklik": [
+   {
+    "ayet": "6:93",
+    "eski": "aşağılık azabıyla cezalandırılacaksınız",
+    "yeni": "aşağılık azabıyla karşılık göreceksiniz"
+   },
+   {
+    "ayet": "7:147",
+    "eski": "başkasıyla mı cezalandırılırlar",
+    "yeni": "başkasının karşılığını mı görürler"
+   },
+   {
+    "ayet": "37:39",
+    "eski": "başkasıyla cezalandırılmayacaksınız",
+    "yeni": "başkasının karşılığını görmeyeceksiniz"
+   }
+  ],
+  "emin": true
+ },
+ "'cezeynâ' / 'neczi' / 'tuczevne' / 'yeczî' / 'yuczevne' / 'yuczâ'": {
+  "karar": "birlestir",
+  "secim": "karşılık gör- / karşılığını ver- (c-z-y)",
+  "gerekce": "cezâ yansız 'karşılık'tır; aynı 'mâ tuczevne illâ mâ kuntum ta'melûn' kalıbı 37:39'da 'cezalandırıl-', 52:16/66:7'de 'karşılığını gör-' — okur iki ayrı kavram sanabilir; 'cezalandır-' Arapçada olmayan ceza yükü ekliyor",
+  "degisiklik": [
+   {
+    "ayet": "6:93",
+    "eski": "aşağılık azabıyla cezalandırılacaksınız",
+    "yeni": "aşağılık azabıyla karşılık göreceksiniz"
+   },
+   {
+    "ayet": "7:147",
+    "eski": "başkasıyla mı cezalandırılırlar",
+    "yeni": "başkasının karşılığını mı görürler"
+   },
+   {
+    "ayet": "37:39",
+    "eski": "başkasıyla cezalandırılmayacaksınız",
+    "yeni": "başkasının karşılığını görmeyeceksiniz"
+   }
+  ],
+  "emin": true
+ },
+ "'ci'te' / 'câ'a' / 'câ'e' / 'câ'et' / 'câ'û'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'câ'e' yalın 'gel-', 'câ'e bi' kalıbında 'getir-' ya da '-la/ile gel-'; ikisi de Arapça yapıyı doğru veriyor, anlam aynı kalıyor (5:110 'kanıtlarla geldiğinde' doğru)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ci'tum' / 'câ'a' / 'câ'e' / 'câ'eke' / 'câ'et' / 'câ'ûke'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'câ'e' yalın 'gel-', 'câ'e bi' kalıbında 'getir-' ya da '-la/ile gel-'; ikisi de Arapça yapıyı doğru veriyor, anlam aynı kalıyor (5:110 'kanıtlarla geldiğinde' doğru)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'câ'a' / 'câ'e' / 'câ'eke' / 'câ'et' / 'câ'ûke'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'câ'e' yalın 'gel-', 'câ'e bi' kalıbında 'getir-' ya da '-la/ile gel-'; ikisi de Arapça yapıyı doğru veriyor, anlam aynı kalıyor (5:110 'kanıtlarla geldiğinde' doğru)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'d'û' / 'de'ave' / 'de'avtum' / 'ted'û' / 'ted'ûne' / 'ud'u' / 'ud'û'": {
+  "karar": "birlestir",
+  "secim": "çağır- (Allah'tan başkalarına yönelen 'ted'ûne min dûnillâh' kalıbı); Allah'a yönelişte 'dua et-' kalır",
+  "gerekce": "aynı 'ellezîne ted'ûne min dûni'llâh' kalıbı 'dua et-' / 'çağır-' / 'yalvar-' ile üç biçimde verilmiş; putlar için tek karşılık 'çağır-' (7:194-197 ile uyumlu), Allah'a yönelen dua bağlamı ayrı",
+  "degisiklik": [
+   {
+    "ayet": "7:37",
+    "eski": "Allah'tan başka dua etmekte olduklarınız",
+    "yeni": "Allah'tan başka çağırmakta olduklarınız"
+   },
+   {
+    "ayet": "6:56",
+    "eski": "Allah'ı bırakıp dua ettiklerinize",
+    "yeni": "Allah'ı bırakıp çağırdıklarınıza"
+   },
+   {
+    "ayet": "40:66",
+    "eski": "Allah'ı bırakıp dua ettiklerinize",
+    "yeni": "Allah'ı bırakıp çağırdıklarınıza"
+   },
+   {
+    "ayet": "39:38",
+    "eski": "Allah'tan başka yalvardıklarınız",
+    "yeni": "Allah'tan başka çağırdıklarınız"
+   }
+  ],
+  "emin": true
+ },
+ "'dalaltu' / 'dalle'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "dalle iki ayrı anlam: kişi için 'sap-' (doğru yoldan), 'dalle 'anhum' kalıbında 'kaybol(up git)-'; ayrım bağlamdan, 'kaybol-'/'kaybolup git-' aynı anlamın vurgusu",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'dalaltu' / 'dalle' / 'dallû' / 'yedillu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "dalle iki ayrı anlam: kişi için 'sap-' (doğru yoldan), 'dalle 'anhum' kalıbında 'kaybol(up git)-'; ayrım bağlamdan, 'kaybol-'/'kaybolup git-' aynı anlamın vurgusu",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'dalaltu' / 'dalle' / 'yedillu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "dalle iki ayrı anlam: kişi için 'sap-' (doğru yoldan), 'dalle 'anhum' kalıbında 'kaybol(up git)-'; ayrım bağlamdan, 'kaybol-'/'kaybolup git-' aynı anlamın vurgusu",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'dalle' / 'dallû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "dalle iki ayrı anlam: kişi için 'sap-' (doğru yoldan), 'dalle 'anhum' kalıbında 'kaybol(up git)-'; ayrım bağlamdan, 'kaybol-'/'kaybolup git-' aynı anlamın vurgusu",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'dumtu' / 'dumtum' / 'dâmû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'mâ dumtum/dâmû' süre kalıbı; 'bulundukça' / '... olduğunuz sürece' Türkçe kalıp gereği, anlam aynı",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'dumtum' / 'dâmû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'mâ dumtum/dâmû' süre kalıbı; 'bulundukça' / '... olduğunuz sürece' Türkçe kalıp gereği, anlam aynı",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'dunyâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:42 sıfat ('el-udvetu'd-dunyâ' = yakın yamaç), 8:67 ad ('dünya'); kelime türü farklı, anlam bağlamdan",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'dûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "dûn edat: 'min dûni'llâh' = 'Allah'ı bırakıp/Allah'tan başka', mekân/derece 'aşağı'; Türkçe kalıp gereği",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ebeden'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ebediyen' ve 'ebedî (olarak)' Türkçede aynı kelime; olumsuz 'lan ... ebeden' 'asla'; okur ayrı kavram sanmaz",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ebğî' / 'tebğûne' / 'yebğûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "beğâ 'ara-' (istemek); 'yebğûne fi'l-ard' kalıbında bağy = taşkınlık/haddi aş- ayrı anlam, bağlam karşılığı doğru",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ecel'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ecel' ölüm vakti / 'ecel musemmâ' belirlenmiş süre; aynı kavramın bağlama göre doğru verilişi (meal görülmedi, değişiklik yok)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ehad'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ehad: olumlu 'bir (kişi)', olumsuz 'hiç kimse', 112:1 'tek'; Türkçe dilbilgisi gereği",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ehalle' / 'tuhillû' / 'uhille' / 'uhillet'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Allah özne: 'helâl kıl-'; insan özne (lâ tuhillû, muhillî's-sayd): 'helâl say-' — anlam farkı gerçek",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ehl'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ehl kişi/ev için 'aile', şehir/kavim için 'halk' (ehlu'l-kurâ); bağlamdan doğru anlam (meal görülmedi)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'elîm'": {
+  "karar": "birlestir",
+  "secim": "acı",
+  "gerekce": "aynı 'azâbun elîm' iki karşılıkla; 'acıklı' güncel Türkçede 'hüzünlü' çağrıştırır; çoğunluk ve 2:178 emsali 'acı'",
+  "degisiklik": [
+   {
+    "ayet": "5:36",
+    "eski": "acıklı bir azap",
+    "yeni": "acı bir azap"
+   },
+   {
+    "ayet": "5:73",
+    "eski": "acıklı bir azap",
+    "yeni": "acı bir azap"
+   }
+  ],
+  "emin": true
+ },
+ "'emera' / 'emertu' / 'mur' / 'te'murûn' / 'ye'muru'": {
+  "karar": "birlestir",
+  "secim": "emret-",
+  "gerekce": "aynı emr fiili; 'buyur-' yalnız üslup eşanlamlısı, okur ayrı kavram sanabilir; 7:110 'ne emredersiniz' doğal",
+  "degisiklik": [
+   {
+    "ayet": "7:110",
+    "eski": "ne buyurursunuz?",
+    "yeni": "ne emredersiniz?"
+   }
+  ],
+  "emin": true
+ },
+ "'emera' / 'emertu' / 'te'murûn' / 'ye'muru'": {
+  "karar": "birlestir",
+  "secim": "emret-",
+  "gerekce": "aynı emr fiili; 'buyur-' yalnız üslup eşanlamlısı, okur ayrı kavram sanabilir; 7:110 'ne emredersiniz' doğal",
+  "degisiklik": [
+   {
+    "ayet": "7:110",
+    "eski": "ne buyurursunuz?",
+    "yeni": "ne emredersiniz?"
+   }
+  ],
+  "emin": true
+ },
+ "'emr'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "emr ad: 'emir' (buyruk) / 'iş' (durum, mesele) — iki gerçek anlam; 5:95 'işinin vebali' doğru",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'enfeqte' / 'tunfiqû' / 'yunfiqûn' / 'yunfiqûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Aynı enfeqa fiili; 'infak et-' Türkçede aynı kökün yerleşik karşılığı ve okur 'harcamak' anlamını alıyor. Allah yolundaki/inananların verişinde 'infak et-' (8:3, 8:60), inkârcıların harcaması (8:36) ve 8:63'teki varsayımsal harcamada 'harca-' doğal. Karşılık farkı bağlam rengi; okur iki ayrı Arapça kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'enzur' / 'nzur' / 'nzurû' / 'yenzura' / 'yenzurû' / 'yenzurûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "nazara: görsel 'bak-' (7:143, 7:185, 7:198, 42:45, 50:6) ile 'hel yenzurûne illâ...' kalıbında 'bekle-' (7:53, 2:210, 6:158, 43:66, 47:18) yerleşik iki anlam; bağlam ayırıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'enzur' / 'nzur' / 'nzurû' / 'yenzura' / 'yenzurûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "nazara: görsel 'bak-' (7:143, 7:198, 42:45, 88:17) ile 'hel yenzurûne illâ...' kalıbında 'bekle-' (7:53, 2:210, 6:158, 43:66, 47:18) yerleşik iki anlam; bağlam ayırıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'eqûle' / 'qul' / 'qulte' / 'qultu' / 'qultum' / 'qâla' / 'qâle' / 'qâlet' / 'qâlû' / 'qîle' / 'teqûlû' / 'yeqûlu' / 'yeqûlû' / 'yeqûlûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "qâle: 'de-' ve 'söyle-' Türkçede eşanlamlı ve sözdizimsel tercih (doğrudan alıntı önünde 'de-', 'şeyi söylemek' nesneli yapıda 'söyle-'); okur farklı kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'erâ' / 'nerâ' / 'ra'a' / 'ra'eyte' / 'ra'eytum' / 'ra'â' / 're'eyte' / 'terâ' / 'yerav' / 'yerev'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ra'â: algısal 'gör-' ile 'e-ra'eytum/ e-ra'eyte' soru deyiminde 'haber ver-' (bana söyleyin) yerleşik deyim karşılığı; bağlam ayırıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'erâ' / 'ra'a' / 'ra'eyte' / 'ra'eytum' / 'ra'â' / 're'eyte' / 'terâ' / 'yerav' / 'yerev'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ra'â: algısal 'gör-' ile 'e-ra'eytum/ e-ra'eyte' soru deyiminde 'haber ver-' yerleşik deyim karşılığı; bağlam ayırıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'erâde' / 'nurîdu' / 'urîdu' / 'yuridi' / 'yurîdu' / 'yurîdûne'": {
+  "karar": "birlestir",
+  "secim": "iste-",
+  "gerekce": "'dile-' projede şâe (meşîet) karşılığı (ör. 5:17 'dilediğini yaratır'); erâde'nin 3:108'de 'dile-' alması iki ayrı lemmayı (irade/meşîet) okura tek kavram gibi gösteriyor, erâde'nin baskın karşılığı 'iste-' (5:6, 5:91, 5:113, 2:185, 4:27...). Tek karşılık 'iste-'.",
+  "degisiklik": [
+   {
+    "ayet": "3:108",
+    "eski": "zulüm dilemez",
+    "yeni": "zulüm istemez"
+   }
+  ],
+  "emin": true
+ },
+ "'erâde' / 'urîdu' / 'yuridi' / 'yurîdu' / 'yurîdûne'": {
+  "karar": "birlestir",
+  "secim": "iste-",
+  "gerekce": "'dile-' projede şâe (meşîet) karşılığı (ör. 5:17 'dilediğini yaratır'); erâde'nin 3:108'de 'dile-' alması iki ayrı lemmayı (irade/meşîet) okura tek kavram gibi gösteriyor, erâde'nin baskın karşılığı 'iste-' (5:6, 5:91, 5:113, 2:185, 4:27...). Tek karşılık 'iste-'. (3:108 değişikliği önceki anahtarla aynı; bir kez uygulanmalı.)",
+  "degisiklik": [
+   {
+    "ayet": "3:108",
+    "eski": "zulüm dilemez",
+    "yeni": "zulüm istemez"
+   }
+  ],
+  "emin": true
+ },
+ "'esabnâ' / 'tusib'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Kayıt 'bağlam karşılığı'; meal verilmemiş. esâbe isabet/eriştirme/musibet anlamları bağlama bağlı, değişiklik önerilmiyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'esabnâ' / 'tusib' / 'usîbu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "esâbe: 7:156 'azabımı dilediğime eriştiririm' (usîbu bihi) nesne-araç yapısında 'eriştir-', başka yerde 'isabet et-'/'musibete uğrat-' bağlamdan; aynı çekirdek 'ulaştır-/isabet et-' korunuyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'esâbe' / 'tusîbe' / 'yusîbe'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "esâbe: 'isabet et-' (5:106, 64:11), 'dokun-' ve 'musibete uğrat-' hepsi 'gelip çatmak' çekirdeğinin bağlam karşılıkları; okur doğru anlamı alıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'eta'tumû' / 'tuti'": {
+  "karar": "birlestir",
+  "secim": "itaat et-",
+  "gerekce": "atâa 'itaat et-'; 6:116'da 'uy-' aynı ayetteki ittebea'nın ('zanna uyuyor') karşılığıyla çakışıyor, okur iki lemmayı tek kavram sanıyor. 68:10 ve 76:24'teki 'boyun eğ-' üçüncü bir karşılık; hepsi 'itaat et-'.",
+  "degisiklik": [
+   {
+    "ayet": "6:116",
+    "eski": "çoğuna uyarsan",
+    "yeni": "çoğuna itaat edersen"
+   },
+   {
+    "ayet": "68:10",
+    "eski": "hiçbirine boyun eğme",
+    "yeni": "hiçbirine itaat etme"
+   },
+   {
+    "ayet": "76:24",
+    "eski": "nanköre boyun eğme",
+    "yeni": "nanköre itaat etme"
+   }
+  ],
+  "emin": true
+ },
+ "'evfu' / 'evfû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "evfâ: 'ölçü ve tartıyı tam yap-' (eksiksiz verme) ile 'ahdi/akitleri yerine getir-' aynı 'tam ifa et-' çekirdeğinin nesneye göre doğal karşılıkları; okur doğru anlamı alıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'evrasnâ' / 'yûrisu' / 'ûristumû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "evrase: 'mirasçı kıl-/miras kıl-' (Allah öznesi, 40:53) ile 'miras bırak-' bakış açısı farkı; aynı kavram, okur ayrı kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'evvel'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "evvel: 'evvelki' (zaman) ile 7:143 'inananların öncüsü' (evvelü'l-mü'minîn) bağlamdan; meal bu anahtar için verilmediğinden değişiklik yok ('ilki' daha harfî bir alternatif olabilir).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exaze' / 'exazet' / 'exazne' / 'exaznâ' / 'xuz' / 'xuzû' / 'ye'xuze' / 'ye'xuzû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor. Ayrı not: aynı 'bi-quvva' kalıbı 7:145'te 'kuvvetle al', 7:171 ve 2:93'te 'sıkıca tutun' — kalıp düzeyinde tekleştirme ayrıca düşünülebilir (lemma kararı değil).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exaze' / 'exazet' / 'exazne' / 'exaznâ' / 'xuz' / 'xuzû' / 'ye'xuze' / 'ye'xuzû' / 'ye'xuzûne' / 'yu'xaz'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor. Ayrı not: aynı 'bi-quvva' kalıbı 7:145'te 'kuvvetle al', 7:171 ve 2:93'te 'sıkıca tutun' — kalıp düzeyinde tekleştirme ayrıca düşünülebilir (lemma kararı değil).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exaze' / 'exazet' / 'exaznâ' / 'xuz' / 'xuzû' / 'ye'xuze' / 'ye'xuzû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor. Ayrı not: aynı 'bi-quvva' kalıbı 7:145'te 'kuvvetle al', 7:171 ve 2:93'te 'sıkıca tutun' — kalıp düzeyinde tekleştirme ayrıca düşünülebilir (lemma kararı değil).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exazet' / 'exaznâ' / 'xuz' / 'xuzû' / 'ye'xuze' / 'ye'xuzû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor. Ayrı not: aynı 'bi-quvva' kalıbı 7:145'te 'kuvvetle al', 7:171 ve 2:93'te 'sıkıca tutun' — kalıp düzeyinde tekleştirme ayrıca düşünülebilir (lemma kararı değil).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exazet' / 'exaznâ' / 'xuzû' / 'ye'xuze'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor. Ayrı not: aynı 'bi-quvva' kalıbı 7:145'te 'kuvvetle al', 7:171 ve 2:93'te 'sıkıca tutun' — kalıp düzeyinde tekleştirme ayrıca düşünülebilir (lemma kararı değil).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exaze' / 'exaznâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exaze' / 'exaznâ' / 'yu'xaz'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exaze' / 'exaztum'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exaze' / 'exaztum' / 'uxize'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'exazet' / 'xuzû' / 'ye'xuze'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "axaza tek çekirdek 'el koy-/al-'; ceza/azap öznesiyle (7:94, 7:130, 8:52) ve fiziksel kavramada (7:150) 'yakala-', nesne alma/ahit-misak almada (5:70, 7:172, 7:169, 8:68) 'al-', edilgen 'alın-' (6:70, 8:70) bağlamdan geliyor; okur doğru anlamı alıyor. Ayrı not: aynı 'bi-quvva' kalıbı 7:145'te 'kuvvetle al', 7:171 ve 2:93'te 'sıkıca tutun' — kalıp düzeyinde tekleştirme ayrıca düşünülebilir (lemma kararı değil).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'fetahnâ' / 'ftah'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Farklı anlam: kapı/bereket 'aç-' (6:44) ile 'iftah beynenâ' 'aramızda hüküm ver-' ve fetih bağlamı; bağlamdan doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'fitne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:25/8:39/8:73 kuşatıcı fitne-kargaşa; 8:28 (=64:15) mal ve çocuk için 'sınav'; bağlam karşılığı, emsalle bayt eş.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'hakemte' / 'hkum' / 'yahkum' / 'yahkumu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hükmet-' (Allah'ın dilediğini buyurması, 5:1; hakemlerin karar vermesi 5:95) ile 'hüküm ver-' (aralarında yargılama) eşanlamlı ve bağlama göre; okur ayrı kavram sanmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'hamelet' / 'tahmil'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "7:189 'hamelet hamlen' yük yüklenme; 7:176 'in tahmil aleyhi' üzerine varma/saldırma; ayrı anlamlar.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'haqq'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'hak' ad olarak (8:8 hakkı gerçekleştirme, 5:116 hakkım olmayan); 8:32 doğruluğu sorgulanan söz 'gerçek' ve zarf 'gerçekten'; bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'harâm'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Özel ad 'Haram Ev', sıfat 'haram ay', çoğul 'hurum' 'ihramlı'; dilbilgisel/bağlamsal ayrım.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'hedy'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'kurban'/'kurbanlık' aynı hayvanı anlatır, okur ayrı kavram sanmaz; 5:95 'kurban olarak' ifadesi doğal.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'hudâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Ad 'hudâ' kitap/söz yüklemi olunca 'yol gösterici' (45:11), mutlak kullanımda 'doğru yol'; bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'insân' / 'unâs'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'kull unâs' 'her topluluk' (çoğul grup) ile tekil 'insan'; farklı anlam.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kefeftu' / 'keffe'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "5:110 İsrâiloğullarını alıkoyma, 48:24 elleri çekme; nesneye göre Türkçe fiil, anlam aynı yönde ve açık.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kull'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'her' + ad, tek başına 'herkes'; Türkçe dilbilgisi gereği.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kuntum' / 'kâne' / 'kânû' / 'tekun' / 'tekûne' / 'tekûnu' / 'tekûnû' / 'yeku' / 'yekun' / 'yekûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:39 'lâ tekûne fitnetun' olumsuz varlıkta 'kal-' (talimattaki örnek); öteki yerlerde 'ol-'.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kuntum' / 'kâne' / 'kânû' / 'tekûne' / 'tekûnu' / 'tekûnû' / 'yeku' / 'yekun' / 'yekûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:39 'lâ tekûne fitnetun' olumsuz varlıkta 'kal-' (talimattaki örnek); öteki yerlerde 'ol-'.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kuntum' / 'kâne' / 'kânû' / 'tekûne' / 'tekûnu' / 'tekûnû' / 'yeku' / 'yekûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:39 'lâ tekûne fitnetun' olumsuz varlıkta 'kal-' (talimattaki örnek); öteki yerlerde 'ol-'.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kuntum' / 'kâne' / 'kânû' / 'tekûne' / 'tekûnu' / 'tekûnû' / 'yekûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:39 'lâ tekûne fitnetun' olumsuz varlıkta 'kal-' (talimattaki örnek); öteki yerlerde 'ol-'.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'kâfir'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Fiil kökenli 'kefarû' 'inkâr eden(ler)', ad 'kâfir(ûn)' 'kâfir'; biçim ayrımını izliyor, meal görülmedi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'leste' / 'lestu' / 'leyse' / 'leysû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'leyse' varlık bildiren yapıda (lehum/aleynâ ...) 'yok', yüklem olumsuzlamada 'değil'; Türkçe dilbilgisi gereği.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'lestu' / 'leyse'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'leyse' varlık bildiren yapıda (lehum/aleynâ ...) 'yok', yüklem olumsuzlamada 'değil'; Türkçe dilbilgisi gereği.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'lestu' / 'leyse' / 'leysû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'leyse' varlık bildiren yapıda (lehum/aleynâ ...) 'yok', yüklem olumsuzlamada 'değil'; Türkçe dilbilgisi gereği.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'hede' / 'hedeynâ' / 'hedâ' / 'yehdi' / 'yehdiye' / 'yehdî'": {
+  "karar": "birlestir",
+  "secim": "doğru yola ilet- (hedefi söylenmeyen mutlak kullanım); açık hedefli (sırât/sebîl/ruşd) kullanımda 'ilet-'",
+  "gerekce": "Aynı mutlak hidayet 'doğru yola ilet-' (6:84, 7:155) ile 'yol göster-'/'yola ilet-' arasında bölünmüş; okur irşad ile hidayeti ayrı kavram sanabilir. 7:30 'sapkınlık'la karşıt, 6:84 ile aynı yapı. 7:100 'e ve lem yehdi' (açık olmadı mı) ayrı anlam, dokunulmadı; 7:159/7:181 'hakla ileten' korunur.",
+  "degisiklik": [
+   {
+    "ayet": "7:30",
+    "eski": "Bir bölüğe yol gösterdi",
+    "yeni": "Bir bölüğe doğru yola iletti"
+   },
+   {
+    "ayet": "39:37",
+    "eski": "Allah kimi yola iletirse",
+    "yeni": "Allah kimi doğru yola iletirse"
+   },
+   {
+    "ayet": "64:11",
+    "eski": "onun kalbine yol gösterir",
+    "yeni": "onun kalbini doğru yola iletir"
+   }
+  ],
+  "emin": true
+ },
+ "'hede' / 'hedeynâ' / 'hedâ' / 'yehdi' / 'yehdî'": {
+  "karar": "birlestir",
+  "secim": "doğru yola ilet- (hedefi söylenmeyen mutlak kullanım); açık hedefli (sırât/sebîl/ruşd) kullanımda 'ilet-'",
+  "gerekce": "Aynı mutlak hidayet 'doğru yola ilet-' (6:84, 7:155) ile 'yol göster-'/'yola ilet-' arasında bölünmüş; okur irşad ile hidayeti ayrı kavram sanabilir. 7:30 'sapkınlık'la karşıt, 6:84 ile aynı yapı. 7:100 'e ve lem yehdi' (açık olmadı mı) ayrı anlam, dokunulmadı; 7:159/7:181 'hakla ileten' korunur.",
+  "degisiklik": [
+   {
+    "ayet": "7:30",
+    "eski": "Bir bölüğe yol gösterdi",
+    "yeni": "Bir bölüğe doğru yola iletti"
+   },
+   {
+    "ayet": "39:37",
+    "eski": "Allah kimi yola iletirse",
+    "yeni": "Allah kimi doğru yola iletirse"
+   },
+   {
+    "ayet": "64:11",
+    "eski": "onun kalbine yol gösterir",
+    "yeni": "onun kalbini doğru yola iletir"
+   }
+  ],
+  "emin": true
+ },
+ "'hedâ' / 'tehdî' / 'yahdi' / 'yehdi' / 'yehdî' / 'yehdûne'": {
+  "karar": "birlestir",
+  "secim": "doğru yola ilet- (hedefi söylenmeyen mutlak kullanım); açık hedefli (sırât/sebîl/ruşd) kullanımda 'ilet-'",
+  "gerekce": "Aynı mutlak hidayet 'doğru yola ilet-' (6:84, 7:155) ile 'yol göster-'/'yola ilet-' arasında bölünmüş; okur irşad ile hidayeti ayrı kavram sanabilir. 7:30 'sapkınlık'la karşıt, 6:84 ile aynı yapı. 7:100 'e ve lem yehdi' (açık olmadı mı) ayrı anlam, dokunulmadı; 7:159/7:181 'hakla ileten' korunur.",
+  "degisiklik": [
+   {
+    "ayet": "7:30",
+    "eski": "Bir bölüğe yol gösterdi",
+    "yeni": "Bir bölüğe doğru yola iletti"
+   }
+  ],
+  "emin": true
+ },
+ "'hedâ' / 'tehdî' / 'yahdi' / 'yehdî'": {
+  "karar": "birlestir",
+  "secim": "doğru yola ilet- (hedefi söylenmeyen mutlak kullanım); açık hedefli (sırât/sebîl/ruşd) kullanımda 'ilet-'",
+  "gerekce": "Aynı mutlak hidayet 'doğru yola ilet-' (6:84, 7:155) ile 'yol göster-'/'yola ilet-' arasında bölünmüş; okur irşad ile hidayeti ayrı kavram sanabilir. 7:30 'sapkınlık'la karşıt, 6:84 ile aynı yapı. 7:100 'e ve lem yehdi' (açık olmadı mı) ayrı anlam, dokunulmadı; 7:159/7:181 'hakla ileten' korunur.",
+  "degisiklik": [
+   {
+    "ayet": "7:30",
+    "eski": "Bir bölüğe yol gösterdi",
+    "yeni": "Bir bölüğe doğru yola iletti"
+   }
+  ],
+  "emin": true
+ },
+ "'hedâ' / 'tehdî' / 'yahdi' / 'yehdî' / 'yehdûne'": {
+  "karar": "birlestir",
+  "secim": "doğru yola ilet- (hedefi söylenmeyen mutlak kullanım); açık hedefli (sırât/sebîl/ruşd) kullanımda 'ilet-'",
+  "gerekce": "Aynı mutlak hidayet 'doğru yola ilet-' (6:84, 7:155) ile 'yol göster-'/'yola ilet-' arasında bölünmüş; okur irşad ile hidayeti ayrı kavram sanabilir. 7:30 'sapkınlık'la karşıt, 6:84 ile aynı yapı. 7:100 'e ve lem yehdi' (açık olmadı mı) ayrı anlam, dokunulmadı; 7:159/7:181 'hakla ileten' korunur.",
+  "degisiklik": [
+   {
+    "ayet": "7:30",
+    "eski": "Bir bölüğe yol gösterdi",
+    "yeni": "Bir bölüğe doğru yola iletti"
+   }
+  ],
+  "emin": true
+ },
+ "'hedâ' / 'yahdi' / 'yehdî'": {
+  "karar": "birlestir",
+  "secim": "doğru yola ilet- (hedefi söylenmeyen mutlak kullanım); açık hedefli (sırât/sebîl/ruşd) kullanımda 'ilet-'",
+  "gerekce": "Aynı mutlak hidayet 'doğru yola ilet-' (6:84, 7:155) ile 'yol göster-'/'yola ilet-' arasında bölünmüş; okur irşad ile hidayeti ayrı kavram sanabilir. 7:30 'sapkınlık'la karşıt, 6:84 ile aynı yapı. 7:100 'e ve lem yehdi' (açık olmadı mı) ayrı anlam, dokunulmadı; 7:159/7:181 'hakla ileten' korunur.",
+  "degisiklik": [
+   {
+    "ayet": "7:30",
+    "eski": "Bir bölüğe yol gösterdi",
+    "yeni": "Bir bölüğe doğru yola iletti"
+   }
+  ],
+  "emin": true
+ },
+ "'leyse'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'leyse' varlık olumsuzluğunda 'yok', yüklem olumsuzluğunda 'değil'; Türkçe dilbilgisi zorunlu kılıyor",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'liqâ''": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Allah'a/âhirete 'kavuşma', bir güne/olaya 'karşılaşma' bağlamdan; meal görülmediği için değişiklik yok",
+  "degisiklik": [],
+  "emin": false
+ },
+ "'mesel'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "mesel ad olarak 'durum/örnek', ka-meseli benzetme yapısında 'gibi'; yapı farkı",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'misl'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "misl karşılık/ödence bağlamında 'denk', benzetmede 'gibi/benzer'; bağlam farkı",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'mu'min'": {
+  "karar": "birlestir",
+  "secim": "iman eden",
+  "gerekce": "mu'min, âmene fiiliyle aynı kavram; fiilde 'iman et-' seçildiği için sıfat-fiil 'iman eden' (40:40 'mümin' terim olarak kalabilir)",
+  "degisiklik": [
+   {
+    "ayet": "64:2",
+    "eski": "kimi inanandır",
+    "yeni": "kimi iman edendir"
+   },
+   {
+    "ayet": "5:88",
+    "eski": "İnandığınız Allah'tan",
+    "yeni": "İman ettiğiniz Allah'tan"
+   },
+   {
+    "ayet": "5:54",
+    "eski": "inananlara karşı alçak gönüllü",
+    "yeni": "iman edenlere karşı alçak gönüllü"
+   }
+  ],
+  "emin": true
+ },
+ "'mubîn'": {
+  "karar": "birlestir",
+  "secim": "apaçık",
+  "gerekce": "mubîn aynı sıfat; görülen meallerin tümü 'apaçık' (5:110 'açık kanıtlar' beyyinât, ayrı lemma); 'açık' geçen ayet meali girdide yok",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'mursel'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ad kullanımında 'elçi', sıfat-fiil/edilgen kullanımda 'gönderilmiş'",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'musemmâ'": {
+  "karar": "birlestir",
+  "secim": "belirlenmiş",
+  "gerekce": "aynı terim 'ecel musemmâ' üç ayette iki karşılıkla; okur iki ayrı kavram sanabilir",
+  "degisiklik": [
+   {
+    "ayet": "46:3",
+    "eski": "adı konmuş bir süreyle",
+    "yeni": "belirlenmiş bir süreyle"
+   },
+   {
+    "ayet": "71:4",
+    "eski": "adı konmuş bir süreye",
+    "yeni": "belirlenmiş bir süreye"
+   }
+  ],
+  "emin": true
+ },
+ "'musrif'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "yeme-içme bağlamında 'israf eden', ahlaki/kavim nitelemesinde 'aşırı giden'; kök anlamı aynı, bağlam farkı",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'mustaqarr'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "mekân bağlamında 'karar yeri', haber için (6:67) 'karar vakti'",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'neczi' / 'tuczevne'": {
+  "karar": "birlestir",
+  "secim": "karşılık gör- / karşılık ver-",
+  "gerekce": "ceza'nın Türkçesi nötr 'karşılık'; aynı yapı (tuczevne mâ kuntum ta'melûn) 52:16, 66:7'de 'karşılığını gör-', 37:39'da 'cezalandırıl-'. Değişiklikler üst anahtarda ('neczi'/'tuczevne'/'yeczî'/'yuczevne') verildi",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'neczi' / 'tuczevne' / 'yeczî' / 'yuczevne'": {
+  "karar": "birlestir",
+  "secim": "karşılık gör- / karşılık ver-",
+  "gerekce": "ceza kökü nötr karşılık; 'ödüllendir-'/'cezalandır-' değer yüklüyor, aynı yapı farklı ayetlerde farklı veriliyor (37:39 ↔ 52:16, 66:7)",
+  "degisiklik": [
+   {
+    "ayet": "37:39",
+    "eski": "başkasıyla cezalandırılmayacaksınız",
+    "yeni": "başkasının karşılığını görmeyeceksiniz"
+   },
+   {
+    "ayet": "7:147",
+    "eski": "başkasıyla mı cezalandırılırlar?",
+    "yeni": "başkasının karşılığını mı görürler?"
+   },
+   {
+    "ayet": "6:93",
+    "eski": "aşağılık azabıyla cezalandırılacaksınız",
+    "yeni": "aşağılık azapla karşılık göreceksiniz"
+   }
+  ],
+  "emin": true
+ },
+ "'neczi' / 'tuczevne' / 'yuczevne'": {
+  "karar": "birlestir",
+  "secim": "karşılık gör- / karşılık ver-",
+  "gerekce": "10/11 ile aynı karar; değişiklikler 'neczi'/'tuczevne'/'yeczî'/'yuczevne' anahtarında",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ned'û' / 'ted'ûn' / 'ted'ûne' / 'yed'ûne'": {
+  "karar": "birlestir",
+  "secim": "çağır-",
+  "gerekce": "'Allah'ı bırakıp ... çağırdıklarınız' yapısı 6:56/6:108/7:37'de 'dua et-', 7:194'te 'çağır-', 4:117'de 'yalvar-'; tek karşılık 'çağır-'. 6:52 (Rablerine dua) bağlamdan kalır",
+  "degisiklik": [
+   {
+    "ayet": "6:56",
+    "eski": "bırakıp dua ettiklerinize",
+    "yeni": "bırakıp çağırdıklarınıza"
+   },
+   {
+    "ayet": "6:108",
+    "eski": "bırakıp dua ettiklerine",
+    "yeni": "bırakıp çağırdıklarına"
+   },
+   {
+    "ayet": "7:37",
+    "eski": "Allah'tan başka dua etmekte olduklarınız",
+    "yeni": "Allah'tan başka çağırmakta olduklarınız"
+   },
+   {
+    "ayet": "4:117",
+    "eski": "dişilere yalvarırlar",
+    "yeni": "dişileri çağırırlar"
+   },
+   {
+    "ayet": "4:117",
+    "eski": "şeytana yalvarırlar",
+    "yeni": "şeytanı çağırırlar"
+   }
+  ],
+  "emin": true
+ },
+ "'nefs'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "dönüşlü kullanımda 'kendi', mal ile atıflı fedada 'can'",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nerzuqu' / 'razaqa'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "nesneli etken yapıda 'rızık olarak ver-', edilgende 'rızıklandırıl-'; aynı anlam, dilbilgisel uyarlama",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'neza'a' / 'neza'nâ' / 'yenzi'u'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "birinden bir şeyi almada (giysi, kin) 'çekip al-', eli dışarı çıkarmada (7:108) 'çekip çıkar-'; yön farkı",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nezîdu' / 'zâde'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "genel artışta 'artır-', iyilere vaatte 'daha fazla ver-'; aynı anlamın bağlam açılımı",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'neşterî' / 'teşterû'": {
+  "karar": "birlestir",
+  "secim": "bedele değiş-",
+  "gerekce": "aynı yapı (iştera bi- ... semenen) 5:44 'satmayın', 5:106 'bedele değişmeyiz'; 'sat-' yönü de ters",
+  "degisiklik": [
+   {
+    "ayet": "5:44",
+    "eski": "az bir bedelle satmayın",
+    "yeni": "az bir bedele değişmeyin"
+   }
+  ],
+  "emin": true
+ },
+ "'nu'min' / 'tu'min' / 'yu'minû' / 'âmene' / 'âmennâ' / 'âmentum' / 'âmenu' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "aynı âmene fiili 'iman et-' / 'inan-' ile iki ayrı kavram gibi okunuyor; çoğunluk karşılığı 'iman et-' seçildi; görülen fiil mealleri (5:101, 5:105, 5:106) zaten 'iman et-'; 5:88 mu'min anahtarında",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nu'min' / 'tu'min' / 'yu'minû' / 'âmene' / 'âmennâ' / 'âmentum' / 'âmenu' / 'âmenû' / 'âminû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "aynı âmene fiili 'iman et-' / 'inan-' ile iki ayrı kavram gibi okunuyor; çoğunluk karşılığı 'iman et-' seçildi; 3:52 ve 5:111 havari sözü birlikte değişir, emsal eşliği korunur; 5:54 'inananlar' mu'min anahtarında",
+  "degisiklik": [
+   {
+    "ayet": "3:52",
+    "eski": "Allah'a inandık",
+    "yeni": "Allah'a iman ettik"
+   },
+   {
+    "ayet": "5:111",
+    "eski": "elçime inanın",
+    "yeni": "elçime iman edin"
+   },
+   {
+    "ayet": "5:111",
+    "eski": "Dediler: İnandık",
+    "yeni": "Dediler: İman ettik"
+   },
+   {
+    "ayet": "5:12",
+    "eski": "elçilerime inanır",
+    "yeni": "elçilerime iman eder"
+   }
+  ],
+  "emin": true
+ },
+ "'nu'mine' / 'yu'minunne' / 'yu'minû' / 'yu'minûn' / 'yu'minûne' / 'âmene' / 'âmenet' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "aynı âmene fiili 'iman et-' / 'inan-' ile iki ayrı kavram gibi okunuyor; çoğunluk karşılığı 'iman et-' seçildi",
+  "degisiklik": [
+   {
+    "ayet": "6:12",
+    "eski": "onlar inanmazlar",
+    "yeni": "onlar iman etmezler"
+   },
+   {
+    "ayet": "6:20",
+    "eski": "onlar inanmazlar",
+    "yeni": "onlar iman etmezler"
+   },
+   {
+    "ayet": "6:25",
+    "eski": "ona inanmazlar",
+    "yeni": "ona iman etmezler"
+   },
+   {
+    "ayet": "6:99",
+    "eski": "inanan bir kavim",
+    "yeni": "iman eden bir kavim"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "mutlaka inanacaklarına",
+    "yeni": "mutlaka iman edeceklerine"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "inanmayacaklarını",
+    "yeni": "iman etmeyeceklerini"
+   },
+   {
+    "ayet": "6:110",
+    "eski": "inanmadıkları gibi",
+    "yeni": "iman etmedikleri gibi"
+   }
+  ],
+  "emin": true
+ },
+ "'nu'mine' / 'yu'minunne' / 'yu'minû' / 'yu'minûn' / 'yu'minûne' / 'âmene' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "aynı âmene fiili 'iman et-' / 'inan-' ile iki ayrı kavram gibi okunuyor; çoğunluk karşılığı 'iman et-' seçildi; aynı mealler, değişiklikler 'nu'mine'/.../'âmenet'/'âmenû' anahtarında",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nu'minenne' / 'yu'minu' / 'yu'minû' / 'yu'minûn' / 'âmene' / 'âmennâ' / 'âmentum' / 'âmenû' / 'âminû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "aynı âmene fiili 'iman et-' / 'inan-' ile iki ayrı kavram gibi okunuyor; çoğunluk karşılığı 'iman et-' seçildi; görülen sûre 7 meallerinde tek sapma 7:27",
+  "degisiklik": [
+   {
+    "ayet": "7:27",
+    "eski": "şeytanları inanmayanlara",
+    "yeni": "şeytanları iman etmeyenlere"
+   }
+  ],
+  "emin": true
+ },
+ "'nu'minenne' / 'yu'minû' / 'yu'minûn' / 'âmene' / 'âmennâ' / 'âmentum' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "aynı âmene fiili 'iman et-' / 'inan-' ile iki ayrı kavram gibi okunuyor; çoğunluk karşılığı 'iman et-' seçildi; aynı mealler, değişiklik 'nu'minenne'/'yu'minu'/... anahtarında (7:27)",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nuhîtu' / 'nuhû' / 'yenhevne'": {
+  "karar": "birlestir",
+  "secim": "men et- / men edil-",
+  "gerekce": "Tek nehy kavramı üç karşılıkla ('yasakla-/yasaklan-', 'men edil-', 'alıkoy-') verilmiş; 'alıkoy-' ayrıca kaff (5:110) için kullanılıyor. Etken ve edilgen 'men et-' ailesinde birleştirildi (6:56, 40:66, 58:8, 4:161 zaten uygun).",
+  "degisiklik": [
+   {
+    "ayet": "6:26",
+    "eski": "Onlar ondan alıkoyarlar",
+    "yeni": "Onlar ondan men ederler"
+   },
+   {
+    "ayet": "6:28",
+    "eski": "kendilerine yasaklanan şeye",
+    "yeni": "men edildikleri şeye"
+   },
+   {
+    "ayet": "3:104",
+    "eski": "kötülükten alıkoyan",
+    "yeni": "kötülükten men eden"
+   },
+   {
+    "ayet": "3:114",
+    "eski": "kötülükten alıkoyarlar",
+    "yeni": "kötülükten men ederler"
+   },
+   {
+    "ayet": "7:165",
+    "eski": "kötülüğü yasaklayanları",
+    "yeni": "kötülükten men edenleri"
+   },
+   {
+    "ayet": "7:166",
+    "eski": "Yasaklandıkları şeyden",
+    "yeni": "Men edildikleri şeyden"
+   }
+  ],
+  "emin": true
+ },
+ "'nuhû' / 'yenhevne'": {
+  "karar": "birlestir",
+  "secim": "men et- / men edil-",
+  "gerekce": "Üst anahtarla aynı karar ('nuhîtu' / 'nuhû' / 'yenhevne'); değişiklikler ortak, bir kez uygulanmalı.",
+  "degisiklik": [
+   {
+    "ayet": "6:26",
+    "eski": "Onlar ondan alıkoyarlar",
+    "yeni": "Onlar ondan men ederler"
+   },
+   {
+    "ayet": "6:28",
+    "eski": "kendilerine yasaklanan şeye",
+    "yeni": "men edildikleri şeye"
+   },
+   {
+    "ayet": "3:104",
+    "eski": "kötülükten alıkoyan",
+    "yeni": "kötülükten men eden"
+   },
+   {
+    "ayet": "3:114",
+    "eski": "kötülükten alıkoyarlar",
+    "yeni": "kötülükten men ederler"
+   },
+   {
+    "ayet": "7:165",
+    "eski": "kötülüğü yasaklayanları",
+    "yeni": "kötülükten men edenleri"
+   },
+   {
+    "ayet": "7:166",
+    "eski": "Yasaklandıkları şeyden",
+    "yeni": "Men edildikleri şeyden"
+   }
+  ],
+  "emin": true
+ },
+ "'nuraddu' / 'ruddû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'geri döndürül-' dünyaya geri gönderilme (6:27, 6:28, 6:71, 7:53); 'döndürül-' Allah'a/fitneye yönelme (6:62, 4:91). Bağlam farkı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nuraddu' / 'ruddû' / 'yureddu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Yukarıdakine ek olarak 6:147 'yureddu' azabın savulması; 'geri çevril-' doğru karşılık.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nzur' / 'nzurû' / 'yenzura' / 'yenzurûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "nazar: 'bak-' (görme/ibret, 'unzur' emri) ile 'hel yenzurûne illâ' kalıbında 'bekle-' ayrı anlamlar; bağlamdan geliyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nzur' / 'nzurû' / 'yenzurûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "nazar: 'bak-' (görme/ibret, 'unzur' emri) ile 'hel yenzurûne illâ' kalıbında 'bekle-' ayrı anlamlar; bağlamdan geliyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nzur' / 'yenzurûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "nazar: 'bak-' (görme/ibret, 'unzur' emri) ile 'hel yenzurûne illâ' kalıbında 'bekle-' ayrı anlamlar; bağlamdan geliyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'nzurû' / 'unzur' / 'unzurû' / 'yenzurûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "nazar: 'bak-' (görme/ibret, 'unzur' emri) ile 'hel yenzurûne illâ' kalıbında 'bekle-' ayrı anlamlar; bağlamdan geliyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qadâ' / 'qudiye'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "qadâ çok anlamlı: ecel takdiri (6:2), işin bitirilmesi (6:8, 2:210), 'kun' öncesi hükmetme (2:117, 3:47, 40:68), aralarında hükmedilme (39:69, 40:78). Bağlam karşılıkları.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qadâ' / 'qudiye' / 'yuqdâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Ayrıca 'yuqdâ' ecelin tamamlanması; 'tamamlan-' bağlama uygun.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qarye'": {
+  "karar": "birlestir",
+  "secim": "kasaba",
+  "gerekce": "qarye için 'şehir' medîne'nin doğal karşılığıyla çakışır; okur iki kavramı karıştırabilir. 'kasaba' seçilmeli. 'şehir' geçen mealler girdide yok; değişiklik yazılmadı, ümmü'l-qurâ gibi kalıplar ayrıca denetlenmeli.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "'qatta'nâ' / 'uqatti'a'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Fiziksel kesme (el-ayak kesme) 'kes-', topluluğu bölüklere ayırma 'ayır-'; anlam farkı gerçek.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qavm'": {
+  "karar": "birlestir",
+  "secim": "kavim",
+  "gerekce": "Aynı kalıp 'el-qavme'l-fâsiqîn' 5:108'de 'fâsık kavim', 61:5'te 'fâsıklar topluluğu'. 'kavim'de birleştir. 49:11 (erkek topluluğu / kadınlar karşıtlığı) 'topluluk' bağlam istisnası olarak kalabilir.",
+  "degisiklik": [
+   {
+    "ayet": "61:5",
+    "eski": "fâsıklar topluluğunu",
+    "yeni": "fâsık kavmi"
+   }
+  ],
+  "emin": true
+ },
+ "'qul' / 'qultum' / 'qâla' / 'qâle' / 'qâlet' / 'qâlû' / 'qîle' / 'teqûlû' / 'yeqûlu' / 'yeqûlû' / 'yeqûlûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'de-' doğrudan söz açılışında, 'söyle-' sıfat-fiil/sıla içinde, 'denil-' edilgen; Türkçe dilbilgisinin gereği.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qul' / 'qultum' / 'qâla' / 'qâle' / 'qâlet' / 'qâlû' / 'teqûlû' / 'yeqûlu' / 'yeqûlû' / 'yeqûlûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'de-' söz açılışı, 'söyle-' mevsûl sılası; dilbilgisel ayrım.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qumtum' / 'yaqûmâni'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Namaza kalkma (5:6) ile 'yaqûmâni maqâmehumâ' = onların yerine geçme (5:107) deyimsel; bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'quvve'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'bi-quvve' (kitabı kuvvetle tutma) için 'sıkıca' zarf karşılığı; ad olarak 'kuvvet'. Bağlam.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'qâdir'": {
+  "karar": "birlestir",
+  "secim": "gücü yeten",
+  "gerekce": "'kadir' ve 'gücü yeten' aynı sıfat; qadîr de 'güç yetiren' ile veriliyor, Türkçe karşılıkta tutarlılık için 'gücü yeten'. Anahtarın kendi meali girdide yok; 6:65 meali başka öğeden görüldü, öneri temkinli.",
+  "degisiklik": [
+   {
+    "ayet": "6:65",
+    "eski": "tattırmaya kadirdir",
+    "yeni": "tattırmaya gücü yetendir"
+   }
+  ],
+  "emin": false
+ },
+ "'qîle lehum'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Aynı 'qîle lehum' kalıbı hikâyede çekimli fiil ('denmişti'), ad öbeği içinde sıfat-fiil ('denilen'); dilbilgisel.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ra'eyte' / 'ra'eytum' / 're'eyte' / 'terâ' / 'yerav' / 'yerev'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'gör-' asıl anlam; 'e-ra'eyte(kum)' soru deyimi 'bana haber verin' (6:46) anlamında; deyim karşılığı meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ra'eyte' / 'ra'eytum' / 'terâ' / 'yerav' / 'yerev'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'gör-' asıl anlam; 'e-ra'eyte(kum)' soru deyimi 'bana haber verin' (6:46) anlamında; deyim karşılığı meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ra'eyte' / 'terâ' / 'yerav' / 'yerev'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'gör-' asıl anlam; 'e-ra'eyte(kum)' soru deyimi 'bana haber verin' (6:46) anlamında; deyim karşılığı meşru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'radiya' / 'radîtu' / 'radû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'radiya ʿan' = razı ol- (5:119, 98:8 eş); 5:3 'radîtu lekum ... dînen' = seçip beğenme; yapı farkı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'rahime' / 'turhamûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Edilgen 'turhamûn' tüm görülen meallerde tutarlı 'merhamet olun-'; etken 'rahmet et-' aynı kökü açık tutuyor, Türkçe deyim gereği.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'razaqa' / 'rzuq'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Haber kipinde 'rızık olarak ver-', dua emrinde 'rızıklandır-' (5:114); aynı kök görünür, bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ricâl'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'adam' genel, kadınlarla karşıtlıkta 'erkek'; cinsiyet vurgusu bağlamdan geliyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'semi'nâ' / 'semi'û' / 'sme'û'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'işit-' işitme/kabul beyanı; 5:108 'isme'û' emir kipinde dinleyip itaat etme anlamında 'dinle-' doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'skun' / 'skunû' / 'yeskune'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'otur-' yurt edinme/yerleşme (uskunû), 'ısınıp yatış-' (sekene ilâ) huzur bulma; iki ayrı yapı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'stecâbe' / 'stecîbû'": {
+  "karar": "birlestir",
+  "secim": "'karşılık ver-'",
+  "gerekce": "Aynı istecâbe fiili; 'icabet et-' teknik terim okura ayrı kavram izlenimi veriyor, 8:9 ile 8:24 arasındaki karşılıklılık (Allah karşılık verir / siz de karşılık verin) kayboluyor.",
+  "degisiklik": [
+   {
+    "ayet": "8:24",
+    "eski": "icabet edin",
+    "yeni": "karşılık verin"
+   }
+  ],
+  "emin": true
+ },
+ "'stehaqqa' / 'stehaqqâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "5:107'de iki ayrı yapı: 'istehaqqâ ismen' (günahı hak etmek) ve 'istehaqqa aleyhim' (aleyhlerine hak iddia edilmek).",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'sâ'e' / 'tesu''": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'sâ'e' yerme fiili ('ne kötü'), 'tesu'kum' geçişli fiil ('üz-'); işlev farklı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'sû''": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "İsim ('kötülük') ve sıfat/tamlama ('kötü') kullanımı; aynı anlam, dilbilgisel uyum.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ta'dil' / 'ya'dilûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Üç ayrı anlam: 6:1/6:150 'bi-rabbihim ya'dilûn' denk tutmak, 6:70 'ta'dil kulle adl' fidye ödemek, 7:159/181 'bihî ya'dilûn' adaletle davranmak.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ta'tedû' / 'ya'tedû'": {
+  "karar": "birlestir",
+  "secim": "'sınırı aş-'",
+  "gerekce": "Aynı i'tedâ fiili; 5:87 ve 2:190 emsaline göre 5:2'deki 'aşırı git-' tek karşılığa çekilmeli.",
+  "degisiklik": [
+   {
+    "ayet": "5:2",
+    "eski": "aşırı gitmeye",
+    "yeni": "sınırı aşmaya"
+   }
+  ],
+  "emin": true
+ },
+ "'ta'âm'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'yemek'/'yiyecek' eş anlamlı, bağlama göre doğal Türkçe seçim; kavram ayrımı izlenimi yok.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'tayyibe'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Nesne/rızık bağlamında 'temiz (şeyler)', söz/hayat nitelemesinde 'iyi'; bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ted'ûn' / 'ted'ûne' / 'yed'ûne'": {
+  "karar": "birlestir",
+  "secim": "'çağır-' (Allah'tan başkasına); Rabbe yönelişte 'dua et-'",
+  "gerekce": "Aynı 'Allah'ı bırakıp/Allah'tan başka ted'ûne' yapısı 7:194'te 'çağır-', 6:56, 6:108, 7:37'de 'dua et-' verilmiş; putlara yönelişte 'çağır-'a çekildi. Rabbe yönelişte (6:52) 'dua et-' meşru kalır; 4:117 'yalvar-' kayıtta yok, dokunulmadı.",
+  "degisiklik": [
+   {
+    "ayet": "6:56",
+    "eski": "dua ettiklerinize",
+    "yeni": "çağırdıklarınıza"
+   },
+   {
+    "ayet": "6:108",
+    "eski": "dua ettiklerine",
+    "yeni": "çağırdıklarına"
+   },
+   {
+    "ayet": "7:37",
+    "eski": "dua etmekte olduklarınız",
+    "yeni": "çağırmakta olduklarınız"
+   }
+  ],
+  "emin": true
+ },
+ "'tetezekkerûn' / 'tezekkerûn' / 'yezzekkerûn'": {
+  "karar": "birlestir",
+  "secim": "'öğüt al-'",
+  "gerekce": "Tezekkür tek kavram; 'düşün-' tefekkür (fkr) karşılığıyla çakışma riski taşıdığı ve kökün anlamı öğüt alma/hatırına getirme olduğu için 'öğüt al-'a çekildi (6:126 zaten öyle). 8:57 'ibret al-' ve 56:62 'düşünüp öğüt al-' ikilemesi de tekleşti.",
+  "degisiklik": [
+   {
+    "ayet": "6:80",
+    "eski": "Düşünmez misiniz?",
+    "yeni": "Öğüt almaz mısınız?"
+   },
+   {
+    "ayet": "6:152",
+    "eski": "ola ki düşünürsünüz",
+    "yeni": "ola ki öğüt alırsınız"
+   },
+   {
+    "ayet": "7:3",
+    "eski": "Pek az düşünüyorsunuz",
+    "yeni": "Pek az öğüt alıyorsunuz"
+   },
+   {
+    "ayet": "7:26",
+    "eski": "umulur ki düşünürler",
+    "yeni": "umulur ki öğüt alırlar"
+   },
+   {
+    "ayet": "7:57",
+    "eski": "ola ki düşünürsünüz",
+    "yeni": "ola ki öğüt alırsınız"
+   },
+   {
+    "ayet": "7:130",
+    "eski": "ola ki düşünürler",
+    "yeni": "ola ki öğüt alırlar"
+   },
+   {
+    "ayet": "8:57",
+    "eski": "ola ki ibret alırlar",
+    "yeni": "ola ki öğüt alırlar"
+   },
+   {
+    "ayet": "37:155",
+    "eski": "Hiç düşünmüyor musunuz?",
+    "yeni": "Hiç öğüt almıyor musunuz?"
+   },
+   {
+    "ayet": "56:62",
+    "eski": "düşünüp öğüt almanız",
+    "yeni": "öğüt almanız"
+   }
+  ],
+  "emin": true
+ },
+ "'tetezekkerûn' / 'yezzekkerûn'": {
+  "karar": "birlestir",
+  "secim": "'öğüt al-'",
+  "gerekce": "Bir önceki 'tetezekkerûn' / 'tezekkerûn' / 'yezzekkerûn' anahtarıyla aynı karar ('öğüt al-'); meal değişiklikleri (6:80, 7:26, 7:130, 8:57) orada verildi, çift uygulanmasın diye burada tekrarlanmadı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'teveffe' / 'yeteveffevne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'canını al-' ve 'vefat ettir-' Türkçede eş anlamlı yerleşik karşılıklar; meal verilmediği için değişiklik önerilmedi.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'tevellev' / 'yetevelle' / 'yetevellev' / 'yetevellevne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Tevellâ nesneyle ('onları velî edinmek') ve nesnesiz ('yüz çevirmek') iki ayrı anlam; 5:92 'yüz çevir-' doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'tevellâ' / 'yetevelle'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "V. bab iki anlam (velilik/yönelme ve yüz çevirme) bağlamdan; 53:29/33 'arka çevir-' a'raḍa ('yüz çevir') ile ayrım için, 70:17 adbara/tevellâ çifti de ayrılmış.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'tezekkerû' / 'tezekkerûn' / 'yezzekkerûn'": {
+  "karar": "birlestir",
+  "secim": "'öğüt al-'; 7:201 'hatırla-'",
+  "gerekce": "'tetezekkerûn' / 'tezekkerûn' / 'yezzekkerûn' anahtarıyla aynı karar ('öğüt al-'); değişiklikler orada. 7:201 'tezekkerû' (şeytan dokununca Allah'ı anma) bağlamında 'hatırla-' meşru kalır.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'teziru' / 'yezirûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "6:31'de 'yahmilûn' zaten 'taşı-' olduğu için 'yezirûn' 'yüklen-'; 6:164 'teziru vâziratun' kalıbında 'taşı-'. Ayrım yerinde.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'tunfiqû' / 'yunfiqûn' / 'yunfiqûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:3/8:60 Allah yolunda infak, 8:36 inkârcıların mal harcaması; Türkçe 'infak' hayır çağrışımı taşıdığından 8:36'da 'harca-' doğal. Ancak Arapça aynı fiili 8:36 ve 8:60'ta karşıt amaçlarla kullanıyor; bu paralellik okura görünmüyor, kullanıcı değerlendirmeli.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "'tuzlemûn' / 'zalemû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:25 etken 'zalemû' → 'zulmedenler', 8:60 edilgen 'lâ tuzlemûn' → 'haksızlığa uğratılmazsınız' (2:272 emsaliyle eş); çatı farkı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'veqa'a'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'veqa'a aleyhim' (bela/öfke) 'düş-', soyut olayda (hak) 'gerçekleş-'; bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'verisu' / 'yerisûne'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "İsim ('vâris olan') ve fiil ('miras al-') kullanımı; aynı kavram, dilbilgisel uyum.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'xalefe' / 'xaleftum' / 'xluf'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'xalefe min ba'dihim xalfun' 'arkalarından nesil geldi', 'uxlufnî'/'xaleftumûnî' 'yerime geç-'; yapı farkı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'xalf'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'xalf' 7:169'da 'nesil' (ardıl kuşak), 7:17 vb. 'arka' (mekân); iki ayrı anlam.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'xuzû' / 'ye'xuze'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ahaze' nesneyi almak (ziynet, silah, tedbir) ve azabın kavmi 'yakala-'ması bağlamdan; 'xuzû bi-quvve' 'sıkıca tutun' kalıp karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'yaqussûne' / 'yequssu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'kassa' ayetleri anlatmak (6:130, 7:35) ile hakkı bildirmek/söylemek (6:57) bağlam farkı; görülen meallerde tutarlı 'anlat-'.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'yağlibû' / 'yuğlebûn'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Etken (8:65-66 'üstün gel-') ve edilgen (8:36 'yuğlebûn' → 'yenil-') çatı farkı; Türkçede edilgen 'üstün gelinecekler' yerine 'yenil-' doğru anlamı veriyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ye'tiye' / 'ye'tî' / 'ye'tû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'etâ' yalın 'gel-', 'bi' ile geçişli 'getir-' (5:108, 5:52, 2:258, 40:78); dilbilgisel zorunluluk.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'yeb'ase' / 'yeb'asu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'be'ase' gönder- (azap, elçi; 6:65), dirilt- (ölüm sonrası), uyandır- (uykudan, 6:60) — fiilin bağlama göre üç ayrı gerçek anlamı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'yeb'asu'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'yeb'asu' uykudan uyandırma (6:60) ve ölümden diriltme (6:36) bağlam farkı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'yed'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'yed' tek başına 'el'; 'beyne yedeyhi' kalıbı 'önündeki' / 'kaddemet eydî' 'elleriyle önden gönderdikleri' — kalıp karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'yehdî'": {
+  "karar": "birlestir",
+  "secim": "ilet-",
+  "gerekce": "Aynı 'lâ yehdî'l-kavme'l-…' kalıbı 2:258'de 'doğru yola iletmez', 5:108'de 'yol göstermez' verilmiş; diğer bütün 'yehdî' geçişleri 'ilet-'. Tek karşılık 'ilet-'.",
+  "degisiklik": [
+   {
+    "ayet": "5:108",
+    "eski": "fâsık kavme yol göstermez",
+    "yeni": "fâsık kavmi doğru yola iletmez"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minunne' / 'yu'minû' / 'yu'minûn' / 'yu'minûne' / 'âmene' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "6:12",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:20",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:25",
+    "eski": "ona inanmazlar",
+    "yeni": "ona iman etmezler"
+   },
+   {
+    "ayet": "6:99",
+    "eski": "inanan bir kavim",
+    "yeni": "iman eden bir kavim"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "mutlaka inanacaklarına",
+    "yeni": "mutlaka iman edeceklerine"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "inanmayacaklarını",
+    "yeni": "iman etmeyeceklerini"
+   },
+   {
+    "ayet": "6:110",
+    "eski": "evvelce inanmadıkları",
+    "yeni": "evvelce iman etmedikleri"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minû' / 'yu'minûn' / 'yu'minûne' / 'âmene'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "6:12",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:20",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:25",
+    "eski": "ona inanmazlar",
+    "yeni": "ona iman etmezler"
+   },
+   {
+    "ayet": "6:99",
+    "eski": "inanan bir kavim",
+    "yeni": "iman eden bir kavim"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "mutlaka inanacaklarına",
+    "yeni": "mutlaka iman edeceklerine"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "inanmayacaklarını",
+    "yeni": "iman etmeyeceklerini"
+   },
+   {
+    "ayet": "6:110",
+    "eski": "evvelce inanmadıkları",
+    "yeni": "evvelce iman etmedikleri"
+   },
+   {
+    "ayet": "6:113",
+    "eski": "Âhirete inanmayanların",
+    "yeni": "Âhirete iman etmeyenlerin"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minû' / 'yu'minûn' / 'yu'minûne' / 'âmene' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "6:12",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:20",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:25",
+    "eski": "ona inanmazlar",
+    "yeni": "ona iman etmezler"
+   },
+   {
+    "ayet": "6:99",
+    "eski": "inanan bir kavim",
+    "yeni": "iman eden bir kavim"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "mutlaka inanacaklarına",
+    "yeni": "mutlaka iman edeceklerine"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "inanmayacaklarını",
+    "yeni": "iman etmeyeceklerini"
+   },
+   {
+    "ayet": "6:110",
+    "eski": "evvelce inanmadıkları",
+    "yeni": "evvelce iman etmedikleri"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minû' / 'yu'minûn' / 'âmene'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "6:12",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:20",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "6:25",
+    "eski": "ona inanmazlar",
+    "yeni": "ona iman etmezler"
+   },
+   {
+    "ayet": "6:99",
+    "eski": "inanan bir kavim",
+    "yeni": "iman eden bir kavim"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "mutlaka inanacaklarına",
+    "yeni": "mutlaka iman edeceklerine"
+   },
+   {
+    "ayet": "6:109",
+    "eski": "inanmayacaklarını",
+    "yeni": "iman etmeyeceklerini"
+   },
+   {
+    "ayet": "6:110",
+    "eski": "evvelce inanmadıkları",
+    "yeni": "evvelce iman etmedikleri"
+   },
+   {
+    "ayet": "6:125",
+    "eski": "inanmayanların üzerine",
+    "yeni": "iman etmeyenlerin üzerine"
+   },
+   {
+    "ayet": "6:154",
+    "eski": "kavuşacaklarına inanırlar",
+    "yeni": "kavuşacaklarına iman ederler"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minû' / 'yu'minûn' / 'âmene' / 'âmennâ' / 'âmentum' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "7:27",
+    "eski": "inanmayanlara dostlar",
+    "yeni": "iman etmeyenlere dostlar"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minû' / 'yu'minûn' / 'âmene' / 'âmentum' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "7:27",
+    "eski": "inanmayanlara dostlar",
+    "yeni": "iman etmeyenlere dostlar"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minûn' / 'âmene' / 'âmentum' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "7:27",
+    "eski": "inanmayanlara dostlar",
+    "yeni": "iman etmeyenlere dostlar"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minûn' / 'âmene' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "7:27",
+    "eski": "inanmayanlara dostlar",
+    "yeni": "iman etmeyenlere dostlar"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minûn' / 'âmentum' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "4:46",
+    "eski": "azı dışında inanmazlar",
+    "yeni": "azı dışında iman etmezler"
+   },
+   {
+    "ayet": "4:155",
+    "eski": "azı dışında inanmazlar",
+    "yeni": "azı dışında iman etmezler"
+   },
+   {
+    "ayet": "8:55",
+    "eski": "onlar inanmazlar.",
+    "yeni": "onlar iman etmezler."
+   },
+   {
+    "ayet": "8:20",
+    "eski": "Ey inananlar!",
+    "yeni": "Ey iman edenler!"
+   },
+   {
+    "ayet": "8:24",
+    "eski": "Ey inananlar!",
+    "yeni": "Ey iman edenler!"
+   },
+   {
+    "ayet": "8:27",
+    "eski": "Ey inananlar!",
+    "yeni": "Ey iman edenler!"
+   },
+   {
+    "ayet": "8:29",
+    "eski": "Ey inananlar!",
+    "yeni": "Ey iman edenler!"
+   }
+  ],
+  "emin": true
+ },
+ "'yu'minûn' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı âmene/yu'minu fiili 'iman et-' ve 'inan-' ile verilmiş; olumsuz/geniş zamanda 'inan-', geçmiş/sıfat-fiilde 'iman et-' dağılımı okura iki ayrı kavram izlenimi veriyor (8:15 'Ey iman edenler' / 8:20 'Ey inananlar'). Kavram terimi 'iman et-' seçildi. 2:75 'size inanacaklarını' (âmene li-: birine inanmak/güvenmek) bağlam istisnası olarak bırakıldı.",
+  "degisiklik": [
+   {
+    "ayet": "7:27",
+    "eski": "inanmayanlara dostlar",
+    "yeni": "iman etmeyenlere dostlar"
+   },
+   {
+    "ayet": "7:156",
+    "eski": "âyetlerimize inananlara",
+    "yeni": "âyetlerimize iman edenlere"
+   }
+  ],
+  "emin": true
+ },
+ "'yuhiqqa'l-haqqa'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Aynı 'en yuhiqqa'l-haqqa' yapısının mastar / isim-fiil ile cümle içi uyarlanması; anlam aynı, kelime aynı ('gerçekleştir-').",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'yunfiqûn' / 'yunfiqûne'": {
+  "karar": "birlestir",
+  "secim": "harca-",
+  "gerekce": "'enfeqa' 8:3'te 'infak et-', 8:36 ve inananların harcamasını anlatan 2:261-274, 3:134'te 'harca-'; 'infak' ayrı bir kavram izlenimi veriyor, ayrım inanan/inkârcı çizgisini de tutmuyor. Tek karşılık 'harca-'.",
+  "degisiklik": [
+   {
+    "ayet": "8:3",
+    "eski": "rızıktan infak ederler",
+    "yeni": "rızıktan harcarlar"
+   }
+  ],
+  "emin": true
+ },
+ "'yûha' / 'yûhâ' / 'yûhî' / 'yûhûne' / 'ûhiye'": {
+  "karar": "birlestir",
+  "secim": "vahyedil- (6:112 'fısılda-' bağlam olarak kalır)",
+  "gerekce": "'vahyedil-' ve 'vahyolun-' aynı edilgen 'ûhiye/yûhâ' için eş karşılık; tek biçim 'vahyedil-' seçildi. 6:112 şeytanların birbirine 'fısılda-'ması bağlam karşılığı olarak kalır (etken 8:12 'vahyediyordu' korunur).",
+  "degisiklik": [
+   {
+    "ayet": "6:19",
+    "eski": "vahyolundu",
+    "yeni": "vahyedildi"
+   },
+   {
+    "ayet": "6:50",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   },
+   {
+    "ayet": "6:106",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   },
+   {
+    "ayet": "7:203",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   }
+  ],
+  "emin": true
+ },
+ "'yûha' / 'yûhâ' / 'yûhî' / 'ûhiye'": {
+  "karar": "birlestir",
+  "secim": "vahyedil- (6:112 'fısılda-' bağlam olarak kalır)",
+  "gerekce": "'vahyedil-' ve 'vahyolun-' aynı edilgen 'ûhiye/yûhâ' için eş karşılık; tek biçim 'vahyedil-' seçildi. 6:112 şeytanların birbirine 'fısılda-'ması bağlam karşılığı olarak kalır (etken 8:12 'vahyediyordu' korunur).",
+  "degisiklik": [
+   {
+    "ayet": "6:19",
+    "eski": "vahyolundu",
+    "yeni": "vahyedildi"
+   },
+   {
+    "ayet": "6:50",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   },
+   {
+    "ayet": "6:106",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   },
+   {
+    "ayet": "7:203",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   }
+  ],
+  "emin": true
+ },
+ "'yûha' / 'yûhâ' / 'ûhiye'": {
+  "karar": "birlestir",
+  "secim": "vahyedil- (6:112 'fısılda-' bağlam olarak kalır)",
+  "gerekce": "'vahyedil-' ve 'vahyolun-' aynı edilgen 'ûhiye/yûhâ' için eş karşılık; tek biçim 'vahyedil-' seçildi. 6:112 şeytanların birbirine 'fısılda-'ması bağlam karşılığı olarak kalır (etken 8:12 'vahyediyordu' korunur).",
+  "degisiklik": [
+   {
+    "ayet": "6:19",
+    "eski": "vahyolundu",
+    "yeni": "vahyedildi"
+   },
+   {
+    "ayet": "6:50",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   },
+   {
+    "ayet": "6:106",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   },
+   {
+    "ayet": "7:203",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   },
+   {
+    "ayet": "43:43",
+    "eski": "vahyolunana",
+    "yeni": "vahyedilene"
+   }
+  ],
+  "emin": true
+ },
+ "'yûrisu' / 'ûristumû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'evrese' (miras kıl-/bırak-) etken ve edilgen (ûristumû) çatıya göre uyarlanmış; meal görülmediği için değişiklik yok.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "'zeyyene' / 'zeyyennâ'": {
+  "karar": "birlestir",
+  "secim": "süslü göster-",
+  "gerekce": "Aynı 'zeyyene' fiili 6:108'de (özne Allah) 'süsledik', 6:43, 6:137, 8:48'de (özne şeytan/ortaklar) 'süslü göster-'; özneye göre farklı karşılık metne olmayan bir ayrım ekliyor. Tek karşılık 'süslü göster-'.",
+  "degisiklik": [
+   {
+    "ayet": "6:108",
+    "eski": "kendi amelini süsledik",
+    "yeni": "kendi amelini süslü gösterdik"
+   }
+  ],
+  "emin": true
+ },
+ "'zeyyene' / 'zeyyennâ' / 'zuyyine'": {
+  "karar": "birlestir",
+  "secim": "süslü göster-",
+  "gerekce": "zeyyene li- hep 'çekici/güzel göstermek' anlamında; 'süsle-' okura gerçek süsleme (bezeme) gibi ayrı kavram düşündürür. Çoğunluk karşılığı 'süslü göster-'.",
+  "degisiklik": [
+   {
+    "ayet": "6:108",
+    "eski": "amelini süsledik",
+    "yeni": "amelini süslü gösterdik"
+   },
+   {
+    "ayet": "2:212",
+    "eski": "dünya hayatı süslendi",
+    "yeni": "dünya hayatı süslü gösterildi"
+   },
+   {
+    "ayet": "3:14",
+    "eski": "sevgi süslendi",
+    "yeni": "sevgi süslü gösterildi"
+   }
+  ],
+  "emin": true
+ },
+ "'zikrâ'": {
+  "karar": "birlestir",
+  "secim": "hatırlatma (6:68 'hatırladıktan sonra' gibi fiilimsi bağlamda 'hatırlama' meşru)",
+  "gerekce": "'hatırlama'/'hatırlatma' ayrımı bağlamdan (meşru). Ancak aynı 'zikrâ' 38:43, 40:54, 77:5'te 'öğüt' verilmiş; 'öğüt' mev'ize karşılığıyla karışır, okur ayrı kavram sanar. 2:200 'zikr' (anış) bu lemma değil, dokunulmadı.",
+  "degisiklik": [
+   {
+    "ayet": "38:43",
+    "eski": "bir öğüt olarak",
+    "yeni": "bir hatırlatma olarak"
+   },
+   {
+    "ayet": "40:54",
+    "eski": "bir öğüt olarak",
+    "yeni": "bir hatırlatma olarak"
+   },
+   {
+    "ayet": "77:5",
+    "eski": "öğüt bırakanlara",
+    "yeni": "hatırlatma bırakanlara"
+   }
+  ],
+  "emin": false
+ },
+ "'zkur' / 'zkurû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Allah'ı anma emri 'an-', nimet/geçmişi hatırlama emri 'hatırla-'; nesneye göre bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'zkuru' / 'zkurû' / 'zukira'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:2 edilgen 'anıl-', 8:26 geçmişi 'hatırla-', 8:45 Allah'ı 'an-'; her biri bağlama doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'zkurû'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Anma (Allah'ı) / hatırlama (nimet, geçmiş olay) nesneye bağlı bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'zkurû' / 'zukira'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "8:2 'anıl-' (Allah'ın adı anılması), 8:26 'hatırla-' (geçmiş durum); bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'âbâ''": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Soy/gelenek bağlamında 'ata', miras ve aile bağlamında 'baba'; Türkçede doğru ayrım.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'âmentum' / 'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "Aynı hitap ('yâ eyyuhellezîne âmenû') 8:15/8:45'te 'Ey iman edenler', 8:20/4:59/47:33'te 'Ey inananlar'; okur iki ayrı topluluk/kavram sanabilir. Değişiklik 4:59 ve 47:33'e de uygulanınca 8:20 alıntı bayt eşliği korunur. 'âmenû' anahtarı aynı değişiklikleri paylaşır (orada tekrar yazılmadı, çift uygulama olmasın).",
+  "degisiklik": [
+   {
+    "ayet": "8:20",
+    "eski": "Ey inananlar!",
+    "yeni": "Ey iman edenler!"
+   },
+   {
+    "ayet": "47:33",
+    "eski": "Ey inananlar!",
+    "yeni": "Ey iman edenler!"
+   },
+   {
+    "ayet": "4:59",
+    "eski": "Ey inananlar,",
+    "yeni": "Ey iman edenler,"
+   },
+   {
+    "ayet": "4:59",
+    "eski": "gününe inanıyorsanız",
+    "yeni": "gününe iman ediyorsanız"
+   }
+  ],
+  "emin": true
+ },
+ "'âmenû'": {
+  "karar": "birlestir",
+  "secim": "iman et-",
+  "gerekce": "'âmentum' / 'âmenû' anahtarıyla aynı çakışma; değişiklikler (8:20, 47:33, 4:59) orada listelendi, çift uygulanmasın diye burada boş.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'âxar'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'başka' (5:106-107 başka iki kişi) ile 'öteki' (karşıtlı ikili) bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'âxir'": {
+  "karar": "birlestir",
+  "secim": "ahiret (yazım birliği); 'sonraki' kuşak anlamında meşru",
+  "gerekce": "'ahiret'/'âhiret' aynı kelimenin iki yazımı; tek yazıma indirilmeli (girdideki meallerde çoğunluk 'ahiret': 4:59, 6:150). 5:114 'sonrakilerimiz' kuşak anlamı, doğru.",
+  "degisiklik": [
+   {
+    "ayet": "2:200",
+    "eski": "âhirette",
+    "yeni": "ahirette"
+   }
+  ],
+  "emin": true
+ },
+ "'ğayr'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'başka' / 'olmaksızın' / '-sız' / 'olmayan' / 'haksız' — ğayr'ın edat ve sıfat işlevleri; 5:106 'sizden olmayan' doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'ğıll'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "Tekil ğıll 'kin' (7:43), çoğul ağlâl 'zincir' (7:157); anlamlar gerçekten ayrı, ayrım doğru.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'şehidnâ' / 'şehidû'": {
+  "karar": "birlestir",
+  "secim": "şahitlik et-",
+  "gerekce": "Aynı fiil 6:130'da 'şahitlik ettik', 7:172'de 'şahit olduk'; 'şahit ol-' Türkçede 'görmek, tanık olmak' da anlatır, ikrar/tanıklık anlamı 'şahitlik et-' ile net. 4:15'teki 'tanık/tanıklık' aynı kökün ikinci karşılığı, 'şahit' ile birleştirildi.",
+  "degisiklik": [
+   {
+    "ayet": "7:172",
+    "eski": "Evet, şahit olduk.",
+    "yeni": "Evet, şahitlik ettik."
+   },
+   {
+    "ayet": "4:15",
+    "eski": "dört tanık getirin",
+    "yeni": "dört şahit getirin"
+   },
+   {
+    "ayet": "4:15",
+    "eski": "Tanıklık ederlerse",
+    "yeni": "Şahitlik ederlerse"
+   }
+  ],
+  "emin": true
+ },
+ "'şehâde'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'ğayb ve şehâde' karşıtlığında 'görünen', tanıklık bağlamında 'şahitlik'; anlam farkı gerçek.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "'şehîd'": {
+  "karar": "birlestir",
+  "secim": "şahit",
+  "gerekce": "Aynı 'şehîd' 5:117'de 'şahit', 50:21 ve 85:9'da 'tanık'; aynı sıfat (85:9 ile 5:117 'her şeye şahit/tanık' birebir aynı ifade) iki kelimeyle verilmiş.",
+  "degisiklik": [
+   {
+    "ayet": "50:21",
+    "eski": "bir tanıkla",
+    "yeni": "bir şahitle"
+   },
+   {
+    "ayet": "85:9",
+    "eski": "her şeye tanıktır",
+    "yeni": "her şeye şahittir"
+   }
+  ],
+  "emin": true
+ },
+ "'şî'a'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "İsim 'bölük' (6:159), hâl 'gruplar hâlinde' (6:65); sözdizimsel bağlam karşılığı.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "bırak- — 'elqâ' / 'terake'": {
+  "karar": "ayir",
+  "secim": "terake → 'bırak-'; elqâ → 'at-' / 'bırak-' yerine bağlamda 'sun-' (selam/barış), 'ilet-' (kelime)",
+  "gerekce": "terake miras bırakma/geride bırakma (4:11, 4:12, 4:176, 2:180, 2:248 doğru). elqâ 'atmak, yöneltmek' anlamlı ayrı lemma; 'bırak-' ile verilince terake ile karışır. elqâ'lı ayetlerin meali girdide yok, değişiklik yazılmadı.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "erkek — 'ricâl' / 'zeker'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "ricâl/nisâ 'erkekler/kadınlar', zeker/unsâ 'erkek/dişi' çiftleriyle karşıtı zaten ayırt ediyor; Türkçede 'erkek' ikisi için de doğal, ayrı karşılık zorlama olur.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "göster- — 'erâ' / 'hedâ'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "hedâ bileşik 'yol göster-' (7:30), erâ yalın 'göster-'; bileşik biçim ayrımı zaten koruyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "iste- — 'erâde' / 'se'ele'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "erâde 'iste-' (dilemek), se'ele talep anlamında '-dan iste-', soru anlamında 'sor-' (70:1); Türkçe 'iste-' çatı/ekle ayrışıyor, okuru yanıltmıyor.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "söyle- / de- — 'qavl' masdarı": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "'söyle-' ve 'de-' Türkçede aynı fiilin sözdizimsel varyantları (alıntı öncesi 'de-', nesneli 'söyle-'); ayrı kavram algısı doğurmaz.",
+  "degisiklik": [],
+  "emin": true
+ },
+ "söz — 'qavl' / 'hadîs'": {
+  "karar": "meşru",
+  "secim": "",
+  "gerekce": "hadîs 'söz/haber' ile qavl 'söz' çoğu bağlamda örtüşüyor; ayrı karşılık (ör. 'haber') bazı ayetlerde zorlama olur. Meal görülmedi; ayırma ihtiyacı tam okumada yeniden değerlendirilmeli.",
+  "degisiklik": [],
+  "emin": false
+ },
+ "yol — 'sebîl' / 'tarîq' / 'sırât'": {
+  "karar": "ayir",
+  "secim": "sebîl → 'yol'; sırât → 'sırat' (mustakîm ile 'dosdoğru sırat'); tarîq → 'yol' (seyrek, sebîl ile anlamca eş)",
+  "gerekce": "sırât Kur'an'da terimleşmiş ana yol kavramı; sebîl ile aynı 'yol' kelimesi bu ayrımı siler (talimattaki örnek). tarîq ile sebîl arasında anlam farkı küçük. Girdide meal yok, değişiklik yazılmadı.",
+  "degisiklik": [],
+  "emin": false
+ }
+}
