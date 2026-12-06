@@ -45,7 +45,7 @@ bir kısmı karara (K) bağlıdır.
 - ~~مأي gloss ('ne zaman' → yüz).~~ TAMAM (md. 52b).
 - ~~gloss_gecis özel ad iskeleti çakışması~~ → O10 (md. 52c).
 - ~~6:165 söz sınırı~~ söz dışı kesinleşti (md. 52d).
-- A1'de mecrur ilgi zamiri ('bi'llezîne' / 'li'llezîne') yazılır mı — devir_3_179 md. 3.
+- ~~A1'de mecrur ilgi zamiri~~ → O11 (md. 52e).
 - A4 kapalı listesinde 'sûre kapanışı' etiketi (sûre 8'de kullanıldı; eski sûre sonlarına işlenmedi) — devir_3_200 md. 8.
 - Yakın okuma incelemeleri: `yamalar/inceleme_4_34_darb`, `yamalar/inceleme_4_36_dizi` — devir_4_70 md. 5.
 - 4:171 'elqâ' karşılığı, 've kelimetuhû' morph REM / NOM gerilimi; 'zebûr' özel ad / cins isim; 'esbât',
@@ -93,6 +93,8 @@ kabul edilmez.
   karşılaştırılır; مأي türünden (karşılık hiçbir lemmayı karşılamıyor) hatalar listelenir, düzeltmeler `kok_gloss_duzeltme.json`'a.
 - **O10. gloss_gecis token tabanlı onarım** (karar 2026-12-06, md. 52c). Harekesiz iskelet eşleşmesi yerine morph token konumu;
   yeni alan adıyla; türkçe denetimi aynı ölçüte. Sınama kümesi: Hâmân, رين, 71:23 put adları, لهم (24 alan).
+- **O11. 'Mecrur ilgi aktörü' alanı** (karar 2026-12-06, md. 52e). ARIZA 'aktör / ad' notları + morph (P + REL + ilgi cümlesi
+  fiili; izafetle mecrur 'X-u'llezîne') ile türetilir; A1 değişmez; aktör sayımları iki sürümle raporlanır.
 
 ---
 

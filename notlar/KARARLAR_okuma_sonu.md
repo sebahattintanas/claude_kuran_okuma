@@ -696,4 +696,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       رين 83 geçişi, 71:23 ودد/سوع, لهم 24 alan / 27 anma) onarımın sınama kümesidir; onarım bunların hepsini ayıklamadan kabul edilmez.
     - **(d) 6:165 söz sınırı — kullanıcı: "A".** Söz dışı, kesinleşti (2026-11-24 'okuma sonunda değerlendirilir' kaydı kapandı).
       Gerekçe: 'rabbeke' (2MS) muhatap kayması — 'qul' sözü 6:164 sonunda kapanır; baştaki 've' morph CONJ. Kayıt değişmez.
+    - **(e) A1'de mecrur ilgi zamiri — kullanıcı: "C".** A1 değişmez (okuma kuralı ve donmuş satırlar korunur). Ayrı alan 'mecrur ilgi
+      aktörü' açılır: ARIZA 'aktör / ad' notlarından ve morfolojiden (P + REL + ilgi cümlesi fiili; izafetle mecrur 'X-u'llezîne') toplu
+      türetilir (O11). Aktör sayımlarında iki sürüm raporlanır: yalnız A1 ve A1 + mecrur ilgi aktörü.
 
