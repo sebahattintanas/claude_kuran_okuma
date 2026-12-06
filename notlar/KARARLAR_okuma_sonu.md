@@ -667,3 +667,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       've'nin morfoloji etiketine (REM / CONJ) bakmaz; iki karar 'ilahi' kalır.
     - **(i) 100:7 'şehîd' sınır vakası — kullanıcı: "A".** 'degil' kalır (gönderge insan; sözdizimsel paralellik gerekçesi onaylandı).
     K1 TAMAM.
+
+51. **K2 — çıpa (2026-12-06; tek tek).** Kayıtlar toplu eşitleme evresinde işlenir; şimdilik bu defterde.
+    - **(a) Teşbih içindeki süreç: 48:29, 57:20 (L4 adayı, mesel içinde) — kullanıcı: "C".** L4 kalır, 'teşbih' bayrağı eklenir; çıpa eşiği
+      kararında (O6) teşbih içi L4'ler ayrı sayılır ve raporlanır.
