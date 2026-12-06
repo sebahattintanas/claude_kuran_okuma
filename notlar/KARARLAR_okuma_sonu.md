@@ -516,3 +516,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     SHA-256 161febae1a6947dce2e89a56488aa0a674148ece21053f5ac5cbac600c39589b. Koşu: `cd calisma && python3 ek435_AC.py --kos` (tek koşu; P = 100.000 Ek A, 10.000 Ek C birincil). Ek B (K1-K3)
     1P turundan sonra. Koşudan sonra bağımsız denetim.
     - Koşu yapıldı (2026-12-05 20:12–20:17Z, 308 sn); sonuç `ONKAYIT_435_ek.md` §8.4. Denetim 20: KOŞU GEÇERLİ (yeniden üretim birebir); §8.4a düzeltmeleri.
+
+45. **Tanrısal 1P işaret turu — kapalı protokolün tanımsız noktaları (2026-12-06; `ONKAYIT_435_ek.md` §3 K1, §8.2; kullanıcı: "Devam").**
+    Betimleme (morfoloji): birinci şahıs bölütü 6.347 (1P 4.383 · 1S 1.964), 4.880 kelime, 2.277 ayet; ◈A alanı 3.719 ayette.
+    - **(a) "1P" kapsamı — kullanıcı: "A".** Birinci şahıs, tekil VE çoğul (ben / biz; bağımsız zamir, bitişik zamir, fiil şahıs eki).
