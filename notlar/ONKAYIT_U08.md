@@ -2,27 +2,28 @@
 
 ## §0 Durum
 
-**Durum:** TASLAK, sürüm 2 (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık noktası
-md. 66i–p ile (§11), sürüm 1'in 9 yeni açığı md. 66q ile (§12) kapandı. Sıra (md. 66, son bent): sürüm 2 → bağımsız denetçi → betik
-(yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3). §13'teki açıklar dondurmadan önce kapanmalıdır.
+**Durum:** SÜRÜM 3 — DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
+noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı; açık nokta kalmadı.
+Sıra (md. 66, son bent): sürüm 3 → bağımsız denetçi → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
 **Etiket:** T2 aday havuzu toplu testi (md. 56b); her aday global paydaya (1040) zaten sayılıdır, bu ön-kayıt paydayı değiştirmez.
 **Ana testler (md. 66i):** 7, 114, 509, 1018, 1042 — beş ana p. **427 ve 466:** ana testsiz, yalnız betimleme; raporda "koşulmadı";
 doğrulama yeri kontrol korpusu (md. 53d).
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–q.
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–r.
 md. 66c bu metnin yazarı tarafından içerik olarak KULLANILMADI (bkz. §6.0 ve aşağıdaki körlük notu).
 **Girdi belgeleri (yalnız belge; veri açılmadı):** `tablolar/t2_tur/kume/U.json` (U08) · `tablolar/t2_triyaj.json` (7, 114, 427, 466,
 509, 1018 uyum taslakları) · `tablolar/t2_t3_ekleri.json` (1042) · `bulgular/aday_bulgular.json` (yedi adayın keşif kayıtları; ayrıca 413) ·
 `betikler/defter.py` (yalnız `kafiye()` tanımı ve çağrı yeri, satır 51–60, 79–81, 100).
 **Öncelik kuralı:** Karar defteri, triyaj taslağından ve aday kaydından önce gelir. Taslakla karar çeliştiğinde karar uygulanır;
 fark ilgili bölümde "taslaktan fark" diye yazılır. Sürüm 0'daki [AÇIK-n] işaretleri (md. 66i–p) ve sürüm 1'deki [YENİ-n]
-işaretleri (md. 66q) ilgili karar maddesiyle değiştirildi; sürüm 2'de bulunan açıklar [S2-n] ile işaretlidir (§13).
+işaretleri (md. 66q) ve sürüm 2'deki [S2-n] işaretleri (md. 66r) ilgili karar maddesiyle değiştirildi.
 
 **Körlük notu (taslak yazarı, 2026-12-06).** Taslak yazarı (matematikçi ajanı) KARARLAR md. 65–66'yı tek bir satır aralığı
 komutuyla ekrana basarken md. 66(c) bendini de istemeden görüntüledi (talimat bu bendi okumamaktı). Bu bendin içeriği bu metnin
 hiçbir tanımında, eşiğinde ya da §11 eğiliminde kullanılmadı; 509 bölümündeki her tanım md. 66b, d, g, h ve uyum taslağından aynen
 aktarıldı. Olay md. 66i'den sonraki notta kayıtlı; dondurmadan önce denetçi 509 bölümünü md. 66 ile satır satır karşılaştırır.
-509'un körlük notu (md. 66c) yönetici tarafından §6.0'a eklendi; sürüm 2'yi hazırlayan yazar §6.0'ı okumadı ve değiştirmedi.
-Sürüm 1 ve 2 hazırlanırken md. 66(c) yeniden okunmadı; öteki altı adayın
+509'un körlük notu (md. 66c) yönetici tarafından §6.0'a eklendi; sürüm 2 ve 3'ü hazırlayan yazar §6.0'ı okumadı ve değiştirmedi (değişiklikler §6.0'ı açmayan betikle, bölümün parmak izi
+önce / sonra karşılaştırılarak yapıldı).
+Sürüm 1, 2 ve 3 hazırlanırken md. 66(c) yeniden okunmadı; öteki altı adayın
 istatistikleri yazar tarafından hesaplanmadı; hiçbir veri dosyası açılmadı.
 
 ---
@@ -75,8 +76,9 @@ bu kol betimlemedir), 114 (8), 1018 (35), 1042 (2; md. 66o). 427 ve 466'da ana t
 - Tohum (md. 66j-14): `numpy.random.default_rng([aday, sûre, kol])`; sûreler arası testte sûre = 0. Kol numaraları: **0 ana · 1 keşif sûresi
   içeride · 2 null duyarlılığı · 3 ham `kafiye()` · 4 ن/م ayrı · 5 n ≥ 10 · 6+ betimleme**. Bootstrap GA'ları ayrı akış `[aday, 9000+kol]`.
   509: md. 66h biçimi (`default_rng([509, sûre_no, kol])`) aynı kol numaralarıyla. 6+ betimleme kolları aday başına bu metindeki sırayla
-  numaralanır; analitik betimlemeler numara almaz (md. 66q YENİ-5). Atanan numaralar her adayın betimleme satırında; mevcut bir kolun
-  çekimlerinden türeyen betimlemeler için [S2-1].
+  numaralanır; analitik betimlemeler numara almaz (md. 66q YENİ-5). Atanan numaralar her adayın betimleme satırında. Mevcut bir kolun
+  çekimlerinden türeyen betimlemeler (509 sûre başına mid-p, Σz, NPC-Fisher; keşif sûrelerinin tek başına değerleri; 114 / 1042 sûre başına
+  mid-p) numara almaz, kaynak kolun çekimlerini aynen kullanır (md. 66r S2-1).
 - `PYTHONHASHSEED=0` (md. 66h). Ortak null'lu birleştirmede r. tur = her sûrenin r. çekimi (md. 66h).
 
 ### 1.6 Eşik, payda, hüküm dili (md. 29e(2), 56b, 66h, 66i, 66p)
@@ -232,7 +234,9 @@ istemeden gördü (§0); 509 bölümü kararlardan aynen aktarıldı, denetçi m
   r. çekimi); p = (#{r : G*(r) ≥ G} + 1) / 420.001.
 - **Ana kol (0):** ana sınıf; sûre 35 dışarıda; uygun sûreler n_s ≥ 6.
 - **Duyarlılık kolları (kırılganı tetikler):** kol 1 = sûre 35 içeride; kol 2 = çift koruyan karıştırma; kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
-- **Betimleme (md. 66f(a); numaralar md. 66q YENİ-5):** kol 6 = L ≥ 5 (uygunluk [S2-2]); kol 7 = "azınlık" (< %10) tanımı (pay [S2-2]). Sûre 35 tek başına "hipotezi doğuran gözlem". Gözlenen / beklenen G.
+- **Betimleme (md. 66f(a); numaralar md. 66q YENİ-5):** kol 6 = L ≥ 5, n_s − L ≥ 5, uygunluk n_s ≥ 10; kol 7 = "azınlık":
+  L ≥ 3, n_s − L ≥ 3, uygunluk n_s ≥ 6, gösterge = koşunun sınıfının önceki kısımdaki payı (ayet sayısı / (n_s − L)) < 0,10 (md. 66r S2-2).
+  Uygunluk her kolda sabit (çekimden bağımsız). Sûre 35 tek başına "hipotezi doğuran gözlem". Gözlenen / beklenen G.
 - **Dışlananlar:** sûre 35 (ana); 20 mukattaa ayeti; n_s < 6 sûreler.
 - **Körlük:** 1018 için değer hesaplanmadı (md. 66f).
 - **Raporlanacaklar:** korpus p, gözlenen G ve null ortalaması, etki / GA (66j-13), kollar, hüküm (66p), betimleme.
@@ -252,7 +256,8 @@ istemeden gördü (§0); 509 bölümü kararlardan aynen aktarıldı, denetçi m
 - **Ana kol (0):** ana sınıf; sûre 2 dışarıda.
 - **Duyarlılık kolları (kırılganı tetikler):** kol 1 = sûre 2 içeride, ama 2:196–203'ten en az birini içeren pencereler sayılmaz (md. 66o);
   karıştırma sûre 2'nin bütün dizisiyle yapılır, maske yalnız sayımda uygulanır (2:196–203 konumlarını içeren pencereler her çekimde
-  sayılmaz; md. 66q YENİ-8); pencere oranının paydası maskelenmemiş pencere sayısıdır [S2-3]; kol 2 = bağımsız permütasyon; kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
+  sayılmaz; md. 66q YENİ-8); sûre 2'nin oranı = maskelenmemiş pencerelerde m ≥ 4 olanlar / maskelenmemiş pencere
+  sayısı (payda her çekimde aynı); sûre 2'nin n_s ve "≥ 4 sınıf" sayımı bütün diziyle (md. 66r S2-3); kol 2 = bağımsız permütasyon; kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
 - **Betimleme (md. 66n, 66o, 66q YENİ-2, YENİ-5, YENİ-9):** kol 6 = en uzun "her ayet farklı sınıf" koşusu (içinde hiçbir sınıfın
   tekrarlanmadığı en uzun bitişik ayet dizisi, ayet cinsinden); kol 7 = k = 3, eşik m = 3 (uygun sûre n_s ≥ 3 ve ≥ 3 sınıf); kol 8 = k = 5,
   eşik m = 5 (uygun sûre n_s ≥ 5 ve ≥ 5 sınıf); kayıttaki "uzunluk eşli sûrelerle karşılaştırma" (analitik, numara yok): her sûrenin oranı
@@ -357,28 +362,16 @@ ana test düştü (66i); 427: bootstrap null ve ana test düştü (66i); 509: hi
 | YENİ-9 | 1042 betimlemeleri | md. 66q | "her ayet farklı" = sınıf tekrarlanmayan en uzun bitişik dizi; uzunluk eşli = n_s'si en yakın ±2 sûrenin oran ortalamasıyla fark, p yok | §8 |
 
 Atanan betimleme kol numaraları (YENİ-5): 114 → 6 (5 / ≥ 4), 7 (7 / ≥ 6) · 1018 → 6 (L ≥ 5), 7 (azınlık < %10) · 1042 → 6 ("her ayet farklı"
-koşusu), 7 (k = 3), 8 (k = 5) · 7, 427, 466, 509: yeni numara yok (betimlemeleri analitik ya da mevcut kolların çekimlerinden türer; bkz. [S2-1]).
+koşusu), 7 (k = 3), 8 (k = 5) · 7, 427, 466, 509: yeni numara yok (betimlemeleri analitik ya da mevcut kolların çekimlerinden türer; md. 66r S2-1).
 
 ---
 
-## §13 Sürüm 2'de bulunan açıklar (dondurmadan önce karar gerekir)
+## §13 Sürüm 2 açıkları — KAPANDI (md. 66r; kullanıcı: "evet")
 
-Biçim: soru · seçenekler · yazarın eğilimi · gerekçe.
+| # | Konu (sürüm 2) | Karar | Özü | İşlendiği yer |
+|---|---|---|---|---|
+| S2-1 | Mevcut kolun çekimlerinden türeyen betimlemeler | md. 66r | numara almaz; kaynak kolun çekimlerini aynen kullanır | §1.5 |
+| S2-2 | 1018 kol 6 ve 7 | md. 66r | kol 6: L ≥ 5, n_s − L ≥ 5, n_s ≥ 10; kol 7: L ≥ 3, n_s − L ≥ 3, n_s ≥ 6, önceki kısımdaki pay < 0,10 | §7 |
+| S2-3 | 1042 kol 1 pay / payda | md. 66r | maskelenmemiş pencerelerde oran; sûre 2'nin n_s ve "≥ 4 sınıf" sayımı bütün diziyle | §8 |
 
-1. **[S2-1] Mevcut bir kolun çekimlerinden türeyen betimlemeler.** 66q "analitik betimlemeler numara almaz" diyor; çekim kullanan ama yeni
-   çekim gerektirmeyen betimlemeler tanımsız: 509'un sûre başına mid-p'leri, Σz ve NPC-Fisher birleştirmeleri (kol 0 çekimleri); sûre 8 / 24 /
-   35 / 2'nin "tek başına" değerleri (ilgili kol 1 çekimleri); 114 ve 1042'nin sûre başına mid-p tabloları. (a) numara almaz, kaynağı olan
-   kolun çekimini aynen kullanır (raporda "kol 0'dan türetildi" gibi) · (b) her biri ayrı numara ve ayrı akış alır. **Eğilim (a):**
-   NPC-Fisher ve Σz, mid-p ortalamasıyla AYNI çekimlerde hesaplanmalı (birleştirme yöntemleri karşılaştırması ancak böyle anlamlı); ayrı
-   akış gereksiz gürültü ekler.
-
-2. **[S2-2] 1018 betimleme kollarının (6, 7) tanımı.** Kol 6 (L ≥ 5): md. 66f(a)'nın "önceki kısım ≥ k" koşulunda k = 5 mi, ana koldaki 3 mü;
-   uygunluk n_s ≥ 6 mı, n_s ≥ 10 mu. Kol 7 ("azınlık" < %10): payın paydası tanımsız. (a) kol 6: L ≥ 5, n_s − L ≥ 5, uygunluk n_s ≥ 10
-   (k ile tutarlı); kol 7: L ≥ 3, n_s − L ≥ 3, uygunluk n_s ≥ 6, gösterge = koşunun sınıfının önceki kısımdaki ayet sayısı / (n_s − L) < 0,10 ·
-   (b) kol 6'da yalnız L değişir (n_s − L ≥ 3, n_s ≥ 6); kol 7 aynı. **Eğilim (a):** 66f(a)'da önceki kısım alt sınırı k'ya bağlı yazılmıştı;
-   kol 7 tek etkenli kalır ("hiç" yerine "< %10"). Betimleme olduğu için hüküm etkilenmez.
-
-3. **[S2-3] 1042 kol 1'in pay / payda ve uygunluk sayımı.** Maske yalnız sayımda (66q YENİ-8). (a) sûre 2'nin oranı = maskelenmemiş
-   pencerelerde m ≥ 4 olanlar / maskelenmemiş pencere sayısı (payda her çekimde aynı); sûre 2'nin "≥ 4 sınıf" ve n_s sayımı bütün diziyle ·
-   (b) payda bütün pencere sayısı (maskeli pencereler 0 sayılır). **Eğilim (a):** (b) sûre 2'nin oranını yapay olarak düşürür; uygunluk
-   karıştırılan diziyle tutarlı olmalı.
+Açık nokta kalmadı.
