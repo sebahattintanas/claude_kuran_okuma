@@ -136,7 +136,7 @@ kabul edilmez.
 
 ## E — Toplu eşitlemeler (kayıtlar geriye dönük yeniden yazılmadı)
 
-- **E1. Transliterasyon.** ث → 's' toplu eşitlemesi (eski kayıtlarda 'th'); öbür harflerin (ذ ظ ص ض ط ح خ ع)
+- **E1. Transliterasyon.** — TAMAM (md. 55a–b: thumme 282 + ayet bazlı sözlük 198). ث → 's' toplu eşitlemesi (eski kayıtlarda 'th'); öbür harflerin (ذ ظ ص ض ط ح خ ع)
   korpus genelinde tutarlılık testi — devir_3_179 md. 4. Sûre 8'de ek vaka: 'ma'a' / 'me'a' yazımı.
 - **E2. Meal karşılık çakışmaları.** 'çakışma — tam okuma sonu' kararlı lemmalar (blok arşivlerindeki
   `yap/karar_meal.py`): sûre 5 → 64, sûre 6 → 85, sûre 7 → 91, sûre 8 → 26 lemma. Sûre 3-4 için liste

@@ -823,4 +823,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(a) E1 ث → 's' — kullanıcı: "C".** Yalnız 'thumme' / 'thumma' → 'summe' / 'summa' (282 anma; `betikler/e1_thumme.py`,
       `ciktilar/e1_gunluk.json`). Öteki 'th' biçimleri (themûd, methel, unthâ …) değişmedi: t+h birleşimleriyle (câ'ethum, feth) ayırt
       etmek elle doğrulama ister. Kural: arama / sayımda ث için 'th' ile 's' eşdeğer.
+    - **(b) E1/2 öbür harfler — kullanıcı: "A".** `betikler/e1_translit.py`: ◇ satırı Arapça ayetle kelime sayısınca eşit ayetlerde 7.448
+      kelime çifti (iskelet benzerliği ≥ 0,6 ile hizalama doğrulanarak). Test (`ciktilar/e1_translit_test.json`; tek harfli kelimeler):
+      خ x 95 / h 68 · ث s 96 / th 11 · ذ z 384 / d 10 / dh 2 · ض d 104 / z 4 · ص s 142 · ط t 110 · ظ z 63 · ح h 297 · ع ' 420 / yok 463.
+      Çoğunluk kuralı: خ→x, ث→s, ذ→z. Eşitleme AYET BAZLI (genel değiştirme güvensiz: 'hâviya' 101:9 هاوية ↔ 69:7 خاوية): sözlük
+      54 (kayıt, sapan yazım) çifti + aynı Arapça biçimi taşıyan ayetlere yayılım → 81 ayet, 198 değişim (`ciktilar/e1_translit_gunluk.json`).
+      ض→d kuralı hizalama gürültüsü yüzünden uygulanmadı; ع (kesme işareti) uygulanmadı (hemze / ekleme belirsiz); noktalı harf yok.
+      Kapsam sınırı: kelime sayısı eşit olmayan ◇ satırlı ayetlerde (yaklaşık 2.600) yayılım dışında düzeltme yok. E1 TAMAM.
 
