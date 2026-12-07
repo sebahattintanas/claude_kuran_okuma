@@ -5,7 +5,7 @@
   "onay_yanlis": "durdu: HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.",
   "sonuc_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_sonuc.json",
   "ara_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_ara.json",
-  "parmak_dosyasi_yok": "durdu: HATA: parmak dosyası yok (/tmp/tmpvzoboh4_/parmak_parmak_dosyasi_yok.json) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz.",
+  "parmak_dosyasi_yok": "durdu: HATA: parmak dosyası yok (/tmp/tmpg_dpx8fq/parmak_parmak_dosyasi_yok.json) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz.",
   "sha_bozuk": "durdu: HATA: SHA uyuşmuyor: a.txt",
   "zorunlu_eksik": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: alt/b.json",
   "bos_liste": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: a.txt, alt/b.json",
@@ -17,5 +17,80 @@
   "scipy_farkli": "durdu: HATA: scipy sürümü parmak dosyasındakiyle uyuşmuyor (1.18.1 ≠ 0.0.0)."
  },
  "beklenenle_uyumlu": true,
- "betik_sha": "eb606760b13977e581443abc58fa374ef689a54fcdf2d007db2adc98f771bc02"
+ "betik_sha": "d6ee662487752acc66b291fdcd5da797bc3d1eceefe4c4c4622c1e3b86b3d32a",
+ "birim_sinama": {
+  "vakalar": {
+   "nan": {
+    "sira": {
+     "r": null,
+     "K": 59,
+     "p": null,
+     "tanimsiz": true,
+     "esik_gecer": false
+    },
+    "hukum": "koşulamadı"
+   },
+   "arti_inf": {
+    "sira": {
+     "r": null,
+     "K": 59,
+     "p": null,
+     "tanimsiz": true,
+     "esik_gecer": false
+    },
+    "hukum": "koşulamadı"
+   },
+   "eksi_inf": {
+    "sira": {
+     "r": null,
+     "K": 59,
+     "p": null,
+     "tanimsiz": true,
+     "esik_gecer": false
+    },
+    "hukum": "koşulamadı"
+   },
+   "none": {
+    "sira": {
+     "r": null,
+     "K": 59,
+     "p": null,
+     "tanimsiz": true,
+     "esik_gecer": false
+    },
+    "hukum": "koşulamadı"
+   },
+   "ust": {
+    "sira": {
+     "r": 0,
+     "K": 59,
+     "p": 0.016666666666666666,
+     "esik_gecer": true
+    },
+    "hukum": "desteklendi"
+   },
+   "orta": {
+    "sira": {
+     "r": 29,
+     "K": 59,
+     "p": 0.5,
+     "esik_gecer": false
+    },
+    "hukum": "desteklenmedi"
+   },
+   "K58_ust": {
+    "hukum": "koşulamadı"
+   }
+  },
+  "beklenen": {
+   "nan": "koşulamadı",
+   "arti_inf": "koşulamadı",
+   "eksi_inf": "koşulamadı",
+   "none": "koşulamadı",
+   "ust": "desteklendi",
+   "orta": "desteklenmedi",
+   "K58_ust": "koşulamadı"
+  },
+  "uyumlu": true
+ }
 }

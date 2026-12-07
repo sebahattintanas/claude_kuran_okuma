@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. sürüm 4 (notlar/ONKAYIT_K3_H1k2.md sürüm 4). DONDURULMADI.
+"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. sürüm 5 (notlar/ONKAYIT_K3_H1k2.md sürüm 5). DONDURULMADI.
 
 Üç ölçü (ön-kayıt §4) dizi düzeyinde tanımlıdır; aynı işlevler yapay ve gerçek kipte kullanılır:
   ölçü 1  sûre düzeyi fazla-yayılım: H1 istatistiği V = Σ n_s (p_s − p̄)² / Σ n_s; null tabaka içi ayet permütasyonu
@@ -91,7 +91,7 @@ def olcu2(sec, Cp, hucre, P, rng, haric=()):
         taban, Pm = tabakali_perm(hucre, b, rng); Yp = uygula(sec, taban, Pm)
         nul.append(say(sparse.csr_matrix(Yp.astype(np.float32)) @ Cp))
     nul = np.concatenate(nul); mu, sd = nul.mean(), nul.std(ddof=0)
-    return dict(T=math.log(D / mu), z=(D - mu) / sd if sd > 0 else float('nan'), D=D, mu0=float(mu))
+    return dict(T=math.log(D / mu) if D > 0 else float('-inf'), z=(D - mu) / sd if sd > 0 else float('nan'), D=D, mu0=float(mu), sd0=float(sd))
 
 def _gbar(pos, sure):
     d = np.diff(pos); ayni = sure[pos[1:]] == sure[pos[:-1]]
@@ -106,10 +106,13 @@ def olcu3(y, sure, P, rng, en_az_aralik=None):
         taban, Pm = tabakali_perm(sure, b, rng); Yp = uygula(y.astype(bool), taban, Pm)
         for r in Yp: nul.append(_gbar(np.flatnonzero(r), sure)[0])
     nul = np.array(nul); mu, sd = np.nanmean(nul), np.nanstd(nul)
-    return dict(T=float(mu - G), z=float((mu - G) / sd) if sd > 0 else float('nan'), Gbar=G, aralik=m)
+    return dict(T=float(mu - G), z=float((mu - G) / sd) if sd > 0 else float('nan'), Gbar=G, aralik=m, mu0=float(mu), sd0=float(sd))
 
 def sira_p(T_m, T_havuz):
+    """merkezin T'si sonlu değilse (NaN, ±inf) sıra tanımsızdır: r = p = None, eşik geçilmez, 'tanimsiz' = True (denetim K1; §5.3 "koşulamadı")."""
     T_h = np.asarray([t for t in T_havuz if np.isfinite(t)], float)
+    if T_m is None or not np.isfinite(T_m):
+        return dict(r=None, K=len(T_h), p=None, esik_gecer=False, tanimsiz=True)
     tol = 1e-9 * max(1.0, abs(T_m)); r = int((T_h >= T_m - tol).sum()); K = len(T_h)
     return dict(r=r, K=K, p=(r + 1) / (K + 1), esik_gecer=Fraction(r + 1, K + 1) <= ESIK)
 
@@ -128,7 +131,8 @@ ZORUNLU_PARMAK = {                                         # ön-kayıt §13.4; 
     'notlar/ONKAYIT_K3_H1k2.md', 'betikler/k3_havuz.py', 'betikler/k3_havuz_kural.py', 'tablolar/k3_havuz.json',
     'betikler/k3_hitap.py', 'tablolar/k3_hitap_kelimeleri.json',
     'betikler/k3_olcum.py', 'veri/morph.txt', 'tablolar/rab_gonderge.json', 'tablolar/esma_listesi.json',
-    'tablolar/aktor_tablosu.json', 'tablolar/nakarat_katmani.json', 'ciktilar/defter.json', 'tablolar/morph_duzeltme.json'}
+    'tablolar/aktor_tablosu.json', 'tablolar/nakarat_katmani.json', 'ciktilar/defter.json', 'tablolar/morph_duzeltme.json',
+    'bulgular/aday_bulgular.json'}                          # denetim C5 (U08 emsali; aday 1043 kaydı dondurmada, parmaktan önce)
 
 def sha(yol):
     return hashlib.sha256(open(yol, 'rb').read()).hexdigest()
@@ -332,6 +336,8 @@ def veri_kur(duzeltme=False):
     merkez = {}                                         # ad → (kelime sayım vektörü, merkez kelimelerinin içerik lemması matrisi)
     for ad, K in (('lafiz', kel[ALLAH]), ('rab', RAB_ANA), ('rab_k1', RK1), ('rab_k2', RK2), ('hitap', H_ANA), ('hitap_k7', H_K7)):
         merkez[ad] = (say_vek(K), cc_mat(K))
+        fark = merkez[ad][1] - merkez[ad][1].minimum(C); fark.eliminate_zeros()
+        if fark.nnz: sys.exit('HATA: merkez kelime matrisi içerik matrisini aşıyor (Cc ≤ C değil): %s' % ad)   # denetim C3
     HV = json.load(open(HAVUZ_DONMUS if HAVUZ_DONMUS.exists() else DEPO / 'tablolar/k3_havuz_taslak.json', encoding='utf-8'))
     E = HV['ham6236']
     havuz = {m: E['merkez'][m]['havuz'] for m in MERKEZ_J}
@@ -420,8 +426,12 @@ def _olc_gosterge(D, ix, say_vek, Cc_sutun, Cc_mat, ek_haric, P, tk, demet):
     r1 = olcu1(y, sure, tab, P, tk.rng(TOHUM + [1] + demet))
     r2 = olcu2(y, Cp.tocsr(), hucre, P, tk.rng(TOHUM + [2] + demet), haric=haric)
     r3 = olcu3(y, sure, P, tk.rng(TOHUM + [3] + demet))
+    mc = dict(T1=r1['sd0'] / (math.sqrt(P) * r1['pbar'] ** 2),                           # T21: MC sd (betimleme)
+              T2=(r2['sd0'] / (math.sqrt(P) * r2['mu0'])) if r2['mu0'] > 0 else float('nan'),
+              T3=(r3['sd0'] / math.sqrt(P)) if 'sd0' in r3 else float('nan'))
     return dict(T1=r1['T'], rho1=r1['rho'], z1=r1['z'], T2=r2['T'], z2=r2['z'], T3=r3['T'], z3=r3['z'], aralik=r3['aralik'],
-                v=int(y.sum()))
+                v=int(y.sum()), V1=r1['V'], mu0_1=r1['mu0'], sd0_1=r1['sd0'], pbar=r1['pbar'], D2=r2['D'], mu0_2=r2['mu0'], sd0_2=r2['sd0'],
+                Gbar3=r3.get('Gbar'), mu0_3=r3.get('mu0'), sd0_3=r3.get('sd0'), P=P, mc_sd=mc)
 
 def nan_on_denetim(D, ix, havuz_vek):
     """§7.1: ölçü 3 NaN koşulu — yalnız konum sayımı (ölçü değeri değil)."""
@@ -464,6 +474,31 @@ def akis(D, D5, P, iskelet=False, ara_yol=None):
     sonuc['tohum_sayisi'] = len(tk.goruldu)
     return sonuc
 
+def hitap_hukum(o, ad, T_m, sp):
+    """hitap × kol 0 hüküm kuralı (§8). Tanımsız merkez ya da K_eff < 59 → 'koşulamadı' (denetim K1; §5.3, §7)."""
+    if T_m is None or not np.isfinite(T_m) or sp.get('tanimsiz'):
+        return dict(hukum='koşulamadı', cumle='merkez T tanımsız (§5.3)')
+    if sp['K'] < HEDEF_HITAP:
+        return dict(hukum='koşulamadı', cumle='K_eff < 59 (§7)')
+    if sp['esik_gecer']:
+        return dict(hukum='desteklendi', cumle='Hitap, %s\'nda tür, ayet-varlık ve DP bakımından eşleştirilmiş %d lemmanın hepsinden yüksek '
+                                                 '(Kur\'an içi; kontrol korpusunda sınanmadı).' % (ad, sp['K']))
+    return dict(hukum='desteklenmedi', cumle='Hitap, %s\'nda eşleşik rastgele lemmalardan ayırt edilemedi.' % ad)
+
+def birim_sinama():
+    """denetim K1 sınaması (sentetik sayılar): tanımsız merkez 'desteklendi' olamaz."""
+    H = list(range(59)); vakalar = {}
+    for ad, T in (('nan', float('nan')), ('arti_inf', float('inf')), ('eksi_inf', float('-inf')), ('none', None), ('ust', 100.0), ('orta', 30.0)):
+        sp = sira_p(T, H); vakalar[ad] = dict(sira=dict((k, v) for k, v in sp.items() if k != 'esik_gecer') | dict(esik_gecer=bool(sp['esik_gecer'])),
+                                              hukum=hitap_hukum('T1', 'ölçü 1', T, sp)['hukum'])
+    vakalar['K58_ust'] = dict(hukum=hitap_hukum('T1', 'ölçü 1', 100.0, sira_p(100.0, list(range(58))))['hukum'])
+    beklenen = dict(nan='koşulamadı', arti_inf='koşulamadı', eksi_inf='koşulamadı', none='koşulamadı', ust='desteklendi', orta='desteklenmedi', K58_ust='koşulamadı')
+    return dict(vakalar=vakalar, beklenen=beklenen, uyumlu=all(vakalar[k]['hukum'] == v for k, v in beklenen.items()))
+
+def havuz_kayit(sonuc, kol, m, D):
+    k = sonuc['kollar'][str(kol)] if kol in (0, 1, 2, 5) else sonuc['kollar']['0']
+    return [k['hitap_dusulmus'][L] if m == 'hitap' and L in k['hitap_dusulmus'] else k['lemma'][L] for L in D['havuz'][m]]
+
 def havuz_T(sonuc, kol, m, olcu, D):
     """merkez m'nin havuzunun T değerleri (hitapta md. 72g düşülmüş göstergeler)."""
     k = sonuc['kollar'][str(kol)] if kol in (0, 1, 2, 5) else sonuc['kollar']['0']
@@ -482,20 +517,22 @@ def degerlendir(sonuc, D, tk_boot):
             for o in OLCU:
                 H = havuz_T(sonuc, int(kol), m, o, D)
                 sp = sira_p(r[o], H); Hf = np.array([x for x in H if np.isfinite(x)])
+                tanimli = bool(np.isfinite(r[o]))
                 rb = tk_boot.rng(TOHUM + [9000 + int(o[1]), int(kol) + 1, MERKEZ_J[m] + 1])
-                bs = [r[o] - np.median(rb.choice(Hf, len(Hf), replace=True)) for _ in range(2000)] if len(Hf) else []
+                bs = [r[o] - np.median(rb.choice(Hf, len(Hf), replace=True)) for _ in range(2000)] if len(Hf) and tanimli else []
                 d = dict(T=r[o], r=sp['r'], K=sp['K'], p=sp['p'], esik_gecer=bool(sp['esik_gecer']),
-                         delta=float(r[o] - np.median(Hf)) if len(Hf) else None,
+                         delta=float(r[o] - np.median(Hf)) if len(Hf) and tanimli else None,
                          delta_ga95=[float(np.percentile(bs, 2.5)), float(np.percentile(bs, 97.5))] if bs else None,
-                         std_etki=float((r[o] - Hf.mean()) / Hf.std(ddof=0)) if len(Hf) and Hf.std() > 0 else None,
-                         yuzdelik=float((Hf < r[o]).mean()) if len(Hf) else None)
+                         std_etki=float((r[o] - Hf.mean()) / Hf.std(ddof=0)) if len(Hf) and Hf.std() > 0 and tanimli else None,
+                         yuzdelik=float((Hf < r[o]).mean()) if len(Hf) and tanimli else None)
+                if tanimli and len(Hf):                       # T21: r = 0 MC payı (betimleme; hüküm değiştirmez)
+                    Hd = havuz_kayit(sonuc, int(kol), m, D); im = int(np.nanargmax([x[o] if np.isfinite(x[o]) else -np.inf for x in Hd]))
+                    sm, sx = r['mc_sd'][o], Hd[im]['mc_sd'][o]
+                    d['mc_pay'] = float((r[o] - Hd[im][o]) / math.sqrt(sm ** 2 + sx ** 2)) if np.isfinite(sm) and np.isfinite(sx) and sm + sx > 0 else None
                 if m == 'hitap' and kol == '0':
-                    if sp['K'] < HEDEF_HITAP: d['hukum'] = 'koşulamadı'; d['cumle'] = 'K_eff < 59 (§7)'
-                    elif sp['esik_gecer']:
-                        d['hukum'] = 'desteklendi'
-                        d['cumle'] = 'Hitap, %s\'nda tür, ayet-varlık ve DP bakımından eşleştirilmiş %d lemmanın hepsinden yüksek (Kur\'an içi; kontrol korpusunda sınanmadı).' % (OLCU[o], sp['K'])
-                    else:
-                        d['hukum'] = 'desteklenmedi'; d['cumle'] = 'Hitap, %s\'nda eşleşik rastgele lemmalardan ayırt edilemedi.' % OLCU[o]
+                    d.update(hitap_hukum(o, OLCU[o], r[o], sp))
+                elif not tanimli:
+                    d['etiket'] = 'betimleme; merkez T tanımsız'
                 else:
                     d['etiket'] = 'betimleme' + (', eşleşme zayıf' if m in ('lafiz', 'rab') else '') + ('; doğrulayıcı değil' if m in ('lafiz', 'rab') and o == 'T1' else '')
                 hucre['%s|%s|%s' % (kol, m, o)] = d
@@ -534,8 +571,10 @@ def gercek_kos():
     from k3_havuz_kural import EN_AZ_ARALIK
     K_eff = sum(n >= EN_AZ_ARALIK for n in nd.values())
     if K_eff < HEDEF_HITAP:
+        Path(CIKTI).parent.mkdir(parents=True, exist_ok=True)
         json.dump(dict(durum='koşulamadı — ölçüm öncesi NaN denetimi (§7.1)', K_eff=K_eff), open(CIKTI, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('DURDU: K_eff = %d < 59 → hitap testleri "koşulamadı" (ölçüm yapılmadı).' % K_eff); return
+    Path(ARA).parent.mkdir(parents=True, exist_ok=True)           # denetim C2
     sonuc = akis(D, D5, P_KOS, iskelet=False, ara_yol=ARA)
     sonuc['degerlendirme'] = degerlendir(sonuc, D, TohumKaydi())
     sonuc['_meta'] = dict(kip='kos', betik_sha=BETIK_SHA, surum=SURUM, P=P_KOS, havuz=D['havuz_meta'], K_eff_on_denetim=K_eff,
@@ -563,6 +602,8 @@ def iskelet_denemesi():
                 nan_sayisi={o: int(sum(not np.isfinite(r[o]) for r in k0['lemma'].values())) for o in ('T1', 'T2', 'T3')},
                 hitap_K={o: deg['hucre']['0|hitap|%s' % o]['K'] for o in ('T1', 'T2', 'T3')},
                 hitap_hukum_KARISTIRILMIS={o: deg['hucre']['0|hitap|%s' % o]['hukum'] for o in ('T1', 'T2', 'T3')},
+                hitap_mc_pay_KARISTIRILMIS={o: deg['hucre']['0|hitap|%s' % o].get('mc_pay') for o in ('T1', 'T2', 'T3')},
+                birim_sinama_uyumlu=birim_sinama()['uyumlu'],
                 p_dagilimi_KARISTIRILMIS=sorted(round(d['p'], 3) for d in deg['hucre'].values()),
                 tohum_sayisi=sonuc['tohum_sayisi'], hucre_sayisi=len(deg['hucre']))
     out = dict(_meta=dict(kip='yapay --iskelet', betik_sha=BETIK_SHA, surum=SURUM, P=P, tohum_karistirma='default_rng([20261207, 71, 800, 1])',
@@ -570,7 +611,7 @@ def iskelet_denemesi():
                           korluk='Gerçek veri yüklendi ve ÖLÇÜMDEN ÖNCE her gösterge / içerik sütunu bağımsız ayet permütasyonuyla karıştırıldı. '
                                  'Aşağıdaki hiçbir sayı gerçek bir merkezin ya da lemmanın K-3 ölçü değeri değildir. Lemma adı ve lemma başına değer yazılmadı.'),
                karistirma_denetimi=dict(ana=den, kol5=den5), ozet=ozet)
-    yol = DEPO / 'ciktilar/k3/iskelet_denemesi.json'
+    yol = DEPO / 'ciktilar/k3/iskelet_denemesi.json'; yol.parent.mkdir(parents=True, exist_ok=True)   # denetim C2
     json.dump(out, open(yol, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('İSKELET (karıştırılmış): kollar', {k: v['lemma_sayisi'] for k, v in ozet['kollar'].items()}, '· NaN', ozet['nan_sayisi'],
           '· hitap K', ozet['hitap_K'], '· tohum', ozet['tohum_sayisi'], '· süre %d sn' % out['_meta']['sure_sn'])
@@ -674,6 +715,8 @@ def yapay():
     t0 = time.time()
     if os.environ.get('PYTHONHASHSEED') != '0':
         sys.exit('HATA: PYTHONHASHSEED=0 ile çalıştırın.')
+    bs_ = birim_sinama()
+    print('birim sınaması (K1):', 'BEKLENENLE UYUMLU' if bs_['uyumlu'] else 'UYUMSUZ', {k: v['hukum'] for k, v in bs_['vakalar'].items()}, flush=True)
     ps = parmak_sinama()
     print('parmak sınaması:', 'BEKLENENLE UYUMLU' if ps['beklenenle_uyumlu'] else 'UYUMSUZ', ps['vakalar'], flush=True)
     P = 300; HED = 59; ETKI = (0.1, 0.25, 0.5); ND = 12; ND_GUC = 3
@@ -683,7 +726,7 @@ def yapay():
                                   '[.., 900, derlem] derlem; [.., 950, derlem] etki',
                             not_='Kur\'an verisi okunmadı. Sentetik derlem; lemma dağılım parametreleri sıklıktan bağımsız. '
                                  'Merkez–havuz kelime örtüşmesi (ön-kayıt AÇIK-6) ve kalıp merkez modellenmedi.'),
-                  parmak_sinama=ps, derlem={}, merkezler=[])
+                  parmak_sinama=ps, birim_sinama=bs_, derlem={}, merkezler=[])
     for dt in range(ND):
         D = sentetik_derlem(dt)
         D['Ccsc'] = D['C'].tocsc(); D['Cb'] = (D['C'] > 0).astype(np.float32).tocsr()
@@ -736,7 +779,8 @@ def yapay():
     for g, f in gruplar.items():
         S = [m for m in M if f(m)]
         for k_ in ANAH:
-            n = len(S); a = sum(m[f'p_{k_}'] <= 0.05 for m in S); b = sum(m[f'esik_{k_}'] for m in S)
+            S_ = [m for m in S if m[f'p_{k_}'] is not None]           # tanımsız merkez T'si: koşulamadı, orandan çıkar (K1)
+            n = len(S_); a = sum(m[f'p_{k_}'] <= 0.05 for m in S_); b = sum(m[f'esik_{k_}'] for m in S_)
             ozet[f'{g}/{k_}'] = dict(n=n, ret_0_05=round(a / n, 4) if n else None, ga_0_05=wilson(a, n), n_ret_esik=b,
                                      ret_esik=round(b / n, 4) if n else None, ga_esik=wilson(b, n))
     esli = {}

@@ -1,7 +1,7 @@
 {
  "_meta": {
   "kip": "yapay --iskelet",
-  "betik_sha": "eb606760b13977e581443abc58fa374ef689a54fcdf2d007db2adc98f771bc02",
+  "betik_sha": "d6ee662487752acc66b291fdcd5da797bc3d1eceefe4c4c4622c1e3b86b3d32a",
   "surum": {
    "python": "3.13.18",
    "numpy": "2.5.3",
@@ -12,7 +12,7 @@
   "havuz": {
    "kaynak": "tablolar/k3_havuz_taslak.json"
   },
-  "sure_sn": 67,
+  "sure_sn": 63,
   "korluk": "Gerçek veri yüklendi ve ÖLÇÜMDEN ÖNCE her gösterge / içerik sütunu bağımsız ayet permütasyonuyla karıştırıldı. Aşağıdaki hiçbir sayı gerçek bir merkezin ya da lemmanın K-3 ölçü değeri değildir. Lemma adı ve lemma başına değer yazılmadı."
  },
  "karistirma_denetimi": {
@@ -155,6 +155,12 @@
    "T2": "desteklenmedi",
    "T3": "desteklenmedi"
   },
+  "hitap_mc_pay_KARISTIRILMIS": {
+   "T1": -49.312995049961785,
+   "T2": -8.184887224523486,
+   "T3": -19.126269691336233
+  },
+  "birim_sinama_uyumlu": true,
   "p_dagilimi_KARISTIRILMIS": [
    0.1,
    0.1,
