@@ -52,3 +52,12 @@ Bütün commit'ler doğrudan `main`'e itildi; her yazımdan önce `git pull --re
 
 ## Yeni oturum için
 Önce bu not, sonra KARARLAR md. 75–80, `notlar/AILE3_ASAMA0_rapor.md` (§4 kartlar, §6 taslak 2), `notlar/AILE3_metin_tarihci_denetimi.md`. Oturum kotası: ≤ 1 gerçek koşu.
+
+## Ek (kapanıştan sonra, aynı akşam) — K-MT-2 metin tabanı (md. 80–83)
+- Tanzil Uthmani 1.1 (kullanıcı yükledi; 7f30c647…) ile rasm-2 karşılaştırması: `notlar/KMT2_tanzil_karsilastirma.md` (117 ayet: 99 yalnız besmele, 13 ilk ayette eksik harf, 5 başka).
+- KFGQPC resmî metni bulunamadı (md. 81, 81a; Windows yazılımı, Nastaleeq paketi, alfont.com yazı tipi kullanılamadı) → md. 82: yalnız Tanzil ile devam.
+- Metin tarihçisi (`notlar/KMT2_metin_tarihci_degerlendirme.md`): hata `ar_saf`'ı üreten adımda (ilk ayetlerde besmele ayıklarken 25 harf + işaretler silinmiş); morph doğru.
+- md. 83: ilk ayetlerde `ar_saf` = `ar` eksi besmele (kural); 12:39 / 12:41 dişsiz ana + dişli kol; بعدما değişmez.
+
+**Yeni oturumun ilk işi (bekleyenlerde 1. sıraya):** md. 83 uygulaması — `tablolar/metin_duzeltme.json` + salt okur yükleyici (ör. `betikler/metin_taban.py`),
+dişli kol tanımı, yeni Aile 3 parmağı (ayrı dosya; md. 79 ham kolu korunur), denetçi denetimi; ardından Aile 3 Aşama 1 ön-kaydı (yalnız T3). Sıradaki KARARLAR maddesi: **84**.
