@@ -1403,3 +1403,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kalkar (md. 71i/l'den sapma, Seviye 3) · (c) ρ̂ ana. Gerekçe (eşli yapay kalibrasyon, 12 derlem, aynı merkezler): üst uçta eşikte ret DP'li 0,011
       ↔ DP'siz 0,062, ayrışan 14 merkezin 14'ü yalnız DP'siz havuzda reddeder; geçerli olan "c² + DP eşleşmesi birlikte" (denetim rapor_K3_onkayit_1
       not 3: §5.1'deki "seyreltmede değişmez" cümlesi buna göre nitelenecek). ρ̂ ve z1 betimleme. Sapma yok.
+    - **(d) AÇIK-4a ölçü 2 tanımı — kullanıcı: "(a) Taslak tanım".** D = merkez ayetlerinde (merkez kelimeleri çıkarılmış) farklı içerik lemması
+      sayısı; null = ayet göstergesinin sûre × uzunluk üçlüğü hücrelerinde permütasyonu; T2 = log(D / ort D_null). Öteki seçenekler: (b) konfigürasyon
+      modeli (derece dışı nicelik + yeni kalibrasyon gerekir) · (c) ölçü 2 betimleme.
