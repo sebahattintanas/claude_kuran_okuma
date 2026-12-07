@@ -1562,3 +1562,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     `alfont_com_uthmanic_hafs_v22.ttf`: yalnız yazı tipi, üçüncü taraf). Yönetici yorumu (md. 81 seçenek (c) ile aynı): karşılaştırma yalnız Tanzil Uthmani 1.1 ile sürer;
     tartışmalı yerler (2:181, 8:6, 13:37 sözcük sınırı; 12:39 / 12:41 diş) "tek dış kaynakla" etiketiyle metin tarihçisine gider; 13 ilk ayetteki eksik harfler için
     metin tabanı düzeltmesi ayrıca kullanıcıya Seviye 3 olarak sorulur. Üçüncü taraf kopyalar yine kullanılmaz; resmî dosya ileride çıkarsa karşılaştırma eklenir.
+
+83. **Metin tabanı düzeltmesi — sûre ilk ayetleri (K-MT-3, Seviye 3; md. 79 sapma kaydı) — kullanıcı: "(b) Kural: tüm ilk ayetler".** Seçenekler: (a) yalnız 13 ayet
+    `ar`'dan besmelesiz · (b) kural: bütün ilk ayetlerde `ar_saf` = `ar` eksi besmele (ham dizgisi değişen 50 ilk ayet; rasm-2 sonucu (a) ile aynı, ayrıca silinen işaretler
+    ve 8:1, 76:1 kürsüsüz hemze geri gelir) · (c) bütün metin Tanzil 1.1. Dayanak: `notlar/KMT2_metin_tarihci_degerlendirme.md` (02159fd): hata alquran.cloud'da değil,
+    `ar_saf`'ı üreten adımda (besmele ayıklarken U+06D6–06ED işaretleri, ۟ / ۠ işaretli harfler ve ـٔ silinmiş; 13 ayette 25 harf eksik). Yönetici bağımsız doğruladı:
+    ilk ayetler dışında `ar` = `ar_saf` (1:1, 9:1 dahil); 13 ayette rasm-2(`ar`) = rasm-2(Tanzil 1.1). Morph doğru → lemma / kök ölçüleri etkilenmez; etkilenen harf akışı
+    (Aile 3, harf sayımları, Mod C). Uygulama: `veri/` değişmez; `tablolar/metin_duzeltme.json` üst katmanı (kayıt başına tam ayet, eski SHA, kaynak, md.) + salt okur yükleyici;
+    md. 79 donmuş tablo değişmez; eski akış SHA'ları (3821491d…, 9bc5c619…) "md. 79 ham kolu" olarak kalır, yeni parmak ayrı dosyada. Aile 3 Aşama 1 ön-kaydından önce.
+    - **(a) 12:39 / 12:41 diş (K-MT-4, Seviye 3) — kullanıcı: "(a) Dişsiz ana + dişli kol".** Seçenekler: (a) dişsiz (Tanzil 1.1 يَـٰصَـٰحِبَىِ) ana akış, eski dişli
+      biçim duyarlılık kolu · (b) dişsize düzelt, kol yok · (c) dokunma, bilinen sınır. Gerekçe: صاحب'ın öteki 7 yerinde iki metin de dişsiz; Medine baskısı birinci elden görülmedi.
+    - **(b) بعدما / بعد ما (K-MT-5, Seviye 3) — kullanıcı: "(a) Değiştirme".** Seçenekler: (a) bitişik kalır, Tanzil bölmesi bilinen sınır · (b) Tanzil'e göre ayır ·
+      (c) bitişik ana + ayrık kol. 2:181, 8:6, 13:37; harf akışı aynı, fark yalnız sözcük sınırı; morph ile hizalı. Sözcük düzeyi bir ölçü ön-kayda girerse yeniden düşünülür.
