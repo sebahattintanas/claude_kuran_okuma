@@ -1399,3 +1399,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       duyarlılık · (a) aynen · (c) Allâhümme hariç (dilbilimci: nahve aykırı, md. 37 ile çelişir). Sonuç: havuz, AÇIK-6 örtüşme listesi ve
       AÇIK-12 kalite ölçütü yeni tanımla yeniden üretilir (§4.3); dondurmadan önce M1/M2 isabeti denetçinin kör örneklemiyle sınanır
       (dilbilimci önerisi).
+    - **(c) AÇIK-3 ölçü 1 — kullanıcı: "(a) md. 71 aynen".** T1 = c² ana; havuz md. 71l aynen (DP ≤ 0,10). Seçenekler: (b) yalnız ölçü 1'de DP şartı
+      kalkar (md. 71i/l'den sapma, Seviye 3) · (c) ρ̂ ana. Gerekçe (eşli yapay kalibrasyon, 12 derlem, aynı merkezler): üst uçta eşikte ret DP'li 0,011
+      ↔ DP'siz 0,062, ayrışan 14 merkezin 14'ü yalnız DP'siz havuzda reddeder; geçerli olan "c² + DP eşleşmesi birlikte" (denetim rapor_K3_onkayit_1
+      not 3: §5.1'deki "seyreltmede değişmez" cümlesi buna göre nitelenecek). ρ̂ ve z1 betimleme. Sapma yok.
