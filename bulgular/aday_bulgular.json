@@ -28121,7 +28121,7 @@
    "aile": "Aile 4 (payda kuralı md. 58b; T2 1040 paydasına girmez)",
    "aday": "MERKEZ SIRASI — HİTAP (NİDÂ KALIBI) EŞLEŞİK RASTGELE LEMMALARA GÖRE (test edilecek, iddia değil): ekip masası kartı K-3 (kriptolog) + H1-k2 birleşik. Aynı üç ölçü her aday merkez (hitap, lafız, Rab) için hesaplanır; merkez, tür + ayet-varlık + DP ile eşleştirilmiş rastgele lemma havuzunun dağılımı içinde bir konum olarak raporlanır. Test yalnız hitap × 3 ölçü; lafız ve Rab betimleme.",
    "test": "ön-kayıtlı (notlar/ONKAYIT_K3_H1k2.md, dondurulmuş): hitap = okuyucu kuralı + M1 (535 kelime / 373 ayet; md. 72s), ham 6236 ayet; havuz md. 71l kuralı, K = 59 (tablolar/k3_havuz.json); ölçü 1 c² sûre düzeyi fazla-yayılım, ölçü 2 derece-düzeltilmiş birlikte-geçiş (üst), ölçü 3 sûre içi log-aralık kümelenmesi (üst); sıra testi p = (r + 1)/(K + 1), eşik 0,05/3 = 1/60 (yalnız r = 0 geçer); hüküm desteklendi / desteklenmedi ('eşleşik rastgele lemmalardan ayırt edilemedi') / koşulamadı. Betik betikler/k3_olcum.py --kos; parmak tablolar/k3_parmak.json.",
-   "durum": "ön-kayıtlı, dondurulmuş, koşulmadı (gerçek koşu ayrı Seviye 3 kararı)",
+   "durum": "TEST EDİLDİ — DESTEKLENMEDİ (tek koşu 2026-12-07; KARARLAR md. 75–76; hitap üç ölçüde r 6 / 8 / 19, K 59, p 0,117 / 0,150 / 0,333, eşik 1/60; Kur'an içi; denetim rapor_K3_kosu.md GEÇER)",
    "onkayit": "notlar/ONKAYIT_K3_H1k2.md",
    "kararlar": "KARARLAR md. 71 (a, b, g–o), md. 72 (a–u), md. 73",
    "kaynak": "ekip masası tur 3 (kriptolog K-3; H1-k2 md. 59, 60a); kullanıcı kararları md. 71a–b",

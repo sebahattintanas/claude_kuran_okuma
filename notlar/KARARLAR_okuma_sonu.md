@@ -1479,6 +1479,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       esma_listesi.json 19fb1b12d6745b1c · aktor_tablosu.json b8755d995a00e252 · nakarat_katmani.json e77b7c407f5dc31a. Referans çıktılar: yapay_kalibrasyon
       fddaeea5…, iskelet_denemesi 4919e601…, parmak_sinama 4f6f8d9a…. Kuru kapı denetimi: onaysız → durdu; onaylı + `devam` sınaması → kapı geçildi, gerçek
       akış çağrılmadı, `k3_sonuc.json` / `k3_ara.json` yok. Not: `k3_olcum.py` başlığındaki "DONDURULMADI" sözcüğü tarihsel (betik SHA'sı referans çıktılara bağlı).
+    - *Yazım notu (md. 76; denetim `rapor_K3_kosu.md` C1):* yukarıdaki satırda `aktor_tablosu.json` öneki "b8755d995a00e252" yazılmış; doğrusu
+      **8b755d995a00e252** (ilk iki hane yer değiştirmiş). Parmak dosyası doğruydu, koşu onu kullandı; hata yalnız bu kayıttaydı.
 
 74. **K-3 / H1-k2 tek koşu (2026-12-07) — kullanıcı: "(b) Bekle, yeni oturumda".** Seviye 3. Seçenekler: (a) koş · (b) bekle, yeni oturumda · (c) koşma.
     Karar (b): ön-kayıt dondurulmuş hâlde (md. 73a, parmak db4e410a) bekler; koşu yeni oturumun ilk işi olarak kullanıcıya yeniden sorulur. Kapanış notu
@@ -1491,3 +1493,22 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     parmaktaki 15 yol yeniden hashlendi, uyuşmaz 0; ortam python 3.13.18 · numpy 2.5.3 · scipy 1.18.1 · PYTHONHASHSEED 0; `k3_sonuc.json` / `k3_ara.json` yok.
     Komut ONKAYIT §13.5: `K3_KOSU_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/k3_olcum.py --kos`. Ardından denetçi koşu sonrası denetimi; hüküm dili §8.
     Oturum kotası: bu oturumun tek gerçek koşusu.
+
+76. **K-3 / H1-k2 sonucunun kaydı (2026-12-07) — kullanıcı: "(a) Tam kayıt".** Seçenekler: (a) tam kayıt (md. 76 + ONKAYIT §16.2 + md. 73a yazım notu +
+    aday 1043 durumu) · (b) yalnız sonuç · (c) beklet. Koşu: 15:30:43–15:41:43, 659 sn, çıkış 0; `ciktilar/k3/k3_sonuc.json` = `k3_ara.json`
+    SHA256 8b06768b189a3fb3724fa159e1b0b39b4df2748bd0785b84799dc9dad9ea1862; ekran `k3_kosu_ekran.log` adb54e9e…. Koşu sonrası denetim
+    `notlar/denetim_okuma_sonu/rapor_K3_kosu.md` **GEÇER** (K yok; C1 md. 73a yazımı, C2 betik cümle biçimi; N1–N8 not); denetçi 42 hücrenin hepsini bağımsız
+    yeniden hesapladı, uyuşmaz 0.
+    - **Hüküm (ana kol, hitap × kol 0; eşik 1/60, K_eff 59, NaN / koşulamadı yok) — hepsi Kur'an içi (md. 53d), körlük kısmen bozuk (§10):**
+      - Ölçü 1 (sûre düzeyi fazla-yayılım, c²): r 6 / 59, p 7/60 ≈ 0,117 — **desteklenmedi**. "Hitap, ölçü 1'de eşleşik rastgele lemmalardan ayırt edilemedi."
+        Δ 0,501 [%95 GA 0,468; 0,551], std etki 1,44, yüzdelik 0,898, MC payı −155,7.
+      - Ölçü 2 (birlikte-geçiş derecesi): r 8 / 59, p 9/60 = 0,150 — **desteklenmedi**. "Hitap, ölçü 2'de eşleşik rastgele lemmalardan ayırt edilemedi."
+        Δ 0,082 [0,056; 0,105], std etki 1,16, yüzdelik 0,864, MC payı −59,9.
+      - Ölçü 3 (sûre içi aralık kümelenmesi): r 19 / 59, p 20/60 ≈ 0,333 — **desteklenmedi**. "Hitap, ölçü 3'te eşleşik rastgele lemmalardan ayırt edilemedi."
+        Δ 0,049 [0,017; 0,078], std etki 0,26, yüzdelik 0,678, MC payı −164,9.
+    - **Betimleme (hüküm yok):** lafız (medyan v oranı 0,127; K 25) sıra 6 / 9 / 22 — ölçü 1 doğrulayıcı değil, ölçü 3 körlük kısmen bozuk (§10.3);
+      Rab (medyan v oranı 0,271; K 23) sıra 11 / 13 / 18. Hitap betimleme kolları (r, ö1/ö2/ö3): kol 1 6/6/19 · kol 2 11/18/15 · kol 5 6/6/19 · kol 7 (M2 dahil)
+      10/6/19. Hiçbir kol "kırılgan" üretmedi (md. 72i). Eşiği geçen hücre 0 / 42.
+    - "Desteklenmedi" ≠ "hitap merkez değil" / "eşdeğer": hitabın üç ölçüdeki değeri havuzun üst yarısında, ama eşleşik 59 lemmanın hepsinden yüksek değil.
+    - Kayıt: ONKAYIT §16.2 sonuç satırı (yalnız §16.2 değişti, diff ile; ONKAYIT ve `aday_bulgular.json` SHA'ları bu yüzden artık parmakla tutmaz — beklenen,
+      koşu sonrası kayıt); aday 1043 durumu "TEST EDİLDİ — DESTEKLENMEDİ"; md. 73a'ya yazım notu (C1). C2: kayıtta betiğin cümlesi değil, yukarıdaki §8 cümleleri kullanılır.

@@ -552,4 +552,7 @@ Tanım açığı yok. Kullanıcıya: **T21 toplu onayı** (Seviye 2) ve dondurma
   §16.2'ye sapma kaydıyla (Seviye 3). Not: `k3_olcum.py` başlığındaki "DONDURULMADI" sözcüğü tarihseldir (betik SHA'sı referans çıktılarla bağlı olduğu için değiştirilmedi).
 
 ### 16.2 Sapma ve sonuç
-(boş)
+- **Sapma:** yok.
+- **SONUÇ (tek koşu 2026-12-07, KARARLAR md. 75–76; `ciktilar/k3/k3_sonuc.json` 8b06768b…; denetim `rapor_K3_kosu.md` GEÇER).** Hitap × kol 0, K_eff 59, eşik 1/60:
+  ölçü 1 r 6, p 7/60 · ölçü 2 r 8, p 9/60 · ölçü 3 r 19, p 20/60 — üçü de **desteklenmedi** ("Hitap, [ölçü]'de eşleşik rastgele lemmalardan ayırt edilemedi";
+  Kur'an içi, md. 53d; körlük kısmen bozuk, §10). Etki, GA, MC payı ve betimleme kolları KARARLAR md. 76'da. Bu satır koşudan sonra eklendi; §1–§15 değişmedi.
