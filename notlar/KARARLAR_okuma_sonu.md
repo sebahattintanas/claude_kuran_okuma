@@ -1445,3 +1445,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - Açık noktalar tamam (72a–r). Sıradaki: matematikçi sürüm 2 (kararların işlenmesi; md. 72b hitap tanımı M1/M2 ile havuz, örtüşme listesi ve
       kalite ölçütünün yeniden üretimi; md. 72a ham ana; denetim rapor_K3_onkayit_1 not 1 ve 3 metin düzeltmeleri; C4–C6), M1/M2 isabeti için
       denetçinin kör örneklemi, sürüm 2 denetimi; kalite ölçütü tutmazsa kullanıcıya dönülür (72m). Ardından dondurma (Seviye 3) kullanıcıya.
+    - **(s) AÇIK-S2-1 hitap havuzu (ONKAYIT sürüm 2 §6.1, §15.3; denetim rapor_K3_onkayit_2 GEÇER) — kullanıcı: "(b) M2 betimleme koluna".**
+      Sorun: md. 72b tanımıyla (okuyucu + M1 + M2) hitap havuzu DP ≤ 0,10 altında en çok 46 (ham) / 48 (tekil) < 59; okuyucu + M2 en çok 50, okuyucu + M1
+      tam 59 (denetçi bağımsız saydı). Seçenekler: (a) yalnız hitapta DP tavanı 0,13 → K 61 (md. 71l'den sapma, kalibre edilmedi) · (b) hitap = okuyucu
+      + M1, M2 betimleme kolu → K 59, v-2kat %39, |ΔDP| 0,054 · (c) test ailesi 2 ölçü (eşik 0,025) → K 40 (md. 71m değişir) · (d) hitap da betimleme.
+      Karar (b): **md. 72b değişir** — ana hitap tanımı = okuyucu kuralı + M1 (yâ'sız أَيُّهَا; Allâhümme içeride); M2 (harfsiz Rab nidâsı, 97 kelime /
+      89 ayet; kör denetimde 97/97 nidâ) ana tanımdan çıkar, ayrı betimleme kolu olarak raporlanır. Bilinen risk (denetim N1): K tam sınırda (59), havuz
+      lemmalarından biri ölçülemezse (NaN) test "koşulamadı"ya düşer. 12:46 يُوسُفُ (harfsiz münâdâ) el kalıntısı betimleme notuna eklenir.
