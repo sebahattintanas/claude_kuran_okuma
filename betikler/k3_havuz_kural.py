@@ -19,3 +19,14 @@ def adim_havuz(v_m, dp_m, adaylar, v, dp, hedef, dp_tavan=0.10, v_alt=20, kmax=8
 def tavan_alti(dp_m, adaylar, v, dp, dp_tavan=0.10, v_alt=20):
     """bilgi: DP tavanı altında, v ≥ v_alt bütün adaylar (ulaşılabilecek en büyük K)."""
     return [x for x in adaylar if v[x] >= v_alt and (dp_tavan is None or abs(dp[x] - dp_m) <= dp_tavan)]
+
+# ---- ölçüm öncesi NaN denetimi (denetim 2 N1; ONKAYIT §7). Ölçü 3 T'si, sûre içi ardışık geçiş çifti sayısı EN_AZ_ARALIK'tan azsa tanımsızdır.
+# Bu sayı yalnız KONUM sayımıdır (Σ_s max(0, c_s − 1), c_s = göstergenin sûre s'deki ayet sayısı); ölçü 3'ün değeri hesaplanmaz.
+EN_AZ_ARALIK = 5
+
+def sure_ici_aralik_sayisi(ayetler):
+    """ayetler: {(sûre, ayet)} kümesi (evrenle kesişmiş). Dönen: sûre içi ardışık çift (aralık) sayısı."""
+    c = {}
+    for s, a in ayetler:
+        c[s] = c.get(s, 0) + 1
+    return sum(n - 1 for n in c.values())

@@ -79,13 +79,16 @@ RG = json.load(open(DEPO / 'tablolar/rab_gonderge.json', encoding='utf-8')); RG.
 RAB_KEL = {tuple(map(int, k.split(':'))) for k in RG}
 assert RAB_KEL == kel[RAB] and len(RAB_KEL) == 975
 
-# hitap merkezi (md. 72b): donmuş liste tablolar/k3_hitap_kelimeleri.json; mekanik modül k3_hitap.py ile birebir olmalı
+# hitap merkezi (md. 72b, 72s): ANA = okuyucu + M1; donmuş liste tablolar/k3_hitap_kelimeleri.json; mekanik modül k3_hitap.py ile birebir olmalı
 sys.path.insert(0, str(DEPO / 'betikler'))
 import k3_hitap
 _HJ = json.load(open(DEPO / 'tablolar/k3_hitap_kelimeleri.json', encoding='utf-8'))
 HITAP_KEL = {tuple(map(int, x.split(':'))) for x in _HJ['kelimeler']}
 if HITAP_KEL != k3_hitap.hitap_kelimeleri():
     sys.exit('HATA: tablolar/k3_hitap_kelimeleri.json k3_hitap.py çıktısıyla uyuşmuyor')
+HITAP_KOL7 = {tuple(map(int, x.split(':'))) for x in _HJ['kol7_kelimeler']}   # md. 72s: kol 7 (betimleme) = ana ∪ M2
+if HITAP_KOL7 != k3_hitap.hitap_kol7():
+    sys.exit('HATA: kol7_kelimeler k3_hitap.py çıktısıyla uyuşmuyor')
 KURUCU = {nfc('أَيّ'), nfc('بُنَىّ')}                        # md. 72g: kalıbın kurucu lemmaları hitap havuzu dışı (آدَم zaten aktör)
 ANA_EVREN = 'ham6236'                                       # md. 72a
 
@@ -116,7 +119,7 @@ def q(xs, p):
     xs = sorted(xs); return xs[min(len(xs) - 1, int(p * (len(xs) - 1) + .5))]
 
 sys.path.insert(0, str(DEPO / 'betikler'))
-from k3_havuz_kural import adim_havuz, tavan_alti                 # tek kural tanımı (k3_olcum.py ile ortak)
+from k3_havuz_kural import adim_havuz, tavan_alti, sure_ici_aralik_sayisi, EN_AZ_ARALIK   # tek kural tanımı (k3_olcum.py ile ortak)
 DP_MOD = {'sabit': DP_TAVAN, 'dpsiz': None}
 
 def havuz_kur(m, v, vm, dpm, DP, uygun, dp_kural='sabit'):
@@ -132,11 +135,11 @@ def havuz_kur(m, v, vm, dpm, DP, uygun, dp_kural='sabit'):
 out = {'_meta': dict(
     etiket='TASLAK — DONDURULMADI. Yalnız kovaryat (tür, v, lemma DP). K-3 ölçüleri ve H1 istatistiği hesaplanmadı. '
            'kok_profil.json okunmadı. Merkez DP değerleri yazılmadı.',
-    onkayit='notlar/ONKAYIT_K3_H1k2.md sürüm 2', kararlar='md. 71i, j, l, m, n, o; 72a, b, g, m', ana_evren='ham6236 (md. 72a); tekil6133 kol 1 bilgi',
+    onkayit='notlar/ONKAYIT_K3_H1k2.md sürüm 3', kararlar='md. 71i, j, l, m, n, o; 72a, b, g, m, s', ana_evren='ham6236 (md. 72a); tekil6133 kol 1 bilgi',
     kural='R4: tür sabit; v ≥ 20; |ΔDP| ≤ 0,10 sabit; t_v = 0,25·1,25^k log-simetrik; ilk k ki K ≥ hedef; banttaki bütün lemmalar',
     hedef=HEDEF, tabaka={k: sorted(x) for k, x in TABAKA.items()},
     havuz_disi='lafız, Allâhümme, Rab, 72 esmâ, 61 aktör; işlev ve PN sınıfı',
-    morph='ham (morph_duzeltme uygulanmadı)', hitap_kurali='md. 72b: okuyucu kuralı + M1 + M2 (tablolar/k3_hitap_kelimeleri.json; betikler/k3_hitap.py)', hitap_kurucu_disi='أَيّ, بُنَىّ (md. 72g)',
+    morph='ham (morph_duzeltme uygulanmadı)', hitap_kurali='md. 72s: ANA = okuyucu kuralı + M1; M2 kol 7 betimleme (tablolar/k3_hitap_kelimeleri.json; betikler/k3_hitap.py)', hitap_kurucu_disi='أَيّ, بُنَىّ (md. 72g)',
     rab='rab_gonderge.json bütün anahtarlar (975) — md. 64 aynen',
     betik_sha=sha('betikler/k3_havuz.py'), girdi_sha={p: sha(p) for p in GIRDI},
     surum=dict(python=platform.python_version()), siralama='Python sorted() (NFC kod noktası)')}
@@ -191,6 +194,35 @@ for ev, AY in EVRENLER.items():
     E['hitap_havuz_ortusme'] = ort
     out[ev] = E
 
+# ---- ölçüm öncesi NaN denetimi (denetim 2 N1; ONKAYIT §7.1): ölçü 3'ün "< 5 sûre içi aralık" koşulu yalnız konum sayımıyla.
+# Havuz = ANA evrenin (ham) listesi, bütün kollarda sabit. Hitap havuz lemmalarında hitap kelime konumları düşülmüş gösterge (md. 72g).
+A_AYET = {(s_, a_) for s_, a_, w_ in kel[ALLAH]}
+KOLLAR_NAN = {'kol0_ham': EVRENLER['ham6236'], 'kol1_tekil': EVRENLER['tekil6133'], 'kol2_lafiz_disi': EVRENLER['ham6236'] - A_AYET}
+def _ayetler(kelimeler, AY): return {(s_, a_) for s_, a_, w_ in kelimeler if (s_, a_) in AY}
+merkez_kel_tum = {'lafiz': kel[ALLAH], 'rab': RAB_KEL, 'hitap': HITAP_KEL, 'hitap_kol7': HITAP_KOL7}
+NAN = {}
+for kol, AY in KOLLAR_NAN.items():
+    NAN[kol] = {}
+    for m in ('lafiz', 'rab', 'hitap'):
+        d = out[ANA_EVREN]['merkez'][m]
+        if not d.get('havuz'): NAN[kol][m] = dict(havuz='yok'); continue
+        hk = {t for t in HITAP_KEL if (t[0], t[1]) in AY} if m == 'hitap' else set()
+        say = {L: sure_ici_aralik_sayisi(_ayetler({t for t in kel[L] if t not in hk}, AY)) for L in d['havuz']}
+        merk = {mm: sure_ici_aralik_sayisi(_ayetler(merkez_kel_tum[mm], AY)) for mm in ((m, 'hitap_kol7') if m == 'hitap' else (m,))}
+        if kol == 'kol2_lafiz_disi' and m == 'lafiz': merk = {'lafiz': 'kolda yok'}
+        alt = sorted(L for L, n in say.items() if n < EN_AZ_ARALIK)
+        NAN[kol][m] = dict(K=len(say), havuz_en_az_aralik=min(say.values()), esik_alti_havuz=alt, K_eff=len(say) - len(alt), merkez_aralik=merk)
+out['nan_on_denetim'] = dict(tanim='sûre içi ardışık geçiş çifti sayısı (konum sayımı; ölçü değil); eşik %d (ölçü 3 T5)' % EN_AZ_ARALIK,
+                             not_='kol 3–4 yalnız Rab merkezini, kol 7 yalnız hitap merkezini değiştirir (havuz aynı); kol 5 (morfoloji) 1 kelime farkı — ayrıca sayılmadı',
+                             kollar=NAN)
+TEST_KOSULABILIR = (out[ANA_EVREN]['merkez']['hitap'].get('havuz') is not None
+                    and NAN['kol0_ham']['hitap']['K_eff'] >= HEDEF['hitap'] and NAN['kol0_ham']['hitap']['merkez_aralik']['hitap'] >= EN_AZ_ARALIK)
+out['_meta']['test_kosulabilir_on_denetim'] = TEST_KOSULABILIR
+if out[ANA_EVREN]['kalite_olcutu_hitap'].get('tuttu') is False:
+    DURUM.append('ham6236/hitap: kalite ölçütü (md. 72m) tutmadı')
+if not TEST_KOSULABILIR:
+    DURUM.append('ham6236/hitap: ölçüm öncesi NaN denetimi — K_eff < %d ya da merkez aralığı < %d' % (HEDEF['hitap'], EN_AZ_ARALIK))
+
 if __name__ == '__main__':                                  # runpy ile içe alınınca yazmaz / basmaz (denetim 1 C6)
     out['_meta']['durum'] = ('DURDU — md. 72m gereği kullanıcıya dönülür, ölçüm yok: ' + ' · '.join(DURUM)) if DURUM else 'tamam'
     yol = DEPO / 'tablolar/k3_havuz_taslak.json'
@@ -207,5 +239,6 @@ if __name__ == '__main__':                                  # runpy ile içe al�
         if E['hitap_havuz_ortusme'] is None: continue
         print('   hitap kalite ölçütü:', E['kalite_olcutu_hitap'])
         print('   hitap havuz örtüşmesi:', {L: (d['ortak_kelime'], d['ortak_ayet'], d['v'], d['v_dusulmus']) for L, d in E['hitap_havuz_ortusme'].items()})
+    for kol, d in NAN.items(): print('NaN ön-denetimi', kol, {m: (x.get('K'), x.get('K_eff'), x.get('havuz_en_az_aralik'), x.get('merkez_aralik')) for m, x in d.items()})
     print('DURUM:', out['_meta']['durum'])
     print('yazıldı:', yol.relative_to(DEPO), 'sha256', hashlib.sha256(open(yol, 'rb').read()).hexdigest())

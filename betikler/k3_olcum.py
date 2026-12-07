@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. İSKELET, sürüm 2 (notlar/ONKAYIT_K3_H1k2.md sürüm 2). DONDURULMADI.
+"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. İSKELET, sürüm 3 (notlar/ONKAYIT_K3_H1k2.md sürüm 3). DONDURULMADI.
 
 Üç ölçü (ön-kayıt §4) dizi düzeyinde tanımlıdır; aynı işlevler yapay ve gerçek kipte kullanılır:
   ölçü 1  sûre düzeyi fazla-yayılım: H1 istatistiği V = Σ n_s (p_s − p̄)² / Σ n_s; null tabaka içi ayet permütasyonu
@@ -93,7 +93,8 @@ def _gbar(pos, sure):
     d = np.diff(pos); ayni = sure[pos[1:]] == sure[pos[:-1]]
     g = d[ayni]
     return (float(np.log(g).mean()), int(len(g))) if len(g) else (float('nan'), 0)
-def olcu3(y, sure, P, rng, en_az_aralik=5):
+def olcu3(y, sure, P, rng, en_az_aralik=None):
+    if en_az_aralik is None: en_az_aralik = EN_AZ_ARALIK                 # ortak sabit (k3_havuz_kural)
     pos = np.flatnonzero(y); G, m = _gbar(pos, sure)
     if m < en_az_aralik: return dict(T=float('nan'), z=float('nan'), aralik=m)
     nul = []
@@ -109,7 +110,7 @@ def sira_p(T_m, T_havuz):
     return dict(r=r, K=K, p=(r + 1) / (K + 1), esik_gecer=Fraction(r + 1, K + 1) <= ESIK)
 
 sys.path.insert(0, str(DEPO / 'betikler'))
-from k3_havuz_kural import adim_havuz                     # tek kural tanımı (k3_havuz.py ile ortak; md. 71l)
+from k3_havuz_kural import adim_havuz, EN_AZ_ARALIK      # tek kural tanımı (k3_havuz.py ile ortak; md. 71l)
 
 def havuz_R4(v_m, dp_m, v, dp, aday, hedef, dp_tavan=0.10, v_alt=20, kmax=80):
     """yalnız yapay kip: ortak kuralın dizi sarmalayıcısı. Gerçek kip havuzu YALNIZ donmuş tablolar/k3_havuz.json'dan okur."""
