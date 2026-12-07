@@ -1,0 +1,21 @@
+{
+ "aciklama": "U08 donmuş parmak izleri (md. 67b). u08_kontrol.py --kos veri okumadan önce denetler; tutmazsa durur. Bu dosya kendini listelemez; SHA'sı dondurma kartında.",
+ "onkayit_surumu": 6,
+ "numpy": "2.5.3",
+ "python": "3.13.18",
+ "PYTHONHASHSEED": "0",
+ "CHUNK": 30000,
+ "dosyalar": {
+  "betikler/u08_sinif.py": "c075c379d65b9716b12afa5fd75c5abb07dbd195efcd409187e7f2fc33468705",
+  "betikler/u08_kontrol.py": "3916f4c8ea4feec50de1d9af275829c419f9f9bdd346f755fb964dcd1997d315",
+  "tablolar/u08_sinif.json": "435cddba29cbfac051c057191fd2ebbcc2f19fe5750c053841d81191f6eec23f",
+  "notlar/ONKAYIT_U08.md": "af66013306394d435a6a2fb3091e9403bb48ff74c0a9fac8162a672a53fe7b05",
+  "veri/kuran_veri.json": "64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853",
+  "betikler/defter.py": "8b208f1c54f25c3680368988b222bff8df86703156962117658583ba8a8ca969",
+  "tablolar/t2_tur/kume/U.json": "340f3681b001c08947c2d95781ba00128924024d81dfa703ee2a94979345f6b0",
+  "tablolar/t2_triyaj.json": "46fc99eb96ac406eb83b8782ed277889e451f76367dfd230d77979208742ecea",
+  "tablolar/t2_t3_ekleri.json": "a430a68690ab9fb040e8543af478b5c2fbdd9f6a5820f385fd444a48572c4f4a",
+  "bulgular/aday_bulgular.json": "b8ef10d32e29fda15570d5ffee00c63f1ec23895768b1575786f49501b60c02b",
+  "tablolar/t2_tur/kaynak/m_adaylar.json": "80d8c8f527ffac610668e22a590a4dc5ed7efa31e84430173a98749568ef5db3"
+ }
+}

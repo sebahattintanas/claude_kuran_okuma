@@ -253,3 +253,52 @@ Kesin p: N2 için sûre başına null olasılığıyla Poisson-binom, N3 için B
 ### Yeni AÇIK
 - **S5-1 (ön-kayıt §0.1-17; onay bekler):** md. 66y "kol 2 değişmez" diyor. Betikte kol 2'nin null'u (bağımsız permütasyon) aynen kaldı; ancak gösterge gözlenenle aynı olmak zorunda olduğu için permütasyon dizisinde de md. 66y'nin döngüsel tanımıyla, k = 0'da hesaplanıyor. Öteki okuma (kol 2'de sürüm 4 doğrusal göstergesi) kolu iki etkenli yapardı (null + gösterge; md. 27(14c)).
 - Commit / push yapılmadı.
+
+---
+
+## md. 67 işlemleri (2026-12-07; denetim `rapor_U08_betik.md` KOŞULLU GEÇER sonrası)
+
+### Betik (`betikler/u08_kontrol.py`)
+- **K1 (md. 67b):** `parmak_denetle()` eklendi. `kos_kip()` önce onayı (`U08_KOSU_ONAYI=evet`), sonra `PYTHONHASHSEED=0`'ı denetler; ardından, **veri okunmadan önce**, `tablolar/u08_parmak.json`'u okur. Her dosyanın SHA-256'sı ve numpy sürümü donmuş değerle karşılaştırılır; tutmayan, eksik dosya ya da parmak dosyasının yokluğu → `sys.exit`.
+  - Parmak dosyasının kendi SHA'sı ve donmuş içerik koşu çıktısına (`u08_kosu.json`) yazılır.
+- **Sahte parmak sınaması (`--yapay` içinde `parmak_sinama()`; gerçek dosyalara dokunmaz):**
+  - Doğru parmak dosyası → **geçti**.
+  - SHA bozuk → **durdu** ("SHA tutmuyor").
+  - numpy sürümü farklı → **durdu**.
+  - Listede olup diskte olmayan dosya → **durdu**.
+  - Parmak dosyası yok → **durdu**.
+- Başlığa sürüm notu eklendi (sürüm 5 + md. 66x–z, 67).
+- `--kos` çalıştırılmadı.
+- **Duman testi** (yalnız kos_kip ve yorumlar değil, `--yapay`'a da yeni bir adım eklendiği için koşuldu). Yeni betikle şunlar yeniden hesaplandı ve `ciktilar/u08_yapay.json` (sürüm 5 koşusu, SHA `700e6bdf…`) ile karşılaştırıldı:
+  - parmak sınaması (yukarıdaki beş durum, beklenen gibi);
+  - 1018 gösterge doğrulaması (200.685 kesim, uyuşmazlık 0) → aynı;
+  - ekilmiş etki (beş test) → birebir aynı;
+  - değişkenlik ve sabitlenenler → birebir aynı;
+  - kalibrasyonun ilk 3 tekrarı (10 test) → p'ler birebir aynı.
+  
+  İstatistik kodu değişmediği için `u08_yapay.*` yeniden üretilmedi. Bu dosyalar sürüm 5 betiğiyle üretildi; parmak sınaması anahtarını içermez.
+
+### Parmak dosyası ve döngü
+- `tablolar/u08_parmak.json` en son yazılır ve kendini listelemez.
+- Listede şunlar var:
+  - U08 betikleri (`u08_sinif.py`, `u08_kontrol.py`), `u08_sinif.json`, `ONKAYIT_U08.md`, `veri/kuran_veri.json`, `betikler/defter.py`;
+  - ön-kayıt §9'daki beş T2 girdisi: `U.json`, `t2_triyaj.json`, `t2_t3_ekleri.json`, `aday_bulgular.json`, `m_adaylar.json`;
+  - numpy "2.5.3".
+- **Not (döngü):** ön-kaydın SHA'sı parmak dosyasının içinde olduğu için parmak dosyasının SHA'sı ön-kayıt §9'a yazılamaz. Yazılsaydı ön-kayıt değişir, parmak dosyasındaki SHA bayatlardı. §9 bunu açıklar; parmak SHA'sı dondurma kartına (KARARLAR) ve yönetici özetine yazılır.
+  - Aynı nedenle bu raporun SHA'sı §9'dadır; bu rapor ise ön-kayıt ve parmak SHA'larını içermez.
+- **Not (md. 56h listesi):** md. 56h yedi dosya sayar; md. 67b'nin "beş T2 girdisi" ifadesi ön-kayıt §9'daki beş U08 girdisine karşılık gelir. Parmak listesine bu beşi alındı. `K1.json` ve `K2.json` (öteki aileler) eklenmedi; şu anki SHA'ları da md. 56h ile aynı.
+
+### SHA-256 (ön-kayıt ve parmak dosyası hariç)
+
+| Dosya | SHA-256 |
+|---|---|
+| `betikler/u08_kontrol.py` | `3916f4c8ea4feec50de1d9af275829c419f9f9bdd346f755fb964dcd1997d315` |
+| `betikler/u08_sinif.py` | `c075c379d65b9716b12afa5fd75c5abb07dbd195efcd409187e7f2fc33468705` |
+| `tablolar/u08_sinif.json` | `435cddba29cbfac051c057191fd2ebbcc2f19fe5750c053841d81191f6eec23f` |
+| `betikler/u08_1018_null_deneme.py` | `15f65cdff1eca23c59a49f35415eb6a4ef65121fdd208fb4c50eb8a8134d389b` |
+| `ciktilar/u08_1018_null_deneme.json` | `67802c1b5f0c8803a262efee5cdd77097ccfefede18e46285457ec5c3a5b7fff` |
+| `ciktilar/u08_1018_null_deneme.txt` | `bcf5799078328348fdf52224e36e03cbd806a6cb009ddaaa70b4679b64f76926` |
+| `ciktilar/u08_yapay.json` | `700e6bdffd7f8ddeffcbe0594e702177d244379a7aa783d9bd1dd1def4b61145` |
+| `ciktilar/u08_yapay.txt` | `53fa3fae386de8361603d0c6d9d5f12b48da39fbcdee86c80604cdf567276e75` |
+
+1018 kol 7 için §7'ye bir cümle eklendi: pay R(j) dışındaki ayetlerden, payda n − L'den alınır; R(j)'nin kesimden sonraki parçası paydada kalır (md. 66y'de yazıldığı gibi). Commit / push yapılmadı.

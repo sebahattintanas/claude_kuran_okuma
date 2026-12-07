@@ -2,7 +2,8 @@
 """
 u08_kontrol.py — U08 ailesi test betiği (ONKAYIT_U08 sürüm 4 + md. 66v, 66w; DONDURULMADI).
 
-Sürüm 5 (md. 66x–z): 1018 göstergesi ve null'u döngüsel uzayda (md. 66y); betik seçimleri md. 66z ile onaylı.
+Sürüm 5 + md. 66x–z, 67 (ön-kayıt SÜRÜM 6): 1018 göstergesi ve null'u döngüsel uzayda (md. 66y; kol 2'de gösterge aynı tanımla,
+md. 67a); betik seçimleri md. 66z ile onaylı; --kos donmuş parmak izlerini tablolar/u08_parmak.json'dan denetler (md. 67b).
 
 Kipler
   --yapay  Yalnız yapay veriyle sınama (md. 66j-23): değişkenlik, sabitlenenler, kalibrasyon, ekilmiş etki,
@@ -53,6 +54,7 @@ import numpy as np
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SINIF_TABLO = os.path.join(KOK, 'tablolar', 'u08_sinif.json')
 ONKAYIT = os.path.join(KOK, 'notlar', 'ONKAYIT_U08.md')
+PARMAK = os.path.join(KOK, 'tablolar', 'u08_parmak.json')   # md. 67b; kendisi listede yer almaz
 
 B_KOSU = 420_000          # §1.5
 B_BOOT = 2_000            # §1.6 (md. 66j-13, 66u C1)
@@ -1179,6 +1181,8 @@ def yapay_kip(args):
     log('[0] çift koruyan karıştırma düzgünlüğü (tam sayım)')
     J['ae_duzgunluk'] = ae_duzgunluk(log)
     J['st1018_dogrulama'] = st1018_dogrula(log)
+    log('[0b] parmak izi denetimi (sahte dosyalarla; md. 67b)')
+    J['parmak_sinamasi'] = parmak_sinama(log)
     log('[i] değişkenlik ve sabitlenenler')
     J['degiskenlik'] = yapay_degiskenlik(log)
     log('[iii] ekilmiş etki (B = 2.000)')
@@ -1224,11 +1228,66 @@ def sha(yol):
     return hashlib.sha256(open(yol, 'rb').read()).hexdigest()
 
 
+def parmak_denetle(yol, kok):
+    """md. 67b: donmuş SHA-256'lar ve numpy sürümü; herhangi biri tutmazsa sys.exit (veri okunmadan önce çağrılır)."""
+    if not os.path.exists(yol):
+        sys.exit('HATA: parmak izi dosyası yok: %s' % yol)
+    P = json.load(open(yol, encoding='utf-8'))
+    hatalar = []
+    if P.get('numpy') != np.__version__:
+        hatalar.append('numpy sürümü %s ≠ donmuş %s' % (np.__version__, P.get('numpy')))
+    for rel, beklenen in sorted(P['dosyalar'].items()):
+        tam = os.path.join(kok, rel)
+        if not os.path.exists(tam):
+            hatalar.append('dosya yok: %s' % rel)
+        elif sha(tam) != beklenen:
+            hatalar.append('SHA tutmuyor: %s' % rel)
+    if hatalar:
+        sys.exit('HATA: parmak izi denetimi başarısız (md. 67b):\n  ' + '\n  '.join(hatalar))
+    return P
+
+
+def parmak_sinama(log):
+    """--yapay: sahte parmak dosyasıyla denetimin geçtiğini / durduğunu gösterir (gerçek dosyalara dokunmaz)."""
+    import tempfile
+    sonuc = {}
+    with tempfile.TemporaryDirectory() as d:
+        for ad, icerik in (('a.txt', 'bir'), ('alt/b.json', '{"x": 1}')):
+            os.makedirs(os.path.dirname(os.path.join(d, ad)), exist_ok=True)
+            open(os.path.join(d, ad), 'w', encoding='utf-8').write(icerik)
+        dogru = {'numpy': np.__version__, 'dosyalar': {'a.txt': sha(os.path.join(d, 'a.txt')),
+                                                       'alt/b.json': sha(os.path.join(d, 'alt/b.json'))}}
+        vakalar = {
+            'dogru': dogru,
+            'sha_bozuk': {**dogru, 'dosyalar': {**dogru['dosyalar'], 'a.txt': '0' * 64}},
+            'numpy_farkli': {**dogru, 'numpy': '0.0.0'},
+            'dosya_eksik': {**dogru, 'dosyalar': {**dogru['dosyalar'], 'yok.json': '0' * 64}},
+        }
+        for ad, P in vakalar.items():
+            yol = os.path.join(d, 'parmak_%s.json' % ad)
+            json.dump(P, open(yol, 'w', encoding='utf-8'))
+            try:
+                parmak_denetle(yol, d)
+                sonuc[ad] = 'geçti'
+            except SystemExit as e:
+                sonuc[ad] = 'durdu: ' + str(e).splitlines()[-1].strip()
+        try:
+            parmak_denetle(os.path.join(d, 'olmayan.json'), d)
+            sonuc['parmak_dosyasi_yok'] = 'geçti'
+        except SystemExit:
+            sonuc['parmak_dosyasi_yok'] = 'durdu'
+    assert sonuc['dogru'] == 'geçti' and all(v.startswith('durdu') for k, v in sonuc.items() if k != 'dogru'), sonuc
+    for k, v in sonuc.items():
+        log('  parmak sınaması %s: %s' % (k, v))
+    return sonuc
+
+
 def kos_kip():
     if os.environ.get('U08_KOSU_ONAYI') != 'evet':
         sys.exit('HATA: gerçek koşu Seviye 3 onayı ister. U08_KOSU_ONAYI=evet ortam değişkeni olmadan --kos çalışmaz.')
     ortam = ortam_kontrol()
-    parmak = {'u08_kontrol.py': sha(os.path.abspath(__file__)), 'u08_sinif.json': sha(SINIF_TABLO),
+    donmus = parmak_denetle(PARMAK, KOK)            # md. 67b: veri okunmadan önce; tutmazsa durur
+    parmak = {'u08_parmak.json': sha(PARMAK), 'u08_kontrol.py': sha(os.path.abspath(__file__)), 'u08_sinif.json': sha(SINIF_TABLO),
               'u08_sinif.py': sha(os.path.join(KOK, 'betikler', 'u08_sinif.py')), 'ONKAYIT_U08.md': sha(ONKAYIT)}
     kayit = json.load(open(SINIF_TABLO, encoding='utf-8'))
     assert len(kayit) == 6236
@@ -1238,6 +1297,7 @@ def kos_kip():
     R = tumu(korpus, B_KOSU, tohum)
     R['ortam'] = ortam
     R['parmak_izleri'] = parmak
+    R['donmus_parmak'] = donmus
     R['B'] = B_KOSU
     R['esik'] = ESIK
     R['tohum_sayisi'] = len(tohum.goruldu)

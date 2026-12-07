@@ -2,11 +2,12 @@
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 5 (md. 66x–z) — BETİK DENETİMİNE HAZIR (2026-12-07). DONDURULMADI. Gerçek veride ölçüm yapılmadı; betikler yazıldı ve
-yalnız yapay kipte koşuldu (`notlar/U08_BETIK_RAPORU.md`). Sürüm 0'ın 23 açık
+**Durum:** SÜRÜM 6 (md. 66x–z, 67) — DONDURMAYA HAZIR (2026-12-07). DONDURULMADI. Gerçek veride ölçüm yapılmadı; betikler yazıldı ve
+yalnız yapay kipte koşuldu (`notlar/U08_BETIK_RAPORU.md`); betik denetimi (`rapor_U08_betik.md`, KOŞULLU GEÇER) md. 67 ile işlendi. Sürüm 0'ın 23 açık
 noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı. Sürüm 3'ün denetimi
 (`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Sürüm 4 açığı S4-1 md. 66v ile kapandı (§14); yeniden denetim `rapor_U08_onkayit_2.md` Y1, Y2 işlendi; Y3 md. 66w ile kapandı. Açık nokta yok — betik aşamasına hazır. Sürüm 5: betik raporunun 1018 null bulgusu md. 66x–y ile, betik AÇIK 1–8 md. 66z ile kapandı (§15).
-Sıra (md. 66, son bent): sürüm 4 → yeniden denetim → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
+Sıra (md. 66 son bent, md. 67): sürüm 4 → yeniden denetim → betik (yapay kip) → 1018 null düzeltmesi (md. 66x–y) → betik denetimi →
+md. 67 düzeltmeleri (sürüm 6) → **denetçi kısa teyit → dondurma (Seviye 3) → tek koşu (Seviye 3)**. Şu an: denetçi kısa teyidi bekleniyor.
 **Etiket:** T2 aday havuzu toplu testi (md. 56b); her aday global paydaya (1040) zaten sayılıdır, bu ön-kayıt paydayı değiştirmez.
 **Ana testler (md. 66i):** 7, 114, 509, 1018, 1042 — beş ana p. **427 ve 466:** ana testsiz, yalnız betimleme; raporda "koşulmadı";
 doğrulama yeri kontrol korpusu (md. 53d).
@@ -27,7 +28,7 @@ aktarıldı. Olay md. 66i'den sonraki notta kayıtlı; dondurmadan önce denetç
 önce / sonra karşılaştırılarak yapıldı).
 Sürüm 1–4 hazırlanırken md. 66(c) yeniden okunmadı; sürüm 4 için denetim raporu §6.0 ile ilgili B6 bölümü (66c karşılaştırması)
 atlanarak okundu. Öteki altı adayın istatistikleri yazar tarafından hesaplanmadı; hiçbir veri dosyası açılmadı.
-Sürüm 5 de aynı yöntemle hazırlandı (§6.0 açılmadı; bölümün parmak izi önce / sonra karşılaştırıldı); md. 66(c) okunmadı. Betik yazarı
+Sürüm 5 ve 6 da aynı yöntemle hazırlandı (§6.0 açılmadı; bölümün parmak izi önce / sonra karşılaştırıldı); md. 66(c) okunmadı. Betik yazarı
 yalnız `tablolar/u08_sinif.json`'u üretti (doğrulama + SHA; dağılım okunmadı); gerçek veride istatistik hesaplanmadı.
 
 ### §0.1 Yazarın teknik tamamlamaları (md. 66u C11 — dondurma kartında kullanıcıya bu tek liste gösterilir)
@@ -51,8 +52,13 @@ Betik aşamasının tamamlamaları — **md. 66z ile onaylı** (kullanıcı: "Ev
 15. (66z-7) 114 kol 6/7, 1018 kol 6/7, 1042 kol 6/7/8 öteki ayarları ana koldan alır (ana sınıf, keşif sûresi dışarıda, ana null).
 16. (66z-8) 1042 kol 6 yönü üst kuyruk (beklenenden uzun).
 
-Sürüm 5 yazar eki (onay bekler):
-17. §7 kol 2: bağımsız permütasyon dizisinde gösterge, gözlenenle aynı döngüsel tanımla k = 0'da (kesim dizinin sonunda) hesaplanır.
+Sürüm 5 yazar eki — **onaylı (md. 67a)**:
+17. §7 kol 2: bağımsız permütasyon dizisinde gösterge, gözlenenle aynı döngüsel tanımla k = 0'da (kesim dizinin sonunda) hesaplanır;
+    kolda değişen tek etken null'dur (md. 27(14c)); md. 66y'deki "kol 2 değişmez" null'u anlatır.
+
+Betik denetimi tamamlamaları — **onaylı (md. 67d, K4)**:
+18. "Eşiği geçer" = p ≤ 0,05 / 1040 (eşitlik dahil); "eşik kaybolur" = p > 0,05 / 1040.
+19. Null sd'leri (etki paydası) ve bootstrap kovaryansı ddof = 0 ile (çekim sayısına bölünerek) hesaplanır.
 
 ---
 
@@ -314,7 +320,9 @@ aynı olduğunu doğruladı.
 - **Betimleme (md. 66f(a); numaralar md. 66q YENİ-5; döngüsel tanım md. 66y):** kol 6 = L ≥ 5, n_s − L ≥ 5, uygunluk n_s ≥ 10, sınıf
   döngüsel dizide tek koşu; kol 7 = "azınlık": L ≥ 3, n_s − L ≥ 3, uygunluk n_s ≥ 6, gösterge = j'nin sınıfının önceki kısımdaki payı < 0,10;
   önceki kısım = kesimi içeren döngüsel koşu R(j)'nin dışındaki ayetler, pay = o sınıftan R(j) dışındaki ayet sayısı, payda n_s − L
-  (md. 66r S2-2, 66y). Uygunluk her kolda sabit (çekimden bağımsız). Kol 6 ve 7 ana null (döngüsel kaydırma) ile koşulur (md. 66u C8, 66y).
+  (md. 66r S2-2, 66y). Kol 7'de pay ile payda bilerek simetrik değildir: pay yalnız R(j) dışındaki ayetleri sayar, payda n_s − L ise R(j)'nin
+  kesimden sonraki parçasını da içerir (md. 66y metni; md. 67e). Uygunluk her kolda sabit (çekimden bağımsız). Kol 6 ve 7 ana null
+  (döngüsel kaydırma) ile koşulur (md. 66u C8, 66y).
   Sûre 35 tek başına "hipotezi doğuran gözlem" (kaynak: kol 1 çekimleri). Gözlenen / beklenen G.
 - **Dışlananlar:** sûre 35 (ana); 20 mukattaa ayeti; n_s < 6 sûreler.
 - **Körlük:** 1018 için değer hesaplanmadı (md. 66f).
@@ -353,21 +361,38 @@ aynı olduğunu doğruladı.
 
 ---
 
-## §9 Girdi dosyaları ve parmak izleri
+## §9 Girdi dosyaları ve parmak izleri (md. 56h, 66j-16, 67b–c; sürüm 6)
 
-Koşudan önce, dondurma ile birlikte yazılır. md. 56h'deki T2 girdileri (değişmediği koşu öncesi `sha256sum` ile doğrulanır):
-`tablolar/t2_tur/kume/U.json` 340f3681… · `tablolar/t2_triyaj.json` 46fc99eb… · `tablolar/t2_t3_ekleri.json` a430a686… ·
-`bulgular/aday_bulgular.json` b8ef10d3… · `tablolar/t2_tur/kaynak/m_adaylar.json` 80d8c8f5… (tam değerler md. 56h).
+**Koşu öncesi denetim (md. 67b):** `u08_kontrol.py --kos`, onay (`U08_KOSU_ONAYI=evet`) ve `PYTHONHASHSEED=0` denetiminden sonra, veri
+okumadan önce `tablolar/u08_parmak.json`'u okur; aşağıdaki "parmak listesi" dosyalarının SHA-256'sı ve numpy sürümü tutmazsa durur.
 
-Yer tutucular (koşu öncesi doldurulacak):
-- `veri/kuran_veri.json` — SHA: ___
-- `betikler/defter.py` — SHA: ___ (yalnız `kafiye()` kullanılır; dosya değişmez)
-- `betikler/u08_sinif.py` — SHA: ___ (md. 66j-16)
-- `tablolar/u08_sinif.json` — SHA: ___ (md. 66j-16)
-- U08 test betiği — SHA: ___
-- Bu ön-kayıt metni (dondurulan sürüm) — SHA: ___
+Parmak listesi (`u08_parmak.json` içinde; tam değerler):
+- `betikler/u08_sinif.py` c075c379d65b9716b12afa5fd75c5abb07dbd195efcd409187e7f2fc33468705 (md. 66j-16)
+- `tablolar/u08_sinif.json` 435cddba29cbfac051c057191fd2ebbcc2f19fe5750c053841d81191f6eec23f (md. 66j-16)
+- `betikler/u08_kontrol.py` (U08 test betiği) 3916f4c8ea4feec50de1d9af275829c419f9f9bdd346f755fb964dcd1997d315
+- `veri/kuran_veri.json` 64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853
+- `betikler/defter.py` 8b208f1c54f25c3680368988b222bff8df86703156962117658583ba8a8ca969 (yalnız `kafiye()` kopyalandı; dosya değişmez)
+- md. 56h'deki U08 girdileri: `tablolar/t2_tur/kume/U.json` 340f3681b001c08947c2d95781ba00128924024d81dfa703ee2a94979345f6b0 ·
+  `tablolar/t2_triyaj.json` 46fc99eb96ac406eb83b8782ed277889e451f76367dfd230d77979208742ecea ·
+  `tablolar/t2_t3_ekleri.json` a430a68690ab9fb040e8543af478b5c2fbdd9f6a5820f385fd444a48572c4f4a ·
+  `bulgular/aday_bulgular.json` b8ef10d32e29fda15570d5ffee00c63f1ec23895768b1575786f49501b60c02b ·
+  `tablolar/t2_tur/kaynak/m_adaylar.json` 80d8c8f527ffac610668e22a590a4dc5ed7efa31e84430173a98749568ef5db3
+- Bu ön-kayıt metni (`notlar/ONKAYIT_U08.md`, sürüm 6): SHA'sı `u08_parmak.json`'da ve dondurma kartında (kendi içine yazılamaz).
 
-(`tablolar/nuzul.json` md. 66i ile gereksiz.)
+Ortam (md. 67c): numpy **2.5.3** (koşuda assert), Python 3.13.18, `PYTHONHASHSEED=0`, `CHUNK = 30.000` (md. 66z-6).
+
+Belgeler (parmak listesi dışı; dondurma kaydı için):
+- `notlar/U08_BETIK_RAPORU.md` 1b03265e93fb1dc49c376073989a6a2be208af2ae2f525011e9b6609f930ebed
+- `betikler/u08_1018_null_deneme.py` 15f65cdff1eca23c59a49f35415eb6a4ef65121fdd208fb4c50eb8a8134d389b ·
+  `ciktilar/u08_1018_null_deneme.json` 67802c1b5f0c8803a262efee5cdd77097ccfefede18e46285457ec5c3a5b7fff ·
+  `ciktilar/u08_1018_null_deneme.txt` bcf5799078328348fdf52224e36e03cbd806a6cb009ddaaa70b4679b64f76926
+- Yapay kip çıktıları: `ciktilar/u08_yapay.json` 700e6bdffd7f8ddeffcbe0594e702177d244379a7aa783d9bd1dd1def4b61145 ·
+  `ciktilar/u08_yapay.txt` 53fa3fae386de8361603d0c6d9d5f12b48da39fbcdee86c80604cdf567276e75
+
+**`tablolar/u08_parmak.json`'un SHA'sı** bu metne yazılamaz: parmak dosyası bu metnin SHA'sını taşır; buraya yazılsaydı metin değişir ve
+parmak dosyasındaki değer bayatlardı. Parmak dosyası en son yazılır, kendini listelemez; SHA'sı dondurma kartına (KARARLAR) yazılır.
+
+(`tablolar/nuzul.json` md. 66i ile gereksiz. md. 56h'deki `K1.json`, `K2.json` öteki ailelerindir; U08 parmak listesinde değil.)
 
 ## §10 Sapma ve kapsam kaydı
 
@@ -517,4 +542,14 @@ Açık nokta kalmadı.
 | 1018 null seçimi | md. 66y ("N2") | gözlenen ve null aynı döngüsel uzayda; kol 1, 3, 4, 6 aynı; kol 7 önceki kısım = kesimi içeren döngüsel koşu dışı, payda n − L; kol 2 değişmez | §1.4, §7, §10.9 |
 | Betik AÇIK 1–8 | md. 66z ("Evet") | betikteki seçimler aynen | §0.1 madde 9–16 |
 
-Sürüm 5 yazar eki (onay bekler): §0.1-17 (1018 kol 2'de göstergenin k = 0 tanımı).
+Sürüm 5 yazar eki §0.1-17 (1018 kol 2'de göstergenin k = 0 tanımı) md. 67a ile onaylandı.
+
+## §16 Betik denetimi — KAPANDI (md. 67; rapor `notlar/denetim_okuma_sonu/rapor_U08_betik.md`)
+
+| Madde | Karar | İşlendiği yer |
+|---|---|---|
+| S5-1 / K3 (1018 kol 2 göstergesi) | md. 67a | §0.1-17 |
+| K1 (koşu öncesi SHA denetimi) | md. 67b | `tablolar/u08_parmak.json`; betikte `parmak_denetle()`; §9 |
+| K2 (§9 doldurma) | md. 67c | §9 |
+| K4 (eşik ≤; ddof = 0) | md. 67d | §0.1-18, 19 |
+| Bayat metinler; 1018 kol 7 pay / payda | md. 67e | betik başlığı; §0 Sıra; §7 |
