@@ -1,0 +1,9 @@
+U08 gerçek koşu — B = 420000, eşik = 0.0000481, numpy 2.5.3
+7: {"p": 0.25157797243339897, "hukum": "desteklenmedi"}
+114: {"p": 0.667974600060476, "hukum": "desteklenmedi"}
+509: {"p": 0.18887574077204577, "hukum": "desteklenmedi", "not": "509 kırılgan olamaz (§10.7; md. 66h kolları betimleme)"}
+1018: {"p": 0.935504915464487, "hukum": "desteklenmedi"}
+1042: {"p": 0.4055918914478775, "hukum": "desteklenmedi"}
+427: {"hukum": "koşulmadı (md. 66i)"}
+466: {"hukum": "koşulmadı (md. 66i)"}
+parmak izleri: {"u08_parmak.json": "2b9af5870594f1239e8417ce17ea5dcdf0df1a1bc67da22839d8988b5b9bacb9", "u08_kontrol.py": "3916f4c8ea4feec50de1d9af275829c419f9f9bdd346f755fb964dcd1997d315", "u08_sinif.json": "435cddba29cbfac051c057191fd2ebbcc2f19fe5750c053841d81191f6eec23f", "u08_sinif.py": "c075c379d65b9716b12afa5fd75c5abb07dbd195efcd409187e7f2fc33468705", "ONKAYIT_U08.md": "af66013306394d435a6a2fb3091e9403bb48ff74c0a9fac8162a672a53fe7b05"}
