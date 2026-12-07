@@ -1390,3 +1390,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(a) AÇIK-2 ayet evreni — kullanıcı: "Ham ana".** Seçenekler: (a) tekil 6133 ana, ham 6236 kol 1 · (b) ham ana, tekil kol 1 · (c) ham ana,
       tekil yalnız betimleme. Matematikçi eğilimi (a) (H1 / H1-k2 sürekliliği; nakarat tekrarları ölçü 3'ü ve Rab'ı mekanik etkiler — 55:13 Rab v 866 → 822).
       Karar (b): ham 6236 ana, tekil 6133 kol 1. Hitap havuzu K = 61 (ham); tekilde أَيّ'nin hitap havuzuna girmesi (AÇIK-6) ana kolu etkilemez.
+    - **(b) AÇIK-1 hitap tanımı — kullanıcı: "(d) Yâ'sız + harfsiz nidâ".** Dilbilimci önerisi (d) = okuyucu kuralı (VOC + أَيّ sonrası münâdâ +
+      يَٰبَنِىٓ ءَادَمَ; 5 Allâhümme içeride) + **M1** yâ'sız أَيُّهَا (LEM:أَيّ + ACC + ATT|SUFF ه, VOC yok; 10 ayet: 4:133, 12:46, 12:70, 15:57,
+      24:31, 36:59, 39:64, 51:31, 55:31, 56:51) + **M2** harfsiz Rab nidâsı (VOC'suz LEM:رَبّ + ACC + PRON|SUFF 1P/1S; önceki kelime fiil / إِنّ
+      olan 25:21, 35:34 ve yâ'lı رَبِّى mef'ûl/bedel 6 kelime — 5:72, 5:117, 6:15, 19:47, 19:48, 72:20 — dışarıda); M1 ve M2 mekanik, donmuş kod.
+      El kalıntısı (≈5–8 kelime: 12:29, 12:101, 3:26 مَٰلِكَ, 39:46 فَاطِرَ, 44:18) ana tanıma girmez, betimleme notu. Kestirim: hitap 515 → ≈632
+      kelime, 363 → ≈459 ayet; hitap–Rab ortak kelime 2 → 99 (merkez–merkez örtüşmesi, havuzu etkilemez). Öteki seçenekler: (a)+M1 ana, M2
+      duyarlılık · (a) aynen · (c) Allâhümme hariç (dilbilimci: nahve aykırı, md. 37 ile çelişir). Sonuç: havuz, AÇIK-6 örtüşme listesi ve
+      AÇIK-12 kalite ölçütü yeni tanımla yeniden üretilir (§4.3); dondurmadan önce M1/M2 isabeti denetçinin kör örneklemiyle sınanır
+      (dilbilimci önerisi).
