@@ -1406,3 +1406,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(d) AÇIK-4a ölçü 2 tanımı — kullanıcı: "(a) Taslak tanım".** D = merkez ayetlerinde (merkez kelimeleri çıkarılmış) farklı içerik lemması
       sayısı; null = ayet göstergesinin sûre × uzunluk üçlüğü hücrelerinde permütasyonu; T2 = log(D / ort D_null). Öteki seçenekler: (b) konfigürasyon
       modeli (derece dışı nicelik + yeni kalibrasyon gerekir) · (c) ölçü 2 betimleme.
+    - **(e) AÇIK-4b ölçü 2 yönü — kullanıcı: "(a) Üst yön".** Tek yönlü, üst (merkez daha çok farklı bağlamda). Öteki seçenekler: (b) alt (kalıplaşmış bağlam;
+      2:21 türü) · (c) betimleme. İki yönlü olanaksız (§2).
