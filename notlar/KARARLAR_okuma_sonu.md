@@ -1483,3 +1483,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 74. **K-3 / H1-k2 tek koşu (2026-12-07) — kullanıcı: "(b) Bekle, yeni oturumda".** Seviye 3. Seçenekler: (a) koş · (b) bekle, yeni oturumda · (c) koşma.
     Karar (b): ön-kayıt dondurulmuş hâlde (md. 73a, parmak db4e410a) bekler; koşu yeni oturumun ilk işi olarak kullanıcıya yeniden sorulur. Kapanış notu
     `notlar/OTURUM_2026-12-07_2_KAPANIS.md`.
+
+## 2026-12-07 (3) — K-3 / H1-k2 tek koşu
+
+75. **K-3 / H1-k2 tek gerçek koşu (2026-12-07) — kullanıcı: "(a) Koş".** Seviye 3. Seçenekler: (a) koş · (b) bekle · (c) koşma. md. 74'ün beklettiği koşu.
+    Koşu öncesi denetim (yönetici): `sha256sum tablolar/k3_parmak.json` = db4e410a142ac40f1a6d8d91a6ea4b639029a74559a2ffb71188acb6b58d999a (md. 73a ile aynı);
+    parmaktaki 15 yol yeniden hashlendi, uyuşmaz 0; ortam python 3.13.18 · numpy 2.5.3 · scipy 1.18.1 · PYTHONHASHSEED 0; `k3_sonuc.json` / `k3_ara.json` yok.
+    Komut ONKAYIT §13.5: `K3_KOSU_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/k3_olcum.py --kos`. Ardından denetçi koşu sonrası denetimi; hüküm dili §8.
+    Oturum kotası: bu oturumun tek gerçek koşusu.
