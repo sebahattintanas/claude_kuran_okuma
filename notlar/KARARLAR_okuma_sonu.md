@@ -1269,3 +1269,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       işlendi.) Seçenekler: (a) kol 2'de en uzun koşu ve runs ikisi de bağımsız permütasyona karşı mid-p (+ 66h birleştirmesi); runs tek yönlü
       "beklenenden az" · (b) yalnız en uzun koşu; runs yalnız gözlenen. Karar (a); betimleme, 509 kırılgan olamaz (66u K5). Okuma notu: fâsıla
       blok sürekliliği nedeniyle "az kuşak" beklenir. **`ONKAYIT_U08.md` açık noktası kalmadı → betik aşaması.**
+    - **(x) 1018 ana null yanlılığı — kullanıcı: "A".** (`notlar/U08_BETIK_RAPORU.md`, yapay kip.) Bulgu: döngüsel kaydırma, sûre sonu
+      etkisi olmayan ama blok yapılı (kalıcı Markov) yapay dizilerde α = 0,05'te %31 ret veriyor (önceden rastgele döndürülmüş veride 0,025):
+      kesim noktasındaki blok ikiye bölünür, bir parçası "önceki kısım"a düşer → null göstergesi yapay olarak 0'a çekilir; 66j-11'deki
+      "baş–son yapay komşuluk" zararsız bir sınır değil. Seçenekler: (a) matematikçi döngüyü hesaba katan düzeltilmiş bir null tasarlar ve
+      aynı yapay sınamada kalibrasyon (~0,05) gösterilir; kalibre olmazsa (b); md. 57(3)'ten sapma · (b) 1018 betimleme (payda 4 p; doğrulama
+      kontrol korpusu) · (c) aynen + uyarı. Karar (a) (kalibre olmazsa (b)).
