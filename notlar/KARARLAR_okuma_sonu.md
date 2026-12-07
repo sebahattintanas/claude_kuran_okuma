@@ -1320,3 +1320,18 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 69. **U08 tek koşu (2026-12-07 sabah) — kullanıcı: "a".** Seviye 3. Seçenekler: (a) koş · (b) bekle, yeni oturumda · (c) koşma. Karar (a).
     Komut: `U08_KOSU_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/u08_kontrol.py --kos` (depo kökünden; numpy 2.5.3, Python 3.13.18).
     Oturum kotası: 1 / 1. Koşu sonrası bağımsız denetim.
+
+70. **U08 koşu sonucu ve sonraki adım (2026-12-07) — kullanıcı: "bu oturumu kapat diğer oturumda devam edeceğiz fakat öncesinde kriptolog
+    oturumunda işlerim olacak, sonrasında yeni açacağım oturumda mukatta tam denetim şeklinde yapılacak".**
+    - **Koşu sonucu (md. 69; koşu sonrası denetim `rapor_U08_kosu.md` GEÇER):** beş ana test **desteklenmedi** — 7 p 0,2516 · 114 p 0,6680 ·
+      509 p 0,1889 · 1018 p 0,9355 · 1042 p 0,4056 (eşik 0,05/1040); 427 / 466 koşulmadı (md. 66i); kırılgan uygulanmaz. Keşif sûreleri dahil
+      (kol 1): 0,293 / 0,485 / 0,239 / 0,870 / 0,364. Global eşiği geçen yalnız bağımsız permütasyon kolları (1018 kol 2, 509 kol 2 —
+      fâsılanın bilinen blok yapısı; md. 66w öngörüsü). Sonuç Kur'an içidir (md. 53d); "desteklenmedi" ≠ "örüntü yok". Yan bulgu: sûre 20'nin
+      keşifteki "4 sınıf"ı md. 65 medde açığı + 20:1 mukattaa kaynaklı (ana tanımla 2 sınıf).
+    - **Mukattaa tam denetimi:** kullanıcı sorusu (koşu sonucu görüldükten sonra): "dışlanan mukattaları eklesek ne olur". Hiçbir kolda geri
+      eklenmemişti (md. 66l). Ayrı bir oturumda **tam denetim** (permütasyonlu, mukattaa dahil kol) yapılacak; etiket "koşu sonrası, aranırken;
+      betimleme; payda dışı; U08 hükmünü değiştirmez". Mukattaa ana sınıfları (yapısal, `u08_sinif.json`): N 15 (2, 3, 26, 28, 29–32, 40–46:1),
+      ص 7:1 ve 19:1, H 20:1, س 36:1, ق 42:2. Tasarım (hangi kollar, ana / ham sınıf) o oturumun ilk kararıdır.
+    - **U08'in resmî kapanışı** (ONKAYIT §17 sonuç bölümü, ELENENLER kaydı, aday durumları) mukattaa denetiminden sonra.
+    - Sıra: önce kullanıcının kriptolog oturumu (paralel; depo çakışmasına dikkat — `git pull --rebase`), sonra mukattaa denetimi, sonra
+      kalan 23 aile (U01–U24, U08 hariç) + tartışmalı 26 + TEKIL 657, T5–T7.
