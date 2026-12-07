@@ -1427,3 +1427,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kol 5, betimleme (md. 72i). Fark 1 kelime (4:105 رَأَى → أَرَى).
     - **(l) AÇIK-11 çözünürlük — kullanıcı: "(a) Kabul".** K = 61 (ham) ile 3 ölçüde eşiği (0,05/3) yalnız r = 0 geçer; r = 1 için K ≥ 40m − 1 = 119
       gerekir, hitap en çok 62–64. Ön-kayda açıkça yazılır. Öteki seçenekler: (b) K tavana · (c) 2 ölçüye inmek (ikisi de kazanç sağlamaz).
+    - **(m) AÇIK-12 kalite ölçütü — kullanıcı: "(c) Girer, tutmazsa sana dönülür".** Ölçüt ön-kayda girer: havuzun |ΔDP| medyanı ≤ 0,10 ve havuzun
+      ≥ %33'ü v'de merkezin 2 katı içinde (taslak ham %36, |ΔDP| 0,05). Havuz son tanımla (md. 72b) üretildiğinde tutmazsa, ölçüm yapılmadan kullanıcıya
+      dönülür. Öteki seçenekler: (a) tutmazsa otomatik betimleme · (b) girmez, yalnız rapor.
