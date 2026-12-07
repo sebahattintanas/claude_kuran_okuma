@@ -240,3 +240,8 @@ R4 DP tavanlı (|ΔDP| ≤ 0,10 sabit, v ≥ 20, yalnız v genişler).
 2. Hedef K / test edilen hücreler: (a) yalnız hitap × 3 ölçü test, K ≥ 59; lafız ve Rab betimleme · (b) ölçü 1 × 3 merkez, K ≥ 59 (lafız ve Rab için DP kalkar) · (c) 9 test, K ≥ 179 · (d) hepsi betimleme, K ≥ 20. Eğilim (a).
 3. Lafız tabakası: (a) isim (beyan) · (b) PN (K ≥ 20 yalnız anlamsız bantla). Eğilim (a).
 4. Aktörler: (a) betimleme, aile dışı · (b) aileye girsin (K yetmez). Eğilim (a).
+
+## Tur — Okuma 2 hazırlığı, tur 1 (açıldı 2026-12-07, yönetici)
+Kullanıcının isteği: "bu okumadan çıkardığımız dersler neler, okumaya kimler eşlik edebilir, herkesten bir görüş alalım; yeni bir okumada ne olmalı,
+neler kayıt altına alınmalı; sonra okuma planı çıkaralım." Kapsam: ilk okumanın (6236 / 6236) dersleri; ikinci okumanın amacı, rolleri, kayıt şeması,
+körlük ve usul. Uzmanlar: on uzmanın hepsi. Kartlar: `notlar/ekip_masasi/okuma2_tur1/<uzman>.md`. Bu turda karar yok; kartlar yönetici sentezine gider.
