@@ -1411,3 +1411,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(f) AÇIK-5 ölçü 3 — kullanıcı: "(a) Sûre içi aralık".** T3 = sûre içi log-aralık, sûre içi permütasyon, yön üst (daha kümeli); kriptolog kartındaki
       Weibull β (küresel Poisson) betimleme. Öteki seçenekler: (b) Weibull β + küresel null ana (ölçü 1 ile örtüşür) · (c) ikisi ana (m = 4, K ≥ 79 → olanaksız).
       Not: yapayda ölçü 3 bütün merkezlerde hafif liberal (0,067).
+    - **(g) AÇIK-6 merkez–havuz örtüşmesi — kullanıcı: "(d) Kurucu lemma çıkar + düş".** Kalıbın kurucu lemmaları (أَيّ, بُنَىّ; آدَم zaten aktör)
+      havuz dışı; kalan örtüşen lemmalarda (ham: قَوْم 49, ناس 20, ذُو 7, رَسُول 3, سَماء / كافِر / نار / نَفْس 1'er ortak kelime) hitap kelime konumları
+      havuz göstergesinden düşülür; havuz üyeliği özgün kovaryatlarla kurulur (denetim rapor_K3_onkayit_1 not 1). Taslak K 61 (ham). Öteki seçenekler:
+      (a) olduğu gibi · (b) yalnız düşme, kurucu lemmalar havuzda · (c) örtüşen lemmalar çıkar (K 53 → test olanaksız). Kural md. 72b'nin yeni hitap
+      tanımıyla yeniden üretilen havuza aynen uygulanır.
