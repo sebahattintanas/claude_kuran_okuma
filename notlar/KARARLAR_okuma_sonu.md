@@ -1459,3 +1459,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - Dondurmadan önce kalan işler: §13.3 gerçek veri yükleyici + karıştırılmış gerçek iskelet denemesi (kol 7 ve 72g düşmesi dahil); yapay kalibrasyonun
       son betikle yeniden üretilip eşitliğinin gösterilmesi (denetim 3); denetim 3 metin düzeltmeleri (§9.6, §10.2, §10.5); betik denetimi; dondurma
       (Seviye 3, kullanıcı).
+    - *Yönetici düzeltme notu (72f'ye; karar değişmez):* md. 72f'de kullanıcıya bildirilen "yapayda ölçü 3 bütün merkezlerde hafif liberal (0,067)" bilgisi
+      bir betik hatasından geliyordu (ölçü 3'ü tanımsız 332 yapay merkez reddedilmiş sayılmış). Betik denetimi K1 düzeltmesinden sonra yeniden üretimde
+      doğru değerler nominal: α 0,05'te 0,039, eşikte 0,011 (ONKAYIT sürüm 5 §12; `ciktilar/k3/yapay_kalibrasyon.json` fddaeea5…). Kullanıcıya bildirildi.
