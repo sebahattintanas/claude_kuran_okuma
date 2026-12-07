@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. İSKELET, sürüm 0 (notlar/ONKAYIT_K3_H1k2.md sürüm 0). DONDURULMADI.
+"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. İSKELET, sürüm 1 (notlar/ONKAYIT_K3_H1k2.md sürüm 1). DONDURULMADI.
 
 Üç ölçü (ön-kayıt §4) dizi düzeyinde tanımlıdır; aynı işlevler yapay ve gerçek kipte kullanılır:
   ölçü 1  sûre düzeyi fazla-yayılım: H1 istatistiği V = Σ n_s (p_s − p̄)² / Σ n_s; null tabaka içi ayet permütasyonu
@@ -16,9 +16,10 @@ karar kesirli aritmetikle: p ≤ 0,05/3 ⇔ 60·(r + 1) ≤ K + 1.
 KİPLER
   --yapay   Yalnız sentetik derlem (Kur'an verisi OKUNMAZ). Kalibrasyon: null altında sıra p'sinin dağılımı ve gömülü etkide güç.
             Çıktı ciktilar/k3/yapay_kalibrasyon.json.
-  --kos     GERÇEK KOŞU. Şartlar: ortam K3_KOSU_ONAYI=evet; tablolar/k3_parmak.json var ve içindeki bütün SHA'lar tutuyor;
-            numpy sürümü tutuyor; çıktı dosyası yok. Sürüm 0'da gerçek veri yükleyici BİLEREK yazılmadı (gercek_veri()
-            NotImplementedError) — ön-kayıt açık noktaları kapanmadan yazılmaz.
+  --kos     GERÇEK KOŞU. Denetimler sys.exit ile (python -O altında da): K3_KOSU_ONAYI=evet; k3_sonuc.json ve k3_ara.json yok;
+            tablolar/k3_parmak.json var, ZORUNLU_PARMAK listesinin hepsini taşıyor, bütün SHA'lar tutuyor; PYTHONHASHSEED=0;
+            numpy / python / scipy sürümleri tutuyor. Gerçek veri yükleyici BİLEREK yazılmadı (gercek_veri() NotImplementedError).
+            Yapay kip parmak denetimini sahte dosyalarla sınar (parmak_sinama).
 Çalıştırma: depo kökünden  PYTHONHASHSEED=0 python3 betikler/k3_olcum.py --yapay
 """
 import sys, os, json, time, math, hashlib, platform
@@ -31,7 +32,8 @@ from scipy.stats import kstest
 
 DEPO = Path(__file__).resolve().parents[1]
 YAPAY, KOS = '--yapay' in sys.argv, '--kos' in sys.argv
-assert YAPAY != KOS, 'tam olarak biri: --yapay | --kos'
+if YAPAY == KOS:
+    sys.exit('HATA: tam olarak biri: --yapay | --kos')
 TOHUM = [20261207, 71]
 ESIK = Fraction(1, 20) / 3                     # 0,05 / 3 (md. 71m)
 BETIK_SHA = hashlib.sha256(open(__file__, 'rb').read()).hexdigest()
@@ -103,31 +105,93 @@ def sira_p(T_m, T_havuz):
     tol = 1e-9 * max(1.0, abs(T_m)); r = int((T_h >= T_m - tol).sum()); K = len(T_h)
     return dict(r=r, K=K, p=(r + 1) / (K + 1), esik_gecer=Fraction(r + 1, K + 1) <= ESIK)
 
-def havuz_R4(v_m, dp_m, v, dp, aday, hedef, dp_tavan=0.10, v_alt=20, kmax=80):
-    """md. 71l kuralı (k3_havuz.py ile aynı): v ≥ 20, |ΔDP| ≤ tavan, t_v = 0,25·1,25^k log-simetrik, ilk k ki K ≥ hedef."""
-    el = [j for j in aday if v[j] >= v_alt and abs(dp[j] - dp_m) <= dp_tavan]
-    for k in range(kmax + 1):
-        tv = .25 * 1.25 ** k
-        h = [j for j in el if v_m / (1 + tv) <= v[j] <= v_m * (1 + tv)]
-        if len(h) >= hedef: return h, k
-    return None, None
+sys.path.insert(0, str(DEPO / 'betikler'))
+from k3_havuz_kural import adim_havuz                     # tek kural tanımı (k3_havuz.py ile ortak; md. 71l)
 
-# ============================================================ gerçek kip koruması
+def havuz_R4(v_m, dp_m, v, dp, aday, hedef, dp_tavan=0.10, v_alt=20, kmax=80):
+    """yalnız yapay kip: ortak kuralın dizi sarmalayıcısı. Gerçek kip havuzu YALNIZ donmuş tablolar/k3_havuz.json'dan okur."""
+    r = adim_havuz(v_m, dp_m, aday, v, dp, hedef, dp_tavan=dp_tavan, v_alt=v_alt, kmax=kmax)
+    return (r[2], r[0]) if r else (None, None)
+
+# ============================================================ gerçek kip koruması (sys.exit; `python -O` altında da çalışır)
+PARMAK = DEPO / 'tablolar/k3_parmak.json'
+CIKTI, ARA = DEPO / 'ciktilar/k3/k3_sonuc.json', DEPO / 'ciktilar/k3/k3_ara.json'
+ZORUNLU_PARMAK = {                                         # ön-kayıt §13.4; parmak dosyası bunların HEPSİNİ taşımalı
+    'notlar/ONKAYIT_K3_H1k2.md', 'betikler/k3_havuz.py', 'betikler/k3_havuz_kural.py', 'tablolar/k3_havuz.json',
+    'betikler/k3_olcum.py', 'veri/morph.txt', 'tablolar/rab_gonderge.json', 'tablolar/esma_listesi.json',
+    'tablolar/aktor_tablosu.json', 'tablolar/nakarat_katmani.json', 'ciktilar/defter.json'}
+
+def sha(yol):
+    return hashlib.sha256(open(yol, 'rb').read()).hexdigest()
+
+def ortam_kontrol(parmak):
+    if os.environ.get('PYTHONHASHSEED') != '0':
+        sys.exit('HATA: PYTHONHASHSEED=0 ile çalıştırın.')
+    for ad, deger in (('numpy', np.__version__), ('python', platform.python_version()), ('scipy', scipy.__version__)):
+        if parmak.get(ad) != deger:
+            sys.exit('HATA: %s sürümü parmak dosyasındakiyle uyuşmuyor (%s ≠ %s).' % (ad, deger, parmak.get(ad)))
+
+def parmak_denetle(yol, kok, zorunlu):
+    """parmak dosyasını okur; zorunlu listeyi, her SHA'yı denetler; tutmazsa sys.exit. Dönen: parmak sözlüğü."""
+    if not os.path.exists(yol):
+        sys.exit('HATA: parmak dosyası yok (%s) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz.' % yol)
+    parmak = json.load(open(yol, encoding='utf-8'))
+    dosyalar = parmak.get('dosyalar') or {}
+    eksik = sorted(set(zorunlu) - set(dosyalar))
+    if eksik:
+        sys.exit('HATA: parmak dosyasında zorunlu girdi eksik: %s' % ', '.join(eksik))
+    for ad, h in sorted(dosyalar.items()):
+        tam = os.path.join(kok, ad)
+        if not os.path.exists(tam):
+            sys.exit('HATA: parmak dosyasındaki dosya yok: %s' % ad)
+        if sha(tam) != h:
+            sys.exit('HATA: SHA uyuşmuyor: %s' % ad)
+    return parmak
+
 def kos_kip():
-    assert os.environ.get('K3_KOSU_ONAYI') == 'evet', 'gerçek koşu için K3_KOSU_ONAYI=evet gerekir (Seviye 3 kullanıcı kararı)'
-    pf = DEPO / 'tablolar/k3_parmak.json'
-    assert pf.exists(), 'tablolar/k3_parmak.json yok — ön-kayıt dondurulmadı; gerçek koşu yapılamaz'
-    parmak = json.load(open(pf, encoding='utf-8'))
-    for yol, h in parmak['dosyalar'].items():
-        g = hashlib.sha256(open(DEPO / yol, 'rb').read()).hexdigest()
-        assert g == h, 'SHA uyuşmuyor: %s' % yol
-    assert np.__version__ == parmak['numpy'], 'numpy sürümü uyuşmuyor'
-    cikti = DEPO / 'ciktilar/k3/k3_sonuc.json'
-    assert not cikti.exists(), 'çıktı zaten var (tek koşu)'
+    if os.environ.get('K3_KOSU_ONAYI') != 'evet':
+        sys.exit('HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.')
+    for f in (CIKTI, ARA):
+        if f.exists():
+            sys.exit('HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): %s' % f.relative_to(DEPO))
+    parmak = parmak_denetle(str(PARMAK), str(DEPO), ZORUNLU_PARMAK)
+    ortam_kontrol(parmak)
     gercek_veri()
 
 def gercek_veri():
-    raise NotImplementedError('sürüm 0: gerçek veri yükleyici ön-kayıt açık noktaları kapanmadan yazılmaz (ONKAYIT_K3_H1k2 §14)')
+    raise NotImplementedError('sürüm 1: gerçek veri yükleyici ön-kayıt açık noktaları kapanmadan yazılmaz (ONKAYIT_K3_H1k2 §13.3)')
+
+def parmak_sinama():
+    """yalnız yapay kip: sahte dosyalar + sahte parmak dosyalarıyla denetimin geçtiği / durduğu vakalar (gerçek dosyalara dokunmaz)."""
+    import tempfile
+    sonuc = {}
+    with tempfile.TemporaryDirectory() as d:
+        for ad, icerik in (('a.txt', 'bir'), ('alt/b.json', '{"x": 1}')):
+            os.makedirs(os.path.dirname(os.path.join(d, ad)), exist_ok=True)
+            open(os.path.join(d, ad), 'w', encoding='utf-8').write(icerik)
+        zor = {'a.txt', 'alt/b.json'}
+        dogru = {'numpy': np.__version__, 'python': platform.python_version(), 'scipy': scipy.__version__,
+                 'dosyalar': {'a.txt': sha(os.path.join(d, 'a.txt')), 'alt/b.json': sha(os.path.join(d, 'alt/b.json'))}}
+        vakalar = {'dogru': dogru,
+                   'sha_bozuk': {**dogru, 'dosyalar': {**dogru['dosyalar'], 'a.txt': '0' * 64}},
+                   'zorunlu_eksik': {**dogru, 'dosyalar': {'a.txt': dogru['dosyalar']['a.txt']}},
+                   'bos_liste': {**dogru, 'dosyalar': {}},
+                   'dosya_yok': {**dogru, 'dosyalar': {**dogru['dosyalar'], 'yok.json': '0' * 64}},
+                   'numpy_farkli': {**dogru, 'numpy': '0.0.0'}}
+        for ad, P in vakalar.items():
+            yol = os.path.join(d, 'parmak_%s.json' % ad)
+            json.dump(P, open(yol, 'w', encoding='utf-8'))
+            try:
+                pr = parmak_denetle(yol, d, zor); ortam_kontrol(pr); sonuc[ad] = 'geçti'
+            except SystemExit as e:
+                sonuc[ad] = 'durdu: ' + str(e)
+        try:
+            parmak_denetle(os.path.join(d, 'olmayan.json'), d, zor); sonuc['parmak_dosyasi_yok'] = 'geçti'
+        except SystemExit as e:
+            sonuc['parmak_dosyasi_yok'] = 'durdu: ' + str(e)
+    beklenen = {k: (k == 'dogru') for k in sonuc}
+    tamam = all((v == 'geçti') == beklenen[k] for k, v in sonuc.items())
+    return dict(vakalar=sonuc, beklenenle_uyumlu=tamam)
 
 # ============================================================ yapay kip: sentetik derlem
 def sentetik_derlem(tohum, L=3000):
@@ -215,89 +279,110 @@ def etki_gom(D, j, olcu, f, rng):
             if len(ad): k = ad[np.argmax(yeni[ad])]; y[i] = False; y[k] = True
     return y
 
+def wilson(k, n, z=1.96):
+    if n == 0: return None
+    ph = k / n; d = 1 + z * z / n; c = (ph + z * z / (2 * n)) / d; h = z * math.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n)) / d
+    return [round(max(0.0, c - h), 4), round(min(1.0, c + h), 4)]
+
+ANAH = ('T1', 'rho1', 'z1', 'T2', 'z2', 'T3', 'z3')
+
 def yapay():
     t0 = time.time()
-    P = 300; HED = 59; ETKI = (0.1, 0.25, 0.5)
-    sonuc = dict(_meta=dict(kip='yapay', betik_sha=BETIK_SHA, surum=SURUM, P=P, hedef_K=HED, esik='0,05/3 = 1/60 (kesirli)',
-                            tohum='default_rng([20261207, 71, ölçü, 0, j]) ölçüler; [.., 900, derlem] derlem; [.., 950, derlem] etki',
-                            not_='Kur\'an verisi okunmadı. Sentetik derlem; lemma dağılım parametreleri sıklıktan bağımsız.'),
-                  derlem={})
-    for dt in (0, 1, 2):
+    if os.environ.get('PYTHONHASHSEED') != '0':
+        sys.exit('HATA: PYTHONHASHSEED=0 ile çalıştırın.')
+    ps = parmak_sinama()
+    print('parmak sınaması:', 'BEKLENENLE UYUMLU' if ps['beklenenle_uyumlu'] else 'UYUMSUZ', ps['vakalar'], flush=True)
+    P = 300; HED = 59; ETKI = (0.1, 0.25, 0.5); ND = 12; ND_GUC = 3
+    sonuc = dict(_meta=dict(kip='yapay', betik_sha=BETIK_SHA, surum=SURUM, P=P, hedef_K=HED, derlem=ND, guc_derlem=ND_GUC,
+                            esik='0,05/3 = 1/60 (kesirli)',
+                            tohum='default_rng([20261207, 71, ölçü, 0, j]) ölçüler (j = 1000·derlem + lemma; etki 2000000+…); '
+                                  '[.., 900, derlem] derlem; [.., 950, derlem] etki',
+                            not_='Kur\'an verisi okunmadı. Sentetik derlem; lemma dağılım parametreleri sıklıktan bağımsız. '
+                                 'Merkez–havuz kelime örtüşmesi (ön-kayıt AÇIK-6) ve kalıp merkez modellenmedi.'),
+                  parmak_sinama=ps, derlem={}, merkezler=[])
+    for dt in range(ND):
         D = sentetik_derlem(dt)
         D['Ccsc'] = D['C'].tocsc(); D['Cb'] = (D['C'] > 0).astype(np.float32).tocsr()
         v, dp = kovaryat(D)
         uygun = [j for j in range(D['L']) if v[j] >= 20]
-        T = {}
-        for j in uygun: T[j] = lemma_olc(D, j, P, 1000 * dt + j)
-        # ---- MC gürültüsü: 20 lemmada ikinci bağımsız tohum
+        T = {j: lemma_olc(D, j, P, 1000 * dt + j) for j in uygun}
+        dusen = 0; ust_merkez = []
+        for j in uygun:
+            aday = [x for x in uygun if x != j]
+            h, k = havuz_R4(v[j], dp[j], v, dp, aday, HED, dp_tavan=0.10)
+            hd, kd = havuz_R4(v[j], dp[j], v, dp, aday, HED, dp_tavan=None)          # TANI: DP şartsız (AÇIK-3 (b))
+            if h is None: dusen += 1; continue
+            kayit = dict(derlem=dt, v=int(v[j]), k=k, carpan=round(1 + .25 * 1.25 ** k, 3), K=len(h),
+                         med_v_orani=round(float(np.median(v[h] / v[j])), 3), v_2kat_payi=round(float(np.mean((v[h] / v[j] >= .5) & (v[h] / v[j] <= 2))), 3),
+                         K_dpsiz=len(hd) if hd else None, med_v_orani_dpsiz=round(float(np.median(v[hd] / v[j])), 3) if hd else None)
+            for k_ in ANAH:
+                sp = sira_p(T[j][k_], [T[x][k_] for x in h]); kayit[f'p_{k_}'] = sp['p']; kayit[f'esik_{k_}'] = bool(sp['esik_gecer'])
+                if hd:
+                    sd_ = sira_p(T[j][k_], [T[x][k_] for x in hd]); kayit[f'p_{k_}_dpsiz'] = sd_['p']; kayit[f'esik_{k_}_dpsiz'] = bool(sd_['esik_gecer'])
+            sonuc['merkezler'].append(kayit)
+            if kayit['med_v_orani'] <= 0.6: ust_merkez.append((j, h))
         mc = {}
         alt = uygun[::max(1, len(uygun) // 20)][:20]
-        T2b = {j: lemma_olc(D, j, P, 500000 + 1000 * dt + j) for j in alt}
-        for k in ('T1', 'T2', 'T3'):
-            fark = np.array([T[j][k] - T2b[j][k] for j in alt]); yay = np.nanstd([T[j][k] for j in uygun])
-            mc[k] = dict(mc_sd=float(np.nanstd(fark) / math.sqrt(2)), lemmalar_arasi_sd=float(yay))
-        # ---- null kalibrasyonu: her uygun lemma merkez; havuz R4 (merkez hariç)
-        kal = {'tum': {}, 'ust_uc': {}, 'tum_dpsiz': {}, 'ust_uc_dpsiz': {}}
-        anah = ('T1', 'rho1', 'z1', 'T2', 'z2', 'T3', 'z3')
-        pler = {g: {k: [] for k in anah} for g in kal}; ust_merkez = []
-        for j in uygun:
-            for ek, tavan in (('', 0.10), ('_dpsiz', 9.0)):       # _dpsiz: TANI — DP şartı yok, yalnız v bandı (ana kural değil)
-                h, k = havuz_R4(v[j], dp[j], v, dp, [x for x in uygun if x != j], HED, dp_tavan=tavan)
-                if h is None: continue
-                medo = float(np.median(v[h] / v[j]))
-                grup = ['tum' + ek] + (['ust_uc' + ek] if medo <= 0.6 else [])
-                if medo <= 0.6 and not ek: ust_merkez.append((j, h))
-                for k_ in anah:
-                    sp = sira_p(T[j][k_], [T[x][k_] for x in h])
-                    for g in grup: pler[g][k_].append((sp['p'], sp['esik_gecer'], sp['K']))
-        for g in kal:
-            for k_ in anah:
-                xs = pler[g][k_]
-                if not xs: continue
-                p = np.array([x[0] for x in xs])
-                kal[g][k_] = dict(n_merkez=len(xs), n_ret_0_05=int((p <= 0.05).sum()), n_ret_esik=int(sum(x[1] for x in xs)), ret_0_05=float((p <= 0.05).mean()), ret_esik=float(np.mean([x[1] for x in xs])),
-                                  p_ort=float(p.mean()), ks_p=float(kstest(p, 'uniform').pvalue),
-                                  ondalik=np.histogram(p, bins=10, range=(0, 1))[0].tolist())
-        # ---- güç: üst uç merkezlere etki gömülür (v sabit), yeniden ölçülür, havuza karşı sıra testi
-        rng_e = np.random.default_rng(TOHUM + [950, dt]); guc = {}
-        secilen = [ust_merkez[i] for i in rng_e.permutation(len(ust_merkez))[:25]]
-        for olcu in (1, 2, 3):
-            for f in ETKI:
-                say = {k: 0 for k in ('T1', 'T2', 'T3')}; n = 0
-                for (j, h) in secilen:
-                    y = etki_gom(D, j, olcu, f, rng_e)
-                    if y is None: continue
-                    Tj = lemma_olc(D, j, P, 2000000 + 1000 * dt + j, sec=y); n += 1
-                    for k_ in say: say[k_] += sira_p(Tj[k_], [T[x][k_] for x in h])['esik_gecer']
-                guc[f'olcu{olcu}_f{f}'] = dict(n=n, **{f'ret_esik_{k_}': (say[k_] / n if n else None) for k_ in say})
-        sonuc['derlem'][str(dt)] = dict(N=D['N'], uygun_lemma=len(uygun), ust_uc_merkez=len(ust_merkez), mc=mc,
-                                        null_kalibrasyon=kal, guc=guc)
-        print(f'derlem {dt}: N={D["N"]} uygun={len(uygun)} üst uç merkez={len(ust_merkez)}  ({time.time() - t0:.0f} sn)', flush=True)
-        for g in kal:
-            print('  null %-6s ' % g + ' · '.join(f'{k}: ret.05={d["ret_0_05"]:.3f} ret.eşik={d["ret_esik"]:.3f} KS p={d["ks_p"]:.2g}'
-                                                 for k, d in kal[g].items()), flush=True)
-        for k, d in guc.items(): print('  güç', k, d, flush=True)
-        for k, d in mc.items(): print('  mc', k, {a: round(b, 4) for a, b in d.items()}, flush=True)
-    def wilson(k, n, z=1.96):
-        if n == 0: return None
-        ph = k / n; d = 1 + z * z / n; c = (ph + z * z / (2 * n)) / d; h = z * math.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n)) / d
-        return [round(c - h, 4), round(c + h, 4)]
+        if dt < ND_GUC:
+            T2b = {j: lemma_olc(D, j, P, 500000 + 1000 * dt + j) for j in alt}
+            for k in ('T1', 'T2', 'T3'):
+                fark = np.array([T[j][k] - T2b[j][k] for j in alt])
+                mc[k] = dict(mc_sd=float(np.nanstd(fark) / math.sqrt(2)), lemmalar_arasi_sd=float(np.nanstd([T[j][k] for j in uygun])))
+        guc = {}
+        if dt < ND_GUC:
+            rng_e = np.random.default_rng(TOHUM + [950, dt])
+            secilen = [ust_merkez[i] for i in rng_e.permutation(len(ust_merkez))[:25]]
+            for olcu in (1, 2, 3):
+                for f in ETKI:
+                    say = {k: 0 for k in ('T1', 'T2', 'T3')}; n = 0
+                    for (j, h) in secilen:
+                        y = etki_gom(D, j, olcu, f, rng_e)
+                        if y is None: continue
+                        Tj = lemma_olc(D, j, P, 2000000 + 1000 * dt + j, sec=y); n += 1
+                        for k_ in say: say[k_] += sira_p(Tj[k_], [T[x][k_] for x in h])['esik_gecer']
+                    guc[f'olcu{olcu}_f{f}'] = dict(n=n, **{f'ret_esik_{k_}': (say[k_] / n if n else None) for k_ in say})
+        sonuc['derlem'][str(dt)] = dict(N=D['N'], uygun_lemma=len(uygun), havuzu_kurulamayan_merkez=dusen,
+                                        ust_uc_merkez=len(ust_merkez), mc=mc, guc=guc)
+        print(f'derlem {dt}: N={D["N"]} uygun={len(uygun)} kurulamayan={dusen} üst uç={len(ust_merkez)} ({time.time() - t0:.0f} sn)', flush=True)
+    # ---- özet: gruplar, eşli DP / DP'siz karşılaştırma (aynı merkezler), derlem-küme bootstrap
+    M = sonuc['merkezler']
+    gruplar = {'tum': lambda m: True, 'ust_uc': lambda m: m['med_v_orani'] <= 0.6,
+               'hitap_benzeri': lambda m: 0.3 <= m['med_v_orani'] <= 0.5 and m['carpan'] >= 4}
     ozet = {}
-    for g in ('tum', 'ust_uc', 'tum_dpsiz', 'ust_uc_dpsiz'):
-        for k_ in ('T1', 'rho1', 'z1', 'T2', 'z2', 'T3', 'z3'):
-            n = sum(sonuc['derlem'][d]['null_kalibrasyon'][g][k_]['n_merkez'] for d in sonuc['derlem'])
-            a = sum(sonuc['derlem'][d]['null_kalibrasyon'][g][k_]['n_ret_0_05'] for d in sonuc['derlem'])
-            b = sum(sonuc['derlem'][d]['null_kalibrasyon'][g][k_]['n_ret_esik'] for d in sonuc['derlem'])
-            ozet[f'{g}/{k_}'] = dict(n=n, ret_0_05=round(a / n, 4), ga_0_05=wilson(a, n), ret_esik=round(b / n, 4), ga_esik=wilson(b, n))
+    for g, f in gruplar.items():
+        S = [m for m in M if f(m)]
+        for k_ in ANAH:
+            n = len(S); a = sum(m[f'p_{k_}'] <= 0.05 for m in S); b = sum(m[f'esik_{k_}'] for m in S)
+            ozet[f'{g}/{k_}'] = dict(n=n, ret_0_05=round(a / n, 4) if n else None, ga_0_05=wilson(a, n), n_ret_esik=b,
+                                     ret_esik=round(b / n, 4) if n else None, ga_esik=wilson(b, n))
+    esli = {}
+    rng_b = np.random.default_rng(TOHUM + [960])
+    for g, f in gruplar.items():
+        S = [m for m in M if f(m) and m['K_dpsiz']]                # aynı merkezler: iki havuz da kuruldu
+        for duzey, anah in (('0_05', lambda m, e: m[f'p_T1{e}'] <= 0.05), ('esik', lambda m, e: m[f'esik_T1{e}'])):
+            x = np.array([anah(m, '') for m in S], int); y = np.array([anah(m, '_dpsiz') for m in S], int)
+            n10, n01 = int(((x == 1) & (y == 0)).sum()), int(((x == 0) & (y == 1)).sum())
+            from scipy.stats import binomtest
+            mcn = float(binomtest(n10, n10 + n01, 0.5).pvalue) if n10 + n01 else 1.0
+            der = np.array([m['derlem'] for m in S]); fark = []
+            for _ in range(2000):                                   # derlem-küme bootstrap (derlemler iadeli)
+                sec = rng_b.choice(ND, ND, replace=True); ix = np.concatenate([np.flatnonzero(der == c) for c in sec])
+                if len(ix): fark.append(x[ix].mean() - y[ix].mean())
+            esli[f'{g}/T1/{duzey}'] = dict(n=len(S), ret_DP=round(float(x.mean()), 4) if len(S) else None, ret_DPsiz=round(float(y.mean()), 4) if len(S) else None,
+                                         yalniz_DP_ret=n10, yalniz_DPsiz_ret=n01, mcnemar_kesin_p=round(mcn, 4),
+                                         fark=round(float(x.mean() - y.mean()), 4) if len(S) else None,
+                                         fark_ga95_kume_bootstrap=[round(float(np.percentile(fark, 2.5)), 4), round(float(np.percentile(fark, 97.5)), 4)] if fark else None)
     guc = {}
     for key in sonuc['derlem']['0']['guc']:
-        n = sum(sonuc['derlem'][d]['guc'][key]['n'] for d in sonuc['derlem'])
-        guc[key] = {k_: round(sum(sonuc['derlem'][d]['guc'][key][f'ret_esik_{k_}'] * sonuc['derlem'][d]['guc'][key]['n'] for d in sonuc['derlem']) / n, 3)
+        n = sum(sonuc['derlem'][str(d)]['guc'][key]['n'] for d in range(ND_GUC))
+        guc[key] = {k_: round(sum(sonuc['derlem'][str(d)]['guc'][key][f'ret_esik_{k_}'] * sonuc['derlem'][str(d)]['guc'][key]['n'] for d in range(ND_GUC)) / n, 3)
                     for k_ in ('T1', 'T2', 'T3')} | dict(n=n)
-    sonuc['birlesik'] = dict(null=ozet, guc_esikte=guc)
+    sonuc['birlesik'] = dict(null=ozet, esli_DP_DPsiz=esli, guc_esikte=guc)
     print('BİRLEŞİK null (n, ret .05 [GA], ret eşik [GA]):')
-    for k, d in ozet.items(): print('  %-18s n=%3d  %.3f %s  %.3f %s' % (k, d['n'], d['ret_0_05'], d['ga_0_05'], d['ret_esik'], d['ga_esik']))
-    print('BİRLEŞİK güç (eşik 1/60):')
+    for k, d in ozet.items(): print('  %-22s n=%4d  %s %s  %s %s' % (k, d['n'], d['ret_0_05'], d['ga_0_05'], d['ret_esik'], d['ga_esik']))
+    print('EŞLİ T1 (aynı merkezler; DP havuzu ↔ DP şartsız havuz):')
+    for k, d in esli.items(): print('  ', k, d)
+    print('GÜÇ (eşik 1/60):')
     for k, d in guc.items(): print('  ', k, d)
     sonuc['_meta']['sure_sn'] = round(time.time() - t0)
     yol = DEPO / 'ciktilar/k3/yapay_kalibrasyon.json'; yol.parent.mkdir(parents=True, exist_ok=True)

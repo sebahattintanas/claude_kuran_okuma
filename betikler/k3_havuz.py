@@ -30,7 +30,7 @@ ISLEV = {'PRON', 'DEM', 'REL', 'T', 'LOC', 'COND', 'INTG', 'NV', 'ADDR'}      # 
 HEDEF = {'lafiz': 20, 'rab': 20, 'hitap': 59}
 TABAKA = {'lafiz': {'isim'}, 'rab': {'isim'}, 'hitap': {'isim', 'fiil'}}
 DP_TAVAN, V_ALT, KMAX = 0.10, 20, 80
-GIRDI = ['veri/morph.txt', 'tablolar/rab_gonderge.json', 'tablolar/esma_listesi.json', 'tablolar/aktor_tablosu.json',
+GIRDI = ['betikler/k3_havuz_kural.py', 'veri/morph.txt', 'tablolar/rab_gonderge.json', 'tablolar/esma_listesi.json', 'tablolar/aktor_tablosu.json',
          'tablolar/nakarat_katmani.json']
 sha = lambda p: hashlib.sha256(open(DEPO / p, 'rb').read()).hexdigest()
 
@@ -119,15 +119,19 @@ def evren_kovaryat(AY):
 def q(xs, p):
     xs = sorted(xs); return xs[min(len(xs) - 1, int(p * (len(xs) - 1) + .5))]
 
+sys.path.insert(0, str(DEPO / 'betikler'))
+from k3_havuz_kural import adim_havuz, tavan_alti                 # tek kural tanımı (k3_olcum.py ile ortak)
+DP_MOD = {'sabit': DP_TAVAN, 'dpsiz': None}
+
 def havuz_kur(m, v, vm, dpm, DP, uygun, dp_kural='sabit'):
     el = [L for L in uygun if cls[L] in TABAKA[m]]
-    for k in range(KMAX + 1):
-        tv = .25 * 1.25 ** k
-        td = {'sabit': DP_TAVAN, 'kademeli': min(.05 * 1.25 ** k, DP_TAVAN), 'dpsiz': 9.0}[dp_kural]
-        h = [L for L in el if vm[m] / (1 + tv) <= v[L] <= vm[m] * (1 + tv) and abs(DP[L] - dpm[m]) <= td]
-        if len(h) >= HEDEF[m]:
-            return k, tv, h
-    return None, None, [L for L in el if abs(DP[L] - dpm[m]) <= DP_TAVAN]
+    if dp_kural == 'kademeli':                                         # bilgi: t_dp = min(0,05·1,25^k; 0,10)
+        for k in range(KMAX + 1):
+            tv = .25 * 1.25 ** k; td = min(.05 * 1.25 ** k, DP_TAVAN)
+            h = [L for L in el if v[L] >= V_ALT and vm[m] / (1 + tv) <= v[L] <= vm[m] * (1 + tv) and abs(DP[L] - dpm[m]) <= td]
+            if len(h) >= HEDEF[m]: return k, tv, h
+        return None
+    return adim_havuz(vm[m], dpm[m], el, v, DP, HEDEF[m], dp_tavan=DP_MOD[dp_kural], v_alt=V_ALT, kmax=KMAX)
 
 out = {'_meta': dict(
     etiket='TASLAK — DONDURULMADI. Yalnız kovaryat (tür, v, lemma DP). K-3 ölçüleri ve H1 istatistiği hesaplanmadı. '
@@ -144,23 +148,26 @@ for ev, AY in EVRENLER.items():
     v, vm, dpm, DP, uygun = evren_kovaryat(AY)
     E = {'ayet': len(AY), 'uygun_isim_fiil_v20': len(uygun), 'merkez': {}, 'alternatif_dp_kademeli': {}, 'bilgi': {}}
     for m in HEDEF:
-        k, tv, h = havuz_kur(m, v, vm, dpm, DP, uygun)
+        r_ = havuz_kur(m, v, vm, dpm, DP, uygun)
+        if r_ is None:
+            sys.exit('DURDU: %s havuzu hedef K = %d\'ya ulaşamadı (%s) — sessiz kısmi liste yazılmaz' % (m, HEDEF[m], ev))
+        k, tv, h = r_
         r = [v[L] / vm[m] for L in h]; d = [abs(DP[L] - dpm[m]) for L in h]
-        E['merkez'][m] = dict(tabaka=sorted(TABAKA[m]), hedef_K=HEDEF[m], v_merkez=vm[m], k=k,
-                              carpan=round(1 + tv, 3) if tv else None,
-                              v_bandi=[math.ceil(vm[m] / (1 + tv) - 1e-9), math.floor(vm[m] * (1 + tv) + 1e-9)] if tv else None,
+        E['merkez'][m] = dict(tabaka=sorted(TABAKA[m]), hedef_K=HEDEF[m], v_merkez=vm[m], k=k, carpan=round(1 + tv, 3),
+                              v_bandi=[math.ceil(vm[m] / (1 + tv) - 1e-9), math.floor(vm[m] * (1 + tv) + 1e-9)],
                               K=len(h), havuz=sorted(h),
                               kalite=dict(med_v_orani=round(st.median(r), 3), v_2kat_icinde=sum(.5 <= x <= 2 for x in r),
+                                          v_2kat_payi=round(sum(.5 <= x <= 2 for x in r) / len(r), 3),
                                           v_orani_min=round(min(r), 3), v_orani_max=round(max(r), 3),
                                           dDP_med=round(st.median(d), 3), dDP_q90=round(q(d, .9), 3),
                                           sinif=dict(collections.Counter(cls[L] for L in h))))
-        k2, _, h2 = havuz_kur(m, v, vm, dpm, DP, uygun, 'kademeli')
-        E['alternatif_dp_kademeli'][m] = dict(k=k2, K=len(h2))
-        k3, tv3, h3 = havuz_kur(m, v, vm, dpm, DP, uygun, 'dpsiz')        # BİLGİ (AÇIK-3 (b)): DP şartı yok, yalnız v bandı
-        E.setdefault('alternatif_dpsiz', {})[m] = dict(k=k3, K=len(h3), carpan=round(1 + tv3, 3) if tv3 else None,
-                                                       med_v_orani=round(st.median(v[L] / vm[m] for L in h3), 3), havuz=sorted(h3))
-        el = [L for L in uygun if cls[L] in TABAKA[m] and abs(DP[L] - dpm[m]) <= DP_TAVAN]
-        E['bilgi'][m] = dict(tavan_altinda_en_cok_K=len(el))
+        r2 = havuz_kur(m, v, vm, dpm, DP, uygun, 'kademeli')
+        E['alternatif_dp_kademeli'][m] = dict(k=r2[0], K=len(r2[2])) if r2 else dict(ulasilamadi=True)
+        r3 = havuz_kur(m, v, vm, dpm, DP, uygun, 'dpsiz')              # BİLGİ (AÇIK-3 (b)): DP şartı yok, yalnız v bandı
+        E.setdefault('alternatif_dpsiz', {})[m] = (dict(k=r3[0], K=len(r3[2]), carpan=round(1 + r3[1], 3),
+                                                        med_v_orani=round(st.median(v[L] / vm[m] for L in r3[2]), 3), havuz=sorted(r3[2]))
+                                                   if r3 else dict(ulasilamadi=True))
+        E['bilgi'][m] = dict(tavan_altinda_en_cok_K=len(tavan_alti(dpm[m], [L for L in uygun if cls[L] in TABAKA[m]], v, DP, DP_TAVAN, V_ALT)))
     AKT = sorted(L for L in AKTOR if L in v and v[L] >= V_ALT)
     E['aktorler_betimleme'] = AKT
     E['evren_betimleme'] = uygun

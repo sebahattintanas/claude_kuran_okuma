@@ -25,8 +25,9 @@
   "morph": "ham (morph_duzeltme uygulanmadı)",
   "hitap_kurali": "okuyucu kuralı (VOC; أَيّ sonrası; يَٰبَنِىٓ ءَادَمَ) — TASLAK, dilbilimci",
   "rab": "rab_gonderge.json bütün anahtarlar (975) — md. 64 aynen",
-  "betik_sha": "3635d700fb1da7205da217aea7b725a0305b9d69436e2fbccfc00ede93c169b6",
+  "betik_sha": "c24d608fbfa6f8bfed032e6b24bed2f8d6eeea94964a5437ed8e0654a1034eb7",
   "girdi_sha": {
+   "betikler/k3_havuz_kural.py": "a719dd04884cb096dc89eddb3cf3f8c127b1e56a977cf755f7f4eaf108421065",
    "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
    "tablolar/rab_gonderge.json": "abbaa369bcbdd54cec6f1b2901d9667df7e70e0686caf56970b634373dd0467c",
    "tablolar/esma_listesi.json": "19fb1b12d6745b1c75c14d3411e4c2037b9fac84bc9794885c1b4dfd7e2aca1e",
@@ -85,6 +86,7 @@
     "kalite": {
      "med_v_orani": 0.127,
      "v_2kat_icinde": 0,
+     "v_2kat_payi": 0.0,
      "v_orani_min": 0.068,
      "v_orani_max": 0.242,
      "dDP_med": 0.048,
@@ -135,6 +137,7 @@
     "kalite": {
      "med_v_orani": 0.271,
      "v_2kat_icinde": 2,
+     "v_2kat_payi": 0.087,
      "v_orani_min": 0.159,
      "v_orani_max": 0.508,
      "dDP_med": 0.058,
@@ -224,6 +227,7 @@
     "kalite": {
      "med_v_orani": 0.405,
      "v_2kat_icinde": 22,
+     "v_2kat_payi": 0.361,
      "v_orani_min": 0.182,
      "v_orani_max": 1.317,
      "dDP_med": 0.05,
@@ -908,6 +912,7 @@
     "kalite": {
      "med_v_orani": 0.128,
      "v_2kat_icinde": 0,
+     "v_2kat_payi": 0.0,
      "v_orani_min": 0.068,
      "v_orani_max": 0.243,
      "dDP_med": 0.048,
@@ -957,6 +962,7 @@
     "kalite": {
      "med_v_orani": 0.283,
      "v_2kat_icinde": 2,
+     "v_2kat_payi": 0.091,
      "v_orani_min": 0.124,
      "v_orani_max": 0.535,
      "dDP_med": 0.051,
@@ -1048,6 +1054,7 @@
     "kalite": {
      "med_v_orani": 0.417,
      "v_2kat_icinde": 24,
+     "v_2kat_payi": 0.381,
      "v_orani_min": 0.182,
      "v_orani_max": 1.32,
      "dDP_med": 0.052,
