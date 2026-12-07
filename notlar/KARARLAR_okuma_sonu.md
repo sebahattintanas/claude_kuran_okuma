@@ -1285,3 +1285,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       süreçte yaklaşık. **Sapma (md. 57(3), 66f, 66m):** sûre aynı sınıfla başlayıp bitiyor ve o sınıf başka yerde yoksa gözlenen gösterge
       N2'de 1 (eski tanımda 0). 1018 kol 1, 3, 4, 6 aynı null'u alır; kol 7 "önceki kısım" = kesimi içeren döngüsel koşunun dışındaki ayetler,
       payda n − L; kol 2 (bağımsız permütasyon, 66s) değişmez. Raporda "baş–son yapay komşuluk" cümlesi yerine N2'nin H0'ı yazılır.
+    - **(z) Betik raporu AÇIK 1–8 — toplu onay — kullanıcı: "Evet".** (`U08_BETIK_RAPORU.md`; betikteki seçimler aynen.) **1** aday 7
+      bootstrap: null ort. / sd özgün 420.000 etiket permütasyonundan; tekrarlı sûrede çekimler yeniden kullanılmaz · **2** 7 Fisher-z GA
+      se = 1/√(S−3) · **3** 114 (sûre 8) ve 1042 (sûre 2) keşif sûresinin tek başına değeri kol 1 çekimlerinden; tek yönlü p ve mid-p birlikte ·
+      **4** 1042 uzunluk eşli havuz: kol 0 uygun sûreleri, kendisi hariç · **5** 7'de keşif sûrelerinin sırası: kol 1 (114 sûre) içinde D_s'ye ve
+      n_s'ye göre artan ortalama sıra · **6** rastgele akış tüketim sırası (`CHUNK = 30.000`, çağrı sırası) betikle birlikte donar · **7** 114
+      kol 6/7, 1018 kol 6/7, 1042 kol 6/7/8 öteki ayarları ana koldan (ana sınıf, keşif sûresi dışarıda, ana null) · **8** 1042 kol 6 yönü üst
+      kuyruk (beklenenden uzun).
