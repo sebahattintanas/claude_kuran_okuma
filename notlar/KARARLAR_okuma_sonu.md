@@ -1335,3 +1335,51 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **U08'in resmî kapanışı** (ONKAYIT §17 sonuç bölümü, ELENENLER kaydı, aday durumları) mukattaa denetiminden sonra.
     - Sıra: önce kullanıcının kriptolog oturumu (paralel; depo çakışmasına dikkat — `git pull --rebase`), sonra mukattaa denetimi, sonra
       kalan 23 aile (U01–U24, U08 hariç) + tartışmalı 26 + TEKIL 657, T5–T7.
+
+## 2026-12-06/07 — Kriptolog tur 3 kararları (paralel kriptolog oturumu; önce md. 67 olarak yazılmıştı, U08 oturumunun md. 67–70'iyle çakışmasın diye 71'e kaydırıldı) (rapor `notlar/KRIPTOLOG_TUR3_okuma_modelleri_ve_gizli_mesaj_testleri.md` §4)
+
+71. Kullanıcı soruları "tek tek" yanıtladı (2026-12-06 22:11 sonrası):
+    - **(a) Kartlar (Seviye 2) — kullanıcı: "Yalnız K-3".** K-3 ön-kayıt hazırlığına gider; K-4 ve K-5 "bekliyor"da kalır.
+      Aday no / set adı ön-kayıt açılırken kullanıcıya ayrıca sorulur.
+    - **(b) K-3 + H1-k2 (Seviye 2) — kullanıcı: "Evet, tek ön-kayıt".** H1-k2 (md. 59, 60a) K-3 ile tek ön-kayıtta birleşir; açık ön-kayıt
+      kotasında tek yer tutar. md. 60a körlük notu (ONKAYIT_h1_kontrol §9.4b) birleşik ön-kayda aynen girer. Aile 2 dışı (md. 58b).
+    - **(c) Gizli mesaj test programı (Seviye 3) — kullanıcı: "Aşama 0 şimdi".** Ayrı aile: **Aile 3** (payda kuralı md. 58b; T2 1040
+      paydasına girmez). Aşama 0 = taban kararları + yalnız sentetik metinde güç analizi (rapor T14: gömülü mesaj bulunabiliyor mu);
+      gerçek korpus koşuları T2 sonrasına. Kontrol korpusu şartı (md. 53d) geçerli: sonuçlar "Kur'an içi" etiketlenir.
+    - **(d) Metin tabanı / alfabe (Seviye 3) — kullanıcı: "Rasm-2 + iskelet".** Harf düzeyi testlerde ana taban rasm-2 (28 tip, hemze / elif
+      birleşik); noktasız iskelet rasm duyarlılık kolu. Kaynak alan `ar_saf` (besmele yok); BOM (1:1, U+FEFF) ve harfsiz tokenlar
+      (vakıf işaretleri, ۞, ۩) atılır. Dönüşüm tablosu Aşama 0'da yazılır, sonuçlara bakılmadan donar.
+    - **(e) ELS ve sayısal kod (Seviye 2) — kullanıcı: "Tek sıkı ön-kayıt".** Kalıcı dışlama YOK. ELS tek bir sıkı ön-kayıtla sınanabilir:
+      aranacak sözcük listesi dış kaynaktan ve önceden, atlama aralığı / alfabe / metin tabanı önceden sabit, null = harf karıştırması +
+      Markov yüzey metni, tek koşu. Sentetik demoda rastgele dizide sözcük başına ≈127 eşleşme görüldüğü ön-kayda girer. Aile 3 içinde.
+      "19" türü sayı çakışması araması bu kararla açılmaz (rol kartı: sayı kodu avcılığı yasak).
+    - **(f) `nuzul.json` (Seviye 3) — kullanıcı: "Kontrol korpusuyla birlikte".** Doğrulama öne alınmaz; metin_tarihci kontrol korpusu
+      aşamasında yapar. O zamana kadar nüzul sırası modeli (katalog M-4) ve nüzule dayanan testler kurulmaz.
+    - **(g) Rastgele eşleşik havuz kuralı (Seviye 2) — kullanıcı: "Matematikçi ayrıca önersin".** Kriptoloğun üç boyutlu önerisi
+      (tür + ayet-varlık ±%25 + DP ±0,05) ve mevcut ¼×–4× bandı kabul edilmedi; matematikçi kart yazar, karar sonra. K-3/H1-k2 ön-kaydı
+      bu karar verilmeden donmaz. (EKIP_MASASI açık madde 2 bu kararla matematikçiye geçti.)
+    - **(h) Körlük notları (rapor §3.3).** Keşifte görülenler ilgili ön-kayıtlara zorunlu not olarak girer: `ar_saf` tek-harf sıklıkları →
+      Aile 3 / T1; `fs` sınıf marjinalleri → U08 ön-kaydı; `ilt_yon` ve `edim` marjinalleri → K-4 (açılırsa).
+    - **(i) Eşleşik havuz yöntemi (md. 71g'nin devamı; KART matematikci-1) — kullanıcı: "Kriptolog eşleştirmesi".** Seçenekler: A kriptolog
+      (tür + ayet-varlık ±%25 + DP ±0,05; havuz lafız / Rab / hitap = 0 / 0 / 19) · B ¼×–4× bandı (18 / 51 / 84, çoğu edat) · C tabakalı en
+      yakın k = 39 · D regresyon artığı (381, ortak) · E ortak hedef v* seyreltmesi (matematikçi önerisi, v* = 40 → K = 196). Karar A.
+      Matematikçinin itirazı kayda: DP ölçü 1'in yakın akrabası, sabitlenirse ölçü 1 yapı gereği null'a itilir; kök DP / lemma DP farkı
+      medyan 0,046 (±0,05 tolerans birim hatası mertebesinde).
+    - **(j) Boş havuz — kullanıcı: "Bant genişlesin, K ≥ 20".** A kuralı lafız ve Rab'da boş kaldığı için bant, merkez başına önceden yazılmış
+      adımlarla en az 20 lemma çıkana dek genişler (matematikçi kestirimi: lafız ×9,3, Rab ×3,8, hitap ×1,25). Eşleşmenin gevşemesi ön-kayda
+      yazılır. v*, havuz sınıfı ve lafız dışlaması soruları (E'ye bağlıydı) bu kararla düştü; aktörlerin aileye girip girmeyeceği açık.
+    - **(k) Hedef K — kullanıcı: "Matematikçi yeniden hesaplasın".** Sorun: en küçük p = 1/(K+1); K = 20 → 0,048, 9 test (3 ölçü × 3 merkez)
+      Bonferroni eşiği 0,0056 → hiçbir test anlamlı çıkamaz. Seçenekler (K ≥ 179 geniş bant · K ≥ 20 yalnız betimleme · test sayısı azalsın,
+      ör. ölçü 1 × 3 merkez, K ≥ 59) için matematikçi A kuralı altında bant genişlikleri ve havuz büyüklüklerini hesaplar; karar sonra.
+    - **(l) Genişletme kuralı (KART matematikci-1 ek) — kullanıcı: "DP tavanı 0,10".** Yalnız ayet-varlık bandı genişler (k'inci adım
+      t_v = 0,25·1,25^k, log-simetrik); DP bandı en fazla ±0,10 (lemma düzeyi DP); tür şartı hiç gevşemez; havuz v ≥ 20, isim + fiil.
+      Bu tavanla lafız en çok 31, Rab en çok 27 lemmaya ulaşır.
+    - **(m) Test hücreleri — kullanıcı: "Hitap test, lafız/Rab betimleme".** Test ailesi = hitap × 3 ölçü (eşik 0,05/3 = 0,0167, K ≥ 59,
+      kestirim ×5,1). Lafız ve Rab K ≥ 20 ile "betimleme, eşleşme zayıf" raporlanır, hüküm cümlesi yazılmaz. Kullanıcıya açıkça
+      bildirildi: H1-k2'nin konusu olan lafız merkezi bu kararla teste girmez (birleşik K-3/H1-k2 ön-kaydında lafız kolu betimleme).
+    - **(n) Lafız tabakası — kullanıcı: "İsim".** Lafız (morph'ta PN) betimleme kolunda cins isim tabakasında eşleşir; gerekçe ön-kayda
+      (PN tabakasında anlamlı bantla K = 20'ye ulaşılamıyor).
+    - **(o) Aktörler — kullanıcı: "Betimleme, aile dışı".** v ≥ 20 olan 16 aktör yalnız betimlenir (aileye girerse 57 test → K ≥ 1139;
+      evren 381 lemma).
+    - Havuz kuralı kararları tamam (71g → 71i–o). Sıradaki: K-3/H1-k2 birleşik ön-kayıt taslağı; havuz listesi yalnız kovaryat okuyan ayrı
+      betikle üretilir, SHA + tohum ölçüm hesaplanmadan donar (Seviye 3, kullanıcı).

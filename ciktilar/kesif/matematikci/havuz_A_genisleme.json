@@ -1,0 +1,749 @@
+{
+ "_meta": {
+  "etiket": "BETİMLEYİCİ — K-3 ölçüleri hesaplanmadı; kok_profil okunmadı; merkez DP yazılmadı",
+  "adim": "t_v = 0,25·1,25^k (log-simetrik v bandı), t_dp = 0,05·1,25^k; tür gevşemez",
+  "kmax": 40
+ },
+ "k0": {
+  "lafiz_PN": 0,
+  "lafiz_isim": 0,
+  "rab": 0,
+  "hitap": 6,
+  "hitap_hepsi": 8
+ },
+ "senaryo": {
+  "K20_betimleme": {
+   "lafiz_PN": {
+    "R1": {
+     "k": 40,
+     "carpan": 7523.16,
+     "v_bandi": [
+      1,
+      3426741
+     ],
+     "t_dp": 376.158,
+     "K": 40,
+     "med_v_orani": 0.001,
+     "v_2kat_icinde": 0,
+     "islev_payi": 0.0,
+     "dDP_med": 0.678,
+     "dDP_q90": 0.703,
+     "dDP_max": 0.706,
+     "sinif": {
+      "PN": 40
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "lafiz_isim": {
+    "R1": {
+     "k": 17,
+     "carpan": 44.41,
+     "v_bandi": [
+      150,
+      22038
+     ],
+     "t_dp": 2.22,
+     "K": 20,
+     "med_v_orani": 0.138,
+     "v_2kat_icinde": 0,
+     "islev_payi": 0.0,
+     "dDP_med": 0.052,
+     "dDP_q90": 0.079,
+     "dDP_max": 0.15,
+     "sinif": {
+      "isim": 20
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 14
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "rab": {
+    "R1": {
+     "k": 14,
+     "carpan": 22.74,
+     "v_bandi": [
+      130,
+      5789
+     ],
+     "t_dp": 1.137,
+     "K": 25,
+     "med_v_orani": 0.267,
+     "v_2kat_icinde": 2,
+     "islev_payi": 0.0,
+     "dDP_med": 0.064,
+     "dDP_q90": 0.098,
+     "dDP_max": 0.17,
+     "sinif": {
+      "isim": 25
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 11
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "hitap": {
+    "R1": {
+     "k": 4,
+     "carpan": 2.44,
+     "v_bandi": [
+      225,
+      585
+     ],
+     "t_dp": 0.122,
+     "K": 21,
+     "med_v_orani": 0.741,
+     "v_2kat_icinde": 21,
+     "islev_payi": 0.0,
+     "dDP_med": 0.05,
+     "dDP_q90": 0.098,
+     "dDP_max": 0.112,
+     "sinif": {
+      "isim": 12,
+      "fiil": 9
+     }
+    },
+    "R2": {
+     "k": 8,
+     "carpan": 5.96,
+     "v_bandi": [
+      146,
+      904
+     ],
+     "t_dp": 0.05,
+     "K": 20,
+     "med_v_orani": 0.656,
+     "v_2kat_icinde": 14,
+     "islev_payi": 0.0,
+     "dDP_med": 0.031,
+     "dDP_q90": 0.044,
+     "dDP_max": 0.05,
+     "sinif": {
+      "isim": 12,
+      "fiil": 8
+     }
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 10
+    }
+   },
+   "hitap_hepsi": {
+    "R1": {
+     "k": 3,
+     "carpan": 1.95,
+     "v_bandi": [
+      244,
+      540
+     ],
+     "t_dp": 0.098,
+     "K": 22,
+     "med_v_orani": 0.861,
+     "v_2kat_icinde": 22,
+     "islev_payi": 0.409,
+     "dDP_med": 0.046,
+     "dDP_q90": 0.086,
+     "dDP_max": 0.089,
+     "sinif": {
+      "isim": 7,
+      "fiil": 6,
+      "islev": 9
+     }
+    },
+    "R2": {
+     "k": 6,
+     "carpan": 3.81,
+     "v_bandi": [
+      186,
+      709
+     ],
+     "t_dp": 0.05,
+     "K": 22,
+     "med_v_orani": 0.731,
+     "v_2kat_icinde": 22,
+     "islev_payi": 0.364,
+     "dDP_med": 0.032,
+     "dDP_q90": 0.047,
+     "dDP_max": 0.05,
+     "sinif": {
+      "isim": 8,
+      "fiil": 6,
+      "islev": 8
+     }
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 17
+    }
+   }
+  },
+  "K59_olcu1x3": {
+   "lafiz_PN": {
+    "R1": {
+     "ulasilamadi": true,
+     "en_cok_K": 40
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "lafiz_isim": {
+    "R1": {
+     "k": 21,
+     "carpan": 108.42,
+     "v_bandi": [
+      65,
+      51179
+     ],
+     "t_dp": 5.421,
+     "K": 66,
+     "med_v_orani": 0.06,
+     "v_2kat_icinde": 0,
+     "islev_payi": 0.0,
+     "dDP_med": 0.111,
+     "dDP_q90": 0.224,
+     "dDP_max": 0.317,
+     "sinif": {
+      "isim": 66
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 14
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "rab": {
+    "R1": {
+     "k": 18,
+     "carpan": 55.51,
+     "v_bandi": [
+      58,
+      12884
+     ],
+     "t_dp": 2.776,
+     "K": 71,
+     "med_v_orani": 0.112,
+     "v_2kat_icinde": 2,
+     "islev_payi": 0.0,
+     "dDP_med": 0.142,
+     "dDP_q90": 0.232,
+     "dDP_max": 0.336,
+     "sinif": {
+      "isim": 71
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 11
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "hitap": {
+    "R1": {
+     "k": 11,
+     "carpan": 11.64,
+     "v_bandi": [
+      93,
+      1419
+     ],
+     "t_dp": 0.582,
+     "K": 63,
+     "med_v_orani": 0.446,
+     "v_2kat_icinde": 26,
+     "islev_payi": 0.0,
+     "dDP_med": 0.053,
+     "dDP_q90": 0.127,
+     "dDP_max": 0.238,
+     "sinif": {
+      "isim": 36,
+      "fiil": 27
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 31
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 10
+    }
+   },
+   "hitap_hepsi": {
+    "R1": {
+     "k": 8,
+     "carpan": 5.96,
+     "v_bandi": [
+      146,
+      904
+     ],
+     "t_dp": 0.298,
+     "K": 59,
+     "med_v_orani": 0.733,
+     "v_2kat_icinde": 47,
+     "islev_payi": 0.39,
+     "dDP_med": 0.053,
+     "dDP_q90": 0.13,
+     "dDP_max": 0.238,
+     "sinif": {
+      "isim": 21,
+      "fiil": 15,
+      "islev": 23
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 42
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 17
+    }
+   }
+  },
+  "K119_2olcux3": {
+   "lafiz_PN": {
+    "R1": {
+     "ulasilamadi": true,
+     "en_cok_K": 40
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "lafiz_isim": {
+    "R1": {
+     "k": 24,
+     "carpan": 211.76,
+     "v_bandi": [
+      34,
+      98224
+     ],
+     "t_dp": 10.588,
+     "K": 134,
+     "med_v_orani": 0.033,
+     "v_2kat_icinde": 0,
+     "islev_payi": 0.0,
+     "dDP_med": 0.211,
+     "dDP_q90": 0.328,
+     "dDP_max": 0.654,
+     "sinif": {
+      "isim": 134
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 14
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "rab": {
+    "R1": {
+     "k": 21,
+     "carpan": 108.42,
+     "v_bandi": [
+      31,
+      24339
+     ],
+     "t_dp": 5.421,
+     "K": 144,
+     "med_v_orani": 0.066,
+     "v_2kat_icinde": 2,
+     "islev_payi": 0.0,
+     "dDP_med": 0.237,
+     "dDP_q90": 0.357,
+     "dDP_max": 0.674,
+     "sinif": {
+      "isim": 144
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 11
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "hitap": {
+    "R1": {
+     "k": 14,
+     "carpan": 22.74,
+     "v_bandi": [
+      54,
+      2426
+     ],
+     "t_dp": 1.137,
+     "K": 134,
+     "med_v_orani": 0.237,
+     "v_2kat_icinde": 26,
+     "islev_payi": 0.0,
+     "dDP_med": 0.107,
+     "dDP_q90": 0.205,
+     "dDP_max": 0.292,
+     "sinif": {
+      "isim": 76,
+      "fiil": 58
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 31
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 10
+    }
+   },
+   "hitap_hepsi": {
+    "R1": {
+     "k": 13,
+     "carpan": 18.19,
+     "v_bandi": [
+      65,
+      2014
+     ],
+     "t_dp": 0.909,
+     "K": 151,
+     "med_v_orani": 0.355,
+     "v_2kat_icinde": 47,
+     "islev_payi": 0.258,
+     "dDP_med": 0.096,
+     "dDP_q90": 0.19,
+     "dDP_max": 0.282,
+     "sinif": {
+      "islev": 39,
+      "isim": 66,
+      "fiil": 44,
+      "PN": 2
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 42
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 17
+    }
+   }
+  },
+  "K179_9test": {
+   "lafiz_PN": {
+    "R1": {
+     "ulasilamadi": true,
+     "en_cok_K": 40
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "lafiz_isim": {
+    "R1": {
+     "k": 26,
+     "carpan": 330.87,
+     "v_bandi": [
+      22,
+      152451
+     ],
+     "t_dp": 16.544,
+     "K": 201,
+     "med_v_orani": 0.024,
+     "v_2kat_icinde": 0,
+     "islev_payi": 0.0,
+     "dDP_med": 0.263,
+     "dDP_q90": 0.419,
+     "dDP_max": 0.654,
+     "sinif": {
+      "isim": 201
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 14
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "rab": {
+    "R1": {
+     "k": 22,
+     "carpan": 135.53,
+     "v_bandi": [
+      25,
+      30207
+     ],
+     "t_dp": 6.776,
+     "K": 180,
+     "med_v_orani": 0.055,
+     "v_2kat_icinde": 2,
+     "islev_payi": 0.0,
+     "dDP_med": 0.259,
+     "dDP_q90": 0.416,
+     "dDP_max": 0.674,
+     "sinif": {
+      "isim": 180
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 11
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 0
+    }
+   },
+   "hitap": {
+    "R1": {
+     "k": 16,
+     "carpan": 35.53,
+     "v_bandi": [
+      37,
+      3587
+     ],
+     "t_dp": 1.776,
+     "K": 222,
+     "med_v_orani": 0.178,
+     "v_2kat_icinde": 26,
+     "islev_payi": 0.0,
+     "dDP_med": 0.165,
+     "dDP_q90": 0.283,
+     "dDP_max": 0.461,
+     "sinif": {
+      "isim": 122,
+      "fiil": 100
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 31
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 10
+    }
+   },
+   "hitap_hepsi": {
+    "R1": {
+     "k": 14,
+     "carpan": 22.74,
+     "v_bandi": [
+      54,
+      2426
+     ],
+     "t_dp": 1.137,
+     "K": 179,
+     "med_v_orani": 0.314,
+     "v_2kat_icinde": 47,
+     "islev_payi": 0.24,
+     "dDP_med": 0.111,
+     "dDP_q90": 0.208,
+     "dDP_max": 0.292,
+     "sinif": {
+      "islev": 43,
+      "isim": 76,
+      "fiil": 58,
+      "PN": 2
+     }
+    },
+    "R2": {
+     "ulasilamadi": true,
+     "en_cok_K": 42
+    },
+    "R3": {
+     "ulasilamadi": true,
+     "en_cok_K": 17
+    }
+   }
+  }
+ },
+ "aktor_v_ge20": 16,
+ "R4_dp_tavanli": {
+  "lafiz_isim_dp0.05": {
+   "en_cok_K_v20": 14
+  },
+  "lafiz_isim_dp0.1": {
+   "en_cok_K_v20": 31,
+   "K20": {
+    "K": 20,
+    "med_v_orani": 0.138,
+    "v_2kat_icinde": 0,
+    "islev_payi": 0.0,
+    "dDP_med": 0.045,
+    "dDP_q90": 0.077,
+    "dDP_max": 0.097,
+    "sinif": {
+     "isim": 20
+    }
+   }
+  },
+  "lafiz_isim_dp0.15": {
+   "en_cok_K_v20": 42,
+   "K20": {
+    "K": 20,
+    "med_v_orani": 0.138,
+    "v_2kat_icinde": 0,
+    "islev_payi": 0.0,
+    "dDP_med": 0.052,
+    "dDP_q90": 0.079,
+    "dDP_max": 0.104,
+    "sinif": {
+     "isim": 20
+    }
+   }
+  },
+  "rab_dp0.05": {
+   "en_cok_K_v20": 11
+  },
+  "rab_dp0.1": {
+   "en_cok_K_v20": 27,
+   "K20": {
+    "K": 20,
+    "med_v_orani": 0.29,
+    "v_2kat_icinde": 2,
+    "islev_payi": 0.0,
+    "dDP_med": 0.051,
+    "dDP_q90": 0.097,
+    "dDP_max": 0.098,
+    "sinif": {
+     "isim": 20
+    }
+   }
+  },
+  "rab_dp0.15": {
+   "en_cok_K_v20": 37,
+   "K20": {
+    "K": 20,
+    "med_v_orani": 0.29,
+    "v_2kat_icinde": 2,
+    "islev_payi": 0.0,
+    "dDP_med": 0.051,
+    "dDP_q90": 0.097,
+    "dDP_max": 0.123,
+    "sinif": {
+     "isim": 20
+    }
+   }
+  },
+  "hitap_dp0.05": {
+   "en_cok_K_v20": 31,
+   "K20": {
+    "K": 20,
+    "med_v_orani": 0.656,
+    "v_2kat_icinde": 14,
+    "islev_payi": 0.0,
+    "dDP_med": 0.031,
+    "dDP_q90": 0.044,
+    "dDP_max": 0.05,
+    "sinif": {
+     "isim": 12,
+     "fiil": 8
+    }
+   }
+  },
+  "hitap_dp0.1": {
+   "en_cok_K_v20": 62,
+   "K20": {
+    "K": 20,
+    "med_v_orani": 0.74,
+    "v_2kat_icinde": 20,
+    "islev_payi": 0.0,
+    "dDP_med": 0.042,
+    "dDP_q90": 0.08,
+    "dDP_max": 0.098,
+    "sinif": {
+     "isim": 12,
+     "fiil": 8
+    }
+   },
+   "K59": {
+    "K": 59,
+    "med_v_orani": 0.419,
+    "v_2kat_icinde": 22,
+    "islev_payi": 0.0,
+    "dDP_med": 0.044,
+    "dDP_q90": 0.088,
+    "dDP_max": 0.099,
+    "sinif": {
+     "isim": 35,
+     "fiil": 24
+    }
+   }
+  },
+  "hitap_dp0.15": {
+   "en_cok_K_v20": 102,
+   "K20": {
+    "K": 20,
+    "med_v_orani": 0.811,
+    "v_2kat_icinde": 20,
+    "islev_payi": 0.0,
+    "dDP_med": 0.045,
+    "dDP_q90": 0.102,
+    "dDP_max": 0.131,
+    "sinif": {
+     "isim": 11,
+     "fiil": 9
+    }
+   },
+   "K59": {
+    "K": 59,
+    "med_v_orani": 0.452,
+    "v_2kat_icinde": 26,
+    "islev_payi": 0.0,
+    "dDP_med": 0.044,
+    "dDP_q90": 0.112,
+    "dDP_max": 0.141,
+    "sinif": {
+     "isim": 36,
+     "fiil": 23
+    }
+   }
+  }
+ }
+}

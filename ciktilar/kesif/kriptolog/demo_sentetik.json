@@ -1,0 +1,66 @@
+{
+ "etiket": "SENTETİK gösterim; Kur'an verisi kullanılmadı",
+ "tohum": 20261206,
+ "D1_IC": {
+  "markov_duz": 0.0424,
+  "vigenere_p6": 0.0369,
+  "duzgun_rastgele": 0.0357,
+  "beklenen_duzgun_1_bolu_M": 0.0357
+ },
+ "D1_otokor_vigenere": {
+  "1": 0.0421,
+  "2": 0.0371,
+  "3": 0.0348,
+  "4": 0.0367,
+  "5": 0.0363,
+  "6": 0.0421,
+  "7": 0.0352,
+  "8": 0.0352,
+  "9": 0.0353,
+  "10": 0.0347,
+  "11": 0.0377,
+  "12": 0.0429,
+  "13": 0.0362,
+  "14": 0.0363,
+  "15": 0.0343,
+  "16": 0.0356,
+  "17": 0.0356,
+  "18": 0.042,
+  "19": 0.0363,
+  "20": 0.0355
+ },
+ "D1_otokor_en_yuksek_4_kayma_vigenere": [
+  12,
+  1,
+  6,
+  18
+ ],
+ "D1_otokor_en_yuksek_4_kayma_duz": [
+  2,
+  4,
+  9,
+  19
+ ],
+ "D1_IC_sutun_p6_ort": 0.0424,
+ "D1_IC_sutun_p5_ort": 0.0369,
+ "D2_rastgele_yazim_zipf_egim_ilk200": -1.021,
+ "D3_ELS_rastgele": {
+  "sozcuk_basina_beklenen": 127.6,
+  "gozlenen_ort": 126.5,
+  "hic_bulunamayan_sozcuk": 0
+ },
+ "D4_H_kosullu_bit": {
+  "k1": {
+   "markov": 4.662,
+   "karistirilmis": 4.662
+  },
+  "k2": {
+   "markov": 3.144,
+   "karistirilmis": 4.656
+  },
+  "k3": {
+   "markov": 3.043,
+   "karistirilmis": 4.457
+  }
+ }
+}
