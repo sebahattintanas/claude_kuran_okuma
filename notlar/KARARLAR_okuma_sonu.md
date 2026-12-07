@@ -1462,3 +1462,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - *Yönetici düzeltme notu (72f'ye; karar değişmez):* md. 72f'de kullanıcıya bildirilen "yapayda ölçü 3 bütün merkezlerde hafif liberal (0,067)" bilgisi
       bir betik hatasından geliyordu (ölçü 3'ü tanımsız 332 yapay merkez reddedilmiş sayılmış). Betik denetimi K1 düzeltmesinden sonra yeniden üretimde
       doğru değerler nominal: α 0,05'te 0,039, eşikte 0,011 (ONKAYIT sürüm 5 §12; `ciktilar/k3/yapay_kalibrasyon.json` fddaeea5…). Kullanıcıya bildirildi.
+    - **(u) T21 MC payı formülü (ONKAYIT sürüm 5 §7, §15.2; denetim rapor_K3_betik_2 GEÇER, Seviye 2) — kullanıcı: "Onaylı".** pay = (T_m − T_max) /
+      √(sd_m² + sd_max²); MC sd ölçü 1 sd₀/(√P·p̄²), ölçü 2 sd_D/(√P·μ_D), ölçü 3 sd_Ḡ/√P. Yalnız betimleme; hüküm kodu okumaz. Öteki seçenek: pay olmasın.
