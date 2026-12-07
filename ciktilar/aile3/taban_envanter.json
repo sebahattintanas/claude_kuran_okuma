@@ -1,0 +1,307 @@
+{
+ "etiket": "Aşama 0 eksiksizlik denetimi; betimleyici; tip sıklığı YAZILMAZ",
+ "ar_saf_tip_sayisi": 70,
+ "tablo_disi_tip_sayisi": 0,
+ "tablo_disi_kod_noktalari": [],
+ "tablodaki_ama_ar_safta_olmayan": [
+  "U+0622"
+ ],
+ "tip_hedefleri": {
+  "U+0020": {
+   "ad": "SPACE",
+   "rasm2": "BOSLUK"
+  },
+  "U+0621": {
+   "ad": "ARABIC LETTER HAMZA",
+   "rasm2": null
+  },
+  "U+0623": {
+   "ad": "ARABIC LETTER ALEF WITH HAMZA ABOVE",
+   "rasm2": "ا"
+  },
+  "U+0624": {
+   "ad": "ARABIC LETTER WAW WITH HAMZA ABOVE",
+   "rasm2": "و"
+  },
+  "U+0625": {
+   "ad": "ARABIC LETTER ALEF WITH HAMZA BELOW",
+   "rasm2": "ا"
+  },
+  "U+0626": {
+   "ad": "ARABIC LETTER YEH WITH HAMZA ABOVE",
+   "rasm2": "ي"
+  },
+  "U+0627": {
+   "ad": "ARABIC LETTER ALEF",
+   "rasm2": "ا"
+  },
+  "U+0628": {
+   "ad": "ARABIC LETTER BEH",
+   "rasm2": "ب"
+  },
+  "U+0629": {
+   "ad": "ARABIC LETTER TEH MARBUTA",
+   "rasm2": "ه"
+  },
+  "U+062A": {
+   "ad": "ARABIC LETTER TEH",
+   "rasm2": "ت"
+  },
+  "U+062B": {
+   "ad": "ARABIC LETTER THEH",
+   "rasm2": "ث"
+  },
+  "U+062C": {
+   "ad": "ARABIC LETTER JEEM",
+   "rasm2": "ج"
+  },
+  "U+062D": {
+   "ad": "ARABIC LETTER HAH",
+   "rasm2": "ح"
+  },
+  "U+062E": {
+   "ad": "ARABIC LETTER KHAH",
+   "rasm2": "خ"
+  },
+  "U+062F": {
+   "ad": "ARABIC LETTER DAL",
+   "rasm2": "د"
+  },
+  "U+0630": {
+   "ad": "ARABIC LETTER THAL",
+   "rasm2": "ذ"
+  },
+  "U+0631": {
+   "ad": "ARABIC LETTER REH",
+   "rasm2": "ر"
+  },
+  "U+0632": {
+   "ad": "ARABIC LETTER ZAIN",
+   "rasm2": "ز"
+  },
+  "U+0633": {
+   "ad": "ARABIC LETTER SEEN",
+   "rasm2": "س"
+  },
+  "U+0634": {
+   "ad": "ARABIC LETTER SHEEN",
+   "rasm2": "ش"
+  },
+  "U+0635": {
+   "ad": "ARABIC LETTER SAD",
+   "rasm2": "ص"
+  },
+  "U+0636": {
+   "ad": "ARABIC LETTER DAD",
+   "rasm2": "ض"
+  },
+  "U+0637": {
+   "ad": "ARABIC LETTER TAH",
+   "rasm2": "ط"
+  },
+  "U+0638": {
+   "ad": "ARABIC LETTER ZAH",
+   "rasm2": "ظ"
+  },
+  "U+0639": {
+   "ad": "ARABIC LETTER AIN",
+   "rasm2": "ع"
+  },
+  "U+063A": {
+   "ad": "ARABIC LETTER GHAIN",
+   "rasm2": "غ"
+  },
+  "U+0640": {
+   "ad": "ARABIC TATWEEL",
+   "rasm2": null
+  },
+  "U+0641": {
+   "ad": "ARABIC LETTER FEH",
+   "rasm2": "ف"
+  },
+  "U+0642": {
+   "ad": "ARABIC LETTER QAF",
+   "rasm2": "ق"
+  },
+  "U+0643": {
+   "ad": "ARABIC LETTER KAF",
+   "rasm2": "ك"
+  },
+  "U+0644": {
+   "ad": "ARABIC LETTER LAM",
+   "rasm2": "ل"
+  },
+  "U+0645": {
+   "ad": "ARABIC LETTER MEEM",
+   "rasm2": "م"
+  },
+  "U+0646": {
+   "ad": "ARABIC LETTER NOON",
+   "rasm2": "ن"
+  },
+  "U+0647": {
+   "ad": "ARABIC LETTER HEH",
+   "rasm2": "ه"
+  },
+  "U+0648": {
+   "ad": "ARABIC LETTER WAW",
+   "rasm2": "و"
+  },
+  "U+0649": {
+   "ad": "ARABIC LETTER ALEF MAKSURA",
+   "rasm2": "ي"
+  },
+  "U+064A": {
+   "ad": "ARABIC LETTER YEH",
+   "rasm2": "ي"
+  },
+  "U+064B": {
+   "ad": "ARABIC FATHATAN",
+   "rasm2": null
+  },
+  "U+064C": {
+   "ad": "ARABIC DAMMATAN",
+   "rasm2": null
+  },
+  "U+064D": {
+   "ad": "ARABIC KASRATAN",
+   "rasm2": null
+  },
+  "U+064E": {
+   "ad": "ARABIC FATHA",
+   "rasm2": null
+  },
+  "U+064F": {
+   "ad": "ARABIC DAMMA",
+   "rasm2": null
+  },
+  "U+0650": {
+   "ad": "ARABIC KASRA",
+   "rasm2": null
+  },
+  "U+0651": {
+   "ad": "ARABIC SHADDA",
+   "rasm2": null
+  },
+  "U+0652": {
+   "ad": "ARABIC SUKUN",
+   "rasm2": null
+  },
+  "U+0653": {
+   "ad": "ARABIC MADDAH ABOVE",
+   "rasm2": null
+  },
+  "U+0654": {
+   "ad": "ARABIC HAMZA ABOVE",
+   "rasm2": null
+  },
+  "U+0670": {
+   "ad": "ARABIC LETTER SUPERSCRIPT ALEF",
+   "rasm2": null
+  },
+  "U+0671": {
+   "ad": "ARABIC LETTER ALEF WASLA",
+   "rasm2": "ا"
+  },
+  "U+06D6": {
+   "ad": "ARABIC SMALL HIGH LIGATURE SAD WITH LAM WITH ALEF MAKSURA",
+   "rasm2": null
+  },
+  "U+06D7": {
+   "ad": "ARABIC SMALL HIGH LIGATURE QAF WITH LAM WITH ALEF MAKSURA",
+   "rasm2": null
+  },
+  "U+06D8": {
+   "ad": "ARABIC SMALL HIGH MEEM INITIAL FORM",
+   "rasm2": null
+  },
+  "U+06D9": {
+   "ad": "ARABIC SMALL HIGH LAM ALEF",
+   "rasm2": null
+  },
+  "U+06DA": {
+   "ad": "ARABIC SMALL HIGH JEEM",
+   "rasm2": null
+  },
+  "U+06DB": {
+   "ad": "ARABIC SMALL HIGH THREE DOTS",
+   "rasm2": null
+  },
+  "U+06DC": {
+   "ad": "ARABIC SMALL HIGH SEEN",
+   "rasm2": null
+  },
+  "U+06DE": {
+   "ad": "ARABIC START OF RUB EL HIZB",
+   "rasm2": null
+  },
+  "U+06DF": {
+   "ad": "ARABIC SMALL HIGH ROUNDED ZERO",
+   "rasm2": null
+  },
+  "U+06E0": {
+   "ad": "ARABIC SMALL HIGH UPRIGHT RECTANGULAR ZERO",
+   "rasm2": null
+  },
+  "U+06E2": {
+   "ad": "ARABIC SMALL HIGH MEEM ISOLATED FORM",
+   "rasm2": null
+  },
+  "U+06E3": {
+   "ad": "ARABIC SMALL LOW SEEN",
+   "rasm2": null
+  },
+  "U+06E5": {
+   "ad": "ARABIC SMALL WAW",
+   "rasm2": null
+  },
+  "U+06E6": {
+   "ad": "ARABIC SMALL YEH",
+   "rasm2": null
+  },
+  "U+06E8": {
+   "ad": "ARABIC SMALL HIGH NOON",
+   "rasm2": null
+  },
+  "U+06E9": {
+   "ad": "ARABIC PLACE OF SAJDAH",
+   "rasm2": null
+  },
+  "U+06EA": {
+   "ad": "ARABIC EMPTY CENTRE LOW STOP",
+   "rasm2": null
+  },
+  "U+06EB": {
+   "ad": "ARABIC EMPTY CENTRE HIGH STOP",
+   "rasm2": null
+  },
+  "U+06EC": {
+   "ad": "ARABIC ROUNDED HIGH STOP WITH FILLED CENTRE",
+   "rasm2": null
+  },
+  "U+06ED": {
+   "ad": "ARABIC SMALL LOW MEEM",
+   "rasm2": null
+  },
+  "U+FEFF": {
+   "ad": "ZERO WIDTH NO-BREAK SPACE",
+   "rasm2": null
+  }
+ },
+ "rasm2_cikti_tip_sayisi": 28,
+ "nfc_uygulaninca_farkli_ayet": 0,
+ "harf_iceren_ama_rasm2de_bosalan_token_yerleri": [],
+ "toplam_rasm2_token": 77430,
+ "toplam_rasm2_harf_uzunlugu": 322581,
+ "morph_kelime_farki_yerleri": [
+  {
+   "yer": "37:130",
+   "ar_saf_token": 4,
+   "morph_kelime": 3
+  }
+ ],
+ "sha256": {
+  "veri/kuran_veri.json": "64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853",
+  "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f"
+ }
+}
