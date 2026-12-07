@@ -1416,3 +1416,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       havuz göstergesinden düşülür; havuz üyeliği özgün kovaryatlarla kurulur (denetim rapor_K3_onkayit_1 not 1). Taslak K 61 (ham). Öteki seçenekler:
       (a) olduğu gibi · (b) yalnız düşme, kurucu lemmalar havuzda · (c) örtüşen lemmalar çıkar (K 53 → test olanaksız). Kural md. 72b'nin yeni hitap
       tanımıyla yeniden üretilen havuza aynen uygulanır.
+    - **(h) AÇIK-7 lafız dışlaması — kullanıcı: "(a) Ana kolda yok".** Ana kolda hiçbir ölçüde lafız dışlaması yok; dışlamalı kol (kol 2, evren ¬A, §5.4)
+      betimleme. Öteki seçenekler: (b) kol 2 duyarlılık (kırılgan tetikler) · (c) ana kolda var (lafız merkezi tanımsız). Gerekçe: dışlama hitap
+      ayetlerinin büyük kısmını düşürür, merkezin kendisini değiştirir (md. 60a).
