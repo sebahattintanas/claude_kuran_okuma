@@ -1430,3 +1430,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(m) AÇIK-12 kalite ölçütü — kullanıcı: "(c) Girer, tutmazsa sana dönülür".** Ölçüt ön-kayda girer: havuzun |ΔDP| medyanı ≤ 0,10 ve havuzun
       ≥ %33'ü v'de merkezin 2 katı içinde (taslak ham %36, |ΔDP| 0,05). Havuz son tanımla (md. 72b) üretildiğinde tutmazsa, ölçüm yapılmadan kullanıcıya
       dönülür. Öteki seçenekler: (a) tutmazsa otomatik betimleme · (b) girmez, yalnız rapor.
+    - **(n) AÇIK-13 betimleme kapsamı — kullanıcı: "(a) Üçü de".** Evren görünümü (v ≥ 20 isim + fiil, 381 lemma) + 16 aktör + işlev negatif kontrolü;
+      hepsi payda dışı betimleme (§9). Öteki seçenekler: (b) yalnız aktörler · (c) hiçbiri.
