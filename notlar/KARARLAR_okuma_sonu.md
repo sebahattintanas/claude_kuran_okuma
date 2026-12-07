@@ -1419,3 +1419,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(h) AÇIK-7 lafız dışlaması — kullanıcı: "(a) Ana kolda yok".** Ana kolda hiçbir ölçüde lafız dışlaması yok; dışlamalı kol (kol 2, evren ¬A, §5.4)
       betimleme. Öteki seçenekler: (b) kol 2 duyarlılık (kırılgan tetikler) · (c) ana kolda var (lafız merkezi tanımsız). Gerekçe: dışlama hitap
       ayetlerinin büyük kısmını düşürür, merkezin kendisini değiştirir (md. 60a).
+    - **(i) AÇIK-8 kırılgan tetikleyici — kullanıcı: "(c) Hiçbiri".** Hiçbir duyarlılık kolu "kırılgan" etiketini tetiklemez; bütün kollar (kol 1 tekil
+      evren, kol 5 morfoloji düzeltme dahil) yalnız betimleme olarak raporlanır. Matematikçi eğilimi (a) yalnız kol 1 idi. Öteki seçenek: (b) kol 1 + kol 5.
