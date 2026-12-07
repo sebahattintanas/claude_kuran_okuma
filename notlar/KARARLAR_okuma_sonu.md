@@ -1551,3 +1551,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     yeterli. Bağlam: KFGQPC geliştirici sayfasında Hafs metin dosyası "henüz yok" uyarısı veriyor (kullanıcı, 2026-12-07). Tanzil kolu tamam
     (`notlar/KMT2_tanzil_karsilastirma.md`, 8e01a7e: 117 ayet farklı; 13 ilk ayette `ar_saf`'ta eksik harf; 3 sözcük sınırı; 12:39 / 12:41 diş).
     Üçüncü taraf kopyalar kullanılmaz; resmî dosya gelene kadar metin tabanı düzeltmesi sorulmaz.
+    - **(a) Windows yazılımı denemesi (yönetici kaydı, 2026-12-07).** Kullanıcı yükledi: `setup.exe` 32a96eca… (552.448 B), `SetupProject.msi` 29cc5212… (142.848.512 B).
+      Sitedeki parmak izi (16E7DC5E…E28A) indirilen ilk dosyaya ait olmalı; açılmış iki dosyayla eşleşmiyor, resmîlik SHA ile doğrulanamadı. Program çalıştırılmadı;
+      MSI / CAB yalnız arşiv olarak açıldı (134 dosya: sayfa yazı tipleri, PNG, PDF belgeler, XSLT, .NET kütüphaneleri). Düz Unicode Kur'an metni (UTF-8 / UTF-16,
+      SQLite, XML) BULUNAMADI; metin büyük olasılıkla `Library.LibraryBLL.dll` (41 MB) içinde kodlu / sıkıştırılmış. Tersine mühendislik yapılmadı (lisanslı yazılım).
+      Sonuç: bu kanal kullanılamaz; md. 81'e göre resmî dosyanın siteye gelmesi beklenir. Tanzil kolu (`KMT2_tanzil_karsilastirma.md`) geçerli.
