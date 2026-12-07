@@ -279,3 +279,40 @@ Not: tablo dondurulmadan (K-A3-1) Aşama 1 ön-kaydı açılmaz; açık ön-kay�
 Yeniden üretim: `PYTHONHASHSEED=0 python3 betikler/aile3_taban.py --tablo-yaz --envanter`;
 `PYTHONHASHSEED=0 python3 betikler/aile3_t14_guc.py --dil D1` (ve D2; `--oz-vekil` ile öz-vekil bloğu); birleştirme `--birlestir [--ilk <ilk koşu dizini>]`.
 Süre: kâhin ≈ 4 dk / dil, öz-vekil ≈ 6 dk / dil (2 çekirdek). Ortam: Python 3.13.18, numpy 2.5.3, scipy 1.18.1.
+
+## §6 Taslak 2 (md. 77, 77a; metin_tarihci denetimi `notlar/AILE3_metin_tarihci_denetimi.md` §5 öneri 1–10)
+
+**Değişiklik listesi** (`betikler/aile3_taban.py`, `tablolar/aile3_donusum_taslak.json`; aynı dosya adları):
+- Gerekçe metinleri: U+0640 (öneri 1; ek olarak hançerî elif taşıyıcısı ـٰ), U+0654 (2), U+0649 (3), U+06E5 (4), U+06E6 (5), U+0670 (6). Eşleme (hedef / sınıf) değişmedi.
+- Yeni sağlamlık satırı U+06E7 küçük üst ye → at (öneri 9; `ar_saf`'ta yok, çıktıyı etkilemez). Tablo 71 → 72 giriş.
+- `sozcuk_birimi_notu` kıraat ve rasm bilgisiyle genişletildi (7); yeni alanlar `kaynak_notu` (8), `bilinen_sinirlar` + `bilinen_sinirlar_notu` (10).
+- Yeni alanlar `surum: 2`, `kararlar: [md. 71d, md. 77, md. 77a]`, `surum_notu`; `durum` "TASLAK 2 — DONDURULMADI".
+- md. 77a: iskelet kipi **konumlu 18 sınıf sabit**. Tek sınıf (15) seçeneği betikten çıkarıldı (`iskelet_token(r2)` artık kip almaz; `kuran_akis` kipleri
+  `rasm2 | iskelet`); tabloda `secilmeyen: "tek sınıf … seçilmedi (md. 77a)"`. Çatal yok. `iskelet.sabit` ve `iskelet.konuma_bagli` taslak 1 ile aynı.
+- Alan düzeyi denetim (taslak 1 ↔ 2 JSON): eklenen giriş yalnız U+06E7, silinen yok; hedef / sınıf farkı 0; gerekçesi değişen 6 giriş (yukarıdaki).
+
+**SHA256:**
+
+| Dosya | Taslak 1 (commit 6002766) | Taslak 2 |
+|---|---|---|
+| `betikler/aile3_taban.py` | f7294279ccb53e9e2e97f980f93d8a071b6dd19fcaca592cd0c8ef37b3d495c1 | 1ab258a59a7a458fefac4950add6ffecce1c37c009776bdd4299b9286c8d861d |
+| `tablolar/aile3_donusum_taslak.json` | af38fa1770fb186f8a59a1f12cacd01043a2ba78a50ca629c28ebaa996fa3e70 | 2853580ddc97265037e76a5f43fa11ccad75429503810e118faaddb52c3ff683 |
+| `ciktilar/aile3/taban_envanter.json` | 1461ab8ac48c725064485e85d9e489954e842d264aebef9a75b95c903beff678 | cb74783c9a205b1e82254a8562c774570ae818ac3c4ffb2c0d86a765beb15292 |
+
+`taban_envanter.json` farkı (json.tool diff): yalnız `tablodaki_ama_ar_safta_olmayan` listesine "U+06E7" eklendi. Tablo dışı tip **0** (değişmedi).
+
+**Bayt eşitliği kanıtı.** Taslak 1 `git show 6002766:…` ile geçici dizine alındı; iki sürüm 6236 ayete toplu uygulandı. Akış biçimi ayet başına
+`"<sûre>:<ayet>\t" + tokenlar (boşlukla) + "\n"`; yalnız SHA256 ve eşitlik basıldı, hiçbir sıklık / uzunluk dağılımı hesaplanmadı:
+
+| Akış | Taslak 1 | Taslak 2 | Eşit |
+|---|---|---|---|
+| rasm-2 | 3821491dcb9ccdedca03e900662cd900daefccb83e9a0964712f8fb34314a2a2 | 3821491dcb9ccdedca03e900662cd900daefccb83e9a0964712f8fb34314a2a2 | **evet** |
+| konumlu iskelet | 9bc5c619067377a265e52945e8b01a51acd9fa257348bc941f75a4e4e00f1aed | 9bc5c619067377a265e52945e8b01a51acd9fa257348bc941f75a4e4e00f1aed | **evet** |
+
+Körlük: bu kanıt adımı rasm-2 ve iskelet dönüşümünü Kur'an'a toplu olarak **ilk kez** uyguladı (taslak 1'de `kuran_akis()` çağrılmamıştı); çıktılar
+yalnız karma (hash) fonksiyonuna girdi, ekrana / dosyaya metin, sayı ya da dağılım yazılmadı. Betik depoya yazılmadı (`/tmp/a3v1/esitlik.py`).
+
+**Aşama 1 körlük notu (metin_tarihci denetimi §8'den; Aşama 1 ön-kaydının körlük bölümüne aynen girer):** denetim sırasında dört yapısal sayı görüldü —
+ـٔ geçen kelime **493**; sözcük ortasında ى geçen kelime **559**; sözcük içinde (ardından harf gelen) ۦ geçen kelime **39**; ۥ geçen kelime **29**.
+Bunlar tip / kelime sayımıdır (test istatistiği değil), ama harf düzeyi profilin bir parçasıdır; T3 için doğrudan bilgi taşımazlar, T1 / T2 / T4 için
+"körlük kısmen bozuk" notunu genişletirler.

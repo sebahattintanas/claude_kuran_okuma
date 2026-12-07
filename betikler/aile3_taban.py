@@ -1,6 +1,9 @@
-"""Aile 3 (gizli mesaj / yüzey istatistikleri) — Aşama 0 TABAN DÖNÜŞÜM MODÜLÜ. TASLAK — DONDURULMADI.
+"""Aile 3 (gizli mesaj / yüzey istatistikleri) — Aşama 0 TABAN DÖNÜŞÜM MODÜLÜ. TASLAK 2 — DONDURULMADI.
 md. 71c (Aşama 0), md. 71d (ana taban rasm-2, 28 tip; noktasız iskelet duyarlılık kolu; kaynak `ar_saf`;
 BOM ve harfsiz tokenlar atılır; tablo sonuçlara bakılmadan donar — dondurma Seviye 3, kullanıcı).
+Taslak 2 (md. 77, 77a): metin_tarihci denetimi (`notlar/AILE3_metin_tarihci_denetimi.md` §5 öneri 1–10) gerekçe / not metinleri
+ve U+06E7 sağlamlık satırı; iskelet kipi KONUMLU 18 sınıf olarak sabit (tek sınıf 15 seçeneği seçilmedi, md. 77a; çatal yok).
+Eşlemeler taslak 1 ile aynı (rasm-2 ve konumlu iskelet akışlarının bayt eşitliği rapor §6'da).
 
 Kip 1 (modül): `rasm2_tokenlar(ar_saf)`, `iskelet_token(tok, kip)`, `kuran_akis(kip)` — saf dönüşüm, istatistik yok.
 Kip 2 (`--envanter`): YALNIZ eksiksizlik denetimi. Yazdığı: ar_saf karakter TİPİ listesi (kod noktası + ad + hedef),
@@ -31,20 +34,21 @@ _e(0x0622, "ا", "birlestir", "medli elif: ar_saf'ta YOK (ا + U+0653 biçiminde
 _e(0x0671, "ا", "birlestir", "elif vasla: vasl işareti imladır, rasm elif")
 _e(0x0624, "و", "birlestir", "vav üstü hemze: kürsü vav")
 _e(0x0626, "ي", "birlestir", "ye üstü hemze: kürsü ye (noktasız diş)")
-_e(0x0649, "ي", "birlestir", "elif maksûre: erken rasmda ي ile aynı biçim; rasm-2'de birleşik")
+_e(0x0649, "ي", "birlestir", "ى: Medine mushafında bütün noktasız yâ' (sonda فى; ortada elif okunan rasm yâ'sı ٱلتَّوْرَىٰةَ, هُدَىٰهُمْ). Rasmda yâ' dişi → ي; iskelette md. 77a konumlu kuralla (orta B, son Y)")
 _e(0x0629, "ه", "birlestir", "tâ merbûta: rasmda ه biçimi (noktalar sonradan)")
 _e(0x0621, None, "at", "tek başına hemze: erken rasmda yazılmaz (sonraki imla eki)")
 # harf kategorisinde olup rasm dışı olanlar
-_e(0x0640, None, "at", "tatvil: harf değil, uzatma / kürsü yer tutucusu (ـٰ, ـٔ taşır)")
-_e(0x06E5, None, "at", "küçük vav: zamir sıla uzatması işareti, rasmda yazılmaz")
-_e(0x06E6, None, "at", "küçük ye: rasmda yazılmayan ye'nin okunuş işareti (ör. إبرٰهۦم)")
+_e(0x0640, None, "at", "tatvîl: kürsüsüz hemzenin (ـٔ) bağlantı çizgisi (Medine dabtı, مَطّة) ya da hançerî elif taşıyıcısı (ـٰ); rasmda harf yok. Kürsülü hemze ayrı kodlanır (ئ ؤ أ). Rasm örneği: يَسْـَٔلُونَ → يسلون; سَيِّئَةً (ئ, iki diş) / سَيِّـَٔاتِ (ـٔ, tek diş). Kaynak: ed-Dânî el-Mukni' hemze bâbı; Ebû Dâvûd (metin_tarihci; bâb / sayfa doğrulanmadı)")
+_e(0x06E5, None, "at", "küçük vav: rasmda yazılmamış vav — sıla (لَهُۥ) ya da asli harf (دَاوُۥدَ → داود, ٱلْغَاوُۥنَ → الغاون); Medine künyesi: küçük harfler Osmânî yazıda bırakılmış harfleri gösterir")
+_e(0x06E6, None, "at", "küçük ye: rasmda yazılmamış ye — sıla (بِهِۦ) ya da asli harf (ٱلنَّبِيِّۦنَ → النبين, إِبْرَٰهِۦمَ yalnız Bakara → ابرهم, إِۦلَٰفِهِمْ → الفهم); Medine künyesi: küçük harfler Osmânî yazıda bırakılmış harfleri gösterir")
+_e(0x06E7, None, "at", "küçük üst ye: rasmda yazılmamış ye (KFGQPC kodlaması); ar_saf'ta YOK — sağlamlık satırı (U+0622 ile aynı mantık; çıktıyı etkilemez)")
 # harekeler ve okuma işaretleri (Mn)
 for cp, ad in [(0x064B, "fethateyn"), (0x064C, "dammeteyn"), (0x064D, "kesrateyn"), (0x064E, "fetha"),
                (0x064F, "damme"), (0x0650, "kesra"), (0x0651, "şedde"), (0x0652, "sükûn")]:
     _e(cp, None, "at", f"hareke ({ad}): rasm dışı imla katmanı")
 _e(0x0653, None, "at", "medde: okunuş işareti")
-_e(0x0654, None, "at", "üst hemze (birleşen): yalnız tatvil ya da hançerî elif ardında; hemze düşer kuralıyla tutarlı")
-_e(0x0670, None, "at", "hançerî (üst) elif: rasmda yazılmayan elif'in okunuş işareti")
+_e(0x0654, None, "at", "üst hemze (birleşen): yalnız tatvil ya da hançerî elif ardında; hemze düşer kuralıyla tutarlı. ـ ardında: kürsüsüz hemze (rasmda yok); ٰ ardında: hançerî elif üstü hemze (rasmda yok)")
+_e(0x0670, None, "at", "hançerî (üst) elif: rasmda yazılmamış elif (ذَٰلِكَ → ذلك; Medine künyesi küçük harfler maddesi)")
 _e(0x06DF, None, "at", "küçük yuvarlak sıfır: harf yazılı ama okunmaz → harf KALIR, işaret atılır")
 _e(0x06E0, None, "at", "küçük dik dikdörtgen sıfır: aynı (okunmayan elif işareti)")
 _e(0x06E2, None, "at", "küçük üst mim: iklâb (tecvid)")
@@ -64,9 +68,9 @@ _e(0xFEFF, None, "at", "BOM (1:1): kodlama artığı (md. 71d)")
 _e(0x0020, "BOSLUK", "sinir", "sözcük sınırı; harf akışına GİRMEZ, sözcük birimini böler")
 
 # ---------------------------------------------------------------- iskelet (noktasız rasm) sınıfları
-# rasm-2 harfi -> iskelet sınıfı. Konuma bağlı sınıflar (ن ي ق) için iki kip:
-#   'konumlu' (18 sınıf): ن/ي sözcük sonunda N/Y, değilse B (diş); ق sözcük sonunda Q, değilse F.
-#   'tek'     (15 sınıf): konum gözetilmez; ن ي → B, ق → F.
+# rasm-2 harfi -> iskelet sınıfı. Kip SABİT (md. 77a): konumlu, 18 sınıf —
+#   ن/ي sözcük sonunda N/Y, değilse B (diş); ق sözcük sonunda Q, değilse F.
+#   Tek sınıf (15; konum gözetilmez) seçeneği SEÇİLMEDİ (md. 77a) — betikten çıkarıldı, çatal yok.
 ISK_SABIT = {"ا": "A", "ب": "B", "ت": "B", "ث": "B", "ج": "G", "ح": "G", "خ": "G", "د": "D", "ذ": "D",
              "ر": "R", "ز": "R", "س": "S", "ش": "S", "ص": "C", "ض": "C", "ط": "T", "ظ": "T", "ع": "E",
              "غ": "E", "ف": "F", "ك": "K", "ل": "L", "م": "M", "ه": "H", "و": "W"}
@@ -93,26 +97,29 @@ def rasm2_tokenlar(ar_saf):
     return [r for r in (rasm2_token(t) for t in ar_saf.split(" ") if t) if r]
 
 
-def iskelet_token(r2, kip="konumlu"):
+def iskelet_token(r2):
+    """Konumlu iskelet (md. 77a, 18 sınıf). Tek sınıf kipi yok (seçilmedi)."""
     s = []
     for i, h in enumerate(r2):
         if h in ISK_SABIT:
             s.append(ISK_SABIT[h])
         else:
             ic, son = ISK_KONUM[h]
-            s.append(son if (kip == "konumlu" and i == len(r2) - 1) else ic)
+            s.append(son if i == len(r2) - 1 else ic)
     return "".join(s)
 
 
 def kuran_akis(kip="rasm2"):
-    """[(sure, ayet, [token,...])] — kip: rasm2 | iskelet_konumlu | iskelet_tek. İstatistik hesaplamaz."""
+    """[(sure, ayet, [token,...])] — kip: rasm2 | iskelet (konumlu, md. 77a). İstatistik hesaplamaz."""
     v = json.load(open(f"{K}/veri/kuran_veri.json", encoding="utf-8"))
     out = []
     for s in v["sureler"]:
         for a in s["ayetler"]:
             tk = rasm2_tokenlar(a["ar_saf"])
-            if kip.startswith("iskelet"):
-                tk = [iskelet_token(t, kip.split("_")[1]) for t in tk]
+            if kip == "iskelet":
+                tk = [iskelet_token(t) for t in tk]
+            elif kip != "rasm2":
+                raise ValueError(kip)
             out.append((s["no"], a["no"], tk))
     return out
 
@@ -123,20 +130,28 @@ def sha(p):
 
 def tablo_json():
     return {
-        "ad": "Aile 3 taban dönüşüm tablosu", "durum": "TASLAK — DONDURULMADI (dondurma Seviye 3, kullanıcı; md. 71d)",
+        "ad": "Aile 3 taban dönüşüm tablosu", "surum": 2, "kararlar": ["md. 71d", "md. 77", "md. 77a"],
+        "durum": "TASLAK 2 — DONDURULMADI (dondurma Seviye 3, kullanıcı; md. 71d, 77)",
+        "surum_notu": "Taslak 2: metin_tarihci denetimi öneri 1–10 (gerekçe / not metinleri, U+06E7 sağlamlık satırı, kaynak_notu, bilinen_sinirlar); iskelet kipi konumlu 18 sınıf sabit (md. 77a). Eşlemeler taslak 1 ile aynı; rasm-2 ve konumlu iskelet akışları bayt bayt eşit (AILE3_ASAMA0_rapor §6).",
+        "kaynak_notu": "ar_saf = alquran.cloud quran-uthmani (Tanzil Uthmani türevi; sürüm doğrulanmadı) — Hafs 'an Âsım, Medine (KFGQPC) mushafı rasm + dabt; Kûfe sayımı 6236. Rasm-2 = bu baskının Osmânî rasmı; başka baskı (Indo-Pak, 1924 Kahire) ve diğer kıraatlerin rasm farkları kapsam dışı (bkz. bilinen_sinirlar).",
         "kaynak_alan": "veri/kuran_veri.json → sureler[].ayetler[].ar_saf (besmele yok; 1:1 Fâtiha besmelesi ayettir, kalır; 27:30 ayet içi kalır)",
         "normallestirme": "Unicode normalleştirmesi UYGULANMAZ; karakter karakter eşleme. (--envanter: NFC önce uygulansa da rasm-2 çıktısı aynı mı denetlenir.)",
         "sozcuk_kurali": "ar_saf U+0020 ile bölünür; boş dizgiler atılır; rasm-2 dönüşümünden sonra boş kalan token (harfsiz: vakıf, ۞, ۩, BOM) atılır.",
         "harf_akisi_kurali": "Ana harf dizisi = kalan tokenların rasm-2 harflerinin boşluksuz birleşimi (28 sembol); sözcük, ayet, sûre sınırları ayrı dizinde tutulur; sûre sınırında dizi kesilir (testler sûre içi).",
         "rasm2_alfabe": HARF,
         "karakter_tablosu": {f"U+{ord(c):04X}": {"karakter": c, "ad": u.name(c, "?"), **T[c]} for c in sorted(T)},
-        "iskelet": {"tanim": "rasm-2 harfinden noktasız iskelet sınıfına", "sabit": ISK_SABIT,
+        "iskelet": {"tanim": "rasm-2 harfinden noktasız iskelet sınıfına; kip konumlu 18 sınıf (md. 77a)", "sabit": ISK_SABIT,
                     "konuma_bagli": {h: {"sozcuk_ici": v[0], "sozcuk_sonu": v[1]} for h, v in ISK_KONUM.items()},
-                    "kipler": {"konumlu": "18 sınıf (A B G D R S C T E F Q K L M N H W Y) — ن ي ق sözcük sonunda ayrı",
-                               "tek": "15 sınıf — ن ي → B, ق → F her konumda"},
+                    "kip": "konumlu — 18 sınıf (A B G D R S C T E F Q K L M N H W Y); ن ي ق sözcük sonunda ayrı",
+                    "secilmeyen": "tek sınıf (15; ن ي → B, ق → F her konumda) — seçilmedi (md. 77a); betikte yok, çatal yok",
                     "sozcuk_sonu_tanimi": "rasm-2 tokenının son harfi (ب ailesi çift bağlanan harflerdir; sonraki harf varsa daima bağlanır, son biçimi yalnız sözcük sonunda alır)",
-                    "karar": "AÇIK — kullanıcıya (kriptolog eğilimi: konumlu ana, tek duyarlılık)"},
-        "sozcuk_birimi_notu": "37:130 إِلْ يَاسِينَ: ar_saf'ta 2 token, morph'ta 1 kelime (37:130:3) → rasm token 77.430, morph kelime 77.429. Harf akışı etkilenmez.",
+                    "karar": "md. 77a — konumlu 18 sınıf, tek iskelet kolu"},
+        "sozcuk_birimi_notu": "37:130 إِلْ يَاسِينَ: Hafs إِلْيَاسِينَ (tek ad, İlyâsîn); Nâfi', İbn Âmir, Ya'kûb آلِ يَاسِينَ. Osmânî rasmda ال ياسين ayrı yazılır (iki okunuşu birden taşır). Aile 3 rasm birimi 2 token (77.430); morph / lemma ölçüleri 1 kelime (77.429; morph 37:130:3). Konumlu iskelet her iki birimde aynı; harf akışı etkilenmez.",
+        "bilinen_sinirlar": [
+            "Bölgesel mushaflar arası rasm farkları (ed-Dânî, el-Mukni', emsar mushafları ihtilafı bâbı; birkaç düzine yer, çoğu tek harf / tek kelime, ör. 2:132 وَوَصَّىٰ / وَأَوْصَىٰ, 3:133 وَسَارِعُوٓا۟ / سَارِعُوا, 9:100 تَحْتَهَا / مِن تَحْتِهَا, 57:24 هُوَ ٱلْغَنِىُّ / ٱلْغَنِىُّ). ar_saf yalnız Hafs'ın mushaf yazımını taşır; sayı ve liste doğrulanmadı — 'kıraat-bağımsız' denemez.",
+            "Dijital baskı farkı adayı: 12:39 / 12:41 يَٰصَىٰحِبَىِ dişi (KFGQPC basımında dişli mi dişsiz mi; doğrulanmadı).",
+            "Indo-Pak baskılarında ـٔ yerine dişli hemze (imlâ farkı; kapsam dışı)."],
+        "bilinen_sinirlar_notu": "Bu sınırlar dondurulan tabloya değil metin tabanına aittir; Aşama 1 ön-kaydına da girer (metin_tarihci §5 madde 10).",
     }
 
 
