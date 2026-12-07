@@ -1512,3 +1512,20 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - "Desteklenmedi" ≠ "hitap merkez değil" / "eşdeğer": hitabın üç ölçüdeki değeri havuzun üst yarısında, ama eşleşik 59 lemmanın hepsinden yüksek değil.
     - Kayıt: ONKAYIT §16.2 sonuç satırı (yalnız §16.2 değişti, diff ile; ONKAYIT ve `aday_bulgular.json` SHA'ları bu yüzden artık parmakla tutmaz — beklenen,
       koşu sonrası kayıt); aday 1043 durumu "TEST EDİLDİ — DESTEKLENMEDİ"; md. 73a'ya yazım notu (C1). C2: kayıtta betiğin cümlesi değil, yukarıdaki §8 cümleleri kullanılır.
+
+## 2026-12-07 (3) — Aile 3 Aşama 0 (rapor `notlar/AILE3_ASAMA0_rapor.md`; denetim `rapor_aile3_asama0.md` GEÇER; commit 6002766)
+
+77. **Aile 3 dönüşüm tablosu (K-A3-1, Seviye 3) — kullanıcı: "(b) Önce metin_tarihçi".** Seçenekler: (a) aynen dondur · (b) önce metin_tarihci dört açık
+    noktayı denetlesin, gerekirse taslak 2, sonra dondurma yeniden sorulur · (c) Aşama 1 ön-kaydına kadar beklesin. Taslak `tablolar/aile3_donusum_taslak.json`
+    (af38fa17…; 70 tip, tablo dışı 0, rasm-2 28 tip). Açık noktalar: ـٔ kürsüsü (يَسْـَٔلُونَ) · sözcük ortası ى (ٱلتَّوْرَىٰةَ) · 37:130 إِلْ يَاسِينَ birimi
+    (ar_saf iki token / morph tek kelime; 77.430 / 77.429 farkının tek yeri) · ۦ işaretli harfin rasmda yazılmaması (إِبْرَٰهِۦمَ). Tablo DONDURULMADI.
+    - **(a) İskelet konum kuralı (K-A3-1 alt soru, Seviye 3; md. 71d'nin parçası) — kullanıcı: "(a) Konumlu, 18 sınıf".** Seçenekler: (a) konumlu 18 sınıf
+      (ن ي ق sözcük sonunda ayrı) tek iskelet kolu · (b) tek sınıf 15 · (c) ikisi de kol (çatal +1). Örnek 2:3 يُنفِقُونَ: konumlu BBFFWN / tek BBFFWB.
+
+78. **Aile 3 Aşama 1 test seçimi (K-A3-2, Seviye 3; md. 71c'de onaylı §2.8 programından usul değişikliği) — kullanıcı: "(a) Yalnız T3 test".** Seçenekler:
+    (a) yalnız T3 test; T4h / T4s betimleme, T4 test olarak Aşama 3'e (kontrol korpusu) · (b) §2.8 aynen T4 + T3 · (c) T3 + T15 test, T4 betimleme.
+    Gerekçe (sentetik, `ciktilar/aile3/t14_guc.json`): T3 öz-vekil null'da kalibre (yanlış alarm 0,05 / 0,07); T4h öz-vekil null'da geçersiz (gömme yokken
+    0,72 / 1,00). Açık uyarı kayda: gerekçe sonuç görüldükten SONRA konmuş 0,80 güç eşiğine dayanır ("aranırken bulundu"); eşik Aşama 1 ön-kaydında önceden
+    yeniden tanımlanır (denetim N5); öz-vekil vekil boyu gözlenen metin boyuna eşitlenir (N2). Ön-kayda girecek güç cümlesi taslağı: "T3'ün null sonucu yalnız
+    ≥ %5 bitişik periyodik blok (periyot ≤ 25) ve atlama ≤ 25 olan ≥ %10 eşit aralıklı gömmeyi dışlar (sentetik güç; dil-eşli yük denenmedi)."
+    Aşama 1 ön-kaydı dönüşüm tablosu dondurulmadan açılmaz (md. 77).
