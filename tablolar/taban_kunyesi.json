@@ -1,0 +1,122 @@
+{
+ "ad": "Metin tabanı künyesi",
+ "surum": 1,
+ "tarih": "2026-12-07",
+ "hazirlayan": "metin_tarihci",
+ "durum": "Evre 0 kaydı (Okuma 2 plan taslağı). Dondurulmadı; dondurma Seviye 3 (kullanıcı). Gelenek bilgisi 'önceki bilgi'dir, ölçüm yerine geçmez.",
+ "kararlar": [
+  "md. 53d",
+  "md. 71d",
+  "md. 79",
+  "md. 80",
+  "md. 81",
+  "md. 81a",
+  "md. 82",
+  "md. 83",
+  "md. 83a",
+  "md. 83b",
+  "md. 84",
+  "md. 85d",
+  "md. 85l"
+ ],
+ "metin": {
+  "kaynak": "alquran.cloud API, baskı `quran-uthmani` (veri/kuran_veri.json meta.kaynak; meta.tarih 2026-05-11)",
+  "ust_kaynak": "Tanzil Uthmani metni (alquran.cloud quran-uthmani baskısı Tanzil'den alınır — bellekten, doğrulanmadı; metin düzeyinde Tanzil 1.1 ile karşılaştırma: KMT2_tanzil_karsilastirma.md)",
+  "surum": "BELGESİZ — alquran.cloud yanıtında Tanzil sürümü / indirme anı yok; 12:39 / 12:41 dişli biçim Tanzil 1.1'den eski bir sürüme işaret ediyor olabilir (doğrulanmadı)",
+  "rivayet": "Hafs 'an Âsım",
+  "mushaf": "Medine (KFGQPC) rasm + dabt geleneği (Tanzil Uthmani tanımı; KFGQPC resmî dosyası görülmedi — md. 81a, 82)",
+  "sayim": "Kûfe sayımı, 6236 ayet (betikler/metin_taban.py --denetim (iv))",
+  "besmele": "sûre başı besmeleleri ayet sayılmaz; 1:1 besmele ayettir; 9 besmelesiz; 27:30 ayet içi. `ar` alanında besmele ilk ayetin başında gelir, `ar_saf`'ta ve düzeltilmiş tabanda yok.",
+  "lisans": "Tanzil: CC BY 3.0 (değiştirmeden dağıtım; tanık dosyası depoya konmaz). alquran.cloud kullanım şartları belgelenmedi."
+ },
+ "morfoloji": {
+  "dosya": "veri/morph.txt",
+  "kaynak": "GitHub mustafa0x/quran-morphology, dal master, quran-morphology.txt (notlar/OKUMA_SISTEMI_OZET.md indirme komutu)",
+  "satir": 130030,
+  "surum": "BELGESİZ — commit SHA kaydedilmemiş",
+  "kok_ust_kaynak": "Quranic Arabic Corpus morfolojisinin gözden geçirilmiş türevi (bellekten, doğrulanmadı)",
+  "duzeltme_katmani": "tablolar/morph_duzeltme.json (bu künyenin kapsamı dışında)"
+ },
+ "veri_sha256": {
+  "veri/kuran_veri.json": "64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853",
+  "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f"
+ },
+ "birlesik_metin_sha256": {
+  "bicim": "her ayet için 's:a\\t' + alan metni + '\\n', UTF-8, mushaf sırası, 6236 satır",
+  "ar": "873765d9f321b8419b14b3173313647d3b29af7e861ec7fd381af3fa1231573a",
+  "ar_saf_ham": "83133e06f0b796d336c20389105724918814b565a1e7afac1db2f55402105a6e",
+  "duzeltilmis_ana": "99c44a8e07dfa28c68872325a337ca7b44f99ed571ec948223bf269992f73a14",
+  "duzeltilmis_disli": "4e94bccfdc8ed4440eef332235857fde7161033078ce52c3ff545529552b352b"
+ },
+ "aile3_akis_sha256": {
+  "ham_kol_md79": {
+   "rasm2": "3821491dcb9ccdedca03e900662cd900daefccb83e9a0964712f8fb34314a2a2",
+   "iskelet_konumlu": "9bc5c619067377a265e52945e8b01a51acd9fa257348bc941f75a4e4e00f1aed"
+  },
+  "duzeltilmis": {
+   "ana": {
+    "rasm2": "abd31f92287f97b602b21a5c99fe961f6d9fea020a599463f54f44b9a5d34d78",
+    "iskelet_konumlu": "32e89655c4a4978582418ee2cc0a0a5d274cef95690fbfd4b9aeb32312e00deb"
+   },
+   "disli": {
+    "rasm2": "7b7ac07aa2937810ad077e45b2458a44a5f595887949770ee17e2aae659cb7c7",
+    "iskelet_konumlu": "7cdfcfd46ce4607d3c633392ef80b793f24e15a51e39b9a97110358cffb9b216"
+   }
+  },
+  "parmak_dosyalari": [
+   "tablolar/aile3_parmak.json (md. 79a)",
+   "tablolar/aile3_parmak_2.json"
+  ]
+ },
+ "duzeltme_katmani": {
+  "dosya": "tablolar/metin_duzeltme.json",
+  "sha256": "edec4cffdd6c24de36495ea3503b427fe659d134747ff94ed5508f4fa5994eba",
+  "yukleyici": "betikler/metin_taban.py",
+  "yukleyici_sha256": "5b83779acbe0099877d96e0ef0c72ca5cf10455970981e31a7374389349b4eeb",
+  "ozet": "K1 (md. 83): 50 ilk ayet `ar` eksi besmele (13'ünde rasm-2 değişir); K2 (md. 83a): 12:39, 12:41 dişsiz ana + dişli kol",
+  "denetim": "PYTHONHASHSEED=0 python3 -B betikler/metin_taban.py --denetim → SONUÇ: GEÇER"
+ },
+ "tanik": {
+  "ad": "Tanzil Uthmani 1.1",
+  "dosya": "/home/claude/dis_kaynak/tanzil/quran-uthmani.txt (depo dışı)",
+  "sha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+  "baslik": "Copyright 2007-2026 Tanzil Project; CC BY 3.0",
+  "kararlar": [
+   "md. 80",
+   "md. 81",
+   "md. 82"
+  ],
+  "karsilastirma": "notlar/KMT2_tanzil_karsilastirma.md (8e01a7e); notlar/KMT2_metin_tarihci_degerlendirme.md (02159fd)",
+  "sonuc_duzeltilmis_ana": "rasm-2 token dizisi Tanzil 1.1 ile yalnız 2:181, 8:6, 13:37'de farklı (sözcük sınırı; harf dizisi eşit) — --denetim (ii-c), (ii-d)"
+ },
+ "bilinen_sinirlar": [
+  "بَعْدَمَا / بَعْدَ مَا (2:181, 8:6, 13:37): birleşik kalır, Tanzil 1.1 bölmesi bilinen sınır (md. 83b); Medine baskısındaki boşluk doğrulanmadı.",
+  "12:39 / 12:41 يَـٰصَـٰحِبَىِ: ana kol dişsiz (Tanzil 1.1), dişli eski biçim duyarlılık kolu (md. 83a); tek dış tanık + iç tutarlılık, KFGQPC görülmedi. Ana kol tokenı Tanzil kodlamasıyla (U+0640 tatvîl) alındı; ar_saf'ın öteki صَٰحِ yerleri tatvîlsiz — rasm-2 / iskelet etkilenmez, kod noktası düzeyi ölçülerde fark.",
+  "Besmele: düzeltilmiş tabanda yalnız 1:1 ve 27:30'da; sûre başı besmeleleri metinde yok.",
+  "Morph 23:85 / 87 / 89 لِلَّهِ: Tanzil 1.1 ile aynı (Hafs); merfû ٱللَّهُ başka kıraat (md. 85d; okuyan imamlar bellekten, doğrulanmadı) — kıraat bayrağı kaynağı: notlar/KIRAAT_KAYNAK_PLANI.md.",
+  "Bölgesel mushaflar arası rasm farkları ve öteki kıraatler kapsam dışı; metin 'kıraat-bağımsız' değildir (aile3_donusum.json bilinen_sinirlar).",
+  "tablolar/harf_sayilan_kodnoktalari.json künyesiz; `toplam_harf` (meta) ile Aile 3 rasm-2 harf tanımı farklı ve açıklanmamış — ayrı iş (Evre 0 üretici betikleri).",
+  "tablolar/nuzul.json bellekten, doğrulanmamış; Okuma 2'de nüzûl alanı boş (md. 85l)."
+ ],
+ "turetilmis_alanlar": {
+  "kuran_veri_ayet_alanlari": [
+   "no",
+   "ar",
+   "harf",
+   "fHz",
+   "sesli",
+   "p0110",
+   "ebced",
+   "mod19",
+   "bits",
+   "med_yuku_waqf",
+   "fasila_tipi",
+   "ar_saf",
+   "ritim_kod",
+   "mora",
+   "mukattaa"
+  ],
+  "uretici_betik_durumu": "DEPODA YOK — `ar_saf`, `harf`, `fHz`, `sesli`, `p0110`, `ebced`, `mod19`, `bits`, `med_yuku_waqf`, `fasila_tipi`, `ritim_kod`, `mora`, `mukattaa` alanlarının üretici betikleri depoda bulunmuyor; `betikler/uretim/` çalışması sürüyor (başka uzman, Evre 0). `ar_saf`'ın bilinen hatası md. 83 katmanıyla düzeltildi; öteki alanların hangi metinden (ar / ar_saf) üretildiği belgesiz.",
+  "etki_notu": "md. 83 hatası ilk ayetlerden `ar_saf` üzerinden üretilmiş harf / fonetik alanlara geçmiş olabilir (doğrulanmadı); üretici betikler yeniden yazılınca düzeltilmiş tabanla karşılaştırılmalı."
+ }
+}

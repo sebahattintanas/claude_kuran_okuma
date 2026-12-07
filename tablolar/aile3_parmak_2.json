@@ -1,0 +1,45 @@
+{
+ "aciklama": "Aile 3 akış parmak izleri — DÜZELTİLMİŞ metin tabanı (KARARLAR md. 83, 83a). Akışlar betikler/metin_taban.py tum_ayetler(kol) metnine donmuş aile3_taban.rasm2_tokenlar / iskelet_token uygulanarak üretilir. Bu dosya kendini listelemez. Yalnız SHA; sıklık / istatistik yok.",
+ "kararlar": [
+  "md. 79",
+  "md. 83",
+  "md. 83a",
+  "md. 83b"
+ ],
+ "akis_bicimi": "her ayet için 's:a\\t' + boşlukla birleşik tokenlar + '\\n', UTF-8, mushaf sırası, 6236 satır (md. 79a ile aynı)",
+ "akis_sha": {
+  "ana": {
+   "rasm2": "abd31f92287f97b602b21a5c99fe961f6d9fea020a599463f54f44b9a5d34d78",
+   "iskelet_konumlu": "32e89655c4a4978582418ee2cc0a0a5d274cef95690fbfd4b9aeb32312e00deb"
+  },
+  "disli": {
+   "rasm2": "7b7ac07aa2937810ad077e45b2458a44a5f595887949770ee17e2aae659cb7c7",
+   "iskelet_konumlu": "7cdfcfd46ce4607d3c633392ef80b793f24e15a51e39b9a97110358cffb9b216"
+  }
+ },
+ "kol_tanimi": {
+  "ana": "md. 83 kural 1 (ilk ayetler: ar eksi besmele) + md. 83a 12:39 / 12:41 dişsiz (Tanzil 1.1 biçimi) — Aile 3 Aşama 1 ana tabanı",
+  "disli": "md. 83 kural 1 + 12:39 / 12:41 eski dişli biçim (ar_saf) — duyarlılık kolu (md. 83a)"
+ },
+ "birlesik_metin_sha": {
+  "ana": "99c44a8e07dfa28c68872325a337ca7b44f99ed571ec948223bf269992f73a14",
+  "disli": "4e94bccfdc8ed4440eef332235857fde7161033078ce52c3ff545529552b352b"
+ },
+ "birlesik_metin_bicimi": "her ayet için 's:a\\t' + düzeltilmiş ayet metni + '\\n', UTF-8",
+ "ham_kol": {
+  "ad": "md. 79 ham kolu (düzeltmesiz ar_saf; aile3_taban.kuran_akis())",
+  "rasm2": "3821491dcb9ccdedca03e900662cd900daefccb83e9a0964712f8fb34314a2a2",
+  "iskelet_konumlu": "9bc5c619067377a265e52945e8b01a51acd9fa257348bc941f75a4e4e00f1aed",
+  "kaynak": "tablolar/aile3_parmak.json (61097225…); bu dosya üretilirken yeniden üretildi, eşit"
+ },
+ "dosyalar": {
+  "tablolar/metin_duzeltme.json": "edec4cffdd6c24de36495ea3503b427fe659d134747ff94ed5508f4fa5994eba",
+  "betikler/metin_taban.py": "5b83779acbe0099877d96e0ef0c72ca5cf10455970981e31a7374389349b4eeb",
+  "veri/kuran_veri.json": "64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853",
+  "betikler/aile3_taban.py": "1ab258a59a7a458fefac4950add6ffecce1c37c009776bdd4299b9286c8d861d",
+  "tablolar/aile3_donusum.json": "2853580ddc97265037e76a5f43fa11ccad75429503810e118faaddb52c3ff683"
+ },
+ "uretim": "metin_taban.akis_sha(kol, kip) ve birlesik_sha(kol); doğrulama: PYTHONHASHSEED=0 python3 -B betikler/metin_taban.py --denetim (vi)",
+ "tarih": "2026-12-07",
+ "hazirlayan": "metin_tarihci"
+}
