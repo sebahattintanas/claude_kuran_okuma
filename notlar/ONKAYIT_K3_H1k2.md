@@ -2,28 +2,27 @@
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 3 (2026-12-07, matematikçi). **DONDURULMADI.** Kullanıcı kararı bekleyen açık nokta yok (md. 72a–s). Hitap havuzu md. 72s tanımıyla kuruldu:
-**K = 59** (ham ana; tekil kol 1'de de 59), kalite ölçütü (md. 72m) **tuttu**, ölçüm öncesi NaN denetimi (§7.1) **geçti**. Gerçek veride hiçbir K-3 ölçüsü ve
-H1 istatistiği hesaplanmadı. Dondurmadan önce kalan iş (karar değil, iş): §13.3 gerçek veri yükleyici + karıştırılmış gerçek iskelet denemesi → betik denetimi;
-toplu onay bekleyen teknik tamamlamalar T16–T19 (§15.2).
-Denetimler: `rapor_K3_onkayit_0.md` KOŞULLU GEÇER → sürüm 1; `rapor_K3_onkayit_1.md` GEÇER → sürüm 2; `rapor_K3_onkayit_2.md` GEÇER (sayılar; M1 / M2 kör örneklem
-M1 20/20, M2 30/30 + tam tarama 97/97, dışlamalar 8/8; N1, N2, 12:46 notu) → sürüm 3.
+**Durum:** SÜRÜM 4 (2026-12-07, matematikçi). **DONDURULMADI — dondurma paketi hazır (§13.4), betik denetimini bekliyor.** Açık nokta yok (md. 72a–t; T16–T19
+md. 72t ile onaylı). Hitap havuzu K = 59 (ham ana; tekil kol 1'de 59), kalite ölçütü (md. 72m) tuttu, ölçüm öncesi NaN denetimi (§7.1) geçti. Gerçek veri yükleyici ve
+ölçüm akışı `k3_olcum.py`'de yazıldı (gerçek kip yalnız `K3_KOSU_ONAYI=evet` + `tablolar/k3_parmak.json` denetimiyle açılır; parmak dosyası ÜRETİLMEDİ). Karıştırılmış
+gerçek iskelet denemesi (§13.3a) ve son betikle yapay kalibrasyon yeniden üretimi (§12) yapıldı. Gerçek veride hiçbir K-3 ölçüsü ve H1 istatistiği hesaplanmadı.
+Denetimler: `rapor_K3_onkayit_0.md` KOŞULLU GEÇER → sürüm 1; `rapor_K3_onkayit_1.md` GEÇER → sürüm 2; `rapor_K3_onkayit_2.md` GEÇER → sürüm 3;
+`rapor_K3_onkayit_3.md` GEÇER (C1–C3 metin; madde 5 kalibrasyon eşitliği) → sürüm 4.
 **Adlar (md. 72p):** Aile 4 (payda kuralı md. 58b) · aday seti **EK_merkez** · aday no **1043** (aday kaydı `bulgular/aday_bulgular.json`'a dondurmada girer).
 Yazılanlar: bu metin; hitap modülü `betikler/k3_hitap.py` → `tablolar/k3_hitap_kelimeleri.json` (dondurulacak girdi); ortak havuz kuralı
 `betikler/k3_havuz_kural.py`; havuz betiği `betikler/k3_havuz.py` → `tablolar/k3_havuz_taslak.json` (yalnız kovaryat); ölçüm iskeleti `betikler/k3_olcum.py`
 (yalnız `--yapay`) → `ciktilar/k3/yapay_kalibrasyon.json` (sürüm 1 koşusu), `ciktilar/k3/parmak_sinama.json` (sürüm 3); tanı / üyelik sayımları
 `betikler/kesif/matematikci/k3_ortusme.py`, `k3_hitap_havuz_tani.py` → `ciktilar/kesif/matematikci/` (ölçü değil).
-**Sıra:** denetçi kısa teyit (sürüm 3) → T16–T19 toplu onay → gerçek veri yükleyici + karıştırılmış gerçek iskelet denemesi (§13.3) → betik denetimi →
-dondurma (Seviye 3) → tek koşu (Seviye 3).
+**Sıra:** betik denetimi (sürüm 4: `k3_olcum.py` gerçek akış, iskelet denemesi, kalibrasyon eşitliği) → dondurma (Seviye 3; §13.4 paketi) → tek koşu (Seviye 3).
 **Etiket:** Ekip masası kartı (K-3, kriptolog) + H1-k2 (kriptolog; md. 59, 60a). **Aile 4**, Aile 2 dışı (md. 71b, 72p; payda kuralı md. 58b).
 T2'nin 1040 paydasına girmez. Sonuçlar **"Kur'an içi"**dir (md. 53d); kontrol korpusunda tekrarlanmadan "doğrulandı" denmez.
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 53d · 58b · 58c · 59 · 60 (a, b) · 64 · 71 (a, b, g, h, i, j, k, l, m, n, o) · 72 (a–s; 72s, 72b'yi değiştirdi).
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 53d · 58b · 58c · 59 · 60 (a, b) · 64 · 71 (a, b, g, h, i, j, k, l, m, n, o) · 72 (a–t; 72s, 72b'yi değiştirdi; 72t T16–T19 onayı).
 **Kaynak belgeler:** `notlar/KRIPTOLOG_TUR3_okuma_modelleri_ve_gizli_mesaj_testleri.md` (K-3 kartı, §1.1, §1.3, §3.3) ·
 `notlar/EKIP_MASASI.md` (H1-k2 satırı; KART matematikci-1 ve ek) · `notlar/ONKAYIT_h1_kontrol.md` (§3–§6, §9.4–§9.4b) · `notlar/KESIF_h1_sonrasi.md`.
 **Öncelik kuralı:** Karar defteri bu metinden önce gelir.
 
 ### §0.1 Yazarın teknik tamamlamaları
-T1–T12, T14, T15 kullanıcı onaylı (md. 72r); T13 md. 72q ile ayrı karara bağlandı (§8). Karar metninde olmayan, sürüm 2–3'te eklenen tamamlamalar (toplu onay bekliyor, §15.2):
+T1–T12, T14, T15 kullanıcı onaylı (md. 72r); T13 md. 72q ile ayrı karara bağlandı (§8); T16–T19 onaylı (md. 72t). Sürüm 4'te betik yazılırken gereken uygulama ayrıntıları §15.2 T20'de (karar değil, uygulama):
 **T16** M1'de yâ'sız أَيُّهَا'yı izleyen kelime (münâdâ) de hitap kelimesidir (okuyucu kuralının أَيّ sonrası kuralıyla tutarlı; denetim 2: 10 münâdânın hepsi işlevce aynı,
 56:51'de sıfat doğru olarak dışarıda). **T17** M2'nin "önceki kelime fiil / إِنّ" dışlaması mekanik uygulanamaz (قالَ رَبِّ ve 2:286 ٱكْتَسَبَتْ ۗ رَبَّنَا nidâdır) → md. 72b'nin
 adını verdiği 2 kelime (25:21:12, 35:34:9) sabit liste; yâ'lı رَبِّى dışlaması mekanik ve md. 72b'nin 6 ayetiyle birebir (denetim 2: 8/8 doğru dışlama). M2 artık
@@ -267,7 +266,6 @@ Kalan risk yalnız sayısal hata / betik hatasıdır (betik denetimi).
    (en çok 46 < 59), kurulsa bile o kolda ikinci bir etken (havuz) değişmiş olurdu. Kol 7 p'si betimlemedir; merkez v'si 459'a çıktığı için ana havuz medyan v oranı
    düşer (0,41 → ≈ 0,33) — raporda yazılır. (Kol 6 numarası sürüm 1'de DP şartsız havuza verilmişti, md. 72c ile düştü; karışmasın diye kullanılmadı.)
 
-   (Sürüm 1'deki kol 6 — ölçü 1'de DP şartsız havuz — md. 72c ile düştü.)
    Ölçü varyantları (ρ̂, z1, z2, z3, Weibull β) mevcut kolun çekimlerinden türer, numara almaz (U08 66r S2-1 emsali).
 7. Kol başına NaN (tanımsız T) sayısı ve K_eff raporlanır.
 
@@ -297,7 +295,7 @@ Ortak adlar (hitap, sürüm 3, ham): آيَة أَمْر إِلٰه بَعْد �
 (sürüm 1'deki 26 adla aynı; sürüm 1 tekil havuzundaki أَيّ artık kurucu lemma olarak havuz dışı, md. 72g). Lafız (ham): آيَة أَرْض أَمْر إِلٰه بَعْد جَنَّة حَقّ خَيْر رَسُول سَبِيل سَماء شَىْء ظالِم عَذاب غَيْر قَبْل قَوْم كافِر كُلّ كِتاب نار
 ناس نَفْس يَوْم. Rab (ham): lafız listesi − إِلٰه ve ظالِم. **ناس üç merkezin de havuzunda** (Rab'da yalnız ham evrende) ve H1 kontrolünde Rab'ın üstündeki tek
 kontrol olduğu biliniyor.
-→ **Hitap × ölçü 1 hücresi "körlük kısmen bozuk"** etiketi taşır: hücrenin havuz lemmalarının ~%43'ünün yakın akraba ölçüdeki sırası, ölçü 1 standardı
+→ **Hitap × ölçü 1 hücresi "körlük kısmen bozuk"** etiketi taşır: hücrenin havuz lemmalarının ~%44'ünün (26/59) yakın akraba ölçüdeki sırası, ölçü 1 standardı
 seçilirken (md. 72c: c² ↔ ρ̂) depodaydı; not kullanıcıya AÇIK-3 sorusunda gösterildi. Sürüm 3'te kesişim md. 72s havuzuyla yeniden sayıldı
 (`k3_ortusme.py`; yine yalnız anahtarlar). Lafız ve Rab satırları değişmedi. Yazar bu değerleri okumadı (bkz. 10.5); seçim yalnız yapay
 kalibrasyona dayanır.
@@ -316,6 +314,10 @@ sınıf dağılımı ve tek bir üyelik sorgusu (ناس hitap havuzunda: evet) d
 yazılmadı / basılmadı. Sürüm 1'de (2026-12-07): `ciktilar/h1_kontrol.json`'dan
 yalnız `ana.lemmalar` anahtarları okundu (değerler okunmadan nesne silindi); havuzlarla ad kesişimi ve merkez–havuz kelime / ayet örtüşmesi (kovaryat) sayıldı. Merkez DP'leri ekrana / dosyaya yazılmadı. Gerçek veride hiçbir K-3 ölçüsü,
 H1 istatistiği, `kok_profil.json` alanı okunmadı / hesaplanmadı. `k3_olcum.py` yalnız sentetik derlemde koştu (Kur'an verisi okumaz).
+**Sürüm 3:** yalnız kovaryat / konum sayımı ekrana düştü — sûre içi aralık sayıları (§7.1), hitap havuzuna giren / çıkan lemma adları, örtüşme tablosu (§4.5), ad kesişimi
+(yalnız anahtarlar). **Sürüm 4:** gerçek veri yükleyici yazıldı; gerçek yapıda yalnız şu denetimler koştu: merkez kelime sayıları ve Cc ≤ C eşitliği (lafız 2699, Rab 975,
+R-k1 964, R-k2 962, hitap 535, kol 7 632 kelime — bilinen kovaryatlar), NaN ön-denetimi işlevinin havuz betiğiyle aynı sonucu verdiği (K_eff 59, en az 29; konum sayımı).
+İskelet denemesinde (§13.3) bütün ölçüler karıştırılmış göstergelerden hesaplandı; hiçbir gerçek gösterge ölçü işlevine girmedi (§13.3a). Gerçek veride K-3 ölçüsü yok.
 
 ## §11 Tohumlar, P, ortam
 
@@ -330,11 +332,12 @@ H1 istatistiği, `kok_profil.json` alanı okunmadı / hesaplanmadı. `k3_olcum.p
 - Yapay kip tohumları: derlem `[20261207, 71, 900, d]`, etki `[.., 950, d]`, ölçüler `[.., ölçü, 0, j]` (j = 1000·d + lemma; derlem 0 / lemma 0'da sondaki sıfırlar
   yok sayılır, çakışma yok), eşli bootstrap `[.., 960]`.
 
-## §12 Yapay kalibrasyon (`ciktilar/k3/yapay_kalibrasyon.json`; sürüm 1 koşusu)
+## §12 Yapay kalibrasyon (`ciktilar/k3/yapay_kalibrasyon.json`; sürüm 4 betiğiyle yeniden üretildi, sürüm 1 ile birebir)
 
-**Sürüm 2–3 notu:** sentetik kalibrasyonun yapısı değişmedi (md. 72a–s kararları sentetik derlemi, ölçüleri ve havuz kuralını değiştirmez; md. 72c sürüm 1'deki ana
-seçeneği onayladı) → yeniden koşulmadı; json'daki `betik_sha` sürüm 1 betiğinindir. Sürüm 3 betiğiyle `parmak_sinama` ayrı koşuldu → `ciktilar/k3/parmak_sinama.json`
-(15 vaka, beklenenle uyumlu). Sentetik derlemde K = 59 sınırdaki havuzlar ve NaN'lar da vardı (T5); §7.1 gerçek havuzda NaN beklenmediğini gösterir. md. 72b'nin kalıp merkezi, hitap–Rab ortak kelimeleri ve örtüşme düşmesi sentetikte yok → §13.3 karıştırılmış gerçek iskelet denemesi.
+**Sürüm 4 — son betikle yeniden üretim (denetim 3 madde 5):** `k3_olcum.py --yapay` sürüm 4 betiğiyle (sha256 eb606760…) yeniden koşuldu. Çıktı, sürüm 1 çıktısıyla
+(`git` HEAD, betik 225f4bcf…) **`_meta` ve `parmak_sinama` dışında birebir aynı** (Python sözlük eşitliği; bütün derlem, merkez, null, eşli ve güç alanları); `_meta`'da
+farklı olan yalnız `betik_sha` (ve süre). Yani ölçü işlevleri, sentetik derlem, havuz kuralı ve tohumlar sürüm 1'den beri sonuç değiştirmedi; `parmak_sinama` 15 vaka,
+beklenenle uyumlu. Aşağıdaki sayılar bu çıktıdandır. md. 72'nin kalıp merkezi, hitap–Rab ortak kelimeleri ve örtüşme düşmesi sentetikte yok → §13.3a iskelet denemesi.
 
 
 Yalnız sentetik derlem (Kur'an verisi okunmadı): **12 derlem** × ~6.200 ayet, 114 "sûre", 3.000 lemma; lemma oranı = Zipf taban × sûre çarpanı Gamma(a_l) ×
@@ -390,21 +393,58 @@ Okuma:
 
 ## §13 Parmak izi, dondurma, koşu düzeni (md. 67b, 68 usulü)
 
-1. Denetçi kısa teyit (sürüm 3) ve T16–T19 toplu onayı.
-2. `k3_hitap.py` ve `k3_havuz.py` son tanımlarla yeniden koşulur (sürüm 3'te yapıldı); kalite ölçütü (md. 72m) ya da NaN ön-denetimi (§7.1) tutmazsa durulur; `k3_havuz_taslak.json` → `tablolar/k3_havuz.json` (taslak adı değişir).
-3. `k3_olcum.py` gerçek veri yükleyici yazılır; `--yapay` kipine **karıştırılmış gerçek iskelet** denemesi eklenir (h1_kontrol §8.3 emsali: göstergeler tabaka
-   içinde ayrı ayrı karıştırılır; K, kelime adı, değer basılmaz). Bu denemede (denetim C8): kalıp merkez + örtüşen havuz lemmaları (md. 72g düşmesi) + hitap–Rab ortak kelimeleri dahil; üst uç alt kümede
-   P = 2000; kol 7 (M2) merkezinin kurulumu; r = 0 kararının MC kararlılığı (T_m − max T_havuz, MC sd biriminde; raporlanır, hüküm değiştirmez); `havuz_R4` ile donmuş listenin aynı kovaryatlarda
-   aynı olduğu sınaması → betik denetimi.
-4. **Dondurma (Seviye 3):** `tablolar/k3_parmak.json` = {`dosyalar`: {yol: sha256}, `numpy`, `python`, `scipy`}; zorunlu içerik (betikte `ZORUNLU_PARMAK`;
-   eksikse `--kos` durur): `notlar/ONKAYIT_K3_H1k2.md`, `betikler/k3_havuz.py`, `betikler/k3_havuz_kural.py`, `betikler/k3_hitap.py`, `tablolar/k3_hitap_kelimeleri.json`,
-   `tablolar/k3_havuz.json`, `betikler/k3_olcum.py`, `veri/morph.txt`, `tablolar/rab_gonderge.json`, `tablolar/esma_listesi.json`, `tablolar/aktor_tablosu.json`,
-   `tablolar/nakarat_katmani.json`, `ciktilar/defter.json` (mora → tabaka). Hitap el listesi yok (md. 72b; el kalıntısı yalnız betimleme). Parmak dosyasının SHA'sı KARARLAR'a.
+1. T16–T19 toplu onayı — **yapıldı** (md. 72t).
+2. `k3_hitap.py` ve `k3_havuz.py` son tanımlarla koşuldu (sürüm 3); kalite ölçütü ve NaN ön-denetimi geçti. Dondurmada `k3_havuz_taslak.json` → `tablolar/k3_havuz.json`
+   (`cp` + `cmp`; içerik aynı, yalnız ad). Gerçek kip yalnız `tablolar/k3_havuz.json`'u okur (yoksa durur); iskelet denemesi ad değişmeden önce taslağı okudu.
+3. **Gerçek veri yükleyici ve ölçüm akışı — yazıldı (sürüm 4).** `k3_olcum.py`: `veri_kur()` (morph ham / düzeltmeli, 6236 ayet, TABAKA15 — mora bantları esma_h14
+   denetim sayılarıyla doğrulanır —, içerik lemması ayet × lemma sayım matrisi, merkez kelime matrisleri, havuz / evren / aktör listeleri donmuş havuz json'undan,
+   işlev listesi, md. 72g düşülmüş göstergeler, tekil evren), `akis()` (kollar 0, 1, 2, 5, 3, 4, 7; §9.6), `degerlendir()` (sıra p'leri, hüküm yalnız hitap × kol 0,
+   etki + bootstrap GA, evren görünümü, regresyon kolu), `gercek_kos()` (NaN ön-denetimi → ölçüm → `k3_ara.json` / `k3_sonuc.json`), `TohumKaydi` (tekillik).
+   Aynı akış iskelet denemesinde koştu (aşağıda 3a). Planlanıp yapılmayan: üst uç alt kümede P = 2000 kalibrasyon (yapayda MC sd / lemmalar arası sd P = 300'de
+   %3–7, P = 2000'de ≈ %1–3; denetçi gerekli görürse); r = 0 kararının MC payı (T_m − max T_havuz) koşu raporunda `k3_sonuc.json`'daki T'lerden hesaplanır
+   (betimleme, hüküm değiştirmez). `havuz_R4` ile donmuş listenin eşitliği: iki betik de tek `adim_havuz` işlevini kullanır (k3_havuz_kural.py).
+
+### 13.3a Karıştırılmış gerçek iskelet denemesi (`--yapay --iskelet` → `ciktilar/k3/iskelet_denemesi.json`)
+**Usul (U08 "önce yapay, sonra gerçek" emsali; h1_kontrol §8.3):** gerçek veri `veri_kur()` ile yüklenir; **ölçümden önce** `karistir()` her içerik lemması sütununu,
+her merkez grubunu (lafız; Rab + R-k1 + R-k2; hitap + kol 7 — merkez kelime matrisi sayım vektörüyle birlikte), her işlev göstergesini **ayrı** bir rastgele ayet
+permütasyonuyla karıştırır (tohum `[20261207, 71, 800, 1]`); lemma X'in md. 72g düşülmüş göstergesi X'in sütun permütasyonunu paylaşır. Ayet yapısı (sûre, tabaka,
+tekil / ¬A evrenleri) gerçektir; lemma–sûre, lemma–lemma, merkez–bağlam ve yerel sıra ilişkileri kırılır. Sonra gerçek koşunun `akis()` ve `degerlendir()` işlevleri
+aynen koşar (P = 200). Bu kipte gerçek göstergeler karıştırmadan sonra bellekten silinir; `akis()` karıştırılmamış veriyi reddeder (`_karistirildi` denetimi).
+**Körlük kanıtı:** (i) karıştırma her merkezde göstergeyi ve sûre sayım vektörünü değiştirdi (eşitlik olursa betik durur); (ii) karıştırılmış merkez göstergesinin gerçekle
+ortak ayet sayısı rastgele beklentiyle aynı: lafız 524 ↔ 531,8 · Rab 120 ↔ 120,3 · R-k1 118 ↔ 118,1 · R-k2 117 ↔ 117,5 · hitap 21 ↔ 22,3 · kol 7 29 ↔ 33,8 — gerçek konuma
+dair bilgi kalmadı; ölçü 1 sûre sayımlarından, ölçü 2 bağlamdan, ölçü 3 sûre içi sıradan türediği için üçü de karıştırılmış veriyi ölçtü; (iii) dosyaya ve ekrana lemma
+adı ya da lemma başına değer yazılmadı; yalnız boru hattı özeti (kol başına ölçülen lemma sayısı, NaN sayısı, hitap K'sı, tohum sayısı, karıştırılmış verinin p dağılımı).
+**Sonuç (karıştırılmış veri; gerçek değer DEĞİL):** kol 0'da 456 lemma (381 evren + 16 aktör + 59 işlev) + 3 merkez + 8 düşülmüş; kollar 1, 2, 5'te 61 lemma (birleşik
+havuz) + merkezler + 8 düşülmüş; kollar 3, 4, 7 yalnız merkez; 42 hücre; tohum 2055, tekil. Hitap K = 59 (üç ölçüde). Karıştırılmış veride üç hitap hücresi
+"desteklenmedi"; 42 hücrenin p ortalaması 0,47, p ≤ 0,05 olan 0 — karıştırılmış merkez rastgele bir lemma gibi davranıyor (beklenen). Ölçü 3'te 91 NaN: karıştırma yerel
+kümelenmeyi yok edip seyrek evren lemmalarını sûrelere dağıttığı için (yalnız evren görünümünde; hitap havuzunda 0).
+**Denemenin bulduğu iki betik hatası (düzeltildi; gerçek veri değeri görülmeden):** (1) merkez kelime matrisi ayet başına tekilleştiriliyordu (aynı ayette aynı lemmayı
+taşıyan iki merkez kelimesi bir sayılıyordu) → kelime × lemma birimine düzeltildi; gerçek yapıda doğrulandı: her merkezde Cc ≤ C. (2) Ölçü 2'de merkez kelimeleri,
+ayette bulunup bulunmadığına bakılmadan çıkarılıyordu; karıştırılmış veride bu, uzunluk hücresini kaydırıp hitap T2'yi yapay olarak yükseltti (ilk denemede karıştırılmış
+hitap T2 r = 0) → çıkarılan = min(Cc, C). Gerçek veride min(Cc, C) = Cc olduğundan gerçek koşunun tanımı değişmez (yalnız iskelette tutarlılık).
+4. **Dondurma (Seviye 3) — paket TASLAĞI (parmak dosyası ÜRETİLMEDİ).** Adımlar (U08 md. 68 emsali; her adım tek Python betiğinde ya da `set -e` ile):
+   (a) betik denetimi GEÇER ve kullanıcının Seviye 3 dondurma kararı (KARARLAR'a kullanıcının sözüyle); (b) `cp tablolar/k3_havuz_taslak.json tablolar/k3_havuz.json` +
+   `cmp`; (c) aday 1043 kaydı `bulgular/aday_bulgular.json`'a (set EK_merkez, Aile 4; md. 72p) — parmak dosyasına bu ekleme SONRASI SHA girer; (d) §16.1'e dondurma satırı
+   (bu metnin son değişikliği); (e) `tablolar/k3_parmak.json` aşağıdaki biçimde üretilir (kendini listelemez); (f) `python3 -c` ile `parmak_denetle(..., ZORUNLU_PARMAK)`
+   kuru denetimi (kapı `devam` işleviyle; gerçek veri okunmaz); (g) parmak dosyasının SHA'sı + ana dosyaların SHA'ları KARARLAR'a; commit + push.
+   Biçim (`u08_parmak.json` emsali; değerler dondurmada hesaplanır):
+   ```json
+   {"aciklama": "K-3 / H1-k2 (Aile 4, aday 1043) donmuş parmak izleri. k3_olcum.py --kos veri okumadan önce denetler; tutmazsa durur. Bu dosya kendini listelemez; SHA'sı KARARLAR'da.",
+    "onkayit_surumu": 4, "numpy": "2.5.3", "python": "3.13.18", "scipy": "1.18.1", "PYTHONHASHSEED": "0", "P": 2000,
+    "dosyalar": {
+     "notlar/ONKAYIT_K3_H1k2.md": "…", "betikler/k3_olcum.py": "…", "betikler/k3_havuz.py": "…", "betikler/k3_havuz_kural.py": "…",
+     "betikler/k3_hitap.py": "…", "tablolar/k3_hitap_kelimeleri.json": "…", "tablolar/k3_havuz.json": "…",
+     "veri/morph.txt": "…", "tablolar/morph_duzeltme.json": "…", "tablolar/rab_gonderge.json": "…", "tablolar/esma_listesi.json": "…",
+     "tablolar/aktor_tablosu.json": "…", "tablolar/nakarat_katmani.json": "…", "ciktilar/defter.json": "…",
+     "bulgular/aday_bulgular.json": "…"}}
+   ```
+   Zorunlu liste (betikte `ZORUNLU_PARMAK`, 14 yol) yukarıdaki ilk 14 dosyadır; `aday_bulgular.json` U08 emsaliyle önerilen ek (zorunlu değil). Referans çıktılar (parmak dışı,
+   dondurma kartında SHA ile anılır): `ciktilar/k3/yapay_kalibrasyon.json`, `ciktilar/k3/iskelet_denemesi.json`, `ciktilar/k3/parmak_sinama.json`.
 5. **Tek koşu (Seviye 3):** `K3_KOSU_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/k3_olcum.py --kos` (depo kökünden). `kos_kip()` bütün denetimleri
    `sys.exit` ile yapar (`python -O` altında da çalışır): onay değişkeni; `ciktilar/k3/k3_sonuc.json` ve `k3_ara.json` yokluğu (yarım kalmış koşudan sonra
    ikinci koşu engellenir); parmak dosyası, zorunlu liste, her SHA; `PYTHONHASHSEED=0`; numpy / python / scipy sürümleri. `--yapay` her koşuda bu denetimi sahte
-   dosyalarla sınar (`parmak_sinama`, 15 vaka: doğru → `gercek_veri` kapısına ulaşır; onay yok / yanlış, sonuç ya da ara dosya var, parmak dosyası yok, SHA bozuk,
-   zorunlu eksik, boş liste, dosya yok, PYTHONHASHSEED yok / farklı, numpy / python / scipy farklı → durur; sürüm 3 sınaması beklenenle uyumlu). Parmak
+   dosyalarla sınar (`parmak_sinama`, 15 vaka: doğru → kapı geçilir, `gercek_kos` çağrılmaz; onay yok / yanlış, sonuç ya da ara dosya var, parmak dosyası yok, SHA bozuk,
+   zorunlu eksik, boş liste, dosya yok, PYTHONHASHSEED yok / farklı, numpy / python / scipy farklı → durur; sürüm 4 sınaması beklenenle uyumlu). Parmak
    denetiminden sonra, ölçümden önce §7.1 NaN ön-denetimi yinelenir (K_eff < 59 → "koşulamadı", ölçüm yapılmaz). Ana sonuç ekrana basılmadan önce
    `ciktilar/k3/k3_ara.json` yazılır.
 6. Koşu sonrası bağımsız denetim; sonuç §16'ya eklenir, §1–§15 değişmez.
@@ -439,15 +479,19 @@ kolu olarak raporlanır.
 | T1–T12, T14, T15 | onaylı — **md. 72r** | §15.2 |
 
 ### 15.2 Teknik tamamlamalar
-T1–T12, T14, T15 onaylı (md. 72r). T13 → md. 72q (§8). **Toplu onay bekleyen (karar metninde yok; §0.1):** T16 (M1 münâdâsı), T17 (M2 dışlama listesi — M2 artık
-yalnız kol 7'de), T18 (kol 7 ana havuzu kullanır), T19 (ölçüm öncesi NaN denetimi). Denetim 2 T16 ve T17'nin gerekçesini doğruladı.
+T1–T12, T14, T15 onaylı (md. 72r). T13 → md. 72q (§8). T16–T19 onaylı (md. 72t).
+**T20 — sürüm 4 uygulama ayrıntıları (betikte; tanım değiştirmez; betik denetimi okur):** (i) birim: içerik lemması sayım matrisi ve merkez kelime matrisi kelime × lemma
+tekil (bir kelimede lemma bir kez); (ii) ölçü 2'de çıkarılan merkez kelimeleri = min(Cc, C) (gerçek veride = Cc); (iii) kol 2'de lafız sütunu komşu evreninden de çıkar (§5.4);
+(iv) kol 5'te hitap kelimeleri donmuş ham-morph listesinden (`k3_hitap_kelimeleri.json`; 30 düzeltme kaydı VOC / Rab nidâ etiketlerine dokunmuyor), lemma matrisi
+düzeltilmiş morph'tan; (v) md. 72g düşülmüş göstergelerin tohumu j = 5000 + evren indeksi; düşülmemiş göstergesi aynı olan havuz lemması tek T taşır; (vi) işlev negatif
+kontrol listesi = ham evrende v ≥ 20 işlev lemmaları (betikte; 59 lemma); (vii) regresyon kolunda hitabın sınıf kovaryatı = havuzunun fiil payı (25/59), lafız / Rab isim;
+(viii) kollar 1, 2, 5'te birleşik havuz (61 lemma) ölçülür, evren görünümü yalnız kol 0; kollar 3, 4, 7 havuz T'lerini kol 0'dan alır; (ix) iskelet denemesi P = 200.
 
 ### 15.3 Sürüm 2'nin açık noktası — KAPANDI
 **AÇIK-S2-1 → md. 72s (kullanıcı: "(b) M2 betimleme koluna").** Ana hitap = okuyucu kuralı + M1; M2 kol 7 (§4.3, §9.6). Havuz K = 59, kalite tuttu, NaN ön-denetimi geçti.
 
 ### 15.4 Kalan açık
-Kullanıcı kararı bekleyen açık nokta **yok**. Kalan: T16–T19 toplu onayı (yukarıda) ve §13.3 işleri (gerçek veri yükleyici, karıştırılmış gerçek iskelet denemesi,
-betik denetimi) — bunlar dondurmadan önce yapılacak işlerdir, tanım kararı değildir.
+Kullanıcı kararı bekleyen açık nokta **yok**. Kalan iş: betik denetimi (sürüm 4) ve dondurma kararı (Seviye 3, §13.4).
 
 ## §16 Sapma ve sonuç kaydı
 
@@ -471,6 +515,11 @@ betik denetimi) — bunlar dondurmadan önce yapılacak işlerdir, tanım karar�
   tuttu (0,054 / 0,39); 12:46 يُوسُفُ el kalıntısına eklendi; denetim 2 N1 → §2, §7, §7.1, §8 ("koşulamadı") ve ölçüm öncesi NaN denetimi (`k3_havuz_kural.sure_ici_aralik_sayisi`,
   `EN_AZ_ARALIK`; ana kol en az 29 aralık → K_eff 59); §10.2 kesişim yeniden sayıldı (26 / 59); §6.1 kapandı; T18, T19 eklendi; kol 7 (§9.6); parmak listesi ve
   `parmak_sinama` yeniden. Denetim 2 N2 (DP 0,13 kalibre edilmedi) (a) seçilmediği için konu dışı.
+
+- **Sürüm 3 → 4 (2026-12-07; KARARLAR md. 72t; denetim `rapor_K3_onkayit_3.md` GEÇER):** C1 §9.6 kol 6 tekrarı silindi; C2 §10.2 %44; C3 §10.5 sürüm 3–4 kaydı;
+  T16–T19 onaylı. `k3_olcum.py`: gerçek veri yükleyici ve ölçüm akışı (`veri_kur`, `akis`, `degerlendir`, `gercek_kos`, `TohumKaydi`, `nan_on_denetim`), kapı `devam`
+  parametresiyle (parmak sınaması gerçek akışı çağırmaz), `ZORUNLU_PARMAK` 14 yol (`morph_duzeltme.json` eklendi), `--yapay --iskelet` kipi. İskelet denemesi (§13.3a) iki betik
+  hatası buldu, düzeltildi (T20 i–ii). Yapay kalibrasyon son betikle yeniden üretildi (§12). Dondurma paketi taslağı §13.4 (parmak dosyası üretilmedi).
 
 ### 16.2 Sapma ve sonuç
 (boş)

@@ -1,7 +1,7 @@
 {
  "_meta": {
   "kip": "yapay",
-  "betik_sha": "225f4bcffa0f6aa904fd640161ed0630fb6db7e6f1b1b81e61685a04b8f92439",
+  "betik_sha": "eb606760b13977e581443abc58fa374ef689a54fcdf2d007db2adc98f771bc02",
   "surum": {
    "python": "3.13.18",
    "numpy": "2.5.3",
@@ -14,17 +14,25 @@
   "esik": "0,05/3 = 1/60 (kesirli)",
   "tohum": "default_rng([20261207, 71, ölçü, 0, j]) ölçüler (j = 1000·derlem + lemma; etki 2000000+…); [.., 900, derlem] derlem; [.., 950, derlem] etki",
   "not_": "Kur'an verisi okunmadı. Sentetik derlem; lemma dağılım parametreleri sıklıktan bağımsız. Merkez–havuz kelime örtüşmesi (ön-kayıt AÇIK-6) ve kalıp merkez modellenmedi.",
-  "sure_sn": 824
+  "sure_sn": 819
  },
  "parmak_sinama": {
   "vakalar": {
-   "dogru": "geçti",
+   "dogru": "geçti (kapı geçildi; gerçek veri okunmadı)",
+   "onay_yok": "durdu: HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.",
+   "onay_yanlis": "durdu: HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.",
+   "sonuc_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_sonuc.json",
+   "ara_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_ara.json",
+   "parmak_dosyasi_yok": "durdu: HATA: parmak dosyası yok (/tmp/tmpb4j7qzus/parmak_parmak_dosyasi_yok.json) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz.",
    "sha_bozuk": "durdu: HATA: SHA uyuşmuyor: a.txt",
    "zorunlu_eksik": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: alt/b.json",
    "bos_liste": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: a.txt, alt/b.json",
    "dosya_yok": "durdu: HATA: parmak dosyasındaki dosya yok: yok.json",
+   "hashseed_yok": "durdu: HATA: PYTHONHASHSEED=0 ile çalıştırın.",
+   "hashseed_farkli": "durdu: HATA: PYTHONHASHSEED=0 ile çalıştırın.",
    "numpy_farkli": "durdu: HATA: numpy sürümü parmak dosyasındakiyle uyuşmuyor (2.5.3 ≠ 0.0.0).",
-   "parmak_dosyasi_yok": "durdu: HATA: parmak dosyası yok (/tmp/tmpqz11btwp/olmayan.json) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz."
+   "python_farkli": "durdu: HATA: python sürümü parmak dosyasındakiyle uyuşmuyor (3.13.18 ≠ 0.0.0).",
+   "scipy_farkli": "durdu: HATA: scipy sürümü parmak dosyasındakiyle uyuşmuyor (1.18.1 ≠ 0.0.0)."
   },
   "beklenenle_uyumlu": true
  },

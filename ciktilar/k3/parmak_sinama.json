@@ -1,11 +1,11 @@
 {
  "vakalar": {
-  "dogru": "geçti (gercek_veri kapısına ulaştı)",
+  "dogru": "geçti (kapı geçildi; gerçek veri okunmadı)",
   "onay_yok": "durdu: HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.",
   "onay_yanlis": "durdu: HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.",
   "sonuc_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_sonuc.json",
   "ara_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_ara.json",
-  "parmak_dosyasi_yok": "durdu: HATA: parmak dosyası yok (/tmp/tmpnerh16ss/parmak_parmak_dosyasi_yok.json) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz.",
+  "parmak_dosyasi_yok": "durdu: HATA: parmak dosyası yok (/tmp/tmpvzoboh4_/parmak_parmak_dosyasi_yok.json) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz.",
   "sha_bozuk": "durdu: HATA: SHA uyuşmuyor: a.txt",
   "zorunlu_eksik": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: alt/b.json",
   "bos_liste": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: a.txt, alt/b.json",
@@ -17,5 +17,5 @@
   "scipy_farkli": "durdu: HATA: scipy sürümü parmak dosyasındakiyle uyuşmuyor (1.18.1 ≠ 0.0.0)."
  },
  "beklenenle_uyumlu": true,
- "betik_sha": "d49dabb5c490d5b4f17ddb73dcab6af66295588f6f6710beda494da0906d7f6f"
+ "betik_sha": "eb606760b13977e581443abc58fa374ef689a54fcdf2d007db2adc98f771bc02"
 }
