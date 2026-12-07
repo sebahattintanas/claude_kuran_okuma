@@ -1434,3 +1434,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       hepsi payda dışı betimleme (§9). Öteki seçenekler: (b) yalnız aktörler · (c) hiçbiri.
     - **(o) AÇIK-14 regresyon kolu — kullanıcı: "(a) Betimleme olarak var".** H1-k2'nin özgün önerisi (§9.5) betimleme kolu olarak kalır; lafız / Rab için
       dışdeğerleme notuyla. Öteki seçenek: (b) yok.
+    - **(p) AÇIK-15 adlar — kullanıcı: "Aile 4 · EK_merkez · 1043".** Aile 4 (payda kuralı md. 58b; Aile 2 = T2, Aile 3 = gizli mesaj programı md. 71c);
+      aday seti **EK_merkez** (ekip keşif kartları için yeni önek); aday no **1043**. Aday kaydı `bulgular/aday_bulgular.json`'a ön-kayıt dondurulurken girer.
