@@ -1423,3 +1423,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       evren, kol 5 morfoloji düzeltme dahil) yalnız betimleme olarak raporlanır. Matematikçi eğilimi (a) yalnız kol 1 idi. Öteki seçenek: (b) kol 1 + kol 5.
     - **(j) AÇIK-9 Rab tanımı — kullanıcı: "(a) 975 ana + 2 kol".** Ana 975 kelime (md. 64 tablo aynen); kol 3 R-k1 (Allah dışı 11 çıkar, `gonderge2` öncelikli)
       ve kol 4 R-k2 (+ tartışmalı 2) betimleme. Öteki seçenekler: (b) R-k1 ana · (c) yalnız ana. Örnek 12:42 عِندَ رَبِّكَ "efendinin yanında".
+    - **(k) AÇIK-10 morfoloji tabanı — kullanıcı: "(a) Ham morph.txt".** Ana kol ham `veri/morph.txt` (H1 sürekliliği); `morph_duzeltme.json` üst katmanı
+      kol 5, betimleme (md. 72i). Fark 1 kelime (4:105 رَأَى → أَرَى).
