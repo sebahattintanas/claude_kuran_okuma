@@ -1452,3 +1452,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Karar (b): **md. 72b değişir** — ana hitap tanımı = okuyucu kuralı + M1 (yâ'sız أَيُّهَا; Allâhümme içeride); M2 (harfsiz Rab nidâsı, 97 kelime /
       89 ayet; kör denetimde 97/97 nidâ) ana tanımdan çıkar, ayrı betimleme kolu olarak raporlanır. Bilinen risk (denetim N1): K tam sınırda (59), havuz
       lemmalarından biri ölçülemezse (NaN) test "koşulamadı"ya düşer. 12:46 يُوسُفُ (harfsiz münâdâ) el kalıntısı betimleme notuna eklenir.
+    - **(t) Teknik tamamlamalar T16–T19 (ONKAYIT sürüm 3 §0.1, §15.2; denetim rapor_K3_onkayit_3 GEÇER, hepsi Seviye 2) — kullanıcı: "Onaylı".**
+      T16 M1'de أَيُّهَا sonrası münâdâ da hitap kelimesi · T17 25:21 ve 35:34 sabit listeyle dışlanır ("önceki kelime fiil" mekanik kuralı 2:286 dahil
+      10 gerçek nidâyı düşürürdü) · T18 kol 7 (M2) ana havuzu kullanır · T19 ölçü 3'ün "< 5 sûre içi aralık" NaN koşulu ölçümden önce konum sayımıyla
+      denetlenir, tutmazsa havuz betiği durur (hitap havuzunda en az 29).
+    - Dondurmadan önce kalan işler: §13.3 gerçek veri yükleyici + karıştırılmış gerçek iskelet denemesi (kol 7 ve 72g düşmesi dahil); yapay kalibrasyonun
+      son betikle yeniden üretilip eşitliğinin gösterilmesi (denetim 3); denetim 3 metin düzeltmeleri (§9.6, §10.2, §10.5); betik denetimi; dondurma
+      (Seviye 3, kullanıcı).
