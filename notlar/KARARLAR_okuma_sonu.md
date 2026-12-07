@@ -1432,3 +1432,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       dönülür. Öteki seçenekler: (a) tutmazsa otomatik betimleme · (b) girmez, yalnız rapor.
     - **(n) AÇIK-13 betimleme kapsamı — kullanıcı: "(a) Üçü de".** Evren görünümü (v ≥ 20 isim + fiil, 381 lemma) + 16 aktör + işlev negatif kontrolü;
       hepsi payda dışı betimleme (§9). Öteki seçenekler: (b) yalnız aktörler · (c) hiçbiri.
+    - **(o) AÇIK-14 regresyon kolu — kullanıcı: "(a) Betimleme olarak var".** H1-k2'nin özgün önerisi (§9.5) betimleme kolu olarak kalır; lafız / Rab için
+      dışdeğerleme notuyla. Öteki seçenek: (b) yok.
