@@ -1383,3 +1383,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       evren 381 lemma).
     - Havuz kuralı kararları tamam (71g → 71i–o). Sıradaki: K-3/H1-k2 birleşik ön-kayıt taslağı; havuz listesi yalnız kovaryat okuyan ayrı
       betikle üretilir, SHA + tohum ölçüm hesaplanmadan donar (Seviye 3, kullanıcı).
+
+## 2026-12-07 — K-3 / H1-k2 ön-kayıt açık noktaları (`notlar/ONKAYIT_K3_H1k2.md` sürüm 1 §15; denetim `rapor_K3_onkayit_1.md` GEÇER)
+
+72. Kullanıcı açık noktaları tek tek yanıtlıyor:
+    - **(a) AÇIK-2 ayet evreni — kullanıcı: "Ham ana".** Seçenekler: (a) tekil 6133 ana, ham 6236 kol 1 · (b) ham ana, tekil kol 1 · (c) ham ana,
+      tekil yalnız betimleme. Matematikçi eğilimi (a) (H1 / H1-k2 sürekliliği; nakarat tekrarları ölçü 3'ü ve Rab'ı mekanik etkiler — 55:13 Rab v 866 → 822).
+      Karar (b): ham 6236 ana, tekil 6133 kol 1. Hitap havuzu K = 61 (ham); tekilde أَيّ'nin hitap havuzuna girmesi (AÇIK-6) ana kolu etkilemez.
