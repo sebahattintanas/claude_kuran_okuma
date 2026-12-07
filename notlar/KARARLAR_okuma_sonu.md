@@ -1529,3 +1529,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     yeniden tanımlanır (denetim N5); öz-vekil vekil boyu gözlenen metin boyuna eşitlenir (N2). Ön-kayda girecek güç cümlesi taslağı: "T3'ün null sonucu yalnız
     ≥ %5 bitişik periyodik blok (periyot ≤ 25) ve atlama ≤ 25 olan ≥ %10 eşit aralıklı gömmeyi dışlar (sentetik güç; dil-eşli yük denenmedi)."
     Aşama 1 ön-kaydı dönüşüm tablosu dondurulmadan açılmaz (md. 77).
+
+79. **Aile 3 dönüşüm tablosu DONDURMA (K-MT-1, Seviye 3; md. 77'nin yeniden sorulan sorusu) — kullanıcı: "(a) Taslak 2 donsun".** Seçenekler: (a) taslak 2
+    donsun · (b) donsun + ـٔ → ي imlâ kolu (çatal +1) · (c) KFGQPC karşılaştırması (K-MT-2) bitene kadar beklesin. Dayanak: metin tarihçisi denetimi
+    `notlar/AILE3_metin_tarihci_denetimi.md` (dört açık noktada eşlemeler Hafs / Medine rasmıyla uyumlu); taslak 2 yalnız gerekçeler + konumlu iskelet sabit (md. 77a);
+    rasm-2 ve iskelet akışları taslak 1 ile bayt bayt aynı (kriptolog + yönetici bağımsız). Dondurulan: rasm-2 (28 tip) ana taban, konumlu iskelet (18 sınıf)
+    duyarlılık kolu; sözcük birimi 37:130 iki token (rasm birimi; morph ölçülerinde tek kelime). Dondurmadan sonra her değişiklik sapmadır (Seviye 3).
+    - **(a) Dondurma kaydı (yönetici; tek Python adımı).** `tablolar/aile3_donusum.json` = `aile3_donusum_taslak.json` (cmp) 2853580ddc97265037e76a5f43fa11ccad75429503810e118faaddb52c3ff683.
+      `tablolar/aile3_parmak.json` SHA256 **61097225c38df9f697e86e6cb58189a6b22ce133dfa1735d2e2be3ac36374ac2** (4 yol: aile3_donusum.json 2853580ddc972650 · aile3_taban.py
+      1ab258a59a7a458f · kuran_veri.json 64f9f07d28ae0eee · morph.txt 742bfac59941b2cb).
+      Akış SHA'ları (dondurma anında yeniden doğrulandı): rasm-2 3821491d… · konumlu iskelet 9bc5c619…. Not: json içindeki "TASLAK 2 — DONDURULMADI" sözcüğü tarihseldir
+      (içerik cmp ile taslakla aynı tutuldu). Açık kalan: K-MT-2 (KFGQPC karşılaştırması, Seviye 3, dış kaynak) kullanıcıya sorulacak.

@@ -1,0 +1,20 @@
+{
+ "aciklama": "Aile 3 dönüşüm tablosu (rasm-2 28 tip + konumlu iskelet 18 sınıf) donmuş parmak izleri (KARARLAR md. 79). Bu dosya kendini listelemez; SHA'sı md. 79a'da. tablolar/aile3_donusum.json = aile3_donusum_taslak.json taslak 2 (cmp); içindeki 'durum: TASLAK 2 — DONDURULMADI' metni tarihseldir.",
+ "kararlar": [
+  "md. 71d",
+  "md. 77",
+  "md. 77a",
+  "md. 79"
+ ],
+ "akis_sha": {
+  "rasm2": "3821491dcb9ccdedca03e900662cd900daefccb83e9a0964712f8fb34314a2a2",
+  "iskelet_konumlu": "9bc5c619067377a265e52945e8b01a51acd9fa257348bc941f75a4e4e00f1aed",
+  "bicim": "her ayet için 's:a\\t' + boşlukla birleşik tokenlar + '\\n', UTF-8"
+ },
+ "dosyalar": {
+  "tablolar/aile3_donusum.json": "2853580ddc97265037e76a5f43fa11ccad75429503810e118faaddb52c3ff683",
+  "betikler/aile3_taban.py": "1ab258a59a7a458fefac4950add6ffecce1c37c009776bdd4299b9286c8d861d",
+  "veri/kuran_veri.json": "64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853",
+  "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f"
+ }
+}

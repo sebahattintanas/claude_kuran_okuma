@@ -1,0 +1,612 @@
+{
+ "ad": "Aile 3 taban dönüşüm tablosu",
+ "surum": 2,
+ "kararlar": [
+  "md. 71d",
+  "md. 77",
+  "md. 77a"
+ ],
+ "durum": "TASLAK 2 — DONDURULMADI (dondurma Seviye 3, kullanıcı; md. 71d, 77)",
+ "surum_notu": "Taslak 2: metin_tarihci denetimi öneri 1–10 (gerekçe / not metinleri, U+06E7 sağlamlık satırı, kaynak_notu, bilinen_sinirlar); iskelet kipi konumlu 18 sınıf sabit (md. 77a). Eşlemeler taslak 1 ile aynı; rasm-2 ve konumlu iskelet akışları bayt bayt eşit (AILE3_ASAMA0_rapor §6).",
+ "kaynak_notu": "ar_saf = alquran.cloud quran-uthmani (Tanzil Uthmani türevi; sürüm doğrulanmadı) — Hafs 'an Âsım, Medine (KFGQPC) mushafı rasm + dabt; Kûfe sayımı 6236. Rasm-2 = bu baskının Osmânî rasmı; başka baskı (Indo-Pak, 1924 Kahire) ve diğer kıraatlerin rasm farkları kapsam dışı (bkz. bilinen_sinirlar).",
+ "kaynak_alan": "veri/kuran_veri.json → sureler[].ayetler[].ar_saf (besmele yok; 1:1 Fâtiha besmelesi ayettir, kalır; 27:30 ayet içi kalır)",
+ "normallestirme": "Unicode normalleştirmesi UYGULANMAZ; karakter karakter eşleme. (--envanter: NFC önce uygulansa da rasm-2 çıktısı aynı mı denetlenir.)",
+ "sozcuk_kurali": "ar_saf U+0020 ile bölünür; boş dizgiler atılır; rasm-2 dönüşümünden sonra boş kalan token (harfsiz: vakıf, ۞, ۩, BOM) atılır.",
+ "harf_akisi_kurali": "Ana harf dizisi = kalan tokenların rasm-2 harflerinin boşluksuz birleşimi (28 sembol); sözcük, ayet, sûre sınırları ayrı dizinde tutulur; sûre sınırında dizi kesilir (testler sûre içi).",
+ "rasm2_alfabe": [
+  "ا",
+  "ب",
+  "ت",
+  "ث",
+  "ج",
+  "ح",
+  "خ",
+  "د",
+  "ذ",
+  "ر",
+  "ز",
+  "س",
+  "ش",
+  "ص",
+  "ض",
+  "ط",
+  "ظ",
+  "ع",
+  "غ",
+  "ف",
+  "ق",
+  "ك",
+  "ل",
+  "م",
+  "ن",
+  "ه",
+  "و",
+  "ي"
+ ],
+ "karakter_tablosu": {
+  "U+0020": {
+   "karakter": " ",
+   "ad": "SPACE",
+   "hedef": "BOSLUK",
+   "sinif": "sinir",
+   "gerekce": "sözcük sınırı; harf akışına GİRMEZ, sözcük birimini böler"
+  },
+  "U+0621": {
+   "karakter": "ء",
+   "ad": "ARABIC LETTER HAMZA",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "tek başına hemze: erken rasmda yazılmaz (sonraki imla eki)"
+  },
+  "U+0622": {
+   "karakter": "آ",
+   "ad": "ARABIC LETTER ALEF WITH MADDA ABOVE",
+   "hedef": "ا",
+   "sinif": "birlestir",
+   "gerekce": "medli elif: ar_saf'ta YOK (ا + U+0653 biçiminde); sağlamlık için tabloda"
+  },
+  "U+0623": {
+   "karakter": "أ",
+   "ad": "ARABIC LETTER ALEF WITH HAMZA ABOVE",
+   "hedef": "ا",
+   "sinif": "birlestir",
+   "gerekce": "elif üstü hemze: hemze imla işaretidir, rasm iskeleti elif"
+  },
+  "U+0624": {
+   "karakter": "ؤ",
+   "ad": "ARABIC LETTER WAW WITH HAMZA ABOVE",
+   "hedef": "و",
+   "sinif": "birlestir",
+   "gerekce": "vav üstü hemze: kürsü vav"
+  },
+  "U+0625": {
+   "karakter": "إ",
+   "ad": "ARABIC LETTER ALEF WITH HAMZA BELOW",
+   "hedef": "ا",
+   "sinif": "birlestir",
+   "gerekce": "elif altı hemze: aynı gerekçe"
+  },
+  "U+0626": {
+   "karakter": "ئ",
+   "ad": "ARABIC LETTER YEH WITH HAMZA ABOVE",
+   "hedef": "ي",
+   "sinif": "birlestir",
+   "gerekce": "ye üstü hemze: kürsü ye (noktasız diş)"
+  },
+  "U+0627": {
+   "karakter": "ا",
+   "ad": "ARABIC LETTER ALEF",
+   "hedef": "ا",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0628": {
+   "karakter": "ب",
+   "ad": "ARABIC LETTER BEH",
+   "hedef": "ب",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0629": {
+   "karakter": "ة",
+   "ad": "ARABIC LETTER TEH MARBUTA",
+   "hedef": "ه",
+   "sinif": "birlestir",
+   "gerekce": "tâ merbûta: rasmda ه biçimi (noktalar sonradan)"
+  },
+  "U+062A": {
+   "karakter": "ت",
+   "ad": "ARABIC LETTER TEH",
+   "hedef": "ت",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+062B": {
+   "karakter": "ث",
+   "ad": "ARABIC LETTER THEH",
+   "hedef": "ث",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+062C": {
+   "karakter": "ج",
+   "ad": "ARABIC LETTER JEEM",
+   "hedef": "ج",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+062D": {
+   "karakter": "ح",
+   "ad": "ARABIC LETTER HAH",
+   "hedef": "ح",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+062E": {
+   "karakter": "خ",
+   "ad": "ARABIC LETTER KHAH",
+   "hedef": "خ",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+062F": {
+   "karakter": "د",
+   "ad": "ARABIC LETTER DAL",
+   "hedef": "د",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0630": {
+   "karakter": "ذ",
+   "ad": "ARABIC LETTER THAL",
+   "hedef": "ذ",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0631": {
+   "karakter": "ر",
+   "ad": "ARABIC LETTER REH",
+   "hedef": "ر",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0632": {
+   "karakter": "ز",
+   "ad": "ARABIC LETTER ZAIN",
+   "hedef": "ز",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0633": {
+   "karakter": "س",
+   "ad": "ARABIC LETTER SEEN",
+   "hedef": "س",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0634": {
+   "karakter": "ش",
+   "ad": "ARABIC LETTER SHEEN",
+   "hedef": "ش",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0635": {
+   "karakter": "ص",
+   "ad": "ARABIC LETTER SAD",
+   "hedef": "ص",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0636": {
+   "karakter": "ض",
+   "ad": "ARABIC LETTER DAD",
+   "hedef": "ض",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0637": {
+   "karakter": "ط",
+   "ad": "ARABIC LETTER TAH",
+   "hedef": "ط",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0638": {
+   "karakter": "ظ",
+   "ad": "ARABIC LETTER ZAH",
+   "hedef": "ظ",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0639": {
+   "karakter": "ع",
+   "ad": "ARABIC LETTER AIN",
+   "hedef": "ع",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+063A": {
+   "karakter": "غ",
+   "ad": "ARABIC LETTER GHAIN",
+   "hedef": "غ",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0640": {
+   "karakter": "ـ",
+   "ad": "ARABIC TATWEEL",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "tatvîl: kürsüsüz hemzenin (ـٔ) bağlantı çizgisi (Medine dabtı, مَطّة) ya da hançerî elif taşıyıcısı (ـٰ); rasmda harf yok. Kürsülü hemze ayrı kodlanır (ئ ؤ أ). Rasm örneği: يَسْـَٔلُونَ → يسلون; سَيِّئَةً (ئ, iki diş) / سَيِّـَٔاتِ (ـٔ, tek diş). Kaynak: ed-Dânî el-Mukni' hemze bâbı; Ebû Dâvûd (metin_tarihci; bâb / sayfa doğrulanmadı)"
+  },
+  "U+0641": {
+   "karakter": "ف",
+   "ad": "ARABIC LETTER FEH",
+   "hedef": "ف",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0642": {
+   "karakter": "ق",
+   "ad": "ARABIC LETTER QAF",
+   "hedef": "ق",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0643": {
+   "karakter": "ك",
+   "ad": "ARABIC LETTER KAF",
+   "hedef": "ك",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0644": {
+   "karakter": "ل",
+   "ad": "ARABIC LETTER LAM",
+   "hedef": "ل",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0645": {
+   "karakter": "م",
+   "ad": "ARABIC LETTER MEEM",
+   "hedef": "م",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0646": {
+   "karakter": "ن",
+   "ad": "ARABIC LETTER NOON",
+   "hedef": "ن",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0647": {
+   "karakter": "ه",
+   "ad": "ARABIC LETTER HEH",
+   "hedef": "ه",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0648": {
+   "karakter": "و",
+   "ad": "ARABIC LETTER WAW",
+   "hedef": "و",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+0649": {
+   "karakter": "ى",
+   "ad": "ARABIC LETTER ALEF MAKSURA",
+   "hedef": "ي",
+   "sinif": "birlestir",
+   "gerekce": "ى: Medine mushafında bütün noktasız yâ' (sonda فى; ortada elif okunan rasm yâ'sı ٱلتَّوْرَىٰةَ, هُدَىٰهُمْ). Rasmda yâ' dişi → ي; iskelette md. 77a konumlu kuralla (orta B, son Y)"
+  },
+  "U+064A": {
+   "karakter": "ي",
+   "ad": "ARABIC LETTER YEH",
+   "hedef": "ي",
+   "sinif": "harf",
+   "gerekce": "temel harf; kendine eşlenir"
+  },
+  "U+064B": {
+   "karakter": "ً",
+   "ad": "ARABIC FATHATAN",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (fethateyn): rasm dışı imla katmanı"
+  },
+  "U+064C": {
+   "karakter": "ٌ",
+   "ad": "ARABIC DAMMATAN",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (dammeteyn): rasm dışı imla katmanı"
+  },
+  "U+064D": {
+   "karakter": "ٍ",
+   "ad": "ARABIC KASRATAN",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (kesrateyn): rasm dışı imla katmanı"
+  },
+  "U+064E": {
+   "karakter": "َ",
+   "ad": "ARABIC FATHA",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (fetha): rasm dışı imla katmanı"
+  },
+  "U+064F": {
+   "karakter": "ُ",
+   "ad": "ARABIC DAMMA",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (damme): rasm dışı imla katmanı"
+  },
+  "U+0650": {
+   "karakter": "ِ",
+   "ad": "ARABIC KASRA",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (kesra): rasm dışı imla katmanı"
+  },
+  "U+0651": {
+   "karakter": "ّ",
+   "ad": "ARABIC SHADDA",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (şedde): rasm dışı imla katmanı"
+  },
+  "U+0652": {
+   "karakter": "ْ",
+   "ad": "ARABIC SUKUN",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hareke (sükûn): rasm dışı imla katmanı"
+  },
+  "U+0653": {
+   "karakter": "ٓ",
+   "ad": "ARABIC MADDAH ABOVE",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "medde: okunuş işareti"
+  },
+  "U+0654": {
+   "karakter": "ٔ",
+   "ad": "ARABIC HAMZA ABOVE",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "üst hemze (birleşen): yalnız tatvil ya da hançerî elif ardında; hemze düşer kuralıyla tutarlı. ـ ardında: kürsüsüz hemze (rasmda yok); ٰ ardında: hançerî elif üstü hemze (rasmda yok)"
+  },
+  "U+0670": {
+   "karakter": "ٰ",
+   "ad": "ARABIC LETTER SUPERSCRIPT ALEF",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "hançerî (üst) elif: rasmda yazılmamış elif (ذَٰلِكَ → ذلك; Medine künyesi küçük harfler maddesi)"
+  },
+  "U+0671": {
+   "karakter": "ٱ",
+   "ad": "ARABIC LETTER ALEF WASLA",
+   "hedef": "ا",
+   "sinif": "birlestir",
+   "gerekce": "elif vasla: vasl işareti imladır, rasm elif"
+  },
+  "U+06D6": {
+   "karakter": "ۖ",
+   "ad": "ARABIC SMALL HIGH LIGATURE SAD WITH LAM WITH ALEF MAKSURA",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "vakıf / okunuş işareti — sıl evlâ (صلى); metnin parçası değil, durak talimatı"
+  },
+  "U+06D7": {
+   "karakter": "ۗ",
+   "ad": "ARABIC SMALL HIGH LIGATURE QAF WITH LAM WITH ALEF MAKSURA",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "vakıf / okunuş işareti — kıf evlâ (قلى); metnin parçası değil, durak talimatı"
+  },
+  "U+06D8": {
+   "karakter": "ۘ",
+   "ad": "ARABIC SMALL HIGH MEEM INITIAL FORM",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "vakıf / okunuş işareti — lâzım (م); metnin parçası değil, durak talimatı"
+  },
+  "U+06D9": {
+   "karakter": "ۙ",
+   "ad": "ARABIC SMALL HIGH LAM ALEF",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "vakıf / okunuş işareti — lâ (لا); metnin parçası değil, durak talimatı"
+  },
+  "U+06DA": {
+   "karakter": "ۚ",
+   "ad": "ARABIC SMALL HIGH JEEM",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "vakıf / okunuş işareti — câiz (ج); metnin parçası değil, durak talimatı"
+  },
+  "U+06DB": {
+   "karakter": "ۛ",
+   "ad": "ARABIC SMALL HIGH THREE DOTS",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "vakıf / okunuş işareti — muânaka (∴); metnin parçası değil, durak talimatı"
+  },
+  "U+06DC": {
+   "karakter": "ۜ",
+   "ad": "ARABIC SMALL HIGH SEEN",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "vakıf / okunuş işareti — sekte / ص üstü sin (س); metnin parçası değil, durak talimatı"
+  },
+  "U+06DE": {
+   "karakter": "۞",
+   "ad": "ARABIC START OF RUB EL HIZB",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "rub'ül-hizb ۞: bölümleme işareti; harfsiz token"
+  },
+  "U+06DF": {
+   "karakter": "۟",
+   "ad": "ARABIC SMALL HIGH ROUNDED ZERO",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük yuvarlak sıfır: harf yazılı ama okunmaz → harf KALIR, işaret atılır"
+  },
+  "U+06E0": {
+   "karakter": "۠",
+   "ad": "ARABIC SMALL HIGH UPRIGHT RECTANGULAR ZERO",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük dik dikdörtgen sıfır: aynı (okunmayan elif işareti)"
+  },
+  "U+06E2": {
+   "karakter": "ۢ",
+   "ad": "ARABIC SMALL HIGH MEEM ISOLATED FORM",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük üst mim: iklâb (tecvid)"
+  },
+  "U+06E3": {
+   "karakter": "ۣ",
+   "ad": "ARABIC SMALL LOW SEEN",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük alt sin: ص üzerinde س okunuşu; rasm ص kalır"
+  },
+  "U+06E5": {
+   "karakter": "ۥ",
+   "ad": "ARABIC SMALL WAW",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük vav: rasmda yazılmamış vav — sıla (لَهُۥ) ya da asli harf (دَاوُۥدَ → داود, ٱلْغَاوُۥنَ → الغاون); Medine künyesi: küçük harfler Osmânî yazıda bırakılmış harfleri gösterir"
+  },
+  "U+06E6": {
+   "karakter": "ۦ",
+   "ad": "ARABIC SMALL YEH",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük ye: rasmda yazılmamış ye — sıla (بِهِۦ) ya da asli harf (ٱلنَّبِيِّۦنَ → النبين, إِبْرَٰهِۦمَ yalnız Bakara → ابرهم, إِۦلَٰفِهِمْ → الفهم); Medine künyesi: küçük harfler Osmânî yazıda bırakılmış harfleri gösterir"
+  },
+  "U+06E7": {
+   "karakter": "ۧ",
+   "ad": "ARABIC SMALL HIGH YEH",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük üst ye: rasmda yazılmamış ye (KFGQPC kodlaması); ar_saf'ta YOK — sağlamlık satırı (U+0622 ile aynı mantık; çıktıyı etkilemez)"
+  },
+  "U+06E8": {
+   "karakter": "ۨ",
+   "ad": "ARABIC SMALL HIGH NOON",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük üst nun: rasmda yazılmayan nun'un okunuşu (ör. 21:88 نُۨجِى)"
+  },
+  "U+06E9": {
+   "karakter": "۩",
+   "ad": "ARABIC PLACE OF SAJDAH",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "secde yeri ۩: işaret; harfsiz token"
+  },
+  "U+06EA": {
+   "karakter": "۪",
+   "ad": "ARABIC EMPTY CENTRE LOW STOP",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "alt boş merkezli durak: imâle işareti (11:41)"
+  },
+  "U+06EB": {
+   "karakter": "۫",
+   "ad": "ARABIC EMPTY CENTRE HIGH STOP",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "üst boş merkezli durak: işmâm işareti (12:11)"
+  },
+  "U+06EC": {
+   "karakter": "۬",
+   "ad": "ARABIC ROUNDED HIGH STOP WITH FILLED CENTRE",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "dolu merkezli üst durak: teshîl işareti (41:44)"
+  },
+  "U+06ED": {
+   "karakter": "ۭ",
+   "ad": "ARABIC SMALL LOW MEEM",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "küçük alt mim: iklâb (tecvid)"
+  },
+  "U+FEFF": {
+   "karakter": "﻿",
+   "ad": "ZERO WIDTH NO-BREAK SPACE",
+   "hedef": null,
+   "sinif": "at",
+   "gerekce": "BOM (1:1): kodlama artığı (md. 71d)"
+  }
+ },
+ "iskelet": {
+  "tanim": "rasm-2 harfinden noktasız iskelet sınıfına; kip konumlu 18 sınıf (md. 77a)",
+  "sabit": {
+   "ا": "A",
+   "ب": "B",
+   "ت": "B",
+   "ث": "B",
+   "ج": "G",
+   "ح": "G",
+   "خ": "G",
+   "د": "D",
+   "ذ": "D",
+   "ر": "R",
+   "ز": "R",
+   "س": "S",
+   "ش": "S",
+   "ص": "C",
+   "ض": "C",
+   "ط": "T",
+   "ظ": "T",
+   "ع": "E",
+   "غ": "E",
+   "ف": "F",
+   "ك": "K",
+   "ل": "L",
+   "م": "M",
+   "ه": "H",
+   "و": "W"
+  },
+  "konuma_bagli": {
+   "ن": {
+    "sozcuk_ici": "B",
+    "sozcuk_sonu": "N"
+   },
+   "ي": {
+    "sozcuk_ici": "B",
+    "sozcuk_sonu": "Y"
+   },
+   "ق": {
+    "sozcuk_ici": "F",
+    "sozcuk_sonu": "Q"
+   }
+  },
+  "kip": "konumlu — 18 sınıf (A B G D R S C T E F Q K L M N H W Y); ن ي ق sözcük sonunda ayrı",
+  "secilmeyen": "tek sınıf (15; ن ي → B, ق → F her konumda) — seçilmedi (md. 77a); betikte yok, çatal yok",
+  "sozcuk_sonu_tanimi": "rasm-2 tokenının son harfi (ب ailesi çift bağlanan harflerdir; sonraki harf varsa daima bağlanır, son biçimi yalnız sözcük sonunda alır)",
+  "karar": "md. 77a — konumlu 18 sınıf, tek iskelet kolu"
+ },
+ "sozcuk_birimi_notu": "37:130 إِلْ يَاسِينَ: Hafs إِلْيَاسِينَ (tek ad, İlyâsîn); Nâfi', İbn Âmir, Ya'kûb آلِ يَاسِينَ. Osmânî rasmda ال ياسين ayrı yazılır (iki okunuşu birden taşır). Aile 3 rasm birimi 2 token (77.430); morph / lemma ölçüleri 1 kelime (77.429; morph 37:130:3). Konumlu iskelet her iki birimde aynı; harf akışı etkilenmez.",
+ "bilinen_sinirlar": [
+  "Bölgesel mushaflar arası rasm farkları (ed-Dânî, el-Mukni', emsar mushafları ihtilafı bâbı; birkaç düzine yer, çoğu tek harf / tek kelime, ör. 2:132 وَوَصَّىٰ / وَأَوْصَىٰ, 3:133 وَسَارِعُوٓا۟ / سَارِعُوا, 9:100 تَحْتَهَا / مِن تَحْتِهَا, 57:24 هُوَ ٱلْغَنِىُّ / ٱلْغَنِىُّ). ar_saf yalnız Hafs'ın mushaf yazımını taşır; sayı ve liste doğrulanmadı — 'kıraat-bağımsız' denemez.",
+  "Dijital baskı farkı adayı: 12:39 / 12:41 يَٰصَىٰحِبَىِ dişi (KFGQPC basımında dişli mi dişsiz mi; doğrulanmadı).",
+  "Indo-Pak baskılarında ـٔ yerine dişli hemze (imlâ farkı; kapsam dışı)."
+ ],
+ "bilinen_sinirlar_notu": "Bu sınırlar dondurulan tabloya değil metin tabanına aittir; Aşama 1 ön-kaydına da girer (metin_tarihci §5 madde 10).",
+ "sha256_kaynak": {
+  "veri/kuran_veri.json": "64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853",
+  "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
+  "betikler/aile3_taban.py": "1ab258a59a7a458fefac4950add6ffecce1c37c009776bdd4299b9286c8d861d"
+ }
+}
