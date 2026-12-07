@@ -1545,3 +1545,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     dizine; ayet ayet yalnız rasm-2 dizgi eşitliği; farklı ayetler konum + iki biçimle; sıklık yok, `veri/` değişmez · (b) indirme yok, Aşama 1 ön-kaydına bilinen
     sınır · (c) kontrol korpusu aşamasına ertele. Dönüşüm tablosu md. 79 ile donmuş; karşılaştırma yalnız metin tabanını ilgilendirir, tabloyu değiştirmez.
     Kaynağa ağ üzerinden erişilemezse kullanıcıdan yükleme istenir.
+
+81. **K-MT-2 ikinci kaynak (Seviye 3, dış kaynak) — kullanıcı: "(b) Başka resmî kanal".** Seçenekler: (a) GitHub kopyası ibnhazm/KFGQPC ("resmî değil, ikincil")
+    · (b) başka resmî kanal (Kompleks'in Windows yazılımı nashr.qurancomplex.gov.sa ya da siteye sonradan gelecek dosya; kullanıcı indirip yükler) · (c) yalnız Tanzil
+    yeterli. Bağlam: KFGQPC geliştirici sayfasında Hafs metin dosyası "henüz yok" uyarısı veriyor (kullanıcı, 2026-12-07). Tanzil kolu tamam
+    (`notlar/KMT2_tanzil_karsilastirma.md`, 8e01a7e: 117 ayet farklı; 13 ilk ayette `ar_saf`'ta eksik harf; 3 sözcük sınırı; 12:39 / 12:41 diş).
+    Üçüncü taraf kopyalar kullanılmaz; resmî dosya gelene kadar metin tabanı düzeltmesi sorulmaz.
