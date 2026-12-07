@@ -1479,3 +1479,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       esma_listesi.json 19fb1b12d6745b1c · aktor_tablosu.json b8755d995a00e252 · nakarat_katmani.json e77b7c407f5dc31a. Referans çıktılar: yapay_kalibrasyon
       fddaeea5…, iskelet_denemesi 4919e601…, parmak_sinama 4f6f8d9a…. Kuru kapı denetimi: onaysız → durdu; onaylı + `devam` sınaması → kapı geçildi, gerçek
       akış çağrılmadı, `k3_sonuc.json` / `k3_ara.json` yok. Not: `k3_olcum.py` başlığındaki "DONDURULMADI" sözcüğü tarihsel (betik SHA'sı referans çıktılara bağlı).
+
+74. **K-3 / H1-k2 tek koşu (2026-12-07) — kullanıcı: "(b) Bekle, yeni oturumda".** Seviye 3. Seçenekler: (a) koş · (b) bekle, yeni oturumda · (c) koşma.
+    Karar (b): ön-kayıt dondurulmuş hâlde (md. 73a, parmak db4e410a) bekler; koşu yeni oturumun ilk işi olarak kullanıcıya yeniden sorulur. Kapanış notu
+    `notlar/OTURUM_2026-12-07_2_KAPANIS.md`.
