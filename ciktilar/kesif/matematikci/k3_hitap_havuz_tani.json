@@ -1,0 +1,172 @@
+{
+ "ham6236": {
+  "O (okuyucu) / kurucu_disi": {
+   "v_m": 363,
+   "K_59": 61,
+   "k": 13,
+   "tavan_alti_en_cok": 62,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O (okuyucu) / kurucu_icinde": {
+   "v_m": 363,
+   "K_59": 61,
+   "k": 13,
+   "tavan_alti_en_cok": 62,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O+M1 / kurucu_disi": {
+   "v_m": 373,
+   "K_59": 59,
+   "k": 14,
+   "tavan_alti_en_cok": 59,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O+M1 / kurucu_icinde": {
+   "v_m": 373,
+   "K_59": 59,
+   "k": 14,
+   "tavan_alti_en_cok": 59,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O+M2 / kurucu_disi": {
+   "v_m": 449,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 50,
+   "K59_icin_en_kucuk_DP_tavani": 0.12
+  },
+  "O+M2 / kurucu_icinde": {
+   "v_m": 449,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 50,
+   "K59_icin_en_kucuk_DP_tavani": 0.12
+  },
+  "O+M1+M2 (md. 72b) / kurucu_disi": {
+   "v_m": 459,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 46,
+   "K59_icin_en_kucuk_DP_tavani": 0.13
+  },
+  "O+M1+M2 (md. 72b) / kurucu_icinde": {
+   "v_m": 459,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 46,
+   "K59_icin_en_kucuk_DP_tavani": 0.13
+  }
+ },
+ "tekil6133": {
+  "O (okuyucu) / kurucu_disi": {
+   "v_m": 362,
+   "K_59": 62,
+   "k": 13,
+   "tavan_alti_en_cok": 63,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O (okuyucu) / kurucu_icinde": {
+   "v_m": 362,
+   "K_59": 63,
+   "k": 13,
+   "tavan_alti_en_cok": 64,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O+M1 / kurucu_disi": {
+   "v_m": 372,
+   "K_59": 59,
+   "k": 14,
+   "tavan_alti_en_cok": 59,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O+M1 / kurucu_icinde": {
+   "v_m": 372,
+   "K_59": 59,
+   "k": 13,
+   "tavan_alti_en_cok": 60,
+   "K59_icin_en_kucuk_DP_tavani": 0.1
+  },
+  "O+M2 / kurucu_disi": {
+   "v_m": 448,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 50,
+   "K59_icin_en_kucuk_DP_tavani": 0.12
+  },
+  "O+M2 / kurucu_icinde": {
+   "v_m": 448,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 50,
+   "K59_icin_en_kucuk_DP_tavani": 0.12
+  },
+  "O+M1+M2 (md. 72b) / kurucu_disi": {
+   "v_m": 458,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 48,
+   "K59_icin_en_kucuk_DP_tavani": 0.13
+  },
+  "O+M1+M2 (md. 72b) / kurucu_icinde": {
+   "v_m": 458,
+   "K_59": null,
+   "k": null,
+   "tavan_alti_en_cok": 48,
+   "K59_icin_en_kucuk_DP_tavani": 0.13
+  }
+ },
+ "secenek_havuzlari_ham": {
+  "72b tanımı, DP ≤ 0,10 (tavan altı hepsi)": {
+   "K": 46,
+   "k": null,
+   "v_2kat_payi": 0.478,
+   "dDP_med": 0.048,
+   "kalite_tuttu": true,
+   "ortusme": {
+    "أَرْض": 1,
+    "رَسُول": 3,
+    "سَماء": 1,
+    "قَوْم": 49,
+    "كافِر": 1,
+    "نار": 1,
+    "ناس": 21,
+    "نَفْس": 1
+   }
+  },
+  "72b tanımı, DP ≤ 0,13 (sapma)": {
+   "K": 61,
+   "k": 14,
+   "v_2kat_payi": 0.361,
+   "dDP_med": 0.069,
+   "kalite_tuttu": true,
+   "ortusme": {
+    "أَرْض": 1,
+    "ذُو": 7,
+    "رَسُول": 3,
+    "سَماء": 1,
+    "قَوْم": 49,
+    "كافِر": 1,
+    "نار": 1,
+    "ناس": 21,
+    "نَفْس": 1
+   }
+  },
+  "O+M1, DP ≤ 0,10": {
+   "K": 59,
+   "k": 14,
+   "v_2kat_payi": 0.39,
+   "dDP_med": 0.054,
+   "kalite_tuttu": true,
+   "ortusme": {
+    "ذُو": 7,
+    "رَسُول": 3,
+    "سَماء": 1,
+    "قَوْم": 49,
+    "كافِر": 1,
+    "نار": 1,
+    "ناس": 21,
+    "نَفْس": 1
+   }
+  }
+ }
+}

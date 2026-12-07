@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. İSKELET, sürüm 1 (notlar/ONKAYIT_K3_H1k2.md sürüm 1). DONDURULMADI.
+"""k3_olcum.py — K-3 / H1-k2 birleşik ön-kaydı ölçüm betiği. İSKELET, sürüm 2 (notlar/ONKAYIT_K3_H1k2.md sürüm 2). DONDURULMADI.
 
 Üç ölçü (ön-kayıt §4) dizi düzeyinde tanımlıdır; aynı işlevler yapay ve gerçek kipte kullanılır:
   ölçü 1  sûre düzeyi fazla-yayılım: H1 istatistiği V = Σ n_s (p_s − p̄)² / Σ n_s; null tabaka içi ayet permütasyonu
@@ -52,7 +52,8 @@ def parti(P, B):
     while P > 0:
         b = min(B, P); yield b; P -= b
 def bas_ns(sure):
-    assert (np.diff(sure) >= 0).all()
+    if not (np.diff(sure) >= 0).all():
+        raise ValueError('bas_ns: sûre dizisi sıralı değil (mushaf sırası bekleniyor)')
     bas = np.r_[0, np.where(np.diff(sure) != 0)[0] + 1]
     return bas, np.diff(np.r_[bas, len(sure)]).astype(float)
 def h1_stat(Y, bas, n_s, pbar):
@@ -61,7 +62,9 @@ def h1_stat(Y, bas, n_s, pbar):
 
 # ============================================================ ölçüler
 def olcu1(y, sure, tab, P, rng):
-    y = y.astype(float); assert 0 < y.sum() < len(y)
+    y = y.astype(float)
+    if not 0 < y.sum() < len(y):
+        raise ValueError('olcu1: gösterge boş ya da dolu')
     bas, n_s = bas_ns(sure); pbar = y.sum() / len(y)
     V = float(h1_stat(y, bas, n_s, pbar)); nul = []
     for b in parti(P, 250):
@@ -118,14 +121,16 @@ PARMAK = DEPO / 'tablolar/k3_parmak.json'
 CIKTI, ARA = DEPO / 'ciktilar/k3/k3_sonuc.json', DEPO / 'ciktilar/k3/k3_ara.json'
 ZORUNLU_PARMAK = {                                         # ön-kayıt §13.4; parmak dosyası bunların HEPSİNİ taşımalı
     'notlar/ONKAYIT_K3_H1k2.md', 'betikler/k3_havuz.py', 'betikler/k3_havuz_kural.py', 'tablolar/k3_havuz.json',
+    'betikler/k3_hitap.py', 'tablolar/k3_hitap_kelimeleri.json',
     'betikler/k3_olcum.py', 'veri/morph.txt', 'tablolar/rab_gonderge.json', 'tablolar/esma_listesi.json',
     'tablolar/aktor_tablosu.json', 'tablolar/nakarat_katmani.json', 'ciktilar/defter.json'}
 
 def sha(yol):
     return hashlib.sha256(open(yol, 'rb').read()).hexdigest()
 
-def ortam_kontrol(parmak):
-    if os.environ.get('PYTHONHASHSEED') != '0':
+def ortam_kontrol(parmak, ortam=None):
+    ortam = os.environ if ortam is None else ortam
+    if ortam.get('PYTHONHASHSEED') != '0':
         sys.exit('HATA: PYTHONHASHSEED=0 ile çalıştırın.')
     for ad, deger in (('numpy', np.__version__), ('python', platform.python_version()), ('scipy', scipy.__version__)):
         if parmak.get(ad) != deger:
@@ -148,21 +153,24 @@ def parmak_denetle(yol, kok, zorunlu):
             sys.exit('HATA: SHA uyuşmuyor: %s' % ad)
     return parmak
 
-def kos_kip():
-    if os.environ.get('K3_KOSU_ONAYI') != 'evet':
+def kos_kip(kok=DEPO, parmak_yol=PARMAK, cikti=CIKTI, ara=ARA, zorunlu=ZORUNLU_PARMAK, ortam=None):
+    """gerçek koşu kapısı. Parametreler yalnız parmak_sinama içindir (sahte dizin); gerçek çağrı varsayılanlarla."""
+    ortam = os.environ if ortam is None else ortam
+    if ortam.get('K3_KOSU_ONAYI') != 'evet':
         sys.exit('HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.')
-    for f in (CIKTI, ARA):
+    for f in (Path(cikti), Path(ara)):
         if f.exists():
-            sys.exit('HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): %s' % f.relative_to(DEPO))
-    parmak = parmak_denetle(str(PARMAK), str(DEPO), ZORUNLU_PARMAK)
-    ortam_kontrol(parmak)
+            sys.exit('HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): %s' % f.name)
+    parmak = parmak_denetle(str(parmak_yol), str(kok), zorunlu)
+    ortam_kontrol(parmak, ortam)
     gercek_veri()
 
 def gercek_veri():
     raise NotImplementedError('sürüm 1: gerçek veri yükleyici ön-kayıt açık noktaları kapanmadan yazılmaz (ONKAYIT_K3_H1k2 §13.3)')
 
 def parmak_sinama():
-    """yalnız yapay kip: sahte dosyalar + sahte parmak dosyalarıyla denetimin geçtiği / durduğu vakalar (gerçek dosyalara dokunmaz)."""
+    """yalnız yapay kip: sahte dizin + sahte parmak dosyalarıyla kos_kip'in BÜTÜN dallarını sınar (gerçek dosyalara dokunmaz).
+    'geçti' = bütün denetimler geçti ve gercek_veri()'ye ulaşıldı (NotImplementedError; gerçek veri okunmaz)."""
     import tempfile
     sonuc = {}
     with tempfile.TemporaryDirectory() as d:
@@ -172,25 +180,37 @@ def parmak_sinama():
         zor = {'a.txt', 'alt/b.json'}
         dogru = {'numpy': np.__version__, 'python': platform.python_version(), 'scipy': scipy.__version__,
                  'dosyalar': {'a.txt': sha(os.path.join(d, 'a.txt')), 'alt/b.json': sha(os.path.join(d, 'alt/b.json'))}}
-        vakalar = {'dogru': dogru,
-                   'sha_bozuk': {**dogru, 'dosyalar': {**dogru['dosyalar'], 'a.txt': '0' * 64}},
-                   'zorunlu_eksik': {**dogru, 'dosyalar': {'a.txt': dogru['dosyalar']['a.txt']}},
-                   'bos_liste': {**dogru, 'dosyalar': {}},
-                   'dosya_yok': {**dogru, 'dosyalar': {**dogru['dosyalar'], 'yok.json': '0' * 64}},
-                   'numpy_farkli': {**dogru, 'numpy': '0.0.0'}}
-        for ad, P in vakalar.items():
+        ort_ok = {'K3_KOSU_ONAYI': 'evet', 'PYTHONHASHSEED': '0'}
+        cikti, ara = os.path.join(d, 'k3_sonuc.json'), os.path.join(d, 'k3_ara.json')
+        vakalar = {   # ad: (parmak içeriği ya da None = dosya yok, ortam, önceden var olacak dosya)
+            'dogru': (dogru, ort_ok, None),
+            'onay_yok': (dogru, {'PYTHONHASHSEED': '0'}, None),
+            'onay_yanlis': (dogru, {**ort_ok, 'K3_KOSU_ONAYI': 'hayir'}, None),
+            'sonuc_var': (dogru, ort_ok, cikti),
+            'ara_var': (dogru, ort_ok, ara),
+            'parmak_dosyasi_yok': (None, ort_ok, None),
+            'sha_bozuk': ({**dogru, 'dosyalar': {**dogru['dosyalar'], 'a.txt': '0' * 64}}, ort_ok, None),
+            'zorunlu_eksik': ({**dogru, 'dosyalar': {'a.txt': dogru['dosyalar']['a.txt']}}, ort_ok, None),
+            'bos_liste': ({**dogru, 'dosyalar': {}}, ort_ok, None),
+            'dosya_yok': ({**dogru, 'dosyalar': {**dogru['dosyalar'], 'yok.json': '0' * 64}}, ort_ok, None),
+            'hashseed_yok': (dogru, {'K3_KOSU_ONAYI': 'evet'}, None),
+            'hashseed_farkli': (dogru, {**ort_ok, 'PYTHONHASHSEED': '1'}, None),
+            'numpy_farkli': ({**dogru, 'numpy': '0.0.0'}, ort_ok, None),
+            'python_farkli': ({**dogru, 'python': '0.0.0'}, ort_ok, None),
+            'scipy_farkli': ({**dogru, 'scipy': '0.0.0'}, ort_ok, None)}
+        for ad, (P, ort, var) in vakalar.items():
             yol = os.path.join(d, 'parmak_%s.json' % ad)
-            json.dump(P, open(yol, 'w', encoding='utf-8'))
+            if P is not None: json.dump(P, open(yol, 'w', encoding='utf-8'))
+            if var: open(var, 'w').write('{}')
             try:
-                pr = parmak_denetle(yol, d, zor); ortam_kontrol(pr); sonuc[ad] = 'geçti'
+                kos_kip(kok=d, parmak_yol=yol, cikti=cikti, ara=ara, zorunlu=zor, ortam=ort); sonuc[ad] = 'BEKLENMEDİK: kapı sonrası dönüş'
+            except NotImplementedError:
+                sonuc[ad] = 'geçti (gercek_veri kapısına ulaştı)'
             except SystemExit as e:
                 sonuc[ad] = 'durdu: ' + str(e)
-        try:
-            parmak_denetle(os.path.join(d, 'olmayan.json'), d, zor); sonuc['parmak_dosyasi_yok'] = 'geçti'
-        except SystemExit as e:
-            sonuc['parmak_dosyasi_yok'] = 'durdu: ' + str(e)
-    beklenen = {k: (k == 'dogru') for k in sonuc}
-    tamam = all((v == 'geçti') == beklenen[k] for k, v in sonuc.items())
+            for f in (cikti, ara):
+                if os.path.exists(f): os.remove(f)
+    tamam = all(v.startswith('geçti') == (k == 'dogru') for k, v in sonuc.items())
     return dict(vakalar=sonuc, beklenenle_uyumlu=tamam)
 
 # ============================================================ yapay kip: sentetik derlem

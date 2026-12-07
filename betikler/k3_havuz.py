@@ -30,7 +30,7 @@ ISLEV = {'PRON', 'DEM', 'REL', 'T', 'LOC', 'COND', 'INTG', 'NV', 'ADDR'}      # 
 HEDEF = {'lafiz': 20, 'rab': 20, 'hitap': 59}
 TABAKA = {'lafiz': {'isim'}, 'rab': {'isim'}, 'hitap': {'isim', 'fiil'}}
 DP_TAVAN, V_ALT, KMAX = 0.10, 20, 80
-GIRDI = ['betikler/k3_havuz_kural.py', 'veri/morph.txt', 'tablolar/rab_gonderge.json', 'tablolar/esma_listesi.json', 'tablolar/aktor_tablosu.json',
+GIRDI = ['betikler/k3_havuz_kural.py', 'betikler/k3_hitap.py', 'tablolar/k3_hitap_kelimeleri.json', 'veri/morph.txt', 'tablolar/rab_gonderge.json', 'tablolar/esma_listesi.json', 'tablolar/aktor_tablosu.json',
          'tablolar/nakarat_katmani.json']
 sha = lambda p: hashlib.sha256(open(DEPO / p, 'rb').read()).hexdigest()
 
@@ -79,20 +79,15 @@ RG = json.load(open(DEPO / 'tablolar/rab_gonderge.json', encoding='utf-8')); RG.
 RAB_KEL = {tuple(map(int, k.split(':'))) for k in RG}
 assert RAB_KEL == kel[RAB] and len(RAB_KEL) == 975
 
-# hitap merkezi (okuyucu kuralı; TASLAK)
-ayy, buny, adem = nfc('أَيّ'), nfc('بُنَىّ'), nfc('آدَم')
-HITAP_KEL = set()
-for (s, a), ay in W.items():
-    ks = sorted(ay)
-    for i, w in enumerate(ks):
-        segs = ay[w]
-        if not any('VOC' in f for t, f in segs): continue
-        HITAP_KEL.add((s, a, w))
-        lems = {lem(f) for t, f in segs}
-        if i + 1 < len(ks):
-            sl = {lem(f) for t, f in ay[ks[i + 1]] if t == 'N' and lem(f)}
-            if ayy in lems or (buny in lems and adem in sl):
-                HITAP_KEL.add((s, a, ks[i + 1]))
+# hitap merkezi (md. 72b): donmuş liste tablolar/k3_hitap_kelimeleri.json; mekanik modül k3_hitap.py ile birebir olmalı
+sys.path.insert(0, str(DEPO / 'betikler'))
+import k3_hitap
+_HJ = json.load(open(DEPO / 'tablolar/k3_hitap_kelimeleri.json', encoding='utf-8'))
+HITAP_KEL = {tuple(map(int, x.split(':'))) for x in _HJ['kelimeler']}
+if HITAP_KEL != k3_hitap.hitap_kelimeleri():
+    sys.exit('HATA: tablolar/k3_hitap_kelimeleri.json k3_hitap.py çıktısıyla uyuşmuyor')
+KURUCU = {nfc('أَيّ'), nfc('بُنَىّ')}                        # md. 72g: kalıbın kurucu lemmaları hitap havuzu dışı (آدَم zaten aktör)
+ANA_EVREN = 'ham6236'                                       # md. 72a
 
 # ayet evrenleri
 NK = json.load(open(DEPO / 'tablolar/nakarat_katmani.json', encoding='utf-8'))
@@ -101,6 +96,7 @@ assert len(TEKRAR) == 103
 EVRENLER = {'ham6236': set(W), 'tekil6133': set(W) - TEKRAR}
 
 DISLA = {ALLAH, ALLAHUMME, RAB} | SET | AKTOR
+DURUM = []                                                  # hedefe ulaşamayan havuzlar
 
 def evren_kovaryat(AY):
     sure_kel = collections.Counter(s for (s, a) in AY for w in W[(s, a)])
@@ -124,7 +120,7 @@ from k3_havuz_kural import adim_havuz, tavan_alti                 # tek kural ta
 DP_MOD = {'sabit': DP_TAVAN, 'dpsiz': None}
 
 def havuz_kur(m, v, vm, dpm, DP, uygun, dp_kural='sabit'):
-    el = [L for L in uygun if cls[L] in TABAKA[m]]
+    el = [L for L in uygun if cls[L] in TABAKA[m] and not (m == 'hitap' and L in KURUCU)]
     if dp_kural == 'kademeli':                                         # bilgi: t_dp = min(0,05·1,25^k; 0,10)
         for k in range(KMAX + 1):
             tv = .25 * 1.25 ** k; td = min(.05 * 1.25 ** k, DP_TAVAN)
@@ -136,11 +132,11 @@ def havuz_kur(m, v, vm, dpm, DP, uygun, dp_kural='sabit'):
 out = {'_meta': dict(
     etiket='TASLAK — DONDURULMADI. Yalnız kovaryat (tür, v, lemma DP). K-3 ölçüleri ve H1 istatistiği hesaplanmadı. '
            'kok_profil.json okunmadı. Merkez DP değerleri yazılmadı.',
-    onkayit='notlar/ONKAYIT_K3_H1k2.md sürüm 0', kararlar='md. 71i, j, l, m, n, o',
+    onkayit='notlar/ONKAYIT_K3_H1k2.md sürüm 2', kararlar='md. 71i, j, l, m, n, o; 72a, b, g, m', ana_evren='ham6236 (md. 72a); tekil6133 kol 1 bilgi',
     kural='R4: tür sabit; v ≥ 20; |ΔDP| ≤ 0,10 sabit; t_v = 0,25·1,25^k log-simetrik; ilk k ki K ≥ hedef; banttaki bütün lemmalar',
     hedef=HEDEF, tabaka={k: sorted(x) for k, x in TABAKA.items()},
     havuz_disi='lafız, Allâhümme, Rab, 72 esmâ, 61 aktör; işlev ve PN sınıfı',
-    morph='ham (morph_duzeltme uygulanmadı)', hitap_kurali='okuyucu kuralı (VOC; أَيّ sonrası; يَٰبَنِىٓ ءَادَمَ) — TASLAK, dilbilimci',
+    morph='ham (morph_duzeltme uygulanmadı)', hitap_kurali='md. 72b: okuyucu kuralı + M1 + M2 (tablolar/k3_hitap_kelimeleri.json; betikler/k3_hitap.py)', hitap_kurucu_disi='أَيّ, بُنَىّ (md. 72g)',
     rab='rab_gonderge.json bütün anahtarlar (975) — md. 64 aynen',
     betik_sha=sha('betikler/k3_havuz.py'), girdi_sha={p: sha(p) for p in GIRDI},
     surum=dict(python=platform.python_version()), siralama='Python sorted() (NFC kod noktası)')}
@@ -149,8 +145,15 @@ for ev, AY in EVRENLER.items():
     E = {'ayet': len(AY), 'uygun_isim_fiil_v20': len(uygun), 'merkez': {}, 'alternatif_dp_kademeli': {}, 'bilgi': {}}
     for m in HEDEF:
         r_ = havuz_kur(m, v, vm, dpm, DP, uygun)
-        if r_ is None:
-            sys.exit('DURDU: %s havuzu hedef K = %d\'ya ulaşamadı (%s) — sessiz kısmi liste yazılmaz' % (m, HEDEF[m], ev))
+        el_t = tavan_alti(dpm[m], [L for L in uygun if cls[L] in TABAKA[m] and not (m == 'hitap' and L in KURUCU)], v, DP, DP_TAVAN, V_ALT)
+        if r_ is None:                                                  # havuz listesi YAZILMAZ; durum açıkça kaydedilir (kısmi liste yok)
+            E['merkez'][m] = dict(durum='ULAŞILAMADI', hedef_K=HEDEF[m], v_merkez=vm[m], tavan_altinda_en_cok_K=len(el_t), havuz=None)
+            DURUM.append('%s/%s: hedef K = %d, DP tavanı altında en çok %d' % (ev, m, HEDEF[m], len(el_t)))
+            r3 = havuz_kur(m, v, vm, dpm, DP, uygun, 'dpsiz')
+            E.setdefault('alternatif_dpsiz', {})[m] = (dict(k=r3[0], K=len(r3[2]), carpan=round(1 + r3[1], 3),
+                                                            med_v_orani=round(st.median(v[L] / vm[m] for L in r3[2]), 3)) if r3 else dict(ulasilamadi=True))
+            E['alternatif_dp_kademeli'][m] = dict(ulasilamadi=True); E['bilgi'][m] = dict(tavan_altinda_en_cok_K=len(el_t))
+            continue
         k, tv, h = r_
         r = [v[L] / vm[m] for L in h]; d = [abs(DP[L] - dpm[m]) for L in h]
         E['merkez'][m] = dict(tabaka=sorted(TABAKA[m]), hedef_K=HEDEF[m], v_merkez=vm[m], k=k, carpan=round(1 + tv, 3),
@@ -167,20 +170,42 @@ for ev, AY in EVRENLER.items():
         E.setdefault('alternatif_dpsiz', {})[m] = (dict(k=r3[0], K=len(r3[2]), carpan=round(1 + r3[1], 3),
                                                         med_v_orani=round(st.median(v[L] / vm[m] for L in r3[2]), 3), havuz=sorted(r3[2]))
                                                    if r3 else dict(ulasilamadi=True))
-        E['bilgi'][m] = dict(tavan_altinda_en_cok_K=len(tavan_alti(dpm[m], [L for L in uygun if cls[L] in TABAKA[m]], v, DP, DP_TAVAN, V_ALT)))
+        E['bilgi'][m] = dict(tavan_altinda_en_cok_K=len(tavan_alti(dpm[m], [L for L in uygun if cls[L] in TABAKA[m] and not (m == 'hitap' and L in KURUCU)], v, DP, DP_TAVAN, V_ALT)))
     AKT = sorted(L for L in AKTOR if L in v and v[L] >= V_ALT)
     E['aktorler_betimleme'] = AKT
     E['evren_betimleme'] = uygun
-    E['birlesik_havuz'] = sorted(set().union(*(set(x['havuz']) for x in E['merkez'].values())))
+    E['birlesik_havuz'] = sorted(set().union(*(set(x['havuz'] or []) for x in E['merkez'].values())))
+    if E['merkez']['hitap'].get('durum') == 'ULAŞILAMADI':
+        E['kalite_olcutu_hitap'] = dict(tuttu=None, not_='havuz kurulamadı'); E['hitap_havuz_ortusme'] = None
+        out[ev] = E; continue
+    kh = E['merkez']['hitap']['kalite']                                 # md. 72m: test hücresi kalite ölçütü
+    E['kalite_olcutu_hitap'] = dict(olcut='|ΔDP| medyanı ≤ 0,10 ve v-2-kat payı ≥ 0,33 (md. 72m)', dDP_med=kh['dDP_med'],
+                                    v_2kat_payi=kh['v_2kat_payi'], tuttu=bool(kh['dDP_med'] <= 0.10 and kh['v_2kat_payi'] >= 0.33))
+    hk = {t for t in HITAP_KEL if (t[0], t[1]) in AY}; hay = {(s_, a_) for s_, a_, w_ in hk}
+    ort = {}
+    for L in E['merkez']['hitap']['havuz']:                             # md. 72g: kalan örtüşme — hitap konumları göstergeden düşülür
+        o = {t for t in kel[L] if t in hk}
+        if o:
+            ort[L] = dict(ortak_kelime=len(o), ortak_ayet=len({(s_, a_) for s_, a_, w_ in kel[L] if (s_, a_) in AY} & hay), v=v[L],
+                          v_dusulmus=len({(s_, a_) for s_, a_, w_ in kel[L] if (s_, a_) in AY and (s_, a_, w_) not in hk}))
+    E['hitap_havuz_ortusme'] = ort
     out[ev] = E
 
-yol = DEPO / 'tablolar/k3_havuz_taslak.json'
-json.dump(out, open(yol, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-for ev in EVRENLER:
-    E = out[ev]
-    print(f'[{ev}] ayet {E["ayet"]} · uygun isim+fiil (v≥20) {E["uygun_isim_fiil_v20"]} · aktör (v≥20) {len(E["aktorler_betimleme"])} · birleşik havuz {len(E["birlesik_havuz"])}')
-    for m, d in E['merkez'].items():
-        print(f'   {m:6s} hedef {d["hedef_K"]:2d} → K = {d["K"]:3d} · adım k = {d["k"]} · çarpan ×{d["carpan"]} · '
-              f'(kademeli DP: k = {E["alternatif_dp_kademeli"][m]["k"]}, K = {E["alternatif_dp_kademeli"][m]["K"]}) · tavan altında en çok {E["bilgi"][m]["tavan_altinda_en_cok_K"]}'
-              f' · DP şartsız: k = {E["alternatif_dpsiz"][m]["k"]}, K = {E["alternatif_dpsiz"][m]["K"]}, ×{E["alternatif_dpsiz"][m]["carpan"]}, med v oranı {E["alternatif_dpsiz"][m]["med_v_orani"]}')
-print('yazıldı:', yol.relative_to(DEPO), 'sha256', hashlib.sha256(open(yol, 'rb').read()).hexdigest())
+if __name__ == '__main__':                                  # runpy ile içe alınınca yazmaz / basmaz (denetim 1 C6)
+    out['_meta']['durum'] = ('DURDU — md. 72m gereği kullanıcıya dönülür, ölçüm yok: ' + ' · '.join(DURUM)) if DURUM else 'tamam'
+    yol = DEPO / 'tablolar/k3_havuz_taslak.json'
+    json.dump(out, open(yol, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    for ev in EVRENLER:
+        E = out[ev]
+        print(f'[{ev}] ayet {E["ayet"]} · uygun isim+fiil (v≥20) {E["uygun_isim_fiil_v20"]} · aktör (v≥20) {len(E["aktorler_betimleme"])} · birleşik havuz {len(E["birlesik_havuz"])}')
+        for m, d in E['merkez'].items():
+            if d.get('durum'):
+                print(f'   {m:6s} hedef {d["hedef_K"]} → ULAŞILAMADI · v_m {d["v_merkez"]} · DP tavanı altında en çok {d["tavan_altinda_en_cok_K"]} · DP şartsız: {E["alternatif_dpsiz"][m]}'); continue
+            print(f'   {m:6s} hedef {d["hedef_K"]:2d} → K = {d["K"]:3d} · adım k = {d["k"]} · çarpan ×{d["carpan"]} · '
+                  f'(kademeli DP: k = {E["alternatif_dp_kademeli"][m]["k"]}, K = {E["alternatif_dp_kademeli"][m]["K"]}) · tavan altında en çok {E["bilgi"][m]["tavan_altinda_en_cok_K"]}'
+                  f' · DP şartsız: k = {E["alternatif_dpsiz"][m]["k"]}, K = {E["alternatif_dpsiz"][m]["K"]}, ×{E["alternatif_dpsiz"][m]["carpan"]}, med v oranı {E["alternatif_dpsiz"][m]["med_v_orani"]}')
+        if E['hitap_havuz_ortusme'] is None: continue
+        print('   hitap kalite ölçütü:', E['kalite_olcutu_hitap'])
+        print('   hitap havuz örtüşmesi:', {L: (d['ortak_kelime'], d['ortak_ayet'], d['v'], d['v_dusulmus']) for L, d in E['hitap_havuz_ortusme'].items()})
+    print('DURUM:', out['_meta']['durum'])
+    print('yazıldı:', yol.relative_to(DEPO), 'sha256', hashlib.sha256(open(yol, 'rb').read()).hexdigest())

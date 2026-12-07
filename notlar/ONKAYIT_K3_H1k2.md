@@ -1,26 +1,31 @@
-# Ön-kayıt — K-3 / H1-k2 birleşik: merkez sırası (lafız, Rab, hitap) üç ölçüde eşleşik rastgele lemmalara göre
+# Ön-kayıt — K-3 / H1-k2 birleşik (Aile 4 · set EK_merkez · aday 1043): merkez sırası (lafız, Rab, hitap) üç ölçüde eşleşik rastgele lemmalara göre
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 1 — TASLAK (2026-12-07, matematikçi). **DONDURULMADI.** Gerçek veride hiçbir K-3 ölçüsü ve H1 istatistiği hesaplanmadı
-(hiçbir merkez, hiçbir havuz lemması için). Sürüm 0 denetimi: `notlar/denetim_okuma_sonu/rapor_K3_onkayit_0.md` — KOŞULLU GEÇER (K1–K6, C1–C16);
-sürüm 1 bu koşulları işler (§16.1 değişiklik listesi). Kullanıcıya bu sürümde soru sorulmadı; yeni kullanıcı kararı yok, md. 71 aynen geçerli.
-Yazılanlar: bu metin; ortak havuz kuralı `betikler/k3_havuz_kural.py`; havuz listesi betiği `betikler/k3_havuz.py` → `tablolar/k3_havuz_taslak.json`
-(yalnız kovaryat: tür, v, lemma DP); ölçüm betiği iskeleti `betikler/k3_olcum.py` (yalnız `--yapay` kipte koşuldu) → `ciktilar/k3/yapay_kalibrasyon.json`;
-üyelik / örtüşme sayımı `betikler/kesif/matematikci/k3_ortusme.py` → `ciktilar/kesif/matematikci/k3_ortusme.json` (ölçü değil).
-**Sıra (md. 66–68 usulü):** sürüm 1 → denetçi kısa teyit → kullanıcıya AÇIK noktalar (§15; önce AÇIK-1 dilbilimciye) → sürüm 2 → gerçek veri yükleyici +
-karıştırılmış gerçek iskelet denemesi (§13.3) → betik denetimi → dondurma (Seviye 3; `tablolar/k3_parmak.json`) → tek koşu (Seviye 3; oturum kotası 1).
-**Etiket:** Ekip masası kartı (K-3, kriptolog) + H1-k2 (kriptolog; md. 59, 60a). **Aile 2 dışı**, ayrı aile (md. 71b; payda kuralı md. 58b).
+**Durum:** SÜRÜM 2 (2026-12-07, matematikçi). **DONDURULMADI. DURDU — §6.1: md. 72b hitap tanımıyla hitap havuzu md. 71l kuralında hedef K = 59'a
+ULAŞAMIYOR (DP tavanı altında en çok 46 ham / 48 tekil) → test hücreleri yapısal olarak kurulamıyor; md. 72m ilkesiyle ölçüm yapılmadan kullanıcıya
+dönülür (AÇIK-S2-1).** Gerçek veride hiçbir K-3 ölçüsü ve H1 istatistiği hesaplanmadı.
+Sürüm 1'in 15 açık noktası ve T-listesi kullanıcı kararıyla kapandı: KARARLAR md. 72a–r (§15). Sürüm 1 denetimi `rapor_K3_onkayit_1.md` GEÇER; kalan C1–C6
+bu sürümde işlendi (§16.1).
+**Adlar (md. 72p):** Aile 4 (payda kuralı md. 58b) · aday seti **EK_merkez** · aday no **1043** (aday kaydı `bulgular/aday_bulgular.json`'a dondurmada girer).
+Yazılanlar: bu metin; hitap modülü `betikler/k3_hitap.py` → `tablolar/k3_hitap_kelimeleri.json` (dondurulacak girdi); ortak havuz kuralı
+`betikler/k3_havuz_kural.py`; havuz betiği `betikler/k3_havuz.py` → `tablolar/k3_havuz_taslak.json` (yalnız kovaryat); ölçüm iskeleti `betikler/k3_olcum.py`
+(yalnız `--yapay`) → `ciktilar/k3/yapay_kalibrasyon.json` (sürüm 1 koşusu), `ciktilar/k3/parmak_sinama.json` (sürüm 2); tanı / üyelik sayımları
+`betikler/kesif/matematikci/k3_ortusme.py`, `k3_hitap_havuz_tani.py` → `ciktilar/kesif/matematikci/` (ölçü değil).
+**Sıra:** AÇIK-S2-1 kararı → (gerekirse sürüm 3) → denetçi: sürüm 2 + M1/M2 isabeti için kör örneklem (`k3_hitap_kelimeleri.json` `M1`, `M2` listeleri) →
+gerçek veri yükleyici + karıştırılmış gerçek iskelet denemesi (§13.3) → betik denetimi → dondurma (Seviye 3) → tek koşu (Seviye 3).
+**Etiket:** Ekip masası kartı (K-3, kriptolog) + H1-k2 (kriptolog; md. 59, 60a). **Aile 4**, Aile 2 dışı (md. 71b, 72p; payda kuralı md. 58b).
 T2'nin 1040 paydasına girmez. Sonuçlar **"Kur'an içi"**dir (md. 53d); kontrol korpusunda tekrarlanmadan "doğrulandı" denmez.
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 53d · 58b · 58c · 59 · 60 (a, b) · 64 · 71 (a, b, g, h, i, j, k, l, m, n, o).
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 53d · 58b · 58c · 59 · 60 (a, b) · 64 · 71 (a, b, g, h, i, j, k, l, m, n, o) · 72 (a–r).
 **Kaynak belgeler:** `notlar/KRIPTOLOG_TUR3_okuma_modelleri_ve_gizli_mesaj_testleri.md` (K-3 kartı, §1.1, §1.3, §3.3) ·
 `notlar/EKIP_MASASI.md` (H1-k2 satırı; KART matematikci-1 ve ek) · `notlar/ONKAYIT_h1_kontrol.md` (§3–§6, §9.4–§9.4b) · `notlar/KESIF_h1_sonrasi.md`.
-**Öncelik kuralı:** Karar defteri bu taslaktan önce gelir. Karar metninde olmayan her seçim ya §15.1'de AÇIK olarak ya da §15.2'de yazarın teknik
-tamamlaması olarak işaretlidir.
+**Öncelik kuralı:** Karar defteri bu metinden önce gelir.
 
-### §0.1 Yazarın teknik tamamlamaları (karar metninde yok; toplu onaya sunulur)
-Karar metninde bulunmayan işlemsel ayrıntılar §15.2'de tek listede (T1–T15). Hiçbiri md. 71'in bir bendini değiştirmez. Sürüm 0'da §4.5'te yazarın kendisinin
-karara bağladığı merkez–havuz örtüşmesi (denetim K4) sürüm 1'de geri alındı ve AÇIK-6 oldu.
+### §0.1 Yazarın teknik tamamlamaları
+T1–T12, T14, T15 kullanıcı onaylı (md. 72r); T13 md. 72q ile ayrı karara bağlandı (§8). Sürüm 2'de eklenen tamamlamalar (karar metninde yok; denetçi okur):
+**T16** M1'de yâ'sız أَيُّهَا'yı izleyen kelime (münâdâ) de hitap kelimesidir (okuyucu kuralının أَيّ sonrası kuralıyla tutarlı; dilbilimci kestirimi 632 kelimeyle
+birebir). **T17** M2'nin "önceki kelime fiil / إِنّ" dışlaması mekanik uygulanamaz (قالَ رَبِّ ve 2:286 ٱكْتَسَبَتْ ۗ رَبَّنَا nidâdır) → md. 72b'nin adını verdiği 2 kelime
+(25:21:12, 35:34:9) sabit liste; yâ'lı رَبِّى dışlaması mekanik (1S sonekinin yüzeyi ى) ve md. 72b'nin 6 ayetiyle birebir (betikte denetim).
 
 ---
 
@@ -49,27 +54,25 @@ Havuz merkezle yalnız tür, v ve DP'de eşleşir; anlam, sözdizimsel işlev ve
 
 ## §2 Aile ve payda (md. 58b, 71b, 71m)
 
-- **Aile:** K-3/H1-k2 ailesi — Aile 2 dışında ayrı aile (aile adı / set adı / aday no kullanıcı verir: §15 AÇIK-15).
+- **Aile:** **Aile 4** (md. 72p) — Aile 2 dışı. Set EK_merkez, aday 1043.
 - **Payda: 3 test** (hitap × ölçü 1, 2, 3). Bonferroni eşiği **0,05/3 = 1/60**. Aileler arası düzeltme yok; raporda aile sayısı ve toplam test
   sayısı yazılır (md. 58b). Betimleme hücreleri (lafız, Rab, aktörler, evren, negatif kontrol, bütün kollar) paydaya girmez.
-- **Çözünürlük:** sıra testinde en küçük p = 1/(K+1). Taslak havuzda hitap K = 61 (ham) / 63 (tekil) → en küçük p = 1/62 ya da 1/64 < 1/60.
-  **Eşiği yalnız r = 0 geçer** (hitap havuzdaki bütün lemmaların kesin üstünde). r = 1 → 2/62 = 0,032 > 1/60. Genel kural: r = 1'in m testli ailede
-  geçmesi için 2/(K+1) ≤ 0,05/m → K ≥ 40m − 1 (m = 3 → 119; m = 2 → 79). Hitabın DP tavanı altındaki en büyük K'sı 62 (ham) / 64 (tekil) → aile
-  2 ya da 3 ölçü olsa da **yalnız r = 0** geçer (kesirli sınama K = 59–64). Bu bir tasarım sonucudur; raporda yazılır.
+- **Çözünürlük (md. 72l: yalnız r = 0 kabul):** sıra testinde en küçük p = 1/(K+1). r = 1'in m testli ailede geçmesi için 2/(K+1) ≤ 0,05/m → K ≥ 40m − 1
+  (m = 3 → 119; m = 2 → 79); r = 0'ın geçmesi için K ≥ 20m − 1 (m = 3 → **59**; m = 2 → 39; m = 1 → 19). Sürüm 1 tanımıyla hitap K = 61 (ham) → yalnız r = 0.
+  **Sürüm 2 (md. 72b tanımı): hitap havuzu en çok K = 46 (ham) / 48 (tekil) → m = 3'te hiçbir sonuç eşiği geçemez (1/47 = 0,0213 > 1/60). §6.1, AÇIK-S2-1.**
 - **Yön zorunlu tek yönlü:** iki yönlü p = 2·min(...) ile en küçük p = 2/62 > 1/60 → iki yönlü test hiçbir sonuçta eşiği geçemez. Her ölçünün
-  yönü önceden yazılır (§5; AÇIK-4b, AÇIK-5).
+  yönü önceden yazılır (§5; md. 72e, 72f).
 
 ## §3 Veri, birim, evren
 
-- **Morfoloji:** `veri/morph.txt` ham (H1 kontrol sürekliliği; `morph_duzeltme.json` uygulanmaz — AÇIK-10). Lemma = bölütün `LEM:` alanı, NFC,
+- **Morfoloji:** `veri/morph.txt` ham (H1 kontrol sürekliliği; `morph_duzeltme.json` ana kolda uygulanmaz, kol 5 betimleme — md. 72k). Lemma = bölütün `LEM:` alanı, NFC,
   tam dizge eşitliği; anahtarlar çapa konumundan (`capa(1,1,2)` lafız, `capa(1,2,3)` Rab, `capa(3,26,2)` Allâhümme), elle yazılmaz.
 - **Sözcük sınıfı (bölüt çoğunluğu):** PN etiketi → PN; `P` ya da PRON, DEM, REL, T, LOC, COND, INTG, NV, ADDR → işlev; `V` → fiil; öteki → isim.
   (`h1_kontrol.py` DISLA_ETIKET kümesi; KART matematikci-1.)
 - **Birim:** kelime (s:a:w). Bir kelimede lemmanın birden çok bölütü tek sayılır. **Ayet-varlık v** = lemmanın en az bir kez geçtiği ayet sayısı.
-- **Ayet evreni (AÇIK-2):** ham 6236 ya da tekil 6133 (`nakarat_katmani.json` nakarat3 `rol_ilk == 'tekrar'` 103 ayet çıkar; esma_h14 'ilk').
-  Üç ölçü, havuz kovaryatları ve null'lar **aynı** evrende hesaplanır. Havuz listesi **ana evrende** kurulur ve bütün kollarda SABİTTİR (öteki evren
-  kolu dahil: lemma listesi aynı, yalnız ölçüm evreni değişir; md. 27(14c) tek etken). `k3_havuz_taslak.json` iki evrenin listelerini bilgi için taşır;
-  donan yalnız seçilen ana evrenin listesidir.
+- **Ayet evreni (md. 72a):** **ham 6236 ana**; tekil 6133 (`nakarat_katmani.json` nakarat3 `rol_ilk == 'tekrar'` 103 ayet çıkar) **kol 1, betimleme** (md. 72i).
+  Üç ölçü, havuz kovaryatları ve null'lar aynı evrende hesaplanır. Havuz listesi **ham evrende** kurulur ve bütün kollarda SABİTTİR (kol 1 dahil: lemma listesi
+  aynı, yalnız ölçüm evreni değişir; md. 27(14c)). `k3_havuz_taslak.json` tekil evrenin listelerini yalnız bilgi için taşır; donan ham listedir.
 - **Mushaf sırası:** evren ayetleri (sûre, ayet) artan sırada; ölçü 3'ün aralıkları bu dizide sayılır (tekil evrende çıkarılan ayetler diziden düşer,
   komşuluk sıkışır).
 
@@ -83,31 +86,36 @@ anlamlı bantla K = 20'ye ulaşılamıyor — PN v ≥ 20 olan 16, en yaygını 
 ### 4.2 Rab (md. 64: `tablolar/rab_gonderge.json` AYNEN)
 **Ana tanım:** tablonun bütün anahtarları = LEM رَبّ taşıyan 975 kelime (betikte assert: tablo anahtarları = morph LEM رَبّ kelimeleri).
 Tablo değiştirilmez (md. 64 (c)); 12:23:17 ve 12:42:13 'tartismali' kalır. Kullanıcının md. 63 okuması ("bunlar efendi") yalnız token karşılığına
-uygulanmıştır; bu ön-kayıtta gönderge kolu olarak yalnız betimlemede görünür (AÇIK-9):
+uygulanmıştır; bu ön-kayıtta gönderge kolu olarak yalnız betimlemede görünür (md. 72j):
 - R-k1: Allah dışı gönderge çıkarılır — tablonun kendi duyarlılık notu: `gonderge2` öncelikli (md. 55o ek: 6:76–78 'iddia'), 'allah' ve 'tartismali'
   dışındakiler (sahte_rab 4, efendi 3, iddia 1 + gonderge2 iddia 3 = 11 kelime) çıkar;
 - R-k2: R-k1 + 'tartismali' 2 kelime de çıkar (iki yönlü duyarlılığın öteki ucu).
 Havuz yalnız ana tanımla kurulur; kollar aynı havuzu kullanır.
 
-### 4.3 Hitap (nidâ kalıbı) — **TANIM DİLBİLİMCİ KARARINA BAĞLI (AÇIK-1)**
-Taslak (okuyucu kuralı, `sunum/okuyucu/uret.py` `hitap_kelimeleri`; EKIP_MASASI okuyucu site açık maddesi (1)):
-(i) morph'ta VOC bölütü taşıyan her kelime; (ii) o kelimede أَيّ varsa sonraki kelime (münâdâ: ٱلنَّاسُ, ٱلَّذِينَ …); (iii) VOC + بُنَىّ ve sonraki kelimenin
-lemması آدَم ise o da (يَٰبَنِىٓ ءَادَمَ). Morph'ta VOC: 361 önek (يَا) + 5 sonek (اللَّهُمَّ'in mîm'i) = 366 bölüt.
-Bilinen sınırlar: harfsiz nidâ (ör. رَبَّنَا) VOC'ta yok → kalıp eksik; 5 Allâhümme kelimesi (i) ile kalıba giriyor; يَٰرَبِّ türü kelimeler hem hitap
-hem Rab kelimesidir (merkezler örtüşür). **Tekil evrende kalıbın kurucu lemması أَيّ kural gereği hitap havuzuna giriyor** (184 kelimesinin
-144'ü hitap kelimesi; ham evrende DP / v bandı dışında kalıyor) — AÇIK-6. Ayet göstergesi H = en az bir hitap kelimesi var. Taslak değerler: n 515 kelime, v 363 (ham) / 362 (tekil).
-**Hitap tanımı değişirse havuz yeniden üretilir** (v ve DP değişir); havuz listesi dondurmadan önce son tanımla üretilir.
+### 4.3 Hitap (nidâ kalıbı) — md. 72b, tanım (d)
+Tek mekanik tanım `betikler/k3_hitap.py` (`hitap_kumeleri`); donmuş liste `tablolar/k3_hitap_kelimeleri.json` (`kelimeler`, ayrıca `O`, `M1`, `M2`, `M2_disi`).
+`k3_havuz.py` listeyi okur ve modülün çıktısıyla birebir olduğunu denetler (tutmazsa durur).
+- **O — okuyucu kuralı:** VOC bölütlü kelime; o kelimede أَيّ varsa sonraki kelime (münâdâ); VOC + بُنَىّ ve sonraki kelimenin gövde lemması آدَم ise o da.
+  Allâhümme'nin 5 kelimesi (VOC soneki) içeride. `sunum/okuyucu/uret.py` `hitap_kelimeleri` ile ham morph'ta **birebir aynı** (515 / 515; fark 0).
+- **M1 — yâ'sız أَيُّهَا:** VOC'suz kelime; N bölütü LEM أَيّ + ACC; ATT|SUFF (ه) bölütü; ardındaki münâdâ da (T16). 10 ayet (4:133, 12:46, 12:70, 15:57, 24:31,
+  36:59, 39:64, 51:31, 55:31, 56:51), 20 kelime.
+- **M2 — harfsiz Rab nidâsı:** VOC'suz kelime; N bölütü LEM رَبّ + ACC; PRON|SUFF 1P ya da 1S. Aday 105 kelime; dışarıda: yâ'lı رَبِّى 6 (5:72, 5:117, 6:15, 19:47,
+  19:48, 72:20; mekanik) ve i'râb 2 (25:21, 35:34; sabit liste, T17). M2 = **97 kelime / 89 ayet**.
+- **Toplam: 632 kelime / 459 ayet** (O 515 / 363; dilbilimci kestirimiyle birebir). Tekil evrende 458 ayet.
+- **Merkez–merkez örtüşmesi:** hitap ile Rab'ın ortak kelimesi **99** (O'daki 2 يَٰرَبِّ türü + M2'nin 97'si). Rab ve hitap ayrı merkezlerdir; ortak kelimeler ikisinin
+  göstergesinde de bulunur (havuzu etkilemez; Rab havuz dışıdır). Rab yalnız betimleme olduğundan aile içi çifte sayım yoktur; raporda yazılır.
+- **El kalıntısı** (12:29, 12:101, 3:26 مَٰلِكَ, 39:46 فَاطِرَ, 44:18; ≈ 5–8 kelime) ana tanıma girmez; yalnız betimleme notu (md. 72b).
+- **İsabet:** M1 / M2 kural isabeti dondurmadan önce denetçinin kör örneklemiyle sınanır (md. 72b); örneklem çerçevesi json'daki `M1` ve `M2` listeleri.
 
 ### 4.4 Aktörler (md. 71o)
 `tablolar/aktor_tablosu.json` 61 anahtarından evrende v ≥ 20 olan 16 lemma. Yalnız betimleme; kendi havuzları kurulmaz (§9.3).
 
-### 4.5 Havuz dışı lemmalar (her merkezde)
-Lafız, Allâhümme, Rab, 72 esmâ lemması (`esma_suzgec` eşleme mantığı: `esma_listesi.json` + iskelet eşlemesi), 61 aktör, PN ve işlev sınıfı.
-**Merkez–havuz kelime örtüşmesi (denetim K4; AÇIK-6):** hitap kelimelerinin lemmaları arasında havuza giren 8 (ham) / 9 (tekil) lemma var
-(`k3_ortusme.json`; ortak kelime / ortak ayet / v): قَوْم 49 / 75 / 347 · ناس 20 / 31 / 225 · ذُو 7 / 12 / 147 · رَسُول 3 / 32 / 292 (tekil 288) · سَماء 1 / 14 / 297 ·
-كافِر 1 / 21 / 152 · نار 1 / 8 / 138 · نَفْس 1 / 19 / 268; tekilde ayrıca **أَيّ 144 / 144 / 184**. Bu lemmalarda havuz göstergesi kısmen merkezin göstergesidir
-→ §7'deki değiştirilebilirlik varsayımı kurgu gereği bozuk. Lafız ve Rab havuzlarında örtüşme yok. Nasıl ele alınacağı AÇIK-6'dır (sürüm 0'daki
-"kural seçen lemma elle çıkarılmaz" kararı geri alındı).
+### 4.5 Havuz dışı lemmalar ve merkez–havuz örtüşmesi (md. 72g)
+Her merkezde: lafız, Allâhümme, Rab, 72 esmâ lemması, 61 aktör, PN ve işlev sınıfı. **Hitap havuzunda ayrıca kalıbın kurucu lemmaları أَيّ ve بُنَىّ**
+(آدَم zaten aktör). Kalan örtüşmede (havuz lemmasının bazı kelimeleri hitap kelimesi) **ölçümde** hitap kelime konumları havuz lemmasının göstergesinden
+düşülür (ayet lemmayı başka bir kelimesiyle hâlâ taşıyorsa gösterge 1 kalır; ölçü 2'deki işlemin simetriği); **havuz üyeliği özgün kovaryatlarla** (v, DP)
+kurulur (denetim 1 not 1). Örtüşme tablosu (lemma, ortak kelime, ortak ayet, v, düşülmüş v) `k3_havuz_taslak.json` `hitap_havuz_ortusme`'ye yazılır.
+Sürüm 2 durumu: hitap havuzu kurulamadığı için tablo boş (§6.1); seçenek havuzlarındaki örtüşmeler AÇIK-S2-1'de.
 
 ## §5 Üç ölçünün işlemsel tanımı
 
@@ -119,7 +127,9 @@ standartlaştırılır (P çekim; §11); sıra testi T'ler arasındadır (§7).
 - V = Σ_s n_s (p_s − p̄)² / Σ_s n_s; p_s = y'nin sûre s'deki payı, n_s sûrenin evrendeki ayet sayısı, p̄ = Σy / N (esma_h14 `_h1_stat` aynen).
 - Null: **15 tabaka** (mora bandı 5 × sûre içi konum üçlüğü 3; esma_h14 `TABAKA15`) içinde ayet permütasyonu (`tabakali_perm`/`uygula` aynen);
   μ₀, sd₀ (ddof = 0) P çekimden.
-- **Ana T1 = c² = (V − μ₀) / p̄²** (AÇIK-3; sûreler arası oran türdeşsizliğinin kare değişim katsayısı; rastgele seyreltmede değişmez).
+- **Ana T1 = c² = (V − μ₀) / p̄²** (md. 72c; sûreler arası oran türdeşsizliğinin kare değişim katsayısı). c² rastgele seyreltmede (thinning) kuramsal olarak
+  değişmez; ama yapay kalibrasyonda yalnız v'de eşleşmiş havuzla üst uçta liberaldi (eşikte 0,062). Nominal düzeyi **c² + DP eşleşmesi birlikte** sağlıyor
+  (0,011; §12) — gerekçe yalnız c² değil, ikisinin birleşimidir (denetim 1 not 3).
   Betimleme: ρ̂ = (V − μ₀)/(p̄(1 − p̄)) (H1 kontrol ölçüsü) ve z = (V − μ₀)/sd₀.
 - Yön: **üst** (merkez, eşleşik lemmalardan daha çok sûre-yığılması).
 - Gerekçe (KART matematikci-1 §1): sabit c²'de ρ̂ ≈ c² p̄/(1 − p̄) → ρ̂ sıklıkla mekanik büyür; havuz merkezden 2,5 kat seyrek (hitap medyan v oranı 0,41)
@@ -127,24 +137,24 @@ standartlaştırılır (P çekim; §11); sıra testi T'ler arasındadır (§7).
 
 ### 5.2 Ölçü 2 — derece-düzeltilmiş birlikte-geçiş merkezliliği
 - Komşu evreni: içerik lemmaları (isim, fiil, PN; işlev hariç).
-- **Tanım ve null AÇIK-4a'dır** (aşağıdaki taslak tanım (a); K-3 kartı ve KART matematikci-1 "konfigürasyon modeli" önermişti).
+- **Tanım (md. 72d):** taslak tanım; konfigürasyon modeli seçilmedi.
 - Ayet × lemma varlık matrisi C'; **merkezin kendi kelimeleri çıkarılır** (lemma merkezde kendi sütunu; hitapta hitap kelimelerinin lemmaları
   yalnız o kelime konumlarında; Rab'da LEM رَبّ kelimeleri).
 - D = merkezin ayetlerinde (y = 1) geçen farklı komşu lemma sayısı (derece; ayet içi birlikte-geçiş ağında merkezin komşu sayısı).
 - Null: y'nin **hücre içi permütasyonu**, hücre = sûre × uzunluk üçlüğü; uzunluk = ayetin merkez kelimeleri çıkarılmış içerik token sayısı;
   üçlük kesimleri evrenin bütün ayetlerinin içerik token sayısının 1/3 ve 2/3 nicelikleri (merkezden bağımsız, bir kez). Null, merkezin sûre
   dağılımını ve ayet uzunluğu profilini korur → ölçü 2, ölçü 1'den ve uzunluk etkisinden ayrışık.
-- **Ana T2 = log(D / ort D_null)**; betimleme z2. Yön: **AÇIK-4b** (eğilim üst: merkez daha çok farklı bağlamda).
+- **Ana T2 = log(D / ort D_null)**; betimleme z2. Yön **üst** (md. 72e).
 
 ### 5.3 Ölçü 3 — aralık kümelenmesi
 - y = 1 ayetlerinin evren dizisindeki konumları; **yalnız aynı sûre içindeki** ardışık çiftlerin aralıkları g (ayet; g ≥ 1); sûre sınırını aşan aralık sayılmaz.
 - Ḡ = ortalama log g. Null: **sûre içi permütasyon** (her sûrede gösterge sayısı sabit, konumlar düzgün rastgele; `tabakali_perm` tabaka = sûre).
 - **Ana T3 = ort Ḡ_null − Ḡ** (= geometrik ortalama aralığın null'a oranının logu; büyük = daha kümeli). Betimleme z3 ve kriptolog kartındaki
-  Weibull β (Altmann 2009; küresel Poisson null) (AÇIK-5).
+  Weibull β (Altmann 2009; küresel Poisson null) (md. 72f).
 - Sûre içi aralık sayısı < 5 ise T3 tanımsız (NaN): havuz lemması o ölçünün K'sından düşer; merkez tanımsızsa hücre "koşulamadı".
 - Yön: **üst** (daha kümeli). Sûre sayıları sabit tutulduğu için ölçü 3, ölçü 1'in yerel ölçekteki yinelemesi değildir.
 
-### 5.4 Lafız dışlaması (md. 37, 60a) — her ölçüde nasıl uygulanır (AÇIK-7)
+### 5.4 Lafız dışlaması (md. 37, 60a, 72h) — her ölçüde nasıl uygulanır
 Ana kolda **hiçbir ölçüde dışlama yok** (lafız merkezi dışlamalı tanımlanamaz; md. 60a dışlamanın sırayı değiştirdiğini gösterdi). Dışlamalı kol
 (Rab, hitap, havuz, aktörler; lafız hariç): evren = lafız geçmeyen ayetler (¬A), yeniden numaralanmış dizi. Ölçü 1: p_s, n_s, tabaka ¬A ayetleri
 üzerinde (H1 kontrolünden fark: orada A ayetleri sıfır olarak permütasyonda kalıyordu; burada evrenden çıkar); ölçü 2: komşu evreninden lafız
@@ -153,34 +163,47 @@ Ana kolda **hiçbir ölçüde dışlama yok** (lafız merkezi dışlamalı tanı
 ## §6 Havuz kuralı (md. 71i, j, l, m, n) — `betikler/k3_havuz.py`
 
 - **Tür şartı hiç gevşemez:** lafız → isim (md. 71n), Rab → isim, hitap → isim + fiil.
-- **Evren:** isim + fiil, evrende v ≥ 20, §4.5 dışlamaları.
+- **Evren:** isim + fiil, **ham 6236 ayet evreninde** v ≥ 20 (md. 72a), §4.5 dışlamaları (hitapta kurucu lemmalar dahil, md. 72g).
 - **DP:** lemma düzeyi Gries DP = ½ Σ_s |o_s − e_s| (o_s: lemmanın kelimelerinin sûre payı; e_s: evrendeki bütün kelimelerin sûre payı; 114 sûre).
   Merkez DP'si merkezin kelime kümesinden (hitapta hitap kelimeleri). |DP_X − DP_m| ≤ **0,10 sabit tavan** (md. 71l). `kok_profil.json` okunmaz.
 - **Tek tanım:** `betikler/k3_havuz_kural.py` `adim_havuz` (k3_havuz.py ve k3_olcum.py yapay kipi ortak kullanır; hedefe ulaşılamazsa None → `k3_havuz.py`
-  durur, sessiz kısmi liste yazılmaz). Gerçek kip havuzu yalnız donmuş `tablolar/k3_havuz.json`'dan (SHA ile) okur.
+  hedefe ulaşamayan merkez json'a `durum: ULAŞILAMADI` + DP tavanı altındaki en büyük K ile yazılır, liste yazılmaz; `_meta.durum` DURDU olur). Gerçek kip havuzu yalnız donmuş `tablolar/k3_havuz.json`'dan (SHA ile) okur.
 - **Genişletme:** adım k = 0, 1, 2, …: t_v = 0,25·1,25^k; v bandı log-simetrik v_m/(1 + t_v) ≤ v_X ≤ v_m·(1 + t_v). **Durma:** K ≥ hedef olan ilk k;
   havuz = o adımda banttaki **bütün** lemmalar (K hedefi aşabilir). Hedef: lafız 20, Rab 20, hitap 59 (md. 71j, m).
-- Taslak sonuçlar (`tablolar/k3_havuz_taslak.json`, sha256 b043f518…; hitap tanımı taslak, AÇIK-1):
+- **Sürüm 2 sonuçları** (`tablolar/k3_havuz_taslak.json`, sha256 fa7ff8ab…; hitap md. 72b; ana evren ham):
 
 | Evren | Merkez | v_m | Adım k | Çarpan (1+t_v) | v bandı | K | Medyan v oranı | v'si 2 kat içinde | Tavan altında en çok |
 |---|---|---|---|---|---|---|---|---|---|
-| ham 6236 | lafız | 1821 | 18 | ×14,9 | 123–27092 | 25 | 0,127 | 0 | 31 |
+| **ham 6236 (ana)** | lafız | 1821 | 18 | ×14,9 | 123–27092 | 25 | 0,127 | 0 | 31 |
 | | Rab | 866 | 14 | ×6,7 | 130–5788 | 23 | 0,271 | 2 | 27 |
-| | hitap | 363 | 13 | ×5,5 | 66–2013 | **61** | 0,405 | 22 | 62 |
-| tekil 6133 | lafız | 1811 | 18 | ×14,9 | 122–26943 | 25 | 0,128 | 0 | 31 |
+| | **hitap** | **459** | — | — | — | **ULAŞILAMADI** | — | — | **46** |
+| tekil 6133 (kol 1, bilgi) | lafız | 1811 | 18 | ×14,9 | 122–26943 | 25 | 0,128 | 0 | 31 |
 | | Rab | 822 | 15 | ×8,1 | 102–6662 | 22 | 0,283 | 2 | 22 |
-| | hitap | 362 | 13 | ×5,5 | 66–2008 | **63** | 0,417 | 24 | 64 |
+| | hitap | 458 | — | — | — | ULAŞILAMADI | — | — | 48 |
 
-  Okuma: K ≥ 59'a ulaşıldığı adımda hitap havuzu "v ≥ 66 ve |ΔDP| ≤ 0,10 olan bütün isim + fiil"e neredeyse eşittir (61/62, 63/64); v bandının üst ucu
-  bağlayıcı değildir. Lafız ve Rab havuzları merkezden 4–8 kat seyrektir ("eşleşme zayıf"). Tekil evrende Rab tavan altındaki bütün adayları kullanır (22/22).
-  DP şartını kademeli okuma (t_dp = min(0,05·1,25^k; 0,10)) aynı k ve K'yı verdi (`alternatif_dp_kademeli`). Bu eşitlik **yapı gereğidir, kanıt değildir**:
-  kademeli tavan k ≥ 4'te 0,10'a ulaşır, bütün merkezler k ≥ 13'te duruyor. Ayrı karar gerekmez.
+### 6.1 DURMA — hitap havuzu md. 72b tanımıyla kurulamıyor (sürüm 2; ölçüm yok)
+md. 71l kuralında (tür isim + fiil, v ≥ 20, |ΔDP| ≤ 0,10, v bandı genişler) hitap havuzu en çok **46 (ham) / 48 (tekil)** lemmaya ulaşır; hedef 59
+(md. 71m). K = 46'da en küçük p 1/47 = 0,0213 > 1/60 → üç testin hiçbiri yapısal olarak eşiği geçemez. md. 72m ilkesi (kalite tutmazsa ölçümsüz kullanıcıya
+dönülür) burada daha temel bir koşulda işler: **kalite ölçütü hesaplanamadı (havuz yok); karar kullanıcıya (AÇIK-S2-1).**
+**Tanı** (`betikler/kesif/matematikci/k3_hitap_havuz_tani.py` → `ciktilar/kesif/matematikci/k3_hitap_havuz_tani.json`; yalnız kovaryat; merkez DP'si yazılmadı):
+
+| Hitap tanımı (ham) | v_m | K (hedef 59) | Tavan altında en çok | K = 59 için gereken en küçük DP tavanı |
+|---|---|---|---|---|
+| O (okuyucu; sürüm 1) | 363 | 61 (k 13) | 62 | 0,10 |
+| O + M1 | 373 | 59 (k 14) | 59 | 0,10 |
+| O + M2 | 449 | ulaşılamaz | 50 | 0,12 |
+| **O + M1 + M2 (md. 72b)** | 459 | **ulaşılamaz** | **46** | **0,13** |
+
+Kurucu lemma dışlaması (md. 72g) sonucu değiştirmiyor (ham'da aynı sayılar). Nedeni **M2**: harfsiz Rab nidâsı (97 kelime) hitabın sûre dağılımını (DP) belirli
+sûrelere kaydırıyor; DP'si 0,10 içinde kalan isim + fiil lemma sayısı 46'ya iniyor. Tekil evrende tablo aynı yönde (50 / 48; O + M1 59).
+
 - **Kullanıcının md. 71'de gördüğü sayılarla fark (denetim C1).** md. 71m'deki "kestirim ×5,1, K ≥ 59" ve KART ek tablosundaki R4 sütunu (hitap ×5,1 / K 59;
   lafız ×12,7 / 20; Rab ×6,1 / 20) **"en yakın K"** hesabından geldi: tavan altındaki lemmalar |log v oranı|'na göre sıralanıp ilk K alındı ve "çarpan" o K'ıncı
   lemmanın v oranıydı. Bu taslak md. 71l'nin metnini uygular (adım bandı, durma adımındaki bandın bütün üyeleri): hitap ×5,55 / K 61–63, lafız ×14,9 / 25,
   Rab ×6,7 / 23 (tekil ×8,1 / 22). Kural kararı değişmedi; sayıların kaynağı farklıydı.
-- **Test hücresi kalite ölçütü (KART ek; AÇIK-12):** "|ΔDP| medyanı ≤ 0,10 ve havuzun ≥ %33'ü v'de 2 kat içinde". Taslak hitap: |ΔDP| medyanı 0,050 / 0,052;
-  2 kat içi 22/61 = %36 (ham), 24/63 = %38 (tekil) — eşiğe yakın; AÇIK-1 ya da AÇIK-6 seçimi düşürebilir.
+- **Test hücresi kalite ölçütü (md. 72m):** havuzun |ΔDP| medyanı ≤ 0,10 ve havuzun ≥ %33'ü v'de merkezin 2 katı içinde; son tanımla üretilen havuzda tutmazsa
+  ölçüm yapılmadan kullanıcıya dönülür. Betik `kalite_olcutu_hitap` alanına yazar. **Sürüm 2: havuz kurulamadığı için hesaplanmadı (§6.1).** Seçenek havuzlarında
+  (AÇIK-S2-1) tutuyor: 72b + DP ≤ 0,13 → %36,1 / 0,069; O + M1 → %39 / 0,054; 72b tavan altı 46 → %47,8 / 0,048.
 - Havuz listesi + betik SHA'sı dondurmada parmak dosyasına girer; donmadan sonra liste değişirse sapma (§14).
 
 ## §7 Null ve p tanımı (sıra testi)
@@ -191,7 +214,7 @@ Ana kolda **hiçbir ölçüde dışlama yok** (lafız merkezi dışlamalı tanı
 - Null hipotezi (her test için): hitabın T'si ile havuz lemmalarının T'leri değiştirilebilir (merkez, kovaryatları eşleşmiş bir rastgele lemmadan
   farksız). Her T'nin içindeki permütasyon null'u yalnız standartlaştırma içindir; p onlardan alınmaz.
 - **K_eff < 59** (tanımsız T'lerle havuz küçülürse; ham K = 61'de 3 NaN yeter): en küçük p > 1/60 → test yapısal olarak geçemez. Hücre
-  **"koşulamadı"** diye raporlanır; "desteklenmedi" denmez. Aynı kural AÇIK-6 (c) gibi havuzu küçülten seçeneklerde de geçerlidir.
+  **"koşulamadı"** diye raporlanır; "desteklenmedi" denmez. Havuzun ölçümden önce hedefe ulaşamaması ayrı durumdur (§6.1: ölçüm yok, kullanıcıya dönülür).
 - Monte Carlo: her T, P çekimlik kendi null'undan; MC hatası raporlanır (yapayda MC sd / lemmalar arası sd ≈ %3–7 (P = 300); P = 2000'de ≈ %1–3).
 
 ## §8 Karar kuralı ve hüküm dili (md. 66p örnek alındı)
@@ -200,9 +223,9 @@ Ana kolda **hiçbir ölçüde dışlama yok** (lafız merkezi dışlamalı tanı
 - Hüküm cümleleri (ölçü i için):
   - geçerse: "Hitap, [ölçü i adı]'nda tür, ayet-varlık ve DP bakımından eşleştirilmiş K lemmanın hepsinden yüksek (Kur'an içi; kontrol korpusunda sınanmadı)."
   - geçmezse: "Hitap, [ölçü i adı]'nda eşleşik rastgele lemmalardan ayırt edilemedi." ("Eşdeğer", "merkez değil" denmez.)
-- **Kırılgan (md. 27(14), 28g; 66p):** ana kol geçip bir **duyarlılık** kolunda (AÇIK-8) eşik kaybolursa ya da T_m − medyan(T_havuz) işaret
-  değiştirirse "kırılgan". Betimleme kolları tetiklemez. md. 28g'nin ikinci cümlesi ("ana analizde geçemeyip bir kolda geçen sonuç da kırılgan") **uygulanmaz** — bu U08'e özgü
-  karardı (md. 66u C2); K-3'e taşınması toplu onaya sunulur (§15.2 T13).
+- **Kırılgan (md. 72i, 72q):** md. 72i ile **hiçbir kol "kırılgan" etiketini tetiklemez**; bütün kollar (kol 1 tekil evren, kol 5 morfoloji düzeltme dahil) yalnız
+  betimleme. md. 28g ("ana analizde geçemeyip bir kolda geçen sonuç da kırılgan") ilke olarak **aynen geçerlidir** (U08'in md. 66u C2 kararı Aile 4'e taşınmadı,
+  md. 72q), ama 72i yüzünden bu ön-kayıtta pratik etkisi yoktur; kullanıcı ikisinin de kalmasını seçti (72q (a)). Sonuç: ana kol geçmezse hüküm "desteklenmedi".
 - **Lafız, Rab:** hüküm cümlesi YOK. Rapor satırı: "betimleme, eşleşme zayıf (medyan v oranı …); sıra r / K; [ölçü 1:] doğrulayıcı değil".
 - **Etki büyüklüğü (her hücre):** Δ = T_m − medyan(T_havuz); standart etki (T_m − ort)/sd(havuz); merkezin havuz içindeki yüzdelik sırası.
   **%95 GA:** Δ için havuz lemmaları üzerinden 2.000 bootstrap (yüzdelik; tohum §11). Raporda etki + GA + p (+ eşik) birlikte; "anlamlı" tek başına kullanılmaz.
@@ -214,23 +237,23 @@ Ana kolda **hiçbir ölçüde dışlama yok** (lafız merkezi dışlamalı tanı
 1. **Merkez × ölçü tablosu (kol 0):** her merkez (hitap, lafız, Rab) için T_m, havuz medyanı ve çeyrekler arası, r / K, p (lafız/Rab "betimleme"), Δ ve GA,
    havuz kalite satırı (medyan v oranı, 2 kat içinde sayısı, |ΔDP| medyanı).
 2. **Evren görünümü (K-3'ün okuyucu katmanı):** evrendeki bütün isim + fiil (v ≥ 20) lemmaların T dağılımı; merkezlerin ve aktörlerin bu dağılımdaki yüzdelik
-   sırası. p yok (AÇIK-13).
+   sırası. p yok (md. 72n).
 3. **Aktörler (16):** T değerleri ve evren yüzdeliği; kendi havuzları yok, p yok.
-4. **Negatif kontrol (kriptolog K-3 (3)):** v ≥ 20 işlev lemmalarının T değerleri (ölçü sözcüğün anlamını mı ölçüyor sorusu); p yok (AÇIK-13).
+4. **Negatif kontrol (kriptolog K-3 (3)):** v ≥ 20 işlev lemmalarının T değerleri (ölçü sözcüğün anlamını mı ölçüyor sorusu); p yok (md. 72n).
 5. **Regresyon kolu (H1-k2'nin özgün önerisi; H1 kontrol kol 5 emsali):** evrende T ~ log v + log(n/v) + sınıf (isim/fiil), ağırlıksız EKK;
-   merkezin artığının birini-dışarıda-bırak artıkları içindeki sırası; p_reg betimleme (AÇIK-14). Lafız ve Rab dışdeğerlemedir (destek yok) → raporda yazılır.
+   merkezin artığının birini-dışarıda-bırak artıkları içindeki sırası; p_reg betimleme (md. 72o). Lafız ve Rab dışdeğerlemedir (destek yok) → raporda yazılır.
 6. **Kollar (numaralı; tohumda `kol`; md. 27(14c) tek etkenli, çaprazlanmaz; havuz bütün kollarda ana listedir):**
 
 | Kol | Değişen tek etken | Statü |
 |---|---|---|
-| 0 | — (ana) | hitap: test; öteki merkezler betimleme |
-| 1 | öteki ayet evreni (AÇIK-2) | duyarlılık (AÇIK-8 seçimine göre) |
-| 2 | lafız dışlaması (§5.4; lafız merkezi bu kolda yok) | betimleme (AÇIK-7) |
-| 3 | Rab R-k1 (yalnız Rab merkezi) | betimleme |
-| 4 | Rab R-k2 (yalnız Rab merkezi) | betimleme |
-| 5 | morfoloji düzeltme katmanı (AÇIK-10 (b) ya da AÇIK-8 (b) seçilirse) | — |
-| 6 | ölçü 1'de DP şartsız havuz (yalnız AÇIK-3 (b) seçilirse; o zaman ana olur, kol 0 DP'li havuz betimleme) | — |
+| 0 | — (ana: ham evren, ham morph) | hitap: test; öteki merkezler betimleme |
+| 1 | tekil 6133 evreni (md. 72a) | betimleme (md. 72i) |
+| 2 | lafız dışlaması (§5.4; lafız merkezi bu kolda yok) | betimleme (md. 72h) |
+| 3 | Rab R-k1 (yalnız Rab merkezi) | betimleme (md. 72j) |
+| 4 | Rab R-k2 (yalnız Rab merkezi) | betimleme (md. 72j) |
+| 5 | morfoloji düzeltme katmanı | betimleme (md. 72k, 72i) |
 
+   (Sürüm 1'deki kol 6 — ölçü 1'de DP şartsız havuz — md. 72c ile düştü.)
    Ölçü varyantları (ρ̂, z1, z2, z3, Weibull β) mevcut kolun çekimlerinden türer, numara almaz (U08 66r S2-1 emsali).
 7. Kol başına NaN (tanımsız T) sayısı ve K_eff raporlanır.
 
@@ -261,7 +284,9 @@ Ortak adlar (hitap, ham): آيَة أَمْر إِلٰه بَعْد جَنَّة
 ناس نَفْس يَوْم. Rab (ham): lafız listesi − إِلٰه ve ظالِم. **ناس üç merkezin de havuzunda** (Rab'da yalnız ham evrende) ve H1 kontrolünde Rab'ın üstündeki tek
 kontrol olduğu biliniyor.
 → **Hitap × ölçü 1 hücresi "körlük kısmen bozuk"** etiketi taşır: hücrenin havuz lemmalarının ~%43'ünün yakın akraba ölçüdeki sırası, ölçü 1 standardı
-seçilirken (AÇIK-3: c² ↔ ρ̂) depodaydı. AÇIK-3 sorulurken kullanıcıya bu not gösterilir. Yazar bu değerleri okumadı (bkz. 10.5); seçim yalnız yapay
+seçilirken (md. 72c: c² ↔ ρ̂) depodaydı; not kullanıcıya AÇIK-3 sorusunda gösterildi. **Sürüm 2:** yukarıdaki hitap sayıları sürüm 1 havuzuna (okuyucu kuralı)
+aittir; md. 72b havuzu kurulamadığı için (§6.1) yeniden sayılmadı. Seçilecek havuzla (AÇIK-S2-1) kesişim yeniden sayılır (yalnız adlar). Lafız ve Rab satırları
+değişmedi (havuzları aynı). Yazar bu değerleri okumadı (bkz. 10.5); seçim yalnız yapay
 kalibrasyona dayanır.
 
 **10.3 Kriptolog §3.3:** envanter sırasında VOC bölüt sayısı (366), defter alanlarının doluluk sayıları, `ar_saf` tek-harf sıklıkları, `fs`, `ilt_yon`, `edim`
@@ -274,7 +299,8 @@ DP ölçü 1'in yakın akrabasıdır: havuz kuralı merkez DP'sini (eşleştirme
 
 **10.5 Bu taslağın yazarı (2026-12-07):** KARARLAR md. 53d, 58–71 (U08 koşu sonuçları md. 70 dahil; K-3 ile ilgisiz), ONKAYIT_h1_kontrol, KESIF, kriptolog raporu
 §0–§1.3 ve §3, EKIP_MASASI okundu. `k3_havuz.py` koşuldu; ekrana yalnız havuz büyüklükleri, adım sayıları, v bandı, medyan v oranı, 2 kat içinde sayısı,
-sınıf dağılımı ve tek bir üyelik sorgusu (ناس hitap havuzunda: evet) düştü. Sürüm 1'de (2026-12-07): `ciktilar/h1_kontrol.json`'dan
+sınıf dağılımı ve tek bir üyelik sorgusu (ناس hitap havuzunda: evet) düştü. Sürüm 2'de: `k3_ortusme.py` yeniden koştu (h1_kontrol.json'dan yine yalnız anahtarlar); `k3_hitap_havuz_tani.py` yalnız kovaryat (v, |ΔDP| eşikleri, K); merkez DP'si
+yazılmadı / basılmadı. Sürüm 1'de (2026-12-07): `ciktilar/h1_kontrol.json`'dan
 yalnız `ana.lemmalar` anahtarları okundu (değerler okunmadan nesne silindi); havuzlarla ad kesişimi ve merkez–havuz kelime / ayet örtüşmesi (kovaryat) sayıldı. Merkez DP'leri ekrana / dosyaya yazılmadı. Gerçek veride hiçbir K-3 ölçüsü,
 H1 istatistiği, `kok_profil.json` alanı okunmadı / hesaplanmadı. `k3_olcum.py` yalnız sentetik derlemde koştu (Kur'an verisi okumaz).
 
@@ -293,13 +319,18 @@ H1 istatistiği, `kok_profil.json` alanı okunmadı / hesaplanmadı. `k3_olcum.p
 
 ## §12 Yapay kalibrasyon (`ciktilar/k3/yapay_kalibrasyon.json`; sürüm 1 koşusu)
 
+**Sürüm 2 notu:** sentetik kalibrasyonun yapısı değişmedi (md. 72 kararları sentetik derlemi, ölçüleri ve havuz kuralını değiştirmez; md. 72c sürüm 1'deki ana
+seçeneği onayladı) → yeniden koşulmadı; json'daki `betik_sha` sürüm 1 betiğinindir. Sürüm 2'de değişen `parmak_sinama` ayrı koşuldu → `ciktilar/k3/parmak_sinama.json`
+(15 vaka, beklenenle uyumlu). md. 72b'nin kalıp merkezi, hitap–Rab ortak kelimeleri ve örtüşme düşmesi sentetikte yok → §13.3 karıştırılmış gerçek iskelet denemesi.
+
+
 Yalnız sentetik derlem (Kur'an verisi okunmadı): **12 derlem** × ~6.200 ayet, 114 "sûre", 3.000 lemma; lemma oranı = Zipf taban × sûre çarpanı Gamma(a_l) ×
 blok çarpanı Gamma(b_l) (ortalama blok 6 ayet); a_l, b_l sıklıktan **bağımsız** → null altında merkez ile havuz değiştirilebilir. Her derlemde v ≥ 20 olan her lemma
 (387–449; toplam 4.975) bir kez merkez sayıldı; havuz §6 kuralıyla (ortak modül; hedef 59, DP tavanı 0,10) kuruldu; **252 merkezde havuz kurulamadı** (DP tavanı altında
 K = 59'a ulaşılamadı; derlem başına 17–33) → kalibrasyon 4.723 merkezle (seçilim: havuzu kurulabilen merkezler). P = 300. Her merkez için v, k, çarpan, medyan v oranı,
 v-2-kat payı, iki havuzdaki p'ler json'da (`merkezler`). Gruplar: "üst uç" = havuz medyan v oranı ≤ 0,6 (n = 274; gerçek hitap 0,41, lafız 0,13, Rab 0,27);
 "hitap benzeri" = medyan v oranı 0,3–0,5 ve çarpan ≥ ×4 (n = 46). GA Wilson %95. Sentetik en yüksek v ≈ 700: lafız / Rab'ın aşırı ucu **sınanmadı**.
-Merkez–havuz kelime örtüşmesi (AÇIK-6) ve kalıp merkez modellenmedi.
+Merkez–havuz kelime örtüşmesi (md. 72g) ve kalıp merkez modellenmedi.
 
 **Null altında ret oranı** (nominal 0,05 ve eşik 1/60 = 0,0167):
 
@@ -311,7 +342,7 @@ Merkez–havuz kelime örtüşmesi (AÇIK-6) ve kalıp merkez modellenmedi.
 | üst uç, eşik | 274 | 0,011 [0,004–0,032] | **0,088** [0,060–0,127] | 0,000 [0–0,014] | 0,000 [0–0,014] |
 | hitap benzeri, α 0,05 / eşik | 46 | 0,000 / 0,000 [0–0,077] | 0,152 / 0,043 | 0 / 0 | 0,065 / 0 |
 
-**Eşli karşılaştırma — ölçü 1, aynı merkezler, DP'li havuz (md. 71l) ↔ DP şartsız havuz (AÇIK-3 (b)); "aranırken bulundu" (yapay kalibrasyonda):**
+**Eşli karşılaştırma — ölçü 1, aynı merkezler, DP'li havuz (md. 71l) ↔ DP şartsız havuz (sürüm 1 AÇIK-3 (b), md. 72c ile seçilmedi); "aranırken bulundu" (yapay kalibrasyonda):**
 
 | Grup | n | düzey | ret DP'li | ret DP'siz | yalnız DP'li ret / yalnız DP'siz ret | McNemar kesin p | fark [%95 GA, derlem-küme bootstrap] |
 |---|---|---|---|---|---|---|---|
@@ -327,7 +358,7 @@ Okuma:
    14'ü DP'siz havuzda reddediyor). DP eşleşmesiyle üst uç ret oranı nominal düzeyde (0,011 [0,004–0,032] ↔ 0,0167). Mekanizma kestirimi: DP'siz havuz yalnız v'de
    eşleşir; seyrek havuz lemmalarının T1'i daha gürültülü ve sentetik modelde ayet-varlık doymasıyla üst uç merkezle tutarlı biçimde farklı; DP bu farkın bir kısmını
    eşler. md. 71i'deki "aşırı eşleştirme" itirazım bu modelde desteklenmedi.
-2. **ρ̂ (H1 kontrol ölçüsü) üst uç merkezde sıklığı ölçer:** eşikte 0,088 (nominalin ~5 katı). c² (T1) nominal düzeyde → AÇIK-3 (a).
+2. **ρ̂ (H1 kontrol ölçüsü) üst uç merkezde sıklığı ölçer:** eşikte 0,088 (nominalin ~5 katı). c² (T1) nominal düzeyde → md. 72c.
 3. T2 ve T3 üst uç merkezde **tutucu** (eşikte 0): birinci tür hata şişmez, güç kaybedilir. T3 bütün merkezlerde **liberal** (eşikte 0,067; çoğu merkez havuzunun alt / orta
    ucunda): T3'ün sıklıkla azalan mekanik bir bileşeni var → ölçü 3 her zaman havuzdaki konumla (medyan v oranı) birlikte okunur. Lafız ve Rab için "yön tutucudur"
    cümlesi aşırı uçta (v oranı 0,13 / 0,27) sınanmadı.
@@ -346,16 +377,16 @@ Okuma:
 
 ## §13 Parmak izi, dondurma, koşu düzeni (md. 67b, 68 usulü)
 
-1. Sürüm 1 (AÇIK'lar kapandıktan sonra) → denetçi (metin + havuz betiği; hitap tanımı dilbilimci kararıyla).
-2. `k3_havuz.py` son tanımlarla yeniden koşulur; `k3_havuz_taslak.json` → `tablolar/k3_havuz.json` (taslak adı değişir).
+1. AÇIK-S2-1 kararı → gerekirse sürüm 3 → denetçi (metin + havuz + hitap modülü; M1 / M2 kör örneklem).
+2. `k3_hitap.py` ve `k3_havuz.py` son tanımlarla yeniden koşulur; kalite ölçütü (md. 72m) tutmazsa durulur; `k3_havuz_taslak.json` → `tablolar/k3_havuz.json` (taslak adı değişir).
 3. `k3_olcum.py` gerçek veri yükleyici yazılır; `--yapay` kipine **karıştırılmış gerçek iskelet** denemesi eklenir (h1_kontrol §8.3 emsali: göstergeler tabaka
-   içinde ayrı ayrı karıştırılır; K, kelime adı, değer basılmaz). Bu denemede (denetim C8): kalıp merkez + örtüşen havuz lemmaları (AÇIK-6) dahil; üst uç alt kümede
+   içinde ayrı ayrı karıştırılır; K, kelime adı, değer basılmaz). Bu denemede (denetim C8): kalıp merkez + örtüşen havuz lemmaları (md. 72g düşmesi) + hitap–Rab ortak kelimeleri dahil; üst uç alt kümede
    P = 2000; r = 0 kararının MC kararlılığı (T_m − max T_havuz, MC sd biriminde; raporlanır, hüküm değiştirmez); `havuz_R4` ile donmuş listenin aynı kovaryatlarda
    aynı olduğu sınaması → betik denetimi.
 4. **Dondurma (Seviye 3):** `tablolar/k3_parmak.json` = {`dosyalar`: {yol: sha256}, `numpy`, `python`, `scipy`}; zorunlu içerik (betikte `ZORUNLU_PARMAK`;
-   eksikse `--kos` durur): `notlar/ONKAYIT_K3_H1k2.md`, `betikler/k3_havuz.py`, `betikler/k3_havuz_kural.py`,
+   eksikse `--kos` durur): `notlar/ONKAYIT_K3_H1k2.md`, `betikler/k3_havuz.py`, `betikler/k3_havuz_kural.py`, `betikler/k3_hitap.py`, `tablolar/k3_hitap_kelimeleri.json`,
    `tablolar/k3_havuz.json`, `betikler/k3_olcum.py`, `veri/morph.txt`, `tablolar/rab_gonderge.json`, `tablolar/esma_listesi.json`, `tablolar/aktor_tablosu.json`,
-   `tablolar/nakarat_katmani.json`, `ciktilar/defter.json` (mora → tabaka), hitap el listesi (AÇIK-1 (b) seçilirse). Parmak dosyasının SHA'sı KARARLAR'a.
+   `tablolar/nakarat_katmani.json`, `ciktilar/defter.json` (mora → tabaka). Hitap el listesi yok (md. 72b; el kalıntısı yalnız betimleme). Parmak dosyasının SHA'sı KARARLAR'a.
 5. **Tek koşu (Seviye 3):** `K3_KOSU_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/k3_olcum.py --kos` (depo kökünden). `kos_kip()` bütün denetimleri
    `sys.exit` ile yapar (`python -O` altında da çalışır): onay değişkeni; `ciktilar/k3/k3_sonuc.json` ve `k3_ara.json` yokluğu (yarım kalmış koşudan sonra
    ikinci koşu engellenir); parmak dosyası, zorunlu liste, her SHA; `PYTHONHASHSEED=0`; numpy / python / scipy sürümleri. `--yapay` her koşuda bu denetimi sahte
@@ -368,95 +399,48 @@ Dondurmadan sonra bu metin, havuz listesi ve betikler değişmez. Her değişikl
 §16'ya "sapma" olarak yazılır; Seviye 3 kullanıcı kararı (md. 58c). Sonuç görüldükten sonra yapılan değişiklik ana hükmü değiştirmez; yalnız betimleme
 kolu olarak raporlanır.
 
-## §15 AÇIK NOKTALAR (sürüm 1)
+## §15 Açık noktalar
 
-Her madde: seçenekler · matematikçi eğilimi · seviye · gerekiyorsa örnek. Önceki karar arandı (md. 37, 54c, 55o, 60, 64, 66u, 71); bulunamayanlar burada.
-Önerilen sunuş (denetim C14; kota tur başına ≤ 3 kart): AÇIK-1 önce dilbilimciye; AÇIK-3 (b) Seviye 3 ayrı ve tek tek; kalanlar gruplar hâlinde.
+### 15.1 Sürüm 1'in açık noktaları — KAPANDI (md. 72a–r; kullanıcı, 2026-12-07)
+| Sürüm 1 | Karar | Uygulandığı yer |
+|---|---|---|
+| AÇIK-1 hitap tanımı | (d) okuyucu kuralı + M1 + M2, Allâhümme içeride, el kalıntısı betimleme — **md. 72b** | §4.3, `k3_hitap.py` |
+| AÇIK-2 ayet evreni | ham 6236 ana, tekil kol 1 — **md. 72a** | §3, §6, §9.6 |
+| AÇIK-3 ölçü 1 | c², havuz md. 71l aynen; sapma yok — **md. 72c** | §5.1 |
+| AÇIK-4a ölçü 2 tanımı | taslak tanım — **md. 72d** | §5.2 |
+| AÇIK-4b ölçü 2 yönü | üst — **md. 72e** | §5.2 |
+| AÇIK-5 ölçü 3 | sûre içi log-aralık; Weibull β betimleme — **md. 72f** | §5.3 |
+| AÇIK-6 merkez–havuz örtüşmesi | (d) kurucu lemmalar (أَيّ, بُنَىّ) havuz dışı + kalan örtüşmede hitap konumları düşülür; üyelik özgün kovaryatla — **md. 72g** | §4.5, `k3_havuz.py` |
+| AÇIK-7 lafız dışlaması | ana kolda yok; kol 2 betimleme — **md. 72h** | §5.4 |
+| AÇIK-8 kırılgan | hiçbir kol tetiklemez — **md. 72i** (+ 72q) | §8 |
+| AÇIK-9 Rab | 975 ana; R-k1, R-k2 betimleme — **md. 72j** | §4.2, §9.6 |
+| AÇIK-10 morfoloji | ham ana; düzeltme kol 5 betimleme — **md. 72k** | §3, §9.6 |
+| AÇIK-11 çözünürlük | yalnız r = 0, kabul — **md. 72l** | §2 |
+| AÇIK-12 kalite ölçütü | girer; tutmazsa ölçümsüz kullanıcıya — **md. 72m** | §6 |
+| AÇIK-13 betimleme kapsamı | evren + 16 aktör + işlev negatif kontrolü — **md. 72n** | §9 |
+| AÇIK-14 regresyon kolu | betimleme — **md. 72o** | §9.5 |
+| AÇIK-15 adlar | Aile 4 · EK_merkez · 1043 — **md. 72p** | §0, §2 |
+| T13 md. 28g | md. 28g aynen; 72i ile etkisiz, ikisi de kalır — **md. 72q** | §8 |
+| T1–T12, T14, T15 | onaylı — **md. 72r** | §15.2 |
 
-### 15.1 Kullanıcıya
+### 15.2 Teknik tamamlamalar
+T1–T12, T14, T15 onaylı (md. 72r; metinler sürüm 1'deki gibi, §3–§11'de uygulandı). T13 → md. 72q (§8). Yeni: T16, T17 (§0.1; denetçi okur, gerekirse toplu onay).
 
-**AÇIK-1 — Hitap merkezinin tanımı (Seviye 2; dilbilimci kararı, matematikçi karar vermez).** (a) Okuyucu kuralı aynen (VOC + أَيّ sonrası + يَٰبَنِىٓ ءَادَمَ; 5 Allâhümme
-kelimesi VOC soneki yüzünden içeride; harfsiz nidâ yok) · (b) (a) + dilbilimcinin harfsiz nidâ el listesi (ör. 2:286 رَبَّنَا لَا تُؤَاخِذْنَآ "Rabbimiz, bizi sorumlu
-tutma"); Rab ile örtüşme büyür, el listesi parmak izine girer · (c) (a) − Allâhümme (3:26 قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ "De ki: Allah'ım, mülkün sahibi!").
-Matematik notu: her seçenek v ve DP'yi değiştirir → havuz, AÇIK-6 örtüşme listesi ve AÇIK-12 kalite ölçütü yeniden sayılır; (b) el listesi tek kodlayıcılıysa κ şartı.
+### 15.3 Sürüm 2'nin AÇIK noktası (ENGELLEYİCİ; ölçüm yapılmadı)
 
-**AÇIK-2 — Ayet evreni (Seviye 2).** (a) tekil 6133 ana, ham 6236 kol 1 · (b) ham ana, tekil kol 1 · (c) ham ana, tekil yalnız betimleme. Eğilim **(a)**: H1 / H1-k2
-sürekliliği; nakarat tekrarları ölçü 3'ü ve Rab'ı mekanik etkiler — ör. 55:13 فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ "O hâlde Rabbinizin hangi nimetlerini yalanlarsınız?"
-(tekil evren Rab'ın v'sini 866 → 822 indirir). Hitap havuzu: (a) K = 63, (b) K = 61. Dikkat: tekilde أَيّ hitap havuzuna giriyor (AÇIK-6).
-
-**AÇIK-3 — Ölçü 1'in standardı ve havuzu (Seviye 2; (b) seçeneği md. 71i / 71l'den SAPMA, Seviye 3 tek tek).** Kullanıcı md. 71i'de matematikçinin "DP aşırı
-eşleştirme" itirazını görerek A kuralını (DP dahil) seçti. Sürüm 0'daki (b) gerekçesi yanlıştı (§12 okuma 1). Eşli yapay kalibrasyon (12 derlem, aynı merkezler):
-üst uç eşikte ret DP'li 0,011 [0,004–0,032] ↔ DP'siz 0,062; hitap benzeri 46 merkezde ikisi 0. **Körlük notu (§10.2):** hitap havuzunun 26–27 lemmasının yakın
-akraba ölçüdeki (ρ̂) değeri `h1_kontrol.json`'da yayımlı; yazar okumadı, seçim yalnız yapaya dayanır.
-(a) T1 = c² ana; havuz md. 71l aynen (DP ≤ 0,10) · (b) T1 = c² ana; **yalnız ölçü 1 hücresinde** havuzun DP şartı kalkar (hitap k = 11, ×3,9, K 63 ham / 62 tekil,
-medyan v oranı 0,45) — **md. 71i / 71l'den sapma, Seviye 3**; yapayda üst uçta liberal (eşikte 0,062) · (c) ρ̂ ana (H1 kontrol sürekliliği; yapayda üst uçta eşikte 0,088).
-Eğilim **(a)** (sürüm 0'daki (b) eğilimi geri alındı). ρ̂ ve z1 betimleme olarak raporlanır.
-
-**AÇIK-4a — Ölçü 2'nin tanımı ve null'u (Seviye 2; denetim K5).** (a) Taslak: D = merkez ayetlerinde (merkez kelimeleri çıkarılmış) farklı içerik lemması sayısı;
-null = ayet göstergesinin sûre × uzunluk üçlüğü hücrelerinde permütasyonu; T2 = log(D / ort D_null). Ağ açıkça kurulmaz; D, ayet içi birlikte-geçiş ağında
-merkezin derecesidir. Null sûre dağılımını ve ayet uzunluğunu sabit tutar → ölçü 1'den ayrışık. Yapay: null altında üst uçta tutucu (ret 0), güç 0,82 (f = 0,25) ·
-(b) K-3 kartı / KART matematikci-1: lemma × lemma ağı, konfigürasyon modeli (derece dizisi korunur) altında artık. Not: konfigürasyon modeli merkezin derecesini
-sabitler, artık ancak derece dışı bir nicelik (ör. ağırlıklı güç, komşuların derecesi, kümelenme katsayısı) için tanımlıdır — bu seçilirse önce o nicelik
-seçilmeli, yeni tanım + yapay kalibrasyon gerekir (sürüm 2'ye iş) · (c) ölçü 2 betimlemeye iner; aile 2 ölçü (eşik 0,025; çözünürlük kazancı yok, §2).
-Eğilim **(a)**: tam tanımlı, kalibre, ölçü 1 ve 3'ten ayrışık.
-
-**AÇIK-4b — Ölçü 2'nin yönü (Seviye 2).** (a) üst: merkez daha çok farklı bağlamda (kart: "merkezlilik") · (b) alt: kalıplaşmış bağlam (ör. 2:21 يَٰٓأَيُّهَا ٱلنَّاسُ
-ٱعْبُدُوا۟ رَبَّكُمُ "Ey insanlar! Rabbinize kulluk edin" türü tekrar eden dizgeler) · (c) ölçü 2 betimleme (AÇIK-4a (c) ile aynı). İki yönlü olanaksız (§2).
-Eğilim **(a)**; hitabın kalıp oluşu (b) yönünü de akla getiriyor — "ayırt edilemedi" (a) yönünde bilgi taşır, (b) yönünde taşımaz.
-
-**AÇIK-5 — Ölçü 3'ün tanımı ve null'u (Seviye 2).** (a) T3 (sûre içi log-aralık, sûre içi permütasyon) ana; kriptolog kartındaki Weibull β (küresel Poisson) betimleme ·
-(b) Weibull β + küresel null ana (sûre dağılımını sabit tutmaz → ölçü 1 ile örtüşür) · (c) ikisi ana (m = 4, eşik 0,0125, K ≥ 79 gerekir; hitap tavan altında en çok
-62–64 → olanaksız). Eğilim **(a)**. Yön üst (daha kümeli).
-
-**AÇIK-6 — Merkez–havuz kelime örtüşmesi (Seviye 2; denetim K4; yeni).** Hitap kelimelerinin lemmalarından 8 (ham) / 9 (tekil) tanesi havuzda (§4.5).
-(a) Olduğu gibi: K 61 / 63; havuz göstergesi kısmen merkezden türer → yön büyük olasılıkla tutucu (ölçü 1, 2), ölçü 3'te belirsiz; raporda örtüşme tablosu ·
-(b) Örtüşen lemmaların göstergesinden hitap kelime konumları düşülür (ölçü 2'deki işlemin simetriği; ayet başka bir kelimesiyle lemmayı hâlâ taşıyorsa gösterge 1
-kalır). Üyelik değişmez: K 61 / 63. v düşüşü (ham): قَوْم 347 → 310, ناس 225 → 205, ذُو 147 → 140, öteki beşi 1–3; tekilde أَيّ 184 → **41** (lemma fiilen kalıbın
-artığına iner) · (c) Örtüşen lemmalar havuz dışı: K 53 (ham) / 54 (tekil); bant genişlese de tavan altında en çok 54 / 55 < 59 → **test olanaksız**, hücreler
-"koşulamadı" (§7) · (d) Yalnız kalıbın kurucu lemmaları (kural metninde adı geçen أَيّ, بُنَىّ; آدَم zaten aktör) havuz dışı + kalan örtüşmede (b): K 61 (ham; أَيّ
-ham havuzda yok) / 62 (tekil). Eğilim **(d)**: kurucu lemma merkezin parçasıdır, rastgele anahtar olamaz; öteki örtüşmeler içerik lemmalarıdır ve (b) ile
-değiştirilebilirlik onarılır. Yapay kalibrasyon bu yapıyı içermiyor (§13.3'te karıştırılmış gerçek iskelette sınanır).
-
-**AÇIK-7 — Lafız dışlaması (Seviye 2; md. 71j ile düşen soru yeniden).** (a) Ana kolda hiçbir ölçüde yok; dışlamalı kol (kol 2, evren ¬A, §5.4) betimleme · (b) ana
-kolda yok; kol 2 duyarlılık (kırılgan tetikler) · (c) ana kolda var (H1 kontrol gibi; lafız merkezi o zaman tanımsız). Eğilim **(a)**: dışlama hitap ayetlerinin büyük
-kısmını düşürür (يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ türü), merkezin kendisini değiştirir; md. 60a.
-
-**AÇIK-8 — "Kırılgan"ı tetikleyen duyarlılık kolları (Seviye 2).** (a) yalnız kol 1 (öteki evren) · (b) kol 1 + kol 5 (morfoloji düzeltme) · (c) hiçbiri (bütün kollar
-betimleme). Eğilim **(a)**.
-
-**AÇIK-9 — Rab tanımı (Seviye 2; md. 64 tablo aynen).** (a) ana 975 kelime; kol 3 R-k1 (Allah dışı 11 çıkar, `gonderge2` öncelikli) ve kol 4 R-k2 (+ tartışmalı 2)
-betimleme · (b) ana R-k1 (havuz yeniden) · (c) yalnız ana, kol yok. Eğilim **(a)** (Rab zaten betimleme; tablonun kendi notu). Örnek: 12:42 ٱذْكُرْنِى عِندَ رَبِّكَ
-"beni efendinin yanında an".
-
-**AÇIK-10 — Morfoloji tabanı (Seviye 2).** (a) ham `morph.txt` (H1 sürekliliği) · (b) `morph_duzeltme.json` üst katmanı (30 kayıt; lemmayı değiştiren yalnız 4:105
-رَأَى → أَرَى). Eğilim **(a)**; fark 1 kelime.
-
-**AÇIK-11 — Hitap testinin çözünürlüğü (Seviye 2; bilgi + onay; denetim K1 düzeltmesi).** K = 61–63'te eşiği yalnız r = 0 geçer (§2). (a) Kabul · (b) hitap hedefi
-tavan altındaki en büyük K'ya çıkarılır (62 / 64): yine yalnız r = 0, kazanç yok · (c) aile 2 ölçüye iner (eşik 0,025): r = 1'in geçmesi için K ≥ 79 gerekir, hitap
-en çok 62 / 64 → **yine yalnız r = 0**; çözünürlük kazancı yok, yalnız çoklu test yükü azalır (bir ölçü betimlemeye düşer). Eğilim **(a)**.
-
-**AÇIK-12 — Test hücresi kalite ölçütü (Seviye 2; denetim C2; KART ek'te önerilmişti).** Ölçüt: |ΔDP| medyanı ≤ 0,10 ve havuzun ≥ %33'ü v'de 2 kat içinde; taslak
-hitap %36 (ham) / %38 (tekil), |ΔDP| medyanı 0,05. (a) Ölçüt ön-kayda girer; havuz son tanımla üretildiğinde tutmazsa hitap hücreleri ölçüm yapılmadan
-"betimleme, eşleşme zayıf"a iner (test ailesi boşalır; payda 0) · (b) ölçüt girmez; kalite yalnız raporlanır · (c) ölçüt girer, tutmazsa kullanıcıya dönülür
-(ölçümden önce). Eğilim **(c)**: kural ölçümden önce işler, ama ailenin tümden boşalması kullanıcının vermesi gereken bir karardır.
-
-**AÇIK-13 — Betimleme kapsamı (Seviye 2).** (a) evren görünümü (381 lemma) + 16 aktör + işlev negatif kontrolü · (b) yalnız aktörler · (c) hiçbiri. Eğilim **(a)**.
-
-**AÇIK-14 — Regresyon kolu (Seviye 2; H1-k2'nin özgün önerisi).** (a) betimleme olarak var (§9.5) · (b) yok. Eğilim **(a)**; lafız / Rab dışdeğerlemedir.
-
-**AÇIK-15 — Aile adı, set adı, aday no (Seviye 2).** Kullanıcı verir (md. 71a). Matematikçi önermez.
-
-### 15.2 Teknik tamamlamalar (toplu onay; yazarın eğilimi metinde uygulandı)
-- **T1** Sözcük sınıfı = bölüt çoğunluğu (§3). **T2** DP'de e_s = evrendeki bütün kelimelerin (işlev dahil) sûre payı. **T3** Havuz = durma adımındaki
-  bütün bant (en yakın K değil; §6 C1 notu). **T4** Ölçü 2 komşu evreni isim + fiil + PN; merkez kelimeleri çıkarılır; uzunluk üçlüğü kesimleri merkezden bağımsız.
-  **T5** Ölçü 3: yalnız sûre içi aralıklar; < 5 aralıkta NaN; NaN havuz lemması K'dan düşer. **T6** Eşitlik merkez aleyhine; kesirli eşik.
-  **T7** P = 2000; sd ddof = 0 (gerekçe §11). **T8** Tohum şeması §11 (+1 kaydırmalı, tekillik assert). **T9** Etki Δ = T_m − medyan; GA havuz üzerinden 2.000
-  bootstrap. **T10** Kollar tek etkenli (md. 27(14c)); havuz bütün kollarda ana evrenin listesi (§3). **T11** Lafız dışlamalı kolda evren ¬A (H1 kontrolünden fark §5.4).
-  **T12** Ölçü 1 tabakası: esma_h14 `TABAKA15` (mora `defter.json`); tekil evrende 6236 üzerinden kurulmuş tabakanın alt kümesi (`h.TABAKA15[ix]`, H1 kontrol
-  emsali; mora kesimleri yeniden hesaplanmaz). esma_h14 işlevleri betiğe kopyalandı: esma_h14 `cwd = calisma` düz kurulumu ve 13 girdi SHA assert'iyle içe
-  aktarılır (h1_kontrol öyle yapıyor); kopya yolu kurulumu sadeleştirmek için seçildi. Denetçi kopyaların bit eşitliğini sınadı (rapor C9: AST eşit, null dizisi bit eşit).
-  **T13** md. 28g'nin ikinci cümlesi K-3'te de uygulanmaz (ana kol geçmezse "desteklenmedi"; U08 md. 66u C2 kararının bu aileye taşınması).
-  **T14** K_eff < 59 → "koşulamadı" (§7). **T15** Havuz kuralı tek modülde (`k3_havuz_kural.py`); hedefe ulaşılamazsa havuz betiği durur.
+**AÇIK-S2-1 — md. 72b hitap tanımıyla hitap havuzu K = 59'a ulaşmıyor (§6.1).** Ham ana evrende DP ≤ 0,10 altında en çok K = 46. Seçenekler (sayılar ham, kovaryat):
+- **(a) DP tavanı yalnız hitap havuzunda 0,13** (K = 59'a ulaşan en küçük tavan; adım k = 14, K = 61, v-2-kat payı %36,1, |ΔDP| medyanı 0,069 → kalite ölçütü TUTAR).
+  **md. 71l'den SAPMA, Seviye 3.** Bedel: DP eşleşmesi gevşer; yapay kalibrasyon DP ≤ 0,10 ile yapıldı (0,13 sınanmadı — seçilirse yapayda yeniden sınanır).
+  Örtüşen havuz lemmaları (ortak kelime): قَوْم 49, ناس 21, ذُو 7, رَسُول 3, أَرْض / سَماء / كافِر / نار / نَفْس 1'er (md. 72g düşmesi uygulanır).
+- **(b) Hitap tanımı O + M1 (M2 betimleme kolu)** — K = 59 (k 14; tavan altında tam 59 → bir lemma eksilirse test düşer), v-2-kat %39, |ΔDP| 0,054 → TUTAR.
+  **md. 72b'nin değişmesi (Seviye 2; dilbilimci önerisinin (a)+M1 seçeneğine yakın).** Bedel: hitap–Rab örtüşmesi 99 → 2; harfsiz Rab nidâsı ana tanım dışında.
+- **(c) Test ailesi 2 ölçüye iner** (m = 2, eşik 0,025, hedef K ≥ 39): md. 72b tanımı ve md. 71l kuralı aynen; adım kuralıyla k = 11 (×3,9), **K = 40**,
+  v-2-kat %55, |ΔDP| medyanı 0,039 → kalite ölçütü TUTAR; en küçük p 1/41 = 0,0244 ≤ 0,025 → yalnız r = 0 geçer (r = 1 için K ≥ 79).
+  **md. 71m'nin değişmesi (Seviye 3)**; hangi ölçünün betimlemeye ineceği ayrıca sorulur.
+- **(d) Hitap da betimleme** (Aile 4'ün payda'sı 0; md. 71m'nin değişmesi, Seviye 3). K-3 tümüyle betimleme olur.
+Matematikçi eğilimi **(b)** ya da **(c)**; ikisi kural sapması getirmeden (a)'dan daha az şey değiştirir. (b) kırılgandır (K tam 59); (c) md. 72b'yi korur ama aileyi
+daraltır. (a)'yı önermiyorum: DP tavanını sonuç-dışı bir nedenle (K'ya ulaşmak için) gevşetmek md. 71l'nin amacına ters ve kalibre edilmedi.
+Karar sonrası: havuz yeniden üretilir, kalite ölçütü ve örtüşme tablosu yeniden sayılır, §10.2 hitap kesişimi (yalnız adlar) yeniden sayılır.
 
 ## §16 Sapma ve sonuç kaydı
 
@@ -467,6 +451,13 @@ hitap %36 (ham) / %38 (tekil), |ΔDP| medyanı 0,05. (a) Ölçüt ön-kayda gire
   kol tablosu · C5 §3 · C6 T13 · C7 §12 · C8 §12 + §13.3 · C9 T12 gerekçesi, §11 ddof · C10 `k3_havuz_kural.py` · C11 T12 · C12 §6 · C13 §10.3 · C14 §15 sunuş notu.
   İşlenmeyen: C15 (`anahtar_denetim` farkı K-3 dosyalarından değil; YAPILACAKLAR'a ayrı defter işi — yönetici) · C16 (doğrulama, işlem gerekmiyor).
   AÇIK numaraları değişti: eski 4 → 4b, 6 → 7, 7 → 8, 8 → 9, 9 → 10, 10 → 11, 11 → 13, 12 → 14, 13 → 15; yeni 4a, 6, 12.
+
+- **Sürüm 1 → 2 (2026-12-07; KARARLAR md. 72a–r):** bütün açık noktalar karar göndermeleriyle kapandı (§15.1); ham ana evren (§3, §6, §9.6); hitap md. 72b tanımı
+  `betikler/k3_hitap.py` + `tablolar/k3_hitap_kelimeleri.json` (632 kelime / 459 ayet; O okuyucu `uret.py` ile birebir; M1 20 / 10 ayet; M2 97 / 89 ayet; hitap–Rab ortak 99);
+  kurucu lemma dışlaması ve örtüşme düşmesi (md. 72g) `k3_havuz.py`'de; kalite ölçütü alanı (md. 72m); §5.1 "c² + DP eşleşmesi birlikte" (denetim 1 not 3); §8 kırılgan
+  72i / 72q; kol 6 düştü. Denetim 1 C1 / C2 / C3 soru metinleri kullanıcı kararıyla aşıldı; C4 `bas_ns` / `olcu1` assert → ValueError; C5 `parmak_sinama` 15 vaka (onay,
+  çıktı / ara dosya, PYTHONHASHSEED, python / scipy dahil; `kos_kip` parametreli, gerçek çağrı varsayılanlarla); C6 `k3_havuz.py` yalnız `__main__`'de yazar.
+  **Yeni durum: hitap havuzu kurulamadı → DURDU, AÇIK-S2-1 (§6.1).**
 
 ### 16.2 Sapma ve sonuç
 (boş)

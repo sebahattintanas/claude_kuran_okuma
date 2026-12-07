@@ -1,0 +1,21 @@
+{
+ "vakalar": {
+  "dogru": "geçti (gercek_veri kapısına ulaştı)",
+  "onay_yok": "durdu: HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.",
+  "onay_yanlis": "durdu: HATA: gerçek koşu Seviye 3 onayı ister; K3_KOSU_ONAYI=evet olmadan --kos çalışmaz.",
+  "sonuc_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_sonuc.json",
+  "ara_var": "durdu: HATA: çıktı ya da ara dosya zaten var (tek koşu; yarım kalmış koşu olabilir): k3_ara.json",
+  "parmak_dosyasi_yok": "durdu: HATA: parmak dosyası yok (/tmp/tmppg567bgj/parmak_parmak_dosyasi_yok.json) — ön-kayıt dondurulmadı; gerçek koşu yapılamaz.",
+  "sha_bozuk": "durdu: HATA: SHA uyuşmuyor: a.txt",
+  "zorunlu_eksik": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: alt/b.json",
+  "bos_liste": "durdu: HATA: parmak dosyasında zorunlu girdi eksik: a.txt, alt/b.json",
+  "dosya_yok": "durdu: HATA: parmak dosyasındaki dosya yok: yok.json",
+  "hashseed_yok": "durdu: HATA: PYTHONHASHSEED=0 ile çalıştırın.",
+  "hashseed_farkli": "durdu: HATA: PYTHONHASHSEED=0 ile çalıştırın.",
+  "numpy_farkli": "durdu: HATA: numpy sürümü parmak dosyasındakiyle uyuşmuyor (2.5.3 ≠ 0.0.0).",
+  "python_farkli": "durdu: HATA: python sürümü parmak dosyasındakiyle uyuşmuyor (3.13.18 ≠ 0.0.0).",
+  "scipy_farkli": "durdu: HATA: scipy sürümü parmak dosyasındakiyle uyuşmuyor (1.18.1 ≠ 0.0.0)."
+ },
+ "beklenenle_uyumlu": true,
+ "betik_sha": "1e216e548a156db0c854cfd3aa1ee65b389dd00d98c871fc856d3a272be20a77"
+}
