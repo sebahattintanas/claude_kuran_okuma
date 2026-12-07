@@ -1471,3 +1471,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     havuz K = 59, eşik 1/60 (yalnız r = 0), hüküm dili desteklendi / desteklenmedi ("eşleşik rastgele lemmalardan ayırt edilemedi") / koşulamadı; lafız ve
     Rab betimleme; kırılgan yok (72i); Kur'an içi (53d); körlük kısmen bozuk (§10). Dondurma adımları ONKAYIT §13.4 a–g; parmak dosyası ve SHA'lar aşağıya
     (73a) eklenecek. Gerçek veride tek koşu ayrı karar (Seviye 3).
+    - **(a) Dondurma kaydı (ONKAYIT §13.4 b–f; matematikçi uyguladı, yönetici SHA'ları bağımsız denetledi: 18 kayıt, uyuşmaz 0).**
+      `tablolar/k3_parmak.json` SHA256 **db4e410a142ac40f1a6d8d91a6ea4b639029a74559a2ffb71188acb6b58d999a**. 15 yol (ilk 16): k3_olcum.py d6ee662487752acc ·
+      k3_havuz.py 8033ce0c4b05550c · k3_havuz_kural.py 4b3d4e950da85e66 · k3_hitap.py 480b3e09aa6d0172 · ONKAYIT_K3_H1k2.md c0544a70921ea5cf ·
+      k3_havuz.json 32dd05bdd2ef9945 (= taslak, cmp) · k3_hitap_kelimeleri.json 64bb054ea0429b87 · aday_bulgular.json b80a270bcf262d99 (aday 1043, set
+      EK_merkez) · defter.json b856c3cf6cdb5bc2 · morph.txt 742bfac59941b2cb · morph_duzeltme.json 67fb51c684e72913 · rab_gonderge.json abbaa369bcbdd54c ·
+      esma_listesi.json 19fb1b12d6745b1c · aktor_tablosu.json b8755d995a00e252 · nakarat_katmani.json e77b7c407f5dc31a. Referans çıktılar: yapay_kalibrasyon
+      fddaeea5…, iskelet_denemesi 4919e601…, parmak_sinama 4f6f8d9a…. Kuru kapı denetimi: onaysız → durdu; onaylı + `devam` sınaması → kapı geçildi, gerçek
+      akış çağrılmadı, `k3_sonuc.json` / `k3_ara.json` yok. Not: `k3_olcum.py` başlığındaki "DONDURULMADI" sözcüğü tarihsel (betik SHA'sı referans çıktılara bağlı).

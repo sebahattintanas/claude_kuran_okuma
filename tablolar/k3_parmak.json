@@ -1,0 +1,33 @@
+{
+ "aciklama": "K-3 / H1-k2 (Aile 4, set EK_merkez, aday 1043) donmuş parmak izleri (KARARLAR md. 73). k3_olcum.py --kos veri okumadan önce denetler; tutmazsa durur. Bu dosya kendini listelemez; SHA'sı KARARLAR md. 73a'da.",
+ "onkayit_surumu": 5,
+ "numpy": "2.5.3",
+ "python": "3.13.18",
+ "scipy": "1.18.1",
+ "PYTHONHASHSEED": "0",
+ "P": 2000,
+ "tohum": "ölçüm default_rng([20261207, 71, ölçü, kol + 1, j + 1]); j: 0 lafız, 1 Rab, 2 hitap, 10 + evren indeksi, 1000 + aktör, 2000 + işlev, 5000 + evren (md. 72g düşülmüş); bootstrap [20261207, 71, 9000 + ölçü, kol + 1, j + 1]; tekillik TohumKaydi",
+ "betik_sha": "d6ee662487752acc66b291fdcd5da797bc3d1eceefe4c4c4622c1e3b86b3d32a",
+ "dosyalar": {
+  "betikler/k3_havuz.py": "8033ce0c4b05550cacbaca51013766ae2da328f848f9b7bf4d7e6b62788d2659",
+  "betikler/k3_havuz_kural.py": "4b3d4e950da85e66fb5e037652118483a5587a0240108650e0c7ddd0cbcb548e",
+  "betikler/k3_hitap.py": "480b3e09aa6d0172ff7fab34634d6669c80de22c415da0ec9335a4f5d7fa77bb",
+  "betikler/k3_olcum.py": "d6ee662487752acc66b291fdcd5da797bc3d1eceefe4c4c4622c1e3b86b3d32a",
+  "bulgular/aday_bulgular.json": "b80a270bcf262d99e33e0d2fa5cd4b908cf81b57b277ac1ede1939dd469419bb",
+  "ciktilar/defter.json": "b856c3cf6cdb5bc2b469975ac941ae8133ea3ef5c9bb810509794884a830d910",
+  "notlar/ONKAYIT_K3_H1k2.md": "c0544a70921ea5cfdd4ae155bf37faa942d023ea53dfd859b8873dac65b0070d",
+  "tablolar/aktor_tablosu.json": "8b755d995a00e252314fdc32b7b886e5f732a422577473eef6b1f1eaddb7fb67",
+  "tablolar/esma_listesi.json": "19fb1b12d6745b1c75c14d3411e4c2037b9fac84bc9794885c1b4dfd7e2aca1e",
+  "tablolar/k3_havuz.json": "32dd05bdd2ef99450087f5db09a963b5171f83bafd2ebc53bedd4be1b5b88f06",
+  "tablolar/k3_hitap_kelimeleri.json": "64bb054ea0429b873b984d22633cd956e8cae11e60a2e3112cb9b3fa309e31d0",
+  "tablolar/morph_duzeltme.json": "67fb51c684e72913e826290ad1f2048ebfcbfe527b958135dc0f0bceec4c70f2",
+  "tablolar/nakarat_katmani.json": "e77b7c407f5dc31a16b55f17b23a5a9adbd177e1df075fbf02dd32572acbd1f2",
+  "tablolar/rab_gonderge.json": "abbaa369bcbdd54cec6f1b2901d9667df7e70e0686caf56970b634373dd0467c",
+  "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f"
+ },
+ "referans_ciktilar": {
+  "ciktilar/k3/yapay_kalibrasyon.json": "fddaeea50b80d5651523829a1dd9b9efebf15fef92c4681ecb4cdb038fe95a08",
+  "ciktilar/k3/iskelet_denemesi.json": "4919e601653f42fdfd7ac3b5b62cb10e6cc0ba61d0562228791bdf41a636a8b0",
+  "ciktilar/k3/parmak_sinama.json": "4f6f8d9a5d0813ef2e45dd64f9e76a767c63ae4347183d7dd57fbb94faedbf9c"
+ }
+}

@@ -2,7 +2,7 @@
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 5 (2026-12-07, matematikçi). **DONDURULMADI.** Betik denetimi (`rapor_K3_betik.md`, KOŞULLU GEÇER) K1 ve C1–C5 işlendi (§16.1). Tanım açığı yok
+**Durum:** SÜRÜM 5 (2026-12-07, matematikçi). **DONDURULDU (KARARLAR md. 73; parmak `tablolar/k3_parmak.json`, SHA md. 73a). Gerçek koşu yapılmadı.** Betik denetimi (`rapor_K3_betik.md`, KOŞULLU GEÇER) K1 ve C1–C5 işlendi (§16.1). Tanım açığı yok
 (md. 72a–t); **T21 (MC payı formülü) kullanıcı toplu onayı bekliyor** (§15.2). Hitap havuzu K = 59 (ham ana; tekil kol 1'de 59), kalite ölçütü (md. 72m) tuttu, ölçüm öncesi NaN denetimi (§7.1) geçti. Gerçek veri yükleyici ve
 ölçüm akışı `k3_olcum.py`'de yazıldı (gerçek kip yalnız `K3_KOSU_ONAYI=evet` + `tablolar/k3_parmak.json` denetimiyle açılır; parmak dosyası ÜRETİLMEDİ). Karıştırılmış
 gerçek iskelet denemesi (§13.3a) ve son betikle yapay kalibrasyon yeniden üretimi (§12) yapıldı. Gerçek veride hiçbir K-3 ölçüsü ve H1 istatistiği hesaplanmadı.
@@ -545,6 +545,11 @@ Tanım açığı yok. Kullanıcıya: **T21 toplu onayı** (Seviye 2) ve dondurma
 - **Sürüm 4 → 5 (2026-12-07; denetim `rapor_K3_betik.md` KOŞULLU GEÇER):** K1 tanımsız merkez → "koşulamadı" (`sira_p` tanımsız dalı, `hitap_hukum`, `birim_sinama`
   7 vaka uyumlu); C1 MC payı alanları kaydı + formül §7 / T21; C2 çıktı dizini; C3 gerçek kipte Cc ≤ C denetimi; C4 yeniden üretim (§12, §13.3a); C5 `aday_bulgular.json`
   zorunlu parmak listesinde (15 yol); C6 T20 (x) ile gerekçeli bırakıldı; C7 §13.3a sınırlaması. Ölçü 2'de D = 0 artık hata yerine −∞ (tanımsız) döndürür.
+
+- **DONDURMA (2026-12-07; KARARLAR md. 73 — kullanıcı: "(a) Dondur"; denetim `rapor_K3_betik_2.md` GEÇER; T21 md. 72u).** §13.4 adımları: (b) `tablolar/k3_havuz.json`
+  (= `k3_havuz_taslak.json`, cmp) · (c) aday 1043, set EK_merkez, `bulgular/aday_bulgular.json` · (d) bu satır (metnin son değişikliği) · (e) `tablolar/k3_parmak.json`
+  (15 zorunlu yol; SHA'sı KARARLAR md. 73a) · (f) kapının kuru denetimi (gerçek veri okunmadan). Bu metin, betikler ve parmaktaki dosyalar artık değişmez; değişiklik yalnız
+  §16.2'ye sapma kaydıyla (Seviye 3). Not: `k3_olcum.py` başlığındaki "DONDURULMADI" sözcüğü tarihseldir (betik SHA'sı referans çıktılarla bağlı olduğu için değiştirilmedi).
 
 ### 16.2 Sapma ve sonuç
 (boş)
