@@ -1275,3 +1275,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       "baş–son yapay komşuluk" zararsız bir sınır değil. Seçenekler: (a) matematikçi döngüyü hesaba katan düzeltilmiş bir null tasarlar ve
       aynı yapay sınamada kalibrasyon (~0,05) gösterilir; kalibre olmazsa (b); md. 57(3)'ten sapma · (b) 1018 betimleme (payda 4 p; doğrulama
       kontrol korpusu) · (c) aynen + uyarı. Karar (a) (kalibre olmazsa (b)).
+    - **(y) 1018 null seçimi — kullanıcı: "N2".** (`U08_BETIK_RAPORU.md` § 1018 null düzeltmesi; `betikler/u08_1018_null_deneme.py`; ölçüt
+      sınamadan önce yazıldı: blok yapılı S1'de α = 0,05 ret ≤ 0,075.) α = 0,05 ret oranları S1 / S3 / S5: N0 (mevcut) 0,305 / 0,070 / 0,975 ·
+      N1 0,300 / 0,065 / 0,980 · **N2 0,015 / 0,035 / 0,050** · N3 0,000 / 0 / 0,015. Güç (%10 ekim, global eşik): N2 0,835 · N3 0,040 (N3'ün en
+      küçük p'si 2^−d, d veriye bakmadan bilinemez; md. 27(13) ile çelişebilir). Not: yazarın sınamadan önce yazdığı öncelik sırası (gözlenen
+      değişmesin > varsayım > güç) harfiyen N3'ü seçerdi; yazar sırayı sonuçtan sonra değiştirmedi, seçim kullanıcıya bırakıldı.
+      Karar **N2**: gözlenen ve null aynı döngüsel uzayda; L = kesimi içeren döngüsel koşunun kesimden geriye kalan parçası, koşunun kesimden
+      sonraki parçası "önceki kısım"da sayılmaz, sınıf döngüsel dizide tek koşu olmalı; döngüsel değiştirilebilirlik altında kesin, durağan
+      süreçte yaklaşık. **Sapma (md. 57(3), 66f, 66m):** sûre aynı sınıfla başlayıp bitiyor ve o sınıf başka yerde yoksa gözlenen gösterge
+      N2'de 1 (eski tanımda 0). 1018 kol 1, 3, 4, 6 aynı null'u alır; kol 7 "önceki kısım" = kesimi içeren döngüsel koşunun dışındaki ayetler,
+      payda n − L; kol 2 (bağımsız permütasyon, 66s) değişmez. Raporda "baş–son yapay komşuluk" cümlesi yerine N2'nin H0'ı yazılır.
