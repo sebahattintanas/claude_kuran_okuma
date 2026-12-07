@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mercek iş panosu</title>
+<meta name="claude:search" content="Kur'an Mercek Okuma projesinin iş takip panosu. Sıradaki işler bir hat üzerinde duraklar olarak çizilir; açık işler, bekleyen testler, tamamlanan işler ve son kararlar kartlar ve listeler hâlinde gösterilir. Filtrelenebilir, işaretlenebilir bir yapılacaklar listesi ve proje durum sayfası.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: bir araştırma projesinin durum panosu, sakin ve düzenli
+   IDEA mushaf fihristi ile hat haritası: işler bir yol üzerinde duraklar
+   PICTURE yeşil bant üstünde sıradaki işlerin hattı; her durak bir iş, engeller okla
+   COLOUR beyaz zemin, mushaf yeşili #0d4a3a bant, altın #c9a227 vurgu, kırmızı #c0392b engel
+   TYPE IBM Plex Sans 700 + IBM Plex Sans, Arapça için IBM Plex Sans Arabic
+   LAYOUT üstte başlık + rakamlar, altında tam genişlik hat; sonra pano sütunları; telefonda alt alta */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1412);--ink:light-dark(#14201c,#e6efe9);--mut:light-dark(#5b6b64,#9fb3aa);--line:light-dark(#dfe6e2,#23332d);--card:light-dark(#f5f8f6,#111d19);--grn:#0d4a3a;--grn2:light-dark(#0d4a3a,#5fbf9a);--gold:#c9a227;--red:light-dark(#b23a2c,#ff7a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.ar{font-family:"IBM Plex Sans Arabic","Amiri",serif;direction:rtl;unicode-bidi:isolate}
+h1,h2{line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--grn);color:#eef6f1}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+.head h1{font-size:clamp(30px,4.4vw,48px);font-weight:700}
+.head p{margin:10px 0 0;color:#c7ddd3;max-width:60ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px}
+.fg{border-top:2px solid var(--gold);padding-top:8px}
+.fg b{display:block;font-size:clamp(24px,3vw,32px);line-height:1.1;white-space:nowrap}
+.fg span{font-size:13px;color:#c7ddd3}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top">
+ <div class="wrap head">
+  <div>
+   <h1>Kur'an Mercek Okuma — iş panosu</h1>
+   <p>Okuma bitti; şimdi metin tabanını onarıp ön-kayıtlı testlere geçiyoruz. İlk iş: md. 83 düzeltme katmanı. Güncelleme 7 Aralık 2026, commit 24fe8c9.</p>
+  </div>
+  <div class="figs" id="figs"></div>
+ </div>
+</header>
+
+<style>
+.hatb{background:var(--grn);color:#eef6f1;padding-top:0}
+.hat{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;counter-reset:d}
+.hat::before{content:"";position:absolute;left:3%;right:3%;top:27px;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--gold) 0 14%,#2f7a61 14% 100%)}
+.st{position:relative;padding:0 8px;text-align:left;cursor:pointer;background:none;border:0;color:inherit;font:inherit}
+.dot{position:relative;width:62px;height:62px;border-radius:50%;background:#fff;color:var(--grn);display:grid;place-items:center;font-weight:700;font-size:20px;border:6px solid #2f7a61;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.st.now .dot{border-color:var(--gold);background:var(--gold);color:#14201c;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(201,162,39,.25),0 3px 0 rgba(0,0,0,.25)}}
+.st h3{font-size:15px;line-height:1.25;margin:12px 0 4px}
+.st p{font-size:13px;margin:0;color:#c7ddd3}
+.st .lv{display:inline-block;margin-top:6px;font-size:13px;padding:1px 8px;border-radius:10px;background:rgba(255,255,255,.12)}
+.st:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:8px}
+.leg{margin-top:18px;font-size:13px;color:#c7ddd3}
+@media(max-width:900px){.hat{grid-template-columns:minmax(0,1fr);gap:16px}.hat::before{left:27px;right:auto;top:10px;bottom:10px;width:8px;height:auto;background:#2f7a61}.st{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;align-items:start}.st h3{margin-top:4px}}
+</style>
+<section class="band hatb" aria-label="Sıradaki işler hattı">
+ <div class="wrap">
+  <div class="hat" id="hat"></div>
+  <p class="leg">Altın durak: şimdiki iş. Duraklar sırayla birbirini bekler; bir durağa tıklayınca aşağıdaki kartı açar.</p>
+ </div>
+</section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.chip{min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--grn);color:#fff;border-color:var(--grn)}
+.chip:focus-visible,#ara:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#ara{min-height:40px;font:inherit;font-size:16px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);flex:1 1 220px;max-width:340px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.col h2{font-size:20px;display:flex;justify-content:space-between;gap:8px;border-bottom:3px solid var(--grn2);padding-bottom:8px}
+.col h2 small{font-size:15px;color:var(--mut);font-weight:500}
+.col.dn h2{border-color:var(--gold)}
+.it{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px}
+.it.hl{outline:2px solid var(--gold)}
+.it input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--grn2)}
+.it h3{font-size:16px;line-height:1.3;margin:0}
+.it p{font-size:14px;margin:4px 0 0;color:var(--mut)}
+.it .tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tg span{font-size:13px;padding:1px 8px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}
+.tg .blk{border-color:var(--red);color:var(--red)}
+.it.ok h3{text-decoration:line-through;color:var(--mut)}
+.empty{color:var(--mut);font-size:14px;margin-top:12px}
+@media(max-width:980px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.col.dn{grid-column:1/-1}}
+@media(max-width:600px){.board{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="band">
+ <div class="wrap">
+  <div class="tools" role="toolbar" aria-label="Süzgeç">
+   <div id="chips" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+   <input id="ara" type="search" placeholder="Ara: T3, U08, md. 83…" aria-label="İşlerde ara">
+  </div>
+  <div class="board">
+   <section class="col"><h2>Sıradaki <small id="n1"></small></h2><div id="c1"></div></section>
+   <section class="col"><h2>Bekleyen <small id="n2"></small></h2><div id="c2"></div></section>
+   <section class="col dn"><h2>Bu hafta tamamlanan <small id="n3"></small></h2><div id="c3"></div></section>
+  </div>
+  <p class="empty">Kutucuklar yalnız bu tarayıcıda hatırlanır; asıl kayıt depodaki KARARLAR ve kapanış notlarıdır.</p>
+ </div>
+</main>
+
+<style>
+.dec{background:var(--card);border-top:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px}
+.tl li{border-left:4px solid var(--grn2);padding:4px 0 4px 12px}
+.tl b{display:block;font-size:15px}
+.tl span{font-size:14px;color:var(--mut)}
+.blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:10px;margin-top:26px}
+.bl{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
+.bl b{display:block}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:8px 0 4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--grn2)}
+.bl span{font-size:13px;color:var(--mut)}
+footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-top:1px solid var(--line)}
+</style>
+<section class="band dec">
+ <div class="wrap">
+  <h2>Bu oturumun kararları (md. 75–83)</h2>
+  <ol class="tl" id="tl"></ol>
+  <div class="blocks" id="blocks"></div>
+ </div>
+</section>
+<footer><div class="wrap">Kaynak: depo <code>sebahattintanas/claude_kuran_okuma</code> — <code>notlar/KARARLAR_okuma_sonu.md</code>, <code>OTURUM_2026-12-07_3_KAPANIS.md</code>, <code>TAM_OKUMA_SONU_LISTESI.md</code>, <code>YAPILACAKLAR.md</code>. Pano her oturum sonunda yenilenir.</div></footer>
+
+<script>
+{
+const KAT={metin:"Metin tabanı",aile3:"Aile 3",u08:"U08 / mukattaa",krip:"Kriptolog",test:"Ön-kayıtlı testler",arac:"Araç ve kayıt",korpus:"Kontrol korpusu",arayuz:"Arayüz"};
+const HAT=[
+ {id:"s1",k:"metin",t:"md. 83 düzeltme katmanı",p:"metin_duzeltme.json + yükleyici, dişli kol, yeni Aile 3 parmağı, denetim",lv:"Seviye 1–2"},
+ {id:"s2",k:"aile3",t:"Aile 3 Aşama 1 ön-kaydı",p:"yalnız T3; 0,80 eşiği önceden; vekil boyu eşit",lv:"Seviye 2–3"},
+ {id:"s3",k:"aile3",t:"Aile 3 Aşama 1 koşusu",p:"tek gerçek koşu + denetim",lv:"Seviye 3"},
+ {id:"s4",k:"u08",t:"Mukattaa tam denetimi",p:"tasarım → koşu → U08 resmî kapanışı",lv:"Seviye 2–3"},
+ {id:"s5",k:"krip",t:"K-4 ve K-5 kartları",p:"kriptolog olgunlaştırır, siz onaylar / reddedersiniz",lv:"Seviye 2"},
+ {id:"s6",k:"arac",t:"anahtar_denetim tabanı",p:"BOZUK 74 / taban 70; 4 borç",lv:"Seviye 1"},
+ {id:"s7",k:"korpus",t:"Kontrol korpusu",p:"Kur'an'a özgülük için şart (md. 53d); T4 testi burada",lv:"Seviye 3"}];
+const BEK=[
+ {id:"b1",k:"aile3",t:"ELS tek ön-kayıt",p:"Aile 3 içinde, açılmadı (md. 71e)."},
+ {id:"b2",k:"metin",t:"KFGQPC resmî metni çıkarsa karşılaştırma",p:"md. 82: şimdilik yalnız Tanzil 1.1; sitede dosya yok."},
+ {id:"b3",k:"metin",t:"Kıraat tabanı taraması",p:"23:87 / 23:89 lafız i'râbı Hafs baskılarından farklı; kıraat farkı taşıyan ayetler taranacak."},
+ {id:"b4",k:"test",t:"T2 aday havuzu toplu testi",p:"1042 kayıt; Bonferroni; motive eden gözlem kendi testinden dışlanır."},
+ {id:"b5",k:"test",t:"T3 açık adaylar 1039–1042",p:"karşıt çift, sûre sınırı, Allah ve insan için eş sözcük, fâsıla çeşitliliği."},
+ {id:"b6",k:"test",t:"T5 öbür ön-kayıt dosyaları",p:"20 dosya: dikey okuma, mercekler, yön testi, nakarat, insan üçlüsü…"},
+ {id:"b7",k:"test",t:"T6 eski takip testleri",p:"kip ayrımı, esmâ-mühür, sıfat zinciri, fraktal kuyruk, tohum, hudûd, rahmân/rahîm, kıssa, koridor, خزن."},
+ {id:"b8",k:"test",t:"T7 \"KAPATILAMAZ\" gözlemleri",p:"tam sayımla sınanacak (yanlı örneklem kuralı)."},
+ {id:"b9",k:"arac",t:"D: bölüm denetimi bulguları",p:"sûre 3–8 bekleyen dosyaları (8 + 16 + 16 + 19 + 21 + 10) üç sınıfa ayrılacak."},
+ {id:"b10",k:"arac",t:"K-3 denetim notları N1–N8",p:"çıktı biçimi dersleri (NaN'lı JSON, _meta parmak SHA'sı); gelecek betiklere."},
+ {id:"b11",k:"arayuz",t:"Arayüz (kuran_okuma.html)",p:"fizikçi mercek metinleri kayıp; rozet kapsamı genişletilecek (A4)."},
+ {id:"b12",k:"arayuz",t:"Ses / anlatım kolu",p:"Türkçe meal anlatımı, ses sentezi — ertelendi (A3)."}];
+const BIT=[
+ {id:"d1",k:"test",t:"K-3 / H1-k2 tek koşu",p:"Hitap üç ölçüde de desteklenmedi (r 6 / 8 / 19, K 59). Denetim GEÇER.",m:"md. 75–76"},
+ {id:"d2",k:"aile3",t:"Aile 3 Aşama 0",p:"Dönüşüm tablosu + yalnız sentetik güç analizi. Denetim GEÇER.",m:"md. 77–78"},
+ {id:"d3",k:"aile3",t:"Dönüşüm tablosu donduruldu",p:"Rasm-2 28 tip + konumlu iskelet 18 sınıf.",m:"md. 79"},
+ {id:"d4",k:"metin",t:"Tanzil 1.1 karşılaştırması",p:"117 ayet farklı; 13 ilk ayette 25 harf eksik bulundu.",m:"md. 80–82"},
+ {id:"d5",k:"metin",t:"Metin tabanı kararları",p:"İlk ayetler kuralı; 12:39/41 dişsiz + dişli kol; بعدما değişmez.",m:"md. 83"},
+ {id:"d6",k:"u08",t:"U08 tek koşu",p:"Önceki oturum; mukattaa denetimi bekliyor.",m:"md. 70"},
+ {id:"d7",k:"krip",t:"K-3 ön-kaydı donduruldu",p:"Kriptolog oturumu; sürüm 5.",m:"md. 73"}];
+const KAR=[["md. 75","K-3 tek koşu: koş"],["md. 76","K-3 sonucu tam kayıt"],["md. 77","Tablo: önce metin tarihçi; iskelet konumlu 18 sınıf"],["md. 78","Aile 3 Aşama 1 yalnız T3"],["md. 79","Dönüşüm tablosu dondu"],["md. 80","Tanzil / KFGQPC karşılaştırması"],["md. 81","İkinci kaynak resmî olmalı"],["md. 82","KFGQPC olmadan devam"],["md. 83","Metin tabanı düzeltmesi"]];
+const BLK=[["Okuma","6236 / 6236 ayet",100],["K — kullanıcı kararları","K1–K4 tamam",100],["O — ölçüm onarımları","O1–O11 tamam",100],["E — toplu eşitlemeler","E1–E6 tamam",100],["T — ön-kayıtlı testler","T1, T1b, T4 koşuldu; T2, T3, T5–T7 açık",3/7*100],["A — altyapı","A1, A2 tamam; A3, A4 ertelendi",50]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let done={};try{done=JSON.parse(localStorage.getItem("mercek_pano_v1")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("mercek_pano_v1",JSON.stringify(done))}catch(e){}};
+let kat="hepsi",q="";
+document.getElementById("figs").innerHTML=[["6236","ayet okundu"],["83","karar maddesi"],[String(HAT.length),"sıradaki iş"],[String(BEK.length),"bekleyen iş"]].map(([b,s])=>`<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
+document.getElementById("hat").innerHTML=HAT.map((h,i)=>`<button class="st${i===0?" now":""}" data-id="${h.id}" type="button"><div class="dot">${i+1}</div><div><h3>${esc(h.t)}</h3><p>${esc(h.p)}</p><span class="lv">${esc(h.lv)}</span></div></button>`).join("");
+const card=(x,extra)=>`<article class="it${done[x.id]?" ok":""}" id="k-${x.id}"><input type="checkbox" data-id="${x.id}" ${done[x.id]?"checked":""} aria-label="${esc(x.t)} tamamlandı"><div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p><div class="tg"><span>${esc(KAT[x.k])}</span>${extra||""}</div></div></article>`;
+const fit=x=>(kat==="hepsi"||x.k===kat)&&(!q||(x.t+" "+x.p+" "+(x.lv||"")+" "+(x.m||"")).toLocaleLowerCase("tr").includes(q));
+const draw=()=>{
+ const a=HAT.filter(fit),b=BEK.filter(fit),c=BIT.filter(fit);
+ document.getElementById("c1").innerHTML=a.map((x,i)=>card(x,`<span>${esc(x.lv)}</span>${HAT.indexOf(x)>0?`<span class="blk">önce: ${HAT.indexOf(x)}. durak</span>`:""}`)).join("")||'<p class="empty">Bu süzgeçte iş yok.</p>';
+ document.getElementById("c2").innerHTML=b.map(x=>card(x)).join("")||'<p class="empty">Bu süzgeçte iş yok.</p>';
+ document.getElementById("c3").innerHTML=c.map(x=>card(x,`<span>${esc(x.m)}</span>`)).join("")||'<p class="empty">Bu süzgeçte iş yok.</p>';
+ document.getElementById("n1").textContent=a.length;document.getElementById("n2").textContent=b.length;document.getElementById("n3").textContent=c.length;
+};
+document.getElementById("chips").innerHTML=[["hepsi","Hepsi"],...Object.entries(KAT)].map(([k,v])=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${k==="hepsi"}">${esc(v)}</button>`).join("");
+document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;kat=b.dataset.k;document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));draw()});
+document.getElementById("ara").addEventListener("input",e=>{q=e.target.value.trim().toLocaleLowerCase("tr");draw()});
+document.querySelector(".board").addEventListener("change",e=>{const id=e.target.dataset.id;if(!id)return;if(e.target.checked)done[id]=1;else delete done[id];save();draw()});
+document.getElementById("hat").addEventListener("click",e=>{const s=e.target.closest(".st");if(!s)return;kat="hepsi";q="";document.getElementById("ara").value="";document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c.dataset.k==="hepsi"));draw();const el=document.getElementById("k-"+s.dataset.id);if(el){el.classList.add("hl");el.scrollIntoView({behavior:"smooth",block:"center"});setTimeout(()=>el.classList.remove("hl"),2200)}});
+document.getElementById("tl").innerHTML=KAR.map(([m,t])=>`<li><b>${esc(m)}</b><span>${esc(t)}</span></li>`).join("");
+document.getElementById("blocks").innerHTML=BLK.map(([t,s,p])=>`<div class="bl"><b>${esc(t)}</b><div class="bar"><i style="width:${Math.round(p)}%"></i></div><span>${esc(s)}</span></div>`).join("");
+draw();
+}
+</script>
+</body>
+</html>
