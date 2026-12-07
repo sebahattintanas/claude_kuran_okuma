@@ -130,3 +130,63 @@ Bellek: kol başına (S × 420.000) int32/int64 matrisler, tepe ≈ 1–1,5 GB.
 - AÇIK-1 … AÇIK-8 kullanıcı / denetçi onayı bekler.
 - §9 yer tutucuları için SHA'lar yukarıda (`u08_sinif.py`, `u08_sinif.json`, test betiği). Betik AÇIK kararlarıyla değişirse SHA yeniden alınır; `u08_sinif.json` değişmez.
 - Commit / push yapılmadı.
+
+---
+
+## § 1018 null düzeltmesi (md. 66x)
+
+### Kalibrasyon ölçütü — SINAMADAN ÖNCE yazıldı (2026-12-07; henüz hiçbir aday null koşulmadı)
+- **Birincil ölçüt (md. 66x, yönetici):** blok yapılı kurulumda (kalıcı Markov, sûre sonu etkisiz; §5-ii'de %31'i veren kurulum aynen:
+  `yapay_korpus_null(default_rng([555, r]))`, r = 0…199) 200 korpus, B = 2.000, kol 0 biçimi; **α = 0,05'te ret oranı ≤ 0,075** ise
+  aday null kalibre sayılır. α = 0,01 ret oranı yanında raporlanır.
+- Öteki kurulumlar (döndürülmüş veri, az kalıcı Markov, bağımsız sınıflar, çok kalıcı Markov) aynı 200 × B = 2.000 ile **betimleme** olarak
+  raporlanır; birincil ölçüte eklenmez. Ancak bir aday birincil ölçütü geçip bunlardan birinde açıkça yüksek ret verirse (> 0,075) bu
+  raporda ayrıca işaretlenir ve önerilmez.
+- Güç: ekilmiş sûre sonu etkisi (sûrelerin %30'u ve %10'u önceki kısımda olmayan yeni sınıfa 4–6 ayetlik son blokla biter; taban kalıcı
+  Markov), 200 korpus, B = 2.000, α = 0,05 ret oranı.
+- Adaylar (tanımlar aşağıda): N0 = mevcut döngüsel kaydırma (karşılaştırma), N1 = döngüsel koşu birleştirmeli kaydırma (gözlenen
+  istatistik değişmez), N2 = gözlenen ve null aynı döngüsel uzayda (kesimden geriye koşu parçası; kesimi içeren döngüsel koşu dışlanır),
+  N3 = zaman tersinme null'u (sûre başına {son, baş} eşit olasılıkla).
+- Birden çok aday ölçütü geçerse öneri sırası: (1) gözlenen istatistiği değiştirmeyen, (2) varsayımı daha zayıf, (3) gücü yüksek olan.
+
+### Aday null'lar (tanım ve geçerlilik)
+Gösterge (ön-kayıt §7, kol 0): son koşu L ≥ 3, n − L ≥ 3, sınıfı önceki kısımda yok. Dizi döngüsel düşünülür (son ayet ile ilk ayet komşu); kesim k ∈ {0…n−1}, j = k − 1.
+- **N0 (mevcut):** kaydırılmış doğrusal dizide ön-kayıt göstergesi. Yanlılığın kaynağı: kesim çoğu kez bir koşunun içine düşer, koşunun kalanı başa geçer ve "önceki kısım"da sayılır.
+- **N1 (döngüsel koşu birleştirme; gözlenen değişmez):** I1(k) = [c_j ≠ c_k] ∧ L ≥ 3 ∧ n − L ≥ 3 ∧ sınıf döngüsel dizide tek koşu (L: j'de biten döngüsel koşu). I1(0) ön-kayıt göstergesiyle özdeş (her yapay sûrede assert edildi). H0: döngüsel değiştirilebilirlik altında kesin.
+- **N2 (gözlenen ve null aynı döngüsel uzayda):** I2(k) = L ≥ 3 ∧ n − L ≥ 3 ∧ sınıf döngüsel dizide tek koşu; L = j'yi içeren döngüsel koşunun kesimden geriye kalan parçası (koşunun kesimden sonraki parçası "önceki kısım"da sayılmaz). Gözlenen I2(0). Ön-kayıttan tek fark: sûre aynı sınıfla başlayıp bitiyor ve o sınıf başka hiçbir yerde yoksa I2 = 1 (ön-kayıt 0). H0: döngüsel değiştirilebilirlik altında kesin; durağan süreçte yaklaşık (kesim gözlenende ve null'da koşuyu aynı biçimde böler; kalan fark yapay baş–son kavşağının null'da "geri kalan" kısımda bulunması).
+- **N3 (zaman tersinme):** sûre başına null değeri {I(dizi), I(ters dizi)} eşit olasılıkla; gözlenen değişmez. H0: dizi ile tersi aynı dağılımlı (tersinir durağan süreç) altında kesin. Sorduğu soru "son, baştan farklı mı"dır.
+
+Deneme betiği: `betikler/u08_1018_null_deneme.py` (SHA `aac3623933a3740d74661c17e46e331458836eb2c5f1832cbcfa10480275d8c0`);
+çıktılar `ciktilar/u08_1018_null_deneme.json` (`3545e6c5…`), `.txt` (`bcf57990…`). `u08_kontrol.py` değiştirilmedi (SHA `c732d86d…` aynı).
+
+### Kalibrasyon (200 korpus × 100 yapay sûre, n U{3..200}, B = 2.000, kol 0 biçimi, uygunluk n ≥ 6)
+
+| Kurulum | N0 0,05 / 0,01 | N1 0,05 / 0,01 | N2 0,05 / 0,01 | N3 0,05 / 0,01 |
+|---|---|---|---|---|
+| **S1 blok yapılı Markov, kalıcılık U(0, 0,8) (birincil)** | 0,305 / 0,135 | 0,300 / 0,150 | **0,015 / 0,010** | **0,000 / 0,000** |
+| S2 döndürülmüş (döngüsel değiştirilebilir) | 0,015 / 0,005 | 0,020 / 0,005 | 0,015 / 0,005 | 0,000 / 0,000 |
+| S3 az kalıcı Markov U(0, 0,3) | 0,070 / 0,005 | 0,065 / 0,000 | 0,035 / 0,005 | 0,000 / 0,000 |
+| S4 bağımsız (iid) | 0,000 / 0,000 | 0,000 / 0,000 | 0,000 / 0,000 | 0,000 / 0,000 |
+| S5 çok kalıcı Markov U(0,6, 0,9) | **0,975** / 0,890 | **0,980** / 0,885 | 0,050 / 0,005 | 0,015 / 0,005 |
+
+**Ölçüt (S1, ret α=0,05 ≤ 0,075):** N0 KALDI · N1 KALDI · **N2 GEÇTİ** · **N3 GEÇTİ**. N2 ve N3 öteki dört kurulumda da ≤ 0,05.
+N1 beklendiği gibi kaldı: koşuları birleştirmek yetmiyor, çünkü gözlenen kesim (yapay kavşak) neredeyse her zaman bir koşu sınırıdır, rastgele kesim ise kalıcı dizide nadiren öyledir. Çok kalıcı dizide (S5) mevcut null %97,5 ret veriyor; fâsıla dizilerinin blok yapısı düşünülürse N0 ile koşu yapılmamalı.
+
+### Güç (ekilmiş sûre sonu etkisi; taban kalıcı Markov U(0, 0,8); 200 korpus)
+
+| Ekim | N2 α=0,05 (B = 2.000) | N3 α=0,05 | N2 küresel eşik 0,05/1040 (kesin p) | N3 küresel eşik (kesin p) |
+|---|---|---|---|---|
+| %30 sûre | 1,000 | 1,000 | 1,000 | 1,000 |
+| %10 sûre | 0,970 | 0,860 | **0,835** | **0,040** |
+
+(N0 / N1'in güç değerleri yanlı null nedeniyle anlamsız: S1'de zaten %30 ret.)
+Kesin p: N2 için sûre başına null olasılığıyla Poisson-binom, N3 için Binom(d, ½) (d = son ve baş göstergesi farklı sûre sayısı).
+**N3'ün yapısal sınırı:** ulaşılabilir en küçük p = 2^−d. Küresel eşiğe (0,0000481) ulaşmak için d ≥ 15 gerekir; S1'de d'nin medyanı 2, %10 ekimde 11. §1.5'in "ulaşılabilir en küçük p ≤ eşik/20" ilkesi N3'te d'ye bağlı olarak bozulur ve d gerçek veriye bakmadan bilinemez.
+
+### Öneri
+- Sınamadan önce yazdığım öneri sırasına (1. gözlenen değişmesin, 2. zayıf varsayım, 3. güç) harfiyen uyulursa **N3** seçilir (gözleneni değiştirmez).
+  Ancak N3 küresel eşikte güçsüz (%10 ekimde 0,04) ve §1.5'in ulaşılabilirlik ilkesiyle çelişebilir. Bu sınır sıralamayı yazarken hesaba katılmamıştı; sıralamayı sonuçtan sonra kendim değiştirmiyorum, kararı kullanıcıya bırakıyorum.
+- **Matematikçinin eğilimi: N2** (S1 0,015; S5 0,050; S2–S4 ≤ 0,035; küresel eşik gücü %10 ekimde 0,835). Bedeli: gözlenen göstergenin tanımında küçük bir değişiklik (yukarıda) gerekir. Bu md. 57(3) / §7'den sapmadır ve dondurmadan önce ön-kayda yazılmalıdır.
+- Hangisi seçilirse seçilsin md. 66x'teki (b) koşulu (betimlemeye inme) DEVREYE GİRMEZ: iki aday da ölçütü geçti.
+- **Açık kalanlar (seçimden sonra ön-kayda yazılmalı):** (i) 1018 kol 1, 3, 4, 6 aynı null'u alır; kol 6'da L ≥ 5 / n − L ≥ 5 doğrudan uyarlanır. (ii) Kol 7 ("azınlık" payı < 0,10) için N2'de "önceki kısım"ın tanımı gerekir; öneri: kesimi içeren döngüsel koşu dışındaki ayetlerde sınıf payı, payda n − L. N3'te tanım aynen kalır. (iii) Kol 2 (bağımsız permütasyon) değişmez. (iv) Raporda "baş–son yapay komşuluğu" cümlesi yerine seçilen null'un H0'ı yazılır (N2: döngüsel değiştirilebilirlik / yaklaşık durağanlık; N3: tersinirlik).
+- Commit / push yapılmadı.

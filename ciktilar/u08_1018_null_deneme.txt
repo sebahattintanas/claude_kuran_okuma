@@ -1,0 +1,33 @@
+S1_blok_kalici_Markov (birincil; §5-ii aynen)        N0: ret(0,05) = 0.305  ret(0,01) = 0.135  ort p = 0.302
+S1_blok_kalici_Markov (birincil; §5-ii aynen)        N1: ret(0,05) = 0.300  ret(0,01) = 0.150  ort p = 0.304
+S1_blok_kalici_Markov (birincil; §5-ii aynen)        N2: ret(0,05) = 0.015  ret(0,01) = 0.010  ort p = 0.590
+S1_blok_kalici_Markov (birincil; §5-ii aynen)        N3: ret(0,05) = 0.000  ret(0,01) = 0.000  ort p = 0.737
+S2_dondurulmus (döngüsel değiştirilebilir)           N0: ret(0,05) = 0.015  ret(0,01) = 0.005  ort p = 0.710
+S2_dondurulmus (döngüsel değiştirilebilir)           N1: ret(0,05) = 0.020  ret(0,01) = 0.005  ort p = 0.711
+S2_dondurulmus (döngüsel değiştirilebilir)           N2: ret(0,05) = 0.015  ret(0,01) = 0.005  ort p = 0.644
+S2_dondurulmus (döngüsel değiştirilebilir)           N3: ret(0,05) = 0.000  ret(0,01) = 0.000  ort p = 0.849
+S3_az_kalici_Markov (kalıcılık U(0, 0,3))            N0: ret(0,05) = 0.070  ret(0,01) = 0.005  ort p = 0.697
+S3_az_kalici_Markov (kalıcılık U(0, 0,3))            N1: ret(0,05) = 0.065  ret(0,01) = 0.000  ort p = 0.698
+S3_az_kalici_Markov (kalıcılık U(0, 0,3))            N2: ret(0,05) = 0.035  ret(0,01) = 0.005  ort p = 0.719
+S3_az_kalici_Markov (kalıcılık U(0, 0,3))            N3: ret(0,05) = 0.000  ret(0,01) = 0.000  ort p = 0.876
+S4_bagimsiz (iid)                                    N0: ret(0,05) = 0.000  ret(0,01) = 0.000  ort p = 0.960
+S4_bagimsiz (iid)                                    N1: ret(0,05) = 0.000  ret(0,01) = 0.000  ort p = 0.960
+S4_bagimsiz (iid)                                    N2: ret(0,05) = 0.000  ret(0,01) = 0.000  ort p = 0.942
+S4_bagimsiz (iid)                                    N3: ret(0,05) = 0.000  ret(0,01) = 0.000  ort p = 0.983
+S5_cok_kalici_Markov (kalıcılık U(0,6, 0,9))         N0: ret(0,05) = 0.975  ret(0,01) = 0.890  ort p = 0.008
+S5_cok_kalici_Markov (kalıcılık U(0,6, 0,9))         N1: ret(0,05) = 0.980  ret(0,01) = 0.885  ort p = 0.008
+S5_cok_kalici_Markov (kalıcılık U(0,6, 0,9))         N2: ret(0,05) = 0.050  ret(0,01) = 0.005  ort p = 0.537
+S5_cok_kalici_Markov (kalıcılık U(0,6, 0,9))         N3: ret(0,05) = 0.015  ret(0,01) = 0.005  ort p = 0.613
+G30_guc_%30_ekim (taban kalıcı Markov U(0, 0,8))     N0: ret(0,05) = 1.000  ret(0,01) = 1.000  ort p = 0.000
+G30_guc_%30_ekim (taban kalıcı Markov U(0, 0,8))     N1: ret(0,05) = 1.000  ret(0,01) = 1.000  ort p = 0.000
+G30_guc_%30_ekim (taban kalıcı Markov U(0, 0,8))     N2: ret(0,05) = 1.000  ret(0,01) = 1.000  ort p = 0.000
+G30_guc_%30_ekim (taban kalıcı Markov U(0, 0,8))     N3: ret(0,05) = 1.000  ret(0,01) = 1.000  ort p = 0.001
+G10_guc_%10_ekim (taban kalıcı Markov U(0, 0,8))     N0: ret(0,05) = 1.000  ret(0,01) = 1.000  ort p = 0.001
+G10_guc_%10_ekim (taban kalıcı Markov U(0, 0,8))     N1: ret(0,05) = 1.000  ret(0,01) = 1.000  ort p = 0.001
+G10_guc_%10_ekim (taban kalıcı Markov U(0, 0,8))     N2: ret(0,05) = 0.970  ret(0,01) = 0.965  ort p = 0.006
+G10_guc_%10_ekim (taban kalıcı Markov U(0, 0,8))     N3: ret(0,05) = 0.860  ret(0,01) = 0.610  ort p = 0.037
+S1_blok_kalici_Markov (birincil; §5-ii aynen)        kesin p: küresel eşikte ret N2 = 0.000, N3 = 0.000; α=0,05 N2 = 0.015, N3 = 0.000; N3 d medyan 2 (en küçük p medyan 2.50e-01)
+S5_cok_kalici_Markov (kalıcılık U(0,6, 0,9))         kesin p: küresel eşikte ret N2 = 0.000, N3 = 0.000; α=0,05 N2 = 0.040, N3 = 0.015; N3 d medyan 8 (en küçük p medyan 3.91e-03)
+G30_guc_%30_ekim (taban kalıcı Markov U(0, 0,8))     kesin p: küresel eşikte ret N2 = 1.000, N3 = 1.000; α=0,05 N2 = 1.000, N3 = 1.000; N3 d medyan 30 (en küçük p medyan 6.98e-10)
+G10_guc_%10_ekim (taban kalıcı Markov U(0, 0,8))     kesin p: küresel eşikte ret N2 = 0.835, N3 = 0.040; α=0,05 N2 = 0.970, N3 = 0.845; N3 d medyan 11 (en küçük p medyan 4.88e-04)
+Ölçüt (S1, ret(0,05) ≤ 0,075): N0 KALDI, N1 KALDI, N2 GEÇTİ, N3 GEÇTİ
