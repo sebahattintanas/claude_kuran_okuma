@@ -1302,3 +1302,17 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(d) K4:** §0.1'e: "eşiği geçer" = p ≤ 0,05/1040; null sd ve bootstrap kovaryansı ddof = 0.
     - **(e) Bayat metinler:** betik başlığı sürüm notu, ön-kayıt §0 "Sıra" satırı; 1018 kol 7 pay (R(j) dışı) / payda (n − L) asimetrisi raporda bir cümle.
     - Sonra: denetçi kısa teyit → dondurma kartı (Seviye 3) → tek koşu (Seviye 3).
+
+68. **U08 DONDURMA (2026-12-07 sabah) — kullanıcı: "a".** Seviye 3. Denetimler: `rapor_U08_onkayit.md`, `rapor_U08_onkayit_2.md`,
+    `rapor_U08_betik.md` (KOŞULLU GEÇER), `rapor_U08_betik_2.md` (GEÇER). Seçenekler: (a) dondur · (b) dondurma, bir noktayı yeniden aç ·
+    (c) bekle. Karar (a). Dondurulanlar (zincir: bu madde → parmak dosyası → 11 dosya):
+      `tablolar/u08_parmak.json` 2b9af5870594f1239e8417ce17ea5dcdf0df1a1bc67da22839d8988b5b9bacb9
+      `notlar/ONKAYIT_U08.md` af66013306394d435a6a2fb3091e9403bb48ff74c0a9fac8162a672a53fe7b05
+      `betikler/u08_kontrol.py` 3916f4c8ea4feec50de1d9af275829c419f9f9bdd346f755fb964dcd1997d315
+      `betikler/u08_sinif.py` c075c379d65b9716b12afa5fd75c5abb07dbd195efcd409187e7f2fc33468705
+      `tablolar/u08_sinif.json` 435cddba29cbfac051c057191fd2ebbcc2f19fe5750c053841d81191f6eec23f
+    Parmak dosyasındaki öteki girdiler: `veri/kuran_veri.json`, `betikler/defter.py`, U.json, t2_triyaj, t2_t3_ekleri, aday_bulgular,
+    m_adaylar (11 SHA, `kos_kip()` koşudan önce denetler; numpy 2.5.3). Ana testler 7, 114, 509, 1018, 1042 (payda 5 p; eşik 0,05/1040);
+    427, 466 yalnız betimleme; 509 kırılgan olamaz. Sapmalar: md. 65, 66k, 66s, 66y. Körlük: md. 66c (509, 12 sûre ham değer). Not:
+    `u08_kontrol.py` satır 3'teki sürüm notu tarihsel (doğru not satır 5). Bu dosyalar artık değişmez; değişiklik yalnız sapma kaydıyla.
+    Tek koşu ayrı Seviye 3 kararıdır.
