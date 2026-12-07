@@ -1421,3 +1421,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ayetlerinin büyük kısmını düşürür, merkezin kendisini değiştirir (md. 60a).
     - **(i) AÇIK-8 kırılgan tetikleyici — kullanıcı: "(c) Hiçbiri".** Hiçbir duyarlılık kolu "kırılgan" etiketini tetiklemez; bütün kollar (kol 1 tekil
       evren, kol 5 morfoloji düzeltme dahil) yalnız betimleme olarak raporlanır. Matematikçi eğilimi (a) yalnız kol 1 idi. Öteki seçenek: (b) kol 1 + kol 5.
+    - **(j) AÇIK-9 Rab tanımı — kullanıcı: "(a) 975 ana + 2 kol".** Ana 975 kelime (md. 64 tablo aynen); kol 3 R-k1 (Allah dışı 11 çıkar, `gonderge2` öncelikli)
+      ve kol 4 R-k2 (+ tartışmalı 2) betimleme. Öteki seçenekler: (b) R-k1 ana · (c) yalnız ana. Örnek 12:42 عِندَ رَبِّكَ "efendinin yanında".
