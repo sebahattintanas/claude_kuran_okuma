@@ -61,3 +61,10 @@ Bütün commit'ler doğrudan `main`'e itildi; her yazımdan önce `git pull --re
 
 **Yeni oturumun ilk işi (bekleyenlerde 1. sıraya):** md. 83 uygulaması — `tablolar/metin_duzeltme.json` + salt okur yükleyici (ör. `betikler/metin_taban.py`),
 dişli kol tanımı, yeni Aile 3 parmağı (ayrı dosya; md. 79 ham kolu korunur), denetçi denetimi; ardından Aile 3 Aşama 1 ön-kaydı (yalnız T3). Sıradaki KARARLAR maddesi: **84**.
+
+## Ek 2 (gece) — Okuma 2 (md. 84–85) ve sabah görevi
+- Pano: https://claude.ai/artifact/19wdvDtdjxdtcYzjuE3qV6 (`sunum/yapilacaklar.html`; slug 013f9f00-cf70-441c-a8c8-05a2fa0905bd).
+- Ekip masası Okuma 2 tur 1: 10 kart + `notlar/ekip_masasi/okuma2_tur1/SENTEZ.md`; plan `notlar/OKUMA2_PLAN_taslak.md`.
+- md. 84 (yeni sürüm + kör uyum; pilot sonra tüm metin; Kur'an'a dayalı tanımlar; kullanıcı ~60 ayet etiketler), md. 85 (12 açık karar).
+- Zamanlanmış görev "Mercek sabah kararları": her gün 07:37 (İstanbul); bekleyen kararları sorar, sonraki adıma geçer, panoyu yeniler.
+- Sıradaki: Evre 0 (md. 83 uygulaması, üretici betikler, taban künyesi, i'râb tam taraması, kıraat kaynağı). Sıradaki KARARLAR maddesi: **86**.

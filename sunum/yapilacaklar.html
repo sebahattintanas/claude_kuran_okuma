@@ -43,7 +43,7 @@ h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
  <div class="wrap head">
   <div>
    <h1>Kur'an Mercek Okuma — iş panosu</h1>
-   <p>Okuma bitti; şimdi metin tabanını onarıp ön-kayıtlı testlere geçiyoruz. İlk iş: md. 83 düzeltme katmanı. Güncelleme 7 Aralık 2026 gece. Okuma 2 planı taslak olarak açıldı.</p>
+   <p>Okuma bitti; şimdi metin tabanını onarıp ön-kayıtlı testlere geçiyoruz. İlk iş: md. 83 düzeltme katmanı. Güncelleme 7 Aralık 2026 gece. Okuma 2 planı açıldı; 12 açık karar verildi (md. 85). Her sabah 07:37'de bekleyen kararlar sorulur ve pano yenilenir.</p>
   </div>
   <div class="figs" id="figs"></div>
  </div>
@@ -100,7 +100,7 @@ h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
   <div class="ev">
    <div class="e now"><b>Evre 0</b><h3>Taban ve altyapı</h3><p>md. 83, üretici betikler, künye, dil borçları, meal tabanı</p></div>
    <div class="e"><b>Evre 1</b><h3>Şema ve kod kitabı</h3><p>ekip masası tur 2 → ön-kayıt → dondurma</p></div>
-   <div class="e"><b>Evre 2</b><h3>Pilot</h3><p>tek sûre (öneri: 37); iki kör okuyucu + denetçi</p></div>
+   <div class="e"><b>Evre 2</b><h3>Pilot</h3><p>sûre 37 Saffât (md. 85a); iki kör okuyucu + denetçi</p></div>
    <div class="e"><b>Evre 3</b><h3>Tüm metin</h3><p>mushaf sırası, gece çalışması, sabah karar kuyruğu</p></div>
    <div class="e"><b>Evre 4</b><h3>Körlük açılır</h3><p>Okuma 1 ile uyum; sizin ~60 ayetlik etiketiniz</p></div>
    <div class="e"><b>Evre 5</b><h3>Ürünler</h3><p>kavram ve anlatı haritası; sonra kontrol korpusu</p></div>
@@ -161,7 +161,7 @@ footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-to
 </style>
 <section class="band dec">
  <div class="wrap">
-  <h2>Bu oturumun kararları (md. 75–84)</h2>
+  <h2>Bu oturumun kararları (md. 75–85)</h2>
   <ol class="tl" id="tl"></ol>
   <div class="blocks" id="blocks"></div>
  </div>
@@ -182,7 +182,7 @@ const HAT=[
 const BEK=[
  {id:"b1",k:"aile3",t:"ELS tek ön-kayıt",p:"Aile 3 içinde, açılmadı (md. 71e)."},
  {id:"b2",k:"metin",t:"KFGQPC resmî metni çıkarsa karşılaştırma",p:"md. 82: şimdilik yalnız Tanzil 1.1; sitede dosya yok."},
- {id:"b3",k:"metin",t:"Kıraat tabanı taraması",p:"23:87 / 23:89 lafız i'râbı Hafs baskılarından farklı; kıraat farkı taşıyan ayetler taranacak."},
+ {id:"b3",k:"metin",t:"Kıraat bayrağı kaynağı",p:"en-Neşr temelli kıraat farkı listesi Evre 0'da (md. 85l); 23:87/89 borcu kapandı (md. 85d)."},
  {id:"b4",k:"test",t:"T2 aday havuzu toplu testi",p:"1042 kayıt; Bonferroni; motive eden gözlem kendi testinden dışlanır."},
  {id:"b5",k:"test",t:"T3 açık adaylar 1039–1042",p:"karşıt çift, sûre sınırı, Allah ve insan için eş sözcük, fâsıla çeşitliliği."},
  {id:"b6",k:"test",t:"T5 öbür ön-kayıt dosyaları",p:"20 dosya: dikey okuma, mercekler, yön testi, nakarat, insan üçlüsü…"},
@@ -191,7 +191,7 @@ const BEK=[
  {id:"b9",k:"arac",t:"D: bölüm denetimi bulguları",p:"sûre 3–8 bekleyen dosyaları (8 + 16 + 16 + 19 + 21 + 10) üç sınıfa ayrılacak."},
  {id:"b10",k:"arac",t:"K-3 denetim notları N1–N8",p:"çıktı biçimi dersleri (NaN'lı JSON, _meta parmak SHA'sı); gelecek betiklere."},
  {id:"b11",k:"arayuz",t:"Arayüz (kuran_okuma.html)",p:"fizikçi mercek metinleri kayıp; rozet kapsamı genişletilecek (A4)."},
- {id:"b12",k:"arayuz",t:"Ses / anlatım kolu",p:"Türkçe meal anlatımı, ses sentezi — ertelendi (A3)."}];
+ {id:"b12",k:"arayuz",t:"Ses / anlatım kolu",p:"Türkçe meal anlatımı, ses sentezi — ertelendi (A3)."},{id:"b13",k:"metin",t:"Diyanet meali (karşılaştırma kolu)",p:"Dış kaynak; dosya gerekirse sizden (md. 85b)."},{id:"b14",k:"metin",t:"İ'râb borçları tam tarama",p:"Sâlim müennes çoğul ve gayr-i munsarif vakaları; liste gelince tek karar (md. 85c)."}];
 const BIT=[
  {id:"d1",k:"test",t:"K-3 / H1-k2 tek koşu",p:"Hitap üç ölçüde de desteklenmedi (r 6 / 8 / 19, K 59). Denetim GEÇER.",m:"md. 75–76"},
  {id:"d2",k:"aile3",t:"Aile 3 Aşama 0",p:"Dönüşüm tablosu + yalnız sentetik güç analizi. Denetim GEÇER.",m:"md. 77–78"},
@@ -200,13 +200,13 @@ const BIT=[
  {id:"d5",k:"metin",t:"Metin tabanı kararları",p:"İlk ayetler kuralı; 12:39/41 dişsiz + dişli kol; بعدما değişmez.",m:"md. 83"},
  {id:"d6",k:"u08",t:"U08 tek koşu",p:"Önceki oturum; mukattaa denetimi bekliyor.",m:"md. 70"},
  {id:"d7",k:"krip",t:"K-3 ön-kaydı donduruldu",p:"Kriptolog oturumu; sürüm 5.",m:"md. 73"}];
-const KAR=[["md. 75","K-3 tek koşu: koş"],["md. 76","K-3 sonucu tam kayıt"],["md. 77","Tablo: önce metin tarihçi; iskelet konumlu 18 sınıf"],["md. 78","Aile 3 Aşama 1 yalnız T3"],["md. 79","Dönüşüm tablosu dondu"],["md. 80","Tanzil / KFGQPC karşılaştırması"],["md. 81","İkinci kaynak resmî olmalı"],["md. 82","KFGQPC olmadan devam"],["md. 83","Metin tabanı düzeltmesi"],["md. 84","Okuma 2: yeni sürüm + kör uyum; pilot sonra tüm metin"]];
+const KAR=[["md. 75","K-3 tek koşu: koş"],["md. 76","K-3 sonucu tam kayıt"],["md. 77","Tablo: önce metin tarihçi; iskelet konumlu 18 sınıf"],["md. 78","Aile 3 Aşama 1 yalnız T3"],["md. 79","Dönüşüm tablosu dondu"],["md. 80","Tanzil / KFGQPC karşılaştırması"],["md. 81","İkinci kaynak resmî olmalı"],["md. 82","KFGQPC olmadan devam"],["md. 83","Metin tabanı düzeltmesi"],["md. 84","Okuma 2: yeni sürüm + kör uyum; pilot sonra tüm metin"],["md. 85","Okuma 2 açık kararları 1–12: pilot 37, Diyanet kolu, körlük, hakem…"]];
 const BLK=[["Okuma","6236 / 6236 ayet",100],["K — kullanıcı kararları","K1–K4 tamam",100],["O — ölçüm onarımları","O1–O11 tamam",100],["E — toplu eşitlemeler","E1–E6 tamam",100],["T — ön-kayıtlı testler","T1, T1b, T4 koşuldu; T2, T3, T5–T7 açık",3/7*100],["A — altyapı","A1, A2 tamam; A3, A4 ertelendi",50]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let done={};try{done=JSON.parse(localStorage.getItem("mercek_pano_v1")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("mercek_pano_v1",JSON.stringify(done))}catch(e){}};
 let kat="hepsi",q="";
-document.getElementById("figs").innerHTML=[["6236","ayet okundu"],["84","karar maddesi"],[String(HAT.length),"sıradaki iş"],[String(BEK.length),"bekleyen iş"]].map(([b,s])=>`<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
+document.getElementById("figs").innerHTML=[["6236","ayet okundu"],["85","karar maddesi"],[String(HAT.length),"sıradaki iş"],[String(BEK.length),"bekleyen iş"]].map(([b,s])=>`<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
 document.getElementById("hat").innerHTML=HAT.map((h,i)=>`<button class="st${i===0?" now":""}" data-id="${h.id}" type="button"><div class="dot">${i+1}</div><div><h3>${esc(h.t)}</h3><p>${esc(h.p)}</p><span class="lv">${esc(h.lv)}</span></div></button>`).join("");
 const card=(x,extra)=>`<article class="it${done[x.id]?" ok":""}" id="k-${x.id}"><input type="checkbox" data-id="${x.id}" ${done[x.id]?"checked":""} aria-label="${esc(x.t)} tamamlandı"><div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p><div class="tg"><span>${esc(KAT[x.k])}</span>${extra||""}</div></div></article>`;
 const fit=x=>(kat==="hepsi"||x.k===kat)&&(!q||(x.t+" "+x.p+" "+(x.lv||"")+" "+(x.m||"")).toLocaleLowerCase("tr").includes(q));
