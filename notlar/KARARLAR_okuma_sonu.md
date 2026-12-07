@@ -1574,3 +1574,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       biçim duyarlılık kolu · (b) dişsize düzelt, kol yok · (c) dokunma, bilinen sınır. Gerekçe: صاحب'ın öteki 7 yerinde iki metin de dişsiz; Medine baskısı birinci elden görülmedi.
     - **(b) بعدما / بعد ما (K-MT-5, Seviye 3) — kullanıcı: "(a) Değiştirme".** Seçenekler: (a) bitişik kalır, Tanzil bölmesi bilinen sınır · (b) Tanzil'e göre ayır ·
       (c) bitişik ana + ayrık kol. 2:181, 8:6, 13:37; harf akışı aynı, fark yalnız sözcük sınırı; morph ile hizalı. Sözcük düzeyi bir ölçü ön-kayda girerse yeniden düşünülür.
+
+## 2026-12-07 (3) — Okuma 2 temelleri (ekip masası tur 1 sentezi: `notlar/ekip_masasi/okuma2_tur1/SENTEZ.md`, c2ecb7d)
+
+84. **Okuma 2 temel kararları (Seviye 3, usul).** Ortak ön şart (bütün uzmanlar): okumadan önce md. 83 uygulanır, türetilmiş alanların üretici betikleri depoya girer, kayıt şeması donar.
+    - **(a) Amaç — kullanıcı: "(a) Yeni sürüm + kör uyum".** Seçenekler: (a) düzeltilmiş metinle, merkezden bağımsız yeni şemayla kör okuma; ilk okumayla uyum yan ürün ·
+      (b) yalnız kör tekrar (güvenilirlik) · (c) önce kayıt denetimi, kör okuma sonra.
+    - **(b) Kapsam — kullanıcı: "önce a daha sonra tüm metin, okuma kapsamı, kuran ne anlatıyor, kendi anlatısında kavramlar neler, hangi uçlara dokunuyor her tanım kuran a dayalı olacak şekilde".**
+      Seçenekler: (a) önce tek sûre pilot, sonra karar · (b) tabakalı örneklem ~800 ayet · (c) tüm metin. Yönetici okuması: önce pilot (tek sûre), ardından 6236 ayetin tamamı;
+      okumanın içerik kapsamı (1) Kur'an ne anlatıyor, (2) kendi anlatısında kavramlar neler, (3) hangi uçlara (kutuplara / sınırlara) dokunuyor; her tanım Kur'an'a
+      dayalı (metin içi tanım; dış sözlük ya da dış kuram tanımı birincil olmaz). Bu, şema tasarımının yönlendirici ilkesidir; ayrıntısı şema ön-kaydında kullanıcıya sorulur.
+    - **(c) İnsan etiketleyici — kullanıcı: "(a) Ben etiketlerim".** Seçenekler: (a) kullanıcı ~60 ayet etiketler · (b) kullanıcının seçeceği biri · (c) olmasın.
+      Amaç: aynı model ailesinden okuyucuların uyumu şişirmesine karşı insan kontrolü; kod kitabı ve örneklem önceden, matematikçi hazırlar.
