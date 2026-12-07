@@ -1556,3 +1556,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       MSI / CAB yalnız arşiv olarak açıldı (134 dosya: sayfa yazı tipleri, PNG, PDF belgeler, XSLT, .NET kütüphaneleri). Düz Unicode Kur'an metni (UTF-8 / UTF-16,
       SQLite, XML) BULUNAMADI; metin büyük olasılıkla `Library.LibraryBLL.dll` (41 MB) içinde kodlu / sıkıştırılmış. Tersine mühendislik yapılmadı (lisanslı yazılım).
       Sonuç: bu kanal kullanılamaz; md. 81'e göre resmî dosyanın siteye gelmesi beklenir. Tanzil kolu (`KMT2_tanzil_karsilastirma.md`) geçerli.
+
+82. **K-MT-2 ikinci kaynak olmadan devam (Seviye 3; md. 81'i değiştirir) — kullanıcı: "tamam bunsuz devam edelim".** Bağlam: resmî KFGQPC Hafs metin dosyası sitede yok;
+    denenen üç dosya kullanılamadı (Windows yazılımı: metin düz değil, md. 81a; `hafs-nastaliq-0.10.zip` 56543ae7…: Hint-Pakistan imlâsı, Medine rasmı değil;
+    `alfont_com_uthmanic_hafs_v22.ttf`: yalnız yazı tipi, üçüncü taraf). Yönetici yorumu (md. 81 seçenek (c) ile aynı): karşılaştırma yalnız Tanzil Uthmani 1.1 ile sürer;
+    tartışmalı yerler (2:181, 8:6, 13:37 sözcük sınırı; 12:39 / 12:41 diş) "tek dış kaynakla" etiketiyle metin tarihçisine gider; 13 ilk ayetteki eksik harfler için
+    metin tabanı düzeltmesi ayrıca kullanıcıya Seviye 3 olarak sorulur. Üçüncü taraf kopyalar yine kullanılmaz; resmî dosya ileride çıkarsa karşılaştırma eklenir.
