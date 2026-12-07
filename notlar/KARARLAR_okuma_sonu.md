@@ -1436,3 +1436,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       dışdeğerleme notuyla. Öteki seçenek: (b) yok.
     - **(p) AÇIK-15 adlar — kullanıcı: "Aile 4 · EK_merkez · 1043".** Aile 4 (payda kuralı md. 58b; Aile 2 = T2, Aile 3 = gizli mesaj programı md. 71c);
       aday seti **EK_merkez** (ekip keşif kartları için yeni önek); aday no **1043**. Aday kaydı `bulgular/aday_bulgular.json`'a ön-kayıt dondurulurken girer.
+    - **(q) T13 md. 28g ikinci cümlesi (Seviye 3, usul) — kullanıcı: "(b) Hayır, md. 28g aynen".** U08'in md. 66u kararı (28g'nin ikinci cümlesini
+      uygulamamak) Aile 4'e TAŞINMAZ; md. 28g ("ana analizde geçemeyip bir kolda geçen sonuç da 'kırılgan' etiketi alır") ilke olarak aynen geçerli.
+      Yönetici çelişki notu: md. 72i ile hiçbir kol kırılganı tetiklemiyor → 28g'nin bu ön-kayıtta pratik etkisi yok. Soru: (a) ikisi de kalsın ·
+      (b) 72i düzelsin, kol 1 iki yönde tetiklesin · (c) kol 1 + kol 5. **Kullanıcı: "(a) İkisi de kalsın".** Sonuç: 28g ilke olarak kayıtlı, 72i
+      aynen; ana kol geçmezse hüküm "desteklenmedi", bütün kollar betimleme.
