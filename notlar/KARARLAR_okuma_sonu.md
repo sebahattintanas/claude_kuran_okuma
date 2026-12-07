@@ -1540,3 +1540,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       1ab258a59a7a458f · kuran_veri.json 64f9f07d28ae0eee · morph.txt 742bfac59941b2cb).
       Akış SHA'ları (dondurma anında yeniden doğrulandı): rasm-2 3821491d… · konumlu iskelet 9bc5c619…. Not: json içindeki "TASLAK 2 — DONDURULMADI" sözcüğü tarihseldir
       (içerik cmp ile taslakla aynı tutuldu). Açık kalan: K-MT-2 (KFGQPC karşılaştırması, Seviye 3, dış kaynak) kullanıcıya sorulacak.
+
+80. **`ar_saf` – KFGQPC Hafs karşılaştırması (K-MT-2, Seviye 3, dış kaynak) — kullanıcı: "(a) Karşılaştır".** Seçenekler: (a) KFGQPC + sürümlü Tanzil metni yeni
+    dizine; ayet ayet yalnız rasm-2 dizgi eşitliği; farklı ayetler konum + iki biçimle; sıklık yok, `veri/` değişmez · (b) indirme yok, Aşama 1 ön-kaydına bilinen
+    sınır · (c) kontrol korpusu aşamasına ertele. Dönüşüm tablosu md. 79 ile donmuş; karşılaştırma yalnız metin tabanını ilgilendirir, tabloyu değiştirmez.
+    Kaynağa ağ üzerinden erişilemezse kullanıcıdan yükleme istenir.
