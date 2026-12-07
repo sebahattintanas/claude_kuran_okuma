@@ -1441,3 +1441,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       Yönetici çelişki notu: md. 72i ile hiçbir kol kırılganı tetiklemiyor → 28g'nin bu ön-kayıtta pratik etkisi yok. Soru: (a) ikisi de kalsın ·
       (b) 72i düzelsin, kol 1 iki yönde tetiklesin · (c) kol 1 + kol 5. **Kullanıcı: "(a) İkisi de kalsın".** Sonuç: 28g ilke olarak kayıtlı, 72i
       aynen; ana kol geçmezse hüküm "desteklenmedi", bütün kollar betimleme.
+    - **(r) Teknik tamamlamalar T1–T12, T14, T15 (ONKAYIT §15.2) — kullanıcı: "Onaylı".** Toplu onay; T13 ayrı (72q). Metinde uygulandığı gibi.
+    - Açık noktalar tamam (72a–r). Sıradaki: matematikçi sürüm 2 (kararların işlenmesi; md. 72b hitap tanımı M1/M2 ile havuz, örtüşme listesi ve
+      kalite ölçütünün yeniden üretimi; md. 72a ham ana; denetim rapor_K3_onkayit_1 not 1 ve 3 metin düzeltmeleri; C4–C6), M1/M2 isabeti için
+      denetçinin kör örneklemi, sürüm 2 denetimi; kalite ölçütü tutmazsa kullanıcıya dönülür (72m). Ardından dondurma (Seviye 3) kullanıcıya.
