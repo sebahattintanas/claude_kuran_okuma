@@ -1292,3 +1292,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       n_s'ye göre artan ortalama sıra · **6** rastgele akış tüketim sırası (`CHUNK = 30.000`, çağrı sırası) betikle birlikte donar · **7** 114
       kol 6/7, 1018 kol 6/7, 1042 kol 6/7/8 öteki ayarları ana koldan (ana sınıf, keşif sûresi dışarıda, ana null) · **8** 1042 kol 6 yönü üst
       kuyruk (beklenenden uzun).
+
+67. **U08 betik denetimi sonrası (2026-12-07 sabah; `notlar/denetim_okuma_sonu/rapor_U08_betik.md`, KOŞULLU GEÇER) — kullanıcı: "onaylı".**
+    - **(a) S5-1:** 1018 kol 2'de (bağımsız permütasyon) gösterge md. 66y'nin döngüsel (N2) tanımıyla hesaplanır; kolda değişen tek etken
+      null'dur (md. 27(14c)); md. 66y'deki "kol 2 değişmez" null'u anlatır. Denetçi: tutarlı.
+    - **(b) K1:** `--kos` koşudan önce donmuş parmak izlerini `tablolar/u08_parmak.json`'dan okuyup karşılaştırır, tutmazsa durur: U08 betikleri,
+      `u08_sinif.json`, `ONKAYIT_U08.md`, `veri/kuran_veri.json`, `betikler/defter.py`, md. 56h'deki beş T2 girdisi; numpy sürümü assert (2.5.3).
+    - **(c) K2:** ön-kayıt §9 doldurulur (SHA'lar, numpy 2.5.3, Python 3.13.18, `CHUNK = 30.000`, `U08_BETIK_RAPORU.md`, 1018 deneme betiği ve çıktısı).
+    - **(d) K4:** §0.1'e: "eşiği geçer" = p ≤ 0,05/1040; null sd ve bootstrap kovaryansı ddof = 0.
+    - **(e) Bayat metinler:** betik başlığı sürüm notu, ön-kayıt §0 "Sıra" satırı; 1018 kol 7 pay (R(j) dışı) / payda (n − L) asimetrisi raporda bir cümle.
+    - Sonra: denetçi kısa teyit → dondurma kartı (Seviye 3) → tek koşu (Seviye 3).
