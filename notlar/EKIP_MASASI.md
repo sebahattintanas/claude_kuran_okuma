@@ -245,3 +245,4 @@ R4 DP tavanlı (|ΔDP| ≤ 0,10 sabit, v ≥ 20, yalnız v genişler).
 Kullanıcının isteği: "bu okumadan çıkardığımız dersler neler, okumaya kimler eşlik edebilir, herkesten bir görüş alalım; yeni bir okumada ne olmalı,
 neler kayıt altına alınmalı; sonra okuma planı çıkaralım." Kapsam: ilk okumanın (6236 / 6236) dersleri; ikinci okumanın amacı, rolleri, kayıt şeması,
 körlük ve usul. Uzmanlar: on uzmanın hepsi. Kartlar: `notlar/ekip_masasi/okuma2_tur1/<uzman>.md`. Bu turda karar yok; kartlar yönetici sentezine gider.
+- Tur 1 kapandı (2026-12-07): 10 kart + yönetici sentezi `notlar/ekip_masasi/okuma2_tur1/SENTEZ.md`. Temsilci kartını (salt okur araç) yönetici dosyaya koydu. Kararlar kullanıcıya tek tek gidecek.
