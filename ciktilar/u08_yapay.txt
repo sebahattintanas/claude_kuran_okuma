@@ -3,6 +3,7 @@ U08 YAPAY KİP — gerçek veri açılmadı. numpy 2.5.3, python 3.13.18
   düzgünlük: 12 geçerli dizi, ki-kare 7.1 (df 11), p≈0.794, geçersiz 0
   düzgünlük: 12 geçerli dizi, ki-kare 7.7 (df 11), p≈0.740, geçersiz 0
   düzgünlük: 60 geçerli dizi, ki-kare 58.8 (df 59), p≈0.482, geçersiz 0
+  1018 gösterge doğrulaması: 200685 kesim, uyuşmazlık 0
 [i] değişkenlik ve sabitlenenler
   sabitlenenler: {'sinif_sayilari': 100, 'gecis_sayilari': 100, 'ilk_son': 100, 'kosu_sayisi': 100, 'ardisik_ayni_cift': 100, 'baskin_disi_kusak(509 runs)': 100, 'baskin_disi_bitisik_cift': 100, 'k2_pencere_cesitliligi': 100}
   114 kol0 (çift koruyan): uygun 48, değişken 47, korpus null sd 13.794
@@ -11,69 +12,69 @@ U08 YAPAY KİP — gerçek veri açılmadı. numpy 2.5.3, python 3.13.18
   509 kol0 runs (çift koruyan) — sabit beklenir: uygun 82, değişken 0, korpus null sd 0.000
   509 kol2 en uzun (bağımsız perm): uygun 82, değişken 81, korpus null sd 22.365
   509 kol2 runs (bağımsız perm): uygun 82, değişken 81, korpus null sd 20.106
-  1018 kol0 (döngüsel): uygun 96, değişken 9, korpus null sd 0.731
-  1018 kol2 (bağımsız perm; md. 66s): uygun 96, değişken 7, korpus null sd 0.266
-  1018 çift koruyan (eski kol 2) — sabit beklenir: uygun 96, değişken 0, korpus null sd 0.000
+  1018 kol0 (döngüsel): uygun 96, değişken 10, korpus null sd 0.912
+  1018 kol2 (bağımsız perm; md. 66s): uygun 96, değişken 11, korpus null sd 0.322
+  1018 çift koruyan (md. 66s öncesi kol 2; betimleme): uygun 96, değişken 2, korpus null sd 0.511
   1042 kol0 (çift koruyan): uygun 62, değişken 59, korpus null sd 17.110
   1042 kol2 (bağımsız perm): uygun 62, değişken 62, korpus null sd 38.376
 [iii] ekilmiş etki (B = 2.000)
   ekilmiş 7: {'rho': -0.5928047754254686, 'p': 0.0004997501249375312}
   ekilmiş 114: {'ort_midp': 0.008235882058970514, 'p': 0.0004997501249375312, 'S': 100}
   ekilmiş 509: {'ort_midp': 0.03435782108945527, 'p': 0.0004997501249375312, 'S': 100}
-  ekilmiş 1018: {'G': 35, 'null_ort': 1.6065, 'p': 0.0004997501249375312, 'S': 100}
+  ekilmiş 1018: {'G': 35, 'null_ort': 5.264, 'p': 0.0004997501249375312, 'S': 100}
   ekilmiş 1042: {'ort_midp': 0.0051799100449775115, 'p': 0.0004997501249375312, 'S': 100}
 [iv] uçtan uca kuru koşu + süre (yapay Kur'an biçimli korpus, B = 30000)
-  kuru koşu 209.9 s (B=30000) → B=420.000 tahmini 0.82 saat
+  kuru koşu 176.4 s (B=30000) → B=420.000 tahmini 0.69 saat
     7/kol0: 0.2 s
-    7/kol1: 0.2 s
-    7/kol3: 0.2 s
-    7/kol4: 0.2 s
+    7/kol1: 0.1 s
+    7/kol3: 0.1 s
+    7/kol4: 0.1 s
     7/kol5: 0.1 s
-    114/kol0: 10.8 s
-    114/kol1: 12.2 s
-    114/kol2: 8.0 s
-    114/kol3: 14.4 s
-    114/kol4: 15.3 s
-    114/kol6: 15.3 s
-    114/kol7: 9.4 s
-    509/kol0: 7.8 s
-    509/kol1: 8.5 s
-    509/kol2: 3.3 s
-    509/kol3: 11.3 s
-    509/kol4: 11.6 s
+    114/kol0: 9.3 s
+    114/kol1: 9.8 s
+    114/kol2: 7.2 s
+    114/kol3: 12.1 s
+    114/kol4: 13.1 s
+    114/kol6: 12.9 s
+    114/kol7: 7.9 s
+    509/kol0: 7.2 s
+    509/kol1: 7.5 s
+    509/kol2: 3.0 s
+    509/kol3: 9.1 s
+    509/kol4: 9.0 s
     1018/kol0: 0.1 s
     1018/kol1: 0.1 s
-    1018/kol2: 3.3 s
+    1018/kol2: 2.9 s
     1018/kol3: 0.1 s
     1018/kol4: 0.1 s
     1018/kol6: 0.1 s
     1018/kol7: 0.1 s
-    1042/kol0: 10.4 s
-    1042/kol1: 10.5 s
-    1042/kol2: 5.5 s
-    1042/kol3: 11.1 s
-    1042/kol4: 11.2 s
-    1042/kol6: 9.8 s
-    1042/kol7: 11.0 s
-    1042/kol8: 7.8 s
+    1042/kol0: 8.7 s
+    1042/kol1: 9.0 s
+    1042/kol2: 5.1 s
+    1042/kol3: 9.8 s
+    1042/kol4: 9.6 s
+    1042/kol6: 7.5 s
+    1042/kol7: 8.7 s
+    1042/kol8: 5.8 s
 [ii] kalibrasyon (B = 2000, tekrar 200)
-  kalibrasyon tekrar 0/200 (4 s)
-  kalibrasyon tekrar 20/200 (82 s)
-  kalibrasyon tekrar 40/200 (160 s)
-  kalibrasyon tekrar 60/200 (235 s)
-  kalibrasyon tekrar 80/200 (314 s)
-  kalibrasyon tekrar 100/200 (395 s)
-  kalibrasyon tekrar 120/200 (477 s)
-  kalibrasyon tekrar 140/200 (558 s)
-  kalibrasyon tekrar 160/200 (633 s)
-  kalibrasyon tekrar 180/200 (711 s)
+  kalibrasyon tekrar 0/200 (3 s)
+  kalibrasyon tekrar 20/200 (72 s)
+  kalibrasyon tekrar 40/200 (142 s)
+  kalibrasyon tekrar 60/200 (211 s)
+  kalibrasyon tekrar 80/200 (276 s)
+  kalibrasyon tekrar 100/200 (347 s)
+  kalibrasyon tekrar 120/200 (421 s)
+  kalibrasyon tekrar 140/200 (491 s)
+  kalibrasyon tekrar 160/200 (561 s)
+  kalibrasyon tekrar 180/200 (630 s)
   7: ret(0,05) = 0.005 (se 0.015), ret(0,10) = 0.005, ret(0,01) = 0.000, ort p = 0.806
   114: ret(0,05) = 0.050 (se 0.015), ret(0,10) = 0.095, ret(0,01) = 0.020, ort p = 0.478
   509: ret(0,05) = 0.040 (se 0.015), ret(0,10) = 0.100, ret(0,01) = 0.000, ort p = 0.509
-  1018: ret(0,05) = 0.025 (se 0.015), ret(0,10) = 0.050, ret(0,01) = 0.005, ort p = 0.710
-  1018_markov_dondurulmamis: ret(0,05) = 0.310 (se 0.015), ret(0,10) = 0.410, ret(0,01) = 0.140, ort p = 0.302
+  1018: ret(0,05) = 0.020 (se 0.015), ret(0,10) = 0.050, ret(0,01) = 0.005, ort p = 0.643
+  1018_S1_blok_kalici_markov: ret(0,05) = 0.025 (se 0.015), ret(0,10) = 0.055, ret(0,01) = 0.005, ort p = 0.590
   1042: ret(0,05) = 0.050 (se 0.015), ret(0,10) = 0.100, ret(0,01) = 0.020, ort p = 0.477
   114_kol2: ret(0,05) = 0.045 (se 0.015), ret(0,10) = 0.080, ret(0,01) = 0.005, ort p = 0.505
   509_kol2_runs: ret(0,05) = 0.090 (se 0.015), ret(0,10) = 0.150, ret(0,01) = 0.030, ort p = 0.491
-  1018_kol2: ret(0,05) = 0.015 (se 0.015), ret(0,10) = 0.025, ret(0,01) = 0.000, ort p = 0.954
+  1018_kol2: ret(0,05) = 0.000 (se 0.015), ret(0,10) = 0.030, ret(0,01) = 0.000, ort p = 0.928
   1042_kol2: ret(0,05) = 0.055 (se 0.015), ret(0,10) = 0.115, ret(0,01) = 0.010, ort p = 0.505

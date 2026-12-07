@@ -82,13 +82,26 @@ def gosterge_N2(x):
     return ((L >= 3) & (n - L >= 3) & tek).astype(np.int64)
 
 
+def st1018_s4(X, sayim, Lmin, Pmin, mod):
+    """Ön-kayıt SÜRÜM 4 göstergesi (doğrusal; u08_kontrol.py sürüm 5'te md. 66y ile değişti). Bu deneme betiğinin sonuçları
+    sürüm 4 tanımına göredir; tekrar üretilebilirlik için kopya burada tutulur (yalnız mod 'yok' kullanılır)."""
+    B, n = X.shape
+    last = X[:, -1]
+    neq = X != last[:, None]
+    var = neq.any(axis=1)
+    j = n - 1 - np.argmax(neq[:, ::-1], axis=1)
+    L = np.where(var, n - 1 - j, n)
+    once = sayim[last] - L
+    return ((L >= Lmin) & (n - L >= Pmin) & (once == 0)).astype(np.int64)
+
+
 def ilk_gosterge(x):
-    return int(U.st1018(x[None, :], np.bincount(x), 3, 3, 'yok')[0])
+    return int(st1018_s4(x[None, :], np.bincount(x), 3, 3, 'yok')[0])
 
 
 def null_tablolari(x):
     """Her aday için (gözlenen, null değer tablosu). Çekim: tablodan düzgün indeks."""
-    n0 = U.st1018(U.dongu_hepsi(x), np.bincount(x), 3, 3, 'yok')
+    n0 = st1018_s4(U.dongu_hepsi(x), np.bincount(x), 3, 3, 'yok')
     i1 = gosterge_N1(x)
     assert i1[0] == ilk_gosterge(x), 'N1 gözlenen ≠ ön-kayıt göstergesi'
     assert n0[0] == i1[0]

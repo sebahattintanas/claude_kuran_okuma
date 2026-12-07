@@ -190,3 +190,66 @@ Kesin p: N2 için sûre başına null olasılığıyla Poisson-binom, N3 için B
 - Hangisi seçilirse seçilsin md. 66x'teki (b) koşulu (betimlemeye inme) DEVREYE GİRMEZ: iki aday da ölçütü geçti.
 - **Açık kalanlar (seçimden sonra ön-kayda yazılmalı):** (i) 1018 kol 1, 3, 4, 6 aynı null'u alır; kol 6'da L ≥ 5 / n − L ≥ 5 doğrudan uyarlanır. (ii) Kol 7 ("azınlık" payı < 0,10) için N2'de "önceki kısım"ın tanımı gerekir; öneri: kesimi içeren döngüsel koşu dışındaki ayetlerde sınıf payı, payda n − L. N3'te tanım aynen kalır. (iii) Kol 2 (bağımsız permütasyon) değişmez. (iv) Raporda "baş–son yapay komşuluğu" cümlesi yerine seçilen null'un H0'ı yazılır (N2: döngüsel değiştirilebilirlik / yaklaşık durağanlık; N3: tersinirlik).
 - Commit / push yapılmadı.
+
+---
+
+## Sürüm 5 yapay sonuçları (md. 66y, 66z; 2026-12-07)
+
+### Ne değişti
+- `notlar/ONKAYIT_U08.md` → **SÜRÜM 5**:
+  - §7 N2'ye göre yeniden yazıldı (H0, döngüsel tanım, kollar 1/3/4/6, kol 7'nin önceki kısmı, kol 2).
+  - §1.4 ve §7'deki "baş–son yapay komşuluğu" sınır cümlesi N2'nin H0'ıyla değiştirildi.
+  - §10.9'a md. 66y sapması eklendi; boş yer tutucu §10.10 oldu.
+  - §0.1'e md. 66z-1…8 onaylı olarak eklendi (madde 9–16), yazar eki madde 17 olarak eklendi.
+  - §15 (md. 66x–z kapanış tablosu) eklendi; durum "SÜRÜM 5 — BETİK DENETİMİNE HAZIR".
+  - §6.0 açılmadı; bölümün SHA-256 parmak izi değişiklikten önce ve sonra aynı (assert).
+- `betikler/u08_kontrol.py`:
+  - `st1018()` md. 66y döngüsel tanımıyla yeniden yazıldı. Her satır döngüsel dizi, kesim satır sonunda; gözlenen ve döngüsel kaydırma null'u aynı fonksiyonla hesaplanıyor; kol 7'de pay = sınıfın R(j) dışındaki ayet sayısı, payda n − L.
+  - Düz başvuru uygulaması `st1018_tek()` ve doğrulama `st1018_dogrula()` eklendi: 200.685 kesimde uyuşmazlık 0. Deneme betiğinin `gosterge_N2()`'siyle 2.000 dizide uyuşmazlık 0 (betik dışı sınama).
+  - `# AÇIK-n` yorumları `# md. 66z-n` oldu. `--kos` korumasına dokunulmadı; `--kos` çalıştırılmadı.
+- `betikler/u08_1018_null_deneme.py`: `u08_kontrol.st1018` değiştiği için sürüm 4 göstergesinin kopyası (`st1018_s4`) betiğin içine alındı. Yeniden koşuldu; `sonuc` ve `kuresel_esik_kesin` alanları öncekiyle birebir aynı (yalnız süre alanı değişti).
+
+### Sonuçlar (`ciktilar/u08_yapay.*`, aynı ayarlar: kalibrasyon B = 2.000 × 200 tekrar, kuru koşu B = 30.000)
+- Düzgünlük, sabitlenenler, 114 / 509 / 1042 / 7 değişkenlik ve kalibrasyon değerleri sürüm 4 ile aynı (aynı tohumlar; yalnız 1018 değişti).
+- **1018 değişkenlik:** kol 0 (döngüsel, N2) 96 uygun sûrenin 10'unda değişken, korpus null sd 0,91; kol 2 (bağımsız permütasyon) 11/96, sd 0,32.
+- **1018 kalibrasyonu:**
+
+| Kurulum | ret 0,05 | ret 0,10 | ret 0,01 | ort. p |
+|---|---|---|---|---|
+| **S1 blok yapılı kalıcı Markov, döndürülmemiş (md. 66x ölçütü ≤ 0,075)** | **0,025** | 0,055 | 0,005 | 0,590 |
+| Döndürülmüş veri (kesin null) | 0,020 | 0,050 | 0,005 | 0,643 |
+| Kol 2 bağımsız permütasyon, iid veri | 0,000 | 0,030 | 0,000 | 0,928 |
+
+  S1'de ölçüt geçti (deneme betiğinde aynı kurulum başka çekim tohumlarıyla 0,015 vermişti). Kol 2 iid'de tutucu (kesikli G).
+- **Öteki testlerin kalibrasyonu (değişmedi):**
+
+| Test | ret 0,05 |
+|---|---|
+| 7 | 0,005 (tutucu) |
+| 114 | 0,050 |
+| 509 | 0,040 |
+| 1042 | 0,050 |
+| 114 kol 2 | 0,045 |
+| 509 kol 2 runs | 0,090 |
+| 1042 kol 2 | 0,055 |
+
+  509 kol 2 runs için yapılan ayrı 400 tekrarlık ek sınama 0,035 vermişti (bkz. §5-ii).
+- **Ekilmiş etki:** beş ana testte de p = 1/2001. 1018'de G = 35, N2 null ortalaması 5,26 (sürüm 4'te 1,61).
+- **Süre:** kuru koşu B = 30.000'de 176 s; doğrusal ekstrapolasyonla **B = 420.000 için ≈ 0,69 saat**. Kaba üst sınır ≈ 1,5 saat, yani 2 saatlik hedefin altında.
+
+### SHA-256 (sürüm 5)
+
+| Dosya | SHA-256 |
+|---|---|
+| `betikler/u08_kontrol.py` | `555b4e6d6ed2b3715e95634e4864bf6c7c1e0eefc20546a3c748bd193ac20d6a` |
+| `betikler/u08_sinif.py` (değişmedi) | `c075c379d65b9716b12afa5fd75c5abb07dbd195efcd409187e7f2fc33468705` |
+| `tablolar/u08_sinif.json` (değişmedi) | `435cddba29cbfac051c057191fd2ebbcc2f19fe5750c053841d81191f6eec23f` |
+| `notlar/ONKAYIT_U08.md` (sürüm 5) | `4929fec1b00e4eec2df0c193845ebc3e4b331948670b82be9b61dac080e46558` |
+| `ciktilar/u08_yapay.json` | `700e6bdffd7f8ddeffcbe0594e702177d244379a7aa783d9bd1dd1def4b61145` |
+| `ciktilar/u08_yapay.txt` | `53fa3fae386de8361603d0c6d9d5f12b48da39fbcdee86c80604cdf567276e75` |
+| `betikler/u08_1018_null_deneme.py` | `15f65cdff1eca23c59a49f35415eb6a4ef65121fdd208fb4c50eb8a8134d389b` |
+| `ciktilar/u08_1018_null_deneme.json` | `67802c1b5f0c8803a262efee5cdd77097ccfefede18e46285457ec5c3a5b7fff` |
+
+### Yeni AÇIK
+- **S5-1 (ön-kayıt §0.1-17; onay bekler):** md. 66y "kol 2 değişmez" diyor. Betikte kol 2'nin null'u (bağımsız permütasyon) aynen kaldı; ancak gösterge gözlenenle aynı olmak zorunda olduğu için permütasyon dizisinde de md. 66y'nin döngüsel tanımıyla, k = 0'da hesaplanıyor. Öteki okuma (kol 2'de sürüm 4 doğrusal göstergesi) kolu iki etkenli yapardı (null + gösterge; md. 27(14c)).
+- Commit / push yapılmadı.

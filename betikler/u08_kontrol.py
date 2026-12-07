@@ -2,6 +2,8 @@
 """
 u08_kontrol.py — U08 ailesi test betiği (ONKAYIT_U08 sürüm 4 + md. 66v, 66w; DONDURULMADI).
 
+Sürüm 5 (md. 66x–z): 1018 göstergesi ve null'u döngüsel uzayda (md. 66y); betik seçimleri md. 66z ile onaylı.
+
 Kipler
   --yapay  Yalnız yapay veriyle sınama (md. 66j-23): değişkenlik, sabitlenenler, kalibrasyon, ekilmiş etki,
            süre tahmini. Gerçek veri AÇILMAZ (tablolar/u08_sinif.json okunmaz).
@@ -21,7 +23,8 @@ Kipler
   §3 aday 114 ...................... st114(), aday_midp(114, ...)
   §4–§5 aday 427 / 466 ............. betimle_427_466()
   §6.1 aday 509 .................... st509(), aday_midp(509, ...), sz_npc()
-  §7 aday 1018 ..................... st1018(), aday_1018()
+  §7 aday 1018 ..................... st1018() (md. 66y döngüsel uzay; başvuru st1018_tek()), aday_1018()
+                                     kol 2: bağımsız permütasyon dizisinde gösterge k = 0'da (ön-kayıt §0.1-17)
   §8 aday 1042 ..................... st1042(), st1042_farkli(), aday_midp(1042, ...), uzunluk_esli()
 
 Çift koruyan karıştırma (Altschul–Erickson 1985 tanımı: sınıf sayıları + birinci derece geçiş sayıları korunur):
@@ -57,8 +60,8 @@ PAYDA = 1040              # §1.6
 ESIK = 0.05 / PAYDA       # 0,0000481
 TOL = 1e-9                # §1.5 göreli eşitlik toleransı (tamsayı istatistiklerde tam karşılaştırma ile özdeş)
 CHUNK = 30_000            # çekim parçası; rastgele akış sırası buna bağlıdır — DONDURMAYLA SABİT (bkz. rapor)
-# AÇIK-6: ön-kayıt tohum demetini sabitler, akışın tüketim sırasını (parça boyu, çağrı sırası) sabitlemez; CHUNK ve
-#         fonksiyon sırası betikle birlikte dondurulur (sonuç dağılımını değiştirmez, bit düzeyinde tekrar için gerekir).
+# md. 66z-6: rastgele akışın tüketim sırası (parça boyu CHUNK, çağrı sırası) betikle birlikte donar (dağılımı değiştirmez,
+#            bit düzeyinde tekrar için gerekir).
 
 MUKATTAA = {(2, 1), (3, 1), (7, 1), (19, 1), (20, 1), (26, 1), (28, 1), (29, 1), (30, 1), (31, 1), (32, 1), (36, 1),
             (40, 1), (41, 1), (42, 1), (43, 1), (44, 1), (45, 1), (46, 1), (42, 2)}   # md. 66k
@@ -289,20 +292,48 @@ def st509(X, dom):
 
 
 def st1018(X, sayim, Lmin, Pmin, mod):
-    """§7: son blok göstergesi. mod 'yok': sınıf önceki kısımda hiç yok; 'pay': önceki kısımdaki pay < 0,10 (kol 7)."""
+    """§7 (md. 66y, döngüsel uzay "N2"): her satır döngüsel dizi, kesim satırın sonunda (j = n − 1).
+    R(j) = j'yi içeren maksimal döngüsel koşu (sondaki koşu + aynı sınıfsa baştaki koşu); L = sondaki koşu (kesimden geriye parça).
+    mod 'yok': L ≥ Lmin, n − L ≥ Pmin, sınıf R(j) dışında yok (döngüsel dizide tek koşu).
+    mod 'pay' (kol 7): L ≥ Lmin, n − L ≥ Pmin, (sınıfın R(j) dışındaki ayet sayısı) / (n − L) < 0,10.
+    Döngüsel kaydırma null'unda satır k = k kadar kaydırılmış dizi (kesim k) — gözlenen ve null aynı tanımla (md. 66y)."""
     B, n = X.shape
     last = X[:, -1]
     neq = X != last[:, None]
     var = neq.any(axis=1)
     j = n - 1 - np.argmax(neq[:, ::-1], axis=1)
-    L = np.where(var, n - 1 - j, n)
-    once = sayim[last] - L
+    L = np.where(var, n - 1 - j, n)                      # kesimden geriye parça
+    bas = np.where(X[:, 0] == last, np.argmax(neq, axis=1), 0)   # baştaki aynı-sınıf koşusu (döngüsel birleşme)
+    R = np.where(var, L + bas, n)                        # kesimi içeren döngüsel koşunun tam boyu
+    disari = sayim[last] - R                             # sınıfın R(j) dışındaki ayet sayısı
     taban = (L >= Lmin) & (n - L >= Pmin)
     if mod == 'yok':
-        g = taban & (once == 0)
+        g = taban & (disari == 0)
     else:
-        g = taban & (once * 10 < (n - L))        # pay < 0,10  ⇔  10·sayı < (n − L) (tam sayı)
+        g = taban & (disari * 10 < (n - L))              # pay < 0,10  ⇔  10·sayı < (n − L) (tam sayı)
     return g.astype(np.int64)
+
+
+def st1018_tek(seq, k, Lmin, Pmin, mod):
+    """Doğrulama için düz (döngülü) başvuru uygulaması: kesim k'da md. 66y göstergesi."""
+    seq = list(seq)
+    n = len(seq)
+    if len(set(seq)) == 1:
+        return 0
+    j = (k - 1) % n
+    c = seq[j]
+    L = 1
+    while seq[(j - L) % n] == c:
+        L += 1
+    ileri = 0
+    while seq[(j + 1 + ileri) % n] == c:
+        ileri += 1
+    disari = seq.count(c) - L - ileri
+    if L < Lmin or n - L < Pmin:
+        return 0
+    if mod == 'yok':
+        return int(disari == 0)
+    return int(disari * 10 < n - L)
 
 
 def saflik(seq):
@@ -441,9 +472,9 @@ KOL_1042 = [dict(kol=0, tur='ana', sinif='ana', dis={2}, null='ae', k=4, ist='k'
             dict(kol=6, tur='betimleme', sinif='ana', dis={2}, null='ae', k=4, ist='farkli'),
             dict(kol=7, tur='betimleme', sinif='ana', dis={2}, null='ae', k=3, ist='k'),
             dict(kol=8, tur='betimleme', sinif='ana', dis={2}, null='ae', k=5, ist='k')]
-# AÇIK-7: betimleme kolları (114 kol 6/7, 1018 kol 6/7, 1042 kol 6/7/8) öteki ayarları ana koldan alır (ana sınıf, keşif
-#         sûresi dışarıda, ana null) — md. 27(14c) tek etken ilkesinin yorumu; ön-kayıtta kol bazında yazılı değil.
-# AÇIK-8: 1042 kol 6 ("her ayet farklı" koşusu) yönü üst kuyruk (uzun = çok sınıf; hipotez yönüyle aynı) — açık yazılı değil.
+# md. 66z-7: betimleme kolları (114 kol 6/7, 1018 kol 6/7, 1042 kol 6/7/8) öteki ayarları ana koldan alır (ana sınıf, keşif
+#            sûresi dışarıda, ana null).
+# md. 66z-8: 1042 kol 6 ("her ayet farklı" koşusu) yönü üst kuyruk (beklenenden uzun).
 KESIF = {7: [2, 69, 70, 74], 114: [8], 509: [24], 1018: [35], 1042: [2]}
 YON = {7: 'alt', 114: 'ust', 509: 'ust', 1018: 'ust', 1042: 'ust'}   # sûre istatistiğinin hipotez yönü
 
@@ -616,8 +647,7 @@ def aday_midp(aday, korpus, B, tohum, ek=(), kollar=None, sureler=None):
             ks['betimleme_Sz_NPC'] = sz_npc(tobs[0], tdraws0, po[0], pn[0], B)
             ks['runs_gozlenen_not'] = 'runs ana null altında sabit; yalnız gözlenen (md. 66u C14)'
             ks['runs_degiskenliksiz_sure'] = degsiz[1]
-        # AÇIK-3: keşif sûresinin tek başına değeri 114 ve 1042'de de kol 1 çekimlerinden (md. 66u C9 yalnız 509'u yazar);
-        #         "sûre-içi p" hem md. 29(f) biçimi tek yönlü p hem mid-p olarak verilir.
+        # md. 66z-3: keşif sûresinin tek başına değeri 114 ve 1042'de de kol 1 çekimlerinden; tek yönlü p (md. 29(f)) ve mid-p birlikte.
         if kol == 1:
             ks['kesif_tek_basina'] = [r for r in tablo if r['sure'] in KESIF[aday]]
         ks['sure_s'] = round(time.time() - t0, 2)
@@ -629,7 +659,7 @@ def aday_midp(aday, korpus, B, tohum, ek=(), kollar=None, sureler=None):
 
 def uzunluk_esli(korpus, sonuc):
     """§8 (md. 66u C5): her sûrenin oranı − n_s'si en yakın 4 sûrenin oran ortalaması (eşitlikte küçük sûre no). p yok."""
-    # AÇIK-4: eş havuzu = ana kolun (kol 0) uygun sûreleri, sûrenin kendisi hariç; ön-kayıt havuzu yazmaz.
+    # md. 66z-4: eş havuzu = ana kolun (kol 0) uygun sûreleri, sûrenin kendisi hariç.
     tab = sonuc['0']['sure_tablosu']
     oran = {r['sure']: r['deger'] / (r['n'] - 3) for r in tab}
     n = {r['sure']: r['n'] for r in tab}
@@ -715,8 +745,8 @@ def bootstrap_7(dk, nk, mu0, sd0, rng):
         R.append(float((ac * bc).sum() / den) if den > 0 else np.nan)
     R = np.array(R)
     q = lambda x: [float(np.nanpercentile(x, 2.5)), float(np.nanpercentile(x, 97.5))]
-    # AÇIK-1: aday 7'de bootstrap örneğinin null ortalaması / sd'si özgün 420.000 etiket permütasyonundan alınır (tekrarlı
-    #         sûreli örnekte etiket permütasyonu çekimleri yeniden kullanılamaz; md. 66u C1 "yeni permütasyon yapılmaz").
+    # md. 66z-1: aday 7'de bootstrap örneğinin null ortalaması / sd'si özgün 420.000 etiket permütasyonundan alınır (tekrarlı
+    #            sûreli örnekte etiket permütasyonu çekimleri yeniden kullanılamaz).
     return {'GA_rho': q(R), 'GA_ham_fark': q(R - mu0), 'GA_etki': q((R - mu0) / sd0), 'B_boot': B_BOOT}
 
 
@@ -762,7 +792,7 @@ def aday_7(korpus, B, tohum, ek=(), kollar=None, sureler=None):
         rho_null = nulls / 2.0 / den
         mu0, sd0 = float(rho_null.mean()), float(rho_null.std())
         z = math.atanh(rho) if abs(rho) < 1 else float('nan')
-        # AÇIK-2: Spearman için Fisher-z standart hatası 1/√(S−3) alındı (Fieller 1,03/√(S−3) ya da Bonett–Wright seçilmedi).
+        # md. 66z-2: Spearman için Fisher-z standart hatası 1/√(S−3).
         se = 1 / math.sqrt(S - 3)
         ks = {'tur': spec['tur'], 'sinif': spec['sinif'], 'S': S, 'disarida': disari, 'rho': rho, **pp,
               'null_ort': mu0, 'null_sd': sd0, 'ham_fark': rho - mu0, 'etki': (rho - mu0) / sd0 if sd0 > 0 else None,
@@ -770,7 +800,7 @@ def aday_7(korpus, B, tohum, ek=(), kollar=None, sureler=None):
               'bootstrap': bootstrap_7(dk, nk, mu0, sd0, tohum.rng([7, 9000 + kol] + list(ek))),
               'sure_tablosu': tablo}
         if kol == 1:
-            # AÇIK-5: §2 "69, 70, 74, 2'nin sıradaki yeri" = kol 1 (114 sûre) içinde D_s'ye ve n_s'ye göre artan ortalama sıra.
+            # md. 66z-5: §2 "69, 70, 74, 2'nin sıradaki yeri" = kol 1 (114 sûre) içinde D_s'ye ve n_s'ye göre artan ortalama sıra.
             sira = ort_sira(dk) / 2.0
             nsira = ort_sira(nk) / 2.0
             ks['kesif_sira'] = [{'sure': s, 'D_sira_artan': float(sira[sl.index(s)]),
@@ -891,8 +921,8 @@ def yapay_kalibrasyon(B, tekrar, log):
         '114': lambda k, t, r: aday_midp(114, k, B, t, (77, r), kollar=[dict(KOL_114[0], dis=set())])['0']['deger']['p'],
         '509': lambda k, t, r: aday_midp(509, k, B, t, (77, r), kollar=[dict(KOL_509[0], dis=set())])['0']['en_uzun']['p'],
         '1018': lambda k, t, r: aday_1018(k, B, t, (77, r), kollar=[dict(KOL_1018[0], dis=set())])['0']['p'],
-        # 1018 ana null'u döndürülmemiş (durağan Markov) veride: döngüsel kaydırma burada kesin değil (baş–son sınırı)
-        '1018_markov_dondurulmamis': lambda k, t, r: aday_1018(k, B, t, (79, r), kollar=[dict(KOL_1018[0], dis=set())])['0']['p'],
+        # 1018 (md. 66y) blok yapılı, döndürülmemiş durağan Markov veride (S1; md. 66x ölçütü: ret ≤ 0,075)
+        '1018_S1_blok_kalici_markov': lambda k, t, r: aday_1018(k, B, t, (79, r), kollar=[dict(KOL_1018[0], dis=set())])['0']['p'],
         '1042': lambda k, t, r: aday_midp(1042, k, B, t, (77, r), kollar=[dict(KOL_1042[0], dis=set())])['0']['deger']['p'],
         # kol 2 (bağımsız permütasyon) — iid veride
         '114_kol2': lambda k, t, r: aday_midp(114, k, B, t, (78, r), kollar=[dict(KOL_114[2], dis=set())])['2']['deger']['p'],
@@ -914,7 +944,7 @@ def yapay_kalibrasyon(B, tekrar, log):
             k_iid[s] = {'ayet': list(range(1, n + 1)), 'ana': x, 'ham': x, 'nm': x}
         tohum = TohumKaydi()
         for a, f in tests.items():
-            veri = k_d if a == '1018' else (k_iid if 'kol2' in a else k_m)   # '1018_markov_dondurulmamis' → k_m
+            veri = k_d if a == '1018' else (k_iid if 'kol2' in a else k_m)   # '1018_S1_blok_kalici_markov' → k_m
             ps[a].append(f(veri, tohum, r))
         if r % 20 == 0:
             log('  kalibrasyon tekrar %d/%d (%.0f s)' % (r, tekrar, time.time() - t0))
@@ -983,7 +1013,7 @@ def yapay_degiskenlik(log):
         ('509 kol2 runs (bağımsız perm)', 509, dict(KOL_509[2], dis=set()), 1),
         ('1018 kol0 (döngüsel)', 1018, dict(KOL_1018[0], dis=set()), 0),
         ('1018 kol2 (bağımsız perm; md. 66s)', 1018, dict(KOL_1018[2], dis=set()), 0),
-        ('1018 çift koruyan (eski kol 2) — sabit beklenir', 1018, dict(KOL_1018[0], dis=set(), null='ae', kol=99), 0),
+        ('1018 çift koruyan (md. 66s öncesi kol 2; betimleme)', 1018, dict(KOL_1018[0], dis=set(), null='ae', kol=99), 0),
         ('1042 kol0 (çift koruyan)', 1042, dict(KOL_1042[0], dis=set()), 0),
         ('1042 kol2 (bağımsız perm)', 1042, dict(KOL_1042[2], dis=set()), 0),
     ]:
@@ -1004,6 +1034,24 @@ def yapay_degiskenlik(log):
     deg['7 kol0 (sûre etiketi perm)'] = {'S': r7['S'], 'rho_null_sd': r7['null_sd']}
     out['degiskenlik'] = deg
     return out
+
+
+def st1018_dogrula(log):
+    """md. 66y göstergesinin vektörleştirilmiş hâli (st1018) ile düz başvuru (st1018_tek) bütün kesimlerde aynı mı (yapay)."""
+    rng = np.random.default_rng([620])
+    say, fark = 0, 0
+    for _ in range(3000):
+        n = int(rng.integers(6, 40))
+        x = markov_dizi(n, int(rng.integers(1, 6)) if rng.random() < 0.05 else int(rng.integers(2, 6)), float(rng.uniform(0, 0.9)), rng)
+        sayim = np.bincount(x)
+        for (Lm, Pm, mod) in ((3, 3, 'yok'), (5, 5, 'yok'), (3, 3, 'pay')):
+            v = st1018(dongu_hepsi(x), sayim, Lm, Pm, mod)
+            for k in range(n):
+                say += 1
+                fark += int(v[k] != st1018_tek(x, k, Lm, Pm, mod))
+    log('  1018 gösterge doğrulaması: %d kesim, uyuşmazlık %d' % (say, fark))
+    assert fark == 0
+    return {'kesim': say, 'uyusmazlik': fark}
 
 
 def ae_duzgunluk(log):
@@ -1130,6 +1178,7 @@ def yapay_kip(args):
     t = time.time()
     log('[0] çift koruyan karıştırma düzgünlüğü (tam sayım)')
     J['ae_duzgunluk'] = ae_duzgunluk(log)
+    J['st1018_dogrulama'] = st1018_dogrula(log)
     log('[i] değişkenlik ve sabitlenenler')
     J['degiskenlik'] = yapay_degiskenlik(log)
     log('[iii] ekilmiş etki (B = 2.000)')
@@ -1198,7 +1247,7 @@ def kos_kip():
         'sabitlenen_114': 'Ana null koşu sayısını ve ardışık aynı-sınıf çift sayısını sabitler; pencereyi izleyen koşu değişkendir.',
         'sabitlenen_509': 'Ana null baskın-dışı kuşak sayısını (runs), baskın-dışı bitişik çift sayısını, ilk / son sembolü sabitler.',
         'sabitlenen_1042': 'Ana null ardışık aynı-sınıf çift sayısını sabitler (k = 2 tamamen, k = 3 kısmen); k = 4 oranı değişkendir.',
-        '1018_sinir': 'Döngüsel kaydırmada baş–son yapay komşuluğu oluşur (raporda sınır).',
+        '1018_H0': 'Ana null (döngüsel kaydırma, md. 66y): H0 = sûrenin sınıf dizisinin dağılımı döngüsel kaydırmaya göre değişmez (döngüsel değiştirilebilirlik); bu altında kesin, sûre sonu etkisi olmayan durağan süreçte yaklaşık.',
         '509': '509 hiçbir koşulda kırılgan olamaz (§10.7).'}
     os.makedirs(os.path.join(KOK, 'ciktilar'), exist_ok=True)
     json.dump(R, open(os.path.join(KOK, 'ciktilar', 'u08_kosu.json'), 'w', encoding='utf-8'), ensure_ascii=False,

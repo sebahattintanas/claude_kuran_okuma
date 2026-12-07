@@ -2,14 +2,15 @@
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 4 (+ md. 66v) — YENİDEN DENETİME HAZIR (2026-12-06 gece). DONDURULMADI. Ölçüm yapılmadı; betik yazılmadı. Sürüm 0'ın 23 açık
+**Durum:** SÜRÜM 5 (md. 66x–z) — BETİK DENETİMİNE HAZIR (2026-12-07). DONDURULMADI. Gerçek veride ölçüm yapılmadı; betikler yazıldı ve
+yalnız yapay kipte koşuldu (`notlar/U08_BETIK_RAPORU.md`). Sürüm 0'ın 23 açık
 noktası md. 66i–p ile (§11), sürüm 1'in 9 açığı md. 66q ile (§12), sürüm 2'nin 3 açığı md. 66r ile (§13) kapandı. Sürüm 3'ün denetimi
-(`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Sürüm 4 açığı S4-1 md. 66v ile kapandı (§14); yeniden denetim `rapor_U08_onkayit_2.md` Y1, Y2 işlendi; Y3 md. 66w ile kapandı. Açık nokta yok — betik aşamasına hazır.
+(`notlar/denetim_okuma_sonu/rapor_U08_onkayit.md`, KOŞULLU GEÇER) md. 66s, 66t, 66u ile işlendi (§13.1). Sürüm 4 açığı S4-1 md. 66v ile kapandı (§14); yeniden denetim `rapor_U08_onkayit_2.md` Y1, Y2 işlendi; Y3 md. 66w ile kapandı. Açık nokta yok — betik aşamasına hazır. Sürüm 5: betik raporunun 1018 null bulgusu md. 66x–y ile, betik AÇIK 1–8 md. 66z ile kapandı (§15).
 Sıra (md. 66, son bent): sürüm 4 → yeniden denetim → betik (yapay kip) → dondurma (Seviye 3) → tek koşu (Seviye 3).
 **Etiket:** T2 aday havuzu toplu testi (md. 56b); her aday global paydaya (1040) zaten sayılıdır, bu ön-kayıt paydayı değiştirmez.
 **Ana testler (md. 66i):** 7, 114, 509, 1018, 1042 — beş ana p. **427 ve 466:** ana testsiz, yalnız betimleme; raporda "koşulmadı";
 doğrulama yeri kontrol korpusu (md. 53d).
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–v.
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 27(13), 27(14) · 28g · 29e(2) · 29(f) · 56a–h · 57(1)–(3) · 65 · 66a, b, d–z.
 md. 66c bu metnin yazarı tarafından içerik olarak KULLANILMADI (bkz. §6.0 ve aşağıdaki körlük notu).
 **Girdi belgeleri (yalnız belge; veri açılmadı):** `tablolar/t2_tur/kume/U.json` (U08) · `tablolar/t2_triyaj.json` (7, 114, 427, 466,
 509, 1018 uyum taslakları) · `tablolar/t2_t3_ekleri.json` (1042) · `bulgular/aday_bulgular.json` (yedi adayın keşif kayıtları; ayrıca 413) ·
@@ -26,6 +27,8 @@ aktarıldı. Olay md. 66i'den sonraki notta kayıtlı; dondurmadan önce denetç
 önce / sonra karşılaştırılarak yapıldı).
 Sürüm 1–4 hazırlanırken md. 66(c) yeniden okunmadı; sürüm 4 için denetim raporu §6.0 ile ilgili B6 bölümü (66c karşılaştırması)
 atlanarak okundu. Öteki altı adayın istatistikleri yazar tarafından hesaplanmadı; hiçbir veri dosyası açılmadı.
+Sürüm 5 de aynı yöntemle hazırlandı (§6.0 açılmadı; bölümün parmak izi önce / sonra karşılaştırıldı); md. 66(c) okunmadı. Betik yazarı
+yalnız `tablolar/u08_sinif.json`'u üretti (doğrulama + SHA; dağılım okunmadı); gerçek veride istatistik hesaplanmadı.
 
 ### §0.1 Yazarın teknik tamamlamaları (md. 66u C11 — dondurma kartında kullanıcıya bu tek liste gösterilir)
 Karar metninde yazılı olmayan, hiçbir kararı değiştirmeyen tamamlamalar (ilk beşi denetim C11 listesinden; 6–8 yazarın eki):
@@ -37,6 +40,19 @@ Karar metninde yazılı olmayan, hiçbir kararı değiştirmeyen tamamlamalar (i
 6. §8: 1042 sûre oranının paydası = sûredeki k'lık pencere sayısı (n_s − k + 1; ana kolda k = 4 → n_s − 3; kol 7 / 8 için k = 3 / 5).
 7. §6.1: runs betimlemesinde yalnız gözlenen değer raporlanır (ana null altında sabit olduğu için ana null p'si verilmez).
 8. §6.1: Σz'de σ_s = 0 olan (değişkenliği olmayan) sûre toplama girmez; Σz ve NPC-Fisher p'leri üst kuyruktan (hipotez yönü "uzun").
+
+Betik aşamasının tamamlamaları — **md. 66z ile onaylı** (kullanıcı: "Evet"; betikteki seçimler aynen):
+9. (66z-1) Aday 7 bootstrap'ı: null ortalaması / sd'si özgün 420.000 etiket permütasyonundan; tekrarlı sûreli örnekte çekimler yeniden kullanılmaz.
+10. (66z-2) Aday 7 Fisher-z GA: se = 1/√(S−3).
+11. (66z-3) 114 (sûre 8) ve 1042 (sûre 2) keşif sûresinin tek başına değeri kol 1 çekimlerinden; tek yönlü p ve mid-p birlikte.
+12. (66z-4) 1042 uzunluk eşli havuz: kol 0'ın uygun sûreleri, sûrenin kendisi hariç.
+13. (66z-5) Aday 7 keşif sûrelerinin sırası: kol 1 (114 sûre) içinde D_s'ye ve n_s'ye göre artan ortalama sıra.
+14. (66z-6) Rastgele akışın tüketim sırası (`CHUNK = 30.000`, çağrı sırası) betikle birlikte donar.
+15. (66z-7) 114 kol 6/7, 1018 kol 6/7, 1042 kol 6/7/8 öteki ayarları ana koldan alır (ana sınıf, keşif sûresi dışarıda, ana null).
+16. (66z-8) 1042 kol 6 yönü üst kuyruk (beklenenden uzun).
+
+Sürüm 5 yazar eki (onay bekler):
+17. §7 kol 2: bağımsız permütasyon dizisinde gösterge, gözlenenle aynı döngüsel tanımla k = 0'da (kesim dizinin sonunda) hesaplanır.
 
 ---
 
@@ -81,7 +97,9 @@ bu kol betimlemedir), 114 (8), 1018 (35), 1042 (2; md. 66o). 427 ve 466'da ana t
   korunur). Duyarlılık (kol 2): bağımsız permütasyon (sınıf sayıları korunur). Çift koruyan karıştırma ilk ve son sembolü, bitişik
   aynı-sınıf çift sayısını ve koşu sayısını sabit tutar; her adayın raporunda ana null'un sabitlediği istatistikler tek cümleyle yazılır;
   denetçi ana istatistiğin ana null altında değişken olduğunu yapay veride (gerçek veri açılmadan) sınar (md. 66j-23).
-- **1018:** ana null **döngüsel kaydırma** (kaydırma 0 … n−1 düzgün, 420.000 çekim); baş–son yapay komşuluğu raporda sınır olarak yazılır.
+- **1018:** ana null **döngüsel kaydırma** (kaydırma 0 … n−1 düzgün, 420.000 çekim); gösterge gözlenende ve null'da aynı döngüsel uzayda
+  tanımlanır (md. 66y, §7). H0: sûrenin sınıf dizisinin dağılımı döngüsel kaydırmaya göre değişmez (döngüsel değiştirilebilirlik) — bu altında
+  kesin; sûre sonu etkisi olmayan durağan (blok yapılı) süreçte yaklaşık (yapay sınama: `notlar/U08_BETIK_RAPORU.md`).
   Duyarlılık (kol 2) **bağımsız permütasyon** (sınıf sayıları korunur; md. 66s — md. 57(3)'ten sapma, §10.6). Gerekçe (denetim B1):
   çift koruyan karıştırma altında 1018 göstergesi her çekimde sabittir (G* = G, p = 1).
 - **Sûreler arası** (7): **sûre etiketi permütasyonu** (md. 57(3)). 427 ve 466 için ana null kullanılmaz (md. 66i).
@@ -274,22 +292,34 @@ aynı olduğunu doğruladı.
   beklenenden sık görülür.
 - **Keşif:** 35:39–45 yedi ayet kesintisiz ا; 35:1–38'de ا yok. Kayıtta keşif etiketi yok (kayıttaki `etiket` alanı tanım notudur; md. 66u K6).
 - **Birim ve kapsam:** sûre. Ana kol sûre 35 dışarıda (md. 66f).
-- **Ölçü (md. 66f(a), 66m, 66q YENİ-7):** son blok = sûre sonundaki maksimal koşu, uzunluğu L; önceki kısım = ilk n_s − L ayet;
-  gösterge = 1 eğer L ≥ 3 VE n_s − L ≥ 3 VE koşunun sınıfı önceki kısımda hiç yoksa; aksi hâlde 0 (sağlamayan sûre / çekim 0; tek sınıflı
-  sûrede önceki kısım boş olduğundan gösterge her zaman 0). Uygunluk sabit: n_s ≥ 6 (her çekimde aynı küme).
-- **Null (md. 57(3), 66j-11):** ana döngüsel kaydırma (0 … n_s−1 düzgün; 420.000 çekim); baş–son yapay komşuluğu raporda sınır.
-  Kol 2 bağımsız permütasyon (sınıf sayıları korunur; md. 66s, sapma §10.6).
+- **Ölçü (md. 66f(a), 66m, 66q YENİ-7; döngüsel uzay md. 66y):** sûre dizisi döngüsel sayılır (son ayet ile ilk ayet komşu). Kesim k
+  (0 … n_s − 1; gözlenen k = 0, yani kesim sûrenin sonunda) için j = k − 1 (mod n_s) kesimden önceki son konumdur. R(j) = j'yi içeren
+  maksimal döngüsel koşu; **L** = R(j)'nin kesimden geriye kalan parçasının uzunluğu (j dahil, j'ye kadar); R(j)'nin kesimden sonraki parçası
+  "önceki kısım"da sayılmaz. Gösterge = 1 eğer L ≥ 3 VE n_s − L ≥ 3 VE j'nin sınıfı döngüsel dizide tek koşudur (R(j) dışında o sınıftan
+  ayet yok); aksi hâlde 0. Tek sınıflı sûrede gösterge 0. Gözlenen (k = 0): sûrenin sondaki koşusu L'dir; sûre aynı sınıfla başlıyorsa
+  baştaki koşu R(j)'ye katılır ve o sınıf başka yerde yoksa gösterge 1'dir (sürüm 4 tanımında 0 — sapma §10.9). Öteki her durumda sürüm 4
+  göstergesiyle özdeştir. Uygunluk sabit: n_s ≥ 6 (her çekimde aynı küme).
+- **Null (md. 57(3), 66j-11, 66y):** ana döngüsel kaydırma: k ~ U{0 … n_s − 1}, 420.000 çekim; gösterge yukarıdaki döngüsel tanımla.
+  **H0:** sûrenin sınıf dizisinin dağılımı döngüsel kaydırmaya göre değişmez (döngüsel değiştirilebilirlik) — bu altında kesin; sûre sonu
+  etkisi olmayan durağan, blok yapılı süreçte yaklaşık. Yapay sınama (ölçüt sınamadan önce yazıldı: blok yapılı Markov'da α = 0,05 ret
+  ≤ 0,075): 0,015; çok kalıcı Markov 0,050; döndürülmüş 0,015 (`notlar/U08_BETIK_RAPORU.md`). Sürüm 4'ün döngüsel kaydırması (kaydırılmış
+  doğrusal dizide gösterge) aynı sınamada 0,305 / 0,975 verdi (md. 66x). Kol 2 bağımsız permütasyon (sınıf sayıları korunur; md. 66s, sapma
+  §10.6); permütasyon dizisinde gösterge gözlenenle aynı tanımla k = 0'da hesaplanır (§0.1-17).
 - **Yön:** tek yönlü, fazla.
 - **Sûreler arası birleştirme → tek p (md. 66n):** korpus istatistiği = geçişli sûre sayısı G = Σ gösterge; ortak null (r. tur = her sûrenin
   r. çekimi); p = (#{r : G*(r) ≥ G} + 1) / 420.001.
 - **Ana kol (0):** ana sınıf; sûre 35 dışarıda; uygun sûreler n_s ≥ 6.
-- **Duyarlılık kolları (kırılganı tetikler):** kol 1 = sûre 35 içeride; kol 2 = bağımsız permütasyon (md. 66s); kol 3 = ham `kafiye()`; kol 4 = ن/م ayrı.
-- **Betimleme (md. 66f(a); numaralar md. 66q YENİ-5):** kol 6 = L ≥ 5, n_s − L ≥ 5, uygunluk n_s ≥ 10; kol 7 = "azınlık":
-  L ≥ 3, n_s − L ≥ 3, uygunluk n_s ≥ 6, gösterge = koşunun sınıfının önceki kısımdaki payı (ayet sayısı / (n_s − L)) < 0,10 (md. 66r S2-2).
-  Uygunluk her kolda sabit (çekimden bağımsız). Kol 6 ve 7 ana null (döngüsel kaydırma) ile koşulur (md. 66u C8). Sûre 35 tek başına "hipotezi doğuran gözlem". Gözlenen / beklenen G.
+- **Duyarlılık kolları (kırılganı tetikler):** kol 1 = sûre 35 içeride; kol 2 = bağımsız permütasyon (md. 66s); kol 3 = ham `kafiye()`;
+  kol 4 = ن/م ayrı. Kol 1, 3, 4 ana null ve döngüsel göstergeyle (md. 66y).
+- **Betimleme (md. 66f(a); numaralar md. 66q YENİ-5; döngüsel tanım md. 66y):** kol 6 = L ≥ 5, n_s − L ≥ 5, uygunluk n_s ≥ 10, sınıf
+  döngüsel dizide tek koşu; kol 7 = "azınlık": L ≥ 3, n_s − L ≥ 3, uygunluk n_s ≥ 6, gösterge = j'nin sınıfının önceki kısımdaki payı < 0,10;
+  önceki kısım = kesimi içeren döngüsel koşu R(j)'nin dışındaki ayetler, pay = o sınıftan R(j) dışındaki ayet sayısı, payda n_s − L
+  (md. 66r S2-2, 66y). Uygunluk her kolda sabit (çekimden bağımsız). Kol 6 ve 7 ana null (döngüsel kaydırma) ile koşulur (md. 66u C8, 66y).
+  Sûre 35 tek başına "hipotezi doğuran gözlem" (kaynak: kol 1 çekimleri). Gözlenen / beklenen G.
 - **Dışlananlar:** sûre 35 (ana); 20 mukattaa ayeti; n_s < 6 sûreler.
 - **Körlük:** 1018 için değer hesaplanmadı (md. 66f).
-- **Raporlanacaklar:** korpus p, gözlenen G ve null ortalaması, etki / GA (66j-13), kollar, hüküm (66p), betimleme.
+- **Raporlanacaklar:** korpus p, gözlenen G ve null ortalaması, etki / GA (66j-13), kollar, hüküm (66p), betimleme, null'un H0'ı (yukarıdaki
+  cümle; sürüm 4'teki "baş–son yapay komşuluğu" sınır cümlesinin yerine).
 
 ## §8 Aday 1042 — kısa pencerede çok sınıf (ANA TEST)
 
@@ -379,7 +409,17 @@ duyarlılık kolu yoktur; **509 hiçbir koşulda "kırılgan" olamaz.** Bu sonu�
 **10.8 md. 66t — md. 66j-7'ye ek (114 "hemen izleyen koşu").** Pencerenin son ayeti ile sonraki ayet aynı sınıftaysa yalnız pencereden sonraki
 kısım sayılır. Tanım açıklamasıdır; keşifte (8:52 ب → 8:53 N) iki okuma özdeş; değer hesaplanmadan kararlandı.
 
-**10.9** (Dondurmadan sonra doğacak her değişiklik buraya gerekçesiyle eklenir; yukarıdaki metin değiştirilmez.)
+**10.9 md. 66y ↔ md. 57(3), 66f, 66m, 66j-11 — 1018 göstergesi ve null'u döngüsel uzayda (2026-12-07; kullanıcı "N2").** Betik yapay
+kipinde (md. 66j-23) sürüm 4'ün döngüsel kaydırması, sûre sonu etkisi olmayan blok yapılı Markov dizilerde α = 0,05'te 0,305 (çok kalıcıda
+0,975) ret verdi: kesim noktasındaki koşu ikiye bölünüyor, kalan parçası "önceki kısım"a düşüyor (md. 66x). Matematikçi dört aday null'u
+sınadı; ölçüt sınamadan önce yazıldı (blok yapılı kurulumda ret ≤ 0,075). Karar N2 (§7): gözlenen ve null aynı döngüsel uzayda; L kesimden
+geriye kalan parça; kesimi içeren koşunun kesimden sonraki parçası önceki kısımda sayılmaz; sınıf döngüsel dizide tek koşu olmalı. **Sapma:**
+sûre aynı sınıfla başlayıp bitiyor ve o sınıf başka yerde yoksa gözlenen gösterge 1 (sürüm 4'te 0). Kol 1, 3, 4, 6 aynı null'u alır; kol 7'de
+önceki kısım = kesimi içeren döngüsel koşunun dışındaki ayetler, payda n − L; kol 2 (bağımsız permütasyon, md. 66s) değişmez. Gerçek veride
+hiçbir U08 istatistiği hesaplanmadan kararlandı. Not (md. 66y): yazarın sınamadan önce yazdığı öncelik sırası harfiyen N3'ü (zaman tersinme)
+seçerdi; N3'ün en küçük p'si 2^−d (d veriye bakmadan bilinemez; md. 27(13) ile çelişebilir); seçim kullanıcıya bırakıldı.
+
+**10.10** (Dondurmadan sonra doğacak her değişiklik buraya gerekçesiyle eklenir; yukarıdaki metin değiştirilmez.)
 
 ---
 
@@ -466,3 +506,15 @@ Açık nokta kalmadı.
    ortalama"), C8 yalnız 1018 kol 6 / 7'yi ("ana null") yazdı. 114'ün pencere kolları (6, 7) ve 1042'nin k = 3 / 5 kolları (7, 8) için null ve
    sûreler arası birleştirme yazılı değil. (a) hepsi ana null (çift koruyan) + md. 66h birleştirmesi (C6 ile aynı) · (b) yalnız sûre başına
    değerler, birleştirilmiş p yok. **Eğilim (a):** C6 / C8 ile tutarlı; bu kollar ana istatistiğin parametre varyantıdır.
+
+---
+
+## §15 Betik aşaması — KAPANDI (md. 66x–z)
+
+| Konu | Karar | Özü | İşlendiği yer |
+|---|---|---|---|
+| 1018 ana null yanlılığı (betik raporu, yapay kip) | md. 66x ("A") | döngüyü hesaba katan null tasarlanır; kalibre olmazsa 1018 betimlemeye iner | §1.4, §7, §10.9 |
+| 1018 null seçimi | md. 66y ("N2") | gözlenen ve null aynı döngüsel uzayda; kol 1, 3, 4, 6 aynı; kol 7 önceki kısım = kesimi içeren döngüsel koşu dışı, payda n − L; kol 2 değişmez | §1.4, §7, §10.9 |
+| Betik AÇIK 1–8 | md. 66z ("Evet") | betikteki seçimler aynen | §0.1 madde 9–16 |
+
+Sürüm 5 yazar eki (onay bekler): §0.1-17 (1018 kol 2'de göstergenin k = 0 tanımı).
