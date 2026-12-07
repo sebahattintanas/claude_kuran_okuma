@@ -1425,3 +1425,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ve kol 4 R-k2 (+ tartışmalı 2) betimleme. Öteki seçenekler: (b) R-k1 ana · (c) yalnız ana. Örnek 12:42 عِندَ رَبِّكَ "efendinin yanında".
     - **(k) AÇIK-10 morfoloji tabanı — kullanıcı: "(a) Ham morph.txt".** Ana kol ham `veri/morph.txt` (H1 sürekliliği); `morph_duzeltme.json` üst katmanı
       kol 5, betimleme (md. 72i). Fark 1 kelime (4:105 رَأَى → أَرَى).
+    - **(l) AÇIK-11 çözünürlük — kullanıcı: "(a) Kabul".** K = 61 (ham) ile 3 ölçüde eşiği (0,05/3) yalnız r = 0 geçer; r = 1 için K ≥ 40m − 1 = 119
+      gerekir, hitap en çok 62–64. Ön-kayda açıkça yazılır. Öteki seçenekler: (b) K tavana · (c) 2 ölçüye inmek (ikisi de kazanç sağlamaz).
