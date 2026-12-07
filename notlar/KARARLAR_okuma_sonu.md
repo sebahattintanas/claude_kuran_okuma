@@ -1464,3 +1464,10 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       doğru değerler nominal: α 0,05'te 0,039, eşikte 0,011 (ONKAYIT sürüm 5 §12; `ciktilar/k3/yapay_kalibrasyon.json` fddaeea5…). Kullanıcıya bildirildi.
     - **(u) T21 MC payı formülü (ONKAYIT sürüm 5 §7, §15.2; denetim rapor_K3_betik_2 GEÇER, Seviye 2) — kullanıcı: "Onaylı".** pay = (T_m − T_max) /
       √(sd_m² + sd_max²); MC sd ölçü 1 sd₀/(√P·p̄²), ölçü 2 sd_D/(√P·μ_D), ölçü 3 sd_Ḡ/√P. Yalnız betimleme; hüküm kodu okumaz. Öteki seçenek: pay olmasın.
+
+73. **K-3 / H1-k2 DONDURMA (2026-12-07) — kullanıcı: "(a) Dondur".** Seviye 3. Denetimler: `rapor_K3_onkayit_0.md` … `_3.md`, `rapor_K3_betik.md`,
+    `rapor_K3_betik_2.md` (GEÇER). Seçenekler: (a) dondur · (b) bekle · (c) dondurma. Karar (a). Dondurulan: Aile 4, set EK_merkez, aday 1043; 3 test
+    (hitap × ölçü 1 c² sûre yayılımı / ölçü 2 birlikte-geçiş üst / ölçü 3 sûre içi log-aralık üst), ham 6236, hitap = okuyucu + M1 (535 kelime / 373 ayet),
+    havuz K = 59, eşik 1/60 (yalnız r = 0), hüküm dili desteklendi / desteklenmedi ("eşleşik rastgele lemmalardan ayırt edilemedi") / koşulamadı; lafız ve
+    Rab betimleme; kırılgan yok (72i); Kur'an içi (53d); körlük kısmen bozuk (§10). Dondurma adımları ONKAYIT §13.4 a–g; parmak dosyası ve SHA'lar aşağıya
+    (73a) eklenecek. Gerçek veride tek koşu ayrı karar (Seviye 3).
