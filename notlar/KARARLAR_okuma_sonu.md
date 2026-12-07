@@ -1316,3 +1316,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     427, 466 yalnız betimleme; 509 kırılgan olamaz. Sapmalar: md. 65, 66k, 66s, 66y. Körlük: md. 66c (509, 12 sûre ham değer). Not:
     `u08_kontrol.py` satır 3'teki sürüm notu tarihsel (doğru not satır 5). Bu dosyalar artık değişmez; değişiklik yalnız sapma kaydıyla.
     Tek koşu ayrı Seviye 3 kararıdır.
+
+69. **U08 tek koşu (2026-12-07 sabah) — kullanıcı: "a".** Seviye 3. Seçenekler: (a) koş · (b) bekle, yeni oturumda · (c) koşma. Karar (a).
+    Komut: `U08_KOSU_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/u08_kontrol.py --kos` (depo kökünden; numpy 2.5.3, Python 3.13.18).
+    Oturum kotası: 1 / 1. Koşu sonrası bağımsız denetim.
