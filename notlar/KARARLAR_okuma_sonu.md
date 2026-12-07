@@ -1408,3 +1408,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       modeli (derece dışı nicelik + yeni kalibrasyon gerekir) · (c) ölçü 2 betimleme.
     - **(e) AÇIK-4b ölçü 2 yönü — kullanıcı: "(a) Üst yön".** Tek yönlü, üst (merkez daha çok farklı bağlamda). Öteki seçenekler: (b) alt (kalıplaşmış bağlam;
       2:21 türü) · (c) betimleme. İki yönlü olanaksız (§2).
+    - **(f) AÇIK-5 ölçü 3 — kullanıcı: "(a) Sûre içi aralık".** T3 = sûre içi log-aralık, sûre içi permütasyon, yön üst (daha kümeli); kriptolog kartındaki
+      Weibull β (küresel Poisson) betimleme. Öteki seçenekler: (b) Weibull β + küresel null ana (ölçü 1 ile örtüşür) · (c) ikisi ana (m = 4, K ≥ 79 → olanaksız).
+      Not: yapayda ölçü 3 bütün merkezlerde hafif liberal (0,067).
