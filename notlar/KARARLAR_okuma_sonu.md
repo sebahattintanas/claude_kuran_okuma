@@ -1586,3 +1586,37 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       dayalı (metin içi tanım; dış sözlük ya da dış kuram tanımı birincil olmaz). Bu, şema tasarımının yönlendirici ilkesidir; ayrıntısı şema ön-kaydında kullanıcıya sorulur.
     - **(c) İnsan etiketleyici — kullanıcı: "(a) Ben etiketlerim".** Seçenekler: (a) kullanıcı ~60 ayet etiketler · (b) kullanıcının seçeceği biri · (c) olmasın.
       Amaç: aynı model ailesinden okuyucuların uyumu şişirmesine karşı insan kontrolü; kod kitabı ve örneklem önceden, matematikçi hazırlar.
+
+85. **Okuma 2 açık kararları 1–12 (plan taslağı `notlar/OKUMA2_PLAN_taslak.md`; kullanıcıya tek tek soruldu, 2026-12-07 gece).**
+    - **(a) Pilot sûre (Seviye 2) — kullanıcı: "(a) 37 Saffât (182 ayet)".** Seçenekler: (a) 37 Saffât · (b) 12 Yûsuf · (c) 55 Rahmân.
+    - **(b) Meal tabanı (Seviye 3, dış kaynak) — kullanıcı: "(b) Diyanet karşılaştırma kolu".** Seçenekler: (a) ilk okumanın meali taban · (b) kör okumada yeni meal üretilir,
+      Diyanet (dış kaynak) depoya alınıp karşılaştırma kolu olur · (c) sıfırdan yeni meal, dış karşılaştırma yok. Diyanet dosyası gerekirse kullanıcı yükler.
+    - **(c) İ'râb borçları 968 / 1038 (Seviye 3, `morph_duzeltme`) — kullanıcı: "(c) Önce tam tarama".** Seçenekler: (a) şimdi düzelt · (b) morph'a dokunma, `irab_islev`
+      alanı · (c) dilbilimci bütün sâlim müennes çoğul ve gayr-i munsarif vakalarını tarar, liste gelince tek kararla düzeltilir (Evre 0).
+    - **(d) 23:87 / 23:89 P0 (aday 487) — kullanıcı: "(a) Kapat".** Seçenekler: (a) Tanzil 1.1 tanıklığıyla kapanır (Hafs'ta لِلَّهِ; merfû okuyuş başka kıraat notu)
+      · (b) kaynakla doğrulayıp kapat · (c) açık kalsın. P0 KAPANDI; `TAM_OKUMA_SONU_LISTESI.md` "Kaynak soruları" maddesi kapanır.
+    - **(e) Körlük düzeyi (Seviye 3, usul) — kullanıcı: "(a) Kurallar açık, kayıtlar gizli".** Seçenekler: (a) genel kurallar ve kod kitabı görünür; ilk okumanın ayet
+      kayıtları ve araç çıktıları gizli · (b) tam kör · (c) açık.
+    - **(f) Ayrışmada hakem (Seviye 3) — kullanıcı: "(b) Dilbilimci önerir, ben onaylarım".** Seçenekler: (a) hepsine kullanıcı karar verir · (b) dilbilimci önerir, toplu
+      paket hâlinde kullanıcı onaylar; iki kod da kayıtta kalır · (c) hakem yok.
+    - **(g) Gece çalışmasında temsilci (Seviye 3, usul) — kullanıcı: "(a) Geçici Seviye 1 onayı".** Seçenekler: (a) temsilci gece Seviye 1 onaylar; onaylar "geçici",
+      sabah ilk iş listelenir, kullanıcı tek sözle geri alabilir; gece en az iki uzman kaydı görür; gece gerçek koşu / dondurma yok, `main`e ve KARARLAR'a yazılmaz ·
+      (b) gece yalnız "bekliyor" kaydı.
+    - **(h) Sabah kararlarının geliş biçimi (Seviye 3, usul) — kullanıcı: "(b) Toplu paket + önemliler tek tek".** Seçenekler: (a) tek tek · (b) küçük farklar tek
+      pakette, meal / kök / tanım farkları tek tek; sabah en çok 3 kart · (c) yalnız uyum eşiği altındaki bloklar.
+    - **(i) Kozmik mercek ve fizik (Seviye 3) — kullanıcı: "modern bilim ile eşleştirme değil ama karşılaştırma yapabiliriz, buna göre kayıt tutalım".** Seçenekler:
+      (a) fizik yorumu hiç yazılmasın · (b) ayrı dosyada, "desteklemeyen yan" satırıyla · (c) ayet kaydında ayrı satır. Yönetici okuması: ayet ile modern bilim
+      "eşleştirilmez" (ayet şunu söylüyor / bilim bunu buldu denmez; `ONKAYIT_mercekler.md` §1 yasağı korunur), ama **karşılaştırma** kaydı tutulur: yapısal benzerlik ve
+      farklar, ayrı bir karşılaştırma kaydında, "karşılaştırma — eşleştirme değil" etiketi ve benzemeyen yan satırıyla; okuma kaydına karışmaz. Kayıt biçimi şema turunda
+      (Evre 1) kullanıcıya sorulur; kozmolog rol kartı buna göre güncellenir. Tetik: donmuş lemma listesi, yıldızdan bağımsız; "kaçırılan" alanı şema turunda.
+    - **(j) Kontrol metninden kör parça (Seviye 3, dış kaynak) — kullanıcı: "(c) Okuma 2 sonunda ayrı tur".** Seçenekler: (a) pilotla birlikte · (b) hayır, yalnız
+      kontrol korpusu aşamasında · (c) Okuma 2 sonunda ayrı tur, ayrı ön-kayıtla. Amaç okuyucu etkisini ölçmek; Kur'an'a özgülük iddiası kurmaz (md. 53d).
+    - **(k) Karşılaştırma hattı (Seviye 3) — kullanıcı: "(a) Simetrik otomatik hat".** Seçenekler: (a) Kur'an da aynı otomatik çözümleyiciden geçer; QAC yalnız aracın
+      hata ölçüsü · (b) QAC + düzeltmeler ↔ otomatik, hata payı kolu.
+    - **(l) Kıraat ve nüzûl kaynakları (Seviye 3, dış kaynak) — kullanıcı: "(b) Kıraat şimdi, nüzûl sonra".** Seçenekler: (a) ikisi de Evre 0'da · (b) kıraat bayrağı için
+      kaynak (en-Neşr temelli liste) Evre 0'da; nüzûl alanı Okuma 2'de boş, kontrol korpusu aşamasında doğrulanır · (c) ikisi de sonra.
+    - **(m) Takip ve anlatım — kullanıcı: "(a) Hepsi".** Seçenekler: (a) sûre sonu sade özet + karar kartlarında "Sade: bu seçim neyi değiştirir?" satırı + her sabah betikle
+      güncellenen özel pano · (b) yalnız pano · (c) oturum sonu özet. Kullanıcının ayrıca isteği: "benim süreci takip edebileceğim bir web sayfası, her gün sabah bana
+      bekleyen kararlar sorulur ve sonraki adımlara geçilir" → sabah zamanlanmış görevi kurulur.
+    - **(n) Kayıp fizikçi mercek metinleri — kullanıcı: "(b) Kayıp olarak kapat".** Seçenekler: (a) yeniden üretilsin · (b) kayıp olarak kayda geçer; Okuma 2'deki kozmik
+      karşılaştırma kaydı yerini alır · (c) eski sürümlerde ara. YAPILACAKLAR P2 / A4 fizikçi maddesi kapanır.
