@@ -1918,3 +1918,21 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     betimleme dökümü. Kartta söylenen: yalnız şansla en az bir koşulun düşmesi ≈ %8,4; K6 kol kapısı bilinen Markov-2 yanlılığıyla da düşebilir (öngörü, ölçülmedi); süre ≈ 20–21 saat
     (kestirim); takılırsa kullanıcıya dönülür, yeni tohumla yeniden koşma yok. Kriptolog ve matematikçi (a); denetçi "gidebilir". **Aile 3 Aşama 1 ön-kaydının açık noktalarının
     hepsi karara bağlandı (md. 106–113); ön-kayıt DONDURULMADI** — dondurma ön şartları ön-kayıt §17 sonunda (sürüm 4 betiği, K7 listesi, denetim, kapı koşusu, güç ölçümü, parmak izi).
+
+## 2026-12-08 — Mercek Oturum 24 (kripto hattı, md. 91c): Aile 3 Aşama 1 Tur 5 (ön-kayıt sürüm 4, 9f3cbe78; matematikçi kart 7 sürüm 3.5 incelemesi — engel yok, B1–B7 sürüm 4.1'e; dilbilimci kart `dilbilimci_k7_1.md`)
+
+114. **Aile 3 Aşama 1 — ek bilgi sorusu (§11.1 madde 9; karar kartı değil) "Mod C'de (kuran_v22.html) harf ya da sesli / sessiz dizisi üzerinde periyot, otokorelasyon ya da spektrum
+    hesabı yapıldı mı?" — kullanıcı: "Hatırlamıyorum".** Körlük beyanına "belirsiz" olarak işlenir. Yönetici notu: Mod C dosyası depoda yok; proje belleğine göre Mod C'de akustik
+    ölçüm (formant, spektral analiz) ve ikili sesli / sessiz kodlama var — harf / ikili dizi üzerinde periyot hesabı yapılıp yapılmadığı bilinmiyor. Dondurma kartıyla birlikte
+    körlük etiketinin nasıl yazılacağı (ör. "kısmen kör / belirsiz") ayrıca sorulur.
+
+115. **Aile 3 Aşama 1 Tur 5 — Kart 13, K5 nakarat çıkarılmış kolun girdisi (Seviye 2; dondurma ön şartı 4) — kullanıcı: "(a) İlk geçiş kalsın".** Seçenekler: (a) `tablolar/nakarat_katmani.json`
+    `nakarat3`, `rol_ilk == "tekrar"` olan ayetler çıkar (her nakaratın sûredeki ilk geçişi kalır; md. 25 ana tanımı) · (b) `rol_ilk` ∈ {`temsilci`, `tekrar`} çıkar (ilk geçiş dahil).
+    İkisinde de `nakarat2` ve `rol_son` kullanılmaz; yalnız alan adı okundu, harf akışı ölçülmedi. Kriptolog ve yönetici (a).
+
+116. **Aile 3 Aşama 1 Tur 5 — Kart 14, K7 liste ayeti ölçütü (Seviye 2; dondurma ön şartı 5) — kullanıcı: "(b) Orta — 67 ayet".** Seçenekler (dilbilimci, `betikler/aile3_k7_liste.py`
+    00f83fe9…, taslak `tablolar/aile3_k7_liste_TASLAK.json` fc097bb3…; yalnız morfoloji / i'râb, harf istatistiği yok): (a) dar — yalnız و, ≥ 5 öğe, 24 ayet · (b) orta — و/ف/أو/ثم/أم ya da
+    bağlaçsız sıfat dizisi, en çok 2 bağımlı kelime, ≥ 4 aynı i'râb durumlu isim öğe, 67 ayet (ön-kayıt örnekleri 33:35, 4:23, 9:112, 66:5'in hepsi içinde; esmâ ve haram listeleri dahil) ·
+    (c) geniş — (b) + ayetler arası yemin dizileri, 113 ayet. Dilbilimci ve yönetici (b). Kayıtta sınır vakaları (dilbilimci kartı): 7:54 / 2:155 / 5:97 dizi başına fazladan öğe; 4:23
+    ve 5:3 eksik sayım (listeye giriş etkilenmez); 2:125 / 22:26 ٱلرُّكَّعِ ٱلسُّجُودِ iki öğe sayılır. Liste henüz DONDURULMADI — dilbilimci (b) listesini denetçi incelemesinden sonra
+    dondurur (sonuç görülmeden; ön-kayıt §9.2); tasarım ön-kaydın kendi dondurmasıyla birlikte donar.
