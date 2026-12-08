@@ -1839,3 +1839,5 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       teyit; değişiklik yok, "tartışmalı, teyit" kaydı · (b) GEN. Kıraat notları doğrulanacak.
     - Uygulama (104b–c, 105a–b): `morph_duzeltme.json`'a 5 kayıt (12:43:14 NOM→ACC, 12:43:15 GEN→ACC, 72:23:5 GEN→ACC, 2:200:9 GEN→ACC, 11:71:9 GEN→ACC); teyit
       kayıtları (4:77:25, 10:61:34, 10:61:38, 58:7:30) ayrı not. Altın küme (md. 101c) bu değişiklikten sonra donar.
+    - **Ek (md. 104a kapsamı, tur 15) — kullanıcı: "(a) 258 ile değiştir".** Seçenekler: (a) taban 70 → 258 (221 + bugünkü kıraat betiğinin 37 yanlış pozitifi; denetim
+      `rapor_md103_105.md` §C) · (b) yalnız onaylanan 221. Uygulandı: `ciktilar/anahtar_denetim_raporu_tohum0.txt` (YAPILACAKLAR "KAPANDI — anahtar_denetim tabanı").
