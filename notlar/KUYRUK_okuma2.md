@@ -1,48 +1,216 @@
-# Karar kuyruğu — Okuma 2
+# Karar kuyruğu — Okuma 2 (taslak 0.2 ile eş)
 
 Bu dosyaya "gece" oturumu (Evre 1 şema turu) karar adaylarını yazar; **kararlar yalnız sabah oturumunda sorulur** (kullanıcı, 2026-12-08: "sabah kararları hep o oturum ve demında olmalı").
-Sabah kuralı (md. 85h): sabah en çok 3 kart ya da 1 toplu Seviye 2 paketi; meal / kök / tanım farkları tek tek. Her soruda örnek ayet (Arapça + meal), (a)/(b)/(c), eğilim, "Sade:" satırı (md. 85m).
-Sorulan ve karara bağlanan madde burada `KARAR: md. N` diye işaretlenir (sabah oturumu işaretler). Kaynak: `notlar/ONKAYIT_okuma2_sema_taslak.md` ve tur 2 kartları.
+Sabah kuralı (md. 85h): sabah en çok 3 kart ya da 1 toplu Seviye 2 paketi; meal / kök / tanım farkları tek tek. Her kartta örnek ayet (Arapça + Türkçe; sûre 37 dışı), (a)/(b)/(c), eğilim, "Sade:" satırı (md. 85m).
+Sorulan madde burada `KARAR: md. N` diye işaretlenir (sabah oturumu işaretler). Kaynak: `notlar/ONKAYIT_okuma2_sema_taslak.md` (0.2) ve tur 2–3 kartları.
+**Seçenek metinleri kartlardan aynen** (kısaltılmış, anlam değişmeden) alındı; her seçeneğin yanında köşeli parantezde kaynak var (DN3 C-1 düzeltmesi).
+Kısaltmalar: DB dilbilimci, KR kriptolog, MA matematikçi, KZ kozmolog, MT metin tarihçi, KD korpus dilbilimci, DN denetçi; rakam tur (`notlar/ekip_masasi/okuma2_tur{2,3}/`).
+Kartta olmayan seçenek ya da sıra "(yönetici önerisi)" etiketlidir. Örnek ayetlerdeki Türkçe karşılık kartta yoksa yönetici yazdı (ilk okuma kaydı değildir).
 
-## Öncelik 1 — şemanın iskeleti (pilotu doğrudan belirler)
-| No | Konu | Seviye | Seçenekler (özet) | Eğilim | Kaynak |
-|---|---|---|---|---|---|
-| Q-1 | Kavram kimliği | 2 | (a) morph lemması + `anlam_no`, envanter kapalı (lemma çapalı kapalı evren) · (b) kök · (c) okuyucunun seçtiği liste | (a) | dilbilimci F2 = matematikçi G3 |
-| Q-2 | Uç katmanında neyin donacağı | 2 | (a) yalnız işaret kalıp listesi donar, kutuplar metinden çıkar · (b) kutuplar da önceden listelenir · (c) uç katmanı pilottan sonra | (a) | kriptolog E2 |
-| Q-3 | Kör okuyucunun gördüğü morph | 3 | (a) ham morph; i'râb taraması gizli altın küme · (b) düzeltme katmanı uygulanmış morph · (c) ikisi yan yana | (a) | dilbilimci F1 |
+## Önerilen sabah sırası
+| Sabah | Kartlar | Gerekçe |
+|---|---|---|
+| 1 | **Q-4** (+ K-2 adres / opak kimlik) · **Q-3** (+ K-1 morph görünürlüğü ve izin listesi) · **Q-5** (korpus D3 seçeneği eklenmiş) | DN3 (6): üçü de girdi betiğini kilitler |
+| 2 | **Q-1** · **Q-2** · **Q-9** — tek tek | md. 85h: tanım farkları paketlenmez (DN3 (6)) |
+| 3 | **Seviye 2 paketi: Q-15 + Q-16** | DN3 (6) |
+| 4 | Q-18 · Q-27 · Q-19 | körlük, Seviye 3; Q-18 (K-3) pilotu engeller (yönetici önerisi: sıra) |
+| 5 | Q-6 · Q-17 · Q-10 | metin tabanı + uç zamanı çakışması (yönetici önerisi: sıra) |
+| 6 | Q-12 · Q-26 · Q-13 | kozmik mercek (yönetici önerisi: sıra) |
+| 7 | Q-28 · Q-14 · Q-20 | karşılaştırma kaydı ve dış kaynak (yönetici önerisi: sıra) |
+| 8 | Q-21 · Q-8 · Q-23 | (yönetici önerisi: sıra) |
+| 9 | **Seviye 2 paketi: Q-7 + Q-11 + Q-22 + Q-24** | ölçüm ayrıntıları (yönetici önerisi: paket içeriği) |
+| 10 | Q-25 | (yönetici önerisi: sıra) |
+Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 
-## Öncelik 2 — okuyucu girdisi ve körlük
-| No | Konu | Seviye | Seçenekler | Eğilim | Kaynak |
-|---|---|---|---|---|---|
-| Q-4 | Adres gösterimi | 3 | (a) yalnız opak `birim_no` · (b) sûre:ayet · (c) sûre adı da | (a) | metin tarihçi E2 |
-| Q-5 | Vakıf işaretleri | 3 | (a) taban olduğu gibi, yalnız ۞ ve ۩ çıkar · (b) bütün vakıf işaretleri çıkar · (c) iki kol | (a) | metin tarihçi E1 |
-| Q-6 | Kıraat bayrağının zamanı | 3 | (a) okuyucu görmez, sonradan kuralla; okuma beklemez · (b) okuma kaynak gelince başlar · (c) okuyucu görür | (a) | metin tarihçi E3 |
+---
 
-## Öncelik 3 — kapsam ve örneklem
-| No | Konu | Seviye | Seçenekler | Eğilim | Kaynak |
-|---|---|---|---|---|---|
-| Q-7 | Kullanıcının 60 ayetinin bölünmesi | 2 | (a) 20 pilot + 40 tüm metin · (b) 60 tüm metin · (c) 60 pilot | (a) | matematikçi G1 |
-| Q-8 | Okuyucu B'nin kapsamı | 3 | (a) tabakalı ~700–840 ayet · (b) tüm metin · (c) yalnız pilot | (a) | matematikçi G2 |
-| Q-9 | Uzak tanım bağlantıları | 2 | (a) sûre sonunda donmuş konkordansla, bütün geçişler · (b) okurken serbestçe · (c) hiç | (a) | dilbilimci F3 |
+## Q-1 — Kavram kimliği · Seviye 2 · tanım farkı (tek tek)
+- (a) Lemma + `anlam_no`; envanter kapalı; her içerik tokenı otomatik kodlanır [DB2 F2(a)] · (b) Kök [DB2 F2(b)] · (c) Okuyucunun seçtiği kavram listesi [DB2 F2(c)].
+- Aynı soru MA2'de: (a) lemma çapalı kapalı evren; tür kümeleri pilottan sonra donar, sonra eklenen tür sapma · (b) serbest adlı açık liste, sonradan elle eşleme · (c) okumadan önce donmuş kavram listesi [MA2 G3].
+- Tur 3 ekleri: adres segment düzeyinde (`:p`); رَبّ (Rab)'de `anlam_no` yok, tek yer `rab_gonderge` [DB3 §5]. Birincil analiz lemma, `anlam_no` ikincil kol (eşik Q-23) [MA3 §1].
+- Eğilim: (a) [DB2, MA2]. "(b) çok anlamlılığı ezer, (c) çatal açar" [DB2 F2].
+- **Sade:** Kavramlar Arapça sözlük biçiminden (lemma) otomatik gelir; okuyucu kavram seçmez, yalnız işlevini yazar. Böylece iki okuyucu aynı listeden çalışır, uyum ölçülebilir.
+- **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ — "Müminler ancak, Allah anıldığında kalpleri ürperen … kimselerdir." مُؤْمِن (mümin) lemması kavramdır, `tanimlanan` [DB2 B].
 
-## Öncelik 4 — uç ve anlatı ayrıntısı
-| No | Konu | Seviye | Seçenekler | Eğilim | Kaynak |
-|---|---|---|---|---|---|
-| Q-10 | Uç kaydının zamanı | 2 | (a) ayet anında, sûre sonunda yalnız birleştirme · (b) sûre sonunda · (c) okuma bitince | (a) | kriptolog E1 |
-| Q-11 | Pasaj sınırı | 2 | (a) elle konur, blok sonunda donar; testlerde birincil pencere sabit ±N, el sınırı ikinci kol · (b) yalnız sabit pencere · (c) yalnız el | (a) | kriptolog E3 |
+## Q-2 — Uçların önceden tanımı · Seviye 2 (çatal) · tanım farkı (tek tek)
+- (a) Yalnız işaret kalıp listesi donar, kutuplar metinden [KR2 E2(a)] · (b) Önceden kutup listesi (Okuma 1 / dış) [KR2 E2(b)] · (c) Kalıp listesi de yok [KR2 E2(c)].
+- Tur 3 ekleri (a)'ya: kalıplar sözdizimsel (yöntem E); zıtlık sözlüğü yok; kutuplar K [KR3 §5]. Tıbâk tanımı kod kitabı ayrıntısı [DB3 §1, §5]. Kör çift kolu pilottan itibaren [MA3 §6]. Kalıplar belâgat bilgisidir: `yontem_sinif: dış araç` [DN3 C-8].
+- Eğilim: (a) [KR2]. (b)'nin "Okuma 1 / dış" niteliği md. 84b ("her tanım Kur'an'a dayalı") ile çelişir [DN3 C-1].
+- **Sade:** Hangi kutupların (karanlık / nur gibi) uç sayılacağını önceden biz söylemeyiz; yalnız "metnin karşıtlık işaretleri" listesi donar, kutuplar metinden çıkar.
+- **Örnek (35:19–20):** وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ · وَلَا ٱلظُّلُمَٰتُ وَلَا ٱلنُّورُ — "Kör ile gören bir olmaz, karanlıklar ile nur da." İşaret يَسْتَوِى (eşitsizlik), kutuplar metindeki lemmalar [KR2 B].
 
-## Öncelik 5 — kozmik mercek (md. 85i)
-| No | Konu | Seviye | Seçenekler | Eğilim | Kaynak |
-|---|---|---|---|---|---|
-| Q-12 | Tetik kapsamı | 2 (dondurma 3) | (a) dört ad sınıfının lemmaları; fiiller yalnız eşlikçi · (b) (a) + ışık ve atmosfer · (c) kök düzeyi | (a) | kozmolog F1 |
-| Q-13 | Karşılaştırma kaydının kapsamı ve zamanı | 3 | (a) sûre kilitlendikten sonra tetikli her ayete satır ("yok" dahil) · (b) yalnız seçilen ayetler · (c) okuma bitince tek tur | (a) | kozmolog F2 |
-| Q-14 | Kozmolog rol kartı | 3 | (a) kozmolog kartı D'deki yeni metin · (b) "fizik okuması" satırı silinir · (c) değişmez | (a) | kozmolog F3 |
+## Q-3 — Kör okuyucunun gördüğü morph (+ K-1) · Seviye 3
+- (a) Ham `morph.txt`; i'râb taraması gizli altın küme olur [DB2 F1(a)] · (b) `morph_duzeltme` uygulanmış morph [DB2 F1(b)] · (c) İkisi yan yana [DB2 F1(c)].
+- (a) seçilirse bağlı maddeler: sızıntı taraması **izin listesiyle**; ham morph "izinli araç girdisi"; morph adres sütunu opak `birim_no:k` [DN3 K-1]; `POS:` / `LEM:` yasağı `morph_girdi` dışında, morph dosyasında yalnız adres deseni taranır [MT3 §2]; tarama dosyaları yasak listesinde; altın küme ölçüm tasarımı; i'râb çelişkisi kuralı: okuyucu i'râbı ile `morph_duzeltme` çelişirse ikisi de yazılır, sayımlar (b) katmanıyla [MA3 §2]. Morph ile ana kol dabt farkı normalleştirilmez, manifestte [MT3 §2.3].
+- Eğilim: (a). "Okuyucunun hata yakalama duyarlılığını ölçmenin tek yolu bu. Ölçüm ve sayımlar (b) ile yapılır." [DB2 F1]
+- **Sade:** "Okuyucuyu bilinen hatalarla sınamış oluruz." [DB2 F1] K-1 ile: okuyucuya giden paket yalnız izinli dosyalardan oluşur; morph'taki ayet adresi silinir.
+- **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ … → ٱلْمُؤْمِنُونَ mübtedâ, ٱلَّذِينَ haber (+ sıla) [DB2 A]. Okuyucu morph satırını `2:…` adresiyle değil `<birim_no>:k` ile görür.
 
-## Öncelik 6 — çapraz çerçeve
-| No | Konu | Seviye | Seçenekler | Eğilim | Kaynak |
-|---|---|---|---|---|---|
-| Q-15 | Soyağacı meta alanları + "üreticisiz alan şemaya girmez" | 2 | (a) 11 zorunlu alan + ilke · (b) azaltılmış küme · (c) ilke yok | (a) | korpus dilbilimci F1 |
-| Q-16 | T / E / K etiketi ve yöntem / içerik ayrımı | 2 | (a) her alanda zorunlu, kavram / uçta iki etiket · (b) tek etiket · (c) yok | (a) | korpus dilbilimci F2 |
-| Q-17 | Kontrol parçası için imlâî kol | 3 | (a) rasm ana kol + kontrol parçası için ayrıca imlâî kol · (b) yalnız rasm · (c) sonra | (a) | korpus dilbilimci F3 |
+## Q-4 — Adres gösterimi (+ K-2) · Seviye 3
+- (a) Sûre adı ve numaraları gizli; yalnız `birim_no`; eşleme ayrı dosyada [MT2 E2(a)] · (b) Ayet numarası görünür, sûre adı gizli [MT2 E2(b)] · (c) Tam adres görünür [MT2 E2(c)].
+- (a) seçilirse K-2: şablon ve dosya adlarında adres yok; dosya `kayit/<okuyucu>/<paket_id>.jsonl`; s:a:k eşlemesi okuma sonrası betikle [DN3 K-2; KD3 §4]; `birim_no` tohumlu rastgele, sıra ayrı (dosya dizilimi) — pilotta `B0001…` ayet numarasının kendisidir [MT3 §2; KD3 §5.1; DN3 C-2]. Bilinen sınır: 182 uzunluk, açılış / fâsıla, besmele [DN3 C-2; MT3 §4.3].
+- Eğilim: (a). "Tanıma yine de olur, ama gizleme tanımayı beyan edilebilir ve sınanabilir kılar." [MT2 E2]
+- **Sade:** Okuyucu hangi sûre ve ayeti okuduğunu ekranda görmez; tanırsa bunu kendisi beyan eder ve beyanı sonradan doğrulanır.
+- **Örnek (2:5):** أُو۟لَٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ — "İşte onlar Rablerinden bir hidayet üzeredirler; kurtuluşa erenler de onlardır." (a)'da okuyucu `2:5` değil rastgele bir kimlik görür [MT2 A örnek adresi].
 
-Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Beyân fî addi âyi'l-Kur'ân* (künye doğrulanmadı) — karar alınmazsa `add_farki` Okuma 2 boyunca "bilinmiyor".
+## Q-5 — Okuyucu metninde vakıf işaretleri · Seviye 3
+- (a) Taban olduğu gibi: hareke + vakıf işaretleri; yalnız ۞ ve ۩ çıkar [MT2 E1(a)] · (b) Hareke verilir, vakıf işaretleri çıkarılır [MT2 E1(b)] · (c) Yalnız rasm (harekesiz) [MT2 E1(c)]
+  · **(d) Biçim izi silinir: ayet numarası işaretleri, vakıf işaretleri, rasm özel harfleri (U+06E5, U+0670); iki taraf aynı imlâî normalleştirmeden geçer** [KD2 D3; DN3 C-6/(6)].
+- Tur 3: korpus dilbilimci ana okuma için (a)'yı kabul etti, simetriyi kontrol turuna taşıdı (imlâî, vakıfsız, eşit hareke = Q-17 (a)) [KD3 §1]; Q-5 ile Q-17 bağlı [KD3 §5.7]. Vakıf-i'râb sınır vakaları kod kitabına girer, ayrı deneme yok [DB3 §1].
+- Eğilim: (a). "Hareke ile vakıf aynı Medine dabtıdır; birini ayırmak yeni bir türev metin demektir." [MT2 E1]
+- **Sade:** "(b) seçilirse okuyucu cümle sınırlarını kendisi bulur; tanıma ve i'râb farkı artabilir." [MT2 E1] (d) kontrol metniyle aynı görünüşü sağlar, ama Kur'an metnini yeniden yazar.
+- **Örnek (2:2):** ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ — "Bu kitap; onda şüphe yoktur; müttakiler için yol göstericidir." ۛ işaretleri فِيهِ'nin hangi cümleye bağlandığını etkiler [DB3 §1].
+
+## Q-6 — Kıraat bayrağının zamanı · Seviye 3
+- (a) Okuyucu görmez; bayrak kaynak gelince kuralla birleştirilir; o zamana kadar `bilinmiyor`; okuma beklemez [MT2 E3(a)] · (b) Okuma 2 kaynak gelene kadar bekler; bayrak okuyucuya verilir [MT2 E3(b)] · (c) Okuyucu bayrağı görür; kaynak gelmezse `bilinmiyor` kalır [MT2 E3(c)].
+- Not: plan §7'deki "kör okuyucuya verilebilir" cümlesi (a) ile çelişir; soru sorulurken gösterilsin [MT3 §3]. Bağlı: `bilinmiyor` ≠ `belirsiz`, `kiraat_kapsam` [MT3 §3].
+- Eğilim: (a) [MT2].
+- **Sade:** Okuyucunun dikkati "farklı okunan" ayetlere kaymaz; bayrak sonradan eklenir, yeniden okuma gerekmez.
+- **Örnek (1:4):** مَٰلِكِ يَوْمِ ٱلدِّينِ — "Din gününün sahibi." مَلِكِ (hükümdar) okuyuşu da var (bellekten); kaynak gelene dek `bilinmiyor` [MT2 A].
+
+## Q-7 — Kullanıcının ~60 ayetinin bölünmesi · Seviye 2 (paket)
+- (a) 20 pilot + 40 tüm metin örneklemi [MA2 G1(a)] · (b) 60'ın hepsi pilotta [MA2 G1(b)] · (c) Pilotta hiç, 60'ı sonra [MA2 G1(c)].
+- Tur 3: 20 ayetle kullanıcı–okuyucu uyumu kestirilemez (n < 30, bant yok); pilotun amacı anlaşılırlık; kullanıcı alanları: anlatı + uç + meal yargısı; ajan çıktısını görmeden okur [MA3 §6; DN3 N-2].
+- Eğilim: (a). "Pilotta kod kitabı anlaşılır mı sorusu da sınanmış olur." [MA2 G1]
+- **Sade:** Pilotta 20 ayeti siz de kodlarsınız; amaç sayı üretmek değil, kod kitabının anlaşılır olup olmadığını görmek.
+- **Örnek (2:21):** يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ — "Ey insanlar, Rabbinize kulluk edin" → konuşan Allah, muhatap insanlar, yâ'lı, kip çağrı [KR2 A].
+
+## Q-8 — B okuyucusunun kapsamı · Seviye 3
+- (a) Tabakalı ~700–840 ayet [MA2 G2(a)] · (b) 6236 ayetin tamamı [MA2 G2(b)] · (c) B yok, yalnız kullanıcı [MA2 G2(c)].
+- Tur 3: seyrek alanların (uç, kozmik) tabakaları betik çıktısından okumadan önce kurulur; aşırı örneklenen tabakalar ağırlıklandırılır, ağırlık kuralı ön-kayda girer; "700–840" bir güç varsayımıdır [MA3 §6].
+- Eğilim: (a). "(b) kesinliği az artırır, maliyeti iki katına çıkarır." [MA2 G2]
+- **Sade:** İkinci okuyucu her ayeti değil, temsilî bir örneklemi okur; seyrek ayet türleri örneklemde yeterince bulunsun diye önceden tabaka kurulur.
+- **Örnek (59:20):** لَا يَسْتَوِىٓ أَصْحَٰبُ ٱلنَّارِ وَأَصْحَٰبُ ٱلْجَنَّةِ — "Ateşin halkı ile cennetin halkı bir olmaz." Uç işaretli ayetler seyrektir; tabaka bunları güvenceye alır [KR2 B].
+
+## Q-9 — Uzak tanım bağlantıları · Seviye 2 · tanım farkı (tek tek)
+- (a) Sûre sonunda donmuş konkordansla, bütün geçişler sayılarak [DB2 F3(a)] · (b) Okurken, serbestçe [DB2 F3(b)] · (c) Hiç tutulmasın, yalnız ayet içi ve bitişik [DB2 F3(c)].
+- Tur 3: konkordans evreni kapatır, orada nominal α / κ; `bulus: hafiza` kenarları ayrı tablo ve birincil graf dışı [MA3 §1; KR3 §1]. Değişiklik yok [DB3 §5].
+- Eğilim: (a) [DB2].
+- **Sade:** Bir kavramın başka sûrelerdeki tanımları okuyucunun hafızasından değil, o kelimenin bütün geçişlerini listeleyen donmuş bir betikten gelir; seçme yapılmaz.
+- **Örnek (2:177):** لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ … وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ — "İyilik yüzlerinizi … çevirmeniz değildir; iyilik, … iman edenin (yoludur)." بِرّ (iyilik) burada ayet içinde tanımlanır; başka sûrelerdeki geçişleri (a)'da konkordansla gelir [DB2 B].
+
+## Q-10 — Uç kaydının zamanı · Seviye 2 · iki uzman çakışması (tek tek)
+- (a) Ayet anında (kriptolog, taslak §7) · (b) Sûre sonunda, karşıt kenarlardan (dilbilimci B6) · (c) Okuma sonu [KR3 §5, çakışma yazımı].
+- Tur 2 özgün yazımı: (a) ayette kural işaret + okuyucu onayı, sûre sonunda yalnız birleştirme · (b) yalnız ayette el · (c) yalnız sûre sonunda [KR2 E1]. Dilbilimci tur 3'te "dilbilimci karşıt kenar yazmaz; tek yazım yeri uç kaydı" dedi [DB3 §2] → (b)'nin dayanağı geri çekilmiş görünüyor; Tur 4 teyit.
+- Eğilim: (a). "Sûre sonunda yazmak pencere bağlamını kaybettirir ve tefsir belleğini artırır." [KR3 §5]
+- **Sade:** Karşıtlık, ayet okunurken metindeki işaretiyle birlikte yazılır; sûre sonunda yalnız aynı kutbun farklı sözcükleri birleştirilir.
+- **Örnek (3:106):** تَبْيَضُّ وُجُوهٌۭ وَتَسْوَدُّ وُجُوهٌۭ — "Yüzler ağarır, yüzler kararır" → `tibak` [KR2 B].
+
+## Q-11 — Pasaj sınırının kullanımı · Seviye 2 (paket)
+- (a) El sınırı blok sonunda donar; testlerde birincil pencere sabit (±N ayet), el sınırı ikinci kol [KR2 E3(a)] · (b) Yalnız sabit pencere [KR2 E3(b)] · (c) Yalnız el sınırı [KR2 E3(c)].
+- Tur 3: N okumadan önce sayı olarak yazılsın, öneri ±3 (uç penceresiyle aynı), matematikçi onayına bağlı [KR3 §5; MA3 §6]. Uç `pasaj` değerini blok sonunda betik yazar [KR3 §4.4].
+- Eğilim: (a) [KR2].
+- **Sade:** Testlerde okuyucunun çizdiği sınır değil, önceden sabitlenen ±3 ayetlik pencere esas olur; böylece sınır sonuca göre çizilemez.
+- **Örnek (4:143):** مُّذَبْذَبِينَ بَيْنَ ذَٰلِكَ لَآ إِلَىٰ هَٰٓؤُلَآءِ وَلَآ إِلَىٰ هَٰٓؤُلَآءِ — "İkisi arasında bocalayan; ne bunlara ne onlara." İki kutup pencere içindeki bağlamdan bağlanır [KR2 B].
+
+## Q-12 — 🜂 Tetik kapsamı · Seviye 2 (dondurma Seviye 3)
+- (a) A1–A4 ad lemmaları; fiiller yalnız eşlikçi [KZ2 F1(a)] · (b) (a) + ışık ve atmosfer sınıfları [KZ2 F1(b)] · (c) Kök düzeyi [KZ2 F1(c)].
+- Tur 3: dizgeler envanter anahtarlarına bağlı (NFC); 6:1'deki ışık lemmaları (ٱلظُّلُمَٰت / ٱلنُّور) bilerek dışarıda, uç kaydında yine görünür [KZ3 §5.7]. `tetik_gecerli` {kozmik, kozmik-mecaz, anlam dışı, belirsiz} [KZ3 §3]. Yeniden kurma denetimi: Q-26.
+- Eğilim: (a). "Pilottan sonra `kacirilan` verisiyle (b) yeni ön-kayıtla yeniden sorulur." [KZ2 F1]
+- **Sade:** Kozmik mercek yalnız gök, yer, gök cismi, gece / gündüz ve zaman birimi adlarıyla tetiklenir; kaçanlar ayrıca sayılır.
+- **Örnek (14:46):** وَإِن كَانَ مَكْرُهُمْ لِتَزُولَ مِنْهُ ٱلْجِبَالُ — "Tuzakları dağları yerinden oynatacak (kadar) olsa da." جَبَل tetikler; kullanım varsayımsal → `kozmik-mecaz` [KZ3 §3].
+
+## Q-13 — Karşılaştırma kaydının kapsamı ve zamanı · Seviye 3
+- (a) Tetikli her ayete satır, sûre kilitlendikten sonra [KZ2 F2(a)] · (b) Yalnız kozmologun seçtiği ayetler [KZ2 F2(b)] · (c) Okuma bütünüyle bittikten sonra tek tur [KZ2 F2(c)].
+- Tur 3: sıra = kilit → dilbilimci klasik alanlar + SHA → kozmolog bilim alanları (`klasik_sha`) → denetçi taraması; pilotta yalnız biçim denetimi (`pilot: evet`) [KZ3 §4]. Yasak ifade listesi donar; `karsilastirma_denetim.py` [DN3 C-9].
+- Eğilim: (a) [KZ2].
+- **Sade:** "Bilimle örtüşen ayetleri seçme" yolu kapanır: tetikli her ayete, "benzerlik yok" dahil, bir satır yazılır; bilim bilgisi okumaya sızmasın diye okuma kilitlendikten sonra.
+- **Örnek (51:47):** وَٱلسَّمَآءَ بَنَيْنَٰهَا بِأَيْي۟دٍۢ وَإِنَّا لَمُوسِعُونَ — "Göğü güçle kurduk; şüphesiz biz genişletenleriz / geniş imkân sahibiyiz." [KZ2 C]
+
+## Q-14 — Kozmolog rol kartı · Seviye 3 (usul)
+- (a) D'deki yeni metin [KZ2 F3(a)] · (b) "Fizik okuması" satırı yalnız silinir [KZ2 F3(b)] · (c) Kart değişmez [KZ2 F3(c)].
+- Tur 3: kozmolog "Okuma 2'nin hiçbir sûresinde okuyucu, mercek alanlarında hakem değilim" dedi [KZ3 §4]; bu cümlenin (a) metnine eklenmesi (yönetici önerisi).
+- Eğilim: (a) [KZ2].
+- **Sade:** Kozmologun kartında "fizik okuması" yazmaz; bilimle yalnız ayrı dosyada, okuma kilitlendikten sonra karşılaştırma yapar; kendi listesini okuyucu ya da hakem olarak onaylamaz.
+- **Örnek (21:30):** أَنَّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًۭا فَفَتَقْنَٰهُمَا — "Göklerle yer bitişikti, biz onları ayırdık." فَ'nin zaman mı anlatım mı bildirdiği kodlanmadan "süreç" yazılmaz [KZ2 C].
+
+## Q-15 — Soyağacı meta alanları + "üreticisiz alan şemaya girmez" · Seviye 2 (paket)
+- (a) A tablosu olduğu gibi zorunlu [KD2 F1(a)] · (b) Yalnız `uretim`, `betik_sha`, `sema_surum`, `korluk` zorunlu, öteki isteğe bağlı [KD2 F1(b)] · (c) Meta yok, oturum notu yeter [KD2 F1(c)].
+- Tur 3 ekleri (a)'ya: `morph_sha`, `morph_duzeltme_sha`, `manifest_sha`, `liste_sha{}`, `tohum`; `taban_sha` her satırda; çift alanlar tekleşir [KD3 §3]. `kayit_id`, girdi SHA kod kitabı + talimatı kapsar; "seçici raporlama yok", "test motive eden ayetleri dışlar" [DN3 N-3; MA2 B, E].
+- Eğilim: (a). "Her kaydın kim, neyle, hangi kuralla yazıldığı belli olur; kaybolan betik sorunu tekrar etmez." [KD2 F1]
+- **Sade:** Yukarıdaki alıntı [KD2 F1].
+- **Örnek (12:39):** يَٰصَٰحِبَىِ ٱلسِّجْنِ — "Ey zindan arkadaşlarım." md. 86 kodlaması değişti; satırdaki `taban_sha` hangi metinle okunduğunu gösterir. Kayıt kimliği örneği `ayet:12:39:dil:R2:1` [KD2 A].
+
+## Q-16 — T / E / K etiketi ve yöntem / içerik ayrımı · Seviye 2 (paket)
+- (a) Her alana `tasinabilirlik`; kavram ve uç alanlarına ek olarak `yontem_sinif` + `icerik_sinif` [KD2 F2(a)] · (b) Yalnız alan düzeyinde tek etiket [KD2 F2(b)] · (c) Etiket kontrol aşamasında verilir [KD2 F2(c)].
+- Tur 3: etiket satıra değil kod kitabı girişine yazılır [KD3 §3]; alan sınıf tablosu [KD3 §2]; B3 tetikleri E, K-SORU K, `anlam_no` K [DB3 §1; KD3 §1]; dış kuram `yontem_sinif: dış araç` [DN3 C-8].
+- Eğilim: (a). "Kur'an'a özgü sözlükle kurulan bir sonuç sonradan 'Kur'an'a özgü bulgu' diye sunulamaz." [KD2 F2]
+- **Sade:** Yukarıdaki alıntı [KD2 F2].
+- **Örnek (59:20):** لَا يَسْتَوِىٓ أَصْحَٰبُ ٱلنَّارِ وَأَصْحَٰبُ ٱلْجَنَّةِ — "Ateşin halkı ile cennetin halkı bir olmaz." يَسْتَوِى kalıbı genel Arapça (E), أَصْحَٰبُ … أَصْحَٰبُ formülü Kur'an üslubu (K) [KD3 §2].
+
+## Q-17 — Kontrol parçası için yazım kolu · Seviye 3 (metin tabanı)
+- (a) Okuma 2 rasm + hareke; kontrol turunda Kur'an örneklemi kontrol metniyle aynı imlâî-harekesiz biçimde yeniden okunur [MT3 §4.6(a)] · (b) Yalnız rasm [MT3 §4.6(b)] · (c) Ortak imlâî kol şimdi kurulur (dış kaynak) [MT3 §4.6(c)].
+- Tur 2 özgün yazımı: (a) md. 83 rasm tabanı + kontrol için ayrıca imlâî kol · (b) yalnız rasm · (c) yalnız imlâî ortak normalleştirme [KD2 F3]. Korpus tur 3'te MT3 (a)'ya katıldı [KD3 §1]. Q-5 ile bağlı: kontrol kolu vakıfsızdır [KD3 §5.7].
+- Eğilim: (a) [MT3].
+- **Sade:** Ana okuma Kur'an'ın kendi yazımıyla yapılır; kontrol metniyle karşılaştırma için ayrı bir turda Kur'an'dan bir örneklem kontrol metniyle aynı sade yazımla yeniden okunur.
+- **Örnek (2:5):** أُو۟لَٰٓئِكَ — "İşte onlar"; ۟ (sıfır-müstatil) rasm izi Kur'an'ı ele verir; imlâî biçimde أولئك [MT2 A; MT3 §1].
+
+## Q-18 — Okuyucu yalıtımı + okuyucu rol kartı · Seviye 3 (yeni üye) — **pilotu engeller (K-3)**
+- (a) Okuyucu ajan depo dışında, yalıtılmış dizinde yalnız paketle çalışır; okuyucu rol kartı yazılır (yeni üye); yalıtım denemesi: depo dosyasına erişim başarısız olmalı [DN3 K-3, (7)] · (b) Okuyucu depoda çalışır, gizlilik talimatla sağlanır (0.1 durumu; DN3: KARARLAR md. 85a, Okuma 1 kayıtları, `git log`, `sunum/` okunabilir) (yönetici önerisi: karşılaştırma için).
+- Eğilim: (a) (yönetici önerisi; DN3 "körlük ancak erişilemeyen ile sağlanır").
+- **Sade:** Okuyucu ajan projenin dosyalarını göremeyeceği ayrı bir yerde çalışır; görebildiği tek şey ona verilen paket olur.
+- **Örnek (101:1–3):** ٱلْقَارِعَةُ · مَا ٱلْقَارِعَةُ · وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ — "Kâria! Nedir Kâria? Kâria'nın ne olduğunu sana ne bildirdi?" Model bunu tanır; (a) tanımayı engellemez, depodaki eski kayıtlara erişimi engeller [DB2 B örneği].
+
+## Q-19 — Hakem görünürlüğü · Seviye 3
+- (a) Hakem yalnız iki kodu, metni ve kod kitabını görür; hakem kararı ayrı alanda; uyum donmuş iki koddan hakemden önce [DN3 C-5; MA2 D] · (b) md. 85f olduğu gibi, görünürlük sınırı yazılmaz (0.1 durumu) (yönetici önerisi: karşılaştırma için) · (c) İlk okumada 37'yi okuyan uzman pilotta hakem olmaz → pilotta başka hakem [MA3 §5].
+- Not: md. 85f hakemi dilbilimci; DN3 dilbilimcinin Okuma 1'i gördüğünü yazıyor. (a) ile (c) birlikte seçilebilir; pilot hakeminin kim olacağı Tur 4.
+- Eğilim: (a) (yönetici önerisi).
+- **Sade:** İki okuyucu ayrıştığında karar veren kişi ilk okumanın kayıtlarını değil, yalnız iki kodu ve metni görür; uyum puanı hakemden önce hesaplanır.
+- **Örnek (2:177):** وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ — "İyilik, … iman edenin (yoludur)." بِرّ için bir okuyucu `tanimlanan`, öteki `anma` yazarsa ayrışma hakeme gider [DB2 D].
+
+## Q-20 — `klasik_anlam` dış kaynağı · Seviye 3 (dış kaynak)
+- (a) En az iki tür tanık: rivayet tefsiri (ör. Taberî) + lügat (ör. Râgıb, *Müfredât*); dosyayı kullanıcı yükler; gelene dek `bellekten_dogrulanmadi` [MT3 §1] · (b) Dış kaynak alınmaz; alan kalıcı olarak "sözlük bilgisi, kaynak doğrulanmadı" etiketiyle yazılır (yönetici önerisi; DB3 §1'in ara etiketinin kalıcılaşması).
+- Eğilim: (a) [MT3 §1: "tek tefsir seçilmemeli"]. Künyeler bellekten.
+- **Sade:** Karşılaştırmada "klasik anlam" satırı gerçek bir tefsir ve sözlükten doğrulanır; doğrulanana kadar "bellekten" etiketi taşır.
+- **Örnek (51:47):** لَمُوسِعُونَ — "genişletenleriz / geniş imkân sahibiyiz": klasik tefsirde birden çok görüş [KZ2 C].
+
+## Q-21 — `bilim_kaynagi` dış kaynağı · Seviye 3 (dış kaynak)
+- (a) Ders kitabı ya da birincil makale künyesi [KZ2 C] · (b) Künye bellekten, `bellekten_dogrulanmadi` etiketiyle (yönetici önerisi; MT3 §1 kalıbının bilim tarafına uygulanması) · (c) Alan boş, yalnız `bilim_kavrami` (yönetici önerisi).
+- Eğilim: (a) [KZ2], doğrulama yolu (kim yükler) Tur 4.
+- **Sade:** Bilim tarafının kaynağı da dış kaynaktır; künye doğrulanmadan "yerleşik bilgi" denmez.
+- **Örnek (51:47):** `bilim_kaynagi` "Lemaître 1927; Hubble 1929, PNAS 15:168" [KZ2 C].
+
+## Q-22 — Pilot başarı eşikleri + ikinci pilot kuralı + H1–H3 + bantlar · Seviye 2 (ön-kayıt; paket)
+- (a) Taslak 0.2 §6 tablosu aynen [MA3 §4]; alanların %20'sinden fazlası değişirse başka sûrede ikinci pilot (Seviye 3) [MA2 D]; H1 > H2 > H3 hizalama [MA2 C]; bant: ≥ 0,80 ve alt sınır ≥ 0,67, n < 30 bant yok [MA2 B] · (b) Madde madde değişiklik (kullanıcı belirtir) (yönetici önerisi).
+- Eğilim: (a) [MA3].
+- **Sade:** Pilotun "başarılı" sayılması için gereken ölçütler okumadan önce yazılır; sonuç görüldükten sonra eşik değiştirilemez.
+- **Örnek (92:5 / 92:8):** فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ · وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ — "Kim verir ve sakınırsa … Kim de cimrilik eder ve kendini yeterli görürse …" → uç {أَعْطَى, بَخِلَ}, `iki_grup`; iki okuyucu aynı çifti yazarsa H1 eşleşmesi [KR3 §3].
+
+## Q-23 — `anlam_no` açılış eşiği · Seviye 2 (tek tek)
+- (a) Birincil analiz lemma; `anlam_no` ikincil kol; açılış: her anlam ≥ 2 tanık ayet, en az biri ayet içi işaretli; karar sûre sonunda, gerekçe + SHA; sayısı raporlanır [MA3 §1] · (b) Okuma sırasında açılmaz, "anlam ayrımı adayı" kuyruğa, ayrım sûre sonunda ayet kanıtıyla; sayısal eşik yok [DB2 B1] · (c) Okuma 2'de `anlam_no` hiç açılmaz (yönetici önerisi).
+- Eğilim: (a) [MA3: "`anlam_no` açılışı bir çataldır"].
+- **Sade:** Bir kelimeye "ikinci anlam" numarası vermek ancak iki ayet tanığıyla olur; ana sayımlar kelime düzeyinde kalır.
+- **Örnek (6:6):** وَأَرْسَلْنَا ٱلسَّمَآءَ عَلَيْهِم مِّدْرَارًۭا — "Göğü (yağmuru) üzerlerine bol bol gönderdik." سَماء burada "yağmur" anlamında: gerçek anlam ayrımı [KZ3 §3].
+
+## Q-24 — Pilot 20 ayet tohumu · Seviye 2 (paket)
+- (a) 18 bloğun her birinden 1 + kalan ayetlerden rastgele 2; tohum `default_rng([37, 2026, 12, 8])`; liste SHA'sı okumadan önce donar [MA2 D] · (b) Değişiklik (kullanıcı belirtir) (yönetici önerisi).
+- Eğilim: (a) [MA2].
+- **Sade:** Kodlayacağınız 20 ayeti kimse seçmez; sabit bir tohumla çekilir ve liste okumadan önce mühürlenir.
+- **Örnek:** Yok — tohum sûre 37 ayetlerini seçer; 37 dışı kuralı gereği gösterilmez (yönetici notu).
+
+## Q-25 — i'râb altın kümesinin kör yeniden tahlili · **önerilen Seviye 3** (yeni ajan görevi; emin olunamadığı için bir üst, CLAUDE.md)
+- (a) Başka bir dilbilimci ajan ilk taramayı görmeden 60 `kesin` + 60 `dogru` vakayı kör tahlil eder; R1–R6 / ELLE tabakalı; tohum `[2026, 12, 8, 3, 1]`; ölçüt 0 hata; hata çıkarsa altın düzeltilir, duyarlılık iki altınla [MA3 §2] · (b) Mevcut 15/15 örneklemle yetinilir (MA3: alt sınır 0,78, "yetmez") (yönetici önerisi: karşılaştırma için) · (c) Altın küme ölçümü yapılmaz (yönetici önerisi).
+- Q-3 (a)'ya bağlı. Eğilim: (a) [MA3].
+- **Sade:** Okuyucuyu sınayacağımız "bilinen hatalar" listesinin kendisi de körce bir kez daha denetlenir; yoksa ölçüt yanlış olabilir.
+- **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ … — mübtedâ / haber tahlili; kör ajan aynı tahlile ulaşıyor mu [DB2 A].
+
+## Q-26 — 🜂 tetik listesinin 37'yi görmemiş bir ajanla yeniden kurulması · **önerilen Seviye 2** (denetim kolu; hangi listenin donacağı Q-12 dondurmasında, Seviye 3)
+- (a) 37'yi görmemiş bir ajan aynı sınıf ölçütünden listeyi yeniden kurar, diff raporlanır [DN3 N-1] · (b) Kozmologun beyanı yeter: "liste sınıf ölçütünden kuruldu, 37'nin ayetlerinden değil", açık kayda yazılır [KZ2 A].
+- Eğilim: (a) (yönetici önerisi; KZ3 §4 kozmoloğun kendi listesini onaylamaması ilkesiyle uyumlu).
+- **Sade:** Kozmik kelime listesini, pilot sûreyi hiç okumamış biri aynı kuraldan bir kez daha kurar; iki liste farklıysa fark görünür olur.
+- **Örnek (14:46):** ٱلْجِبَالُ (dağlar) — A1 sınıfında; bağımsız ajan da aynı sınıfa koyuyor mu [KZ2 A; KZ3 §3].
+
+## Q-27 — Ön-dolgu görünürlüğü (anlatı gizli / öteki açık) · Seviye 3 (körlük usulü)
+- (a) Anlatı ön-dolguları gösterilmez; uç Kat 1 işaretleri ve 🜂 tetikleri gösterilir (açık kural, md. 85e); ön-dolgulu alanlarda kural ↔ okuyucu taban κ'sı ve onay / el-ek ayrımı raporlanır [KR3 §4.6; KR2 A; DN3 C-3] · (b) Bütün ön-dolgular gizli (yönetici önerisi; DN3 C-3 tutarsızlığını bu yönde kapatır) · (c) Bütün ön-dolgular açık (yönetici önerisi).
+- Eğilim: (a) (yönetici önerisi), gerekçesi Tur 4'te yazılır (DN3 C-3 gerekçe istiyor).
+- **Sade:** Betiğin önerdiği işaretler okuyucuya gösterilirse iki okuyucu aynı öneriyi onaylar ve uyum şişer; bu yüzden betiğe katılma oranı ayrıca ölçülür.
+- **Örnek (2:30):** وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ … قَالُوٓا۟ أَتَجْعَلُ — "Hani Rabbin meleklere demişti … Dediler: kılacak mısın?" قَالَ işareti alıntı derinliği için kural ön-işarettir; (a)'da okuyucuya gösterilmez [KR2 A].
+
+## Q-28 — Karşılaştırmada `benzerlik` ve klasik görüşler · **önerilen Seviye 3** (md. 85i kayıt biçimi; emin olunamadığı için bir üst)
+- (a) `benzerlik` her klasik görüş için ayrı yazılır · (b) Zorunlu "seçilmeyen görüş" alanı [ikisi DN3 C-9] · (c) Tek `benzerlik` alanı (0.1 / KZ2 C durumu).
+- Eğilim: (a) (yönetici önerisi; DN3 C-9 kozmoloğun 51:47 örneğinde kaymayı gösterdi).
+- **Sade:** Klasik tefsir bir ayete iki anlam veriyorsa, bilimle benzerlik yalnız birine göre kurulamaz; ya her biri ayrı yazılır ya da seçilmeyen görüş açıkça not edilir.
+- **Örnek (51:47):** مُوسِعُون — "güç / imkân sahibi" ya da "genişleten"; benzerlik yalnız ikincisine göre yazılmıştı [DN3 C-9; KZ2 C].
+
+---
+Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Beyân fî addi âyi'l-Kur'ân* (künye doğrulanmadı) — karar alınmazsa `add_farki` Okuma 2 boyunca `bilinmiyor` [MT2 A].
