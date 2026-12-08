@@ -258,14 +258,14 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Model aynı soruya her seferinde biraz farklı yanıt verebildiği için her okuyucuyu üç kez çalıştırıp kendi kendisiyle ne kadar tutarlı olduğunu ölçmek; ancak bundan sonra iki okuyucunun birbiriyle uyumu anlamlı okunur.
 - **Örnek:** yöntem kartı, ayet örneği yok (yönetici notu).
 
-## Q-32 — Kural özeti: pilot dışı örnekler ve gloss bölümü · Seviye 2 (ön-kayıt metni) · kural özeti TASLAK 0'a bağlı
+## Q-32 — Kural özeti: pilot dışı örnekler ve gloss bölümü · Seviye 2 (ön-kayıt metni) · kural özeti TASLAK 0'a bağlı · **KARAR: md. 103a (kullanıcı: "(a) Taslaktaki gibi")**
 - Bulgu: ONKAYIT 1.0 §5 C-4 "pilot dışı örnekler 14:22 (şeytan, وَعَدتُّكُمْ) ve 2:30 (melekler, نَحْنُ) kalır" der [DB4 §2]. Dilbilimcinin kural özeti TASLAK 0'ı ikisini de çıkardı; tek örnek 72:1 (cinler, إِنَّا سَمِعْنَا). Gerekçe: 2:30 (melek + نَحْنُ) pilottaki meleklerin "biz" sözüne, 14:22 (âhirette saptıranın konuşması) pilottaki âhiret tartışma sahnesine yapıca yakın [DLKO iç sürüm SAPMA NOTU; denetçi 1. tur bulgu 4 2:30 için önerdi, 14:22'yi dilbilimci kendisi çıkardı]. Ayrıca md. 55q (mü'min / iman et-) ve md. 55h (teveffî üçlüsü) çıkarıldı (Okuma 1 sözcük kararları; uyum şişmesi riski); gloss bölümünde tek kural kaldı [DLKO]. Denetçi: gerekçe makul, kural kaybı sayılmaz, ama ön-kayıt metni değişikliğidir, kullanıcıya sorulmalı [DKO2]. 72:1'in ipucu riski düşük (37'de cinlerin sözü yok) [DKO2].
 - (a) Taslaktaki gibi: 72:1 tek örnek, 55q/55h çıkar; ONKAYIT §5 notu buna göre güncellenir (yönetici önerisi) · (b) ONKAYIT'taki gibi: 14:22 ve 2:30 kalır, ipucu riski bilinen sınır olarak kör "hangi sûre?" sınamasında ölçülür · (c) Örneksiz: kural özetinde hiç ayet örneği olmaz (her örnek bir sızıntı yüzeyi) (yönetici önerisi seçenekler).
 - Eğilim: (a) (dilbilimci + denetçi gerekçesi; yönetici).
 - **Sade:** Okuyucuya kuralları anlatırken verilen örnek ayetler, pilot sûredeki sahnelere benzerse okuyucuya hangi sûreyi okuyacağını sezdirebilir; bu yüzden örnekler değişti, kararınız gerekiyor.
 - **Örnek (72:1):** قُلْ أُوحِىَ إِلَىَّ أَنَّهُ ٱسْتَمَعَ نَفَرٌۭ مِّنَ ٱلْجِنِّ فَقَالُوٓا۟ إِنَّا سَمِعْنَا قُرْءَانًا عَجَبًۭا — "De ki: Bana vahyolundu ki cinlerden bir topluluk dinledi ve 'Gerçekten biz hayranlık verici bir Kur'an dinledik' dediler."
 
-## Q-33 — Eksik değer tanımları · Seviye 2 (ön-kayıt tanımı)
+## Q-33 — Eksik değer tanımları · Seviye 2 (ön-kayıt tanımı) · **KARAR: md. 103b (kullanıcı: "Düzeltilmiş (a)")**
 - Bulgu: kural özeti TASLAK 0 ilk sürümünde eksik değer tanımlarını Q-15'e bağlayarak yazmıştı; bu tanımlar KARARLAR'da da ONKAYIT §4'te de yok (§4 yalnız üç adı sayar) ve Q-15 soyağacı meta alanlarıyla ilgilidir [DKO1 bulgu 2]. Paketten çıkarıldı, yerine `[eksik değer tanımları — karar bekliyor]` kondu [DLKO].
 - Dilbilimci önerisi [DLKO iç sürüm İÇ EK B, "ÖNERİ (karar değil)"]: `uygulanmaz` — alan bu birimde sorulamaz (ör. konuşan yoksa konuşan alanı); `belirsiz_metin` — metin iki okumaya da açık, belirsizlik metnin kendisinde; `belirsiz_okuyucu` — metin belki açık ama okuyucu karar veremiyor; üçü ayrı kategori, birbirinin ve boş bırakmanın yerine geçmez.
 - (a) Dilbilimci önerisi olduğu gibi · (b) İki kategori: `uygulanmaz` + tek `belirsiz` (metin / okuyucu ayrımı yapılmaz) · (c) Tanımları matematikçi uyum ölçüsüne göre yeniden yazar (eksik değerlerin κ / α'ya girişiyle birlikte) (yönetici önerisi seçenekler (b)–(c)).
@@ -282,7 +282,7 @@ Kaynak: `notlar/denetim_okuma_sonu/rapor_anahtar_taban_2.md` (c515ab06); aday `c
 - **Sade:** Denetim aracının "bilinen ve zararsız uyarılar" listesini güncelliyoruz; yeni eklenecek uyarıların neredeyse hepsi araç yanılması, biri gerçek ama sonucu etkilemeyen küçük bir yazım hatası.
 - **Örnek:** yok (ayet düzeyi değil; araç kaydı).
 
-## Q-35 — `kavram_uzayi.py` çekirdeğinde iman / âyet anahtarları eşleşmiyor · Seviye 3 (tek tek) · Mercek Oturum 22, temsilci yükseltti
+## Q-35 — `kavram_uzayi.py` çekirdeğinde iman / âyet anahtarları eşleşmiyor · Seviye 3 (tek tek) · Mercek Oturum 22, temsilci yükseltti · **KARAR: md. 103c (kullanıcı: "(a) Bayrak, onarım sonra")**
 Kaynak: `rapor_anahtar_taban_2.md` (23 BOZUK sınıflaması, (iii) sınıfı). `CEKIRDEK`'teki `امن` ve `ايي` hiçbir tablo sürümünde eşleşmiyor → İman ve Âyet çekirdekten sessizce düşüyor. Etkilenen: `bulgular/bulgu_matematikci_uzay.json`, `tablolar/karsilasmalar.json`, `ciktilar/kuran_okuma.html` (mercek paneli: "Allah'a en yakın kavram KÜFÜR (0,89)"). Denetçi yeniden ölçümü: güncel tabloyla iman 0,836 / küfür 0,897. Bulgunun 29'luk çekirdeği depodaki betik + tablolarla yeniden üretilemiyor (16 / 27). KARARLAR'da bu bulguya dayanan karar ya da aday yok. Usul: "bilinen bir araç açığı kanıt olarak kullanılmaz".
 - (a) Bulguya ve okuyucu sayfasına "araç açığı" bayrağı; onarım Okuma 2'den sonra (md. 87c ile tutarlı) [denetçi eğilimi] · (b) betik şimdi onarılır, bulgu yeniden ölçülür (koşu kotasından 1) · (c) bulgu "yeniden üretilemez" etiketiyle arşive.
 - Eğilim (yönetici): (a); okuyucu sayfasındaki cümle bayrak gelene dek yanlış izlenim veriyor.

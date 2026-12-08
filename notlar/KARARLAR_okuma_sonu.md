@@ -1809,3 +1809,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       donar, değiştirmek sapmadır (Seviye 3) · (b) yalnız sabit pencere · (c) yalnız el sınırı. Örnek 4:143.
     - **Q-24 pilot 20 ayet tohumu:** (a) 18 bloğun her birinden 1 + kalan ayetlerden rastgele 2; tohum `default_rng([37, 2026, 12, 8])`; liste SHA'sı okumadan önce donar
       · (b) değişiklik.
+
+103. **Tur 12 kartları — kuyruk "sabah 12" + Q-35.**
+    - **(a) Q-32 kural özeti: pilot dışı örnekler ve gloss bölümü (Seviye 2, ön-kayıt metni) — kullanıcı: "(a) Taslaktaki gibi".** Seçenekler: (a) kural özeti TASLAK 0'daki
+      gibi: tek örnek 72:1, md. 55q / 55h çıkar; ONKAYIT §5 notu buna göre güncellenir · (b) 14:22 ve 2:30 kalır · (c) örneksiz. Örnek 72:1.
+    - **(b) Q-33 eksik değer tanımları (Seviye 2, ön-kayıt tanımı) — kullanıcı: "Düzeltilmiş (a)".** Seçenekler: düzeltilmiş (a) (matematikçi, bu oturumda): üç kod
+      `uygulanmaz` / `belirsiz_metin` / `belirsiz_okuyucu` kayıtta kalır; uyum kuralları: (1) kuralla belirlenen `uygulanmaz` yapısal eksik veri, α'ya girmez; okuyucu
+      yargısıyla seçilirse nominal kategori; (2) birincil κ / α'da iki "belirsiz" tek kategori; ikincil kollar: ayrı kategoriler ve `belirsiz_okuyucu` eksik veri — üçü de
+      raporlanır; (3) pilotta belirsiz birimlerde metin/okuyucu ayrımı için K (R = 3); nokta değeri < 0,67 ya da birim < 30 ise ayrım okuma boyunca birleştirilir ((b)'ye
+      dönüş); eşik ölçümden önce donar. ONKAYIT §4'teki ilgili satır buna göre değişir · (a) dilbilimci önerisi, dönüş eşiği yok · (b) iki kod. Örnek 2:30.
+    - **(c) Q-35 `kavram_uzayi.py` çekirdeğinde iman / âyet anahtarları (Seviye 3) — kullanıcı: "(a) Bayrak, onarım sonra".** Seçenekler: (a) bulguya
+      (`bulgu_matematikci_uzay.json`, `karsilasmalar.json`) ve okuyucu sayfasına ("Allah'a en yakın kavram KÜFÜR (0,89)") "araç açığı" bayrağı hemen; onarım Okuma 2'den
+      sonra (md. 87c ile tutarlı) · (b) şimdi onar, yeniden ölç · (c) arşive. Örnek 2:3, 2:39.
