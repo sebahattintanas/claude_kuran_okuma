@@ -1779,3 +1779,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Q-14 kozmolog rol kartı (usul) — kullanıcı: "(a) Yeni kart metni".** Seçenekler: (a) KZ2 D'deki yeni metin ("fizik okuması" yok; bilimle yalnız ayrı dosyada,
       okuma kilitlendikten sonra karşılaştırma) + kozmologun cümlesi "Okuma 2'nin hiçbir sûresinde okuyucu, mercek alanlarında hakem değilim" · (b) yalnız satır
       silinir · (c) kart değişmez. Örnek 21:30. Uygulama: `.claude/agents/kozmolog.md`.
+
+100. **Tur 9 kartları — kuyruk "sabah 8" (Seviye 3).**
+    - **(a) Q-20 `klasik_anlam` dış kaynağı (dış kaynak) — kullanıcı: "(a) Tefsir + lügat".** Seçenekler: (a) en az iki tür tanık: rivayet tefsiri (ör. Taberî) + lügat
+      (ör. Râgıb, *Müfredât*); dosyaları kullanıcı yükler; gelene dek `bellekten_dogrulanmadi` · (b) dış kaynak alınmaz, kalıcı "kaynak doğrulanmadı" etiketi. Örnek 51:47.
+    - **(b) Q-21 `bilim_kaynagi` dış kaynağı (dış kaynak) — kullanıcı: "(a) Ders kitabı / makale".** Seçenekler: (a) ders kitabı ya da birincil makale künyesi; dosya
+      kullanıcıdan, doğrulanana dek `bellekten_dogrulanmadi` · (b) künye bellekten, kalıcı etiket · (c) alan boş. Örnek 51:47.
+    - **(c) Q-8 B okuyucusunun kapsamı (tüm metin) — kullanıcı: "(a) Tabakalı ~700–840".** Seçenekler: (a) tabakalı ~700–840 ayet; seyrek alanların (uç, kozmik)
+      tabakaları betik çıktısından okumadan önce kurulur, ağırlık kuralı ön-kayıtta; "700–840" güç varsayımı · (b) 6236 ayetin tamamı · (c) B yok. Örnek 59:20.
+      Pilotta (37) iki okuyucu da 182 ayetin tamamını okur (md. 97a).

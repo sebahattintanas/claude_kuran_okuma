@@ -81,7 +81,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Pilotta 20 ayeti siz de kodlarsınız; amaç sayı üretmek değil, kod kitabının anlaşılır olup olmadığını görmek.
 - **Örnek (2:21):** يَٰٓأَيُّهَا ٱلنَّاسُ ٱعْبُدُوا۟ رَبَّكُمُ — "Ey insanlar, Rabbinize kulluk edin" → konuşan Allah, muhatap insanlar, yâ'lı, kip çağrı [KR2 A].
 
-## Q-8 — B okuyucusunun kapsamı · Seviye 3
+## Q-8 — B okuyucusunun kapsamı · Seviye 3 · **KARAR: md. 100c (kullanıcı: "(a) Tabakalı ~700–840")**
 - (a) Tabakalı ~700–840 ayet [MA2 G2(a)] · (b) 6236 ayetin tamamı [MA2 G2(b)] · (c) B yok, yalnız kullanıcı [MA2 G2(c)].
 - Tur 3: seyrek alanların (uç, kozmik) tabakaları betik çıktısından okumadan önce kurulur; aşırı örneklenen tabakalar ağırlıklandırılır, ağırlık kuralı ön-kayda girer; "700–840" bir güç varsayımıdır [MA3 §6].
 - Eğilim: (a). "(b) kesinliği az artırır, maliyeti iki katına çıkarır." [MA2 G2]
@@ -166,13 +166,13 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Hakemin ilk okumayı bilmesi uyum puanını bozmaz, çünkü puan hakemden önce hesaplanır; ama hakemin seçtiği "ortak değer" eski okumaya çekilebilir. Bu yüzden ölçümler okuyucuların ham kodlarıyla yapılır ve hakemin eski okumaya ne kadar yaklaştığı ayrıca gösterilir.
 - **Örnek (2:177):** وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ — "İyilik, … iman edenin (yoludur)." بِرّ için bir okuyucu `tanimlanan`, öteki `anma` yazarsa ayrışma hakeme gider [DB2 D].
 
-## Q-20 — `klasik_anlam` dış kaynağı · Seviye 3 (dış kaynak)
+## Q-20 — `klasik_anlam` dış kaynağı · Seviye 3 (dış kaynak) · **KARAR: md. 100a (kullanıcı: "(a) Tefsir + lügat")**
 - (a) En az iki tür tanık: rivayet tefsiri (ör. Taberî) + lügat (ör. Râgıb, *Müfredât*); dosyayı kullanıcı yükler; gelene dek `bellekten_dogrulanmadi` [MT3 §1] · (b) Dış kaynak alınmaz; alan kalıcı olarak "sözlük bilgisi, kaynak doğrulanmadı" etiketiyle yazılır (yönetici önerisi; DB3 §1'in ara etiketinin kalıcılaşması).
 - Eğilim: (a) [MT3 §1: "tek tefsir seçilmemeli"]. Künyeler bellekten.
 - **Sade:** Karşılaştırmada "klasik anlam" satırı gerçek bir tefsir ve sözlükten doğrulanır; doğrulanana kadar "bellekten" etiketi taşır.
 - **Örnek (51:47):** لَمُوسِعُونَ — "genişletenleriz / geniş imkân sahibiyiz": klasik tefsirde birden çok görüş [KZ2 C].
 
-## Q-21 — `bilim_kaynagi` dış kaynağı · Seviye 3 (dış kaynak)
+## Q-21 — `bilim_kaynagi` dış kaynağı · Seviye 3 (dış kaynak) · **KARAR: md. 100b (kullanıcı: "(a) Ders kitabı / makale")**
 - (a) Ders kitabı ya da birincil makale künyesi [KZ2 C] · (b) Künye bellekten, `bellekten_dogrulanmadi` etiketiyle (yönetici önerisi; MT3 §1 kalıbının bilim tarafına uygulanması) · (c) Alan boş, yalnız `bilim_kavrami` (yönetici önerisi).
 - Eğilim: (a) [KZ2]. Doğrulama yolu kartta yok; Q-20 (a)'daki yol (ağ kapalı, dosyayı kullanıcı yükler) önerilir (yönetici önerisi; MT3 §1).
 - **Sade:** Bilim tarafının kaynağı da dış kaynaktır; künye doğrulanmadan "yerleşik bilgi" denmez.
