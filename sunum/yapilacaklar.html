@@ -43,7 +43,7 @@ h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
  <div class="wrap head">
   <div>
    <h1>Kur'an Mercek Okuma — iş panosu</h1>
-   <p>Okuma 2'nin Evre 0'ı (taban ve altyapı) sürüyor. Güncelleme 8 Aralık 2026 sabahı: md. 83 uygulaması main'de; üretici betikler ve i'râb tam taraması yeniden yapıldı, denetimden geçti ve main'e alındı. Sabah kartları yanıtlandı (md. 86–87). Her sabah 07:37'de bekleyen kararlar sorulur ve pano yenilenir.</p>
+   <p>Güncelleme 8 Aralık 2026 akşamı (Mercek Oturum 23): Evre 0 tamamlandı — metin tabanı, üretici betikler, yeni türetilmiş katman, i'râb düzeltmeleri (281 kayıt), Saffât kıraat tablosu. Okuma 2 şema kuyruğundaki kararlar verildi (md. 92–105); sırada şema taslağının güncellenmesi ve dondurma. Her sabah 07:37'de bekleyen kararlar sorulur.</p>
   </div>
   <div class="figs" id="figs"></div>
  </div>
@@ -98,8 +98,8 @@ h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
    <div><b>Hangi uçlar?</b><span>kavramların metin içinden çıkan kutupları ve sınırları</span></div>
   </div>
   <div class="ev">
-   <div class="e now"><b>Evre 0</b><h3>Taban ve altyapı</h3><p>md. 83, üretici betikler, künye, dil borçları, meal tabanı</p></div>
-   <div class="e"><b>Evre 1</b><h3>Şema ve kod kitabı</h3><p>ekip masası tur 2 → ön-kayıt → dondurma</p></div>
+   <div class="e"><b>Evre 0</b><h3>Taban ve altyapı</h3><p>md. 83, üretici betikler, künye, dil borçları, meal tabanı</p></div>
+   <div class="e now"><b>Evre 1</b><h3>Şema ve kod kitabı</h3><p>35 karar sorusu yanıtlandı (md. 92–105); taslak 1.x → dondurma</p></div>
    <div class="e"><b>Evre 2</b><h3>Pilot</h3><p>sûre 37 Saffât (md. 85a); iki kör okuyucu + denetçi</p></div>
    <div class="e"><b>Evre 3</b><h3>Tüm metin</h3><p>mushaf sırası, gece çalışması, sabah karar kuyruğu</p></div>
    <div class="e"><b>Evre 4</b><h3>Körlük açılır</h3><p>Okuma 1 ile uyum; sizin ~60 ayetlik etiketiniz</p></div>
@@ -161,7 +161,7 @@ footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-to
 </style>
 <section class="band dec">
  <div class="wrap">
-  <h2>Son kararlar (md. 75–90)</h2>
+  <h2>Son kararlar (md. 86–105)</h2>
   <ol class="tl" id="tl"></ol>
   <div class="blocks" id="blocks"></div>
  </div>
@@ -172,13 +172,13 @@ footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-to
 {
 const KAT={okuma2:"Okuma 2",dil:"Dil borçları",metin:"Metin tabanı",aile3:"Aile 3",u08:"U08 / mukattaa",krip:"Kriptolog",test:"Ön-kayıtlı testler",arac:"Araç ve kayıt",korpus:"Kontrol korpusu",arayuz:"Arayüz"};
 const HAT=[
- {id:"s2",k:"metin",t:"Kıraat: kalan sûreler",p:"Saffât pilotu bitti; kalanlar için aynı baskının aranabilir metni ya da taramadan okuma (md. 88)",lv:"Seviye 2"},
- {id:"s3",k:"dil",t:"Sonraki kartlar",p:"K-U3 (standart_arapca 13 ayet) · Saffât kıraat taslağının kayda girişi · 9 tartışmalı i'râb vakası",lv:"Seviye 2–3"},
- {id:"s4",k:"dil",t:"Aktör tablosu ve defter katmanı okumuyor",p:"üreticiler morph_duzeltme'yi okumalı; 72 rol çifti, 221 ayet eski (karar konusu)",lv:"Seviye 2–3"},
- {id:"s5",k:"arac",t:"anahtar_denetim onarımı ve yeni taban",p:"4 yanlış pozitif kuralı; yeni dosyaların 45 yanlış pozitifi belgelenir",lv:"Seviye 1"},
- {id:"s8",k:"arac",t:"23 sınıflanmamış denetim hatası",p:"denetçi sınıflama turu (md. 87c)",lv:"Seviye 1"},
- {id:"s6",k:"okuma2",t:"Evre 1: şema ve kod kitabı",p:"ekip masası tur 2 → ön-kayıt → dondurma",lv:"Seviye 2–3"},
- {id:"s7",k:"okuma2",t:"Evre 2: pilot sûre 37 Saffât",p:"iki kör okuyucu + denetçi; sûre sonu sade özet",lv:"Seviye 2"}];
+ {id:"s1",k:"okuma2",t:"Şema taslağı 1.x",p:"md. 92–105 kararları ön-kayıt taslağına işlenir; kural özeti son sürüm",lv:"Seviye 1–2"},
+ {id:"s2",k:"okuma2",t:"Şema §8 betikleri",p:"girdi betiği, opak adres (birim_no), izin listeli paket, doğrulayıcı, uyum hesaplayıcı",lv:"Seviye 1"},
+ {id:"s3",k:"okuma2",t:"Okuyucu rol kartı + yalıtım",p:"yeni üye kartı; belleksiz API ortamı, kanarya; yalıtım denemesi (md. 96)",lv:"Seviye 2–3"},
+ {id:"s4",k:"okuma2",t:"Bağımsız tetik listesi → Q-27",p:"37'yi görmemiş ajan 🜂 listesini kurar (md. 98c); sonra ön-dolgu kararı",lv:"Seviye 3"},
+ {id:"s5",k:"dil",t:"Altın kümenin kör tahlili",p:"60 kesin + 60 doğru, kör ajan; altın sürümü donar (md. 101c)",lv:"Seviye 3"},
+ {id:"s6",k:"okuma2",t:"Şema dondurma",p:"ön-kayıt + kod kitabı donar",lv:"Seviye 3"},
+ {id:"s7",k:"okuma2",t:"Evre 2: pilot sûre 37 Saffât",p:"iki kör okuyucu × 3 tekrar + denetçi; sizin 20 ayetiniz",lv:"Seviye 2–3"}];
 const BEK=[
  {id:"b1",k:"aile3",t:"ELS tek ön-kayıt",p:"Aile 3 içinde, açılmadı (md. 71e)."},
  {id:"b2",k:"metin",t:"KFGQPC resmî metni çıkarsa karşılaştırma",p:"md. 82: şimdilik yalnız Tanzil 1.1; sitede dosya yok."},
@@ -193,6 +193,10 @@ const BEK=[
  {id:"b11",k:"arayuz",t:"Arayüz (kuran_okuma.html)",p:"fizikçi mercek metinleri kayıp; rozet kapsamı genişletilecek (A4)."},
  {id:"b12",k:"arayuz",t:"Ses / anlatım kolu",p:"Türkçe meal anlatımı, ses sentezi — ertelendi (A3)."},{id:"b13",k:"metin",t:"Diyanet meali (karşılaştırma kolu)",p:"Dış kaynak; dosya gerekirse sizden (md. 85b)."},{id:"b14",k:"aile3",t:"Aile 3 Aşama 1 ön-kaydı ve koşusu",p:"yalnız T3; 0,80 eşiği önceden; vekil boyu eşit (md. 78)."},{id:"b15",k:"u08",t:"Mukattaa tam denetimi",p:"tasarım → koşu → U08 resmî kapanışı."},{id:"b16",k:"krip",t:"K-4 ve K-5 kartları",p:"kriptolog olgunlaştırır."},{id:"b17",k:"dil",t:"İ'râb ek gözlemleri (aday)",p:"-ات damme GEN 12 token; elif-i maksûreli adlar (مُوسَى) taranamadı; defter2 ACC sayımı edatları da sayıyor."},{id:"b18",k:"korpus",t:"Kontrol korpusu",p:"Kur'an'a özgülük için şart (md. 53d)."}];
 const BIT=[
+ {id:"d17",k:"okuma2",t:"Şema kararları (35 soru)",p:"Adres gizli, ham morph, vakıflı metin, lemma kavram, işaret kalıpları, konkordans, yalıtım + belleksiz API, R=3, hakem şartları, kozmik karşılaştırma…",m:"md. 92–103"},
+ {id:"d18",k:"dil",t:"İ'râb tartışmalıları",p:"5 değişiklik + 4 teyit; morph_duzeltme 281 kayıt. Denetim GEÇER.",m:"md. 104–105"},
+ {id:"d19",k:"metin",t:"Saffât kıraat tablosu",p:"kiraat_bayrak.json: 20 madde, var 22 / yok 160 ayet; öteki sûreler bilinmiyor. Denetim GEÇER.",m:"md. 92"},
+ {id:"d20",k:"arac",t:"Denetim tabanı 258; o7 koruması; araç açığı bayrağı",p:"anahtar tabanı yenilendi; eski kavram uzayı sonucu 'kanıt olarak kullanılmaz' bayrağı.",m:"md. 103c–104"},
  {id:"d15",k:"dil",t:"İ'râb düzeltmesi işlendi",p:"morph_duzeltme 30 → 276 kayıt (246 kesin); veri/ değişmedi. Denetim GEÇER.",m:"md. 89a"},
  {id:"d16",k:"metin",t:"Yeni türetilmiş katman",p:"turetilmis_md83.json: harf = yazılı harf (rasm-2 ile 6236/6236 eşit), ebced, ritim… Denetim GEÇER.",m:"md. 89b–90"},
  {id:"d14",k:"metin",t:"Kıraat pilotu: Saffât",p:"en-Neşr (ed-Dabbâ') c. 2 s. 356–361 iki bağımsız okuyucu; 20 madde içerikte tam uyumlu, farklar yalnız etiket.",m:"md. 87b–88"},
@@ -209,13 +213,13 @@ const BIT=[
  {id:"d5",k:"metin",t:"Metin tabanı kararları",p:"İlk ayetler kuralı; 12:39/41 dişsiz + dişli kol; بعدما değişmez.",m:"md. 83"},
  {id:"d6",k:"u08",t:"U08 tek koşu",p:"Önceki oturum; mukattaa denetimi bekliyor.",m:"md. 70"},
  {id:"d7",k:"krip",t:"K-3 ön-kaydı donduruldu",p:"Kriptolog oturumu; sürüm 5.",m:"md. 73"}];
-const KAR=[["md. 75","K-3 tek koşu: koş"],["md. 76","K-3 sonucu tam kayıt"],["md. 77","Tablo: önce metin tarihçi; iskelet konumlu 18 sınıf"],["md. 78","Aile 3 Aşama 1 yalnız T3"],["md. 79","Dönüşüm tablosu dondu"],["md. 80","Tanzil / KFGQPC karşılaştırması"],["md. 81","İkinci kaynak resmî olmalı"],["md. 82","KFGQPC olmadan devam"],["md. 83","Metin tabanı düzeltmesi"],["md. 84","Okuma 2: yeni sürüm + kör uyum; pilot sonra tüm metin"],["md. 85","Okuma 2 açık kararları 1–12: pilot 37, Diyanet kolu, körlük, hakem…"],["md. 86","12:39/41 tatvîlsiz proje kodlaması"],["md. 87","Kıraat: en-Neşr; eski hatalar bilinen sınır; Evre 0-B/C main'e"],["md. 88","Kıraat listesi önce pilot Saffât"],["md. 89","İ'râb 246 kesin işlendi; yeni türetilmiş katman; harf = gerçek harfler"],["md. 90","Harf ayrıntısı: yazı (rasm) — okunmayan harf sayılır, hançerî elif ve satır üstü hemze sayılmaz"]];
+const KAR=[["md. 86–88","Tatvîl, kıraat kaynağı (en-Neşr), Saffât pilotu"],["md. 89–90","İ'râb 246; yeni türetilmiş katman; harf = yazı"],["md. 91","Oturum adları ve hatlar"],["md. 92","Kıraat bayrağı okuyucuya gösterilmez; Saffât tablosu"],["md. 93","Adres gizli, ham morph, vakıflı metin"],["md. 94","Lemma kavram, işaret kalıpları, konkordans"],["md. 95","Soyağacı + T/E/K"],["md. 96","Yalıtım, belleksiz API, hakem şartları"],["md. 97","R=3, dış araç yalnız aday, imlâî kontrol kolu"],["md. 98–100","Uç zamanı, 🜂 tetik, karşılaştırma, dış kaynaklar, B tabakalı"],["md. 101–103","anlam_no, pilot eşikleri, altın küme, paketler, eksik değer, araç açığı"],["md. 104–105","Denetim tabanı 258; i'râb tartışmalıları"]];
 const BLK=[["Okuma","6236 / 6236 ayet",100],["K — kullanıcı kararları","K1–K4 tamam",100],["O — ölçüm onarımları","O1–O11 tamam",100],["E — toplu eşitlemeler","E1–E6 tamam",100],["T — ön-kayıtlı testler","T1, T1b, T4 koşuldu; T2, T3, T5–T7 açık",3/7*100],["A — altyapı","A1, A2 tamam; A3, A4 ertelendi",50]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let done={};try{done=JSON.parse(localStorage.getItem("mercek_pano_v1")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("mercek_pano_v1",JSON.stringify(done))}catch(e){}};
 let kat="hepsi",q="";
-document.getElementById("figs").innerHTML=[["6236","ayet okundu (Okuma 1)"],["90","karar maddesi"],[String(HAT.length),"sıradaki iş"],[String(BEK.length),"bekleyen iş"]].map(([b,s])=>`<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
+document.getElementById("figs").innerHTML=[["6236","ayet okundu (Okuma 1)"],["105","karar maddesi"],[String(HAT.length),"sıradaki iş"],[String(BEK.length),"bekleyen iş"]].map(([b,s])=>`<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
 document.getElementById("hat").innerHTML=HAT.map((h,i)=>`<button class="st${i===0?" now":""}" data-id="${h.id}" type="button"><div class="dot">${i+1}</div><div><h3>${esc(h.t)}</h3><p>${esc(h.p)}</p><span class="lv">${esc(h.lv)}</span></div></button>`).join("");
 const card=(x,extra)=>`<article class="it${done[x.id]?" ok":""}" id="k-${x.id}"><input type="checkbox" data-id="${x.id}" ${done[x.id]?"checked":""} aria-label="${esc(x.t)} tamamlandı"><div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p><div class="tg"><span>${esc(KAT[x.k])}</span>${extra||""}</div></div></article>`;
 const fit=x=>(kat==="hepsi"||x.k===kat)&&(!q||(x.t+" "+x.p+" "+(x.lv||"")+" "+(x.m||"")).toLocaleLowerCase("tr").includes(q));
