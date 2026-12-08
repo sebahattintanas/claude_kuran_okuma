@@ -1,5 +1,11 @@
 {
  "baslik": "Matematikçinin kavram-uzayı — metrik, geometri, öngörü",
+ "arac_acigi": {
+  "durum": "ARAÇ AÇIĞI — kanıt olarak kullanılmaz",
+  "neden": "betikler/kavram_uzayi.py çekirdeğindeki 'امن' (iman) ve 'ايي' (âyet) anahtarları hiçbir tablo sürümünde eşleşmiyor; İman ve Âyet kavramları çekirdekten sessizce düştü. Denetçi yeniden ölçümü (güncel tablo): iman 0,836 / küfür 0,897; 29'luk çekirdek depodaki betikle yeniden üretilemiyor (16/27).",
+  "kaynak": "md. 103c; rapor_anahtar_taban_2.md",
+  "onarim": "Okuma 2'den sonra (md. 87c ile tutarlı)"
+ },
  "cerceve": "Matematikçi 'önce metrik, sonra geometri, sonra öngörü' ister. Üçü sırayla yapıldı.",
  "1_metrik": {
   "secim": "JACCARD MESAFESİ: d(A,B)=1-|A∩B|/|A∪B| (A,B=kavramın geçtiği ayet kümeleri)",

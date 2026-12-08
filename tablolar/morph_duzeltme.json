@@ -2,10 +2,37 @@
  "_meta": {
   "karar": "KARARLAR md. 54k",
   "tarih": "2026-12-08",
-  "kayit": 276,
+  "kayit": 281,
   "kural": "morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz).",
   "ek": "md. 55k: 4:171, 5:77 تغلوا 2D→2MP (4 token)",
-  "ek_md89a": "md. 89a (2026-12-08; kullanıcı: \"(a) 246 kesin işlensin\"): md. 85c i'râb taraması kesin 246 kayıt (968: 162 GEN→ACC; 1038: 43 GEN→ACC, 40 ACC→GEN, 1 NOM→ACC), adresle; tartışmalı 9 kayıt eklenmedi. Betik betikler/onarim_md89/irab_uygula.py; ilk 30 kayıt (md. 54k, 2026-12-06) değişmedi. UYARI: o7_morph_duzeltme.py yeniden koşulursa bu 246 kaydı siler."
+  "ek_md89a": "md. 89a (2026-12-08; kullanıcı: \"(a) 246 kesin işlensin\"): md. 85c i'râb taraması kesin 246 kayıt (968: 162 GEN→ACC; 1038: 43 GEN→ACC, 40 ACC→GEN, 1 NOM→ACC), adresle; tartışmalı 9 kayıt eklenmedi. Betik betikler/onarim_md89/irab_uygula.py; ilk 30 kayıt (md. 54k, 2026-12-06) değişmedi. UYARI: o7_morph_duzeltme.py yeniden koşulursa bu 246 kaydı siler.",
+  "ek_md105": "md. 104b–c / 105a–b (2026-12-08): md. 89a'da bekleyen tartışmalı 9 i'râb kaydından 5'i kullanıcı kararıyla eklendi (12:43:14 NOM→ACC, 12:43:15, 72:23:5, 2:200:9, 11:71:9 GEN→ACC); 4'ü mevcut ACC etiketiyle teyit edildi (teyit_md105; düzeltme kaydı değil). Betik betikler/onarim_md105/irab_tartismali_uygula.py; önceki 276 kayıt değişmedi.",
+  "teyit_md105": [
+   {
+    "token": "4:77:25:1",
+    "bicim": "أَشَدَّ",
+    "karar": "ACC teyit",
+    "madde": "md. 105a"
+   },
+   {
+    "token": "10:61:34:1",
+    "bicim": "أَصْغَرَ",
+    "karar": "ACC teyit",
+    "madde": "md. 105c"
+   },
+   {
+    "token": "10:61:38:1",
+    "bicim": "أَكْبَرَ",
+    "karar": "ACC teyit",
+    "madde": "md. 105c"
+   },
+   {
+    "token": "58:7:30:1",
+    "bicim": "أَكْثَرَ",
+    "karar": "ACC teyit",
+    "madde": "md. 105c"
+   }
+  ]
  },
  "duzeltmeler": [
   {
@@ -2491,6 +2518,51 @@
    "yaz": "|GEN",
    "neden": "ACC → GEN: muzâfun ileyh (muzâf ٱبْنِ)",
    "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:43:14:2",
+   "bicim": "أُخَرَ",
+   "etiket": "ROOT:أخر|LEM:آخَر|FP|NOM",
+   "cikar": "|NOM",
+   "yaz": "|ACC",
+   "neden": "md. 104/105 kullanıcı kararı: NOM → ACC; أُخَرَ, أَرَىٰ'nın mef'ûlü سَبْعَ üzerine ma'tûf (md. 104b, ACC / ACC)",
+   "kaynak": "md. 104b–c / 105a–b; IRAB_UYGULAMA_md89 §5"
+  },
+  {
+   "token": "12:43:15:1",
+   "bicim": "يَابِسَٰتٍ",
+   "etiket": "ROOT:يبس|LEM:يابِسَة|FP|INDEF|GEN|ADJ",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "md. 104/105 kullanıcı kararı: GEN → ACC; يَابِسَٰت, mansub أُخَرَ'in sıfatı (md. 104b, ACC / ACC)",
+   "kaynak": "md. 104b–c / 105a–b; IRAB_UYGULAMA_md89 §5"
+  },
+  {
+   "token": "72:23:5:2",
+   "bicim": "رِسَٰلَٰتِ",
+   "etiket": "ROOT:رسل|LEM:رِسالَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "md. 104/105 kullanıcı kararı: GEN → ACC; بَلَٰغًا (müstesnâ, mansub) üzerine ma'tûf (md. 104c)",
+   "kaynak": "md. 104b–c / 105a–b; IRAB_UYGULAMA_md89 §5"
+  },
+  {
+   "token": "2:200:9:1",
+   "bicim": "أَشَدَّ",
+   "etiket": "ROOT:شدد|LEM:أَشَدّ|MS|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "md. 104/105 kullanıcı kararı: GEN → ACC; كَذِكْرِكُمْ (mahzûf mastarın sıfatı / hâl) mahalline ma'tûf; ذِكْرًا temyiz (md. 105a)",
+   "kaynak": "md. 104b–c / 105a–b; IRAB_UYGULAMA_md89 §5"
+  },
+  {
+   "token": "11:71:9:1",
+   "bicim": "يَعْقُوبَ",
+   "etiket": "PN|LEM:يَعْقُوب|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "md. 104/105 kullanıcı kararı: GEN → ACC; mahzûf fiilin mef'ûlü: 've İshak'ın ardından Yakub'u (müjdeledik)' (md. 105b)",
+   "kaynak": "md. 104b–c / 105a–b; IRAB_UYGULAMA_md89 §5"
   }
  ]
 }
