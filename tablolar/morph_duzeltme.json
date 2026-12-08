@@ -1,10 +1,11 @@
 {
  "_meta": {
   "karar": "KARARLAR md. 54k",
-  "tarih": "2026-12-06",
-  "kayit": 30,
+  "tarih": "2026-12-08",
+  "kayit": 276,
   "kural": "morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz).",
-  "ek": "md. 55k: 4:171, 5:77 تغلوا 2D→2MP (4 token)"
+  "ek": "md. 55k: 4:171, 5:77 تغلوا 2D→2MP (4 token)",
+  "ek_md89a": "md. 89a (2026-12-08; kullanıcı: \"(a) 246 kesin işlensin\"): md. 85c i'râb taraması kesin 246 kayıt (968: 162 GEN→ACC; 1038: 43 GEN→ACC, 40 ACC→GEN, 1 NOM→ACC), adresle; tartışmalı 9 kayıt eklenmedi. Betik betikler/onarim_md89/irab_uygula.py; ilk 30 kayıt (md. 54k, 2026-12-06) değişmedi. UYARI: o7_morph_duzeltme.py yeniden koşulursa bu 246 kaydı siler."
  },
  "duzeltmeler": [
   {
@@ -276,6 +277,2220 @@
    "yaz": "|2MP",
    "neden": "aynı; çoğul zamir eki",
    "kaynak": "E4 ikil taraması md. 55k"
+  },
+  {
+   "token": "9:11:11:2",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil نُفَصِّلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:36:14:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:57:5:1",
+   "bicim": "مَغَٰرَٰتٍ",
+   "etiket": "ROOT:غور|LEM:مَغارَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf (أَوْ): لَوْ يَجِدُونَ مَلْجَـًٔا أَوْ مَغَٰرَٰتٍ — مَلْجَأً (يَجِدُونَ'un mef'ûlü, tenvinli mansub) üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:68:4:3",
+   "bicim": "مُنَٰفِقَٰتِ",
+   "etiket": "ACT_PCPL|VF:3|ROOT:نفق|LEM:مُنافِقَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: وَعَدَ ٱللَّهُ ٱلْمُنَٰفِقِينَ وَٱلْمُنَٰفِقَٰتِ — وَعَدَ'nin birinci mef'ûlü üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:72:4:3",
+   "bicim": "مُؤْمِنَٰتِ",
+   "etiket": "ACT_PCPL|VF:4|ROOT:أمن|LEM:مُؤْمِنَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: وَعَدَ ٱللَّهُ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ — وَعَدَ'nin birinci mef'ûlü üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:72:5:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: وَعَدَ'nin ikinci mef'ûlü: وَعَدَ ... جَنَّٰتٍ",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:89:4:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَعَدَّ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:99:11:1",
+   "bicim": "قُرُبَٰتٍ",
+   "etiket": "ROOT:قرب|LEM:قُرُبَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: يَتَّخِذُ مَا يُنفِقُ قُرُبَٰتٍ — اتَّخَذَ'nin ikinci mef'ûlü",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:99:14:2",
+   "bicim": "صَلَوَٰتِ",
+   "etiket": "ROOT:صلو|LEM:صَلاة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: يَتَّخِذُ مَا يُنفِقُ قُرُبَٰتٍ ... وَصَلَوَٰتِ ٱلرَّسُولِ — قُرُبَات (ikinci mef'ûl) üzerine; مَا يُنفِقُ üzerine atıf tahlilinde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:100:16:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَعَدَّ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:104:11:2",
+   "bicim": "صَّدَقَٰتِ",
+   "etiket": "ROOT:صدق|LEM:صَدَقَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَأْخُذُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "10:67:13:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:7:4:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:11:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:23:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:78:9:2",
+   "bicim": "سَّيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَعْمَلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:114:9:2",
+   "bicim": "حَسَنَٰتِ",
+   "etiket": "ROOT:حسن|LEM:حَسَنَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:114:11:2",
+   "bicim": "سَّيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُذْهِبْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:35:8:2",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil رَأَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:76:26:1",
+   "bicim": "دَرَجَٰتٍ",
+   "etiket": "ROOT:درج|LEM:دَرَجَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: نَرْفَعُ دَرَجَٰتٍ مَّن نَّشَآءُ — mef'ûl / zarf / temyiz tahlillerinin hepsinde mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "13:2:4:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil رَفَعَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "13:2:22:2",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُفَصِّلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "13:3:22:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "13:4:25:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "13:29:4:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:5:18:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:19:6:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:23:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:23:6:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: وَأُدْخِلَ ٱلَّذِينَ ... جَنَّٰتٍ — ikinci mef'ûl ya da nez'ü'l-hâfıd (mekân); iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:32:4:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "15:75:4:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "15:81:2:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ءَاتَيْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "15:85:3:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "16:3:2:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "16:12:13:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "16:16:1:2",
+   "bicim": "عَلَٰمَٰتٍ",
+   "etiket": "ROOT:علم|LEM:عَلامَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: 16:15 وَأَلْقَىٰ فِى ٱلْأَرْضِ رَوَٰسِىَ ... وَأَنْهَٰرًا وَسُبُلًا üzerine (ya da mahzûf جَعَلَ'in mef'ûlü); iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "16:45:4:2",
+   "bicim": "سَّيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: مَكَرُوا۟ ٱلسَّيِّـَٔاتِ — mahzûf mef'ûl mutlakın sıfatı ya da (أَمِنَ ile) mef'ûl; iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "16:57:3:2",
+   "bicim": "بَنَٰتِ",
+   "etiket": "ROOT:بني|LEM:بِنْت|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَجْعَلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "16:79:5:1",
+   "bicim": "مُسَخَّرَٰتٍ",
+   "etiket": "PASS_PCPL|VF:2|ROOT:سخر|LEM:مُسَخَّرَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: إِلَى ٱلطَّيْرِ مُسَخَّرَٰتٍ — marife ٱلطَّيْر'den hâl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "16:79:16:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:9:12:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَعْمَلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:21:9:1",
+   "bicim": "دَرَجَٰتٍ",
+   "etiket": "ROOT:درج|LEM:دَرَجَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: temyiz: وَلَلْءَاخِرَةُ أَكْبَرُ دَرَجَٰتٍ وَأَكْبَرُ تَفْضِيلًا — أَكْبَرُ haber (merfû, muzâf değil); paralel تَفْضِيلًا da temyiz",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:99:7:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "18:30:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "18:107:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:30:6:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: أَنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:14:7:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:14:8:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: يُدْخِلُ ٱلَّذِينَ ... جَنَّٰتٍ — ikinci mef'ûl / nez'ü'l-hâfıd; mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:16:3:1",
+   "bicim": "ءَايَٰتٍۭ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: أَنزَلْنَٰهُ ءَايَٰتٍۭ بَيِّنَٰتٍ — mef'ûl zamirinden hâl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:16:4:1",
+   "bicim": "بَيِّنَٰتٍ",
+   "etiket": "ROOT:بين|LEM:بَيِّنَة|FP|INDEF|GEN|ADJ",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: na't: mevsûf ءَايَٰتٍۭ ile uyumlu → ACC",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:23:7:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:23:8:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: يُدْخِلُ ٱلَّذِينَ ... جَنَّٰتٍ — ikinci mef'ûl / nez'ü'l-hâfıd; mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:30:4:1",
+   "bicim": "حُرُمَٰتِ",
+   "etiket": "ROOT:حرم|LEM:حُرُمَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُعَظِّمْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:50:4:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:52:24:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُحْكِمُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:56:9:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:72:5:1",
+   "bicim": "بَيِّنَٰتٍ",
+   "etiket": "ROOT:بين|LEM:بَيِّنَة|FP|INDEF|GEN|ADJ",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُنَا بَيِّنَٰتٍ — marife ءَايَات'tan nekre hâl (sıfat olamaz)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "22:72:17:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَتْلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "23:30:4:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:21:10:1",
+   "bicim": "خُطُوَٰتِ",
+   "etiket": "ROOT:خطو|LEM:خُطُوَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَتَّبِعْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:33:30:1",
+   "bicim": "فَتَيَٰتِ",
+   "etiket": "ROOT:فتي|LEM:فَتاة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil تُكْرِهُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:41:12:1",
+   "bicim": "صَٰٓفَّٰتٍ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صفف|LEM:صافَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: وَٱلطَّيْرُ صَٰٓفَّٰتٍ — marife ٱلطَّيْر'den hâl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:55:7:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:58:46:2",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُبَيِّنُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:59:16:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُبَيِّنُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:61:74:2",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُبَيِّنُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "25:10:10:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: جَعَلَ لَكَ خَيْرًا مِّن ذَٰلِكَ جَنَّٰتٍ — خَيْرًا'dan bedel",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "25:59:3:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "25:70:11:1",
+   "bicim": "سَيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُبَدِّلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "25:70:12:1",
+   "bicim": "حَسَنَٰتٍ",
+   "etiket": "ROOT:حسن|LEM:حَسَنَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: يُبَدِّلُ ٱللَّهُ سَيِّـَٔاتِهِمْ حَسَنَٰتٍ — ikinci mef'ûl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "26:227:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "27:60:3:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "27:86:13:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "27:93:5:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُرِي)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:36:5:1",
+   "bicim": "بَيِّنَٰتٍ",
+   "etiket": "ROOT:بين|LEM:بَيِّنَة|FP|INDEF|GEN|ADJ",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: جَآءَهُم مُّوسَىٰ بِـَٔايَٰتِنَا بَيِّنَٰتٍ — marife ءَايَات'tan nekre hâl (harf-i cerin etkisi hâle geçmez)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:45:15:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil تَتْلُوا۟)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:47:15:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil نَتَّبِعَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:59:13:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَتْلُوا۟)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:84:14:2",
+   "bicim": "سَّيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:7:4:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:7:7:1",
+   "bicim": "سَيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil نُكَفِّرَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:9:4:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:24:18:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:58:4:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:61:5:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:8:8:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:15:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:21:18:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:22:12:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:23:12:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:24:19:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:28:25:2",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil نُفَصِّلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:37:13:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "30:45:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "31:8:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "31:10:2:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "31:25:5:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "31:31:16:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "32:4:4:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "32:19:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "32:26:16:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:4:15:1",
+   "bicim": "أُمَّهَٰتِ",
+   "etiket": "ROOT:أمم|LEM:أُمّ|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: مَا جَعَلَ أَزْوَٰجَكُمُ ٱلَّٰٓـِٔى تُظَٰهِرُونَ مِنْهُنَّ أُمَّهَٰتِكُمْ — جَعَلَ'in ikinci mef'ûlü",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:39:3:1",
+   "bicim": "رِسَٰلَٰتِ",
+   "etiket": "ROOT:رسل|LEM:رِسالَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُبَلِّغُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:49:6:2",
+   "bicim": "مُؤْمِنَٰتِ",
+   "etiket": "ACT_PCPL|VF:4|ROOT:أمن|LEM:مُؤْمِنَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil نَكَحْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:50:17:2",
+   "bicim": "بَنَاتِ",
+   "etiket": "ROOT:بني|LEM:بِنْت|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: إِنَّآ أَحْلَلْنَا لَكَ أَزْوَٰجَكَ ... وَبَنَاتِ عَمِّكَ — أَزْوَاج (أَحْلَلْنَا'nın mef'ûlü) üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:50:19:2",
+   "bicim": "بَنَاتِ",
+   "etiket": "ROOT:بني|LEM:بِنْت|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: أَحْلَلْنَا لَكَ أَزْوَٰجَكَ ... وَبَنَاتِ عَمَّٰتِكَ — أَزْوَاج üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:50:21:2",
+   "bicim": "بَنَاتِ",
+   "etiket": "ROOT:بني|LEM:بِنْت|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: أَحْلَلْنَا لَكَ أَزْوَٰجَكَ ... وَبَنَاتِ خَالِكَ — أَزْوَاج üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:50:23:2",
+   "bicim": "بَنَاتِ",
+   "etiket": "ROOT:بني|LEM:بِنْت|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: أَحْلَلْنَا لَكَ أَزْوَٰجَكَ ... وَبَنَاتِ خَٰلَٰتِكَ — أَزْوَاج üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "34:4:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "34:11:3:1",
+   "bicim": "سَٰبِغَٰتٍ",
+   "etiket": "ROOT:سبغ|LEM:سابِغَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: أَنِ ٱعْمَلْ سَٰبِغَٰتٍ — mahzûf mevsûfun (دُرُوعًا) sıfatı, mef'ûl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "34:19:16:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "34:43:5:1",
+   "bicim": "بَيِّنَٰتٍ",
+   "etiket": "ROOT:بين|LEM:بَيِّنَة|FP|INDEF|GEN|ADJ",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُنَا بَيِّنَٰتٍ — marife ءَايَات'tan nekre hâl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "35:7:9:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "35:8:20:1",
+   "bicim": "حَسَرَٰتٍ",
+   "etiket": "ROOT:حسر|LEM:حَسْرَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: mef'ûlün leh ya da hâl: فَلَا تَذْهَبْ نَفْسُكَ عَلَيْهِمْ حَسَرَٰتٍ — iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "35:27:11:1",
+   "bicim": "ثَمَرَٰتٍ",
+   "etiket": "ROOT:ثمر|LEM:ثَمَرَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَخْرَجْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "35:41:4:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُمْسِكُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "36:34:3:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil جَعَلْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "36:81:4:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "37:153:2:2",
+   "bicim": "بَنَاتِ",
+   "etiket": "ROOT:بني|LEM:بِنْت|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil صْطَفَى)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:24:20:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:29:6:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَدَّبَّرُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "39:5:2:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "39:38:5:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "39:42:24:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "39:52:13:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:13:4:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُرِي)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:45:3:1",
+   "bicim": "سَيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: فَوَقَىٰهُ ٱللَّهُ سَيِّـَٔاتِ مَا مَكَرُوا۟ — وَقَى'nin ikinci mef'ûlü",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:58:8:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:81:2:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُرِي)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "41:8:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "41:53:2:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil نُرِي)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "42:22:12:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "42:23:9:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "42:26:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "42:33:12:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "43:9:5:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "43:16:5:1",
+   "bicim": "بَنَاتٍ",
+   "etiket": "ROOT:بني|LEM:بِنْت|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: أَمِ ٱتَّخَذَ مِمَّا يَخْلُقُ بَنَاتٍ — ٱتَّخَذَ'nin mef'ûlü (يَخْلُقُ sıla fiilidir, amil değil)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "43:32:16:1",
+   "bicim": "دَرَجَٰتٍ",
+   "etiket": "ROOT:درج|LEM:دَرَجَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: وَرَفَعْنَا بَعْضَهُمْ فَوْقَ بَعْضٍ دَرَجَٰتٍ — hâl / temyiz / nez'ü'l-hâfıd tahlillerinin hepsinde mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:3:5:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:8:2:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَسْمَعُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:13:14:2",
+   "bicim": "ءَايَٰتٍ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:17:2:1",
+   "bicim": "بَيِّنَٰتٍ",
+   "etiket": "ROOT:بين|LEM:بَيِّنَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ءَاتَيْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:21:11:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:25:5:1",
+   "bicim": "بَيِّنَٰتٍ",
+   "etiket": "ROOT:بين|LEM:بَيِّنَة|FP|INDEF|GEN|ADJ",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُنَا بَيِّنَٰتٍ — marife ءَايَات'tan nekre hâl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:30:5:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "45:35:4:1",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ٱتَّخَذْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "46:3:3:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "46:7:5:1",
+   "bicim": "بَيِّنَٰتٍ",
+   "etiket": "ROOT:بين|LEM:بَيِّنَة|FP|INDEF|GEN|ADJ",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: تُتْلَىٰ عَلَيْهِمْ ءَايَٰتُنَا بَيِّنَٰتٍ — marife ءَايَات'tan nekre hâl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "46:20:8:1",
+   "bicim": "طَيِّبَٰتِ",
+   "etiket": "ROOT:طيب|LEM:طَيِّبَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَذْهَبْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "46:27:8:2",
+   "bicim": "ءَايَٰتِ",
+   "etiket": "ROOT:أيي|LEM:آيَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil صَرَّفْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "46:33:7:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "47:2:4:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "47:2:16:1",
+   "bicim": "سَيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil كَفَّرَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "47:12:7:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "47:12:8:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: يُدْخِلُ ٱلَّذِينَ ... جَنَّٰتٍ — ikinci mef'ûl / nez'ü'l-hâfıd; mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "48:5:4:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: لِّيُدْخِلَ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ جَنَّٰتٍ — ikinci mef'ûl / nez'ü'l-hâfıd; mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "48:5:13:1",
+   "bicim": "سَيِّـَٔاتِ",
+   "etiket": "ROOT:سوأ|LEM:سَيِّئَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يُكَفِّرَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "48:17:18:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: يُدْخِلْهُ جَنَّٰتٍ — ikinci mef'ûl / nez'ü'l-hâfıd; mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "48:29:50:2",
+   "bicim": "صَّٰلِحَٰتِ",
+   "etiket": "ACT_PCPL|VF:1|ROOT:صلح|LEM:صالِحَة|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَمِلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "50:9:8:1",
+   "bicim": "جَنَّٰتٍ",
+   "etiket": "ROOT:جنن|LEM:جَنَّة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَنۢبَتْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "50:10:2:1",
+   "bicim": "بَاسِقَٰتٍ",
+   "etiket": "ROOT:بسق|LEM:باسِقَة|FP|INDEF|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: hâl: وَٱلنَّخْلَ بَاسِقَٰتٍ — marife ٱلنَّخْل'den hâl",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "50:38:3:2",
+   "bicim": "سَّمَٰوَٰتِ",
+   "etiket": "ROOT:سمو|LEM:سَماء|FP|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil خَلَقْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:31:10:1",
+   "bicim": "مَرْيَمَ",
+   "etiket": "PN|LEM:مَرْيَم|F|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ٱبْنَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "9:49:13:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "10:21:7:1",
+   "bicim": "ضَرَّآءَ",
+   "etiket": "ROOT:ضرر|LEM:ضَرّاء|F|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf بَعْدِ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:10:5:1",
+   "bicim": "ضَرَّآءَ",
+   "etiket": "ROOT:ضرر|LEM:ضَرّاء|F|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf بَعْدَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:97:6:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf أَمْرَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:97:9:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf أَمْرُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "11:119:11:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَمْلَأَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:20:4:1",
+   "bicim": "دَرَٰهِمَ",
+   "etiket": "ROOT:درهم|LEM:دَراهِم|MP|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: bedel: بِثَمَنٍۭ بَخْسٍ دَرَٰهِمَ مَعْدُودَةٍ — ثَمَن (بِ ile mecrur) bedeli; sıfatı مَعْدُودَةٍ kesreli",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:38:4:1",
+   "bicim": "إِبْرَٰهِيمَ",
+   "etiket": "PN|LEM:إِبْراهِيم|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: bedel: مِلَّةَ ءَابَآءِىٓ إِبْرَٰهِيمَ — ءَابَاء (muzâfun ileyh, mecrur) bedeli; aynı ayette ma'tûfları وَإِسْحَٰقَ وَيَعْقُوبَ GEN etiketli",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:46:15:2",
+   "bicim": "أُخَرَ",
+   "etiket": "ROOT:أخر|LEM:آخَر|FP|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf: فِى سَبْعِ بَقَرَٰتٍ ... وَسَبْعِ سُنۢبُلَٰتٍ خُضْرٍ وَأُخَرَ — سُنۢبُلَات'a da سَبْع'e de (ikisi de mecrur) atıfta GEN",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:58:3:1",
+   "bicim": "يُوسُفَ",
+   "etiket": "PN|LEM:يُوسُف|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf إِخْوَةُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "12:94:9:1",
+   "bicim": "يُوسُفَ",
+   "etiket": "PN|LEM:يُوسُف|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf رِيحَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:6:13:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ءَالِ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:29:1:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: bedel: 14:28 دَارَ ٱلْبَوَارِ (أَحَلُّوا۟'nun ikinci mef'ûlü) → جَهَنَّمَ; ya da iştiğal (يَصْلَوْنَهَا) — iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "14:39:9:2",
+   "bicim": "إِسْحَٰقَ",
+   "etiket": "PN|LEM:إِسْحاق|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf (وَ); ma'tûfun aleyh adayı 14:39:8 إِسْمَٰعِيلَ → ACC [R6_nasb]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "15:43:2:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:8:9:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil جَعَلْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:18:15:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil جَعَلْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:55:14:1",
+   "bicim": "دَاوُۥدَ",
+   "etiket": "PN|LEM:داوُد|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ءَاتَيْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:59:12:1",
+   "bicim": "ثَمُودَ",
+   "etiket": "PN|LEM:ثَمُود|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ءَاتَيْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:63:7:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "17:70:4:1",
+   "bicim": "ءَادَمَ",
+   "etiket": "PN|ROOT:أدم|LEM:آدَم|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf بَنِىٓ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "18:100:2:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil عَرَضْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "18:102:12:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَعْتَدْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:29:10:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil نَجْزِي)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:72:3:1",
+   "bicim": "إِسْحَٰقَ",
+   "etiket": "PN|LEM:إِسْحاق|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil وَهَبْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:72:4:2",
+   "bicim": "يَعْقُوبَ",
+   "etiket": "PN|LEM:يَعْقُوب|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf (وَ); ma'tûfun aleyh adayı 21:72:3 إِسْحَٰقَ → ACC [R6_nasb]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:78:1:2",
+   "bicim": "دَاوُۥدَ",
+   "etiket": "PN|LEM:داوُد|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: 21:76 وَنُوحًا إِذْ نَادَىٰ üzerine (ya da mahzûf ٱذْكُرْ'un mef'ûlü); iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:78:2:2",
+   "bicim": "سُلَيْمَٰنَ",
+   "etiket": "PN|LEM:سُلَيْمان|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: دَاوُۥدَ (mansub) üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:79:2:1",
+   "bicim": "سُلَيْمَٰنَ",
+   "etiket": "PN|LEM:سُلَيْمان|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil فَهَّمْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:83:1:2",
+   "bicim": "أَيُّوبَ",
+   "etiket": "PN|LEM:أَيُّوب|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: 21:76 وَنُوحًا üzerine (ya da mahzûf ٱذْكُرْ'un mef'ûlü); iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "21:85:2:2",
+   "bicim": "إِدْرِيسَ",
+   "etiket": "PN|LEM:إِدْرِيس|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: وَإِسْمَٰعِيلَ وَإِدْرِيسَ وَذَا ٱلْكِفْلِ — ذَا elifle mansub; إِسْمَاعِيل ACC (mahzûf ٱذْكُرْ ya da 21:76 نُوحًا'ya atıf)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "23:17:5:1",
+   "bicim": "طَرَآئِقَ",
+   "etiket": "ROOT:طرق|LEM:طَرِيقَة|MP|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf سَبْعَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "23:50:3:1",
+   "bicim": "مَرْيَمَ",
+   "etiket": "PN|LEM:مَرْيَم|F|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ٱبْنَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "24:13:5:1",
+   "bicim": "شُهَدَآءَ",
+   "etiket": "ROOT:شهد|LEM:شَهِيد|MP|ACC|ADJ",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (temyiz): بِأَرْبَعَةِ شُهَدَآءَ — sayı muzâf, fetha ile mecrur; 24:4 aynı dizge GEN etiketli",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "26:11:2:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf قَوْمَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "26:44:6:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf عِزَّةِ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "26:48:3:2",
+   "bicim": "هَٰرُونَ",
+   "etiket": "PN|LEM:هارُون|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf: رَبِّ مُوسَىٰ وَهَٰرُونَ — مُوسَى muzâfun ileyh (7:122 aynı dizge GEN etiketli)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "26:95:2:1",
+   "bicim": "إِبْلِيسَ",
+   "etiket": "PN|LEM:إِبْلِيس|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf جُنُودُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "27:15:3:1",
+   "bicim": "دَاوُۥدَ",
+   "etiket": "PN|LEM:داوُد|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ءَاتَيْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "27:15:4:2",
+   "bicim": "سُلَيْمَٰنَ",
+   "etiket": "PN|LEM:سُلَيْمان|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf (وَ); ma'tûfun aleyh adayı 27:15:3 دَاوُۥدَ → ACC [R6_nasb]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "27:36:3:1",
+   "bicim": "سُلَيْمَٰنَ",
+   "etiket": "PN|LEM:سُلَيْمان|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: فَلَمَّا جَآءَ سُلَيْمَٰنَ — جَاءَ'nin mef'ûlü (fâil: elçi, müstetir zamir)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:3:6:2",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf: مِن نَّبَإِ مُوسَىٰ وَفِرْعَوْنَ — مُوسَى muzâfun ileyh",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:8:3:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ءَالُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:9:3:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ٱمْرَأَتُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "28:76:2:1",
+   "bicim": "قَٰرُونَ",
+   "etiket": "PN|LEM:قارُون|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:27:3:1",
+   "bicim": "إِسْحَٰقَ",
+   "etiket": "PN|LEM:إِسْحاق|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil وَهَبْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:27:4:2",
+   "bicim": "يَعْقُوبَ",
+   "etiket": "PN|LEM:يَعْقُوب|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf (وَ); ma'tûfun aleyh adayı 29:27:3 إِسْحَٰقَ → ACC [R6_nasb]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:39:1:2",
+   "bicim": "قَٰرُونَ",
+   "etiket": "PN|LEM:قارُون|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: 29:38 وَعَادًا وَثَمُودَا۟ (mansub) üzerine; aynı ayette وَفِرْعَوْنَ وَهَٰمَٰنَ ACC etiketli",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "29:54:4:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "31:12:3:1",
+   "bicim": "لُقْمَٰنَ",
+   "etiket": "PN|LEM:لُقْمان|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ءَاتَيْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "32:13:12:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَمْلَأَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "33:13:6:1",
+   "bicim": "يَثْرِبَ",
+   "etiket": "PN|LEM:يَثْرِب|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf أَهْلَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "34:10:3:1",
+   "bicim": "دَاوُۥدَ",
+   "etiket": "PN|LEM:داوُد|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil ءَاتَيْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "34:13:7:2",
+   "bicim": "تَمَٰثِيلَ",
+   "etiket": "ROOT:مثل|LEM:تَماثِيل|MP|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf (وَ); ma'tûfun aleyh adayı 34:13:6 مَّحَٰرِيبَ → GEN [R3_cer]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "36:60:5:1",
+   "bicim": "ءَادَمَ",
+   "etiket": "PN|ROOT:أدم|LEM:آدَم|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf بَنِىٓ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "37:46:1:1",
+   "bicim": "بَيْضَآءَ",
+   "etiket": "ROOT:بيض|LEM:أَبْيَض|FS|ACC|ADJ",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: na't: 37:45 بِكَأْسٍ مِّن مَّعِينٍۭ → بَيْضَآءَ — كَأْس (بِ ile mecrur) sıfatı, fetha ile mecrur",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "37:114:5:2",
+   "bicim": "هَٰرُونَ",
+   "etiket": "PN|LEM:هارُون|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf (وَ); ma'tûfun aleyh adayı 37:114:4 مُوسَىٰ → GEN [yuzey]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "37:120:4:2",
+   "bicim": "هَٰرُونَ",
+   "etiket": "PN|LEM:هارُون|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf (وَ); ma'tûfun aleyh adayı 37:120:3 مُوسَىٰ → GEN [yuzey]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "37:123:2:1",
+   "bicim": "إِلْيَاسَ",
+   "etiket": "PN|LEM:إِلْياس|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "37:139:2:1",
+   "bicim": "يُونُسَ",
+   "etiket": "PN|LEM:يُونُس|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: إِنَّ ismi",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:30:3:1",
+   "bicim": "سُلَيْمَٰنَ",
+   "etiket": "PN|LEM:سُلَيْمان|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil وَهَبْ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:34:3:1",
+   "bicim": "سُلَيْمَٰنَ",
+   "etiket": "PN|LEM:سُلَيْمان|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil فَتَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:41:3:1",
+   "bicim": "أَيُّوبَ",
+   "etiket": "PN|LEM:أَيُّوب|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: bedel: وَٱذْكُرْ عَبْدَنَآ أَيُّوبَ — عَبْدَنَا (ٱذْكُرْ'un mef'ûlü) bedeli",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:45:4:2",
+   "bicim": "إِسْحَٰقَ",
+   "etiket": "PN|LEM:إِسْحاق|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: إِبْرَٰهِيمَ (عِبَٰدَنَآ'dan bedel, ACC) üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:45:5:2",
+   "bicim": "يَعْقُوبَ",
+   "etiket": "PN|LEM:يَعْقُوب|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: إِبْرَٰهِيمَ (عِبَٰدَنَآ'dan bedel, ACC) üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:56:1:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: bedel: 38:55 لَشَرَّ مَـَٔابٍ (inne'nin ismi) → جَهَنَّمَ; ya da iştiğal (يَصْلَوْنَهَا) — iki tahlilde de mansub",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "38:85:2:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَمْلَأَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "39:23:7:1",
+   "bicim": "مَّثَانِىَ",
+   "etiket": "ROOT:ثني|LEM:مَثانِي|NOM",
+   "cikar": "|NOM",
+   "yaz": "|ACC",
+   "neden": "NOM → ACC: na't: كِتَٰبًا مُّتَشَٰبِهًا مَّثَانِىَ — كِتَابًا (mansub) sıfatı; mevcut NOM etiketi fetha yüzeyiyle de çelişiyor",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:24:3:2",
+   "bicim": "هَٰمَٰنَ",
+   "etiket": "PN|LEM:هامان|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf (وَ); ma'tûfun aleyh adayı 40:24:2 فِرْعَوْنَ → GEN [R3_cer]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:28:6:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ءَالِ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:37:20:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf كَيْدُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:45:8:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ـَٔالِ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:46:11:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ءَالَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "40:60:12:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil يَدْخُلُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "41:50:7:1",
+   "bicim": "ضَرَّآءَ",
+   "etiket": "ROOT:ضرر|LEM:ضَرّاء|F|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf بَعْدِ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "43:51:10:1",
+   "bicim": "مِصْرَ",
+   "etiket": "PN|ROOT:مصر|LEM:مِصْر|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf مُلْكُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "43:57:4:1",
+   "bicim": "مَرْيَمَ",
+   "etiket": "PN|LEM:مَرْيَم|F|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ٱبْنُ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "44:17:5:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf قَوْمَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "48:6:19:1",
+   "bicim": "جَهَنَّمَ",
+   "etiket": "PN|LEM:جَهَنَّم|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: nasb: fiilin mef'ûlü (amil أَعَدَّ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "53:20:1:2",
+   "bicim": "مَنَوٰةَ",
+   "etiket": "PN|ROOT:مني|LEM:مَناة|GEN",
+   "cikar": "|GEN",
+   "yaz": "|ACC",
+   "neden": "GEN → ACC: ma'tûf: أَفَرَءَيْتُمُ ٱللَّٰتَ وَٱلْعُزَّىٰ وَمَنَوٰةَ — ٱللَّات (رَأَيْتُم'ün mef'ûlü) üzerine",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "54:41:4:1",
+   "bicim": "فِرْعَوْنَ",
+   "etiket": "PN|LEM:فِرْعَوْن|M|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ءَالَ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "56:18:2:2",
+   "bicim": "أَبَارِيقَ",
+   "etiket": "ROOT:برق|LEM:أَبارِيق|MP|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: ma'tûf (وَ); ma'tûfun aleyh adayı 56:18:1 أَكْوَابٍ → GEN [yuzey]",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
+  },
+  {
+   "token": "57:27:9:1",
+   "bicim": "مَرْيَمَ",
+   "etiket": "PN|LEM:مَرْيَم|F|ACC",
+   "cikar": "|ACC",
+   "yaz": "|GEN",
+   "neden": "ACC → GEN: muzâfun ileyh (muzâf ٱبْنِ)",
+   "kaynak": "md. 85c tarama (irab_tarama.py 0b3d7273…), md. 89a; aday 968 / 1038"
   }
  ]
 }
