@@ -1936,3 +1936,19 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (c) geniş — (b) + ayetler arası yemin dizileri, 113 ayet. Dilbilimci ve yönetici (b). Kayıtta sınır vakaları (dilbilimci kartı): 7:54 / 2:155 / 5:97 dizi başına fazladan öğe; 4:23
     ve 5:3 eksik sayım (listeye giriş etkilenmez); 2:125 / 22:26 ٱلرُّكَّعِ ٱلسُّجُودِ iki öğe sayılır. Liste henüz DONDURULMADI — dilbilimci (b) listesini denetçi incelemesinden sonra
     dondurur (sonuç görülmeden; ön-kayıt §9.2); tasarım ön-kaydın kendi dondurmasıyla birlikte donar.
+
+## 2026-12-08 — Mercek Oturum 24, Aile 3 Aşama 1 Tur 6 (ön-kayıt sürüm 4.1, 96544099; denetim `rapor_aile3_k7_1.md` KALIR — yalnız dondurma için, Z-1…Z-4)
+
+117. **Kart 15, K7 ölçüt metninin harf-i cer okuması (Seviye 2; denetçi Z-2 (iv)) — kullanıcı: "(b) Geniş okuma — 68 ayet".** Seçenekler: (a) dar okuma — yalnız eksiz tek kelimelik
+    harf-i cer bağımlı sayılır, zamir ekli harf-i cer (ör. عَلَيْهَا) diziyi keser, 67 ayet, 9:60 bilinen yanlış negatif · (b) geniş okuma — zamir ekli harf-i cer de bağımlı kelime sayılır;
+    tam taramada yalnız 9:60 (zekât sınıfları) eklenir, 68 ayet. Yönetici (b) (araç açığı); denetçi tercihsiz. md. 116'yı yalnız bu noktada daraltır / netleştirir; ölçüt (b) aynen.
+    Dilbilimci betiği buna göre düzeltir (Z-1 ثم sabiti dahil), liste 68 olmalı (diff yalnız 9:60); denetçi yeniden sınar. md. 116 sonrası bulunan sınır vakaları (4:75, 3:190, 66:4,
+    24:26, 6:99, 6:141, 9:70) listeyi değiştirmez; donmuş üst bilgide "bilinen sınır vakaları" olarak yazılır (denetçi Ö-1; yönetici yeniden sormadı).
+
+118. **Kart 16, uzun koşunun kesintisi (Seviye 2; V-7'ye ek) — kullanıcı: "(a) Kaldığı yerden sürsün".** Seçenekler: (a) aynı tohumla, ara kayıt dosyasından kaldığı yerden sürer;
+    sürdürülen sonucun kesintisiz koşuyla bayt eşit olduğu sentetik öz-sınamayla kanıtlanır · (b) aynı tohumla baştan koşulur. Yönetici (a). V-7'nin "yeni tohumla yeniden koşma yok"
+    kuralı değişmez; kapı ve güç koşularına uygulanır, gerçek koşuya da uygulanması dondurma kartında sorulur.
+
+119. **Kart 17, kapı koşusunun sırası (Seviye 3 sayıldı — usul) — kullanıcı: "(a) Erken başlasın".** Seçenekler: (a) kapı kodu ayrı dosyada yazılır, denetlenir, SHA'sı kaydedilir ve
+    Kur'an kipi yazılırken koşturulur; dosya sonradan değişirse kapı koşusu geçersiz sayılır · (b) bütün betik (Kur'an kipi dahil) yazılıp denetlendikten sonra kapı koşturulur.
+    Yönetici (a). Kapı Kur'an harflerine dokunmaz. Betik iki dosyaya bölünür (kriptolog önerisi; yönetici teknik kararı): kapı / güç / sentetik kısmı ve Kur'an kipi.
