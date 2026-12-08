@@ -1952,3 +1952,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 119. **Kart 17, kapı koşusunun sırası (Seviye 3 sayıldı — usul) — kullanıcı: "(a) Erken başlasın".** Seçenekler: (a) kapı kodu ayrı dosyada yazılır, denetlenir, SHA'sı kaydedilir ve
     Kur'an kipi yazılırken koşturulur; dosya sonradan değişirse kapı koşusu geçersiz sayılır · (b) bütün betik (Kur'an kipi dahil) yazılıp denetlendikten sonra kapı koşturulur.
     Yönetici (a). Kapı Kur'an harflerine dokunmaz. Betik iki dosyaya bölünür (kriptolog önerisi; yönetici teknik kararı): kapı / güç / sentetik kısmı ve Kur'an kipi.
+
+## 2026-12-09 — Mercek Oturum 25 (kripto hattı, md. 91c): kapı koşusunun ortamı
+
+120. **Kart 18, kapı koşusunun ortamı (Seviye 3 — ortam / usul) — kullanıcı: "(b) Doğrudan Windows".** Seçenekler: (a) WSL2 (Windows içinde Linux; kapı dosyası değişmez, uv ile
+    tam Python 3.13.18) · (b) doğrudan Windows (kriptolog dosyayı uyarlar: spawn, yol karşılaştırması, öz-sınama; yeniden denetim; Python 3.13.18 yine uv ile) · (c) sürüm denetimi
+    gevşesin (3.13.x; ön-kayıt §12 değişir; uyarlama yine gerekir). Yönetici (a); denetçi (a). Gerekçe: Python 3.13.18'in python.org'da Windows kurucusu yok (yalnız kaynak); kapı-1
+    `fork`, "/" yol karşılaştırması, `killpg`/SIGKILL kullanıyor; depoda `.gitattributes` yok (denetim `rapor_aile3_kapi_1.md` Y-2…Y-7). Sonuç: kapı-2 Windows'a uyarlanır
+    (Y-1 her platformda da engelleyici), ön-kayıt §12'deki "fork" cümlesi güncellenir; ortam sürümleri (3.13.18 / numpy 2.5.3 / scipy 1.18.1) değişmez — kapı için ayrı `.venv-kapi`.
+    Kapı ile Kur'an koşusunun aynı platformda yapılması şartı (denetçi Y-8) ayrıca sorulacak.
