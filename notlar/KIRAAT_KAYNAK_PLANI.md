@@ -82,9 +82,9 @@ Tablo: `tablolar/kiraat_bayrak.json` (onaylanırsa). Bir kayıt = bir kelimede b
 | `dilbilim_notu` | str | hayır | i'râb / kök değişiyor mu — **dilbilimci doldurur**; metin tarihçisi boş bırakır |
 | `giren`, `tarih`, `md` | str | evet | kim, ne zaman, hangi karar maddesiyle |
 
-Ayet düzeyi türetilmiş alan (Okuma 2 metin katmanı, `OKUMA2_PLAN_taslak.md` Evre 1): `kiraat_bayrak` ∈ {`yok`, `var`, `belirsiz`} — `var` ancak en az bir
+Ayet düzeyi türetilmiş alan (Okuma 2 metin katmanı, `OKUMA2_PLAN_taslak.md` Evre 1): `kiraat_bayrak` ∈ {`yok`, `var`, `belirsiz`, `bilinmiyor`} (`bilinmiyor` md. 92a ile eklendi: listesi çıkarılmamış sûre) — `var` ancak en az bir
 kaydın `dogrulama`'sı `sayfada_dogrulandi` ya da `iki_kaynak_uyumlu` ise; yalnız tohum / bellek kaydı varsa `belirsiz`; liste tamamlanmamış
-sûrelerde `belirsiz` (yok demek için sûrenin ferşi kaynakta baştan sona okunmuş olmalı).
+sûrelerde `bilinmiyor` (md. 92a ile düzeltildi; önceki değer `belirsiz`) (yok demek için sûrenin ferşi kaynakta baştan sona okunmuş olmalı).
 Usûl farkları ayrı tabloda (kural, râvî, kaynak); ayet bayrağını etkilemez.
 
 ## 6. Örnek kayıt (biçim gösterimi; içerik **bellekten, doğrulanmadı**)
@@ -96,7 +96,7 @@ ile doğrulanır; o zamana kadar ayet bayrağı `belirsiz`.
 - Taranmış Arapça PDF'den otomatik OCR güvenilmez; çıkarım dijital metinden, doğrulama taramadan yapılır.
 - Ferş listesi bir kaynağın seçimine bağlıdır (tarîk, râvî ayrıntısı); kaynaklar çelişirse seçim yapılmaz, iki kayıt tutulur.
 - Kıraat bayrağı **önceki bilgi**dir, ölçüm değildir; bir örüntünün kanıtı olarak kullanılmaz. Bayrağa dayanan bir ölçü ancak ön-kayıtla girer.
-- Körlük: bayrak metin katmanıdır, ilk okumanın kaydı değildir; kör okuyucuya verilebilir (md. 85e kuralıyla uyumlu; şema turunda sorulur).
+- Körlük: bayrak metin katmanıdır, ilk okumanın kaydı değildir; okuyucu bayrağı görmez, bayrak okumadan sonra kuralla birleştirilir; liste olmayan sûrelerde `bilinmiyor` (md. 92a ile düzeltildi; önceki metin: "kör okuyucuya verilebilir (md. 85e kuralıyla uyumlu; şema turunda sorulur)").
 - Bayrak ile aday havuzu kesişimi (rol görevi 3) liste tamamlandıktan sonra yalnız konum eşleşmesi olarak çıkarılır; sıklık yok.
 
 ## 8. Kullanıcıya sorular (Seviye 3, dış kaynak)
