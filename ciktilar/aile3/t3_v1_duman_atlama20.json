@@ -1,0 +1,40 @@
+{
+ "etiket": "SENTETİK (Aşama 1 iskelet duman denemesi); Kur'an verisi OKUNMADI; bulgu değil",
+ "dil": "D2",
+ "sema": "S2_ELS_atlama",
+ "oran": 0.05,
+ "atlama": 20,
+ "dmin": 21,
+ "q": 20,
+ "R": 2,
+ "B": 9,
+ "parca_sayisi_istenen": 114,
+ "lmin": 101,
+ "red_orani": 0.0,
+ "mc_hata": 0.5,
+ "ayrinti": [
+  {
+   "S0": 2.5025163696865205,
+   "p": 0.1,
+   "r": 0,
+   "B": 9,
+   "dmin": 21,
+   "P_argmax": 8,
+   "parca": 89,
+   "harf": 321357,
+   "red_q": false
+  },
+  {
+   "S0": 2.694529560098015,
+   "p": 0.1,
+   "r": 0,
+   "B": 9,
+   "dmin": 21,
+   "P_argmax": 20,
+   "parca": 93,
+   "harf": 321660,
+   "red_q": false
+  }
+ ],
+ "numpy": "2.5.3"
+}
