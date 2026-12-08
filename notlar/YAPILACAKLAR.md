@@ -8710,3 +8710,11 @@ e_oto 1, ilâhî 1 (114:2 'melik'); mühür 1, geçerli 1 (114:2, ton celâl); �
 
 ### Oturum özeti (sûre 110-114, 2026-11-01)
 Beş sûre, 23 ayet, beş tek blok. Yeni kök 6 (جيد, مسد, صمد, كفأ, نفث, وقب; hepsi korpusta tek ayet) — 1544 → 1550. Esmâ KARAR 728 → 733 (110:3 'tevvâb', 112:1 'ehad', 112:2 'es-samed', 114:2 'melik' ilahi; 112:4 'ehad' degil). DUZELTME 0. Yeni aday yok. Taban 40018b4 boyunca değişmedi; tek zip `fark_40018b4_sure114.zip` beş sûreyi taşıyor. Oturum dersleri: iskele türetilirken dosya eşlemesi bozulmamalı (sûre 111); tetik ön kuru koşusu خلق tetiğini yakaladı (sûre 113); ölçüm xref'i okunmamış sonraki sûreyi numarasıyla gösterebilir — ölçüm satırı aynen kalır, mercekte numarasız (sûre 113).
+
+
+## AÇIK — md. 86 uygulaması sonrası (2026-12-08; denetim `rapor_md86.md` GEÇER)
+- C-1: `metin_duzeltme.json` K2 `kodlama_notu` "harf, bits" diyor; ölçüme göre "harf, bits ve bunlardan türeyen sesli, fHz" olmalı. Düzeltme SHA zincirini (parmak_2, künye, uretim README) yeniler; N-2 ile birlikte küçük onarım (Seviye 1).
+- N-1: `tanik_token` = Tanzil 1.1 ilk token eşitliği ve `metin_taban.py --denetim` (ii) bölümü Tanzil dosyası olan makinede koşulmalı (dosya bu çalışma alanında yok; kullanıcı yeniden yükleyebilir).
+- N-2: `betikler/onarim_md86/md86_uygula.py` tek seferliktir (yeniden koşuda assert'te durur, yazmaz); docstring'e eklenmeli.
+- md. 87c: `zaman_of()` / `varlik_katalog` hataları bilinen sınır; 23 sınıflanmamış anahtar_denetim BOZUK'u için denetçi sınıflama turu.
+- md. 87b: en-Neşr PDF + sayfa numaralı dijital metin kullanıcıdan bekleniyor (baskı künyesi dahil).
