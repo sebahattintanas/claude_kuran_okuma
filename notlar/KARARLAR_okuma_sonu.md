@@ -1698,3 +1698,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) K-U3 standart_arapca 13 ayet (Seviye 3; `URETIM_BETIKLERI_rapor.md` §8) — kullanıcı: "(a) Kural değeri".** Seçenekler: (a) bu 13 ayette de yeni katmanın
       (md. 89b) kural değeri; eski std değerler ham kolda, `deger_kaynagi` tarihî not · (b) ölçülerden dışla · (c) std değerler korunsun. Örnek 1:2.
       Uygulama: `tablolar/turetilmis_md83.json` bu ayetleri zaten kuralla hesaplıyor; yalnız `_meta`'ya md. 92c notu.
+
+93. **Tur 2 kartları — kuyruk "sabah 1" (girdi betiğini kilitleyen üç Seviye 3; AskUserQuestion ile tek tek; `KUYRUK_okuma2.md`).**
+    - **(a) Q-4 adres gösterimi (+ K-2) — kullanıcı: "(a) Yalnız birim_no".** Seçenekler: (a) sûre adı ve numaraları gizli, yalnız `birim_no` (tohumlu rastgele);
+      s:a:k eşlemesi ayrı dosyada, okumadan sonra betikle; şablon ve dosya adlarında adres yok (K-2) · (b) ayet no görünür, sûre adı gizli · (c) tam adres. Örnek 2:5.
+      Bilinen sınır: 182 uzunluk, açılış / fâsıla tanımayı sağlayabilir; tanıma `kaynagi_tanidi` ile beyan edilir.
+    - **(b) Q-3 kör okuyucunun gördüğü morph (+ K-1) — kullanıcı: "(a) Ham morph".** Seçenekler: (a) ham `morph.txt`; i'râb taraması (md. 89a'nın 246 düzeltmesi)
+      gizli altın küme; izin listeli paket, opak adres (`birim_no:k`); sonuç sayımları düzeltilmiş katmanla; çelişkide iki i'râb da yazılır · (b) `morph_duzeltme`
+      uygulanmış morph · (c) ikisi yan yana. Örnek 8:2. **md. 85e daraltması (kullanıcı bu kartla onayladı):** md. 85e "(a) kurallar açık, kayıtlar gizli" kararında
+      araç çıktıları gizliydi; ham morph bir araç çıktısı olarak okuyucuya açılır — istisna ön-kayıtta açıkça yazılır. Duyarlılık pilotta değil (37'de 6 kesin pozitif),
+      tüm metinde kestirilir.
+    - **(c) Q-5 okuyucu metninde vakıf işaretleri — kullanıcı: "(a) Taban olduğu gibi".** Seçenekler: (a) hareke + vakıf işaretleri; yalnız ۞ ve ۩ çıkar · (b) vakıf
+      işaretleri çıkar · (c) yalnız rasm · (d) biçim izi silinir (iki taraf aynı imlâî normalleştirme). Örnek 2:2. Vakıf etkisi riski kayda geçer; kontrol metniyle simetri
+      kontrol turunda (Q-17).

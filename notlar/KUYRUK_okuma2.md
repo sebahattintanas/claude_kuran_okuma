@@ -44,7 +44,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Hangi kutupların (karanlık / nur gibi) uç sayılacağını önceden biz söylemeyiz; yalnız "metnin karşıtlık işaretleri" listesi donar, kutuplar metinden çıkar.
 - **Örnek (35:19–20):** وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ · وَلَا ٱلظُّلُمَٰتُ وَلَا ٱلنُّورُ — "Kör ile gören bir olmaz, karanlıklar ile nur da." İşaret يَسْتَوِى (eşitsizlik), kutuplar metindeki lemmalar [KR2 B].
 
-## Q-3 — Kör okuyucunun gördüğü morph (+ K-1) · Seviye 3
+## Q-3 — Kör okuyucunun gördüğü morph (+ K-1) · Seviye 3 · **KARAR: md. 93b (kullanıcı: "(a) Ham morph")**
 - (a) Ham `morph.txt`; i'râb taraması gizli altın küme olur [DB2 F1(a)] · (b) `morph_duzeltme` uygulanmış morph [DB2 F1(b)] · (c) İkisi yan yana [DB2 F1(c)].
 - (a) seçilirse bağlı maddeler: sızıntı taraması **izin listesiyle**; ham morph "izinli araç girdisi"; morph adres sütunu opak `birim_no:k` [DN3 K-1]; `POS:` / `LEM:` yasağı `morph_opak.tsv` dışında, morph dosyasında yalnız adres deseni taranır [MT3 §2]; tarama dosyaları yasak listesinde; altın küme ölçüm tasarımı; i'râb çelişkisi kuralı: okuyucu i'râbı ile `morph_duzeltme` çelişirse ikisi de yazılır, sayımlar (b) katmanıyla [MA3 §2]. Morph ile ana kol dabt farkı normalleştirilmez, manifestte [MT3 §2.3]. Tur 4–5: "Paket 7 dosya + Q-27'ye göre `ondolgu.jsonl`; konkordans ayrı ikinci pakettir (Q-9). md. 85e'nin 'araç çıktıları gizli' istisnası açıkça yazılır." [DN5]; enjeksiyon testi 11 tür, tür başına ≥ 4 [DN4 §10-6; DN5]. **md. 85e daraltması:** kullanıcı md. 85e'de "(a) kurallar açık, kayıtlar gizli" dedi ve araç çıktıları gizliydi; (a) seçilirse ham morph bir araç çıktısı olarak okuyucuya açılır — bu, Seviye 3 kararının daraltılmasıdır ve bu kartla sorulur [DNy (2)].
 - **md. 89a sonrası (DNs (3)):** `morph_duzeltme.json` artık 276 kayıt (246 i'râb düzeltmesi dahil; 188b854). **(b) / (c) seçilirse 246 düzeltme okuyucuya açılır — altın kümenin cevapları görünür ve altın küme ölçülemez.** **Sûre 37'de yalnız 6 `kesin` pozitif var (968: 1, 1038: 5); pilotta duyarlılık kestirilemez**, kestirim yalnız tüm metinde yapılır.
@@ -52,14 +52,14 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** "Okuyucuyu bilinen hatalarla sınamış oluruz." [DB2 F1] K-1 ile: okuyucuya giden paket yalnız izinli dosyalardan oluşur; morph'taki ayet adresi silinir.
 - **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ … → ٱلْمُؤْمِنُونَ mübtedâ, ٱلَّذِينَ haber (+ sıla) [DB2 A]. Okuyucu morph satırını `2:…` adresiyle değil `<birim_no>:k` ile görür.
 
-## Q-4 — Adres gösterimi (+ K-2) · Seviye 3
+## Q-4 — Adres gösterimi (+ K-2) · Seviye 3 · **KARAR: md. 93a (kullanıcı: "(a) Yalnız birim_no")**
 - (a) Sûre adı ve numaraları gizli; yalnız `birim_no`; eşleme ayrı dosyada [MT2 E2(a)] · (b) Ayet numarası görünür, sûre adı gizli [MT2 E2(b)] · (c) Tam adres görünür [MT2 E2(c)].
 - (a) seçilirse K-2: şablon ve dosya adlarında adres yok; dosya `kayit/<okuyucu>/<paket_id>.jsonl`; s:a:k eşlemesi okuma sonrası betikle [DN3 K-2; KD3 §4]; `birim_no` tohumlu rastgele, sıra ayrı (dosya dizilimi) — neden rastgele: tek sûrelik pilotta sıralı `B0001…` numarası ayet numarasının kendisi olurdu [MT3 §2; KD3 §5.1; DN3 C-2; DNy C-2]. Bilinen sınır: 182 uzunluk, açılış / fâsıla, besmele [DN3 C-2; MT3 §4.3].
 - Eğilim: (a). "Tanıma yine de olur, ama gizleme tanımayı beyan edilebilir ve sınanabilir kılar." [MT2 E2]
 - **Sade:** Okuyucu hangi sûre ve ayeti okuduğunu ekranda görmez; tanırsa bunu kendisi beyan eder ve beyanı sonradan doğrulanır.
 - **Örnek (2:5):** أُو۟لَٰٓئِكَ عَلَىٰ هُدًۭى مِّن رَّبِّهِمْ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ — "İşte onlar Rablerinden bir hidayet üzeredirler; kurtuluşa erenler de onlardır." (a)'da okuyucu `2:5` değil rastgele bir kimlik görür [MT2 A örnek adresi].
 
-## Q-5 — Okuyucu metninde vakıf işaretleri · Seviye 3
+## Q-5 — Okuyucu metninde vakıf işaretleri · Seviye 3 · **KARAR: md. 93c (kullanıcı: "(a) Taban olduğu gibi")**
 - (a) Taban olduğu gibi: hareke + vakıf işaretleri; yalnız ۞ ve ۩ çıkar [MT2 E1(a)] · (b) Hareke verilir, vakıf işaretleri çıkarılır [MT2 E1(b)] · (c) Yalnız rasm (harekesiz) [MT2 E1(c)]
   · **(d) Biçim izi silinir: ayet numarası işaretleri, vakıf işaretleri, rasm özel harfleri (U+06E5, U+0670); iki taraf aynı imlâî normalleştirmeden geçer, ya da `kaynagi_tanidi` alanı bu izi ayrı not eder** [KD2 D3; DN3 C-6/(6); DNy (2)].
 - Tur 3: korpus dilbilimci ana okuma için (a)'yı kabul etti, simetriyi kontrol turuna taşıdı (imlâî, vakıfsız, eşit hareke = Q-17 (a)) [KD3 §1]; Q-5 ile Q-17 bağlı [KD3 §5.7]. Vakıf-i'râb sınır vakaları kod kitabına girer, ayrı deneme yok [DB3 §1].
