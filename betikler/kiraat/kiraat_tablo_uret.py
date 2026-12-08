@@ -48,6 +48,17 @@ ATIF = [("A37-01", ["B-01"]), ("A37-05", ["B-05"]), ("A37-07", ["B-07"]), ("A37-
         ("A37-18", ["B-18"]), ("A37-24", ["B-25"]), ("A37-27", ["B-28"]), ("A37-28", ["B-29"])]
 BELIRSIZ = [("A37-23", ["B-24"])]      # A ayrı kayıt; B ana kayıtta (B-24) belirsiz notu
 KAPSAM_DISI = [("A37-20", ["B-20"])]
+
+# Denetim C-1 (notlar/denetim_okuma_sonu/rapor_md92_kiraat.md §4): c. 2 s. 359 sat. 16–21, denetçinin 600 dpi aktarımı.
+# Kitap adı sayfada اللوامح (okuyucu A'nın اللوائح'i 150 dpi okuma yanılgısı; metin_tarihci 600 dpi kesitte ayrıca gördü).
+# okuyucu_A.json tarihî kayıt olarak değiştirilmez; düzeltme bu katmanda.
+KD_TARIF_SAYFA = {"A37-20": ("فقد أثبتها الامام أبو الفضل الرازى فى كتابه اللوامح أنها قراءة ابن محيصن وأبى الرجاء من غير خلاف عنهما "
+                             "قال وكذلك الحسن وعكرمة بخلاف عنهما وذلك فى (وان الياس، وعلى الياسين) جميعا وافقهم ابن عامر فى (وإن الياس) "
+                             "قال وهذا ما دخل فيه لام التعريف على (ياس) وكذلك (الياسين) وقال فى سورة الانعام قرأ الحسن وقتادة وابن هرمز "
+                             "(والياس) بوصل الهمزة فاللام فيه للتعريف والاسم (ياس) انتهى.")}
+
+# Denetim N-1: İsbahânî yüzey biçimleri — tarif sayfada doğrulandı, harekeli biçim tarifteki işlemden (nakil / vasl) kuruldu.
+BICIM_KURULDU = {"A37-09", "A37-26"}
 kullanilan_A = {a for a, _ in FERS + ATIF + BELIRSIZ + KAPSAM_DISI}
 kullanilan_B = {b for _, bs in FERS + ATIF + KAPSAM_DISI for b in bs}
 assert kullanilan_A == set(RA), sorted(set(RA) ^ kullanilan_A)
@@ -286,6 +297,8 @@ def ortak_kayit(ra, rbs, tur):
             AYRISMA.append((rid, bid, f"harekeli biçim ayrışıyor: {hA} / {hB}"))
             return None
         fo["harekeli_kaynagi"] = "kaynak harekesiz; iki okuyucu tarif cümlesinden bağımsız olarak aynı biçimi kurdu"
+    if rid in BICIM_KURULDU:
+        out["bicim_kuruldu"] = True
     out["farkli_okuyus"] = fo
 
     # okuyan
@@ -423,16 +436,20 @@ for a, bs in KAPSAM_DISI:
         "ayet": ["37:123", "37:130"], "okuyan": oA, "okuyan_tr": [AD_TR[x] for x in oA],
         "kapsam": "kapsam_disi (on kıraat dışı; İbnü'l-Cezerî Ebü'l-Fazl er-Râzî'den nakleder)",
         "tarif_ar_A": tarif_A(ra), "tarif_ar_B": tarif_B(rb),
-        "tarif_uyumu": "A=B" if na == nb else "AYRIŞIYOR (tarif_ayrisma_notu)",
+        "tarif_ar_sayfa": KD_TARIF_SAYFA[a],
+        "tarif_ar_sayfa_kaynagi": "denetçi aktarımı, c. 2 s. 359 sat. 16–21, 600 dpi (rapor_md92_kiraat.md §4); kitap adı metin_tarihci 600 dpi kesitte de اللوامح",
+        "tarif_uyumu": "A=B" if na == nb else "ÇÖZÜLDÜ: kitap adı اللوامح (denetim 600 dpi); fark alıntı sınırı",
         "fark_turu_A": ra["fark_turu"], "fark_turu_B": rb["fark_turu"] + " + kapsam: " + rb.get("kapsam", ""),
         "etiket_kesinlesmedi": True, "kesinlesmeyen_alanlar": ["fark_turu", "kapsam_disi_isareti"],
         "kaynak": kaynak_alani(ra, [rb]), "dogrulama": "sayfada_dogrulandi", "okuyucular": ["A", "B"],
         "okuyucu_kayitlari": {"A": [a], "B": bs},
     })
     if na != nb:
-        kd[-1]["tarif_ayrisma_notu"] = ("İki aktarım şâz okuyucu kümesinde aynı, ama metinde ayrışıyor: eser adı A 'اللوائح' / B 'اللوامح'; "
-                                        "B 'وافقهم ابن عامر في (وإن الياس)' cümlesini de aktarıyor, A En'âm (6:85) cümlesini. "
-                                        "Sayfada (c. 2 s. 359) yeniden okunacak; kayıt kapsam dışı olduğu için bayrağa girmez.")
+        assert norm_ar(tarif_B(rb)) in norm_ar(KD_TARIF_SAYFA[a])          # B aktarımı sayfa cümlesinin baş kısmı
+        kd[-1]["tarif_ayrisma_notu"] = ("A aktarımında kitap adı 'اللوائح' yazılı; sayfada 'اللوامح' (150 dpi okuma yanılgısı; okuyucu_A.json "
+                                        "tarihî kayıt olarak değişmedi). Öteki fark alıntı sınırıdır: B cümlenin baş kısmını ('… وافقهم ابن عامر في (وإن الياس)') "
+                                        "aktarıyor, A '...' ile atlayıp En'âm (6:85) cümlesini alıyor; ikisi de tarif_ar_sayfa içinde. "
+                                        "Kayıt kapsam dışı olduğu için bayrağa girmez.")
 
 if AYRISMA:
     print("ICERIK_AYRISMASI (kayıt girmedi):")
@@ -522,7 +539,10 @@ tablo = {
         "atif_ayrimi_kurali": "Atıf, kaynağın gönderme sözünde 'باب', 'الإمالة' ya da 'الوقف' geçiyorsa usûl; bir sûre adına gönderiyorsa ferş atfı (betikte; A'nın usûl işaretiyle tutarlılığı sınandı).",
         "doldurulmayan_alanlar": ("rasm_uyumu (rasm-2 sınaması yapılmadı), dilbilim_notu (dilbilimci doldurur), bâkûn açılımı "
                                   "(UYUM.md açık soru 4: kaydın parçası mı türetilmiş alan mı — okuyucu açılımları tabloya alınmadı; okuyan alanı kaynaktaki 'الباقون' ile kalır)."),
-        "kapsam_disi_notu": "Kapsam dışı (şâz) kayıt içerik sınamasından muaf tutuldu, yalnız okuyan kümesi sınandı; tarif ayrışması kayıtta not edildi.",
+        "bicim_kuruldu_notu": ("bicim_kuruldu: true (denetim N-1) = tarif cümlesi sayfada doğrulandı, harekeli yüzey biçimi kaynakta yazılı değil, "
+                               "tarifteki işlemden (nakil / vasl) kuruldu. Bütün ferş kayıtlarında harekeli biçim tariften kurulmuştur (kaynak harekesiz; "
+                               "harekeli_kaynagi alanı); bu işaret yalnız biçimi bir usûl işlemine dayanan iki İsbahânî kaydı içindir."),
+        "kapsam_disi_notu": "Kapsam dışı (şâz) kayıt içerik sınamasından muaf tutuldu, yalnız okuyan kümesi sınandı; tarif ayrışması denetimde (C-1) sayfadan çözüldü, sayfa cümlesi tarif_ar_sayfa alanında.",
         "olcum_notu": "Kıraat bayrağı önceki bilgidir, ölçüm değildir; bir örüntünün kanıtı olarak kullanılmaz. Bayrağa dayanan ölçü ancak ön-kayıtla girer.",
         "sayilar": {"kayitlar": len(ana), "kayitlar_fers": sum(1 for t, _ in kayitlar if t == "fers"),
                     "kayitlar_fers_atif": sum(1 for t, _ in kayitlar if t == "fers_atif"),
