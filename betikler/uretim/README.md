@@ -31,6 +31,7 @@ URETIM_CIKTI=<depo dışı dizin> PYTHONHASHSEED=0 python3 -B betikler/uretim/he
 | `sure_uret.py` | harf_top, satir_tam, satir_artik, fHz_ort, besmele; meta toplamları | `ar` | `aab9f75360defd019575b3fc0a325950978ff6f81196311a6e3546a79658a6aa` |
 | `md83_etki.py` | md. 83 etkisi (ana / dişli) | `metin_taban.tum_ayetler(kol)` | `51bb11ddd5383a14280b4ed7d8eff23b1667d6910490f327def2607079454a5e` |
 | `hepsi.py` | hepsini koşar, `ozet.json` | — | `2ff5be9dc7a03b4637fca06e850b3232c9589359f8e10ba56269f3e9f788f85f` |
+| `turetilmis_md83.py` | md. 89b / 90 katmanı → `tablolar/turetilmis_md83.json` | `metin_taban.tum_ayetler("ana" / "disli")` | `98f48ca9c3cdd9e062dde4ced01a73efc5cbe62acd66add8f83853ff208cdc80` |
 
 Kurallar ve nasıl keşfedildikleri her betiğin docstring'inde tam yazılıdır. El kodu / üretilmeyen alanlar: tema, cumle_tip, ozne,
 bsm_katman (el kodu, denenmedi), deger_kaynagi (işaret alanı), sûre ad / ad_tr / ad_latin (dış künye), meta sabitleri.
@@ -74,6 +75,22 @@ a3c961c0e64930a5c21fa0ffb8ac356578a43943793e622728e990e17cae4fd3  fasila.json
 ```
 `deger_*.json` dosyaları üretilmiş alan değerleridir (üreticinin çıktısı); karşılaştırma dosyaları yalnız eşitlik sayısı, fark adresi ve
 izdüşüm SHA'sı taşır. Konsol hiçbir alan değerini basmaz.
+
+## md. 89b / 90 katmanı (`turetilmis_md83.py`)
+
+Kararlar md. 83 / 83a / 86 (metin), md. 89b (yeni katman), md. 89c + md. 90 (`harf` = yazılı harf: U+0622–063A ∪ U+0641–064A ∪ U+0671).
+Rapor §10.
+```
+URETIM_CIKTI=<depo dışı dizin> PYTHONHASHSEED=0 python3 -B betikler/uretim/turetilmis_md83.py            # depo dışına yazar
+PYTHONHASHSEED=0 python3 -B betikler/uretim/turetilmis_md83.py --tablolara-yaz                          # yalnız tablolar/turetilmis_md83.json
+```
+- Her koşuda, iki kolda, ayet ayet `harf == len("".join(aile3_taban.rasm2_tokenlar(metin)))` denetlenir; tutmazsa betik hata verir.
+  Sonuç: ana 6236 / 6236, dişli 6236 / 6236.
+- İki depo dışı koşu yapıldı (`cwd=/tmp`, `cwd=/`). Konsol ve çıktı bayt bayt aynı çıktı. `--tablolara-yaz` çıktısı da depo dışı çıktıyla bayt bayt aynı (`cmp`).
+- Çıktı `tablolar/turetilmis_md83.json` SHA256 `ed43c95f2dd7e1476ce3193ff0284b06966eaae71ade41216b78ea60c6608f65` (yaklaşık 2,5 MB; satır başına bir ayet).
+  `_meta` içinde betik, modül ve girdi SHA'ları yazılı: `veri/kuran_veri.json`, `tablolar/metin_duzeltme.json` (600b4860…), `betikler/metin_taban.py`,
+  `betikler/aile3_taban.py` (1ab258a5…).
+- Ertelenen alan yok (gerekçe: betik docstring'i ve rapor §10).
 
 ## Denetim notları
 - `anahtar_denetim.py` (canlı ağaç, `PYTHONHASHSEED=0`): `uretim/` içinde **0 isabet**. Arapça sabitler kod noktasıyla (`ortak.kp`) kurulur ve
