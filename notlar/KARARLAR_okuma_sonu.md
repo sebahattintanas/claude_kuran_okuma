@@ -1629,7 +1629,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 ## 2026-12-08 — Sabah kararları (zamanlanmış sabah oturumu; kartlar AskUserQuestion ile tek tek soruldu)
 
 87. **Sabah kartları 1–3 ve Evre 0-B / 0-C birleştirmesi.** (Önce yanlışlıkla md. 86 numarasıyla itildi; aynı anda çalışan öteki oturum md. 86'yı 09:07'de yazmıştı → 87'ye kaydırıldı.)
-    - **(a) 12:39 / 12:41 tatvîl kodlaması — bu oturumda da sorudu, kullanıcı: "(b) Kendi kodlamamız".** Aynı karar md. 86'da (öteki oturum) kayıtlı; yeni karar değil, teyit. Uygulama md. 86'daki gibi, tek oturumda yapılır.
+    - **(a) 12:39 / 12:41 tatvîl kodlaması — bu oturumda da soruldu, kullanıcı: "(b) Kendi kodlamamız".** Aynı karar md. 86'da (öteki oturum) kayıtlı; yeni karar değil, teyit. Uygulama md. 86'daki gibi, tek oturumda yapılır.
     - **(b) Kıraat bayrağının ana kaynağı (Seviye 3, dış kaynak; `notlar/KIRAAT_KAYNAK_PLANI.md` §8) — kullanıcı: "(a) en-Neşr PDF + dijital".** Seçenekler: (a) en-Neşr
       (İbnü'l-Cezerî) PDF + sayfa numaralı dijital metin; dijital metin "resmî değil" etiketiyle çıkarım aracı, her kayıt PDF sayfasıyla doğrulanır · (b) yalnız *Mu'cemü'l-kırâ'ât*
       · (c) KFGQPC rivayet metinleri, yoksa ertele. Dosyaları kullanıcı yükler (ağ kapalı); baskı bilgisi henüz verilmedi.
