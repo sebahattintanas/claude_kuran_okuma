@@ -32,11 +32,12 @@ def sha(b: bytes) -> str:
     return hashlib.sha256(b).hexdigest()
 
 
-def cagir(model, mesajlar, sistem=None, maks=2000, sicaklik=0.0):
+def cagir(model, mesajlar, sistem=None, maks=2000):
     anahtar = os.environ.get("ANTHROPIC_API_KEY")
     if not anahtar:
         sys.exit("ANTHROPIC_API_KEY tanımlı değil. Terminalde kendiniz tanımlayın; betik anahtarı istemez ve kaydetmez.")
-    govde = {"model": model, "max_tokens": maks, "temperature": sicaklik, "messages": mesajlar}
+    # temperature gönderilmez: bu model için kaldırılmış (API 400, 2026-12-08)
+    govde = {"model": model, "max_tokens": maks, "messages": mesajlar}
     if sistem:
         govde["system"] = sistem
     veri = json.dumps(govde, ensure_ascii=False).encode("utf-8")
@@ -54,7 +55,7 @@ def cagir(model, mesajlar, sistem=None, maks=2000, sicaklik=0.0):
 
 
 def dogrulama(a):
-    kayit = {"tur": "ortam_dogrulama", "zaman_utc": datetime.datetime.utcnow().isoformat() + "Z",
+    kayit = {"tur": "ortam_dogrulama", "zaman_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
              "model_istenen": a.model, "sistem_istemi": None, "yanitlar": []}
     for s in DOGRULAMA_SORULARI:  # her soru ayrı, geçmişsiz çağrı
         r = cagir(a.model, [{"role": "user", "content": s}], maks=500)
@@ -72,7 +73,7 @@ def oku(a):
         parcalar.append(f"<dosya ad=\"{f}\">\n{icerik}\n</dosya>")
     mesaj = "\n\n".join(parcalar) + "\n\n" + talimat
     r = cagir(a.model, [{"role": "user", "content": mesaj}], maks=a.maks)
-    kayit = {"tur": "kor_okuma", "zaman_utc": datetime.datetime.utcnow().isoformat() + "Z",
+    kayit = {"tur": "kor_okuma", "zaman_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
              "model_istenen": a.model, "talimat_sha256": sha(talimat.encode("utf-8")),
              "paket": {f: sha(open(os.path.join(a.paket, f), "rb").read()) for f in dosyalar}, **r}
     yaz(a.cikti, kayit)
