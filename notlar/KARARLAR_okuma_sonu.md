@@ -1620,3 +1620,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       bekleyen kararlar sorulur ve sonraki adımlara geçilir" → sabah zamanlanmış görevi kurulur.
     - **(n) Kayıp fizikçi mercek metinleri — kullanıcı: "(b) Kayıp olarak kapat".** Seçenekler: (a) yeniden üretilsin · (b) kayıp olarak kayda geçer; Okuma 2'deki kozmik
       karşılaştırma kaydı yerini alır · (c) eski sürümlerde ara. YAPILACAKLAR P2 / A4 fizikçi maddesi kapanır.
+
+86. **12:39 / 12:41 kodlaması (Evre 0 karar 1, Seviye 3, metin tabanı; denetim `rapor_evre0.md` C-A1) — kullanıcı: "(b) Proje kodlamasına çevir".** Seçenekler: (a) Tanzil biçimi
+    (يَـٰصَـٰحِبَىِ, iki tatvîl) kalsın, bilinen sınır · (b) aynı rasm, tatvîlsiz proje kodlaması (يَٰصَٰحِبَىِ; öteki صَٰحِب yerleriyle tutarlı) · (c) ikisi de kol.
+    Rasm-2, iskelet ve ritim etkilenmez; yalnız kod noktası sayan ölçüler (harf, bits) bu iki ayette değişir. Uygulama: `tablolar/metin_duzeltme.json` K2 kayıtları,
+    `aile3_parmak_2.json` ve `taban_kunyesi.json` yeniden üretilir; `metin_taban.py --denetim` yeniden koşulur; denetçi denetimi. Kararı bu (gece başlayan) oturum aldı.
