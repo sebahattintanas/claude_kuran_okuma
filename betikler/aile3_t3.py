@@ -1,5 +1,5 @@
-"""Aile 3 — Aşama 1: T3 (Kasiski / periyot) ön-kayıt betiği — İSKELET, SÜRÜM 3, DONDURULMADI.
-Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md (sürüm 3). Kararlar: md. 58b, 71c–h, 77a, 78, 79, 83, 83a, 86, 90, 106, 107.
+"""Aile 3 — Aşama 1: T3 (Kasiski / periyot) ön-kayıt betiği — İSKELET, SÜRÜM 3.1, DONDURULMADI.
+Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md (sürüm 3.1). Kararlar: md. 58b, 71c–h, 77a, 78, 79, 83, 83a, 86, 90, 106, 107.
 
 KÖRLÜK / KİP: Bu sürümde YALNIZ SENTETİK kip çalışır. Kur'an kipi KAPALIDIR: `kuran_parcalari()` NotImplementedError
 fırlatır ve `--kuran` bayrağı betiği durdurur. Betik veri/ altındaki hiçbir dosyayı açmaz; metin_taban / aile3_taban
@@ -38,6 +38,15 @@ Sürüm 3 (denetim rapor_aile3_asama1_2 Z-3, Ö-3; matematikçi kartı 3 S4-1, S
     yerinde kalır, karıştırma iç tokenlarda yapılır. Varsayılan kapalı.
   - parca_no (Ö-3): t3_test vekil tohumunun son bileşeni varsayılan j + 1 (eşiği geçen parçalar arasındaki sıra); Kur'an kipinde
     sûre numarası listesi verilir (sürüm 4). Varsayılan yol sürüm 2 ile bayt aynı.
+Sürüm 3.1 (denetim rapor_aile3_asama1_3 Z-4, Ö-1, Ö-3):
+  - KOŞULAMADI, tam eşitlik (Z-4): `_ozet` dejenereliği ss'ye EK olarak tam eşitlikle denetler — bir sütunun bütün satırları kayan
+    noktada birebir aynıysa (np.ptp(Am, 0) == 0) o null koşulamadı. Matematiksel olarak sabit bir sütunun ss'si kayan noktada çoğu
+    zaman tam 0 çıkmaz (≈ 1e-17); sürüm 3 bu durumda p = 1, karar False veriyordu. Dejenerelik yokken dönüşler sürüm 3 ile bayt aynı.
+  - Öz-sınama `oz_sinama_3_1` (ayrı tohum akışı [TOHUM_A1, 5, ·]): hiçbir sütununda ss tam 0 olmayan tam dejenere örnek
+    (np.tile(default_rng(0).normal(0, 0.01, 24), (1000, 1)), B = 999) → koşulamadı, karar None; tek satırı bozulmuş eşi koşulur;
+    komşu sınıf düzgünlüğü 8 tokenlık dizide dört ek tohumla (Ö-1).
+  - Ö-3: kapı çıktısına (sürüm 4) `karistirma` ve `kenar_sabit` alanları HER ZAMAN yazılacak (ön-kayıt §8.2); sentetik duman kipinde
+    bayt eşitlik için yalnız varsayılan dışı kipte yazılmaya devam eder.
 
 Kipler:
   --oz-sinama                                 birebirlik ve karar kuralı sınamaları (veri okumaz)
@@ -287,8 +296,9 @@ def sozcuk_vekil(x, B, r, BOS, karistirma="serbest", kenar_sabit=False, sinif_ko
 
 def _ozet(Am, B, dmin, boylar, L0):
     sd = Am.std(0, ddof=1)
-    if not (np.all(np.isfinite(Am)) and np.all(np.isfinite(sd)) and np.all(sd > 0)):
+    if not (np.all(np.isfinite(Am)) and np.all(np.isfinite(sd)) and np.all(sd > 0) and not np.any(np.ptp(Am, 0) == 0)):
         # ön-kayıt §7.3 (Z-3): ss_P = 0 ya da sonlu olmayan değer → bu null "koşulamadı"; p / r yok, karar None
+        # sürüm 3.1 (Z-4): dejenerelik ayrıca TAM EŞİTLİKLE (sütunun bütün satırları aynı → ptp == 0); kayan noktada ss ≈ 1e-17 kaçmasın
         return {"kosulamadi": True, "S0": None, "p": None, "r": None, "B": B, "dmin": dmin, "P_argmax": None,
                 "parca": len(boylar), "harf": int(len(L0))}
     Sv = S_simetrik(Am)
@@ -444,6 +454,7 @@ def oz_sinama():
                                  "B99_q40_r1": karar(1, 99, 40), "B99_q40_r2": karar(2, 99, 40)}}
     sonuc |= oz_sinama_2()
     sonuc |= oz_sinama_3()
+    sonuc |= oz_sinama_3_1()
     print(json.dumps(sonuc, ensure_ascii=False, indent=1))
     return sonuc
 
@@ -613,6 +624,46 @@ def oz_sinama_3():
             "s3_parca_no_1_k_esit_varsayilan": a1 == a2, "s3_parca_no_farkli_tohum_farkli_vekil": a1 != a3}
 
 
+def oz_sinama_3_1():
+    """Sürüm 3.1 sınamaları (ayrı tohum akışı [TOHUM_A1, 5, ·] → sürüm 1.1 / 2 / 3 alanları değişmez). Sentetik GÜÇ / KAPI koşusu DEĞİLDİR.
+    (1) Z-4: hiçbir sütununda ss tam 0 olmayan tam dejenere Am (denetçinin örneği) → koşulamadı, p None, karar None; eski kural (yalnız ss > 0)
+        bunu yakalamıyordu (alan: tam 0 ss'li sütun sayısı). Tek satırı bozulmuş eşi dejenere değil → koşulur.
+    (2) Ö-1: komşu sınıf düzgünlüğü, oz_sinama_3'teki 8 tokenlık dizide dört ek tohumla (her biri 30 000 çekiliş; eşik 0,001)."""
+    from collections import Counter
+    from itertools import permutations
+    from scipy.stats import chisquare
+    # (1) Z-4
+    Am = np.tile(np.random.default_rng(0).normal(0, 0.01, 24), (1000, 1))
+    sd = Am.std(0, ddof=1)
+    o = _ozet(Am, 999, 1, [1000], np.zeros(1000))
+    Am2 = Am.copy(); Am2[0] += np.random.default_rng([TOHUM_A1, 5, 1]).normal(0, 0.01, 24)
+    o2 = _ozet(Am2, 999, 1, [1000], np.zeros(1000))
+    k1 = {"tam_0_ss_sutun_sayisi": int(np.count_nonzero(sd == 0)), "eski_kural_ss_pozitif_yakalamazdi": bool(np.all(sd > 0)),
+          "kosulamadi": kosulamadi(o), "p_None": o["p"] is None, "karar_null_None": karar_null(o, 20) is None,
+          "karar_kesisim_None": karar_kesisim(o, o2, 20, "iki_p") is None, "bozulmus_es_kosulur": not kosulamadi(o2) and o2["p"] is not None}
+    ok_z4 = (k1["kosulamadi"] and k1["p_None"] and k1["karar_null_None"] and k1["karar_kesisim_None"] and k1["bozulmus_es_kosulur"])
+    # (2) Ö-1: aynı 8 tokenlık dizi (oz_sinama_3), dört ek tohum
+    kod = SINIF_KOD_SENTETIK
+    tk = [[0, 1, 3], [4], [0, 1, 5, 3], [6, 4], [0, 1, 7, 3], [12, 0], [0, 1, 9, 3], [7, 4]]
+    cs8 = [token_sinifi(t, kod) for t in tk]
+    c08 = Counter(zip(cs8[:-1], cs8[1:]))
+    gecerli = sorted(pmt for pmt in permutations(range(8))
+                     if cs8[pmt[0]] == cs8[0] and Counter(zip([cs8[i] for i in pmt][:-1], [cs8[i] for i in pmt][1:])) == c08)
+    gs = set(gecerli)
+    ps, gecersiz, gorulen = [], 0, []
+    for t in range(1, 5):
+        rr = np.random.default_rng([TOHUM_A1, 5, 2, t])
+        say = Counter(tuple(token_permutasyonu(tk, rr, "komsu_sinif", False, kod).tolist()) for _ in range(30000))
+        gecersiz += sum(v for k_, v in say.items() if k_ not in gs)
+        gorulen.append(len(say))
+        ps.append(round(float(chisquare(np.array([say.get(k_, 0) for k_ in gecerli])).pvalue), 4))
+    return {"s31_dejenere_kosulamadi_dogru": bool(ok_z4), "s31_dejenere_ayrinti": k1,
+            "s31_komsu_sinif_coklu_tohum_ki_kare_p": ps, "s31_komsu_sinif_coklu_tohum_gorulen": gorulen,
+            "s31_komsu_sinif_coklu_tohum_gecersiz": int(gecersiz),
+            "s31_komsu_sinif_coklu_tohum_gecer_p_ust_0_001": bool(gecersiz == 0 and all(g == len(gecerli) for g in gorulen)
+                                                                and all(p_ > 0.001 for p_ in ps))}
+
+
 def arg(ad, vars_):
     return sys.argv[sys.argv.index(ad) + 1] if ad in sys.argv else vars_
 
@@ -621,7 +672,7 @@ if __name__ == "__main__":
     if os.environ.get("PYTHONHASHSEED") != "0":
         sys.exit("PYTHONHASHSEED=0 gerekli")
     if "--kuran" in sys.argv:
-        sys.exit("DURDU: Kur'an kipi kapalı (ön-kayıt sürüm 3, DONDURULMADI, AÇIK-10 / AÇIK-11 seçilmedi; md. 71c, 79, 58c, 106a, 107).")
+        sys.exit("DURDU: Kur'an kipi kapalı (ön-kayıt sürüm 3.1, DONDURULMADI, AÇIK-10 / AÇIK-11 seçilmedi; md. 71c, 79, 58c, 106a, 107).")
     if "--oz-sinama" in sys.argv:
         oz_sinama(); sys.exit()
     if "--sentetik" not in sys.argv:
