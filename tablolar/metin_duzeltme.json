@@ -1,12 +1,14 @@
 {
  "ad": "Metin tabanı düzeltme katmanı (ar_saf üstü)",
- "surum": 1,
- "tarih": "2026-12-07",
+ "surum": 2,
+ "tarih": "2026-12-08",
  "hazirlayan": "metin_tarihci",
  "kararlar": [
   "md. 83",
   "md. 83a",
-  "md. 83b"
+  "md. 83b",
+  "md. 86",
+  "md. 87a"
  ],
  "dayanak": "notlar/KMT2_metin_tarihci_degerlendirme.md (02159fd); notlar/KMT2_tanzil_karsilastirma.md (8e01a7e)",
  "durum": "md. 83 / 83a ile onaylı kural; dosya bu kuralın çıktısını sabitler. Kural yeniden uygulanınca K1 kayıtları birebir çıkmalı (betikler/metin_taban.py --denetim (v)).",
@@ -56,10 +58,10 @@
   },
   {
    "id": "K2",
-   "md": "md. 83a",
-   "ad": "12:39 / 12:41 يَـٰصَـٰحِبَىِ dişsiz ana, dişli kol",
-   "tanim": "Ana kol: ayetin 1. U+0020 tokenı Tanzil Uthmani 1.1'deki biçimle (kod noktası aynen) değiştirilir; öteki tokenlar ar_saf'tan aynen. Dişli kol: ar_saf (eski biçim) aynen.",
-   "kodlama_notu": "Tanzil biçimi tatvîl + hançerî elif (U+0640 U+0670) kullanır; ar_saf'ın öteki صَٰحِ yerleri tatvîlsiz (U+0635 U+064E U+0670). Rasm-2 ve iskelette fark yok (U+0640 atılır); yalnız kod noktası / hareke düzeyi ölçülerde iki tatvîl fazladır. Karar metni (md. 83a) Tanzil biçimini andığı için aynen alındı."
+   "md": "md. 83a; md. 86",
+   "ad": "12:39 / 12:41 يَٰصَٰحِبَىِ dişsiz ana (proje kodlaması, md. 86), dişli kol",
+   "tanim": "Ana kol: ayetin 1. U+0020 tokenı Tanzil Uthmani 1.1'deki dişsiz biçimin proje kodlamasıdır (md. 86): Tanzil tokenından U+0640 tatvîller düşülür, başka kod noktası değişmez. Öteki tokenlar ar_saf'tan aynen. Dişli kol: ar_saf (eski biçim) aynen.",
+   "kodlama_notu": "KAPANDI (md. 86; md. 87a teyit; denetim rapor_evre0.md C-A1): surum 1'deki Tanzil kodlaması (U+0640 U+0670, iki tatvîl) ar_saf'ın öteki صَٰحِ yerleriyle (U+0635 U+064E U+0670) tutarsızdı. surum 2'de tatvîlsiz. Ana kolda U+0640 U+0670 dizisi 0. Rasm-2, iskelet ve ritim değişmez; kod noktası sayan ölçüler (harf, bits) 12:39 / 12:41'de surum 1'e göre değişir. Tanzil biçimi kayıtlarda tanik_token alanında durur."
   }
  ],
  "bilinen_sinirlar": [
@@ -156,16 +158,18 @@
   {
    "ayet": "12:39",
    "kural": "K2",
-   "md": "md. 83a",
+   "md": "md. 83a; md. 86",
    "eski_ar_saf_sha256": "12b05aa31d3d15cec79529fde61599337db97055adf6b7463f281cb17bb44455",
-   "yeni_metin": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌۭ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
-   "yeni_sha256": "ee3d7e4b8eb26a9349a4ae566ac320bfbdf2a318d292b4f8e36d90f614de4a19",
+   "yeni_metin": "يَٰصَٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌۭ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
+   "yeni_sha256": "2ebde9b84f5bd7341338ed4f96276377e39ad08c4a3589cd379aaf00027e3c2b",
    "token_sira": 1,
    "eski_token": "يَٰصَىٰحِبَىِ",
-   "yeni_token": "يَـٰصَـٰحِبَىِ",
+   "yeni_token": "يَٰصَٰحِبَىِ",
    "eski_token_kod": "064A 064E 0670 0635 064E 0649 0670 062D 0650 0628 064E 0649 0650",
-   "yeni_token_kod": "064A 064E 0640 0670 0635 064E 0640 0670 062D 0650 0628 064E 0649 0650",
-   "kaynak": "Tanzil Uthmani 1.1 (tanık), yalnız 1. token; ayetin öteki tokenları ar_saf'tan aynen",
+   "yeni_token_kod": "064A 064E 0670 0635 064E 0670 062D 0650 0628 064E 0649 0650",
+   "tanik_token": "يَـٰصَـٰحِبَىِ",
+   "tanik_token_kod": "064A 064E 0640 0670 0635 064E 0640 0670 062D 0650 0628 064E 0649 0650",
+   "kaynak": "Tanzil Uthmani 1.1 (tanık) 1. tokenın dişsiz biçimi alındı; md. 86 ile proje kodlamasına çevrildi (iki U+0640 tatvîl düşürüldü, U+0670 doğrudan harfe bağlı; ar_saf'ın öteki صَٰحِب yerleriyle aynı kodlama). Ayetin öteki tokenları ar_saf'tan aynen.",
    "etiket": "tek dış kaynak + iç tutarlılık (صاحب'ın öteki 7 yeri iki metinde de dişsiz); KFGQPC görülmedi",
    "rasm2_degisir": true,
    "kollar": {
@@ -179,16 +183,18 @@
   {
    "ayet": "12:41",
    "kural": "K2",
-   "md": "md. 83a",
+   "md": "md. 83a; md. 86",
    "eski_ar_saf_sha256": "1fa43b07ba60913cc039be98070b7ca3f1379cc60a99d6e013fab41cb02d723c",
-   "yeni_metin": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ أَمَّآ أَحَدُكُمَا فَيَسْقِى رَبَّهُۥ خَمْرًۭا ۖ وَأَمَّا ٱلْءَاخَرُ فَيُصْلَبُ فَتَأْكُلُ ٱلطَّيْرُ مِن رَّأْسِهِۦ ۚ قُضِىَ ٱلْأَمْرُ ٱلَّذِى فِيهِ تَسْتَفْتِيَانِ",
-   "yeni_sha256": "2d1359668631aa3825ff5fa3762dafb3ead3c09161e8efe26aeec2e6e464f97a",
+   "yeni_metin": "يَٰصَٰحِبَىِ ٱلسِّجْنِ أَمَّآ أَحَدُكُمَا فَيَسْقِى رَبَّهُۥ خَمْرًۭا ۖ وَأَمَّا ٱلْءَاخَرُ فَيُصْلَبُ فَتَأْكُلُ ٱلطَّيْرُ مِن رَّأْسِهِۦ ۚ قُضِىَ ٱلْأَمْرُ ٱلَّذِى فِيهِ تَسْتَفْتِيَانِ",
+   "yeni_sha256": "0e48f55cfc3d71db356116d71b106a2689e98583d19fffb8c710c540473b4bc4",
    "token_sira": 1,
    "eski_token": "يَٰصَىٰحِبَىِ",
-   "yeni_token": "يَـٰصَـٰحِبَىِ",
+   "yeni_token": "يَٰصَٰحِبَىِ",
    "eski_token_kod": "064A 064E 0670 0635 064E 0649 0670 062D 0650 0628 064E 0649 0650",
-   "yeni_token_kod": "064A 064E 0640 0670 0635 064E 0640 0670 062D 0650 0628 064E 0649 0650",
-   "kaynak": "Tanzil Uthmani 1.1 (tanık), yalnız 1. token; ayetin öteki tokenları ar_saf'tan aynen",
+   "yeni_token_kod": "064A 064E 0670 0635 064E 0670 062D 0650 0628 064E 0649 0650",
+   "tanik_token": "يَـٰصَـٰحِبَىِ",
+   "tanik_token_kod": "064A 064E 0640 0670 0635 064E 0640 0670 062D 0650 0628 064E 0649 0650",
+   "kaynak": "Tanzil Uthmani 1.1 (tanık) 1. tokenın dişsiz biçimi alındı; md. 86 ile proje kodlamasına çevrildi (iki U+0640 tatvîl düşürüldü, U+0670 doğrudan harfe bağlı; ar_saf'ın öteki صَٰحِب yerleriyle aynı kodlama). Ayetin öteki tokenları ar_saf'tan aynen.",
    "etiket": "tek dış kaynak + iç tutarlılık (صاحب'ın öteki 7 yeri iki metinde de dişsiz); KFGQPC görülmedi",
    "rasm2_degisir": true,
    "kollar": {
