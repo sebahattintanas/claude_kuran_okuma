@@ -32,3 +32,14 @@ Dizi: ٱلْفُقَرَآءِ, ٱلْمَسَٰكِينِ, ٱلْعَٰمِلِ
 ## Yöneticiye
 - Ön-kayıt §9.2 K7 ve parmak izi tablosu hâlâ eski betik / taslak SHA'larını gösteriyor. Z-4 ile birlikte kriptolog günceller.
 - Denetçinin yeniden sınaması: yalnız Z-1…Z-3, md. 117 farkı ve yeni SHA'lar.
+
+## Ek — denetim K7-2 sonrası (k7-1.1, 2026-12-09)
+- **Düzeltme (Z-5):** Yukarıdaki "لَهُمْ، بِهِ de sayılır" iddiası k7-1.0 kodu için **yanlıştı**. Morph, ön ek biçimli harfte zamiri SUFF'suz `PRON` olarak etiketliyor ve kod `SUFF` arıyordu.
+  Kod metne uyduruldu: `zamir_ekli_harf()` artık bir P segmenti ve yalnız PRON segmentleri arıyor. Liste 68 ve kimlik özeti 52b0cfbc… değişmedi (betikte assert var).
+  68 kaydın alanları taslak/k7-1.0 ile aynı. Bilgi: N ≥ 3 sayısı 182'den 183'e çıktı (Ö-9).
+- **Z-6:** `durum` alanı "donma adayı (k7-1.1); donmuş sayılması yalnız KARARLAR'daki dondurma kararı ve ön-kayıt parmak izindeki SHA ile olur". Yeni alan `dondurma: null`.
+  `secilmeyen_secenekler` alanı taslağa kalıcı kaynakla atıf yapıyor: git 9f3cbe78, `tablolar/aile3_k7_liste_TASLAK.json`, tam SHA256 fc097bb3….
+- **Ö-2:** `SINIR` 66:4'te وَجِبْرِيلُ yerine morph 66:4:15:2 biçimi جِبْرِيلُ yazıldı (kopya). `SINIR` ve `OLCUT_METNI` içindeki Arapça dizelerin yalnız örnek olduğu, mantıkta kullanılmadığı yorumla belirtildi.
+- **Ö-7:** Ölçüt [6]'ya şu eklendi: kasem vâvlı kelime dizinin içinde keser, dizi başı olabilir. **Ö-8:** `SINIR`'a 9:60 eklendi.
+- **SHA256:** betik 6cf26bad9d9b772832c2b460e0c3dbc63dee80afa96546ce164ab0691832a84a · `tablolar/aile3_k7_liste.json` 62f1cec604cd26a587aebb8e456ff35fdf68c8cd6d18079a375cc29c7826d2cf.
+  İki koşu bayt eşit: cwd `/tmp` + `PYTHONHASHSEED=0`, cwd `/` + `=987`. Kimlik özeti 52b0cfbc543a6b7a5fad4b7b62fc75092a62248c07ac290260227ac084a3a976.

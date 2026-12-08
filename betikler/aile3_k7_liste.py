@@ -19,7 +19,7 @@ import hashlib, json, os, re, sys, unicodedata
 from collections import OrderedDict, Counter
 
 KOK = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # Ö-3
-SURUM = 'k7-1.0'
+SURUM = 'k7-1.1'
 TARIH = '2026-12-08'
 GIRDILER = ['veri/morph.txt', 'tablolar/morph_duzeltme.json', 'veri/kuran_veri.json', 'tablolar/esma_listesi.json']
 
@@ -123,9 +123,10 @@ def gn(et):
 
 
 def zamir_ekli_harf(segs):
-    """md. 117 geniş okuma: kelime = bir harf-i cer segmenti (etiket P) + yalnız zamir ek(ler)i (PRON|SUFF). عَلَيْهَا، لَهُمْ، بِهِ."""
+    """md. 117 geniş okuma: kelime = bir harf-i cer segmenti (etiket P; ayrı yazılan ya da ب / ل / ك öneki) + yalnız zamir segment(ler)i (PRON).
+    Morph ayrı yazılan harfte zamiri PRON|SUFF (عَلَيْهَا), önek biçiminde PRON (SUFF'suz; لَهُمْ، بِهِ) etiketler; ikisi de sayılır (denetim K7-2 Z-5)."""
     harf = [sg for sg in segs if sg['pos'] == 'P' and sg['et'][0] == 'P']
-    ek = [sg for sg in segs if sg['pos'] == 'N' and 'PRON' in sg['et'] and 'SUFF' in sg['et']]
+    ek = [sg for sg in segs if sg['pos'] == 'N' and 'PRON' in sg['et']]
     return len(harf) == 1 and len(ek) >= 1 and len(harf) + len(ek) == len(segs) and lem(harf[0]['et']) != KASEM_VAV
 
 
@@ -187,7 +188,7 @@ OLCUT_METNI = (
     "(b) dizinin durumunda sıfat sınıfı isim; (c) ayrı yazılmış harf-i cer: eksiz tek kelime (مِن، فِي، عَنِ) ya da yalnız zamir eki taşıyan harf-i cer "
     "(عَلَيْهَا، لَهُمْ، بِهِ — md. 117 geniş okuma; 9:60 bu yüzden içeride). "
     "[5. Öncelik] Bağlaçsız sıfat kuralının (3-iii) şartlarını tutan kelime öğedir, bağımlı sayılmaz (2:125 / 22:26 ٱلرُّكَّعِ ٱلسُّجُودِ iki öğe). "
-    "[6. Kesme] Şunlardan biri diziyi keser: fiil segmenti içeren kelime; kasem vâvı (morph P|PREF|LEM:و) taşıyan kelime; CONJ و / ف önekli olup öğe olamayan kelime "
+    "[6. Kesme] Şunlardan biri diziyi keser: fiil segmenti içeren kelime; kasem vâvı (morph P|PREF|LEM:و) taşıyan kelime (dizinin içinde keser; isim çekirdeği öğe olabiliyorsa dizi başı olabilir); CONJ و / ف önekli olup öğe olamayan kelime "
     "(isim çekirdeği yok ya da durumu farklı); ayrı yazılmış ve kümede olmayan CONJ kelimesi (بَل); art arda iki ayrı bağlaç kelimesi; bağımlı sayısını 2'nin üstüne çıkaracak kelime; "
     "öğe ya da bağımlı olmayan öteki her kelime (zamir, mevsûl, işaret ismi, olumsuzluk / istisna / öteki edatlar, durumu farklı ve sıfat olmayan isim). "
     "[7. Karar] Dizi ayetin her olası başlangıç öğesinden aranır ve ayet sınırını geçmez; ayetin en uzun dizisi en az 4 öğeyse ayetin tamamı liste ayetidir "
@@ -310,14 +311,17 @@ assert len(dar) == 67, len(dar)
 assert set(dar) <= set(kimlikler), sorted(set(dar) - set(kimlikler))
 assert sorted(set(kimlikler) - set(dar)) == ['9:60'], sorted(set(kimlikler) - set(dar))
 assert len(kimlikler) == 68 == len(set(kimlikler))
+BEKLENEN_OZET = '52b0cfbc543a6b7a5fad4b7b62fc75092a62248c07ac290260227ac084a3a976'   # k7-1.0 listesi (denetim K7-2: Z-5 listeyi değiştirmemeli)
 
 esik = OrderedDict((f'N>={k}', sum(1 for v in uzunluk.values() if v >= k)) for k in (3, 4, 5, 6, 8))
 liste_ozeti = hashlib.sha256('\n'.join(kimlikler).encode('utf-8')).hexdigest()
+assert liste_ozeti == BEKLENEN_OZET, liste_ozeti
 
+# SINIR ve OLCUT_METNI içindeki Arapça dizeler yalnız açıklama / örnektir, mantıkta kullanılmaz; kelimeler kuran_veri.json ya da morph.txt biçimlerinden kopyadır.
 SINIR = OrderedDict([
     ('4:75', "سَبِيلِ dizi başı; iki atıf düzeyi karışık; gerçek paralel dizi ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلْوِلْدَٰنِ = 3"),
     ('3:190', "iki ikili (ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ / ٱلَّيْلِ وَٱلنَّهَارِ) ve خَلْقِ … وَٱخْتِلَٰفِ; 4 öğe iki düzeyden"),
-    ('66:4', "وَجِبْرِيلُ'in atfı tartışmalı"),
+    ('66:4', "جِبْرِيلُ (و + جِبْرِيلُ, morph 66:4:15:2 biçimi) atfı tartışmalı"),
     ('24:26', "dört isim cümlesi; isim listesi değil"),
     ('6:99', "وَغَيْرَ öğe sayılıyor"),
     ('6:141', "وَغَيْرَ öğe sayılıyor"),
@@ -329,17 +333,20 @@ SINIR = OrderedDict([
     ('5:3', "eksik sayım: وَمَآ أُهِلَّ diziyi böler (4 sayılır); listeye giriş etkilenmez"),
     ('2:125', "ٱلرُّكَّعِ ٱلسُّجُودِ bağlaçsız iki öğe (ٱلسُّجُود morph'ta ADJ); sıfat okumasıyla dizi 3'e iner"),
     ('22:26', "ٱلرُّكَّعِ ٱلسُّجُودِ bağlaçsız iki öğe (ٱلسُّجُود morph'ta ADJ); sıfat okumasıyla dizi 3'e iner"),
+    ('9:60', "öğe sayısı 4: قُلُوبُهُمْ (NOM) diziyi keser; gerçek sayım 8 sınıf; giriş etkilenmez (md. 117 ile giren tek ayet)"),
     ('11:24', "`tur` etiketi 'esmâ' (lemma eşleşmesi) yanlış; temsil dizisi. Girişi etkilemez"),
 ])
 
 cikti = OrderedDict([
     ('_meta', OrderedDict([
         ('ad', 'Aile 3 Aşama 1 — K7 liste ayetleri'),
-        ('durum', 'dondurmaya hazır — denetim bekliyor (DONDURULMADI)'),
+        ('durum', 'donma adayı (k7-1.1). Donmuş sayılması yalnız KARARLAR\'daki dondurma kararı ve ön-kayıt parmak izindeki bu dosyanın SHA256\'sı ile olur; bu alan dondurmadan sonra da değişmez.'),
+        ('dondurma', None),
+        ('dondurma_notu', 'null = dondurma kararı yok. Dondurma kaydı (KARARLAR md. no, tarih, parmak izi) yönetici / kullanıcı kararıyla ön-kayıtta tutulur; bu dosya değiştirilmez.'),
         ('surum', SURUM), ('tarih', TARIH),
         ('secim', 'b + md. 117 geniş okuma (kullanıcı)'),
         ('kullanici_sozu', OrderedDict([('md. 116', '(b) Orta — 67 ayet'), ('md. 117', '(b) Geniş okuma — 68 ayet')])),
-        ('dayanak', 'ONKAYIT_aile3_asama1.md §9.1 madde 3, §9.2 K7; KARARLAR md. 111, md. 116, md. 117; denetim rapor_aile3_k7_1.md (Z-1…Z-3, Ö-1, Ö-3, Ö-4)'),
+        ('dayanak', 'ONKAYIT_aile3_asama1.md §9.1 madde 3, §9.2 K7; KARARLAR md. 111, md. 116, md. 117; denetim rapor_aile3_k7_1.md (Z-1…Z-3, Ö-1, Ö-3, Ö-4), rapor_aile3_k7_2.md (Z-5, Z-6, Ö-2, Ö-7, Ö-8)'),
         ('uretici', 'betikler/aile3_k7_liste.py (dilbilimci)'),
         ('betik_sha256', sha(os.path.abspath(__file__))),
         ('girdi_sha256', OrderedDict((g, sha(f'{KOK}/{g}')) for g in GIRDILER)),
@@ -364,7 +371,7 @@ cikti = OrderedDict([
         ('tur_dagilimi', dict(sorted(Counter(r['tur'] for r in kayit).items()))),
         ('bilinen_sinir_vakalari', SINIR),
         ('secilmeyen_secenekler', "seçilmedi, md. 116 — kol okumaz: (a) dar, 24 ayet; (c) geniş + yemin dizileri, 113 ayet. "
-                                  "Bu dosyada yok; taslak-1 (tablolar/aile3_k7_liste_TASLAK.json, fc097bb3…) içinde kayıtlı."),
+                                  "Bu dosyada yok; kalıcı kaynak: git 9f3cbe78, tablolar/aile3_k7_liste_TASLAK.json, SHA256 fc097bb315cd4f545be4b1e3e2bc0f595abf655b6baf39f89cc199579f131a51 (taslak-1)."),
         ('not', 'Ayet bütünüyle çıkarılır (§9.2 ortak kural 2: kesimli kol). oge_sayisi / gerekce / ornek_ar bilgi alanlarıdır.'),
     ])),
     ('liste', kayit),
