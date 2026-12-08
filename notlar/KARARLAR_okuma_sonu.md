@@ -1658,3 +1658,6 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       ayrıca gelir); eski tanım "harf_ham" adıyla kalır · (c) iki tanım iki kol. Örnek 8:1. Harfe dayalı alanlar (bits, sesli, fHz, p0110, ebced, mod19, harf_top, satir_*)
       bu tanımı izler; ayrıntı kuralı gelmeden K-U1 katmanında harf ailesi üretilmez.
     - Sıradaki tur: K-U3 (standart_arapca 13 ayet), Saffât kıraat taslağının kayda girişi, i'râb tartışmalı 9 vaka.
+    - Uygulama notu (89a): `morph_duzeltme.json` 30 → 276 kayıt (SHA 67fb51c6… → 06577655…; `betikler/onarim_md89/irab_uygula.py`; denetim `rapor_md89a.md` GEÇER).
+      K-3 / H1-k2 koşusu (md. 75) 30 kayıtlık katmanla alındı; `k3_parmak.json` eski SHA'yı taşır, yeniden üretim git geçmişindeki dosyayla yapılır.
+      `aktor_tablosu.json` ve defter üst katmanı okumuyor: rol / i'râb alanları eski kalır (72 rol çifti, 221 ayet) — ayrı karar.

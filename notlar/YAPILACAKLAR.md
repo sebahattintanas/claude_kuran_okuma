@@ -8718,3 +8718,10 @@ Beş sûre, 23 ayet, beş tek blok. Yeni kök 6 (جيد, مسد, صمد, كفأ,
 - N-2: `betikler/onarim_md86/md86_uygula.py` tek seferliktir (yeniden koşuda assert'te durur, yazmaz); docstring'e eklenmeli.
 - md. 87c: `zaman_of()` / `varlik_katalog` hataları bilinen sınır; 23 sınıflanmamış anahtar_denetim BOZUK'u için denetçi sınıflama turu.
 - md. 87b: en-Neşr PDF + sayfa numaralı dijital metin kullanıcıdan bekleniyor (baskı künyesi dahil).
+
+## AÇIK — md. 89a sonrası (2026-12-08; `rapor_md89a.md` GEÇER)
+- C-1 (Seviye 1 araç onarımı): `o7_morph_duzeltme.py` yeniden koşulursa 246 kaydı siler; "ek_md89a varsa DUR" koruması ya da salt okur yapılması.
+- N-2 (karar konusu): aktör tablosu (aktor.py / aktor2.py) ve defter (defter2.py) `morph_duzeltme` üst katmanını okumuyor; Okuma 2'de bu alanlar kullanılmadan önce üreticiler katmanı okumalı ve yeniden üretilmeli.
+- Okuyucu sitesi (`sunum/okuyucu/uret.py`) yeni katmanla yeniden üretilmeli.
+- 9 tartışmalı i'râb vakası (`IRAB_UYGULAMA_md89.md` §5): 5'inde eğilim değişiklik; 10:61, 11:71, 58:7 kıraat notları metin tarihçiye.
+- md. 89c: harf ayrıntı kuralı kartları (`HARF_TANIMI_taslak.md`, Kart A/B/C) kullanıcıya.
