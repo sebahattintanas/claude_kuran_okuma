@@ -172,11 +172,11 @@ footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-to
 {
 const KAT={okuma2:"Okuma 2",dil:"Dil borçları",metin:"Metin tabanı",aile3:"Aile 3",u08:"U08 / mukattaa",krip:"Kriptolog",test:"Ön-kayıtlı testler",arac:"Araç ve kayıt",korpus:"Kontrol korpusu",arayuz:"Arayüz"};
 const HAT=[
- {id:"s1",k:"metin",t:"12:39/41 tatvîlsiz kodlamanın uygulanması",p:"metin_duzeltme K2, aile3_parmak_2, taban künyesi yenilenir; denetim (md. 86)",lv:"Seviye 1 (karar alındı)"},
  {id:"s2",k:"metin",t:"en-Neşr dosyalarının yüklenmesi",p:"PDF + sayfa numaralı dijital metin; baskı künyesi sizden (md. 87b)",lv:"Sizden dosya"},
  {id:"s3",k:"dil",t:"İ'râb düzeltmesi kararı",p:"246 kesin (968: 162, 1038: 84) + 9 tartışmalı; morph_duzeltme'ye mi, ayrı alana mı",lv:"Seviye 3"},
  {id:"s4",k:"metin",t:"Üretici betik kartları K-U1..K-U3",p:"md. 83 sonrası alanlar yeniden üretilsin mi; harf tanımı; standart_arapca 13 ayet",lv:"Seviye 3"},
  {id:"s5",k:"arac",t:"anahtar_denetim onarımı ve yeni taban",p:"4 yanlış pozitif kuralı; yeni dosyaların 45 yanlış pozitifi belgelenir",lv:"Seviye 1"},
+ {id:"s8",k:"arac",t:"23 sınıflanmamış denetim hatası",p:"denetçi sınıflama turu (md. 87c)",lv:"Seviye 1"},
  {id:"s6",k:"okuma2",t:"Evre 1: şema ve kod kitabı",p:"ekip masası tur 2 → ön-kayıt → dondurma",lv:"Seviye 2–3"},
  {id:"s7",k:"okuma2",t:"Evre 2: pilot sûre 37 Saffât",p:"iki kör okuyucu + denetçi; sûre sonu sade özet",lv:"Seviye 2"}];
 const BEK=[
@@ -193,6 +193,7 @@ const BEK=[
  {id:"b11",k:"arayuz",t:"Arayüz (kuran_okuma.html)",p:"fizikçi mercek metinleri kayıp; rozet kapsamı genişletilecek (A4)."},
  {id:"b12",k:"arayuz",t:"Ses / anlatım kolu",p:"Türkçe meal anlatımı, ses sentezi — ertelendi (A3)."},{id:"b13",k:"metin",t:"Diyanet meali (karşılaştırma kolu)",p:"Dış kaynak; dosya gerekirse sizden (md. 85b)."},{id:"b14",k:"aile3",t:"Aile 3 Aşama 1 ön-kaydı ve koşusu",p:"yalnız T3; 0,80 eşiği önceden; vekil boyu eşit (md. 78)."},{id:"b15",k:"u08",t:"Mukattaa tam denetimi",p:"tasarım → koşu → U08 resmî kapanışı."},{id:"b16",k:"krip",t:"K-4 ve K-5 kartları",p:"kriptolog olgunlaştırır."},{id:"b17",k:"dil",t:"İ'râb ek gözlemleri (aday)",p:"-ات damme GEN 12 token; elif-i maksûreli adlar (مُوسَى) taranamadı; defter2 ACC sayımı edatları da sayıyor."},{id:"b18",k:"korpus",t:"Kontrol korpusu",p:"Kur'an'a özgülük için şart (md. 53d)."}];
 const BIT=[
+ {id:"d13",k:"metin",t:"md. 86 uygulandı",p:"12:39/41 ana kol tatvîlsiz; rasm-2 / iskelet SHA'ları aynı, ana metin SHA 9d071b4b…. Denetim GEÇER.",m:"md. 86"},
  {id:"d12",k:"metin",t:"Sabah kararları",p:"Tatvîlsiz kodlama; kıraat için en-Neşr; eski hatalar bilinen sınır + sınıflama; Evre 0-B/C main'e alındı.",m:"md. 86–87"},
  {id:"d8",k:"metin",t:"Evre 0-A: md. 83 uygulaması",p:"metin_duzeltme.json, metin_taban.py, aile3_parmak_2, taban künyesi. Denetim GEÇER (33ac302).",m:"md. 83"},
  {id:"d9",k:"metin",t:"Evre 0-B: üretici betikler",p:"11 betik; 10 alan 6236/6236, harf 6227, sesli 6232, fHz 6226 (farklar standart_arapca ayetlerinde). Denetim GEÇER; dalda.",m:"md. 84"},
