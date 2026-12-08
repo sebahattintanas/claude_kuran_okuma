@@ -1758,3 +1758,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       dayalı olacak şekilde"; bu madde o sözün yorumunu kullanıcının onayıyla bağlar.
     - **(c) Q-17 kontrol parçası için yazım kolu (metin tabanı) — kullanıcı: "(a) Ana + kontrolde imlâî kol".** Seçenekler: (a) Okuma 2 rasm + hareke; kontrol turunda
       Kur'an örneklemi kontrol metniyle aynı imlâî-harekesiz-vakıfsız biçimde yeniden okunur · (b) yalnız rasm · (c) ortak imlâî kol şimdi (dış kaynak). Örnek 2:5.
+
+98. **Tur 7 kartları — kuyruk "sabah 6".**
+    - **(a) Q-10 uç kaydının zamanı (Seviye 2, tanım) — kullanıcı: "(a) Ayette, kural + onay".** Seçenekler: (a) ayette kural işaret gösterir, okuyucu onaylar; sûre
+      sonunda yalnız aynı kutup birleştirilir; kutuplar iki ayete yayılıyorsa uç ikinci kutbun ayetinde; reddedilen kural işaretleri ve kuralın işaretlemediği
+      `bulus: okuma` uçları ayrı sayılır · (b) yalnız ayette, elle · (c) yalnız sûre sonunda. Örnek 3:106.
+    - **(b) Q-12 🜂 tetik kapsamı (Seviye 2; dondurma ayrıca Seviye 3) — kullanıcı: "(a) A1–A4 ad lemmaları".** Seçenekler: (a) A1–A4 ad lemmaları (gök, yer, gök cismi,
+      gece / gündüz, zaman birimi), fiiller yalnız eşlikçi; dizgeler envanter anahtarlarına bağlı (NFC); `tetik_gecerli` {kozmik, kozmik-mecaz, anlam dışı, belirsiz};
+      pilottan sonra `kacirilan` verisiyle (b) yeni ön-kayıtla yeniden sorulur · (b) + ışık ve atmosfer · (c) kök düzeyi. Örnek 14:46.
+    - **(c) Q-26 tetik listesinin 37'yi görmemiş ajanla yeniden kurulması (Seviye 3, yeni ajan görevi) — kullanıcı: "(a) Bağımsız ajan kurar".** Seçenekler: (a) 37'yi
+      görmemiş, yalıtılmış belleksiz ajan (md. 96a/b) sınıf ölçütü + sıklıksız lemma listesinden listeyi yeniden kurar, diff raporlanır · (b) kozmolog beyanı yeter.
+      Q-27 bu koşunun sonucundan sonra sorulur.

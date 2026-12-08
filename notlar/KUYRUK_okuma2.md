@@ -97,7 +97,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Bir kavramın başka sûrelerdeki tanımları okuyucunun hafızasından değil, o kelimenin bütün geçişlerini listeleyen donmuş bir listeden gelir; bu liste okuma bitip kayıt mühürlendikten sonra, adressiz ve karışık sırayla verilir.
 - **Örnek (2:177):** لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ … وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ — "İyilik yüzlerinizi … çevirmeniz değildir; iyilik, … iman edenin (yoludur)." بِرّ (iyilik) burada ayet içinde tanımlanır; başka sûrelerdeki geçişleri (a)'da ikinci paketle gelir [DB2 B].
 
-## Q-10 — Uç kaydının zamanı · Seviye 2 (tek tek)
+## Q-10 — Uç kaydının zamanı · Seviye 2 (tek tek) · **KARAR: md. 98a (kullanıcı: "(a) Ayette, kural + onay")**
 - (a) Ayette kural işaret gösterir, okuyucu onaylar; sûre sonunda yalnız aynı kutup birleştirilir · (b) Yalnız ayette, elle, kural adayı olmadan · (c) Yalnız sûre sonunda, okuyucu sûreyi bitirince, kenar girdisi olmadan [KR4 §10-8: KR2 E1 özgün yazımı, kenar ifadesi çıkarılmış].
 - Tur 4: dilbilimci DB2 B6'yı ("uç kaydı sûre sonunda karşıt kenarlardan çıkar") **açıkça geri çekti**; çakışma kapandı [DB4 §1]. (a)'ya ekler: kutuplar iki ayete yayılıyorsa uç ikinci kutbun ayetinde yazılır; reddedilen kural işaretleri ve kuralın işaretlemediği `bulus: okuma` uçları ayrı sayılır [DB4 §1].
 - Eğilim: (a) [KR4; DB4]. "(b) tekrarlanabilir değil. (c)'de ayetteki dil bağlamı kaybolur ve uç hafızadan yazılır." [DB4 §1]
@@ -111,7 +111,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** "Testlerde önceden sabitlenmiş ±3 ayet esas alınır. Okuyucunun çizdiği sınır ve ±1 / ±5 yalnız sağlama içindir." [MA4 §3]
 - **Örnek (4:143):** مُّذَبْذَبِينَ بَيْنَ ذَٰلِكَ لَآ إِلَىٰ هَٰٓؤُلَآءِ وَلَآ إِلَىٰ هَٰٓؤُلَآءِ — "İkisi arasında bocalayan; ne bunlara ne onlara." İki kutup pencere içindeki bağlamdan bağlanır [KR2 B].
 
-## Q-12 — 🜂 Tetik kapsamı · Seviye 2 (dondurma Seviye 3)
+## Q-12 — 🜂 Tetik kapsamı · Seviye 2 (dondurma Seviye 3) · **KARAR: md. 98b (kullanıcı: "(a) A1–A4 ad lemmaları")**
 - (a) A1–A4 ad lemmaları; fiiller yalnız eşlikçi [KZ2 F1(a)] · (b) (a) + ışık ve atmosfer sınıfları [KZ2 F1(b)] · (c) Kök düzeyi [KZ2 F1(c)].
 - Tur 3: dizgeler envanter anahtarlarına bağlı (NFC); 6:1'deki ışık lemmaları (ٱلظُّلُمَٰت / ٱلنُّور) bilerek dışarıda, uç kaydında yine görünür [KZ3 §5.7]. `tetik_gecerli` {kozmik, kozmik-mecaz, anlam dışı, belirsiz} [KZ3 §3]. Yeniden kurma denetimi: Q-26.
 - Eğilim: (a). "Pilottan sonra `kacirilan` verisiyle (b) yeni ön-kayıtla yeniden sorulur." [KZ2 F1]
@@ -203,7 +203,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Okuyucuyu sınayacağımız "bilinen hatalar" listesinin kendisi de körce bir kez daha denetlenir; yoksa ölçüt yanlış olabilir.
 - **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ … — mübtedâ / haber tahlili; kör ajan aynı tahlile ulaşıyor mu [DB2 A].
 
-## Q-26 — 🜂 tetik listesinin 37'yi görmemiş bir ajanla yeniden kurulması · **Seviye 3** (yeni ajan görevi; Q-25 ve Q-19 (d) ile aynı gerekçe, DNy Y-5)
+## Q-26 — 🜂 tetik listesinin 37'yi görmemiş bir ajanla yeniden kurulması · **Seviye 3** (yeni ajan görevi; Q-25 ve Q-19 (d) ile aynı gerekçe, DNy Y-5) · **KARAR: md. 98c (kullanıcı: "(a) Bağımsız ajan kurar")**
 - (a) 37'yi görmemiş bir ajan aynı sınıf ölçütünden listeyi yeniden kurar, diff raporlanır [DN3 N-1]; ajan yalıtılmış, izin listesi: sınıf ölçütü + sıklıksız lemma listesi [DN5 Y-3] · (b) Kozmologun beyanı yeter: "liste sınıf ölçütünden kuruldu, 37'nin ayetlerinden değil", açık kayda yazılır [KZ2 A].
 - Eğilim: (a) (yönetici önerisi; KZ3 §4 kozmoloğun kendi listesini onaylamaması ilkesiyle uyumlu).
 - **Sade:** Kozmik kelime listesini, pilot sûreyi hiç okumamış biri aynı kuraldan bir kez daha kurar; iki liste farklıysa fark görünür olur.
