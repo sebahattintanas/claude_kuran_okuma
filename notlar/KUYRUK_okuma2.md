@@ -132,14 +132,14 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Kozmologun kartında "fizik okuması" yazmaz; bilimle yalnız ayrı dosyada, okuma kilitlendikten sonra karşılaştırma yapar; kendi listesini okuyucu ya da hakem olarak onaylamaz.
 - **Örnek (21:30):** أَنَّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًۭا فَفَتَقْنَٰهُمَا — "Göklerle yer bitişikti, biz onları ayırdık." فَ'nin zaman mı anlatım mı bildirdiği kodlanmadan "süreç" yazılmaz [KZ2 C].
 
-## Q-15 — Soyağacı meta alanları + "üreticisiz alan şemaya girmez" · Seviye 2 (paket)
+## Q-15 — Soyağacı meta alanları + "üreticisiz alan şemaya girmez" · Seviye 2 (paket) · **KARAR: md. 95 (kullanıcı: "İkisi de (a)")**
 - (a) A tablosu olduğu gibi zorunlu [KD2 F1(a)] · (b) Yalnız `uretim`, `betik_sha`, `sema_surum`, `korluk` zorunlu, öteki isteğe bağlı [KD2 F1(b)] · (c) Meta yok, oturum notu yeter [KD2 F1(c)].
 - Tur 3 ekleri (a)'ya: `morph_sha`, `morph_duzeltme_sha`, `manifest_sha`, `liste_sha{}`, `tohum`; `taban_sha` her satırda; çift alanlar tekleşir [KD3 §3]. `kayit_id`, girdi SHA kod kitabı + talimatı kapsar; "seçici raporlama yok", "test motive eden ayetleri dışlar" [DN3 N-3; MA2 B, E].
 - Eğilim: (a). "Her kaydın kim, neyle, hangi kuralla yazıldığı belli olur; kaybolan betik sorunu tekrar etmez." [KD2 F1]
 - **Sade:** Yukarıdaki alıntı [KD2 F1].
 - **Örnek (12:39):** يَٰصَٰحِبَىِ ٱلسِّجْنِ — "Ey zindan arkadaşlarım." md. 86 kodlaması değişti; satırdaki `taban_sha` hangi metinle okunduğunu gösterir. Kayıt kimliği okuma sırasında opaktır: `ayet:<birim_no>:dil:R2:1` (ör. `ayet:7c2e41:dil:R2:1`; örnek kimlik yönetici yazdı); `12:39` adresi okuma bittikten sonra `ek/adres.jsonl` ile birleşir [KD2 A biçimi; KD3 §5.1; DNy K-2].
 
-## Q-16 — T / E / K etiketi ve yöntem / içerik ayrımı · Seviye 2 (paket)
+## Q-16 — T / E / K etiketi ve yöntem / içerik ayrımı · Seviye 2 (paket) · **KARAR: md. 95 (kullanıcı: "İkisi de (a)")**
 - (a) Her alana `tasinabilirlik`; kavram ve uç alanlarına ek olarak `yontem_sinif` + `icerik_sinif` [KD2 F2(a)] · (b) Yalnız alan düzeyinde tek etiket [KD2 F2(b)] · (c) Etiket kontrol aşamasında verilir [KD2 F2(c)].
 - Tur 3: etiket satıra değil kod kitabı girişine yazılır [KD3 §3]; alan sınıf tablosu [KD3 §2]; B3 tetikleri E, K-SORU K, `anlam_no` K [DB3 §1; KD3 §1]; dış kuram `kuram_kaynagi` {`metin_ici`, `dis_arac`} [DN3 C-8; KD4; DB4 §3]. Tur 4: sınıf kod kitabında üç sütun `yontem_sinif`, `icerik_sinif`, `deger_sinif` (değer düzeyinde K, ör. `konusan: Allah`); satır yalnız `kodkitabi_surum` taşır; 🜂 listesi yöntem T / içerik E [KD4 §10-4].
 - Eğilim: (a). "Kur'an'a özgü sözlükle kurulan bir sonuç sonradan 'Kur'an'a özgü bulgu' diye sunulamaz." [KD2 F2]

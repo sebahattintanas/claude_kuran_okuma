@@ -1723,3 +1723,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kayıtlar SHA ile kilit → `uzak_hafiza.jsonl` mühürlenir → paket 2 + `manifest2.json` (opak kimlik, karışık sıra, tek ayet bağlamı, pilot içi geçişler girmez);
       alt seçenek (a1) lemma kümesi okuyucudan bağımsız (pilotta B3 kalıp tetiği almış içerik lemmaları; iki okuyucuya aynı paket) / (a2) okuyucunun işaretledikleri ·
       (b) okurken serbest · (c) tutulmasın. Örnek 2:177 بِرّ.
+
+95. **Tur 4 — Seviye 2 toplu paket, kuyruk "sabah 3": Q-15 + Q-16 — kullanıcı: "İkisi de (a)".**
+    - **Q-15 soyağacı meta alanları + "üreticisiz alan şemaya girmez":** (a) tam tablo zorunlu (+ `morph_sha`, `morph_duzeltme_sha`, `manifest_sha`, `liste_sha{}`, `tohum`;
+      `taban_sha` her satırda; çift alanlar tekleşir; `kayit_id`; girdi SHA kod kitabı + talimatı kapsar) · (b) yalnız `uretim`, `betik_sha`, `sema_surum`, `korluk`
+      zorunlu · (c) meta yok. Örnek 12:39.
+    - **Q-16 T / E / K etiketi ve yöntem / içerik ayrımı:** (a) her alana `tasinabilirlik`; kavram ve uç alanlarına `yontem_sinif` + `icerik_sinif` (kod kitabında üç
+      sütun, `deger_sinif` dahil; satır yalnız `kodkitabi_surum` taşır; `kuram_kaynagi` {`metin_ici`, `dis_arac`}) · (b) alan düzeyinde tek etiket · (c) etiket kontrol
+      aşamasında. Örnek 59:20.
