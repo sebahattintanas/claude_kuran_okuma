@@ -1888,3 +1888,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(b) Kart 7, AÇIK-6 harf zinciri null modeli (Seviye 2) — kullanıcı: "(a) Tek model".** Seçenekler: (a) Markov-2, bütün ana akışın sûre içi üçlülerinden tek model ·
       (b) sûre başına model · (c) Markov-3. Örnek yok. Kriptolog ve matematikçi (a). Kapının heterojen koşulları (6, 7) bu seçimi sınar; kapı sonrası model değişikliği sapmadır (§14).
     - Not: iki kart, md. 109 sonrası matematikçi / denetçi görüşü yazılmadan soruldu (seçenekler sürüm 1.1'den beri değişmedi; sürüm 3.2 metni yönetici tarafından okundu).
+
+111. **Aile 3 Aşama 1 Tur 3 — Kart 6, AÇIK-4 ayrıştırma kolları (Seviye 2; ön-kayıt sürüm 3.3, 28ca1aa6; denetim `rapor_aile3_asama1_5.md`: Z-5 Sade düzeltmesiyle gidebilir —
+    soruda düzeltilmiş Sade kullanıldı) — kullanıcı: "(b) Kafiye yerinde tutularak".** Seçenekler: (a) K5 nakarat çıkarılmış + K6′ ayet son sözcükleri çıkarılmış + K7 liste
+    çıkarılmış (ayrı deneme sınavı yok) · (b) K5 + K6 (sürüm 3.2 / 3.3 §9.2 tanımı: sözcük tarafında ayet son sözcüğü yerinde, öteki sözcükler kendi ayeti içinde komşu sınıf
+    korunarak; harf zinciri tarafında ayet harf boyu + son 2 harf sabit, gövde köprüyle) + K7; K6 kol kapısı D3v (kısa ayet rejimli) · (c) kol yok. Örnek 55:13, 37:1–2.
+    Kriptolog ve matematikçi (a); denetçi tercihsiz. **Kayıtta açık uyarı (kartta söylendi):** matematikçi (kart 5) (b)'deki K6'nın karşılaştırma metinlerinin çoğu ayette gerçeğin
+    hemen hemen aynısı olacağını ve gücünün ≈ 0 olacağını gerekçelendirdi (aritmetik; Kur'an'da ölçülmedi): K6 hemen her durumda "ayırt edilemedi" der, "hepsi geçti" satırına K6 ile
+    ulaşmak çok zordur ve K6'nın "ayırt edilemedi" sonucu açıklama kanıtı sayılmaz (§9.2). Kafiyeyi yerinde tutup gücü artıran K6-BC (Besag–Clifford MCMC) seçenek değildi; istenirse ayrı kart.
+    **Sonuç (yönetici):** geri çekilme kuralı (K7 listesi yoksa K5 + K6) ve K6 kol kapısı (D3v; düşerse yalnız K6 düşer) ön-kayda girer; dondurmadan önce denetim rapor 5 Z-4 (D3v kısa ayet
+    rejimi tohum akışı) düzeltilir.
