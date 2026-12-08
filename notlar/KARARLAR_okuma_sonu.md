@@ -1644,3 +1644,17 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     taranmış görüntü, metin katmanı yok; sayfa no = basılı sayfa no; 23:89 c. 2 s. 329'da doğrulandı (`KIRAAT_KAYNAK_PLANI.md` §9). Seçenekler: (a) önce pilot — sûre 37'nin
     ferşi (c. 2 s. 356–361) taramadan iki okuyucu (metin tarihçi + denetçi) tarafından ayrı ayrı okunur, karşılaştırılır; kalan sûreler dijital metin bulununca · (b) bütün
     ferş (c. 2 s. 206–404) taramadan · (c) dijital metin gelene kadar ertele. Çıktı taslak liste olarak girer; `tablolar/kiraat_bayrak.json` ancak kullanıcı onayıyla (plan §3.5).
+
+89. **Sabah 2. tur kartları (AskUserQuestion ile tek tek).**
+    - **(a) İ'râb düzeltmesi (Seviye 3, `morph_duzeltme.json`; md. 85c taraması, `notlar/IRAB_TARAMA_968_1038.md`, denetim `rapor_evre0_BC_2.md` GEÇER) — kullanıcı:
+      "(a) 246 kesin işlensin".** Seçenekler: (a) 246 kesin kayıt (968: 162 GEN→ACC; 1038: 40 ACC→GEN, 43 GEN→ACC, 1 NOM→ACC) morph adresiyle `morph_duzeltme.json`'a
+      işlenir, `veri/morph.txt` değişmez; 9 tartışmalı ayrı listede kalır, sonra tek tek sorulur · (b) morph'a dokunma, ayrı `irab_islev` alanı · (c) (a) + ek gözlemdeki
+      12 damme'li -ات GEN→NOM vakası. Örnek 37:114 وَهَٰرُونَ (عَلَىٰ'ya ma'tûf, mecrur; morph ACC).
+    - **(b) K-U1 türetilmiş alanlar (Seviye 3; `notlar/URETIM_BETIKLERI_rapor.md` §8) — kullanıcı: "(a) Yeni türetilmiş katman".** Seçenekler: (a) aynı kurallar md. 83
+      ana kol metnine uygulanır, dişli kol duyarlılık kolu; yeni dosya (ör. `tablolar/turetilmis_md83.json`, betik + girdi SHA'sı), `veri/` değişmez, eski alanlar ham kol ·
+      (b) yalnız ritim ailesi · (c) yeniden üretilmesin, etkilenen ayetler bayraklansın. Örnek 98:1.
+    - **(c) K-U2 `harf` tanımı (Seviye 3, tanım) — kullanıcı: "(b) Yalnız gerçek harfler".** Seçenekler: (a) eski tanım aynen, girdi md. 83 metni · (b) yalnız harfler
+      (U+0621–063A, U+0641–064A, U+0671); durak / sıla işaretleri ve tatvîl dışarıda; kürsüsüz hemze, ۟'lu harf ve hançerî elif kuralını metin tarihçi yazar (kullanıcıya
+      ayrıca gelir); eski tanım "harf_ham" adıyla kalır · (c) iki tanım iki kol. Örnek 8:1. Harfe dayalı alanlar (bits, sesli, fHz, p0110, ebced, mod19, harf_top, satir_*)
+      bu tanımı izler; ayrıntı kuralı gelmeden K-U1 katmanında harf ailesi üretilmez.
+    - Sıradaki tur: K-U3 (standart_arapca 13 ayet), Saffât kıraat taslağının kayda girişi, i'râb tartışmalı 9 vaka.
