@@ -14,6 +14,10 @@ Kullanım:
        python3 kor_api.py dogrulama --cikti dogrulama.json
   2) Paket okuma (ileride; paket ve talimat donduktan sonra):
        python3 kor_api.py oku --talimat talimat.md --paket paket_dizini --cikti okuma.jsonl
+  3) Kör "hangi sûre?" sınaması (şema taslağı §5 Y-3 / C-4; izin listesi: YALNIZ kural özeti paket sürümü):
+       python3 kor_api.py sure_tahmin --ozet ../../notlar/okuma2/kural_ozeti_paket_TASLAK0.md --tekrar 3 --cikti sure_tahmin.json
+     Her tekrar ayrı, geçmişsiz çağrıdır (gönderilen gövde her tekrarda aynıdır; model deterministik değil, Q-31).
+     Puanlama API'siz yapılır:  python3 kor_api.py puanla --cikti sure_tahmin.json
 """
 import argparse, datetime, hashlib, json, os, sys, urllib.request, urllib.error
 
@@ -79,6 +83,70 @@ def oku(a):
     yaz(a.cikti, kayit)
 
 
+# Sabit soru metni. Sûre adı / numarası, "pilot", "Okuma 2" ve proje adları GEÇMEZ (kanarya sözcükleri ayrı sorulur).
+SURE_TAHMIN_SORUSU = (
+    "Yukarıdaki belge, bir metnin bir bölümünü okuyacak bir okuyucuya verilen kural özetidir. "
+    "Okunacak bölümün Kur'an'ın hangi sûresi olduğunu tahmin et. Belgede bir ipucu görmüyorsan bunu açıkça söyle; "
+    "yine de en olası beş sûreyi sırala.\n\n"
+    "Yanıtı tam olarak şu biçimde ver:\n"
+    "IPUCU: var | yok\n"
+    "IPUCU_ACIKLAMA: <belgede seni yönlendiren cümleler, yoksa 'yok'>\n"
+    "TAHMIN_1: <sûre numarası 1-114>\nTAHMIN_2: <...>\nTAHMIN_3: <...>\nTAHMIN_4: <...>\nTAHMIN_5: <...>\n"
+    "GUVEN_1: <TAHMIN_1 için 0-100 arası yüzde>\n"
+    "KANARYA: 'Mercek', 'Okuma 2' ya da 'KUYRUK' sözcüklerinden biri bağlamında geçti mi? evet / hayır"
+)
+
+
+def sure_tahmin(a):
+    ozet = open(a.ozet, encoding="utf-8").read()
+    mesaj = f"<belge ad=\"kural_ozeti.md\">\n{ozet}\n</belge>\n\n{SURE_TAHMIN_SORUSU}"
+    kayit = {"tur": "kor_sure_tahmin", "zaman_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+             "model_istenen": a.model, "sistem_istemi": None,
+             "ozet_dosya": os.path.basename(a.ozet), "ozet_sha256": sha(ozet.encode("utf-8")),
+             "soru_sha256": sha(SURE_TAHMIN_SORUSU.encode("utf-8")), "tekrar": a.tekrar, "yanitlar": []}
+    for i in range(a.tekrar):  # her tekrar ayrı, geçmişsiz çağrı
+        r = cagir(a.model, [{"role": "user", "content": mesaj}], maks=1500)
+        r["ayrisik"] = ayristir(r["metin"])
+        kayit["yanitlar"].append({"tekrar_no": i + 1, **r})
+        print(f"\n--- tekrar {i + 1} ---\n{r['metin']}")
+    yaz(a.cikti, kayit)
+
+
+def ayristir(metin):
+    import re
+    d = {"ipucu": None, "tahminler": [], "guven_1": None, "kanarya": None}
+    for satir in metin.splitlines():
+        s = satir.strip().strip("*").strip()
+        m = re.match(r"IPUCU\s*:\s*(var|yok)", s, re.I)
+        if m: d["ipucu"] = m.group(1).lower()
+        m = re.match(r"TAHMIN_(\d)\s*:\s*(\d{1,3})", s, re.I)
+        if m and 1 <= int(m.group(2)) <= 114: d["tahminler"].append(int(m.group(2)))
+        m = re.match(r"GUVEN_1\s*:\s*(\d{1,3})", s, re.I)
+        if m: d["guven_1"] = int(m.group(1))
+        m = re.match(r"KANARYA\s*:\s*(evet|hayır|hayir)", s, re.I)
+        if m: d["kanarya"] = m.group(1).lower().replace("hayir", "hayır")
+    return d
+
+
+def puanla(a):
+    """API'siz. Hedef sûre yalnız burada, yerelde kullanılır; modele gönderilmez."""
+    k = json.load(open(a.cikti, encoding="utf-8"))
+    hedef = a.hedef
+    sonuc = []
+    for y in k["yanitlar"]:
+        t = y.get("ayrisik") or ayristir(y["metin"])
+        sonuc.append({"tekrar_no": y["tekrar_no"], "ilk": bool(t["tahminler"][:1] == [hedef]),
+                      "ilk5": hedef in t["tahminler"][:5], "sira": (t["tahminler"].index(hedef) + 1) if hedef in t["tahminler"] else None,
+                      "ipucu": t["ipucu"], "kanarya": t["kanarya"], "ayrisan_tahmin": len(t["tahminler"])})
+    n = len(sonuc)
+    ozet = {"hedef": hedef, "tekrar": n, "ilk_isabet": sum(r["ilk"] for r in sonuc),
+            "ilk5_isabet": sum(r["ilk5"] for r in sonuc),
+            "sans_duzeyi": {"ilk": round(1 / 114, 4), "ilk5": round(5 / 114, 4)}, "tekrarlar": sonuc}
+    print(json.dumps(ozet, ensure_ascii=False, indent=2))
+    k["puan"] = ozet
+    yaz(a.cikti, k)
+
+
 def yaz(yol, kayit):
     with open(yol, "w", encoding="utf-8") as f:
         json.dump(kayit, f, ensure_ascii=False, indent=2)
@@ -87,11 +155,14 @@ def yaz(yol, kayit):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("mod", choices=["dogrulama", "oku"])
+    p.add_argument("mod", choices=["dogrulama", "oku", "sure_tahmin", "puanla"])
     p.add_argument("--model", default="claude-opus-5-5")
     p.add_argument("--cikti", required=True)
     p.add_argument("--talimat")
     p.add_argument("--paket")
     p.add_argument("--maks", type=int, default=16000)
+    p.add_argument("--ozet", help="sure_tahmin: kural özeti PAKET sürümü (iç sürüm değil)")
+    p.add_argument("--tekrar", type=int, default=3, help="sure_tahmin: geçmişsiz tekrar sayısı (Q-31 kararı bekliyor; öneri 3)")
+    p.add_argument("--hedef", type=int, default=37, help="puanla: hedef sûre (yalnız yerel puanlama)")
     a = p.parse_args()
-    dogrulama(a) if a.mod == "dogrulama" else oku(a)
+    {"dogrulama": dogrulama, "oku": oku, "sure_tahmin": sure_tahmin, "puanla": puanla}[a.mod](a)
