@@ -1821,3 +1821,21 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Q-35 `kavram_uzayi.py` çekirdeğinde iman / âyet anahtarları (Seviye 3) — kullanıcı: "(a) Bayrak, onarım sonra".** Seçenekler: (a) bulguya
       (`bulgu_matematikci_uzay.json`, `karsilasmalar.json`) ve okuyucu sayfasına ("Allah'a en yakın kavram KÜFÜR (0,89)") "araç açığı" bayrağı hemen; onarım Okuma 2'den
       sonra (md. 87c ile tutarlı) · (b) şimdi onar, yeniden ölç · (c) arşive. Örnek 2:3, 2:39.
+
+104. **Tur 13 kartları — Q-34 ve i'râb tartışmalıları (1/2; `notlar/IRAB_UYGULAMA_md89.md` §5).**
+    - **(a) Q-34 `anahtar_denetim` tabanı 70 → 221 (Seviye 2; Mercek Oturum 22 temsilci yükseltmesi) — kullanıcı: "(a) Aday taban aynen".** Seçenekler: (a) aday taban
+      aynen: 150 satır "belgelenmiş yanlış pozitif", `irab_tarama.py` `مسي` "bilinen gerçek hata, etkisiz"; değişimden hemen önce aday o anki HEAD'de yeniden üretilir,
+      iki SHA kaydı; muafiyet kuralı eklenmez · (b) yalnız 150, `مسي` ayrı · (c) taban değişmez.
+    - **(b) 12:43:14 أُخَرَ + 12:43:15 يَابِسَٰتٍ (Seviye 3, `morph_duzeltme`) — kullanıcı: "(a) ACC / ACC".** Seçenekler: (a) أُخَرَ, أَرَى'nın mef'ûlü سَبْعَ'ya ma'tûf;
+      يَابِسَات sıfat; NOM→ACC, GEN→ACC · (b) GEN / GEN (سُنۢبُلَٰتٍ'e atıf). Mevcut NOM kesin yanlıştı.
+    - **(c) 72:23:5 وَرِسَٰلَٰتِهِۦ (Seviye 3) — kullanıcı: "(a) ACC".** Seçenekler: (a) بَلَٰغًا (müstesnâ) üzerine ma'tûf, GEN→ACC · (b) GEN (lafzatullaha ma'tûf).
+
+105. **Tur 14 kartları — i'râb tartışmalıları (2/2).**
+    - **(a) 2:200:9 أَشَدَّ ve 4:77:25 أَشَدَّ (Seviye 3) — kullanıcı: "(a) ACC, ikisi de".** Seçenekler: (a) ikisi de ACC (mahzûf mastarın sıfatı / hâl mahalline atıf;
+      temyiz ardından); 2:200 GEN→ACC, 4:77 değişmez · (b) ikisi de GEN · (c) mevcut (2:200 GEN, 4:77 ACC).
+    - **(b) 11:71:9 يَعْقُوبَ (Seviye 3) — kullanıcı: "(a) ACC".** Seçenekler: (a) mahzûf fiilin mef'ûlü, GEN→ACC · (b) GEN (بِإِسْحَٰقَ'a atıf). Kıraat notu (ref') en-Neşr'den
+      doğrulanacak.
+    - **(c) 10:61:34 أَصْغَرَ, 10:61:38 أَكْبَرَ, 58:7:30 أَكْثَرَ (Seviye 3, toplu) — kullanıcı: "(a) ACC kalsın".** Seçenekler: (a) لَا nâfiye li'l-cins ismi, mevcut ACC
+      teyit; değişiklik yok, "tartışmalı, teyit" kaydı · (b) GEN. Kıraat notları doğrulanacak.
+    - Uygulama (104b–c, 105a–b): `morph_duzeltme.json`'a 5 kayıt (12:43:14 NOM→ACC, 12:43:15 GEN→ACC, 72:23:5 GEN→ACC, 2:200:9 GEN→ACC, 11:71:9 GEN→ACC); teyit
+      kayıtları (4:77:25, 10:61:34, 10:61:38, 58:7:30) ayrı not. Altın küme (md. 101c) bu değişiklikten sonra donar.
