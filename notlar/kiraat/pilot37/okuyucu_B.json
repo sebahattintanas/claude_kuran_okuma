@@ -1,0 +1,1678 @@
+{
+ "okuyucu": "B",
+ "tarih": "2026-12-08",
+ "md": "KARARLAR md. 88 (pilot: Saffât)",
+ "kaynak_dosya": "/home/claude/dis_kaynak/kiraat/nesr_metin/nesr_cilt2.pdf",
+ "kaynak_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c",
+ "bolum": "c. 2 s. 356 satır 15 (\"سورة والصافات\" başlığı sonrası) – s. 361 satır 2 (\"سورة ص\" başlığından önce)",
+ "satir_sayimi": "satır no = sayfa başlığı (sûre adı + sayfa no) hariç metin satırı; s. 356 ve 361'de ara başlık satırı sayılmadı",
+ "harekeli_notu": "kaynak harekesizdir; \"farkli_okuyus.harekeli\" B'nin tarif cümlesinden kurgusudur, \"tarif\" alanı kaynaktan aynen (ed-Dabbâ' dizgisinin yazımıyla: ى/ي ayrımı ve hemzeler sayfada göründüğü gibi değil, standart Arapça yazımla aktarıldı)",
+ "fark_turu_kurali": "yüzey: yalnız hareke/tenvin farkı -> ferş-hareke (çatı/şahıs değişse bile, notta belirtilir); şedde/bab değişimi -> ferş-sîga; harf (hemze) ekleme/düşme -> ferş-harf; kelime ayrımı -> ferş-sözcük-sınırı; sûre sonu yâ listeleri -> usul",
+ "kayitlar": [
+  {
+   "id": "B-01",
+   "ayet": [
+    "37:1",
+    "37:2",
+    "37:3"
+   ],
+   "kelime": [
+    {
+     "morph": [
+      "37:1:1",
+      "37:1:2"
+     ],
+     "token": [
+      1,
+      2
+     ]
+    },
+    {
+     "morph": [
+      "37:2:1",
+      "37:2:2"
+     ],
+     "token": [
+      1,
+      2
+     ]
+    },
+    {
+     "morph": [
+      "37:3:1",
+      "37:3:2"
+     ],
+     "token": [
+      1,
+      2
+     ]
+    }
+   ],
+   "hafs_bicim": [
+    "37:1 وَٱلصَّٰٓفَّٰتِ صَفًّۭا",
+    "37:2 فَٱلزَّٰجِرَٰتِ زَجْرًۭا",
+    "37:3 فَٱلتَّٰلِيَٰتِ ذِكْرًا"
+   ],
+   "hafs_metin_sha": {
+    "37:1": "9b57b1e89383e9e077198a56554772d5137b20e7dd996560cfab673c3f0f63b0",
+    "37:2": "3d559dd02adb2926da2eb2df7333c952aca405fa214df3963b69f3013749385a",
+    "37:3": "904517c6b075170523bfd92de9ee04be050e1abc8122d2a2f8605552ec538e98"
+   },
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "تقدم موافقة حمزة لأبي عمرو في إدغام (والصافات صفا فالزاجرات زجرا فالتاليات ذكرا) من باب الإدغام الكبير"
+   },
+   "atif": {
+    "metin": "تقدم موافقة حمزة لأبي عمرو في إدغام (والصافات صفا فالزاجرات زجرا فالتاليات ذكرا) من باب الإدغام الكبير",
+    "gonderilen_bab": "باب الإدغام الكبير"
+   },
+   "okuyan": [
+    "حمزة",
+    "أبو عمرو"
+   ],
+   "okuyan_acilim": [
+    "Hamza",
+    "Ebû Amr"
+   ],
+   "okuyan_duzeyi": "imam",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 356,
+    "satir_yaklasik": "15-16",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "atıf çözülmedi (Hamza'nın hangi râvîsi/tarîki, idğâmın hangi kelime sınırlarında olduğu orada)"
+  },
+  {
+   "id": "B-02",
+   "ayet": "37:6",
+   "kelime": {
+    "morph": [
+     "37:6:5"
+    ],
+    "token": [
+     5
+    ]
+   },
+   "hafs_bicim": "بِزِينَةٍ",
+   "hafs_metin_sha": "135ff6086128e433ac6837f6a31fee69d81153deb3f6e7ece61a74a8e7a489ae",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "بِزِينَةِ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (بزينة) فقرأ عاصم وحمزة بالتنوين وقرأ الباقون بغير تنوين"
+   },
+   "okuyan": [
+    "الباقون"
+   ],
+   "okuyan_acilim": [
+    "Nâfi'",
+    "İbn Kesîr",
+    "Ebû Amr",
+    "İbn Âmir",
+    "Kisâî",
+    "Ebû Ca'fer",
+    "Ya'kûb",
+    "Halef (el-Âşir)"
+   ],
+   "okuyan_duzeyi": "imam",
+   "hafs_ile_okuyan": [
+    "عاصم (Âsım)",
+    "حمزة (Hamza)"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 356,
+    "satir_yaklasik": "16-17",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "tenvin düşünce sonraki kelime (ٱلْكَوَاكِبِ) izafetle mecrûr; B-03 ile birlikte okunmalı"
+  },
+  {
+   "id": "B-03",
+   "ayet": "37:6",
+   "kelime": {
+    "morph": [
+     "37:6:6"
+    ],
+    "token": [
+     6
+    ]
+   },
+   "hafs_bicim": "ٱلْكَوَاكِبِ",
+   "hafs_metin_sha": "135ff6086128e433ac6837f6a31fee69d81153deb3f6e7ece61a74a8e7a489ae",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "ٱلْكَوَاكِبَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (الكواكب) فروى أبو بكر بنصب الباء وقرأ الباقون بخفضها"
+   },
+   "okuyan": [
+    "أبو بكر"
+   ],
+   "okuyan_acilim": [
+    "Şu'be (Ebû Bekr), Âsım râvîsi"
+   ],
+   "okuyan_duzeyi": "ravi",
+   "hafs_ile_okuyan": [
+    "الباقون (Şu'be dışındaki hepsi)"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 356,
+    "satir_yaklasik": "17-18",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "Şu'be B-02'de Âsım içinde tenvinli okur: بِزِينَةٍ ٱلْكَوَاكِبَ"
+  },
+  {
+   "id": "B-04",
+   "ayet": "37:8",
+   "kelime": {
+    "morph": [
+     "37:8:2"
+    ],
+    "token": [
+     2
+    ]
+   },
+   "hafs_bicim": "يَسَّمَّعُونَ",
+   "hafs_metin_sha": "b97b9db2546d13397667ac82f562c8d5bbca0bbd63c8b0042c5e9a0622e18507",
+   "fark_turu": "ferş-sîga",
+   "farkli_okuyus": {
+    "harekeli": "يَسْمَعُونَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (لا يسمعون) فقرأ حمزة والكسائي وخلف وحفص بتشديد السين والميم وقرأ الباقون بتخفيفهما"
+   },
+   "okuyan": [
+    "الباقون"
+   ],
+   "okuyan_acilim": [
+    "Nâfi'",
+    "İbn Kesîr",
+    "Ebû Amr",
+    "İbn Âmir",
+    "Şu'be (Ebû Bekr; Hafs râvî düzeyinde ayrıldığı için)",
+    "Ebû Ca'fer",
+    "Ya'kûb"
+   ],
+   "okuyan_duzeyi": "karma (imam + ravi; kaynak \"الباقون\")",
+   "hafs_ile_okuyan": [
+    "حمزة",
+    "الكسائي",
+    "خلف",
+    "حفص"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 356,
+    "satir_yaklasik": "18-19",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-05",
+   "ayet": "37:11",
+   "kelime": {
+    "morph": [
+     "37:11:1"
+    ],
+    "token": [
+     1
+    ]
+   },
+   "hafs_bicim": "فَٱسْتَفْتِهِمْ",
+   "hafs_metin_sha": "02d6f907e77b9f9348bcf9aa543c2e45feea4b10df66394f56f098a85eafb0fb",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم (فاستفتهم) لرويس في أم القرآن"
+   },
+   "atif": {
+    "metin": "وتقدم (فاستفتهم) لرويس في أم القرآن",
+    "gonderilen_bab": "أم القرآن (Fâtiha bölümü)"
+   },
+   "okuyan": [
+    "رويس"
+   ],
+   "okuyan_acilim": [
+    "Ruveys (Ya'kûb râvîsi)"
+   ],
+   "okuyan_duzeyi": "ravi",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 356,
+    "satir_yaklasik": 20,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-06",
+   "ayet": "37:12",
+   "kelime": {
+    "morph": [
+     "37:12:2"
+    ],
+    "token": [
+     2
+    ]
+   },
+   "hafs_bicim": "عَجِبْتَ",
+   "hafs_metin_sha": "656fde71c34be583848f27471df026d7feedf9acefd610a8b113623a2006b045",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "عَجِبْتُ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (بل عجبت) فقرأ حمزة والكسائي وخلف بضم التاء وقرأ الباقون بفتحها"
+   },
+   "okuyan": [
+    "حمزة",
+    "الكسائي",
+    "خلف"
+   ],
+   "okuyan_acilim": [
+    "Hamza",
+    "Kisâî",
+    "Halef (el-Âşir)"
+   ],
+   "okuyan_duzeyi": "imam",
+   "hafs_ile_okuyan": [
+    "الباقون"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 356,
+    "satir_yaklasik": "20-21",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "tek hareke farkı ama fiilin şahsı değişir (2. tekil -> 1. tekil); tür etiketi yüzeye göre verildi"
+  },
+  {
+   "id": "B-07",
+   "ayet": [
+    "37:16",
+    "37:16",
+    "37:53",
+    "37:53"
+   ],
+   "kelime": [
+    {
+     "morph": [
+      "37:16:1"
+     ],
+     "token": [
+      1
+     ]
+    },
+    {
+     "morph": [
+      "37:16:6"
+     ],
+     "token": [
+      6
+     ]
+    },
+    {
+     "morph": [
+      "37:53:1"
+     ],
+     "token": [
+      1
+     ]
+    },
+    {
+     "morph": [
+      "37:53:6"
+     ],
+     "token": [
+      6
+     ]
+    }
+   ],
+   "hafs_bicim": [
+    "37:16 أَءِذَا",
+    "37:16 أَءِنَّا",
+    "37:53 أَءِذَا",
+    "37:53 أَءِنَّا"
+   ],
+   "hafs_metin_sha": {
+    "37:16": "1a55ff1e399d5fb8c28871d14e984d6482c8de478b493abf15a96b7d53ad5849",
+    "37:53": "b48ee7fed79fcc895a9c686d10b045de5df68f0a0f652964e2b3263f205a37a0"
+   },
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم (أإذا متنا، أإنا) في الموضعين من باب الهمزتين من كلمة"
+   },
+   "atif": {
+    "metin": "وتقدم (أإذا متنا، أإنا) في الموضعين من باب الهمزتين من كلمة",
+    "gonderilen_bab": "باب الهمزتين من كلمة"
+   },
+   "okuyan": [],
+   "okuyan_acilim": [],
+   "okuyan_duzeyi": "belirtilmemiş (atıf)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": "356-357",
+    "satir_yaklasik": "356:21 – 357:1",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "\"في الموضعين\" yerleri B tarafından sûre 37 ana tabanında أَءِذَا مِتْنَا araması ile bulundu (37:16, 37:53); içerik çözülmedi. أإنا'nın her iki yerde 6. token olduğu da aynı aramadan"
+  },
+  {
+   "id": "B-08",
+   "ayet": "37:17",
+   "kelime": {
+    "morph": [
+     "37:17:1"
+    ],
+    "token": [
+     1
+    ]
+   },
+   "hafs_bicim": "أَوَءَابَآؤُنَا",
+   "hafs_metin_sha": "1db846f80cd918cebc05a9663f4b2bf374c465bbebd5cf7b2cd486e1a3c41aba",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "أَوْ ءَابَآؤُنَا",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (أو آباؤنا) هنا وفي الواقعة فقرأ أبو جعفر وابن عامر وقالون بإسكان الواو فيهما . واختلف عن ورش فروى الأصبهاني عنه كذلك إلا أنه بنقل حركة الهمزة بعدها اليها كسائر السواكن. وروى الأزرق عنه فتح الواو وكذلك قرأ الباقون في الموضعين"
+   },
+   "okuyan": [
+    "أبو جعفر",
+    "ابن عامر",
+    "قالون"
+   ],
+   "okuyan_acilim": [
+    "Ebû Ca'fer",
+    "İbn Âmir",
+    "Kâlûn (Nâfi' râvîsi)"
+   ],
+   "okuyan_duzeyi": "karma (imam + ravi)",
+   "hafs_ile_okuyan": [
+    "الأزرق عن ورش",
+    "الباقون"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": "1-5",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "\"هنا وفي الواقعة\": ikinci yer Vâkıa sûresinde, bu pilotun dışında. Tür etiketi yüzeye göre (vav harekesi); okuyuş أَوْ (veya) / أَوَ (soru + atıf vavı) ayrımıdır"
+  },
+  {
+   "id": "B-09",
+   "ayet": "37:17",
+   "kelime": {
+    "morph": [
+     "37:17:1"
+    ],
+    "token": [
+     1
+    ]
+   },
+   "hafs_bicim": "أَوَءَابَآؤُنَا",
+   "hafs_metin_sha": "1db846f80cd918cebc05a9663f4b2bf374c465bbebd5cf7b2cd486e1a3c41aba",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "أَوَ ابَآؤُنَا",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu; nakil sonrası yüzey biçimi B'nin kurgusudur, kaynakta yazılı değil",
+    "tarif": "(واختلفوا) في (أو آباؤنا) هنا وفي الواقعة فقرأ أبو جعفر وابن عامر وقالون بإسكان الواو فيهما . واختلف عن ورش فروى الأصبهاني عنه كذلك إلا أنه بنقل حركة الهمزة بعدها اليها كسائر السواكن. وروى الأزرق عنه فتح الواو وكذلك قرأ الباقون في الموضعين"
+   },
+   "okuyan": [
+    "ورش (رواية الأصبهاني)"
+   ],
+   "okuyan_acilim": [
+    "Verş — el-Isbahânî tarîki (Nâfi')"
+   ],
+   "okuyan_duzeyi": "tarik",
+   "belirsiz": "harekeli yüzey biçimi: kaynak yalnız \"إسكان الواو + نقل حركة الهمزة بعدها اليها\" diyor; sonuç yüzey Hafs'a çok yakın (hemzesiz). Biçim doğrulanmalı",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": "2-5",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "not": "Verş'ten ihtilaf: el-Ezrak tarîki Hafs gibi fetha"
+  },
+  {
+   "id": "B-10",
+   "ayet": "37:18",
+   "kelime": {
+    "morph": [
+     "37:18:2"
+    ],
+    "token": [
+     2
+    ]
+   },
+   "hafs_bicim": "نَعَمْ",
+   "hafs_metin_sha": "7d5753025f7d3699c2353a03e8570012f27aada6ec5cd97ffe98badba44353eb",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم نعم للكسائي في الأعراف"
+   },
+   "atif": {
+    "metin": "وتقدم نعم للكسائي في الأعراف",
+    "gonderilen_bab": "سورة الأعراف (ferş)"
+   },
+   "okuyan": [
+    "الكسائي"
+   ],
+   "okuyan_acilim": [
+    "Kisâî"
+   ],
+   "okuyan_duzeyi": "imam",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": 5,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-11",
+   "ayet": "37:25",
+   "kelime": {
+    "morph": [
+     "37:25:4"
+    ],
+    "token": [
+     4
+    ]
+   },
+   "hafs_bicim": "تَنَاصَرُونَ",
+   "hafs_metin_sha": "90fa1845b64414d948d01edaee0282bc66a8a15bde16043ce29df1984a59f351",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم (لا تناصرون) لأبي جعفر والبزي في البقرة"
+   },
+   "atif": {
+    "metin": "وتقدم (لا تناصرون) لأبي جعفر والبزي في البقرة",
+    "gonderilen_bab": "سورة البقرة (ferş)"
+   },
+   "okuyan": [
+    "أبو جعفر",
+    "البزي"
+   ],
+   "okuyan_acilim": [
+    "Ebû Ca'fer",
+    "el-Bezzî (İbn Kesîr râvîsi)"
+   ],
+   "okuyan_duzeyi": "karma (imam + ravi)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": "5-6",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-12",
+   "ayet": [
+    "37:40",
+    "37:74",
+    "37:128",
+    "37:160",
+    "37:169"
+   ],
+   "kelime": [
+    {
+     "morph": [
+      "37:40:4"
+     ],
+     "token": [
+      4
+     ]
+    },
+    {
+     "morph": [
+      "37:74:4"
+     ],
+     "token": [
+      4
+     ]
+    },
+    {
+     "morph": [
+      "37:128:4"
+     ],
+     "token": [
+      4
+     ]
+    },
+    {
+     "morph": [
+      "37:160:4"
+     ],
+     "token": [
+      4
+     ]
+    },
+    {
+     "morph": [
+      "37:169:4"
+     ],
+     "token": [
+      4
+     ]
+    }
+   ],
+   "hafs_bicim": [
+    "37:40 ٱلْمُخْلَصِينَ",
+    "37:74 ٱلْمُخْلَصِينَ",
+    "37:128 ٱلْمُخْلَصِينَ",
+    "37:160 ٱلْمُخْلَصِينَ",
+    "37:169 ٱلْمُخْلَصِينَ"
+   ],
+   "hafs_metin_sha": {
+    "37:40": "63c83be1e71b16851c09ff0c269e33a7d601708aa1d6b560cfaae7386514ad2d",
+    "37:74": "63c83be1e71b16851c09ff0c269e33a7d601708aa1d6b560cfaae7386514ad2d",
+    "37:128": "63c83be1e71b16851c09ff0c269e33a7d601708aa1d6b560cfaae7386514ad2d",
+    "37:160": "63c83be1e71b16851c09ff0c269e33a7d601708aa1d6b560cfaae7386514ad2d",
+    "37:169": "ea1f0c096e96016612d1e3727632b01941ad79f6f479fb72959eb7e5ccb9d50a"
+   },
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم (المخلصين) في يوسف"
+   },
+   "atif": {
+    "metin": "وتقدم (المخلصين) في يوسف",
+    "gonderilen_bab": "سورة يوسف (ferş)"
+   },
+   "okuyan": [],
+   "okuyan_acilim": [],
+   "okuyan_duzeyi": "belirtilmemiş (atıf)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": 6,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "kaynak yer saymıyor; beş yer B tarafından ana tabanda ٱلْمُخْلَصِينَ araması ile bulundu (yalnız konum)"
+  },
+  {
+   "id": "B-13",
+   "ayet": "37:46",
+   "kelime": {
+    "morph": [
+     "37:46:3"
+    ],
+    "token": [
+     3
+    ]
+   },
+   "hafs_bicim": "لِّلشَّٰرِبِينَ",
+   "hafs_metin_sha": "0ed538e0da5d4512a66e24907b6d7204746a2bdaa905ce01e069e56e38980ee2",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم (للشاربين) لابن ذكوان في الإمالة"
+   },
+   "atif": {
+    "metin": "وتقدم (للشاربين) لابن ذكوان في الإمالة",
+    "gonderilen_bab": "باب الإمالة"
+   },
+   "okuyan": [
+    "ابن ذكوان"
+   ],
+   "okuyan_acilim": [
+    "İbn Zekvân (İbn Âmir râvîsi)"
+   ],
+   "okuyan_duzeyi": "ravi",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": "6-7",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-14",
+   "ayet": "37:47",
+   "kelime": {
+    "morph": [
+     "37:47:7"
+    ],
+    "token": [
+     7
+    ]
+   },
+   "hafs_bicim": "يُنزَفُونَ",
+   "hafs_metin_sha": "4ffc1c825c90304fd5878f715a0f2f7374178b1657f5fdaa31868af8d9776f0f",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "يُنزِفُونَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (ينزفون) هنا وفي الواقعة فقرأ حمزة والكسائي وخلف بكسر الزاي فيهما، ووافقهم عاصم في الواقعة . وقرأ الباقون بفتح الزاي في الموضعين"
+   },
+   "okuyan": [
+    "حمزة",
+    "الكسائي",
+    "خلف"
+   ],
+   "okuyan_acilim": [
+    "Hamza",
+    "Kisâî",
+    "Halef (el-Âşir)"
+   ],
+   "okuyan_duzeyi": "imam",
+   "hafs_ile_okuyan": [
+    "الباقون (Âsım burada dahil; Âsım'ın muvafakati yalnız Vâkıa'da)"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": "7-9",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "tek hareke farkı ama çatı değişir (meçhul -> ma'lûm); tür etiketi yüzeye göre"
+  },
+  {
+   "id": "B-15",
+   "ayet": "37:94",
+   "kelime": {
+    "morph": [
+     "37:94:3"
+    ],
+    "token": [
+     3
+    ]
+   },
+   "hafs_bicim": "يَزِفُّونَ",
+   "hafs_metin_sha": "1e2a1adcb6d738d14f2291ea65a3fe963c53cb1140846d532b4e86a55d89d57b",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "يُزِفُّونَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (إليه يزفون) فقرأ حمزة بضم الياء وقرأ الباقون بفتحها"
+   },
+   "okuyan": [
+    "حمزة"
+   ],
+   "okuyan_acilim": [
+    "Hamza"
+   ],
+   "okuyan_duzeyi": "imam",
+   "hafs_ile_okuyan": [
+    "الباقون"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": "9-10",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "hareke farkı bab değiştirir (sülâsî -> if'âl); tür etiketi yüzeye göre"
+  },
+  {
+   "id": "B-16",
+   "ayet": "37:102",
+   "kelime": {
+    "morph": [
+     "37:102:6"
+    ],
+    "token": [
+     6
+    ]
+   },
+   "hafs_bicim": "يَٰبُنَىَّ",
+   "hafs_metin_sha": "17890237fc28215d3e52844d3dce8d6cd7f1e60d14bff0a74f4f7ed91c3a5bfa",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم فتح (يابني) لحفص في سورة هود"
+   },
+   "atif": {
+    "metin": "وتقدم فتح (يابني) لحفص في سورة هود",
+    "gonderilen_bab": "سورة هود (ferş)"
+   },
+   "okuyan": [
+    "حفص"
+   ],
+   "okuyan_acilim": [
+    "Hafs"
+   ],
+   "okuyan_duzeyi": "ravi",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": 10,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "atıf Hafs'ın kendi okuyuşunu (fetha) anıyor; farklı okuyanlar atıfta"
+  },
+  {
+   "id": "B-17",
+   "ayet": "37:102",
+   "kelime": {
+    "morph": [
+     "37:102:15"
+    ],
+    "token": [
+     15
+    ]
+   },
+   "hafs_bicim": "تَرَىٰ",
+   "hafs_metin_sha": "17890237fc28215d3e52844d3dce8d6cd7f1e60d14bff0a74f4f7ed91c3a5bfa",
+   "fark_turu": "ferş-sîga",
+   "farkli_okuyus": {
+    "harekeli": "تُرِى",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (ماذا ترى) فقرأ حمزة والكسائي وخلف بضم التاء وكسر الراء فيصير بعدها ياء وقرأ الباقون بفتحهما فيصير بعد الراء ألف وهم على أصولهم في الإمالة وبين بين"
+   },
+   "okuyan": [
+    "حمزة",
+    "الكسائي",
+    "خلف"
+   ],
+   "okuyan_acilim": [
+    "Hamza",
+    "Kisâî",
+    "Halef (el-Âşir)"
+   ],
+   "okuyan_duzeyi": "imam",
+   "hafs_ile_okuyan": [
+    "الباقون"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": "10-12",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-18",
+   "ayet": "37:102",
+   "kelime": {
+    "morph": [
+     "37:102:15"
+    ],
+    "token": [
+     15
+    ]
+   },
+   "hafs_bicim": "تَرَىٰ",
+   "hafs_metin_sha": "17890237fc28215d3e52844d3dce8d6cd7f1e60d14bff0a74f4f7ed91c3a5bfa",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وهم على أصولهم في الإمالة وبين بين"
+   },
+   "atif": {
+    "metin": "وهم على أصولهم في الإمالة وبين بين",
+    "gonderilen_bab": "الإمالة وبين بين (usûl; bâb adı açıkça verilmemiş)"
+   },
+   "okuyan": [
+    "الباقون"
+   ],
+   "okuyan_acilim": [
+    "B-17'deki \"الباقون\"; imâle eden alt grup atıfta"
+   ],
+   "okuyan_duzeyi": "belirtilmemiş (atıf)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 357,
+    "satir_yaklasik": 12,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "\"تقدم\" sözcüğü yok ama usûle gönderme; usûl alt alanı"
+  },
+  {
+   "id": "B-19",
+   "ayet": "37:123",
+   "kelime": {
+    "morph": [
+     "37:123:2"
+    ],
+    "token": [
+     2
+    ]
+   },
+   "hafs_bicim": "إِلْيَاسَ",
+   "hafs_metin_sha": "b3ad6b1641f6564e2ad4098ef793dbe1d928400be159fbd5b61ede038ad8619b",
+   "fark_turu": "ferş-harf",
+   "farkli_okuyus": {
+    "harekeli": "ٱلْيَاسَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu; bağlamda: وَإِنَّ ٱلْيَاسَ (nûndan sonra sâkin lâm, vasl hâli)",
+    "tarif": "واختلف عن ابن عامر في (وإن إلياس) فروى البغداديون عن أصحابهم عن أصحاب ابن ذكوان كالصوري والتغلبي وأحمد بن أنس والترمذي وابن المعلى بوصل همزة (الياس) اللفظ بعد نون (ان) بلام ساكنة حالة الوصل",
+    "tarif_devam": [
+     "وروى الكارزيني الوجهين يعني الوصل والقطع عن المطوعي عن محمد بن القاسم بن يزيد الاسكندراني عن ابن ذكوان وكذا رواه الإمام أبو الفضل الرازي أكبر أصحاب علي بن داود الداراني عن ابن عامر بكماله",
+     "ونص غير واحد من العراقيين على ذلك لابن عامر بكماله وأكثرهم على استثناء الحلواني فقط عن هشام",
+     "(قلت) وبالوجهين جميعا آخذ في رواية ابن عامر",
+     "فمن يقول إن همزة القطع وصلت ابتدأ بكسر الهمزة ومن يقول بالثاني ابتدأ بفتح الهمزة وهو الصواب",
+     "وقرأ الباقون بقطع الهمزة مكسورة في الحالين"
+    ]
+   },
+   "okuyan": [
+    "ابن عامر (بخلاف)"
+   ],
+   "okuyan_acilim": [
+    "İbn Âmir — iki râvîsinden (Hişâm, İbn Zekvân) tarîke göre ihtilaflı; Iraklıların çoğu Hişâm'dan el-Hulvânî'yi istisna eder; ed-Dânî vasl'ı İbn Zekvân'dan \"gayri sahih\" sayar; İbnü'l-Cezerî iki vecihle alır"
+   ],
+   "okuyan_duzeyi": "tarik",
+   "hafs_ile_okuyan": [
+    "الباقون",
+    "ابن عامر (القطع وجهi)"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": "357-360",
+    "satir_yaklasik": "357:13 – 360:9",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "uzun tartışma s. 357:13 – 360:9; ibtidâ (başlama) hâlinde vasl okuyanlar için iki yön: kesreli / fethalı (İbnü'l-Cezerî: fetha \"الصواب\"). Tarîk ayrıntısı (râvî-râvî) bu kayıtta özetlendi, tam liste md dökümünde"
+  },
+  {
+   "id": "B-20",
+   "ayet": [
+    "37:123",
+    "37:130"
+   ],
+   "kelime": [
+    {
+     "morph": [
+      "37:123:2"
+     ],
+     "token": [
+      2
+     ]
+    },
+    {
+     "morph": [
+      "37:130:3"
+     ],
+     "token": [
+      3,
+      4
+     ]
+    }
+   ],
+   "hafs_bicim": [
+    "37:123 إِلْيَاسَ",
+    "37:130 إِلْ يَاسِينَ"
+   ],
+   "hafs_metin_sha": {
+    "37:123": "b3ad6b1641f6564e2ad4098ef793dbe1d928400be159fbd5b61ede038ad8619b",
+    "37:130": "1077a3a8f1f2e444b3d3baf96c12f6d5d9c22c65182d7102d8a7fdf8d46e755d"
+   },
+   "fark_turu": "ferş-harf",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "فقد أثبتها الامام أبو الفضل الرازي في كتابه اللوامح أنها قراءة ابن محيصن وأبي الرجاء من غير خلاف عنهما قال وكذلك الحسن وعكرمة بخلاف عنهما وذلك في (وان الياس، وعلى الياسين) جميعا وافقهم ابن عامر في (وإن الياس)"
+   },
+   "okuyan": [
+    "ابن محيصن",
+    "أبو الرجاء",
+    "الحسن (بخلاف)",
+    "عكرمة (بخلاف)"
+   ],
+   "okuyan_acilim": [
+    "İbn Muhaysın",
+    "Ebû'r-Recâ",
+    "Hasan",
+    "İkrime"
+   ],
+   "okuyan_duzeyi": "imam (on dışı)",
+   "kapsam": "kapsam_disi (on kıraat dışı; Râzî'nin el-Levâmih'inden nakil, İbnü'l-Cezerî delil olarak getiriyor)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 359,
+    "satir_yaklasik": "16-19",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "aynı yerde (359:20-21) Hasan, Katâde, İbn Hürmüz için \"والياس\" Enâm sûresinde anılıyor; sûre 37 dışı, kaydedilmedi"
+  },
+  {
+   "id": "B-21",
+   "ayet": "37:126",
+   "kelime": {
+    "morph": [
+     "37:126:1"
+    ],
+    "token": [
+     1
+    ]
+   },
+   "hafs_bicim": "ٱللَّهَ",
+   "hafs_metin_sha": "10731efcfafcec08b72e18d92f38e40ad33250fc90aae2df752023094da2376d",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "ٱللَّهُ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (الله ربكم ورب) فقرأ يعقوب وحمزة والكسائي وخلف وحفص بالنصب في الأسماء الثلاثة وقرأ الباقون برفعها"
+   },
+   "okuyan": [
+    "الباقون"
+   ],
+   "okuyan_acilim": [
+    "Nâfi'",
+    "İbn Kesîr",
+    "Ebû Amr",
+    "İbn Âmir",
+    "Şu'be (Ebû Bekr)",
+    "Ebû Ca'fer"
+   ],
+   "okuyan_duzeyi": "karma (imam + ravi; kaynak \"الباقون\")",
+   "hafs_ile_okuyan": [
+    "يعقوب",
+    "حمزة",
+    "الكسائي",
+    "خلف",
+    "حفص"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "9-11",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "tek tarif cümlesi üç kelimeyi kapsıyor (B-21..B-23 tek okuyuş grubudur)"
+  },
+  {
+   "id": "B-22",
+   "ayet": "37:126",
+   "kelime": {
+    "morph": [
+     "37:126:2"
+    ],
+    "token": [
+     2
+    ]
+   },
+   "hafs_bicim": "رَبَّكُمْ",
+   "hafs_metin_sha": "10731efcfafcec08b72e18d92f38e40ad33250fc90aae2df752023094da2376d",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "رَبُّكُمْ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (الله ربكم ورب) فقرأ يعقوب وحمزة والكسائي وخلف وحفص بالنصب في الأسماء الثلاثة وقرأ الباقون برفعها"
+   },
+   "okuyan": [
+    "الباقون"
+   ],
+   "okuyan_acilim": [
+    "Nâfi'",
+    "İbn Kesîr",
+    "Ebû Amr",
+    "İbn Âmir",
+    "Şu'be (Ebû Bekr)",
+    "Ebû Ca'fer"
+   ],
+   "okuyan_duzeyi": "karma (imam + ravi; kaynak \"الباقون\")",
+   "hafs_ile_okuyan": [
+    "يعقوب",
+    "حمزة",
+    "الكسائي",
+    "خلف",
+    "حفص"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "9-11",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "tek tarif cümlesi üç kelimeyi kapsıyor (B-21..B-23 tek okuyuş grubudur)"
+  },
+  {
+   "id": "B-23",
+   "ayet": "37:126",
+   "kelime": {
+    "morph": [
+     "37:126:3"
+    ],
+    "token": [
+     3
+    ]
+   },
+   "hafs_bicim": "وَرَبَّ",
+   "hafs_metin_sha": "10731efcfafcec08b72e18d92f38e40ad33250fc90aae2df752023094da2376d",
+   "fark_turu": "ferş-hareke",
+   "farkli_okuyus": {
+    "harekeli": "وَرَبُّ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (الله ربكم ورب) فقرأ يعقوب وحمزة والكسائي وخلف وحفص بالنصب في الأسماء الثلاثة وقرأ الباقون برفعها"
+   },
+   "okuyan": [
+    "الباقون"
+   ],
+   "okuyan_acilim": [
+    "Nâfi'",
+    "İbn Kesîr",
+    "Ebû Amr",
+    "İbn Âmir",
+    "Şu'be (Ebû Bekr)",
+    "Ebû Ca'fer"
+   ],
+   "okuyan_duzeyi": "karma (imam + ravi; kaynak \"الباقون\")",
+   "hafs_ile_okuyan": [
+    "يعقوب",
+    "حمزة",
+    "الكسائي",
+    "خلف",
+    "حفص"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "9-11",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "tek tarif cümlesi üç kelimeyi kapsıyor (B-21..B-23 tek okuyuş grubudur)"
+  },
+  {
+   "id": "B-24",
+   "ayet": "37:130",
+   "kelime": {
+    "morph": [
+     "37:130:3"
+    ],
+    "token": [
+     3,
+     4
+    ]
+   },
+   "hafs_bicim": "إِلْ يَاسِينَ",
+   "hafs_metin_sha": "1077a3a8f1f2e444b3d3baf96c12f6d5d9c22c65182d7102d8a7fdf8d46e755d",
+   "fark_turu": "ferş-sözcük-sınırı",
+   "farkli_okuyus": {
+    "harekeli": "ءَالِ يَاسِينَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (الياسين) فقرأ نافع وابن عامر ويعقوب (آل ياسين) بفتح الهمزة والمد وقطع اللام من الياء وحدها مثل (آل يعقوب) وكذا رسمت في جميع المصاحف وقرأ الباقون بكسر الهمزة واسكان اللام بعدها ووصلها بالياء كلمة واحدة في الحالين . وانفرد ابن مهران بذلك عن روح فخالف فيه سائر الرواة"
+   },
+   "okuyan": [
+    "نافع",
+    "ابن عامر",
+    "يعقوب"
+   ],
+   "okuyan_acilim": [
+    "Nâfi'",
+    "İbn Âmir",
+    "Ya'kûb"
+   ],
+   "okuyan_duzeyi": "imam",
+   "hafs_ile_okuyan": [
+    "الباقون"
+   ],
+   "belirsiz": "\"وانفرد ابن مهران بذلك عن روح\": \"بذلك\"nin göndergesi (Ya'kûb'un آل ياسين okuyuşu mu, الباقون okuyuşu mu) cümleden kesin çıkmıyor; Ravh'ın konumu çözülmedi",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "11-14",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "not": "Hafs ana tabanda iki token (إِلْ | يَاسِينَ), morph tek kelime (37:130:3); kaynak \"rasm bütün mushaflarda ayrık\" diyor. Ayrıca bkz. B-25 (vakıf atfı)"
+  },
+  {
+   "id": "B-25",
+   "ayet": "37:130",
+   "kelime": {
+    "morph": [
+     "37:130:3"
+    ],
+    "token": [
+     3,
+     4
+    ]
+   },
+   "hafs_bicim": "إِلْ يَاسِينَ",
+   "hafs_metin_sha": "1077a3a8f1f2e444b3d3baf96c12f6d5d9c22c65182d7102d8a7fdf8d46e755d",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم في الوقف على المرسوم في وصل المقطوع أنها على قراءة هؤلاء لا يجوز قطعها فيوقف على اللام لكونها من نفس الكلمة اتفاقا وذلك مما لا نعلم فيه خلافا والله أعلم"
+   },
+   "atif": {
+    "metin": "وتقدم في الوقف على المرسوم في وصل المقطوع أنها على قراءة هؤلاء لا يجوز قطعها فيوقف على اللام لكونها من نفس الكلمة اتفاقا",
+    "gonderilen_bab": "باب الوقف على مرسوم الخط — وصل المقطوع (kaynakta \"الوقف على المرسوم\")"
+   },
+   "okuyan": [
+    "هؤلاء"
+   ],
+   "okuyan_acilim": [
+    "göndergesi belirsiz"
+   ],
+   "okuyan_duzeyi": "belirtilmemiş (atıf)",
+   "belirsiz": "\"هؤلاء\" hangi gruptur (آل ياسين okuyanlar mı, الباقون mu) cümleden kesin değil; çözülmedi",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "14-17",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B"
+  },
+  {
+   "id": "B-26",
+   "ayet": "37:153",
+   "kelime": {
+    "morph": [
+     "37:153:1"
+    ],
+    "token": [
+     1
+    ]
+   },
+   "hafs_bicim": "أَصْطَفَى",
+   "hafs_metin_sha": "dadc18823976303baf959ca11e425ca4b8897c8c3c3320f3d8b4ab0d3dd41f9f",
+   "fark_turu": "ferş-harf",
+   "farkli_okuyus": {
+    "harekeli": "ٱصْطَفَى",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu; ibtidâda إِصْطَفَى",
+    "tarif": "(واختلفوا) في (اصطفى) فقرأ أبو جعفر بوصل الهمزة على لفظ الخبر فيبتدئ بهمزة مكسورة . واختلف عن ورش فروى الأصبهاني عنه كذلك وهي رواية إسماعيل بن جعفر عن نافع وروى عنه الأزرق بقطع الهمزة على لفظ الاستفهام وكذلك قرأ الباقون"
+   },
+   "okuyan": [
+    "أبو جعفر"
+   ],
+   "okuyan_acilim": [
+    "Ebû Ca'fer"
+   ],
+   "okuyan_duzeyi": "imam",
+   "hafs_ile_okuyan": [
+    "الأزرق عن ورش",
+    "الباقون"
+   ],
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "17-20",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "soru -> haber; anlam değişir"
+  },
+  {
+   "id": "B-27",
+   "ayet": "37:153",
+   "kelime": {
+    "morph": [
+     "37:153:1"
+    ],
+    "token": [
+     1
+    ]
+   },
+   "hafs_bicim": "أَصْطَفَى",
+   "hafs_metin_sha": "dadc18823976303baf959ca11e425ca4b8897c8c3c3320f3d8b4ab0d3dd41f9f",
+   "fark_turu": "ferş-harf",
+   "farkli_okuyus": {
+    "harekeli": "ٱصْطَفَى",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(واختلفوا) في (اصطفى) فقرأ أبو جعفر بوصل الهمزة على لفظ الخبر فيبتدئ بهمزة مكسورة . واختلف عن ورش فروى الأصبهاني عنه كذلك وهي رواية إسماعيل بن جعفر عن نافع وروى عنه الأزرق بقطع الهمزة على لفظ الاستفهام وكذلك قرأ الباقون"
+   },
+   "okuyan": [
+    "ورش (رواية الأصبهاني)"
+   ],
+   "okuyan_acilim": [
+    "Verş — el-Isbahânî tarîki; kaynak: İsmâil b. Ca'fer'in Nâfi'den rivayeti de böyle"
+   ],
+   "okuyan_duzeyi": "tarik",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "18-19",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-28",
+   "ayet": "37:155",
+   "kelime": {
+    "morph": [
+     "37:155:2"
+    ],
+    "token": [
+     2
+    ]
+   },
+   "hafs_bicim": "تَذَكَّرُونَ",
+   "hafs_metin_sha": "4e0804f00ed7fa870194ffa2f29e6d194dec15e1737f2247807a0053e98d8e89",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم (أفلا تذكرون) في الأنعام"
+   },
+   "atif": {
+    "metin": "وتقدم (أفلا تذكرون) في الأنعام",
+    "gonderilen_bab": "سورة الأنعام (ferş)"
+   },
+   "okuyan": [],
+   "okuyan_acilim": [],
+   "okuyan_duzeyi": "belirtilmemiş (atıf)",
+   "belirsiz": "atıf iki kelimelik ifade veriyor; farkın hangi kelimede olduğu atıfta (B çözmedi)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": 20,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "not": "adres ikinci kelimeye (تَذَكَّرُونَ) verildi; atıf iki kelimelik ifadeyi anıyor"
+  },
+  {
+   "id": "B-29",
+   "ayet": "37:163",
+   "kelime": {
+    "morph": [
+     "37:163:4"
+    ],
+    "token": [
+     4
+    ]
+   },
+   "hafs_bicim": "صَالِ",
+   "hafs_metin_sha": "bd449f191f84e74bd92af10ec38909e86aaa12347dcde6aa8d382792ae709628",
+   "fark_turu": "atif",
+   "farkli_okuyus": {
+    "harekeli": null,
+    "tarif": "وتقدم الوقف على (صال الجحيم) ليعقوب في بابه"
+   },
+   "atif": {
+    "metin": "وتقدم الوقف على (صال الجحيم) ليعقوب في بابه",
+    "gonderilen_bab": "\"في بابه\" (bâb adı verilmemiş; vakıf bâbı)"
+   },
+   "okuyan": [
+    "يعقوب"
+   ],
+   "okuyan_acilim": [
+    "Ya'kûb"
+   ],
+   "okuyan_duzeyi": "imam",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "20-21",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null,
+   "not": "yalnız vakıf hâli; usûl"
+  },
+  {
+   "id": "B-30",
+   "ayet": "37:102",
+   "kelime": {
+    "morph": [
+     "37:102:7"
+    ],
+    "token": [
+     7
+    ]
+   },
+   "hafs_bicim": "إِنِّىٓ",
+   "hafs_metin_sha": "17890237fc28215d3e52844d3dce8d6cd7f1e60d14bff0a74f4f7ed91c3a5bfa",
+   "fark_turu": "usul",
+   "farkli_okuyus": {
+    "harekeli": "إِنِّىَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu (yâ fethası)",
+    "tarif": "(وفيها من الإضافة ثلاث ياآت) (إني أرى · إني أذبحك) فتحهما المدنيان وابن كثير وأبو عمرو، (ستجدني إن شاء الله) فتحها المدنيان"
+   },
+   "okuyan": [
+    "المدنيان",
+    "ابن كثير",
+    "أبو عمرو"
+   ],
+   "okuyan_acilim": [
+    "Nâfi' ve Ebû Ca'fer (المدنيان)",
+    "İbn Kesîr",
+    "Ebû Amr"
+   ],
+   "okuyan_duzeyi": "imam",
+   "usul_alt": "ياءات الإضافة",
+   "belirsiz": null,
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "22-23",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B"
+  },
+  {
+   "id": "B-31",
+   "ayet": "37:102",
+   "kelime": {
+    "morph": [
+     "37:102:11"
+    ],
+    "token": [
+     11
+    ]
+   },
+   "hafs_bicim": "أَنِّىٓ",
+   "hafs_metin_sha": "17890237fc28215d3e52844d3dce8d6cd7f1e60d14bff0a74f4f7ed91c3a5bfa",
+   "fark_turu": "usul",
+   "farkli_okuyus": {
+    "harekeli": "أَنِّىَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu (yâ fethası)",
+    "tarif": "(وفيها من الإضافة ثلاث ياآت) (إني أرى · إني أذبحك) فتحهما المدنيان وابن كثير وأبو عمرو، (ستجدني إن شاء الله) فتحها المدنيان"
+   },
+   "okuyan": [
+    "المدنيان",
+    "ابن كثير",
+    "أبو عمرو"
+   ],
+   "okuyan_acilim": [
+    "Nâfi' ve Ebû Ca'fer (المدنيان)",
+    "İbn Kesîr",
+    "Ebû Amr"
+   ],
+   "okuyan_duzeyi": "imam",
+   "usul_alt": "ياءات الإضافة",
+   "belirsiz": "kaynak yazımı \"إنى\" ile Hafs أَنِّىٓ uyuşmuyor; s. 356-361'de bu kelimenin hemzesi için ayrı bir ihtilaf maddesi yok; yazım farkı muhtemelen yalnız dizgi/alıntı biçimi, ama B karar vermedi",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "22-23",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "not": "kaynak \"إنى أذبحك\" yazıyor; Hafs ana tabanı أَنِّىٓ (hemze fethalı). Kaynaktaki kesre okunuşu dizgi mi yoksa farklı bir şey mi — B karar vermedi"
+  },
+  {
+   "id": "B-32",
+   "ayet": "37:102",
+   "kelime": {
+    "morph": [
+     "37:102:21"
+    ],
+    "token": [
+     23
+    ]
+   },
+   "hafs_bicim": "سَتَجِدُنِىٓ",
+   "hafs_metin_sha": "17890237fc28215d3e52844d3dce8d6cd7f1e60d14bff0a74f4f7ed91c3a5bfa",
+   "fark_turu": "usul",
+   "farkli_okuyus": {
+    "harekeli": "سَتَجِدُنِىَ",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu (yâ fethası)",
+    "tarif": "(وفيها من الإضافة ثلاث ياآت) (إني أرى · إني أذبحك) فتحهما المدنيان وابن كثير وأبو عمرو، (ستجدني إن شاء الله) فتحها المدنيان"
+   },
+   "okuyan": [
+    "المدنيان"
+   ],
+   "okuyan_acilim": [
+    "Nâfi' ve Ebû Ca'fer (المدنيان)"
+   ],
+   "okuyan_duzeyi": "imam",
+   "usul_alt": "ياءات الإضافة",
+   "belirsiz": null,
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 360,
+    "satir_yaklasik": "22-23",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B"
+  },
+  {
+   "id": "B-33",
+   "ayet": "37:99",
+   "kelime": {
+    "morph": [
+     "37:99:6"
+    ],
+    "token": [
+     6
+    ]
+   },
+   "hafs_bicim": "سَيَهْدِينِ",
+   "hafs_metin_sha": "16e17ec451b2183f575d8149f0516f645da68f4215c9b3a9ee1a0718f8e25fb6",
+   "fark_turu": "usul",
+   "farkli_okuyus": {
+    "harekeli": "سَيَهْدِينِى",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(ومن الزوائد ياآن) (سيهدين) أثبتها في الحالين يعقوب (لتردين) أثبتها وصلا ورش وأثبتها في الحالين يعقوب"
+   },
+   "okuyan": [
+    "يعقوب"
+   ],
+   "okuyan_acilim": [
+    "Ya'kûb"
+   ],
+   "okuyan_duzeyi": "imam",
+   "usul_alt": "ياءات الزوائد (vasl + vakıf)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 361,
+    "satir_yaklasik": 1,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-34",
+   "ayet": "37:56",
+   "kelime": {
+    "morph": [
+     "37:56:5"
+    ],
+    "token": [
+     5
+    ]
+   },
+   "hafs_bicim": "لَتُرْدِينِ",
+   "hafs_metin_sha": "d6dcbbd074a802a068ec75940678bfad312427e223c434695367aa33dcdb9517",
+   "fark_turu": "usul",
+   "farkli_okuyus": {
+    "harekeli": "لَتُرْدِينِى",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(ومن الزوائد ياآن) (سيهدين) أثبتها في الحالين يعقوب (لتردين) أثبتها وصلا ورش وأثبتها في الحالين يعقوب"
+   },
+   "okuyan": [
+    "ورش"
+   ],
+   "okuyan_acilim": [
+    "Verş (Nâfi' râvîsi)"
+   ],
+   "okuyan_duzeyi": "ravi",
+   "usul_alt": "ياءات الزوائد (yalnız vasl)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 361,
+    "satir_yaklasik": "1-2",
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  },
+  {
+   "id": "B-35",
+   "ayet": "37:56",
+   "kelime": {
+    "morph": [
+     "37:56:5"
+    ],
+    "token": [
+     5
+    ]
+   },
+   "hafs_bicim": "لَتُرْدِينِ",
+   "hafs_metin_sha": "d6dcbbd074a802a068ec75940678bfad312427e223c434695367aa33dcdb9517",
+   "fark_turu": "usul",
+   "farkli_okuyus": {
+    "harekeli": "لَتُرْدِينِى",
+    "harekeli_notu": "harekeli biçim kaynakta yok (kaynak harekesiz dizgi); tarif cümlesinden B tarafından kuruldu",
+    "tarif": "(ومن الزوائد ياآن) (سيهدين) أثبتها في الحالين يعقوب (لتردين) أثبتها وصلا ورش وأثبتها في الحالين يعقوب"
+   },
+   "okuyan": [
+    "يعقوب"
+   ],
+   "okuyan_acilim": [
+    "Ya'kûb"
+   ],
+   "okuyan_duzeyi": "imam",
+   "usul_alt": "ياءات الزوائد (vasl + vakıf)",
+   "tarik": "Neşr (Tayyibe)",
+   "kaynak": {
+    "kod": "K1",
+    "eser": "en-Neşr fi'l-kırââti'l-aşr, ed-Dabbâ' baskısı (DKİ ofseti)",
+    "cilt": 2,
+    "sayfa": 361,
+    "satir_yaklasik": 2,
+    "dosya_sha256": "bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c"
+   },
+   "dogrulama": "sayfada_okundu_B",
+   "belirsiz": null
+  }
+ ]
+}
