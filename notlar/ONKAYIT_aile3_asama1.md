@@ -1,5 +1,45 @@
 # Ön-kayıt — Aile 3 Aşama 1: T3 (Kasiski / periyot) testi, rasm-2 harf akışı, iki null (öz-vekil Markov-2 ∩ sûre içi sözcük karıştırma vekili)
 
+## Değişiklik günlüğü — sürüm 4.2 (c4a81e17, SHA256 7b89fd54…) → sürüm 4.3 (2026-12-09, kriptolog, Mercek Oturum 25)
+
+Girdiler: KARARLAR **md. 120, 121, 122, 123** · denetçi `notlar/ekip_masasi/aile3_asama1/rapor_aile3_kapi_1.md` (KALIR; Y-1…Y-14; ölçüm mantığı — K6, `kosul_karari`, U-3, U-5,
+U-6, sürdürme — GEÇER) · temsilci notu `temsilci_seviye_25.md` (kanca modül düzeyinde bulgusu) · depoya eklenen `.gitattributes` (`* -text`, Y-6). **Kur'an verisi üzerinde hiçbir
+ölçüm yapılmadı;** `veri/` açılmadı, `metin_taban` çağrılmadı; tam `--kapi` / `--guc` başlatılmadı (`AILE3_A1_*_ONAYI` kurulmadı). KARARLAR'a yazılmadı.
+**Kapı dosyası kapı-1 → kapı-2:** `betikler/aile3_t3_kapi.py` SHA256 `68e5f4e509cbdb36e3f0ff154120fbc4e9ae0b083eef4179d37833e60d83c650` → **`46f666cf068a6fb6970548dc0c7676ff2b28484eb913a212033a2e925f7058f4`**
+(`KAPI_SURUM = "kapi-2"`). Yeni dosya `requirements_kapi.txt` (numpy==2.5.3, scipy==1.18.1). `betikler/aile3_t3.py` **değişmedi** (sürüm 3.2, 63a2b1d4…).
+**Sadakat:** kapı-2 Linux'ta kapı-1 ile bayt eşit sonuç verir — denetçinin iki referans parmak izi (`kosullar` 95d78820…7f7b; güç `tablo` c59e30a8…6e28) kapı-2 ile 1 işçi ve
+2 spawn işçisiyle yeniden üretildi, **dördü de eşit** (§16.2 sürüm 4.3). Ölçüm mantığına dokunulmadı; tek ölçüm satırı değişikliği md. 123 (kapıda doğmayan durum).
+
+**Bölüm 1 — md. 120–123'ün işlenmesi:**
+| Karar | Kullanıcı sözü | Ne yapıldı | Seçilmeyenler | Yer |
+|---|---|---|---|---|
+| md. 120 (Kart 18, kapı koşusunun ortamı; Seviye 3) | "(b) Doğrudan Windows" | Kapı-2 Windows'a uyarlandı: paralel çalışma **her platformda `spawn`** (Linux'ta sınanan yol Windows'takiyle aynı); körlük kancası platformdan bağımsız (realpath + `os.path.normcase` + `os.sep`; ntpath birim sınaması); dizin fsync'i yalnız POSIX'te; `newline="\n"`; `os.replace` için Windows kilit yeniden denemesi; öz-sınama Windows'ta koşabilir (taskkill /F /T; UTF-8 alt süreç); konsol UTF-8. Ortam sürümleri **değişmedi** (3.13.18 / 2.5.3 / 1.18.1, katı); kapı için `requirements_kapi.txt` ve ayrı `.venv-kapi`. Platform bilgisi yapılandırmaya yazılır (Y-8). Aynı platform şartı ayrıca sorulacak (ön şart 15, yeni). | "(a) WSL2" · "(c) sürüm denetimi gevşesin (3.13.x)" | §3.3, §12, §13, §17 |
+| md. 121 (Kart 19, üç ölçüm ayrıntısı; Seviye 2, toplu) | "(a) Üçü yazıldığı gibi onay" | U-4, U-6 ve S3 / S4 doğrulama satırlarının V-1 hükmü onaylı; metinlerdeki "denetçi ve matematikçi görmedi" notları güncellendi (denetçi U-4 / U-6 GEÇER). Kod değişmedi. | "(b) madde madde" · "(c) S3/S4 çıkarılsın (12 hücre)" | §8.3, §9.2 K6 (v) |
+| md. 122 (Kart 20, Kur'an kipinin çekirdeği; Seviye 2) | "(a) Aynı parça (içe aktar)" | `aile3_t3.py` sürüm 4 çekirdeği kapı dosyasından **içe aktarır**. Kapı-2'de kanca, OMP değişkenleri ve bayt kodu ayarı yalnız doğrudan koşuda (`__main__`) ve onun spawn işçisinde (`__mp_main__`) kurulur; içe aktarma yan etkisizdir (öz-sınama 12c alt süreçte gösterir). Kapı dosyası Kur'an koşusunun da bağımlılığıdır. | "(b) kanıtlanmış ikiz kopya" · "(c) üçüncü ortak dosya" | §3.3, §13 madde 1a |
+| md. 123 (Kart 21, K6'da üç harfli ilk ayet; Seviye 2) | "(a) Gözlenen hâliyle kalsın" | §9.2 K6 (v) yazıldı. Kur'an kipi md. 122 ile `k6_markov_vekil`'i kapı dosyasından alacağından ve kapı-1 bu durumda `NotImplementedError` ile **duruyordu** (kural genel olarak doğru davranmıyordu), kural kapı-2'ye de yazıldı: ayet sabit kümeye girer, çekiliş yapılmaz (öz-sınama 6b). D3v'de doğmaz (her ayet ≥ 8 harf) → kapı / güç akışı değişmez (parmak izleri eşit). Etkilenen sûre listesi (yalnız harf sayısıyla) Kur'an kipi işidir. | "(b) ikinci ayetle tek parça" · "(c) önce kural önerisi" | §9.2 K6 (v) |
+
+**Bölüm 2 — denetçi rapor KAPI-1 bulgularının işlenmesi (kapı-2; satır numaraları kapı-2 dosyasında):**
+| Bulgu | Ne yapıldı | Yer |
+|---|---|---|
+| Y-1 (engelleyici) | Tam kip ara kayıt dizinleri (`ciktilar/aile3/ara/t3_kapi`, `…/t3_guc`, `ciktilar/aile3/kapi_duman`) izinli dizin listesine (`IZINLI_DIZINLER`). Öz-sınama **12b**: (i) süreç içinde gerçek tam kip yollarındaki 25 dizin / dosya kancadan geçer, 7 komşu yol geçmez; (ii) depo dışında kurulan bir **depo kopyasında** (tuzak `veri/kuran_veri.json`, `notlar/YAPILACAKLAR.md` … — Kur'an verisi değil) betik `--yol-sinama` ile tam kip yollarına gerçekten yazar, aynı komutla sürdürür (bayt eşit), güçte 2 spawn işçisi kullanır. | §3.3, §16.2 |
+| Y-2 | `K` realpath; `_rel_genel` normcase + `os.sep`; izin kümeleri ve modül listeleri normcase'li; çözülemeyen yol **reddedilir** (fail-closed). Her kipte koşu başında ve her spawn işçisinde **canlılık sınaması**: veri/ yolu yalnız kanca fonksiyonuna verilir; izinli olmayan `notlar/YAPILACAKLAR.md` `open`, `io.open_code`, `os.open` ile, depo kökü `os.open` ile, POSIX'te dir_fd ile açılmaya çalışılır → hepsinde kancadan PermissionError beklenir, yoksa DURUR. ntpath birim sınaması (15 Windows yolu; kapı-1 mantığı 8 yasak yolu kaçırırdı). | §3.3 |
+| Y-3 | Dizin fsync'i yalnız POSIX; `newline="\n"`, UTF-8; `os.replace` WinError 5 / 32'de 5 × 0,5 sn yeniden deneme. | §12 |
+| Y-4 | `spawn` her platformda; işçi başlangıcı kancanın canlılığını sınar (ana süreçte kanca kuruluysa); prctl yalnız Linux'ta; işçide durma SystemExit değil RuntimeError (havuz takılmaz). Öz-sınama 13 paralel = seri spawn ile. | §12 |
+| Y-5 | md. 120 ile kapandı (sürümler değişmez; `requirements_kapi.txt`). | §12 |
+| Y-6 | Depoya `.gitattributes` (`* -text`) eklendi (yönetici); kapı tarafında ek iş yok — Windows kılavuzunda SHA denetim adımı (§12). | §12 |
+| Y-7 | Öz-sınama Windows'ta: süreç ağacı POSIX'te killpg / SIGKILL, Windows'ta `taskkill /F /T` (başarısızsa `Popen.kill()`), `CREATE_NEW_PROCESS_GROUP`; alt süreç ortamında `PYTHONUTF8=1`, çıktı `decode("utf-8", "replace")`. Geçici dizin `shutil.rmtree` yerine mutlak yollarla silinir (rmtree'nin dir_fd + göreli adları kancaya takılıp `ignore_errors` ile artık bırakıyordu — kapı-1'de görüldü). | §16.2 |
+| Y-8 | `ortam` alanına `platform` (`platform.system()`) ve `makine` (`platform.machine()`); yapılandırma SHA'sına girer (platform değişirse sürdürme durur). `kosullar` / `tablo` parmak izleri yapılandırmayı içermez → çapraz platform karşılaştırması etkilenmez. | §12 |
+| Y-9 | Göreli yolda '..' reddi; göreli yol depo kökü, ataları ve izinli dizinler üzerinden de çözülür (var olan bir depo dosyasına düşerse ret); depo kök dizini açılamaz. Kalan sınırlar §3.3'te bir cümleyle. | §3.3 |
+| Y-10 | Bağımlılık SHA'ları koşu sonunda, birleştirmeden önce yeniden denetlenir. | §13 madde 2b |
+| Y-11 | `__main__` başında stdout / stderr `reconfigure(encoding="utf-8", errors="replace")`; PowerShell komutları §12 / §13'te. | §12, §13 |
+| Y-12 | Yalnız metin (işletim notu): §12. | §12 |
+| Y-13, Y-14 | Bilgi; kod değişmedi (Y-13 güç kipinin kapı kararına bakmaması: §8.2'ye göre kapı düşerse kullanıcıya dönülür, güç zaten ayrı onayla). | — |
+
+**Bölüm 3 — metin:** §0, §3.1 (kapı-2 SHA), §3.3 (kanca yeri, içe aktarma, körlük sınırları), §9.2 K6 (v) (md. 121 notu, md. 123 cümlesi), §11.1 madde 21, §11.3 sürüm 4.3,
+§12 (fork → spawn, Windows, platform kaydı, `requirements_kapi.txt`), §13 madde 1a / 2 / 2b / 3 (kapı-2 SHA, PowerShell komutları), §16.1, §16.2, §17 ön şartlar (3, 6, 7; 15 yeni).
+
+---
+
 ## Değişiklik günlüğü — sürüm 4.1 (96544099) → sürüm 4.2 (2026-12-09, kriptolog, Mercek Oturum 24)
 
 Girdiler: KARARLAR **md. 117, 118, 119** (36f3c2e8) · denetçi `notlar/denetim_okuma_sonu/rapor_aile3_k7_1.md` (Z-4) · kriptolog betik planı
@@ -464,8 +504,11 @@ Ayrıca: §13 madde 3'teki "karıştırılmış gerçek iskelet denemesi" sorusu
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 4.2 (metin), TASLAK (2026-12-09, kriptolog, Mercek Oturum 24). **DONDURULMADI.** Kur'an verisi üzerinde hiçbir T3 / T4 değeri,
-sıklık, otokorelasyon, entropi ya da p değeri hesaplanmadı (§11). Betik `betikler/aile3_t3.py` (sürüm 3.2; ön-kayıt sürüm 3.3, 3.4, 3.5, 4, 4.1 ve 4.2'de değişmedi) yalnız sentetik kipte çalışır; Kur'an kipi kapalıdır.
+**Durum:** SÜRÜM 4.3 (metin), TASLAK (2026-12-09, kriptolog, Mercek Oturum 25). **DONDURULMADI.** Kur'an verisi üzerinde hiçbir T3 / T4 değeri,
+sıklık, otokorelasyon, entropi ya da p değeri hesaplanmadı (§11). Betik `betikler/aile3_t3.py` (sürüm 3.2; ön-kayıt sürüm 3.3, 3.4, 3.5, 4, 4.1, 4.2 ve 4.3'te değişmedi) yalnız sentetik kipte çalışır; Kur'an kipi kapalıdır.
+**Sürüm 4.3 (md. 120–123; denetim `rapor_aile3_kapi_1.md` KALIR → kapı-2):** kapı dosyası **kapı-2** (SHA256 `46f666cf…`; Windows'a uyarlandı — spawn, platformdan bağımsız körlük
+kancası ve canlılık sınaması, Windows'ta koşan öz-sınama, platform kaydı; Y-1 tam kip ara kayıt dizini düzeltildi; md. 122 içe aktarma yan etkisiz; md. 123 K6 ilk ayet kuralı).
+Kapı-2'nin Linux sonuçları kapı-1 ile bayt eşit (denetçi parmak izleri). Kapı-2 **yeniden denetlenmedi**; kapı koşusu **başlatılmadı**.
 **Sürüm 4.2 (md. 117–119):** betik iki dosyaya bölündü (md. 119; §3.3): **kapı dosyası** `betikler/aile3_t3_kapi.py` (kapı-1, SHA256 `68e5f4e5…`; kapı + güç + sentetik
 öz-sınama; Kur'an verisini okumaz ve okumadığını denetler) yazıldı, **denetlenmedi**, kapı koşusu **başlatılmadı**; Kur'an kipi `aile3_t3.py` sürüm 4'te yazılacak. **md. 117**
 (K7 geniş okuma, kullanıcı: "(b) Geniş okuma — 68 ayet"), **md. 118** (kesintide aynı tohumla sürme, kullanıcı: "(a) Kaldığı yerden sürsün"), **md. 119** (kapı erken, kullanıcı:
@@ -480,12 +523,13 @@ katı periyot, `kat_P`), **md. 109** (ikinci null: sûre içi, komşu sınıf ko
 Markov-2 tek model) ve **md. 111** (ayrıştırma kolları K5 + K6 + K7; K6 kol kapısı D3v; geri çekilme kuralı; K6 güç ≈ 0 uyarısı kayıtta) ve **md. 112** (ham kol K3 koşulmaz; kapı ölçütü (iii)
 yalnız raporlanır, kapı kararı (i) + (ii) + V-7; bedel cümlesi §10'da) ve **md. 113** (V paketi V-1…V-8 toplu onaylandı) işlendi. **Kapı 8 koşuldur** (§8.2);
 K6 kol kapısı (D3v, k = 9) ana kapının koşulu değildir, düşerse yalnız K6 düşer.
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 28g · 53d · 58b · 58c · 71c · 71d · 71e · 71h · 72i · 72m · 72q · 77 · 77a · 78 · 79 (79a) · 83 · 83a · 83b · 86 · 89c · 90 · 91c · **106 (106a, 106b, 106c)** · **107** · **108** · **109** · **110 (110a, 110b)** · **111** · **112 (112a, 112b)** · **113** · **114** · **115** · **116** · **117** · **118** · **119**.
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 28g · 53d · 58b · 58c · 71c · 71d · 71e · 71h · 72i · 72m · 72q · 77 · 77a · 78 · 79 (79a) · 83 · 83a · 83b · 86 · 89c · 90 · 91c · **106 (106a, 106b, 106c)** · **107** · **108** · **109** · **110 (110a, 110b)** · **111** · **112 (112a, 112b)** · **113** · **114** · **115** · **116** · **117** · **118** · **119** · **120** · **121** · **122** · **123**.
 **Kaynak belgeler:** `notlar/AILE3_ASAMA0_rapor.md` (§2.2 öz-vekil, §2.3, §4 K-A3-2, §5 N2 / N5, §6 körlük notu) · `notlar/KRIPTOLOG_TUR3_okuma_modelleri_ve_gizli_mesaj_testleri.md`
 (§2.1 T3, §2.8 program) · `notlar/AILE3_metin_tarihci_denetimi.md` · `betikler/aile3_t14_guc.py` (T3 kodu) · denetim `rapor_aile3_asama1_0.md`, `_1.md`, `_2.md`, `_3.md`, `_4.md`, `_5.md`, `_6.md`, `_7.md` · matematikçi kartı 1, 2, 3, 4, 5, 6 ve 7 · dilbilimci kartı `dilbilimci_k7_1.md` (K7 ölçütü) · biçim örneği `notlar/ONKAYIT_K3_H1k2.md`.
 **Öncelik kuralı:** Karar defteri bu metinden önce gelir. Bu metindeki her "eğilim" kriptoloğun önerisidir; kararı kullanıcı verir (§15).
 **Sıra (sürüm 4.2; md. 119):** §15 açık noktaları (kullanıcı; md. 91c; Tur 1–5 md. 106–116 ile, Tur 6 md. 117–119 ile kapandı; **açık nokta kalmadı**) → sürüm 4.2 metni (bu sürüm)
-→ **kapı dosyasının denetimi** (denetçi; matematikçi incelemesi) → kapı dosyasının SHA'sı kayda geçer → **§8.2 kalibrasyon kapısı koşusu** (arka plan; md. 119) ve **aynı anda**
+→ **kapı dosyasının denetimi** (denetçi; rapor KAPI-1 KALIR → kapı-2 (sürüm 4.3) → yeniden denetim) → kapı-2'nin Windows'ta (md. 120) `--ozsinama` rc 0 ve
+çapraz platform parmak izi denetimi → kapı dosyasının SHA'sı kayda geçer → **§8.2 kalibrasyon kapısı koşusu** (arka plan; md. 119) ve **aynı anda**
 `aile3_t3.py` sürüm 4'ün Kur'an kipi ve K5 / K6 / K7 kollarının yazımı → K7 listesinin denetimi ve dondurulması → betik denetimi → **§8.3 güç ölçümü** (kapıdan sonra) →
 dondurma ön şartları (§17 sonu) → **dondurma (Seviye 3)** → **T2'den sonra** tek gerçek koşu (Seviye 3; md. 71c). Kapı dosyası ya da bağımlılıklarından biri kapı koşusundan
 sonra değişirse kapı koşusu geçersizdir (md. 119; §13 madde 2b).
@@ -562,19 +606,32 @@ md. 90: harf = rasm-2 token uzunluğu → T3'ün harf akışı md. 90 harf tanı
 | `notlar/ekip_masasi/aile3_asama1/matematikci_1_sentetik/d3.json` (V-8 Δz_P kaynağı, `z_ort_P2..25`; B3) | 625e5d589aa91545ce13bc7e3522c6f99250a8930927acd5ece238be56458ebc |
 | `notlar/ekip_masasi/aile3_asama1/matematikci_1_sentetik/d3b.json` (V-8 Δz_P kaynağı, `z_ort_P2..25`; B3) | 4a3b2ce925c7ffad5668a181c282c0d270130286fbd4117ddb6e74db81b16830 |
 | `betikler/aile3_t3.py` (sürüm 3.2 iskelet; iki null, koşulamadı kuralı (tam eşitlikle), komşu sınıf kipi, karar sabitleri `KARAR_KESISIM` / `KARAR_KARISTIRMA` (md. 108 / 109); sürüm 4'te Kur'an kipi dosyası olur, §3.3; dondurmada yeniden yazılır) | 63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22 |
-| `betikler/aile3_t3_kapi.py` (kapı dosyası, kapı-1; md. 119; §3.3; **denetlenmedi** — denetimde değişirse yeni SHA buraya yazılır; kapı koşusunun SHA'sı kapı çıktısındadır) | 68e5f4e509cbdb36e3f0ff154120fbc4e9ae0b083eef4179d37833e60d83c650 |
+| `betikler/aile3_t3_kapi.py` (kapı dosyası, **kapı-2**; md. 119, 120, 122, 123; §3.3; kapı-1 `68e5f4e5…` denetimde KALDI (rapor KAPI-1); kapı-2 **yeniden denetlenmedi** — değişirse yeni SHA buraya yazılır; kapı koşusunun SHA'sı kapı çıktısındadır; md. 122 ile Kur'an koşusunun da bağımlılığı) | 46f666cf068a6fb6970548dc0c7676ff2b28484eb913a212033a2e925f7058f4 |
+| `requirements_kapi.txt` (kapı ortamı: numpy==2.5.3, scipy==1.18.1; §12; md. 120) | ‹parmak izine dondurmada› |
 | `tablolar/aile3_k7_liste.json` (§9.2 K7 **donmuş** liste; md. 116 + md. 117, 68 ayet; okunan alan `liste[*].ayet`; denetçi rapor K7-1 Z-4) | ‹dilbilimci dondurunca parmak izine› |
 | `notlar/ekip_masasi/aile3_asama1/matematikci_1_sentetik/mt_sentetik.py` (D3 / D3b / heterojen üreteçleri; kapı için kaynak) | 0d54603dbae5245fb54020c875f284632f4110f417860d2761fcada5bbfc992d |
 
 Gerçek kip, koşudan önce `metin_taban.akis_sha("ana","rasm2")` = abd31f92… eşitliğini ve yukarıdaki dosya SHA'larını denetler; tutmazsa durur.
 
-### 3.3 Betik düzeni — iki dosya (md. 119; kullanıcı: "(a) Erken başlasın"; sürüm 4.2)
-- **Kapı dosyası `betikler/aile3_t3_kapi.py`** (kapı-1, SHA256 `68e5f4e509cbdb36e3f0ff154120fbc4e9ae0b083eef4179d37833e60d83c650`): §8.2 kapısı (8 koşul + K6 kol kapısı D3v), §8.3 güç ölçümü, sentetik öz-sınama
+### 3.3 Betik düzeni — iki dosya (md. 119; kullanıcı: "(a) Erken başlasın"; sürüm 4.2; sürüm 4.3: md. 120, 122, 123)
+- **Kapı dosyası `betikler/aile3_t3_kapi.py`** (**kapı-2**, SHA256 `46f666cf068a6fb6970548dc0c7676ff2b28484eb913a212033a2e925f7058f4`; kapı-1 `68e5f4e5…` denetimde KALDI): §8.2 kapısı (8 koşul + K6 kol kapısı D3v), §8.3 güç ölçümü, sentetik öz-sınama
   (`--ozsinama`), duman (`--duman`). **Kur'an verisini okumaz:** depo içinde yalnız izinli dosyaları açabilir (bir `sys.addaudithook` kancası öteki her açılışı
   `PermissionError` ile durdurur; `veri/`, öteki `tablolar/` dosyaları, `ciktilar/aile3`'teki öteki dosyalar, `notlar/okuma_metni.json` öz-sınamada denendi, engellendi);
   `metin_taban` / `aile3_taban` hiç yüklenmez; kapı / güç kipinde `aile3_t3.py` ve `mt_sentetik.py` de yüklenmez (her birimden sonra assert).
-- **Kur'an kipi dosyası `betikler/aile3_t3.py` sürüm 4** (yazılacak): Kur'an akışları, K5 / K6 / K7 kolları, Tablo A–D, parmak denetimi. **Öneri (kriptolog; karar değil):**
-  T3 çekirdeğini kapı dosyasından içe aktarır → kapının sınadığı kod Kur'an'da koşan kodla bayt aynı olur; o zaman kapı dosyası Kur'an koşusunun da bağımlılığıdır.
+  **Kancanın yeri ve platform (sürüm 4.3; md. 120, 122; denetim KAPI-1 Y-1, Y-2, Y-9):** kanca, OMP değişkenleri ve bayt kodu ayarı **yalnız** dosya doğrudan koşulduğunda
+  (`__main__`: `--ozsinama`, `--duman`, `--kapi`, `--guc`) ve onun spawn işçisinde (`__mp_main__`) kurulur; `import aile3_t3_kapi` **yan etkisizdir** (kanca yok, ortam
+  değişmez; içe aktarmada yalnız `aile3_t14_guc.py` SHA denetimiyle yüklenir; öz-sınama 12c alt süreçte gösterir). Yol karşılaştırması platformdan bağımsızdır: depo kökü
+  `realpath`; açılan yol `realpath` + `os.path.normcase` (Windows: küçük harf, ters bölü) ile depo köküne göre göreli yapılır, izin kümeleri de normcase'lidir; çözülemeyen yol
+  reddedilir. Tam kip ara kayıt dizinleri (`ciktilar/aile3/ara/t3_kapi`, `…/t3_guc`) ve duman dizini izinlidir (Y-1); depo kök dizini açılamaz. Göreli yolda '..' reddedilir;
+  göreli yol depo kökü, ataları ve izinli dizinler üzerinden de çözülür (dir_fd ile açılış audit olayında görünmez; Y-9). Her kipte koşu başında ve her işçide **canlılık sınaması**
+  yapılır: `veri/kuran_veri.json` yolu yalnız kanca fonksiyonuna verilir (dosya açılmaz); izinli olmayan, Kur'an verisi **olmayan** `notlar/YAPILACAKLAR.md` `open`,
+  `io.open_code`, `os.open` (POSIX'te dir_fd ile de) açılmaya çalışılır; kancadan PermissionError gelmezse koşu **durur** (fail-closed; Windows'ta yol çözümü bozulursa kanca sessizce
+  açık kalmaz). **Sınırlar (beyan):** kanca kazara okumayı önler, kötü niyetli koda karşı değildir — `ctypes` ile doğrudan sistem çağrısı, başka bir programın alt süreci, depo
+  dışındaki kopyalar ve depo dışı bir sembolik bağın altından dir_fd ile açılış kapsam dışıdır.
+- **Kur'an kipi dosyası `betikler/aile3_t3.py` sürüm 4** (yazılacak): Kur'an akışları, K5 / K6 / K7 kolları, Tablo A–D, parmak denetimi. **md. 122 (kullanıcı: "(a) Aynı parça
+  (içe aktar)"):** T3 çekirdeğini (K6 Markov köprüsü `k6_markov_vekil` dahil) kapı dosyasından **içe aktarır** → kapının sınadığı kod Kur'an'da koşan kodla aynıdır; kapı dosyası
+  Kur'an koşusunun da bağımlılığıdır ve kapı koşusundan sonra değişmez (md. 119). Kur'an kipi kendi körlük / kanca düzenini kendisi kurar (kapı dosyasının kancası Kur'an sürecinde
+  kurulmaz; kurulsaydı `veri/` açılamazdı — temsilci bulgusu).
 - **Çekirdek taşındı, içe aktarılmadı (gerekçe):** `aile3_t3.py` Kur'an kipi yazılırken değişecektir; `mt_sentetik.py` de modül düzeyinde `aile3_t3.py`'yi yükler (satır 9).
   Kapı bu ikisinden birini içe aktarsaydı, Kur'an kipinin yazımı kapı koşusunu md. 119 gereği geçersiz kılardı. Bu yüzden T3 çekirdeği (c_d, A_P, simetrik z, p, karar, Markov-2,
   vekil üretimi, komşu sınıf karıştırma, kesişim kararı) `aile3_t3.py` sürüm 3.2'den, D3 / D3b / het üreteçleri `mt_sentetik.py`'den kapı dosyasına **birebir kopyalandı**;
@@ -1002,7 +1059,7 @@ ve kullanıcıya dönülür (V-7 aynen: yeni tohumla yeniden koşma yok).
 - Maliyet (B = 99): 3 dil × (8 + 4) hücre ≈ 36 hücre; iki null ile hücre başına ≈ 35–40 dk (sürüm 1.1 kestirimi 25 dk × ≈ 1,5) ≈ 21–24 saat tek çekirdek (kestirim, serbest kip);
   komşu sınıf kipinde (md. 109) sözcük null'u ≈ 1,5 kat yavaş olduğundan ≈ 30–36 saat (kestirim; denetçi duman oranıyla ölçeklendi, ölçülmedi).
 - Açık sınır: sentetik parça boyları Kur'an sûre boylarının dağılımı değildir (V-4).
-- **Uygulama tanımı (sürüm 4.2, U-6; sonuç görülmeden):** hücreler (dil başına 14): S1 VIG blok × ρ {0,01; 0,05; 0,10; 0,25} · S2 ELS aralık × aynı 4 ρ · S2_ELS_atlama
+- **Uygulama tanımı (sürüm 4.2, U-6; sonuç görülmeden; md. 121 ile onaylandı — S3 / S4 V-1 hükmü "doğrulama satırı" işaretiyle dahil; denetçi rapor KAPI-1 GEÇER):** hücreler (dil başına 14): S1 VIG blok × ρ {0,01; 0,05; 0,10; 0,25} · S2 ELS aralık × aynı 4 ρ · S2_ELS_atlama
   (a = 20, ρ 0,01 / 0,025; a = 50, ρ 0,005 / 0,01) · **doğrulama satırları** S3 yerel yoğun ve S4 sözcük ikamesi, ρ = 0,10 (§8.1 hükmü bunlara da yazılır, "doğrulama satırı"
   işaretiyle). Bir birim = (dil, tekrar): metin alt 11'den bir kez üretilir (D1 / D2 Aşama 0 `uret`; **D3: dil örneği `[.., 94, 3, 1000]`, tek akış, N_HARF harf, sözcük sözcük**),
   bütün hücrelerde ortaktır; parça boylarının 114 log-düzgün ağırlığı alt 12'den **bir kez** çekilir ve her hücrede gömülmüş metnin harf sayısına ölçeklenir (S4 uzunluğu
@@ -1120,12 +1177,15 @@ Tablo Aşama 0 tek null (Markov-2) kanıtıdır. Kesişimin gücü tek null güc
     başlar; sonraki her ayet, önceki ayetin **sabit** son harfi ve ayet arası boşluktan oluşan durumla başlar (ayetler arası zincir kopmaz). (iii) Köprü: gövde, sabit son iki harfe
     ulaşma koşuluyla üretilir (Markov köprüsü; geri özyineleme, 29² = 841 durum); serbest üretip düz ekleme yapılmaz. (iv) Model: tek model (md. 110b; ortak kural 3). (v) Çekiliş
     sırası: bir sûrenin B vekili `[20261208, 31, 6, s]` tek akışından, vekil vekil, her vekilde ayetler mushaf sırasıyla. Kesinlik ana kol gibi yaklaşık (parametrik bootstrap).
-    **(v) uygulama tanımı (sürüm 4.2, U-4; kriptolog; sonuç görülmeden; denetçi ve matematikçi görmedi):** sabit son harfler ve (önceki ayetin sabit son harfi, boşluk) başlangıç
+    **(v) uygulama tanımı (sürüm 4.2, U-4; kriptolog; sonuç görülmeden; md. 121 ile onaylandı, kullanıcı: "(a) Üçü yazıldığı gibi onay"; denetçi rapor KAPI-1 GEÇER, kesin dağılım sınaması):** sabit son harfler ve (önceki ayetin sabit son harfi, boşluk) başlangıç
     durumu yüzünden bir vekilin ayetleri birbirinden **koşullu bağımsızdır**; bu yüzden çekiliş §6.2 (3) parti kuralıyla vektörleştirilir: 250'lik partiler (B = 99 → tek parti);
     parti içinde (vekil, ayet) satırlarının hepsi birlikte adım adım ilerler, her adımda etkin satırlar için tek bir `random(·)` çekilir ve **satır sırası "vekil vekil, her vekilde
     ayetler mushaf sırasıyla"dır** (vekil-büyük). Köprü tabloları (β_k, 29² durum) parça içinde (son iki harf) çifti başına bir kez hesaplanır. Dağılım lafzi sıralı çekilişle aynıdır;
-    yalnız akış farklıdır ve betik SHA'sıyla donar. **İlk ayet istisnası:** ilk ayetin harf sayısı gözlenen ilk iki sembolün harflerinden azsa (n_v − 2 < başlangıç harfi) tanım
-    eksiktir; D3v'de olmaz (her ayet ≥ 8 harf), kapı kodu bu durumda durur; Kur'an kipinde kural ayrıca yazılır (sonuç görülmeden). Öz-sınama 6: küçük alfabede köprü örnekleri
+    yalnız akış farklıdır ve betik SHA'sıyla donar. **İlk ayet istisnası (md. 123; kullanıcı: "(a) Gözlenen hâliyle kalsın"; sonuç görülmeden):** ilk ayetin gövdesi gözlenen ilk iki sembolün harflerinden kısaysa
+    (n_v − 2 < başlangıç harfi; aritmetikle yalnız n_v = 3 ve ilk iki sembol harf olduğunda) "ilk iki sembol" ve "son iki harf sabit" kuralları üç harfin hepsini sabitler: bu ayet
+    karşılaştırma metninde **gözlenen hâliyle kalır, değişmez**; çekiliş yapılmaz, sonraki ayet (bu ayetin sabit son harfi, boşluk) durumundan başlar (iki yazılı kural da bozulmaz).
+    Kural kapı-2'nin `k6_markov_vekil`'ine yazıldı (kapı-1 bu durumda dururdu; md. 122 ile Kur'an kipi bu fonksiyonu içe aktarır); D3v'de doğmaz (her ayet ≥ 8 harf), kapı / güç
+    akışı değişmez. Öz-sınama 6b sentetik örnekte sınar. Etkilenen sûrelerin listesi (ör. 2:1 الٓمٓ; yalnız harf sayısıyla) Kur'an kipi yazılırken çıkarılır ve kayda geçer. Öz-sınama 6: küçük alfabede köprü örnekleri
     bağımsız bir ret örneklemesiyle aynı dağılımda (ki-kare p = 0,57; §16.2).
     **Sözcük tarafı:** her ayetin son tokenı yerinde; öteki tokenlar **kendi ayeti içinde, komşu sınıf çiftleri korunarak** karıştırılır (§6.3 algoritması, ayet = karıştırma
     birimi, son token sabit; `--kenar-sabit` kuralının yalnız son token hâli). Çekiliş sırası: `[20261208, 32, 6, s]` tek akışından, vekil vekil, ayetler mushaf sırasıyla.
@@ -1310,6 +1370,9 @@ bu depoda hesaplanmadı ve görülmedi (denetçi bağımsız taraması bu çekir
     harf istatistiği olmadan (md. 116; dilbilimci kartı). B1–B7 aritmetik ve sentetik dayanaklıdır (matematikçi kart 7). Kriptolog K7 listesinin içeriğini okumadı (§11.3 madde 39).
 20. **(Sürüm 4.2)** md. 117–119 kararları hiçbir kapı, güç ya da T3 sonucu görülmeden verildi (md. 117 morfoloji / i'râb düzeyinde; md. 118–119 usul). Kapı dosyası yalnız
     sentetik verilerle sınandı; duman çıktılarının karar alanları okunmadı (§16.2 sürüm 4.2 notu).
+21. **(Sürüm 4.3)** md. 120–123 kararları hiçbir kapı, güç ya da T3 sonucu görülmeden verildi (md. 120 ortam / usul; md. 121 uygulama tanımı; md. 122 kod düzeni; md. 123 K6 tanım
+    boşluğu, aritmetikle). Kapı-2 yalnız sentetik verilerle sınandı; sadakat için duman çıktılarının yalnız `kosullar` / `tablo` alanlarının kanonik SHA'sı ve tohum sayısı okundu
+    (karar alanları okunmadı; §16.2 sürüm 4.3).
 
 ### 11.2 Kriptoloğun bilgisi
 Kriptolog genel bilgi olarak Arapçada ال öneki, kök-kalıp biçimbilimi ve fâsıla düzeninin varlığını bilir; bu bilgi Kur'an harf akışının ölçümü değildir.
@@ -1365,13 +1428,37 @@ Sürüm 4.2 (2026-12-09, Mercek Oturum 24): 42. KARARLAR md. 117–119 metni, de
 (`tablolar/` içinden; kök–Türkçe karşılık kapsamı denetimi, harf akışı istatistiği yok) koşturuldu; çıktısından yalnız "karşılıksız kök 0" satırları okundu. 44. Sentetik: kapı dosyası öz-sınaması ve dumanlar
 (kök 96); `tablolar/aile3_donusum.json`'un `rasm2_alfabe` ve `iskelet` alanları (yapısal tablo) ve M1 `d3.json` / `d3b.json`'un `z_ort_P2..25` alanı okundu (Δz_P; Kur'an verisi değil).
 Başka hiçbir Kur'an verisi okunmadı; hiçbir sıklık, otokorelasyon, periyot, entropi ya da p hesaplanmadı.
+Sürüm 4.3 (2026-12-09, Mercek Oturum 25): 45. KARARLAR md. 118–123 metni, denetçi rapor KAPI-1 ve temsilci notu `temsilci_seviye_25.md` okundu. 46. **Kur'an metni açılmadı:**
+`metin_taban` çağrılmadı, `veri/` açılmadı (kanca sınamalarında `veri/kuran_veri.json` yolu yalnız kanca fonksiyonuna verildi; gerçek açılış denemeleri `notlar/YAPILACAKLAR.md`
+ile ve hepsi kancada durdu; içe aktarma sınaması 12c depoda **var olmayan** `veri/__kanca_yok_deneme__` yolunu dener). 47. Sentetik: kapı-2 öz-sınaması, dumanlar (kök 96) ve
+depo dışında bir kopyada tuzak dosyalarla (`{"TUZAK": …}`; Kur'an verisi değil) yol sınaması. `turkce_denetim.py` bu sürümde koşturulmadı (tablolara dokunulmadı).
+Başka hiçbir Kur'an verisi okunmadı; hiçbir sıklık, otokorelasyon, periyot, entropi ya da p hesaplanmadı.
 
 ## §12 Ortam
 Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (gerçek kipte denetlenir). `PYTHONHASHSEED=0` (betik yoksa durur).
 **Sürüm 4.2 (md. 119; iki dosya):** kapı dosyası (`aile3_t3_kapi.py`) da aynı ortamı **katı** denetler (sürüm ya da `PYTHONHASHSEED` tutmazsa durur); `OMP_NUM_THREADS`,
-`OPENBLAS_NUM_THREADS`, `MKL_NUM_THREADS`, `NUMEXPR_NUM_THREADS` = 1 numpy yüklenmeden önce kurulur (tek iş parçacıklı hesap: paralel ve seri koşu bayt eşit). Paralel çalışma
-`multiprocessing` "fork" bağlamıyla, işçi sayısı `--isci` (sonucu değiştirmez; yapılandırma SHA'sına girmez; öz-sınama 13 paralel = seri bayt eşitliğini sınar). Ortam (`nproc` = 2,
-2026-12-09) kapı ve güç sürelerini belirler (§8.2, §8.3). Kur'an kipi dosyası aynı denetimleri yapar.
+`OPENBLAS_NUM_THREADS`, `MKL_NUM_THREADS`, `NUMEXPR_NUM_THREADS` = 1 numpy yüklenmeden önce kurulur (tek iş parçacıklı hesap: paralel ve seri koşu bayt eşit). ~~Paralel çalışma
+`multiprocessing` "fork" bağlamıyla~~ (sürüm 4.2; md. 120 ile değişti) → **sürüm 4.3: paralel çalışma her platformda `multiprocessing` "spawn" bağlamıyla** (Windows'ta fork yok;
+Linux'ta da spawn → Linux'ta sınanan yol Windows'takiyle aynı). İşçi sayısı `--isci` (sonucu değiştirmez; yapılandırma SHA'sına girmez; öz-sınama 13 paralel (spawn) = seri bayt
+eşitliğini sınar; Linux'ta denetçinin iki parmak izi 2 spawn işçisiyle de eşit, §16.2). Ortam (`nproc` = 2, 2026-12-09) kapı ve güç sürelerini belirler (§8.2, §8.3). Kur'an kipi
+dosyası aynı denetimleri yapar.
+**Sürüm 4.3 — Windows (md. 120, kullanıcı: "(b) Doğrudan Windows"):** sürümler **değişmez** (Python 3.13.18 — python.org'da Windows kurucusu olmadığından `uv python install 3.13.18`;
+numpy 2.5.3; scipy 1.18.1; katı denetim). Kapı için ayrı sanal ortam `.venv-kapi`, paketler `requirements_kapi.txt`'ten (numpy==2.5.3, scipy==1.18.1; kapının ve yüklediği
+betiklerin standart kitaplık dışında içe aktardığı yalnız bunlar; depodaki `requirements.txt` (numpy 2.5.5) kapıya **uygulanmaz**). Kapı-2'nin Windows uyarlamaları: dizin fsync'i
+yalnız POSIX'te; metin dosyaları `newline="\n"`, UTF-8 (çıktı baytları platformdan bağımsız); `os.replace` WinError 5 / 32'de 5 × 0,5 sn yeniden denenir (antivirüs / dizinleyici
+kilidi); konsol çıktısı UTF-8 (`errors="replace"`); öz-sınama alt süreçleri `PYTHONUTF8=1`, `CREATE_NEW_PROCESS_GROUP`, sert sonlandırma `taskkill /F /T`.
+**Platform kaydı (Y-8):** `yapilandirma.ortam` = python, numpy, scipy, `platform` (`platform.system()`), `makine` (`platform.machine()`). Platform yapılandırma SHA'sına **girer**:
+koşu bir platformda başlayıp başka platformda sürdürülürse iki platformun birimleri karışmasın diye sürdürme durur (md. 118 kuralı). Katı denetim yalnız üç sürümü karşılaştırır
+(platform serbesttir). `kosullar` / `tablo` alanları yapılandırmayı içermez → çapraz platform parmak izi bu kayıttan etkilenmez. **Kapı ve Kur'an koşusunun aynı platformda
+yapılması şartı kullanıcıya ayrıca sorulacak** (md. 120 son cümlesi; §17 ön şart 15); kapı-2 yalnız bilgiyi kaydeder.
+**Çapraz platform parmak izi (Linux referansı; kapı-1 = kapı-2):** `--duman --R 2 --B 9 --isci 1` (9 koşul) → `kosullar` alanının kanonik SHA256'sı
+(`json.dumps(sort_keys=True, ensure_ascii=False, separators=(",", ":"))`, UTF-8) `95d788206abb01803ff8253cdcb1df54da13f2e2d472238bf3359f16c2097f7b`;
+`--duman --guc --R 1 --B 9 --diller 3` → `tablo` alanının kanonik SHA256'sı `c59e30a81cc073663ff822e68d47c79e0acef68beb4497775d7825a6eab28e66`. Windows'ta kapıdan önce aynı iki
+duman koşulur ve karşılaştırılır; eşit değilse fark kayda geçer ve kullanıcıya dönülür.
+**Windows işletimi (Y-6, Y-11, Y-12; metin):** depoda `.gitattributes` (`* -text`) var; klonlamadan sonra §3.1 SHA'ları `Get-FileHash -Algorithm SHA256` ile denetlenir (CRLF'ye
+dönmüş dosya SHA'yı değiştirir, kapı zaten durur). PowerShell: `$env:PYTHONHASHSEED="0"; $env:PYTHONUTF8="1"` ve `.venv-kapi\Scripts\python.exe betikler\aile3_t3_kapi.py …`.
+Uzun koşuda uyku / hazırda bekletme kapatılır, Windows Update yeniden başlatması ertelenir; depo OneDrive ile eşitlenen bir klasörde olmaz. Linux'taki PR_SET_PDEATHSIG Windows'ta
+yoktur: ana süreç Görev Yöneticisi ile öldürülürse spawn işçileri yaşayabilir → sürdürmeden önce `Get-Process python` ile artık süreç kalmadığı denetlenir.
 
 ## §13 Parmak izi, dondurma, koşu düzeni (yer tutucular)
 1. Sürüm 2: md. 106 kararları işlendi; ikinci null ve kesişim kararı betikte (sentetik kip). Sürüm 3: md. 107; koşulamadı kuralı (Z-3), komşu sınıf seçeneği, kenar sabit
@@ -1386,12 +1473,14 @@ Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (gerçek kipte denetlenir). `PYTHONHAS
    rasm-2 / iskelet akışları ve token sınırları, komşu sınıf harf indisleri karakterle, SHA denetimleri, iki null, K5–K7, `TohumKaydi` (iki null, sûre numarasıyla, Ö-3), D_MIN = 1
    assert'i, `KESISIM` / `KARISTIRMA` sabitleri — sürüm 3.2'de `KARAR_*` değerlerine bağlandı; kapı / güç / Kur'an kodu komut satırından değil bu sabitlerden okur; md. 112b
    için kapı karar sabiti: (iii) betimleme, eşik 0,179 yalnız "aşıldı" işareti; ham kol kodu yok, md. 112a) yazılır.
-1a. **İki dosyalı düzen (md. 119; sürüm 4.2; §3.3):** kapı / güç / sentetik → `betikler/aile3_t3_kapi.py` (kapı-1, SHA256 `68e5f4e509cbdb36e3f0ff154120fbc4e9ae0b083eef4179d37833e60d83c650`; yazıldı, denetlenmedi);
-   Kur'an kipi → `betikler/aile3_t3.py` sürüm 4 (yazılacak; çekirdeği kapı dosyasından içe aktarması önerilir). Kapı dosyası Kur'an verisini okumaz (denetim kancası + modül assert'i).
+1a. **İki dosyalı düzen (md. 119; sürüm 4.2; §3.3):** kapı / güç / sentetik → `betikler/aile3_t3_kapi.py` (**kapı-2**, SHA256 `46f666cf068a6fb6970548dc0c7676ff2b28484eb913a212033a2e925f7058f4`; kapı-1 `68e5f4e5…`
+   denetimde KALDI, rapor KAPI-1; kapı-2 yeniden denetlenmedi); Kur'an kipi → `betikler/aile3_t3.py` sürüm 4 (yazılacak; çekirdeği kapı dosyasından **içe aktarır**, md. 122).
+   Kapı dosyası Kur'an verisini okumaz (denetim kancası + canlılık sınaması + modül assert'i; kanca yalnız kapı kiplerinde, §3.3).
 2. §8.2 kapısı (AÇIK-10 / AÇIK-11 md. 109 / md. 108 ile seçildi; V paketi md. 113 ile onaylandı; **kapı dosyası denetlendikten sonra** (md. 119; Kur'an kipi yazılırken koşturulabilir);
    8 koşul + K6 kol kapısı, md. 111; karar (i) + (ii) + V-7, (iii) yalnız raporlanır, md. 112b) → `ciktilar/aile3/t3_kapi_onkayit.json` (SHA ‹…›). Düşerse kullanıcıya dönülür.
    Komut: `AILE3_A1_KAPI_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/aile3_t3_kapi.py --kapi --isci 2` (arka plan; ilerleme ve kalan süre stderr'de; süre
-   `t3_kapi_onkayit.gunluk.json`'da, SHA'ya giren çıktının dışında).
+   `t3_kapi_onkayit.gunluk.json`'da, SHA'ya giren çıktının dışında). Windows (md. 120; PowerShell): `$env:PYTHONHASHSEED="0"; $env:PYTHONUTF8="1"; $env:AILE3_A1_KAPI_ONAYI="evet"`
+   ardından `.venv-kapi\Scripts\python.exe betikler\aile3_t3_kapi.py --kapi --isci 2` (önce aynı ortamda `--ozsinama` rc 0 ve §12 çapraz parmak izi).
 2a. **Kesinti ve sürdürme (md. 118; kullanıcı: "(a) Kaldığı yerden sürsün"; kapı ve güç koşularına uygulanır):** her tamamlanan **tekrar birimi** (kapı: koşul × tekrar; güç: dil × tekrar,
    14 hücre) ayrı ara kayıt dosyasına (`ciktilar/aile3/ara/t3_kapi/`, `…/t3_guc/`) **atomik** yazılır (geçici dosya + fsync + `os.replace`). Koşu kesilirse **aynı komut** yeniden verilir:
    ara kayıttaki birimler atlanır, kalanlar **aynı tohumlarla** hesaplanır. Ara kayıt dizinindeki yapılandırma dosyasının SHA'sı (kip, kök, R, B, koşul / dil kümesi, sabitler,
@@ -1402,9 +1491,11 @@ Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (gerçek kipte denetlenir). `PYTHONHAS
 2b. **Kapı dosyasının SHA'sı ve geçersizlik (md. 119):** kapı ve güç çıktısı `yapilandirma.bagimliliklar` alanında kapı dosyasının ve okuduğu / içe aktardığı her dosyanın
    (§3.3 listesi) SHA256'sını taşır; koşu başında hepsi denetlenir. **Kapı koşusundan sonra bu dosyalardan herhangi biri değişirse kapı koşusu geçersizdir** (yeniden koşmak
    Seviye 3 karardır; yeni tohum kullanılmaz). Güç ölçümü başlarken ve dondurmada (parmak izi) kapı çıktısındaki bağımlılık SHA'ları bugünkü dosyalarla karşılaştırılır; tutmazsa durur.
-   Kapı dosyasının denetimden sonraki SHA'sı koşudan önce bu maddeye ve §3.1'e yazılır.
+   **Sürüm 4.3 (Y-10):** bağımlılık SHA'ları koşu **sonunda**, birleştirmeden önce de yeniden denetlenir. Kapı dosyasının denetimden sonraki SHA'sı koşudan önce bu maddeye ve §3.1'e
+   yazılır — bugün **kapı-2 `46f666cf068a6fb6970548dc0c7676ff2b28484eb913a212033a2e925f7058f4`** (yeniden denetim bekliyor). md. 122 gereği kapı dosyası Kur'an koşusunun da bağımlılığıdır.
 3. §8.3 güç ölçümü → `ciktilar/aile3/t3_guc_onkayit.json` (SHA ‹…›); §8.5 tablosu ve §8.4 çelişki notunun ölçüm satırları §8.1 kuralıyla doldurulur (md. 78 cümlesi değişmez; md. 106c).
-   Komut: `AILE3_A1_GUC_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/aile3_t3_kapi.py --guc --isci 2` (kapı çıktısından sonra; kesinti kuralı madde 2a).
+   Komut: `AILE3_A1_GUC_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/aile3_t3_kapi.py --guc --isci 2` (kapı çıktısından sonra; kesinti kuralı madde 2a; Windows'ta madde 2'deki
+   PowerShell biçimiyle, `AILE3_A1_GUC_ONAYI`).
 4. Karıştırılmış gerçek iskelet denemesi (K-3 §13.3a emsali; Kur'an harflerini okur; S değeri raporlanmaz) — **dondurma kartıyla birlikte** kullanıcıya sorulur.
 5. Denetçi denetimi (ön-kayıt + iki betik dosyası). 6. **Dondurma (Seviye 3):** `tablolar/aile3_t3_parmak.json` (SHA ‹…›), içinde **iki betik dosyası** (`aile3_t3.py`, `aile3_t3_kapi.py`), bu metin, girdi dosyaları ve akış SHA'ları (§3.1; K5 için `nakarat_katmani.json`, K7 için
    donmuş liste `aile3_k7_liste.json` ve `aile3_k7_liste.py`, V-8 için `d3.json` / `d3b.json` ve Δz_P vektörü), kapı ve güç çıktıları ve kapı çıktısındaki bağımlılık SHA'larının bugünkü dosyalarla eşitliği (madde 2b).
@@ -1488,6 +1579,9 @@ Açık ön-kayıt kotası (≤ 2): bu taslak bir yer tutar; yönetici öteki aç
   (kapı-1, SHA256 68e5f4e509cbdb36e3f0ff154120fbc4e9ae0b083eef4179d37833e60d83c650; T3 çekirdeği `aile3_t3.py` 3.2'den ve D3 / D3b / het `mt_sentetik.py`'den birebir taşındı; D3c, iskelet izdüşümü, D3v, K6 köprüsü ve ayet içi
   komşu sınıf, kapı karar kuralı (B1, B2, V-7), V-8 (B3, B4, B7), güç (V-1, B4), tohum kaydı (B5), ara kayıt / sürdürme, körlük kancası, öz-sınama 1–13, duman).
   `aile3_t3.py` **değişmedi** (sürüm 3.2, SHA256 63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22).
+- Sürüm 4.3 (2026-12-09, kriptolog, Mercek Oturum 25): md. 120 (doğrudan Windows; spawn; §12), md. 121 (U-4 / U-6 / S3-S4 onayı), md. 122 (Kur'an kipi kapıdan içe aktarır; kanca
+  yalnız kapı kiplerinde; §3.3), md. 123 (K6 üç harfli ilk ayet gözlenen hâliyle; §9.2) işlendi; denetçi rapor KAPI-1 Y-1…Y-12 (günlük Bölüm 2). Kapı dosyası kapı-1 → **kapı-2**
+  (SHA256 46f666cf068a6fb6970548dc0c7676ff2b28484eb913a212033a2e925f7058f4); yeni `requirements_kapi.txt`. Kapı-2'nin Linux sonuçları kapı-1 ile bayt eşit. `aile3_t3.py` **değişmedi** (sürüm 3.2, 63a2b1d4…).
 
 ### 16.2 Sentetik denemeler (çatal kaydı; dürüst)
 Hepsi `aile3_t3.py --sentetik` ya da `--oz-sinama`, sentetik parça boyları, Kur'an verisi okunmadı.
@@ -1613,6 +1707,16 @@ Kur'an kipi (`--kuran`) bu sürümde çağrılmadı (kapalılık denetimi de yap
 Çatal notu: tasarım seçimi için hiçbir deneme yapılmadı; dumanlar kök 96 ile koştu (kapı / güç birimleriyle çakışmaz) ve **karar alanları okunmadı** (yalnız süre, birim sayısı
 ve tohum sayısı okundu). U-1…U-8 sonuç görülmeden yazıldı.
 
+**Sürüm 4.3** (kapı dosyası kapı-2, SHA256 46f666cf068a6fb6…; `aile3_t3.py` değişmedi; **kapı, güç ya da T3 ölçüm koşusu yok**; hepsi `PYTHONHASHSEED=0`, Linux, Python 3.13.18 /
+numpy 2.5.3 / scipy 1.18.1, 2 çekirdek; Kur'an verisi okunmadı):
+| Deneme | Amaç | Sonuç | Çıktı |
+|---|---|---|---|
+| kapı-1 (68e5f4e5…, `/tmp` kopyası) `--duman --R 2 --B 9 --isci 1` ve `--duman --guc --R 1 --B 9 --diller 3` | referansın bu ortamda yeniden üretimi | `kosullar` 95d78820…7f7b, `tablo` c59e30a8…6e28 — denetçinin değerleriyle eşit | /tmp |
+| kapı-2 aynı iki duman, `--isci 1` ve `--isci 2` (spawn) | sadakat (kapı-1 = kapı-2; seri = spawn) | dördünde de `kosullar` / `tablo` SHA'sı referansla **eşit**; tohum sayıları 3 447 / 2 592 (kapı-1 ile aynı); yapılandırma dışındaki bütün alanlar kapı-1 ile eşit; yapılandırmada yalnız `bagimliliklar` (kendi SHA), `kapi_surum`, `ortam` (platform) farklı; 1 işçi = 2 spawn işçisi dosya düzeyinde bayt eşit | /tmp |
+| `--ozsinama` | öz-sınama 1–13 + 6b, 12 (genişletildi), 12b, 12c | **rc 0**, `HEPSI_GECTI` true (≈ 3,5 dk). 1–11 kapı-1 ile aynı (K6 ret sınaması p = 0,5746; Δz SHA 2c7a3aee…). 6b md. 123 (üç harfli ilk ayet gözlenen hâliyle, hata yok). 12 dört yasak dosya engellendi + kanca canlılığı (open, io.open_code, os.open, depo kökü, dir_fd, dir_fd '..') + ntpath 15 vaka doğru (kapı-1 mantığı 8'ini kaçırırdı). 12b süreç içi 25 / 7 yol doğru; depo kopyasında tam kip yollarına yazma, sürdürme (bayt eşit), güçte 2 spawn işçisi, tuzaklar engellendi, `.tmp` artığı yok. 12c içe aktarma: kanca yok, OMP yok, öz-sınama kipi açılmadı (argv'de olsa bile). 13 SIGKILL (süreç grubu) sonrası sürdürme bayt eşit, paralel (spawn) = seri, yapılandırma / tohum bozulunca durdu, güç dumanı rc 0, geçici dizin silindi | ekran |
+Çatal notu: tasarım seçimi için hiçbir deneme yapılmadı; dumanların karar alanları okunmadı (yalnız kanonik SHA, tohum sayısı, süre). Windows'ta hiçbir şey koşulmadı (bu
+ortamda Windows yok): Windows davranışı yalnız ntpath benzetimi ve kod incelemesiyle gösterildi; kalan riskler `kriptolog_kapi_2.md`'de.
+
 ### 16.3 Sapma ve sonuç
 (boş — dondurma ve koşu yapılmadı)
 
@@ -1721,7 +1825,7 @@ gösterdi' ölçülmemiş bir öngörüdür, 'gerekçelendirdi (aritmetik; Kur'a
   Kart 16 — yönetici (a); V-7'nin "yeni tohumla yeniden koşma yok" kuralı değişmez; gerçek koşuya uygulanması dondurma kartında sorulur. Kart 17 — yönetici (a); kapı Kur'an harflerine
   dokunmaz; betik iki dosyaya bölünür (kriptolog önerisi; yönetici teknik kararı).
 
-### Dondurma kartı için ön şartlar (yalnız liste; bu oturumda yapılmayacak — sürüm 4.2)
+### Dondurma kartı için ön şartlar (yalnız liste; bu oturumda yapılmayacak — sürüm 4.3)
 Dondurma (Seviye 3) kartı ancak aşağıdakilerin hepsi tamamlanıp kayda geçince yazılır. Sıra önerisidir; yönetici sıralar. Durum işaretleri: **TAMAM** · **KISMEN** · **AÇIK**.
 1. **TAMAM — Tur 4'ün kalanı:** Kart 9 (V paketi) md. 113 ile karara bağlandı (kullanıcı: "(a) Toplu onay") ve ön-kayıt sürüm 4 metninde işlendi (§0, §15, §17). Kart 8 ve
    Kart 12 md. 112 ile, sürüm 3.5'te.
@@ -1729,8 +1833,8 @@ Dondurma (Seviye 3) kartı ancak aşağıdakilerin hepsi tamamlanıp kayda geçi
    (`matematikci_7.md`; "dondurmayı engelleyen bulgu yok"). Kart 7'nin **bağlayıcı B1–B7** maddeleri sürüm 4.1'de tek tanımla yazıldı (§6.2, §8.1, §8.2, §9.2 ortak kural 8).
    Kalan: matematikçinin B1–B7'nin aktarımını ve sürüm 4 / 4.1 metnini (K5 kararı, K7 ölçütü dahil) görmesi; denetçinin sürüm 4.1 metin denetimi (ön şart 6 ile birleştirilebilir;
    yönetici karar verir).
-3. **KISMEN — Betik sürüm 4, iki dosya (md. 119; §3.3):** **kapı dosyası `betikler/aile3_t3_kapi.py` yazıldı** (kapı-1, SHA256 `68e5f4e509cbdb36…`; (a), (b) ve kapıya ait (e)
-   tamam, öz-sınama rc 0; **denetlenmedi**; Tablo A–D ve K5 / K6 / K7 kesim kodu Kur'an kipi dosyasındadır, kapı dosyasında yalnız K6'nın iki null'u ve D3v). Kalan: kapı dosyasının
+3. **KISMEN — Betik sürüm 4, iki dosya (md. 119; §3.3):** **kapı dosyası `betikler/aile3_t3_kapi.py` yazıldı** (kapı-1 `68e5f4e5…` denetimde KALDI → **kapı-2**, SHA256
+   `46f666cf068a6fb6…`, sürüm 4.3; (a), (b) ve kapıya ait (e) tamam, öz-sınama rc 0; md. 122 ile Kur'an kipi çekirdeği buradan içe aktarır; **kapı-2 yeniden denetlenmedi**; Tablo A–D ve K5 / K6 / K7 kesim kodu Kur'an kipi dosyasındadır, kapı dosyasında yalnız K6'nın iki null'u ve D3v). Kalan: kapı dosyasının
    denetimi; `aile3_t3.py` sürüm 4 (c), (d), (e)'nin Kur'an tarafı, (f)'nin K5 / K7 girdileri. Özgün liste: (a) **kapı dilleri** — D3, D3b, D3c (`mt_sentetik.py` kaynaklı, SHA'sı §3.1), heterojen γ 0,15 / 0,3, D3c iskelet izdüşümü (8. koşul),
    **D3v** (K6 kol kapısı; §8.2 sürüm 3.4 tohumu ve çekiliş sırası, sürüm 3.5 ayet sınırı tek tanımı, sonek eklenmiş akıştan Markov modeli) ve kapı / güç tohum şeması (§8.2, §8.3);
    (b) **kapı karar kuralı (md. 112b)** — karar (i) + (ii) + V-7; (iii) hesaplanır, "(iii) aşıldı" işareti (0,179, `kat_P` biçimi) yazılır, kararı etkilemez; V-8 betimlemesi
@@ -1748,9 +1852,10 @@ Dondurma (Seviye 3) kartı ancak aşağıdakilerin hepsi tamamlanıp kayda geçi
    düzeltilecek). Donmuş dosya `tablolar/aile3_k7_liste.json`, alan `liste[*].ayet` (denetçi K7-1 Z-4; §9.2). Kalan: dilbilimci düzeltmesi (68 ayet, diff yalnız 9:60) → denetçinin
    yeniden sınaması → dilbilimcinin listeyi sonuç görülmeden dondurması → donmuş listenin SHA'sı parmak izine (ön şart 12). Dondurma anına kadar dondurulmazsa geri çekilme kuralı
    işler (md. 111; §9.2 kriptolog okuması) ve bu kayda geçer.
-6. **AÇIK — Denetçi:** ön-kayıt sürüm 4.2 (ve sonraki) + **önce kapı dosyası** (md. 119; D3v kuralları — Z-4, sürüm 3.4 eklemeleri, Z-6 tek tanımı —, md. 112b karar kuralının kodu,
-   K6 köprüsü, U-1…U-8, sürdürme kodu dahil) + sonra `aile3_t3.py` sürüm 4.
+6. **KISMEN — Denetçi:** kapı-1 denetlendi (rapor KAPI-1: KALIR; ölçüm mantığı — K6, `kosul_karari`, U-3, U-5, U-6, sürdürme — GEÇER). Kalan: **kapı-2'nin yeniden denetimi**
+   (Y-1…Y-12 düzeltmeleri, md. 122 kanca yeri, md. 123 satırı; sürüm 4.3 metni) + sonra `aile3_t3.py` sürüm 4.
 7. **AÇIK — Kapı koşusu** (§8.2; 8 koşul + K6 kol kapısı; karar (i) + (ii) + V-7, (iii) betimleme; **md. 119: kapı dosyasının denetiminden sonra, Kur'an kipi yazılırken**;
+   md. 120: Windows'ta, `.venv-kapi` ortamında, önce `--ozsinama` rc 0 ve §12 çapraz parmak izi;
    ≈ 10 saat 2 çekirdekte (sürüm 4.2 duman ölçümü; tek çekirdekte ≈ 20 saat), arka plan; kök 94; kesintide md. 118) → `ciktilar/aile3/t3_kapi_onkayit.json` SHA; düşerse
    kullanıcıya dönülür (tasarım donmaz); (iii) aşılan koşullar ve V-8 betimlemesi kapı raporunda. Kapı dosyası ya da bağımlılıkları sonradan değişirse geçersiz (§13 madde 2b).
 8. **AÇIK — Güç ölçümü** (§8.3; kapıdan sonra; ≈ 13,5 saat 2 çekirdekte, sürüm 4.2 duman ölçümü; tek çekirdekte ≈ 27 saat; kesintide md. 118) → `t3_guc_onkayit.json` SHA; §8.5 ve
@@ -1765,6 +1870,9 @@ Dondurma (Seviye 3) kartı ancak aşağıdakilerin hepsi tamamlanıp kayda geçi
 13. **AÇIK — Açık ön-kayıt kotası** (≤ 2) ve oturum koşu kotası (≤ 1) denetimi. Gerçek koşu ayrıca T2'den sonradır (md. 71c); dondurmanın değil koşunun şartıdır.
 14. **AÇIK — md. 118'in gerçek koşuya uygulanması** (yeni, sürüm 4.2): kesinti-sürdürme kuralının (§13 madde 2a) gerçek koşuya da uygulanıp uygulanmayacağı dondurma kartında
     kullanıcıya sorulur (md. 118 kaydı). Kapı ve güç koşularına zaten uygulanır.
+15. **AÇIK — Kapı ve Kur'an koşusunun platformu** (yeni, sürüm 4.3; md. 120 son cümlesi, denetçi Y-8): kapı (Windows) ile Kur'an koşusunun aynı platform + Python + numpy + scipy
+    üçlüsünde yapılması şartı ya da çapraz duman parmak izi eşitliği (§12) şartı kullanıcıya sorulur; kapı koşusundan **önce** yanıtlanması önerilir (kapı-2 platformu
+    `yapilandirma.ortam`'a zaten yazar; yanıt kapı dosyasını değiştirmez).
 
 Sürüm 4'teki "Dondurma ön şartı 4 — K5 girdisi önerisi" (Kart 13) md. 115 ile, sondaki "Ek bilgi sorusu" (Mod C) md. 114 ile yanıtlandı; iki metin sürüm 4 §17 sonundadır
 (git `9f3cbe78`), bu belgeden çıkarıldı (kayıt satırları yukarıda, Tur 5).

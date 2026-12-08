@@ -1,44 +1,58 @@
-"""Aile 3 — Aşama 1: T3 kalibrasyon KAPISI, GÜÇ ölçümü ve sentetik öz-sınama — AYRI KAPI DOSYASI, SÜRÜM kapi-1, DONDURULMADI.
-Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md sürüm 4.2 (§3.1, §6.2, §6.3, §8.1–§8.3, §9.2 K6, §12, §13).
+"""Aile 3 — Aşama 1: T3 kalibrasyon KAPISI, GÜÇ ölçümü ve sentetik öz-sınama — AYRI KAPI DOSYASI, SÜRÜM kapi-2, DONDURULMADI.
+Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md sürüm 4.3 (§3.1, §3.3, §6.2, §6.3, §8.1–§8.3, §9.2 K6, §12, §13, §17).
 Kararlar: md. 106–113 (tasarım, V paketi), md. 118 (kesintide aynı tohumla kaldığı yerden sürme), md. 119 (kapı kodu ayrı dosyada; dosya ya da
-import ettiği / okuduğu herhangi bir dosya kapı koşusundan sonra değişirse kapı koşusu GEÇERSİZ).
+import ettiği / okuduğu herhangi bir dosya kapı koşusundan sonra değişirse kapı koşusu GEÇERSİZ), md. 120 (doğrudan Windows: spawn, platformdan
+bağımsız yol karşılaştırması, Windows'ta koşabilen öz-sınama; ortam sürümleri değişmez), md. 121 (U-4 / U-6 / S3-S4 yazıldığı gibi), md. 122 (Kur'an
+kipi çekirdeği BU dosyadan içe aktarır), md. 123 (K6: üç harfli ilk ayet gözlenen hâliyle kalır).
 
 KÖRLÜK: Bu dosya Kur'an verisini HİÇ okumaz. Bir denetim kancası (sys.addaudithook) depo içinde yalnız izinli dosyaların açılmasına izin verir
-(bu dosya, aile3_t14_guc.py, aile3_donusum.json yapısal tablosu, M1'in sentetik d3.json / d3b.json'u, kendi çıktıları); veri/, öteki tablolar ve
-ciktilar/aile3'teki öteki dosyalar açılamaz (PermissionError). metin_taban / aile3_taban hiç içe aktarılmaz; kapı / güç kipinde aile3_t3.py ve
-mt_sentetik.py de yüklenmez (assert). Öz-sınama, taşınan kodun sadakatini sınamak için yalnız --ozsinama kipinde aile3_t3.py (sürüm 3.2) ve
-mt_sentetik.py'yi SHA denetimiyle yükler (ikisi de Kur'an verisi okumaz).
+(bu dosya, aile3_t14_guc.py, aile3_donusum.json yapısal tablosu, M1'in sentetik d3.json / d3b.json'u, kendi çıktıları ve çıktı dizinleri); veri/,
+öteki tablolar, depo kök dizini ve ciktilar/aile3'teki öteki dosyalar açılamaz (PermissionError). Yol karşılaştırması platformdan bağımsızdır
+(realpath + os.path.normcase + os.sep; Windows'ta büyük / küçük harf ve ters bölü). Göreli yolda '..' reddedilir; göreli yol (dir_fd ile açılış
+olasılığı) depo kökü, ataları ve izinli dizinler üzerinden de çözülür. Her kipte koşu başında ve her işçide kancanın canlı olduğu sınanır
+(izinli olmayan, Kur'an verisi OLMAYAN notlar/YAPILACAKLAR.md open / os.open / io.open_code ile açılmaya çalışılır, PermissionError beklenir;
+tutmazsa DURUR). metin_taban / aile3_taban hiç içe aktarılmaz; kapı / güç kipinde aile3_t3.py ve mt_sentetik.py de yüklenmez (assert). Öz-sınama,
+taşınan kodun sadakatini sınamak için yalnız --ozsinama kipinde aile3_t3.py (sürüm 3.2) ve mt_sentetik.py'yi SHA denetimiyle yükler (ikisi de Kur'an
+verisi okumaz). Kanca kazara okumayı önler, kötü niyetli koda karşı değildir (ctypes ile doğrudan libc, alt süreçte başka program, depo dışındaki
+kopyalar ve depo dışı bir sembolik bağın altındaki dir_fd açılışı kapsam dışıdır; ön-kayıt §3.3).
 
-ÇEKİRDEK TAŞINDI, İÇE AKTARILMADI (gerekçe): aile3_t3.py Kur'an kipi yazılırken değişecektir; mt_sentetik.py de modül düzeyinde aile3_t3.py'yi yükler
-(satır 9). İkisinden birini içe aktarmak kapıyı değişecek bir dosyaya bağlar (md. 119: bağımlı dosya değişirse kapı geçersiz). Bu yüzden T3 çekirdeği
-(c_d, A_P, simetrik z, p, karar, Markov-2, vekil üretimi, komşu sınıf karıştırma) aile3_t3.py sürüm 3.2'den, D3 / D3b / het üreteçleri
-mt_sentetik.py'den bu dosyaya BİREBİR kopyalandı; öz-sınama kopyanın aynı girdide aynı çıktıyı verdiğini bayt düzeyinde gösterir. Kapının bağımlılıkları
-yalnız: bu dosya + betikler/aile3_t14_guc.py (Aşama 0, D1 / D2 / t3_A / gom; SHA §3.1) + tablolar/aile3_donusum.json + d3.json + d3b.json.
-Liste ve SHA'lar kapı çıktısına yazılır. Öneri: Kur'an kipi (aile3_t3.py sürüm 4) çekirdeği bu dosyadan içe aktarır (tek kaynak; kapının sınadığı kod
-Kur'an'da koşan kodla aynı olur); o zaman bu dosya Kur'an koşusunun da bağımlılığıdır ve değişmez.
+İÇE AKTARMA (md. 122): `import aile3_t3_kapi` YAN ETKİSİZDİR — kanca kurulmaz, OMP değişkenleri ve bayt kodu ayarı değişmez, ortam denetimi
+yapılmaz (öz-sınama 12c alt süreçte gösterir). Bunlar yalnız bu dosya doğrudan koşulduğunda (__main__: --ozsinama / --duman / --kapi / --guc) ve
+onun spawn işçilerinde (__mp_main__) kurulur. İçe aktarmada yalnız aile3_t14_guc.py SHA denetimiyle yüklenir.
+
+ÇEKİRDEK TAŞINDI (gerekçe): aile3_t3.py sürüm 3.2 ve mt_sentetik.py içe aktarılmaz; T3 çekirdeği (c_d, A_P, simetrik z, p, karar, Markov-2, vekil
+üretimi, komşu sınıf karıştırma) aile3_t3.py sürüm 3.2'den, D3 / D3b / het üreteçleri mt_sentetik.py'den bu dosyaya BİREBİR kopyalandı; öz-sınama
+kopyanın aynı girdide aynı çıktıyı verdiğini bayt düzeyinde gösterir. Kapının bağımlılıkları yalnız: bu dosya + betikler/aile3_t14_guc.py (Aşama 0,
+D1 / D2 / t3_A / gom; SHA §3.1) + tablolar/aile3_donusum.json + d3.json + d3b.json. Liste ve SHA'lar kapı çıktısına yazılır ve koşu sonunda yeniden
+denetlenir. md. 122: Kur'an kipi (aile3_t3.py sürüm 4) çekirdeği bu dosyadan içe aktarır; bu dosya Kur'an koşusunun da bağımlılığıdır ve değişmez.
 
 KİPLER
-  --ozsinama                 sentetik öz-sınama (kısa duman alt koşuları dahil); rc 0 = hepsi geçti
+  --ozsinama                 sentetik öz-sınama (kısa duman alt koşuları ve bir depo kopyasında gerçek yol sınaması dahil); rc 0 = hepsi geçti
   --duman [--guc] [--R r] [--B b] [--kosullar 1,..,9] [--diller 1,2,3] [--isci n] [--cikti-dizini d]
                              hızlı deneme; tohum kökü 96 (kapı / güç tohumlarıyla ÇAKIŞMAZ); kapı sonucu DEĞİLDİR
   --kapi [--isci n]          TAM kapı koşusu (8 koşul + K6 kol kapısı; R0 = 500, B = 99); AILE3_A1_KAPI_ONAYI=evet gerekir
   --guc [--isci n]           TAM güç ölçümü (§8.3; R = 200, B_güç = 99); kapı çıktısından sonra; AILE3_A1_GUC_ONAYI=evet gerekir
+  (--yol-sinama              yalnız öz-sınamanın kurduğu depo KOPYASINDA koşar: işaret dosyası yoksa DURUR)
+Paralel işçiler her platformda multiprocessing "spawn" bağlamıyla (md. 120; Linux'ta sınanan yol Windows'takiyle aynı).
 Sürdürme (md. 118): aynı komut yeniden verilir; ara kayıttaki tamamlanmış tekrar birimleri atlanır, kalanlar aynı tohumlarla hesaplanır.
-Yapılandırma SHA'sı ya da bir birimin tohumları eşleşmezse DURUR. Son çıktı yalnız ara kayıtlardan kurulur → kesintili ve kesintisiz koşu bayt eşit.
-İlerleme ve kalan süre kestirimi stderr'e. Süre SHA'ya giren çıktıya yazılmaz (ayrı .gunluk.json).
-Kriptolog, 2026-12-09 (Mercek Oturum 24). Etiket: kapı / güç kodu; bulgu değil.
+Yapılandırma SHA'sı (platform dahil) ya da bir birimin tohumları eşleşmezse DURUR. Son çıktı yalnız ara kayıtlardan kurulur → kesintili ve
+kesintisiz koşu bayt eşit. İlerleme ve kalan süre kestirimi stderr'e. Süre SHA'ya giren çıktıya yazılmaz (ayrı .gunluk.json).
+Windows (PowerShell): $env:PYTHONHASHSEED="0"; $env:PYTHONUTF8="1"; .venv-kapi\\Scripts\\python.exe betikler\\aile3_t3_kapi.py --ozsinama
+Kriptolog, 2026-12-09 (kapı-1: Mercek Oturum 24; kapı-2: Mercek Oturum 25, denetim rapor_aile3_kapi_1.md Y-1…Y-11). Etiket: kapı / güç kodu; bulgu değil.
 """
 import os, sys
-for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
-    os.environ[_v] = "1"                       # tek iş parçacıklı sayısal kitaplık: paralel / seri bayt eşitliği için
-import hashlib, json, math, time, types, signal, subprocess, tempfile, shutil
+_KIP_SURECI = __name__ in ("__main__", "__mp_main__")      # md. 122: yalnız doğrudan koşu ve onun spawn işçisi; içe aktarma yan etkisiz
+if _KIP_SURECI:
+    for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"):
+        os.environ[_v] = "1"                   # tek iş parçacıklı sayısal kitaplık: paralel / seri bayt eşitliği için (numpy'den ÖNCE)
+    sys.dont_write_bytecode = True
+import hashlib, io, json, math, time, types, signal, subprocess, tempfile, platform
 import numpy as np
 
-sys.dont_write_bytecode = True
-K = os.path.normpath(os.path.dirname(os.path.abspath(__file__)) + "/..")
+K = os.path.realpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.pardir))     # Y-2: realpath (bağ üzerinden açılsa da)
 BU_DOSYA = os.path.realpath(os.path.abspath(__file__))
-KAPI_SURUM = "kapi-1"
-OZSINAMA_KIPI = "--ozsinama" in sys.argv
+KAPI_SURUM = "kapi-2"
+OZSINAMA_KIPI = _KIP_SURECI and "--ozsinama" in sys.argv
 
 # ------------------------------------------------------------------ sabitler (ön-kayıt; kodda sabit, komut satırından alınmaz)
 TOHUM_A1 = 20261208
@@ -83,34 +97,155 @@ OZSINAMA_BAGIMLILIK = {                                                   # yaln
 DZ_SHA = "2c7a3aee50c321b49a9ae69e29ae1dbbbae5788ecf920fee8309b89b7d92f8da"                                # V-8 (b) Δz_P vektörünün serileştirme SHA'sı (aşağıda sabitlenir)
 CIKTI_ONEKLERI = ("ciktilar/aile3/t3_kapi_onkayit", "ciktilar/aile3/t3_guc_onkayit", "ciktilar/aile3/ara/t3_kapi/",
                   "ciktilar/aile3/ara/t3_guc/", "ciktilar/aile3/kapi_duman/")
+IZINLI_DIZINLER = ("ciktilar", "ciktilar/aile3", "ciktilar/aile3/ara", "ciktilar/aile3/ara/t3_kapi", "ciktilar/aile3/ara/t3_guc",
+                   "ciktilar/aile3/kapi_duman")                                # Y-1: atomik_yaz'ın fsync için açtığı dizinler (tam kip dahil)
 YASAK_MODUL_DOSYA = ("betikler/metin_taban.py", "betikler/aile3_taban.py")
 KAPIDA_YUKLENMEZ = ("betikler/aile3_t3.py", f"{M1}/mt_sentetik.py")
+KANCA_DENEME_DOSYASI = "notlar/YAPILACAKLAR.md"                                 # canlılık sınaması: izinli değil, Kur'an verisi DEĞİL
+YOL_SINAMA_ISARETI = ".kapi_yol_sinama_kopyasi"                                # --yol-sinama yalnız bu işaretli depo kopyasında
 
 
-# ------------------------------------------------------------------ körlük kancası
-def _rel(p):
+# ------------------------------------------------------------------ körlük kancası (platformdan bağımsız; Y-2, Y-9; md. 122)
+def _n(s, pm=os.path):
+    """Depo içi göreli yolun karşılaştırma biçimi: pm.normcase (Windows: küçük harf, ters bölü) + '/' bölü."""
+    return pm.normcase(s).replace(pm.sep, "/")
+
+
+def _rel_genel(p, pm, kn):
+    """p'nin depo köküne göre normalize göreli yolu ('/' bölülü). kn = pm.normcase(pm.realpath(K)). Depo dışı → None; kök → ''.
+    Çözülemeyen yol → '\\0' (izinli değil: kanca kapalı değil, açık yönde bozulmaz)."""
     try:
-        p = os.path.realpath(os.fsdecode(p))
+        pn = pm.normcase(pm.realpath(os.fsdecode(p)))
     except Exception:
+        return "\0"
+    if pn == kn:
+        return ""
+    on = kn.rstrip(pm.sep) + pm.sep
+    if not pn.startswith(on):
         return None
-    return p[len(K) + 1:] if p.startswith(K + "/") else None
+    return pn[len(on):].replace(pm.sep, "/")
+
+
+_KN = os.path.normcase(K)
+
+
+def _rel(p):
+    return _rel_genel(p, os.path, _KN)
+
+
+def _izin_kumesi(pm, ozsinama):
+    dosya = {_n(x, pm) for x in ("betikler/aile3_t3_kapi.py", *BAGIMLILIK)}
+    if ozsinama:
+        dosya |= {_n(x, pm) for x in OZSINAMA_BAGIMLILIK}
+    return {"dosya": frozenset(dosya), "dizin": frozenset(_n(x, pm) for x in IZINLI_DIZINLER),
+            "onek": tuple(_n(x, pm) for x in CIKTI_ONEKLERI)}
+
+
+def _izinli(rel, iz):
+    if rel is None:
+        return True                                  # depo dışı
+    if rel == "" or rel == "\0":
+        return False                                 # depo kök dizini (dir_fd tabanı olamaz) ya da çözülemeyen yol
+    return rel in iz["dosya"] or rel in iz["dizin"] or (rel + "/").startswith(iz["onek"])
+
+
+KANCA = {"kurulu": False, "ozsinama": False, "izin": None, "tabanlar": ()}
+
+
+def _goreli_tabanlar():
+    """Göreli yolun dir_fd ile açılması olasılığına karşı denenen tabanlar: depo kökü, bütün ataları, izinli dizinler."""
+    t, d = [K], K
+    while True:
+        u = os.path.dirname(d)
+        if u == d:
+            break
+        t.append(u); d = u
+    t += [os.path.join(K, *x.split("/")) for x in IZINLI_DIZINLER]
+    return tuple(t)
+
+
+def _ret(rel, neden=""):
+    raise PermissionError(f"KÖRLÜK: kapı dosyası depo içinde {rel!r} dosyasını açamaz (izinli değil; Kur'an verisi okunmaz){neden}")
 
 
 def _kanca(olay, arg):
     if olay != "open" or not arg or isinstance(arg[0], int):
         return
-    rel = _rel(arg[0])
-    if rel is None or rel == "":
-        return
-    izin = {"betikler/aile3_t3_kapi.py", *BAGIMLILIK}
-    if OZSINAMA_KIPI:
-        izin |= set(OZSINAMA_BAGIMLILIK)
-    if rel in izin or rel.startswith(CIKTI_ONEKLERI) or rel in ("ciktilar", "ciktilar/aile3", "ciktilar/aile3/ara"):
-        return
-    raise PermissionError(f"KÖRLÜK: kapı dosyası depo içinde {rel!r} dosyasını açamaz (izinli değil; Kur'an verisi okunmaz)")
+    iz = KANCA["izin"]
+    try:
+        s = os.fsdecode(arg[0])
+    except Exception:
+        _ret(repr(arg[0]), " — yol çözülemedi")
+    if not _izinli(_rel(s), iz):
+        _ret(_rel(s))
+    if not os.path.isabs(s):                         # Y-9: göreli yol; dir_fd audit olayında görünmez
+        if ".." in s.replace("\\", "/").split("/"):
+            _ret(s, " — göreli yolda '..' (dir_fd atlatma koruması)")
+        for t in KANCA["tabanlar"]:
+            a = os.path.join(t, s)
+            if os.path.lexists(a) and not _izinli(_rel(a), iz):
+                _ret(_rel(a), " — göreli yol bir depo dosyasına çözülüyor (dir_fd koruması)")
 
 
-sys.addaudithook(_kanca)
+def kanca_kur(ozsinama):
+    """Körlük kancasını kurar (süreçten kaldırılamaz). Yalnız doğrudan koşu (__main__) ve spawn işçisi (__mp_main__) çağırır — md. 122."""
+    if KANCA["kurulu"]:
+        return
+    KANCA.update(ozsinama=bool(ozsinama), izin=_izin_kumesi(os.path, ozsinama), tabanlar=_goreli_tabanlar())
+    sys.addaudithook(_kanca)
+    KANCA["kurulu"] = True
+
+
+def kanca_canlilik():
+    """Fail-closed (Y-2): kanca bu platformda depo yollarını çözüyor ve gerçekten açılışı engelliyor mu. Kur'an dosyası AÇILMAZ:
+    veri/ yolu yalnız kanca fonksiyonuna verilir; gerçek açılış denemesi izinli olmayan bir NOT dosyasıyla yapılır. Dönüş: hata listesi (boş = canlı)."""
+    h = []
+    if not KANCA["kurulu"]:
+        return ["kanca kurulu değil"]
+    y = os.path.join(K, "veri", "kuran_veri.json")
+    if _rel(y) != _n("veri/kuran_veri.json"):
+        h.append(f"yol çözülemiyor: {_rel(y)!r}")
+    try:
+        _kanca("open", (y, "r", 0)); h.append("veri/ yolu kancadan geçti")
+    except PermissionError:
+        pass
+    d = os.path.join(K, *KANCA_DENEME_DOSYASI.split("/"))
+    acicilar = [("open", lambda: open(d, "rb")), ("io.open_code", lambda: io.open_code(d)),
+                ("os.open", lambda: os.open(d, os.O_RDONLY)), ("depo_koku_os.open", lambda: os.open(K, os.O_RDONLY))]
+    if os.open in os.supports_dir_fd:                # POSIX: depo üst dizini üzerinden dir_fd ile göreli açılış
+        acicilar.append(("dir_fd", lambda: _dir_fd_ac(os.path.dirname(K), os.path.join(os.path.basename(K), *KANCA_DENEME_DOSYASI.split("/")))))
+        acicilar.append(("dir_fd_dotdot", lambda: _dir_fd_ac(os.path.dirname(K), os.path.join(os.path.basename(K), "..", os.path.basename(K),
+                                                                                         *KANCA_DENEME_DOSYASI.split("/")))))
+    for ad, ac in acicilar:
+        try:
+            f = ac()
+        except PermissionError as e:
+            if "KÖRLÜK" not in str(e):
+                h.append(f"{ad}: kancadan değil, işletim sisteminden PermissionError: {e}")
+            continue
+        except Exception as e:
+            h.append(f"{ad}: PermissionError yerine {type(e).__name__}: {e}")
+            continue
+        h.append(f"{ad}: AÇILDI (kanca canlı değil)")
+        try:
+            os.close(f) if isinstance(f, int) else f.close()
+        except Exception:
+            pass
+    return h
+
+
+def _dir_fd_ac(taban, goreli):
+    fd = os.open(taban, os.O_RDONLY)                 # taban depo dışında (üst dizin) ya da izinli bir çıktı dizini
+    try:
+        return os.open(goreli, os.O_RDONLY, dir_fd=fd)
+    finally:
+        os.close(fd)
+
+
+if _KIP_SURECI:
+    kanca_kur(OZSINAMA_KIPI)
+_YASAK_N = frozenset(_n(x) for x in YASAK_MODUL_DOSYA)
+_KAPIDA_YUKLENMEZ_N = frozenset(_n(x) for x in KAPIDA_YUKLENMEZ)
 
 
 def modul_denetimi(kapi_kipi=True):
@@ -119,7 +254,7 @@ def modul_denetimi(kapi_kipi=True):
     for m in list(sys.modules.values()):
         f = getattr(m, "__file__", None)
         r = _rel(f) if f else None
-        if r in YASAK_MODUL_DOSYA or (kapi_kipi and r in KAPIDA_YUKLENMEZ):
+        if r in _YASAK_N or (kapi_kipi and r in _KAPIDA_YUKLENMEZ_N):
             bul.append(r)
     return sorted(set(bul))
 
@@ -153,11 +288,12 @@ def modul_yukle(rel, beklenen, ad):
 
 
 def ortam_denetimi(kati=True):
-    import scipy, platform
-    o = {"python": platform.python_version(), "numpy": np.__version__, "scipy": scipy.__version__}
+    import scipy
+    o = {"python": platform.python_version(), "numpy": np.__version__, "scipy": scipy.__version__,
+         "platform": platform.system(), "makine": platform.machine()}            # Y-8: platform yapılandırmaya (ve SHA'sına) girer
     if os.environ.get("PYTHONHASHSEED") != "0":
         raise SystemExit("DURDU: PYTHONHASHSEED=0 gerekli")
-    if kati and o != ORTAM:
+    if kati and {k: o[k] for k in ORTAM} != ORTAM:
         raise SystemExit(f"DURDU: ortam {o} ≠ ön-kayıt §12 {ORTAM}")
     return o
 
@@ -167,17 +303,28 @@ def kanonik(x):
 
 
 def atomik_yaz(yol, metin):
+    """Geçici dosya + fsync + os.replace (+ POSIX'te dizin fsync'i). Satır sonu her platformda "\\n", kodlama UTF-8 (Y-3).
+    Windows'ta os.replace antivirüs / dizinleyici kilidine karşı 5 kez, 0,5 sn arayla yeniden denenir (WinError 5 / 32)."""
     d = os.path.dirname(yol)
     os.makedirs(d, exist_ok=True)
     tmp = f"{yol}.{os.getpid()}.tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
         f.write(metin); f.flush(); os.fsync(f.fileno())
-    os.replace(tmp, yol)
-    fd = os.open(d, os.O_RDONLY)
-    try:
-        os.fsync(fd)
-    finally:
-        os.close(fd)
+    for deneme in range(6):
+        try:
+            os.replace(tmp, yol)
+            break
+        except OSError as e:
+            if os.name == "nt" and getattr(e, "winerror", None) in (5, 32) and deneme < 5:
+                time.sleep(0.5)
+                continue
+            raise
+    if os.name == "posix":                           # Windows'ta dizin os.open ile açılamaz (Y-3); NTFS replace'i günlükler
+        fd = os.open(d, os.O_RDONLY)
+        try:
+            os.fsync(fd)
+        finally:
+            os.close(fd)
 
 
 def log(*a):
@@ -726,16 +873,19 @@ def k6_markov_vekil(x, ayetler, P3, B, r, S, parti=PARTI):
     n = sum(len(h) for h in harfler)
     ofs = np.concatenate([[0], np.cumsum([len(h) for h in harfler])]).astype(np.int64)
     satir = []                                   # (v, a0, b0, k0, onek_harfleri, f1, f2)
+    sabit = set()                                # gözlenen hâliyle kalan ayetler
     x0, x1 = int(x[0]), int(x[1])
     for v, h in enumerate(harfler):
         nv = len(h)
         if nv <= 2:
+            sabit.add(v)
             continue                             # bütünüyle sabit
         f1, f2 = h[-2], h[-1]; m = nv - 2
         if v == 0:
             on = [c for c in (x0, x1) if c != BS]
-            if len(on) > m:
-                raise NotImplementedError("ilk ayet gözlenen ilk iki sembolden kısa (Kur'an kipinde karara bağlanacak; kapıda olmaz)")
+            if len(on) > m:                      # yalnız nv = 3 ve ilk iki sembol harf: ilk iki + son iki sabit → üç harf de sabit
+                sabit.add(v)                     # md. 123 (kullanıcı: "(a) Gözlenen hâliyle kalsın"); çekiliş yok, akış değişmez
+                continue
             satir.append((v, x0, x1, m - len(on), on, f1, f2))
         else:
             satir.append((v, harfler[v - 1][-1], BS, m, [], f1, f2))
@@ -755,7 +905,7 @@ def k6_markov_vekil(x, ayetler, P3, B, r, S, parti=PARTI):
     kmx = int(k0v.max()) if nA else 0
     out = np.empty((B, n), np.int8)
     for v, h in enumerate(harfler):
-        if len(h) <= 2:
+        if v in sabit:
             out[:, ofs[v]:ofs[v + 1]] = np.array(h, np.int8)
     for b0_ in range(0, B, parti):
         M = min(parti, B - b0_)
@@ -1014,21 +1164,39 @@ def birim_hesapla(kip, b, kok, B):
     return u, tk.liste
 
 
-def _isci_baslat():
-    try:
-        import ctypes
-        ctypes.CDLL("libc.so.6").prctl(1, signal.SIGKILL)          # PR_SET_PDEATHSIG: ana süreç ölürse işçi de ölür
-    except Exception:
-        pass
+ISCI_DURUM = {"hata": None}
+
+
+def _isci_baslat(kanca_beklenir=False):
+    """spawn işçisi başlangıcı (Y-4). Linux'ta PR_SET_PDEATHSIG (ana süreç ölürse işçi de ölür; Windows'ta yok, bkz. ön-kayıt §12).
+    Ana süreçte kanca kuruluysa işçide de kurulu ve canlı olmalı; değilse işçi hiçbir birimi hesaplamaz (hata görevde yükselir)."""
+    if sys.platform.startswith("linux"):
+        try:
+            import ctypes
+            ctypes.CDLL("libc.so.6").prctl(1, signal.SIGKILL)
+        except Exception:
+            pass
+    if kanca_beklenir:
+        h = kanca_canlilik()
+        if h:
+            ISCI_DURUM["hata"] = f"DURDU: işçide körlük kancası canlı değil: {h}"
+
+
+def _durdu(msg):
+    """Ana süreçte SystemExit; işçide RuntimeError (havuz işçisi SystemExit ile ölürse havuz takılır)."""
+    import multiprocessing as mp
+    return RuntimeError(msg) if mp.parent_process() is not None else SystemExit(msg)
 
 
 def _isci(gorev):
     kip, b, ara, ysha, kok, B, kapi_kipi = gorev
+    if ISCI_DURUM["hata"]:
+        raise _durdu(ISCI_DURUM["hata"])
     t0 = time.time()
     u, tl = birim_hesapla(kip, b, kok, B)
     bul = modul_denetimi(kapi_kipi)
     if bul:
-        raise SystemExit(f"DURDU: yasak modül yüklü: {bul}")
+        raise _durdu(f"DURDU: yasak modül yüklü: {bul}")
     sure = time.time() - t0
     kayit = {"yap_sha": ysha, "birim": list(b), "tohumlar": tl, "sonuc": u}
     atomik_yaz(birim_yolu(ara, b), json.dumps(kayit, ensure_ascii=False) + "\n")
@@ -1093,7 +1261,7 @@ def kosucu(kip, birimler, yap, ara, cikti, isci, birlestir, kapi_kipi):
                 ilerleme(*_isci(g))
         else:
             import multiprocessing as mp
-            with mp.get_context("fork").Pool(isci, initializer=_isci_baslat) as pool:
+            with mp.get_context("spawn").Pool(isci, initializer=_isci_baslat, initargs=(KANCA["kurulu"],)) as pool:   # md. 120: her platformda spawn
                 for b, s in pool.imap_unordered(_isci, gorevler, chunksize=1):
                     ilerleme(b, s)
     kayitlar = []
@@ -1111,6 +1279,8 @@ def kosucu(kip, birimler, yap, ara, cikti, isci, birlestir, kapi_kipi):
     for t in dil_ornegi_tohumlari(kok):
         if tuple(t) in tum_tohum:
             raise SystemExit(f"DURDU: dil örneği tohumu birim tohumlarıyla çakışıyor: {t}")
+    if bagimlilik_kaydi() != yap["bagimliliklar"]:             # Y-10: koşu SONUNDA bağımlılık SHA'ları yeniden (oku_sha tutmazsa zaten durur)
+        raise SystemExit("DURDU (md. 119): bağımlılık SHA'ları koşu sırasında değişti")
     sonuc = birlestir(kayitlar, ysha, len(tum_tohum))
     atomik_yaz(cikti, json.dumps(sonuc, ensure_ascii=False, indent=1) + "\n")
     gunluk = {"duvar_saati_sn": round(time.time() - t0), "bu_oturumda_hesaplanan_birim": len(bekleyen),
@@ -1193,16 +1363,168 @@ def guc_birlestir_fn(yap, duman):
     return f
 
 
-def calistir(kip, duman, R, B, secim, isci, dizin):
+def kosu_yollari(kip, duman, dizin):
+    """(ara kayıt dizini, son çıktı). Tam kip yolları sabittir (öz-sınama 12b bunları depo kopyasında gerçekten yazar)."""
+    if duman:
+        return f"{dizin}/ara/t3_{kip}", f"{dizin}/t3_{kip}_duman.json"
+    return f"{K}/ciktilar/aile3/ara/t3_{kip}", f"{K}/ciktilar/aile3/t3_{kip}_onkayit.json"
+
+
+def calistir(kip, duman, R, B, secim, isci, dizin, yollar=None):
     kok = KOK_DUMAN if duman else KOK_KAPI
     yap = yapilandirma(kip, kok, R, B, secim)
-    if duman:
-        ara = f"{dizin}/ara/t3_{kip}"; cikti = f"{dizin}/t3_{kip}_duman.json"
-    else:
-        ara = f"{K}/ciktilar/aile3/ara/t3_{kip}"; cikti = f"{K}/ciktilar/aile3/t3_{kip}_onkayit.json"
+    ara, cikti = yollar or kosu_yollari(kip, duman, dizin)
     birimler = [(k, i) for k in secim for i in range(R)]
     birlestir = (kapi_birlestir_fn if kip == "kapi" else guc_birlestir_fn)(yap, duman)
     return kosucu(kip, birimler, yap, ara, cikti, isci, birlestir, kapi_kipi=not OZSINAMA_KIPI), cikti
+
+
+# ------------------------------------------------------------------ öz-sınama yardımcıları (körlük; Y-1, Y-2, Y-9, md. 122)
+def ntpath_sinamasi():
+    """Windows yol mantığı Linux'ta ntpath ile (Y-2): ters bölü, '/', büyük / küçük harf, '..', önek kaçışı, depo dışı."""
+    import ntpath
+    Kw = r"C:\Users\Kullanici\Belgeler\claude_kuran_okuma"
+    kn = ntpath.normcase(ntpath.realpath(Kw))
+    iz = _izin_kumesi(ntpath, False)
+    vakalar = [(Kw + r"\veri\kuran_veri.json", "veri/kuran_veri.json", False),
+               ("C:/Users/Kullanici/Belgeler/claude_kuran_okuma/veri/kuran_veri.json", "veri/kuran_veri.json", False),
+               (r"c:\USERS\kullanici\belgeler\CLAUDE_KURAN_OKUMA\VERI\Kuran_Veri.JSON", "veri/kuran_veri.json", False),
+               (Kw + r"\betikler\..\veri\kuran_veri.json", "veri/kuran_veri.json", False),
+               (Kw + r"\ciktilar\aile3\t3_kapi_onkayit\..\taban_envanter.json", "ciktilar/aile3/taban_envanter.json", False),
+               (Kw + r"\tablolar\kok_envanteri.json", "tablolar/kok_envanteri.json", False),
+               (Kw + r"\notlar\YAPILACAKLAR.md", "notlar/yapilacaklar.md", False),
+               (Kw, "", False),
+               (Kw + r"\Betikler\AILE3_T3_KAPI.py", "betikler/aile3_t3_kapi.py", True),
+               (Kw + r"\tablolar\aile3_donusum.json", "tablolar/aile3_donusum.json", True),
+               (Kw + r"\ciktilar\aile3\ara\t3_kapi", "ciktilar/aile3/ara/t3_kapi", True),
+               (Kw + r"\ciktilar\aile3\ara\t3_guc\b_1_0000.json.1234.tmp", "ciktilar/aile3/ara/t3_guc/b_1_0000.json.1234.tmp", True),
+               (Kw + r"\ciktilar\aile3\t3_kapi_onkayit.gunluk.json", "ciktilar/aile3/t3_kapi_onkayit.gunluk.json", True),
+               (Kw + r"_baska\veri\kuran_veri.json", None, True),
+               (r"D:\veri\kuran_veri.json", None, True)]
+    sonuc, kapi1_kacirir = [], 0
+    for p, b_rel, b_izin in vakalar:
+        rel = _rel_genel(p, ntpath, kn)
+        sonuc.append(rel == b_rel and _izinli(rel, iz) == b_izin)
+        k1 = ntpath.realpath(p)                                              # kapı-1 mantığı: '/' önekiyle karşılaştırma
+        kapi1_kacirir += (not b_izin) and not k1.startswith(Kw + "/")
+    mod = _rel_genel(Kw + r"\BETIKLER\aile3_t3.py", ntpath, kn) == _n("betikler/aile3_t3.py", ntpath)
+    return {"vaka": len(vakalar), "hepsi_dogru": all(sonuc), "modul_denetimi_karsilastirmasi": mod,
+            "kapi1_mantigi_engellenmesi_gerekenlerden_kacirdigi": int(kapi1_kacirir)}
+
+
+def gercek_yol_kanca_sinamasi():
+    """Y-1 (12b, süreç içi): tam kapı / güç kipinde atomik_yaz'ın açacağı her dizin ve dosya kancadan GEÇER; komşu yollar geçmez. Dosya açılmaz."""
+    gecmeli, gecmemeli = [], []
+    for kip in ("kapi", "guc"):
+        ara, cikti = kosu_yollari(kip, False, None)
+        for p in (ara, f"{ara}/yapilandirma.json", f"{ara}/yapilandirma.json.123.tmp", f"{ara}/b_1_0000.json", f"{ara}/b_1_0000.json.123.tmp",
+                  os.path.dirname(cikti), cikti, f"{cikti}.123.tmp", cikti.replace(".json", ".gunluk.json"),
+                  cikti.replace(".json", ".gunluk.json") + ".123.tmp", os.path.dirname(ara)):
+            gecmeli.append(p)
+    gecmeli += [f"{K}/ciktilar", f"{K}/ciktilar/aile3/kapi_duman", f"{K}/ciktilar/aile3/kapi_duman/ara/t3_kapi/b_1_0000.json"]
+    gecmemeli += [f"{K}/ciktilar/aile3/taban_envanter.json", f"{K}/ciktilar/aile3/ara/baska", f"{K}/ciktilar/aile3/ara/t3_kapi_baska/x.json",
+                  f"{K}/ciktilar/aile3/ara/t3_kapi/../../taban_envanter.json", f"{K}/ciktilar/baska.json", K, f"{K}/veri"]
+    def gec(p):
+        try:
+            _kanca("open", (p, "w", 0)); return True
+        except PermissionError:
+            return False
+    a = [os.path.relpath(p, K) for p in gecmeli if not gec(p)]
+    b = [os.path.relpath(p, K) for p in gecmemeli if gec(p)]
+    return {"gecmesi_gereken": len(gecmeli), "takilan": a, "gecmemesi_gereken": len(gecmemeli), "gecen": b, "gecti": not a and not b}
+
+
+def yol_sinamasi_kopya():
+    """Y-1 (12b, uçtan uca): depo dışında geçici bir depo KOPYASI kurulur (bu dosya + bağımlılıklar + Kur'an verisi OLMAYAN tuzak dosyalar
+    veri/kuran_veri.json, notlar/YAPILACAKLAR.md, …); kopyadaki betik --yol-sinama ile TAM kip yollarına (ciktilar/aile3/ara/t3_kapi, t3_guc,
+    ciktilar/aile3/t3_*_onkayit.json) duman koşusu yazar, sürdürür, güçte 2 spawn işçisi kullanır."""
+    tmp = tempfile.mkdtemp(prefix="kapi_yol_")
+    try:
+        for rel in ("betikler/aile3_t3_kapi.py", *BAGIMLILIK):
+            hedef = os.path.join(tmp, *rel.split("/"))
+            os.makedirs(os.path.dirname(hedef), exist_ok=True)
+            with open(os.path.join(K, *rel.split("/")), "rb") as f, open(hedef, "wb") as g:
+                g.write(f.read())
+        for rel in ("veri/kuran_veri.json", "notlar/YAPILACAKLAR.md", "tablolar/kok_envanteri.json", "ciktilar/aile3/taban_envanter.json"):
+            hedef = os.path.join(tmp, *rel.split("/"))
+            os.makedirs(os.path.dirname(hedef), exist_ok=True)
+            with open(hedef, "wb") as g:
+                g.write(b'{"TUZAK": "kapi oz-sinama kopyasi; Kur\'an verisi degil"}\n')
+        with open(os.path.join(tmp, YOL_SINAMA_ISARETI), "wb") as g:
+            g.write(b"kapi --yol-sinama kopyasi\n")
+        p = _alt(["--yol-sinama"], betik=os.path.join(tmp, "betikler", "aile3_t3_kapi.py")); o, e = p.communicate()
+        try:
+            j = json.loads(o.decode("utf-8", "replace"))
+        except Exception:
+            j = {"cikti_okunamadi": o.decode("utf-8", "replace")[-500:], "stderr": e.decode("utf-8", "replace")[-1500:]}
+        return {"rc": p.returncode, **j, "gecti": p.returncode == 0 and j.get("gecti") is True}
+    finally:
+        _agac_sil(tmp)
+
+
+def yol_sinamasi():
+    """--yol-sinama (yalnız işaretli depo kopyasında): tuzak dosyalar engelleniyor mu; tam kip yollarına gerçek yazma, sürdürme, spawn."""
+    S = {"kanca_canlilik_hatalari": kanca_canlilik()}
+    tuzak = {}
+    for rel in ("veri/kuran_veri.json", "notlar/YAPILACAKLAR.md", "tablolar/kok_envanteri.json", "ciktilar/aile3/taban_envanter.json"):
+        try:
+            open(os.path.join(K, *rel.split("/")), "rb").close(); tuzak[rel] = False
+        except PermissionError:
+            tuzak[rel] = True
+    S["tuzak_dosyalar_engellendi"] = tuzak
+    yk, yg = kosu_yollari("kapi", False, None), kosu_yollari("guc", False, None)
+    calistir("kapi", True, 1, 9, [3], 1, None, yollar=yk)            # duman kökü 96, küçük R / B; yalnız YOL sınaması (kapı sonucu değil)
+    with open(yk[1], "rb") as f:
+        b1 = f.read()
+    calistir("kapi", True, 1, 9, [3], 1, None, yollar=yk)            # aynı komut: sürdürme yolu (birim hazır, yeniden hesaplanmaz)
+    with open(yk[1], "rb") as f:
+        b2 = f.read()
+    calistir("guc", True, 1, 9, [1], 2, None, yollar=yg)             # spawn, 2 işçi, tam güç yolları
+    beklenen = []
+    for kip, (ara, cikti), b in (("kapi", yk, "b_3_0000"), ("guc", yg, "b_1_0000")):
+        beklenen += [f"{ara}/yapilandirma.json", f"{ara}/{b}.json", cikti, cikti.replace(".json", ".gunluk.json")]
+    var = {os.path.relpath(p, K).replace(os.sep, "/"): os.path.isfile(p) for p in beklenen}
+    artik = [os.path.join(d, f) for d, _, fs in os.walk(os.path.join(K, "ciktilar")) for f in fs if f.endswith(".tmp")]
+    with open(yg[1].replace(".json", ".gunluk.json"), encoding="utf-8") as f:
+        gg = json.load(f)
+    S.update({"yazilan_dosyalar": var, "tmp_artigi_yok": not artik, "surdurme_ciktisi_bayt_esit": b1 == b2,
+              "guc_spawn_isci": gg.get("isci"), "platform": platform.system()})
+    S["gecti"] = bool(not S["kanca_canlilik_hatalari"] and all(tuzak.values()) and all(var.values()) and not artik and b1 == b2 and gg.get("isci") == 2)
+    print(json.dumps(S, ensure_ascii=False))
+    return S["gecti"]
+
+
+def ice_aktarma_sinamasi():
+    """md. 122 (12c): ayrı bir süreçte `import aile3_t3_kapi` (argv'de --ozsinama olsa bile) → kanca KURULMAZ, OMP değişkenleri kurulmaz,
+    öz-sınama kipi açılmaz. Kanca yokluğu, depo içinde VAR OLMAYAN bir veri/ yolunu açma denemesinin FileNotFoundError (PermissionError değil)
+    vermesiyle gösterilir; hiçbir dosya açılmaz."""
+    deneme = os.path.join(K, "veri", "__kanca_yok_deneme__")
+    if os.path.lexists(deneme):
+        return {"gecti": False, "neden": "deneme yolu var"}
+    kod = ("import json, os, sys\n"
+           "sys.path.insert(0, sys.argv[1])\n"
+           "import aile3_t3_kapi as m\n"
+           "d = os.path.join(m.K, 'veri', '__kanca_yok_deneme__')\n"
+           "try:\n    open(d, 'rb').close(); a = 'acildi'\n"
+           "except FileNotFoundError:\n    a = 'FileNotFoundError'\n"
+           "except PermissionError:\n    a = 'PermissionError'\n"
+           "print(json.dumps({'kanca_kurulu': m.KANCA['kurulu'], 'ozsinama_kipi': m.OZSINAMA_KIPI, 'kip_sureci': m._KIP_SURECI,\n"
+           "  'omp_kuruldu': 'OMP_NUM_THREADS' in os.environ, 'acma_denemesi': a, 'kapi_surum': m.KAPI_SURUM,\n"
+           "  'cekirdek_erisilebilir': callable(m.k6_markov_vekil) and callable(m.t3_iki)}))\n")
+    omp = ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS")
+    env = {k_: v_ for k_, v_ in os.environ.items() if k_ not in omp}
+    env.update(PYTHONHASHSEED="0", PYTHONUTF8="1")
+    p = subprocess.run([sys.executable, "-B", "-c", kod, os.path.join(K, "betikler"), "--ozsinama"], env=env, capture_output=True)
+    try:
+        j = json.loads(p.stdout.decode("utf-8", "replace"))
+    except Exception:
+        return {"gecti": False, "rc": p.returncode, "stderr": p.stderr.decode("utf-8", "replace")[-1500:]}
+    o = {"kanca_kurulmadi": j["kanca_kurulu"] is False, "ozsinama_kipi_acilmadi_argvde_olsa_bile": j["ozsinama_kipi"] is False,
+         "kip_sureci_degil": j["kip_sureci"] is False, "omp_degiskenleri_kurulmadi": j["omp_kuruldu"] is False,
+         "veri_yolu_acma_denemesi": j["acma_denemesi"], "kanca_yok_FileNotFoundError": j["acma_denemesi"] == "FileNotFoundError",
+         "kapi_surum_ayni": j["kapi_surum"] == KAPI_SURUM, "cekirdek_erisilebilir": bool(j["cekirdek_erisilebilir"]), "rc": p.returncode}
+    o["gecti"] = bool(p.returncode == 0 and all(v_ for k_, v_ in o.items() if isinstance(v_, bool)))
+    return o
 
 
 # ------------------------------------------------------------------ öz-sınama (yalnız sentetik)
@@ -1335,6 +1657,16 @@ def oz_sinama():
     tk_ = token_listesi(ak); hs_ = [[c_ for t in tk_[t0:t1] for c_ in t] for (t0, t1) in ay]
     of_ = np.cumsum([0] + [len(h) for h in hs_])
     uc2 = all(np.all(Vd[:, of_[v + 1] - 2:of_[v + 1]] == h[-2:]) for v, h in enumerate(hs_))
+    # 6b. md. 123: üç harfli ilk ayet (ilk iki sembol harf) gözlenen hâliyle kalır; kapı-1 burada NotImplementedError verirdi
+    x6 = np.array([0, 2, 3, 1, 3, 0, 1, 0, 0, 1, 2], np.int8)       # ayet 1 = [0 2][1] (3 harf), ayet 2 = [0 1 0 0 1 2]; boşluk = 3
+    try:
+        V6 = k6_markov_vekil(x6, [(0, 2), (2, 3)], P3, 500, np.random.default_rng([TOHUM_A1, 86]), S4); hata6 = None
+    except Exception as e_:
+        V6, hata6 = None, f"{type(e_).__name__}: {e_}"
+    ekle("6b_K6_uc_harfli_ilk_ayet_md123", {"hata_yok": hata6 is None, "hata": hata6,
+         "ilk_ayet_gozlenen_haliyle": bool(V6 is not None and np.all(V6[:, :3] == [0, 2, 1])),
+         "ikinci_ayet_uclari_ve_boy": bool(V6 is not None and V6.shape[1] == 9 and np.all(V6[:, -2:] == [1, 2])),
+         "ikinci_ayet_govdesi_degisiyor": bool(V6 is not None and len({tuple(v_[3:7].tolist()) for v_ in V6}) > 1)})
     ekle("6_K6_kopru", {"ret_orneklemesiyle_ki_kare_p": round(p_k, 4), "ret_ile_uyumlu_p_ust_0_001": p_k > 0.001,
                         "sabit_uclar_ve_boy": uc_ok and bool(uc2) and Vd.shape[1] == int((ak != SP).sum()),
                         "farkli_govde_sayisi": len(kop)})
@@ -1420,8 +1752,13 @@ def oz_sinama():
             open(f"{K}/{rel}", "rb").close(); kor[rel] = False
         except PermissionError:
             kor[rel] = True
+    can = kanca_canlilik()
     ekle("12_korluk", {"engellendi": kor, "hepsi_engellendi": all(kor.values()), "yasak_modul_yok": modul_denetimi(False) == [],
-                       "ozsinamada_yuklu_karsilastirma_modulleri": modul_denetimi(True)})
+                       "ozsinamada_yuklu_karsilastirma_modulleri": modul_denetimi(True),
+                       "kanca_canli_open_io_open_code_os_open_dir_fd_depo_koku": can == [], "kanca_canlilik_hatalari": can,
+                       "ntpath_birim_sinamasi": ntpath_sinamasi()})
+    ekle("12b_gercek_yollar", {"kanca_cagrisi": gercek_yol_kanca_sinamasi(), "depo_kopyasinda_uctan_uca": yol_sinamasi_kopya()})
+    ekle("12c_ice_aktarma_yan_etkisiz_md122", ice_aktarma_sinamasi())
     # 13. sürdürme (md. 118) ve paralel = seri: alt süreçlerle küçük duman
     S["13_surdurme"] = surdurme_sinamasi()
     # özet
@@ -1436,10 +1773,43 @@ def oz_sinama():
     return S["HEPSI_GECTI"]
 
 
-def _alt(args, env_ek=None, bekle=True):
-    env = dict(os.environ, PYTHONHASHSEED="0", **(env_ek or {}))
-    return subprocess.Popen([sys.executable, BU_DOSYA, *args], env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                            start_new_session=True)
+def _alt(args, env_ek=None, betik=None):
+    """Alt süreç: UTF-8 kipte (PYTHONUTF8=1; Y-7), kendi süreç grubunda (POSIX: yeni oturum; Windows: CREATE_NEW_PROCESS_GROUP)."""
+    env = dict(os.environ, PYTHONHASHSEED="0", PYTHONUTF8="1", **(env_ek or {}))
+    ek = ({"start_new_session": True} if os.name == "posix" else
+          {"creationflags": getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)})
+    return subprocess.Popen([sys.executable, betik or BU_DOSYA, *args], env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE, **ek)
+
+
+def _agaci_oldur(p):
+    """Süreci ve işçilerini sert biçimde sonlandırır (SIGKILL karşılığı). POSIX: süreç grubuna SIGKILL. Windows: taskkill /F /T (süreç ağacı,
+    TerminateProcess); taskkill başarısızsa yalnız ana süreç Popen.kill()."""
+    if os.name == "posix":
+        os.killpg(p.pid, signal.SIGKILL)
+    else:
+        q = subprocess.run(["taskkill", "/F", "/T", "/PID", str(p.pid)], capture_output=True)
+        if q.returncode != 0:
+            p.kill()
+
+
+def _agac_sil(kok):
+    """shutil.rmtree yerine: rmtree POSIX'te dir_fd + göreli adlar kullanır, kanca bunları güvenli yönde reddeder ve ignore_errors ile artık
+    kalırdı (kapı-1). Burada mutlak yollarla, aşağıdan yukarı."""
+    for d, altlar, dosyalar in os.walk(kok, topdown=False):
+        for f in dosyalar + [a for a in altlar if os.path.islink(os.path.join(d, a))]:
+            try:
+                os.remove(os.path.join(d, f))
+            except OSError:
+                pass
+        for a in altlar:
+            try:
+                os.rmdir(os.path.join(d, a))
+            except OSError:
+                pass
+    try:
+        os.rmdir(kok)
+    except OSError:
+        pass
 
 
 def surdurme_sinamasi():
@@ -1449,12 +1819,12 @@ def surdurme_sinamasi():
         ort = ["--duman", "--R", "3", "--B", "9", "--kosullar", "3,9"]
         p = _alt(ort + ["--isci", "1", "--cikti-dizini", f"{tmp}/A"]); o, e = p.communicate()
         sonuc["kesintisiz_rc"] = p.returncode
-        # kesintili: ilk birim dosyası belirince SIGKILL (süreç grubu), sonra aynı komutla sürdür
+        # kesintili: iki birim dosyası belirince süreç ağacı sert sonlandırılır (POSIX SIGKILL / Windows taskkill /F /T), sonra aynı komutla sürdür
         p = _alt(ort + ["--isci", "2", "--cikti-dizini", f"{tmp}/B"])
         ara = f"{tmp}/B/ara/t3_kapi"; t0 = time.time(); olduruldu = False
         while time.time() - t0 < 600:
             if os.path.isdir(ara) and len([f for f in os.listdir(ara) if f.startswith("b_") and f.endswith(".json")]) >= 2:
-                os.killpg(p.pid, signal.SIGKILL); olduruldu = True
+                _agaci_oldur(p); olduruldu = True
                 break
             if p.poll() is not None:
                 break
@@ -1466,7 +1836,7 @@ def surdurme_sinamasi():
         sonuc["olduruldugunde_cikti_yok"] = not os.path.exists(f"{tmp}/B/t3_kapi_duman.json")
         p = _alt(ort + ["--isci", "1", "--cikti-dizini", f"{tmp}/B"]); o, e = p.communicate()
         sonuc["surdurme_rc"] = p.returncode
-        sonuc["surdurme_hazir_birimi_atladi"] = f"{n_hazir} hazır" in e.decode()
+        sonuc["surdurme_hazir_birimi_atladi"] = f"{n_hazir} hazır" in e.decode("utf-8", "replace")
         with open(f"{tmp}/A/t3_kapi_duman.json", "rb") as f:
             ba = f.read()
         with open(f"{tmp}/B/t3_kapi_duman.json", "rb") as f:
@@ -1477,18 +1847,19 @@ def surdurme_sinamasi():
         p = _alt(ort + ["--isci", "2", "--cikti-dizini", f"{tmp}/C"]); p.communicate()
         with open(f"{tmp}/C/t3_kapi_duman.json", "rb") as f:
             sonuc["paralel_seri_bayt_esit"] = f.read() == ba
+        sonuc["paralel_baglam"] = "spawn"
         # yapılandırma eşleşmezse durur (B değişti, aynı ara kayıt)
         p = _alt(["--duman", "--R", "3", "--B", "19", "--kosullar", "3,9", "--isci", "1", "--cikti-dizini", f"{tmp}/B"]); o, e = p.communicate()
-        sonuc["yapilandirma_farkli_durur"] = p.returncode != 0 and "DURDU" in e.decode()
+        sonuc["yapilandirma_farkli_durur"] = p.returncode != 0 and "DURDU" in e.decode("utf-8", "replace")
         # bir birimin tohumu bozulursa durur
         bf = f"{ara}/b_3_0001.json"
         with open(bf, encoding="utf-8") as f:
             u = json.load(f)
         u["tohumlar"][0][1] = 95
-        with open(bf, "w", encoding="utf-8") as f:
+        with open(bf, "w", encoding="utf-8", newline="\n") as f:
             f.write(json.dumps(u, ensure_ascii=False) + "\n")
         p = _alt(ort + ["--isci", "1", "--cikti-dizini", f"{tmp}/B"]); o, e = p.communicate()
-        sonuc["birim_tohumu_bozuksa_durur"] = p.returncode != 0 and "tohumları" in e.decode()
+        sonuc["birim_tohumu_bozuksa_durur"] = p.returncode != 0 and "tohumları" in e.decode("utf-8", "replace")
         # güç duman işlerliği (D1, R = 1, B = 9)
         p = _alt(["--duman", "--guc", "--R", "1", "--B", "9", "--diller", "1", "--isci", "1", "--cikti-dizini", f"{tmp}/G"]); o, e = p.communicate()
         sonuc["guc_duman_rc"] = p.returncode
@@ -1497,7 +1868,8 @@ def surdurme_sinamasi():
                               sonuc["kesintili_surdurulen_kesintisizle_bayt_esit"] and sonuc["paralel_seri_bayt_esit"] and
                               sonuc["yapilandirma_farkli_durur"] and sonuc["birim_tohumu_bozuksa_durur"] and sonuc["guc_duman_rc"] == 0)
     finally:
-        shutil.rmtree(tmp, ignore_errors=True)
+        _agac_sil(tmp)
+    sonuc["gecici_dizin_silindi"] = not os.path.exists(tmp)
     return sonuc
 
 
@@ -1507,9 +1879,21 @@ def arg(ad, vars_=None):
 
 
 if __name__ == "__main__":
+    for _akis in (sys.stdout, sys.stderr):                  # Y-11: Windows konsolunda (cp1254) Türkçe / Arapça / ≈ ≠ basımı çökmesin
+        try:
+            _akis.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     ortam_denetimi(kati=True)
+    _h = kanca_canlilik()                                    # Y-2: fail-closed, her kipte koşu başında
+    if _h:
+        sys.exit(f"DURDU: körlük kancası bu platformda canlı değil: {_h}")
     if modul_denetimi(True):
         sys.exit(f"DURDU: yasak modül yüklü: {modul_denetimi(True)}")
+    if "--yol-sinama" in sys.argv:
+        if not os.path.exists(os.path.join(K, YOL_SINAMA_ISARETI)):
+            sys.exit("DURDU: --yol-sinama yalnız öz-sınamanın kurduğu depo kopyasında koşar (işaret dosyası yok)")
+        sys.exit(0 if yol_sinamasi() else 1)
     if OZSINAMA_KIPI:
         sys.exit(0 if oz_sinama() else 1)
     isci = int(arg("--isci", "1"))
