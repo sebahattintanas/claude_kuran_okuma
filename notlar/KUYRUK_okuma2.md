@@ -29,7 +29,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 
 ---
 
-## Q-1 — Kavram kimliği · Seviye 2 · tanım farkı (tek tek)
+## Q-1 — Kavram kimliği · Seviye 2 · tanım farkı (tek tek) · **KARAR: md. 94a (kullanıcı: "(a) Lemma + anlam_no")**
 - (a) Lemma + `anlam_no`; envanter kapalı; her içerik tokenı otomatik kodlanır [DB2 F2(a)] · (b) Kök [DB2 F2(b)] · (c) Okuyucunun seçtiği kavram listesi [DB2 F2(c)].
 - Aynı soru MA2'de: (a) lemma çapalı kapalı evren; tür kümeleri pilottan sonra donar, sonra eklenen tür sapma · (b) serbest adlı açık liste, sonradan elle eşleme · (c) okumadan önce donmuş kavram listesi [MA2 G3].
 - Tur 3 ekleri: adres segment düzeyinde (`:p`); رَبّ (Rab)'de `anlam_no` yok, tek yer `rab_gonderge` [DB3 §5]. Birincil analiz lemma, `anlam_no` ikincil kol (eşik Q-23) [MA3 §1].
@@ -37,7 +37,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Kavramlar Arapça sözlük biçiminden (lemma) otomatik gelir; okuyucu kavram seçmez, yalnız işlevini yazar. Böylece iki okuyucu aynı listeden çalışır, uyum ölçülebilir.
 - **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ — "Müminler ancak, Allah anıldığında kalpleri ürperen … kimselerdir." مُؤْمِن (mümin) lemması kavramdır, `tanimlanan` [DB2 B].
 
-## Q-2 — Uçların önceden tanımı · Seviye 2 (çatal) · tanım farkı (tek tek)
+## Q-2 — Uçların önceden tanımı · Seviye 2 (çatal) · tanım farkı (tek tek) · **KARAR: md. 94b (kullanıcı: "(a) Yalnız işaret kalıpları")**
 - (a) Yalnız işaret kalıp listesi donar, kutuplar metinden [KR2 E2(a)] · (b) Önceden kutup listesi (Okuma 1 / dış) [KR2 E2(b)] · (c) Kalıp listesi de yok [KR2 E2(c)].
 - Tur 3 ekleri (a)'ya: kalıplar sözdizimsel (yöntem E); zıtlık sözlüğü yok; kutuplar K [KR3 §5]. Tıbâk tanımı kod kitabı ayrıntısı [DB3 §1, §5]. Kör çift kolu pilottan itibaren [MA3 §6]. Kalıplar belâgat bilgisidir: `kuram_kaynagi: dis_arac` [DN3 C-8; ad KD4, DB4 §3].
 - Eğilim: (a) [KR2]. (b)'nin "Okuma 1 / dış" niteliği md. 84b ("her tanım Kur'an'a dayalı") ile çelişir [DN3 C-1].
@@ -88,7 +88,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** İkinci okuyucu her ayeti değil, temsilî bir örneklemi okur; seyrek ayet türleri örneklemde yeterince bulunsun diye önceden tabaka kurulur.
 - **Örnek (59:20):** لَا يَسْتَوِىٓ أَصْحَٰبُ ٱلنَّارِ وَأَصْحَٰبُ ٱلْجَنَّةِ — "Ateşin halkı ile cennetin halkı bir olmaz." Uç işaretli ayetler seyrektir; tabaka bunları güvenceye alır [KR2 B].
 
-## Q-9 — Uzak tanım bağlantıları · **önerilen Seviye 3** (paket 2 körlük öğesi taşıyor; DB5 §5) · tanım farkı (tek tek)
+## Q-9 — Uzak tanım bağlantıları · **önerilen Seviye 3** (paket 2 körlük öğesi taşıyor; DB5 §5) · tanım farkı (tek tek) · **KARAR: md. 94c (kullanıcı: "(a)+(a1) Konkordans")**
 - (a) Sûre sonunda donmuş konkordansla, bütün geçişler sayılarak [DB2 F3(a)] · (b) Okurken, serbestçe [DB2 F3(b)] · (c) Hiç tutulmasın, yalnız ayet içi ve bitişik [DB2 F3(c)].
 - (a)'nın açıklaması: "Sûre sonunda ikinci paket. Paketten önce hafızadan önerilen bağlantılar mühürlenir. Lemma kümesi okumadan önce betikle donar. Bütün geçişler opak kimlikle, karışık sırayla ve tek ayet bağlamıyla verilir. Pilot içindeki geçişler pakete girmez." [DB5 §5]. Sıra: kayıtlar SHA ile kilit → `uzak_hafiza.jsonl` mühürlenir → paket 2 + `manifest2.json` [DB5 §1]; her satırda `kaynagi_tanidi` [DB5 §4]; enjeksiyon türleri 10–11 [DN5].
 - (a) seçilirse alt seçenek — **lemma kümesi:** (a1) pilotta B3 kalıp tetiği almış içerik lemmaları; okuyucudan bağımsız, iki okuyucuya aynı paket [DB5 §2; eğilimi] · (a2) okuyucunun donmuş kayıtta işaretlediği tanım adaylarının lemmaları [DN5 Y-2]. DB5, okuyucuya bağlı kümeyi "iki okuyucu farklı evren görür, uzak kenarlarda κ / α kurulamaz" diye reddetti [DB5 §2].

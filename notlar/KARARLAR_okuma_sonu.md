@@ -1711,3 +1711,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Q-5 okuyucu metninde vakıf işaretleri — kullanıcı: "(a) Taban olduğu gibi".** Seçenekler: (a) hareke + vakıf işaretleri; yalnız ۞ ve ۩ çıkar · (b) vakıf
       işaretleri çıkar · (c) yalnız rasm · (d) biçim izi silinir (iki taraf aynı imlâî normalleştirme). Örnek 2:2. Vakıf etkisi riski kayda geçer; kontrol metniyle simetri
       kontrol turunda (Q-17).
+
+94. **Tur 3 kartları — kuyruk "sabah 2" (tanım farkları, tek tek).**
+    - **(a) Q-1 kavram kimliği (Seviye 2, tanım) — kullanıcı: "(a) Lemma + anlam_no".** Seçenekler: (a) lemma + `anlam_no`; lemma çapalı kapalı evren, her içerik
+      tokenı otomatik kodlanır; adres segment düzeyinde; رَبّ için `anlam_no` yok (tek yer `rab_gonderge`); birincil analiz lemma, `anlam_no` ikincil kol (eşik Q-23)
+      · (b) kök · (c) okuyucunun seçtiği kavram listesi. Örnek 8:2 مُؤْمِن.
+    - **(b) Q-2 uçların önceden tanımı (Seviye 2, tanım) — kullanıcı: "(a) Yalnız işaret kalıpları".** Seçenekler: (a) yalnız karşıtlık işaret kalıpları listesi donar
+      (sözdizimsel; zıtlık sözlüğü yok; `kuram_kaynagi: dis_arac`), kutuplar metinden; kör çift kolu pilottan · (b) önceden kutup listesi (Okuma 1 / dış; md. 84b ile
+      çelişir) · (c) kalıp listesi de yok. Örnek 35:19–20.
+    - **(c) Q-9 uzak tanım bağlantıları (önerilen Seviye 3) — kullanıcı: "(a)+(a1) Konkordans".** Seçenekler: (a) sûre sonunda donmuş konkordans, bütün geçişler; sıra:
+      kayıtlar SHA ile kilit → `uzak_hafiza.jsonl` mühürlenir → paket 2 + `manifest2.json` (opak kimlik, karışık sıra, tek ayet bağlamı, pilot içi geçişler girmez);
+      alt seçenek (a1) lemma kümesi okuyucudan bağımsız (pilotta B3 kalıp tetiği almış içerik lemmaları; iki okuyucuya aynı paket) / (a2) okuyucunun işaretledikleri ·
+      (b) okurken serbest · (c) tutulmasın. Örnek 2:177 بِرّ.
