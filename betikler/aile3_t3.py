@@ -1,5 +1,5 @@
-"""Aile 3 — Aşama 1: T3 (Kasiski / periyot) ön-kayıt betiği — İSKELET, SÜRÜM 1, DONDURULMADI.
-Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md (sürüm 1). Kararlar: md. 58b, 71c–h, 77a, 78, 79, 83, 83a, 86, 90.
+"""Aile 3 — Aşama 1: T3 (Kasiski / periyot) ön-kayıt betiği — İSKELET, SÜRÜM 1.1, DONDURULMADI.
+Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md (sürüm 1.1). Kararlar: md. 58b, 71c–h, 77a, 78, 79, 83, 83a, 86, 90.
 
 KÖRLÜK / KİP: Bu sürümde YALNIZ SENTETİK kip çalışır. Kur'an kipi KAPALIDIR: `kuran_parcalari()` NotImplementedError
 fırlatır ve `--kuran` bayrağı betiği durdurur. Betik veri/ altındaki hiçbir dosyayı açmaz; metin_taban / aile3_taban
@@ -18,6 +18,8 @@ simetrik (gözlenen + B vekilin ortak ortalaması / ss, ddof 1); S = max_P |z_P|
 p = (r + 1) / (B + 1), r = #{b : S_b ≥ S_0 − tol}; eşitlik gözlenen aleyhine. B = 19'da p ≤ 0,05 ⇔ S_0 > max S_b (T14 kuralı).
 Karar kesirli (sürüm 1, matematikçi M4): α_T3 = 1/q; p ≤ α_T3 ⇔ q · (r + 1) ≤ B + 1 (q = 20: α 0,05; q = 40: α 0,025).
 Sürüm 1 (denetim D-10): duvar saati süresi (sure_sn) SHA'ya giren çıktıya YAZILMAZ; ayrı `<ad>.gunluk.json` dosyasına gider.
+Sürüm 1.1 (denetim Ö-1, Ö-2): öz-sınamada atlama denetimi −1 dolgusuyla kesin (sayı = k, aralık kümesi = {a}); --dmin 1..DMIN_UST (25)
+dışında durur; (B + 1) < q iken red tanım gereği imkânsızdır → stderr'e uyarı (SHA'ya giren çıktı değişmez).
 
 Kipler:
   --oz-sinama                                 birebirlik ve karar kuralı sınamaları (veri okumaz)
@@ -39,6 +41,7 @@ TOHUM_A1 = 20261208
 Q_VARSAYILAN = 20                       # α_T3 = 1/q; sentetik çıktıda red_q alanı bu q ile (AÇIK-1/2 kararına göre --q)
 D_MIN = None                            # SEÇİLMEDİ (ön-kayıt AÇIK-7). Kur'an kipinde seçilen değer buraya yazılır ve parmak izine girer.
 SEMA_ATLAMA = "S2_ELS_atlama"
+DMIN_UST = 25                           # ön-kayıt §5.1: D_MIN ≤ 25 iken her P'nin ≤ 100 katı var (Ö-2; Kur'an kipinde de assert)
 
 
 def _t14():
@@ -163,7 +166,7 @@ def t3_test(parca_akislari, B, tohum, S, BOS, dmin):
 
 # ------------------------------------------------------------------ Kur'an kipi: KAPALI
 def kuran_parcalari(kol="ana"):
-    raise NotImplementedError("Kur'an kipi KAPALI: ön-kayıt sürüm 1, DONDURULMADI, D_MIN seçilmedi (md. 71c: gerçek koşu T2 sonrası; dondurma ve koşu Seviye 3).")
+    raise NotImplementedError("Kur'an kipi KAPALI: ön-kayıt sürüm 1.1, DONDURULMADI, D_MIN seçilmedi (md. 71c: gerçek koşu T2 sonrası; dondurma ve koşu Seviye 3).")
 
 # ------------------------------------------------------------------ sentetik kip
 def sentetik_boylar(N, k, lmin, r):
@@ -216,12 +219,12 @@ def oz_sinama():
     # D_MIN = 1 ⇔ T14 t3_A (birebir); D_MIN = 12, 21 tanımlı (her P için en az bir kat)
     f4 = max(float(np.max(np.abs(t3_A_dmin(c, 1) - t3_A(c)))) for c in [c_havuzlu(L, tek), r.random(DMAX), r.random(DMAX)])
     dmin_tanimli = all(np.all(np.isfinite(t3_A_dmin(r.random(DMAX), d))) for d in (12, 21))
-    # S2_ELS_atlama: k harf, aralık tam `atlama`
-    Lx = np.zeros(20000, np.int8); y, _ = gom_atlama(Lx, None, 0.02, 50, np.random.default_rng([TOHUM_A1, 2]))
+    # S2_ELS_atlama: k harf, aralık tam `atlama` (Ö-1: −1 dolgusu; gömülen harfler 0..A−1 olduğundan her değişen konum görünür)
+    Lx = np.full(20000, -1, np.int8); y, _ = gom_atlama(Lx, None, 0.02, 50, np.random.default_rng([TOHUM_A1, 2]))
     pz = np.flatnonzero(y != Lx)
     sonuc = {"c_havuzlu_tek_parca_esit_otokor": f1 == 0.0, "t3_A_fark": f2,
              "t3_A_dmin1_esit_t3_A_fark": f4, "dmin_12_21_tanimli": bool(dmin_tanimli),
-             "atlama_aralik_50_ve_sayi_400_ust_siniri": bool(len(pz) <= 400 and np.all(np.diff(pz) % 50 == 0)),
+             "atlama_sayi_tam_400_aralik_kumesi_50": bool(len(pz) == 400 and set(np.diff(pz).tolist()) == {50}),
              "karar_B19_esit_T14_kurali": bool(ok_kural),
              "sinir_asan_cift_sayilmaz_fark": f3,
              "karar_ornekleri": {"B999_q20_r49": karar(49, 999), "B999_q20_r50": karar(50, 999),
@@ -240,7 +243,7 @@ if __name__ == "__main__":
     if os.environ.get("PYTHONHASHSEED") != "0":
         sys.exit("PYTHONHASHSEED=0 gerekli")
     if "--kuran" in sys.argv:
-        sys.exit("DURDU: Kur'an kipi kapalı (ön-kayıt sürüm 1, DONDURULMADI, D_MIN seçilmedi; md. 71c, 79, 58c).")
+        sys.exit("DURDU: Kur'an kipi kapalı (ön-kayıt sürüm 1.1, DONDURULMADI, D_MIN seçilmedi; md. 71c, 79, 58c).")
     if "--oz-sinama" in sys.argv:
         oz_sinama(); sys.exit()
     if "--sentetik" not in sys.argv:
@@ -248,9 +251,14 @@ if __name__ == "__main__":
     if "--dmin" not in sys.argv:
         sys.exit("--dmin zorunlu (D_MIN seçilmedi; ön-kayıt AÇIK-7). Sürüm 0 tanımı için --dmin 1.")
     dmin = int(arg("--dmin", None)); q = int(arg("--q", str(Q_VARSAYILAN)))
+    if not 1 <= dmin <= DMIN_UST:
+        sys.exit(f"--dmin 1..{DMIN_UST} aralığında olmalı (ön-kayıt §5.1; denetim Ö-2)")
     dsec = arg("--dil", "D2"); sema = arg("--sema", "S1_VIG_blok"); rho = float(arg("--oran", "0"))
     atlama = int(arg("--atlama", "0"))
     R = int(arg("--R", "10")); B = int(arg("--B", "19")); lmin = int(arg("--lmin", str(L_MIN)))
+    if B + 1 < q:
+        print(f"UYARI: (B + 1) = {B + 1} < q = {q}: p ≤ 1/q ulaşılamaz, red tanım gereği imkânsız (denetim Ö-2); red_q bilgi taşımaz.",
+              file=sys.stderr, flush=True)
     k = 1 if "--tek" in sys.argv else int(arg("--parca-sayisi", "114"))
     di = 1 if dsec == "D1" else 2
     si = len(T14.SEMALAR) if sema == SEMA_ATLAMA else T14.SEMALAR.index(sema)
