@@ -250,3 +250,82 @@ fasila_tipi ve mukattaa ayrışmıyor. Ayrışmanın nedeni ى'nin düşmesi; ta
 ## 9. Açık sorular
 1. `onarim/11_harf_onarim.py` ve `README_ONARIM.md`'deki "harf tanımı geri çıkarılamadı" notu güncellensin mi? Belge düzeltmesi, Seviye 1 aday.
 2. `fHz_ort` adı (ortalama değil). Şema turunda (Evre 1) yeniden adlandırma önerilsin mi?
+
+## 10. md. 89b / 90 katmanı (`betikler/uretim/turetilmis_md83.py` → `tablolar/turetilmis_md83.json`)
+korpus_dilbilimci, 2026-12-08 (main 5ae8c48 üstünde, commit edilmemiş). Kararlar: md. 83, 83a, 86 (metin); md. 89b (K-U1 "(a) Yeni türetilmiş katman");
+md. 89c + md. 90 (`harf` = yazılı / rasm harf; Kart A, B, C üçü de (a)). Dayanak: `notlar/HARF_TANIMI_taslak.md`. Etiket: tanım uygulaması (ön-kayıt değil); bulgu değil.
+
+### 10.1 Yöntem
+- **Metin:** yalnız `metin_taban.tum_ayetler("ana")`. Dişli kol (`"disli"`) duyarlılık kolu; dosyada yalnız ana koldan farklı kayıtlarıyla duruyor:
+  ayet 12:39 ve 12:41, sûre 12. Metin dosyaya kopyalanmıyor, her ayet için `metin_sha256` yazılıyor. `veri/` yazılmadı. `tablolar/` altında yalnız bu yeni dosya var.
+- **`harf` denetimi:** her koşuda, iki kolda, ayet ayet `harf == len("".join(aile3_taban.rasm2_tokenlar(metin)))` sınanıyor; tutmazsa betik hata verir.
+  Sonuç: ana **6236 / 6236**, dişli **6236 / 6236**. Donmuş `aile3_taban.py` (1ab258a5…) yalnız içe aktarılıyor, değiştirilmedi.
+- **Tekrar:** iki depo dışı koşu yapıldı (`cwd=/tmp`, `cwd=/`). Konsol ve çıktı bayt bayt aynı. `--tablolara-yaz` çıktısı da depo dışı çıktıyla bayt bayt aynı.
+  Çıktı SHA256 `9005e671…11778`, betik SHA256 `dd956d8b…bbffd` (README).
+  Denetim (rapor_md90_katman) C-1 sonrası yeniden üretildi; önceki çıktı `ed43c95f…`, önceki betik `98f48ca9…`.
+  Yalnız `_meta` değişti (`bayrak_satir`, `not_sesli_fHz`, betik SHA'sı); `kollar` bölümü eski çıktıyla bayt bayt aynı (`_meta` hariç karşılaştırma).
+- **Denetimler:** `anahtar_denetim.py` yeni betikte 0 isabet verdi, `turkce_denetim.py` 0 verdi.
+- **Körlük:** konsol ve bu bölüm yalnız eşitlik sayısı, EVET / HAYIR ve adres sayısı taşır. Alan değerleri yalnız çıktı dosyasında. Ortalama, dağılım ve sıklık hesaplanmadı.
+
+### 10.2 Üretilen alanlar
+| Alan | Kural (md. 83 ana kol metni üstünde) |
+|---|---|
+| harf | **YENİ (md. 90):** U+0622–063A ∪ U+0641–064A ∪ U+0671 kod noktası sayısı. Açık liste, kategoriye dayanmıyor. Her koşuda rasm-2 uzunluğuyla eşitlik denetimi |
+| harf_ham | eski kural (`harf_uret.harf`: U+0621–064A, U+0671, U+06D6–06ED) md. 83 metnine |
+| bits | yeni harf dizisi üzerinde eski kodlama: {أ ؤ إ ئ ا و ى ي ٱ} → 0, öteki → 1 |
+| p0110, sesli, fHz | eski formüller (ses_uret) yeni bits üzerinde |
+| ebced, mod19 | eski değer tablosu (ebced_uret) md. 83 metnine; mod19 = ebced % 19 |
+| ritim_kod, mora, med_yuku_waqf, fasila_tipi, mukattaa | tanımı değişmeyen eski kurallar md. 83 metnine |
+| metin_sha256 | ayet metninin SHA'sı (eski `ar_saf`'ın karşılığı; metin kaynağı metin_taban) |
+| sûre: harf_top, satir_tam, satir_artik, fHz_ort, harf_ham_top | Σ harf; divmod(harf_top, N = meta.N = 43); havuzlanmış oranla fHz; Σ harf_ham |
+| toplam: toplam_harf, toplam_harf_ham, toplam_ayet | — |
+
+### 10.3 Ertelenen alanlar: **yok**
+Harfe dayalı her alanın yeni tanımı md. 90 ile tek anlamlı çıkıyor. Gerekçe (ölçülebilir kısmı betikte denetleniyor):
+1. Yeni harf kümesi eski kümenin alt kümesi (U+0622 metinde yok). Harf dizisinden çıkan kod noktaları şunlar: ء, tatvîl, U+06D6–06ED işaretleri.
+   Bunlar için yeni bir bits ya da ebced değeri seçmek gerekmiyor, çünkü artık harf dizisinde değiller.
+2. Kalan her harfin bits ve ebced değeri eski tablodan tek anlamlı geliyor, ve md. 90'ın "harf kimliği metindeki yazılı harften alınır" ilkesiyle uyumlu:
+   - ٱ 1 / bits 0 (elif);
+   - kürsülü hemze kürsünün değeri: أ إ 1, ؤ 6, ئ 10; bits 0;
+   - ة 400, ى 10;
+   - ۟'lu harf kendi harfi olarak sayılıyor (Kart A (a)). HARF_TANIMI_taslak §2 Kart A, bits'in bu elifleri 0 taşıyacağını zaten yazıyor.
+3. Eski ebced tablosu yeni tanımın dışında kalan her kod noktasına zaten 0 veriyor. Betik "ebced == yalnız yazılı harflerin ebcedi" denetimini yapıyor:
+   ana **6236 / 6236**, dişli **6236 / 6236**. Yani md. 90, ebced ve mod19'u tanım olarak değiştirmiyor. Bu iki alan yalnız md. 83 metni yüzünden değişiyor.
+4. sesli / fHz / p0110 / fHz_ort, bits'ten aynı formüllerle türüyor. Formül seçimi gerekmiyor.
+
+Bu nedenlerle seçenekli kart taslağı yazılmadı. **Sınır not (karar değil, açık soru):** `satir_*` meta.N = 43 sabitini aynen kullanıyor.
+43'ün kaynağı ve hangi harf tanımına göre seçildiği depoda yazılı değil (§10.5 soru 1). Kullanıcı ya da metin tarihçi bunu bir seçim sayarsa alan ertelenebilir.
+Dosyada şimdilik formül aynen uygulanmış hâliyle duruyor.
+**Bayrak (denetim C-1; `_meta.bayrak_satir`):** satir_*: N = 43'ün kaynağı depoda bilinmiyor; satir_* ölçü olarak kullanılmaz, kullanılacaksa kaynak araştırması + kullanıcı kararı.
+**Ad notu (denetim N; `_meta.not_sesli_fHz`):** sesli / fHz adları fonetik ölçü değil, yazıdaki illet harfi payı (ا و ى ي, kürsülü hemze, ٱ); Evre 1 şemasında alan tanımı yazılmalı.
+
+### 10.4 Eski ↔ yeni farkı (yalnız adres sayısı; eski = `veri/kuran_veri.json` alanı, yeni = katman, ana kol)
+| Alan | Değişen ayet / sûre sayısı |
+|---|---|
+| harf (yeni tanım) | 5325 / 6236 |
+| bits | 5321 |
+| p0110 | 2970 |
+| sesli | 5174 |
+| fHz | 5324 |
+| ebced | 114 (112 ilk ayet + 12:39, 12:41) |
+| mod19 | 114 |
+| ritim_kod, mora, med_yuku_waqf | 2 (12:39, 12:41) |
+| fasila_tipi, mukattaa | 0 |
+| harf_ham (eski alan `harf` ile) | 123 = 112 ilk ayet + 12:39, 12:41 + 9 standart_arapca ayeti (1:2, 1:4, 1:6, 1:7, 2:2, 2:5, 2:7, 2:255, 55:13) |
+| sûre harf_top | 113 / 114 (değişmeyen: 1) |
+| sûre satir_tam | 107 |
+| sûre satir_artik | 112 |
+| sûre fHz_ort | 113 (değişmeyen: 1) |
+
+*Dipnot (denetim N):* standart_arapca 13 ayetin (1:1–1:7, 2:2, 2:5, 2:6, 2:7, 2:255, 55:13) eski harf / sesli / fHz değerleri başka bir metinden geldiği için değişen-adres sayılarına karışıyor. Bu ayetler için karar K-U3 bekliyor.
+
+Dişli kol yalnız 12:39 / 12:41 ve sûre 12 kayıtlarında ana koldan ayrışıyor (dosyada `ayetler_fark` / `sureler_fark`).
+Yeni `harf`'in eski alanla bu kadar çok ayette ayrışması beklenen bir sonuç: tanım değişti (ء, tatvîl ve işaretler çıktı). Metin hakkında bir şey söylemez.
+
+### 10.5 Açık sorular
+1. `meta.N = 43` (satır başına harf) hangi harf tanımına göre seçildi? Yeni `harf` ile anlamı korunuyor mu? Kaynak bulunamazsa satir_* ertelensin mi?
+   (Metin tarihçi / yönetici)
+2. `tablolar/turetilmis_md83.json` yaklaşık 2,5 MB (satır başına bir ayet, bits ve ritim_kod dizgileri dahil). Depoda bu biçimde kalsın mı, yoksa
+   yalnız betik + SHA tutulup dosya her seferinde yeniden mi üretilsin? (Yönetici)
+3. Denetçi denetimi gerekiyor (tanım uygulaması). Denetçi için öneri: `harf` denetimi aile3_taban'dan bağımsız, kod noktası kümesiyle ikinci kez yapılsın;
+   ebced eşitliği de bağımsız yeniden kurulsun.
