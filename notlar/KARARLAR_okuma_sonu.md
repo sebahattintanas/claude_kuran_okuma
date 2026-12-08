@@ -1769,3 +1769,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Q-26 tetik listesinin 37'yi görmemiş ajanla yeniden kurulması (Seviye 3, yeni ajan görevi) — kullanıcı: "(a) Bağımsız ajan kurar".** Seçenekler: (a) 37'yi
       görmemiş, yalıtılmış belleksiz ajan (md. 96a/b) sınıf ölçütü + sıklıksız lemma listesinden listeyi yeniden kurar, diff raporlanır · (b) kozmolog beyanı yeter.
       Q-27 bu koşunun sonucundan sonra sorulur.
+
+99. **Tur 8 kartları — kuyruk "sabah 7" (karşılaştırma kaydı ve kozmolog; Seviye 3).**
+    - **(a) Q-13 karşılaştırma kaydının kapsamı ve zamanı — kullanıcı: "(a) Tetikli her ayet, kilitten sonra".** Seçenekler: (a) tetikli her ayete satır ("benzerlik yok"
+      dahil), sûre kilitlendikten sonra; sıra: kilit → dilbilimci klasik alanlar + SHA → kozmolog bilim alanları (`klasik_sha`) → denetçi taraması; pilotta yalnız biçim
+      denetimi; yasak ifade listesi donar (`karsilastirma_denetim.py`) · (b) yalnız kozmologun seçtikleri · (c) okuma bitince tek tur. Örnek 51:47.
+    - **(b) Q-28 `benzerlik` ve klasik görüşler (önerilen Seviye 3) — kullanıcı: "(a) Her görüş ayrı".** Seçenekler: (a) `benzerlik` her klasik görüş için ayrı ·
+      (b) zorunlu "seçilmeyen görüş" alanı · (c) tek alan. Örnek 51:47 مُوسِعُون.
+    - **(c) Q-14 kozmolog rol kartı (usul) — kullanıcı: "(a) Yeni kart metni".** Seçenekler: (a) KZ2 D'deki yeni metin ("fizik okuması" yok; bilimle yalnız ayrı dosyada,
+      okuma kilitlendikten sonra karşılaştırma) + kozmologun cümlesi "Okuma 2'nin hiçbir sûresinde okuyucu, mercek alanlarında hakem değilim" · (b) yalnız satır
+      silinir · (c) kart değişmez. Örnek 21:30. Uygulama: `.claude/agents/kozmolog.md`.

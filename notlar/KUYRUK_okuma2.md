@@ -118,14 +118,14 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Kozmik mercek yalnız gök, yer, gök cismi, gece / gündüz ve zaman birimi adlarıyla tetiklenir; kaçanlar ayrıca sayılır.
 - **Örnek (14:46):** وَإِن كَانَ مَكْرُهُمْ لِتَزُولَ مِنْهُ ٱلْجِبَالُ — "Tuzakları dağları yerinden oynatacak (kadar) olsa da." جَبَل tetikler; kullanım varsayımsal → `kozmik-mecaz` [KZ3 §3].
 
-## Q-13 — Karşılaştırma kaydının kapsamı ve zamanı · Seviye 3
+## Q-13 — Karşılaştırma kaydının kapsamı ve zamanı · Seviye 3 · **KARAR: md. 99a (kullanıcı: "(a) Tetikli her ayet, kilitten sonra")**
 - (a) Tetikli her ayete satır, sûre kilitlendikten sonra [KZ2 F2(a)] · (b) Yalnız kozmologun seçtiği ayetler [KZ2 F2(b)] · (c) Okuma bütünüyle bittikten sonra tek tur [KZ2 F2(c)].
 - Tur 3: sıra = kilit → dilbilimci klasik alanlar + SHA → kozmolog bilim alanları (`klasik_sha`) → denetçi taraması; pilotta yalnız biçim denetimi (`pilot: evet`) [KZ3 §4]. Yasak ifade listesi donar; `karsilastirma_denetim.py` [DN3 C-9].
 - Eğilim: (a) [KZ2].
 - **Sade:** "Bilimle örtüşen ayetleri seçme" yolu kapanır: tetikli her ayete, "benzerlik yok" dahil, bir satır yazılır; bilim bilgisi okumaya sızmasın diye okuma kilitlendikten sonra.
 - **Örnek (51:47):** وَٱلسَّمَآءَ بَنَيْنَٰهَا بِأَيْي۟دٍۢ وَإِنَّا لَمُوسِعُونَ — "Göğü güçle kurduk; şüphesiz biz genişletenleriz / geniş imkân sahibiyiz." [KZ2 C]
 
-## Q-14 — Kozmolog rol kartı · Seviye 3 (usul)
+## Q-14 — Kozmolog rol kartı · Seviye 3 (usul) · **KARAR: md. 99c (kullanıcı: "(a) Yeni kart metni")**
 - (a) D'deki yeni metin [KZ2 F3(a)] · (b) "Fizik okuması" satırı yalnız silinir [KZ2 F3(b)] · (c) Kart değişmez [KZ2 F3(c)].
 - Tur 3: kozmolog "Okuma 2'nin hiçbir sûresinde okuyucu, mercek alanlarında hakem değilim" dedi [KZ3 §4]; bu cümlenin (a) metnine eklenmesi (yönetici önerisi).
 - Eğilim: (a) [KZ2].
@@ -217,7 +217,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Betiğin önerdiği işaretler okuyucuya gösterilirse iki okuyucu aynı öneriyi onaylar ve uyum şişer; bu yüzden betiğe katılma oranı ayrıca ölçülür. "Kim konuşuyor" önerisi ise hiç gösterilmez, çünkü cevabın kendisidir.
 - **Örnek (2:30):** وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ … قَالُوٓا۟ أَتَجْعَلُ — "Hani Rabbin meleklere demişti … Dediler: kılacak mısın?" قَالَ işareti alıntı derinliği için kural ön-işarettir; (a)'da okuyucuya gösterilmez [KR2 A].
 
-## Q-28 — Karşılaştırmada `benzerlik` ve klasik görüşler · **önerilen Seviye 3** (md. 85i kayıt biçimi; emin olunamadığı için bir üst)
+## Q-28 — Karşılaştırmada `benzerlik` ve klasik görüşler · **önerilen Seviye 3** (md. 85i kayıt biçimi; emin olunamadığı için bir üst) · **KARAR: md. 99b (kullanıcı: "(a) Her görüş ayrı")**
 - (a) `benzerlik` her klasik görüş için ayrı yazılır · (b) Zorunlu "seçilmeyen görüş" alanı [ikisi DN3 C-9] · (c) Tek `benzerlik` alanı (0.1 / KZ2 C durumu).
 - Eğilim: (a) (yönetici önerisi; DN3 C-9 kozmoloğun 51:47 örneğinde kaymayı gösterdi).
 - **Sade:** Klasik tefsir bir ayete iki anlam veriyorsa, bilimle benzerlik yalnız birine göre kurulamaz; ya her biri ayrı yazılır ya da seçilmeyen görüş açıkça not edilir.
