@@ -120,7 +120,9 @@ def uret():
         "alanlar_ayet": list(AYET_ALANLARI), "alanlar_sure": ["harf_top", "satir_tam", "satir_artik", "fHz_ort", "harf_ham_top"],
         "ertelenen": [],
         "eski_alanlar": "veri/kuran_veri.json'daki eski alanlar ham kol olarak kalır (değişmez); bu dosya onların yerine geçen katmandır.",
-        "not": "satir_* için N = veri meta.N (43) aynen; metin kopyalanmaz (metin_sha256)."
+        "not": "satir_* için N = veri meta.N (43) aynen; metin kopyalanmaz (metin_sha256).",
+        "bayrak_satir": "satir_*: N = 43'ün kaynağı depoda bilinmiyor; satir_* ölçü olarak kullanılmaz, kullanılacaksa kaynak araştırması + kullanıcı kararı.",
+        "not_sesli_fHz": "sesli / fHz adları fonetik ölçü değil, yazıdaki illet harfi (ا و ى ي, kürsülü hemze, ٱ) payıdır; Evre 1 şemasında alan tanımı yazılmalı."
     }
     return {"_meta": meta,
             "kollar": {"ana": {"ayetler": ana["ayetler"], "sureler": ana["sureler"], "toplam": ana["toplam"]},

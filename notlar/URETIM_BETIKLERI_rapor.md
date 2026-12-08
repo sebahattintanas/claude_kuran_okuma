@@ -261,7 +261,9 @@ md. 89c + md. 90 (`harf` = yazılı / rasm harf; Kart A, B, C üçü de (a)). Da
 - **`harf` denetimi:** her koşuda, iki kolda, ayet ayet `harf == len("".join(aile3_taban.rasm2_tokenlar(metin)))` sınanıyor; tutmazsa betik hata verir.
   Sonuç: ana **6236 / 6236**, dişli **6236 / 6236**. Donmuş `aile3_taban.py` (1ab258a5…) yalnız içe aktarılıyor, değiştirilmedi.
 - **Tekrar:** iki depo dışı koşu yapıldı (`cwd=/tmp`, `cwd=/`). Konsol ve çıktı bayt bayt aynı. `--tablolara-yaz` çıktısı da depo dışı çıktıyla bayt bayt aynı.
-  Çıktı SHA256 `ed43c95f…08f65`, betik SHA256 `98f48ca9…cdc80` (README).
+  Çıktı SHA256 `9005e671…11778`, betik SHA256 `dd956d8b…bbffd` (README).
+  Denetim (rapor_md90_katman) C-1 sonrası yeniden üretildi; önceki çıktı `ed43c95f…`, önceki betik `98f48ca9…`.
+  Yalnız `_meta` değişti (`bayrak_satir`, `not_sesli_fHz`, betik SHA'sı); `kollar` bölümü eski çıktıyla bayt bayt aynı (`_meta` hariç karşılaştırma).
 - **Denetimler:** `anahtar_denetim.py` yeni betikte 0 isabet verdi, `turkce_denetim.py` 0 verdi.
 - **Körlük:** konsol ve bu bölüm yalnız eşitlik sayısı, EVET / HAYIR ve adres sayısı taşır. Alan değerleri yalnız çıktı dosyasında. Ortalama, dağılım ve sıklık hesaplanmadı.
 
@@ -294,6 +296,8 @@ Harfe dayalı her alanın yeni tanımı md. 90 ile tek anlamlı çıkıyor. Gere
 Bu nedenlerle seçenekli kart taslağı yazılmadı. **Sınır not (karar değil, açık soru):** `satir_*` meta.N = 43 sabitini aynen kullanıyor.
 43'ün kaynağı ve hangi harf tanımına göre seçildiği depoda yazılı değil (§10.5 soru 1). Kullanıcı ya da metin tarihçi bunu bir seçim sayarsa alan ertelenebilir.
 Dosyada şimdilik formül aynen uygulanmış hâliyle duruyor.
+**Bayrak (denetim C-1; `_meta.bayrak_satir`):** satir_*: N = 43'ün kaynağı depoda bilinmiyor; satir_* ölçü olarak kullanılmaz, kullanılacaksa kaynak araştırması + kullanıcı kararı.
+**Ad notu (denetim N; `_meta.not_sesli_fHz`):** sesli / fHz adları fonetik ölçü değil, yazıdaki illet harfi payı (ا و ى ي, kürsülü hemze, ٱ); Evre 1 şemasında alan tanımı yazılmalı.
 
 ### 10.4 Eski ↔ yeni farkı (yalnız adres sayısı; eski = `veri/kuran_veri.json` alanı, yeni = katman, ana kol)
 | Alan | Değişen ayet / sûre sayısı |
@@ -312,6 +316,8 @@ Dosyada şimdilik formül aynen uygulanmış hâliyle duruyor.
 | sûre satir_tam | 107 |
 | sûre satir_artik | 112 |
 | sûre fHz_ort | 113 (değişmeyen: 1) |
+
+*Dipnot (denetim N):* standart_arapca 13 ayetin (1:1–1:7, 2:2, 2:5, 2:6, 2:7, 2:255, 55:13) eski harf / sesli / fHz değerleri başka bir metinden geldiği için değişen-adres sayılarına karışıyor. Bu ayetler için karar K-U3 bekliyor.
 
 Dişli kol yalnız 12:39 / 12:41 ve sûre 12 kayıtlarında ana koldan ayrışıyor (dosyada `ayetler_fark` / `sureler_fark`).
 Yeni `harf`'in eski alanla bu kadar çok ayette ayrışması beklenen bir sonuç: tanım değişti (ء, tatvîl ve işaretler çıktı). Metin hakkında bir şey söylemez.
