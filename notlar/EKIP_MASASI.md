@@ -255,3 +255,4 @@ Kapsam: md. 84 (yeni sürüm + kör uyum; Kur'an'a dayalı tanımlar: ne anlatı
 kıraat (l)). Uzmanlar: dilbilimci, kriptolog, matematikçi, kozmolog, metin tarihçi, korpus dilbilimci; sonra denetçi. Pilot sûre 37 örnek olarak KULLANILMAZ (pilot temiz kalır).
 Kartlar: `notlar/ekip_masasi/okuma2_tur2/<uzman>.md`.
 - Tur 2 kartları geldi (6/6); yönetici taslağı `notlar/ONKAYIT_okuma2_sema_taslak.md` (0.1) ve karar kuyruğu `notlar/KUYRUK_okuma2.md` (Q-1…Q-17, sabah oturumu sorar). Sıradaki: tur 3 (çapraz yanıtlar) + denetçi.
+- Tur 5 kapandı (2026-12-08): denetçi son kontrolü 'Taslak 1.0'a hazır (kararlar beklenir)'; `ONKAYIT_okuma2_sema_taslak.md` 1.0 (DONDURULMADI), kuyruk Q-1…Q-30 sabah oturumunda sorulur.

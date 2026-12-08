@@ -1,29 +1,29 @@
-# Karar kuyruğu — Okuma 2 (taslak 0.4 ile eş)
+# Karar kuyruğu — Okuma 2 (taslak 1.0 ile eş)
 
 Bu dosyaya "gece" oturumu (Evre 1 şema turu) karar adaylarını yazar; **kararlar yalnız sabah oturumunda sorulur** (kullanıcı, 2026-12-08: "sabah kararları hep o oturum ve demında olmalı").
 Sabah kuralı (md. 85h): sabah en çok 3 kart ya da 1 toplu Seviye 2 paketi; meal / kök / tanım farkları tek tek. Her kartta örnek ayet (Arapça + Türkçe; sûre 37 dışı), (a)/(b)/(c), eğilim, "Sade:" satırı (md. 85m).
-Sorulan madde burada `KARAR: md. N` diye işaretlenir (sabah oturumu işaretler). Kaynak: `notlar/ONKAYIT_okuma2_sema_taslak.md` (0.4), tur 2–5 kartları ve denetçi yeniden denetimi (DNy = `okuma2_tur4/denetci_yeniden.md`).
+Sorulan madde burada `KARAR: md. N` diye işaretlenir (sabah oturumu işaretler). Kaynak: `notlar/ONKAYIT_okuma2_sema_taslak.md` (1.0), tur 2–5 kartları, denetçi yeniden denetimi (DNy = `okuma2_tur4/denetci_yeniden.md`) ve son kontrolü (DNs = `okuma2_tur5/denetci_son.md`).
 **Seçenek metinleri kartlardan aynen** (kısaltılmış, anlam değişmeden) alındı; her seçeneğin yanında köşeli parantezde kaynak var (DN3 C-1 düzeltmesi).
 Kısaltmalar: DB dilbilimci, KR kriptolog, MA matematikçi, KZ kozmolog, MT metin tarihçi, KD korpus dilbilimci, DN denetçi; rakam tur (`notlar/ekip_masasi/okuma2_tur{2,3,4,5}/`).
 Kartta olmayan seçenek ya da sıra "(yönetici önerisi)" etiketlidir. Örnek ayetlerdeki Türkçe karşılık kartta yoksa yönetici yazdı (ilk okuma kaydı değildir).
 
-> **UYARI (yönetici, 2026-12-08; güncellendi 0.4):** Tur 5 işlendi (Y-1 `ondolgu.jsonl`, Y-2 konkordans ikinci paket, Y-3 yalıtım 7 kör role; DN5, KR5, DB5); **denetçi son kontrolü bekleniyor.** Son kontrol gelene kadar Q-3, Q-9, Q-27 ve izin listesine bağlı maddeler (Q-18, Q-29) sorulmaz; sabah oturumu sabah 2'den (Q-1, Q-2) başlayabilir. Q-26 Seviye 3'e çıkarıldı, Q-22 tek kart oldu (DNy (5)).
+> **UYARI (yönetici, 2026-12-08; güncellendi 1.0):** Tur 5 kapandı; denetçi son kontrolü: 1.0'a hazır (kararlar beklenir). Q-3/Q-25 notları eklendi. Q-27, Q-26'nın **koşu sonucunu** bekler; o koşu Q-29 ortamında yapılır (DNs B-4).
 
 ## Önerilen sabah sırası
 | Sabah | Kartlar | Gerekçe |
 |---|---|---|
-| 1 | **Q-4** (+ K-2 adres / opak kimlik) · **Q-3** (+ K-1 morph görünürlüğü ve izin listesi) · **Q-5** (korpus D3 seçeneği eklenmiş) | DN3 (6): üçü de girdi betiğini kilitler; Q-3 denetçi son kontrolünden sonra |
-| 2 | **Q-1** · **Q-2** · **Q-9** — tek tek | md. 85h: tanım farkları paketlenmez (DN3 (6)); Q-9 denetçi son kontrolünden sonra |
+| 1 | **Q-4** (+ K-2 adres / opak kimlik) · **Q-3** (+ K-1 morph görünürlüğü ve izin listesi) · **Q-5** (korpus D3 seçeneği eklenmiş) | DN3 (6): üçü de girdi betiğini kilitler |
+| 2 | **Q-1** · **Q-2** · **Q-9** — tek tek | md. 85h: tanım farkları paketlenmez (DN3 (6)) |
 | 3 | **Seviye 2 paketi: Q-15 + Q-16** | DN3 (6) |
 | 4 | Q-18 · Q-29 · Q-19 | yalıtım ve kör roller, Seviye 3; Q-29 olmadan hiçbir kör rol çalışamaz [DN5]; Q-19 (d) Q-18 ile birlikte [MA4 §1] (yönetici önerisi: sıra) |
 | 5 | Q-30 · Q-6 · Q-17 | md. 84b + metin tabanı (yönetici önerisi: sıra) |
 | 6 | Q-10 · Q-12 · Q-26 | uç zamanı, kozmik liste ve bağımsız yeniden kurma (yönetici önerisi: sıra) |
-| 7 | Q-27 · Q-13 · Q-28 | **Q-27 Q-26'dan sonra** (`k_tetik` adayı Q-12'de donan listeden gelir) [DN5; DNy (5)] |
-| 8 | Q-14 · Q-20 · Q-21 | rol kartı ve dış kaynak (yönetici önerisi: sıra) |
-| 9 | Q-8 · Q-23 · **Q-22 (tek kart)** | DNy (5): Q-22 md. 85h "küçük fark" ölçüsüne sığmaz |
+| 7 | Q-13 · Q-28 · Q-14 | karşılaştırma kaydı ve rol kartı (yönetici önerisi: sıra) |
+| 8 | Q-20 · Q-21 · Q-8 | (yönetici önerisi: sıra) |
+| 9 | Q-23 · **Q-22 (tek kart)** | DNy (5): Q-22 md. 85h "küçük fark" ölçüsüne sığmaz |
 | 10 | **Seviye 2 paketi: Q-7 + Q-11 + Q-24** | ölçüm ayrıntıları (yönetici önerisi: paket içeriği) |
 | 11 | Q-25 | (yönetici önerisi: sıra) |
-Q-27 (a) / (c) seçilirse Q-3'ün paketine 8. dosya eklenir (sabah 1'de bu koşul kartta söylenir) [DN5; KR5].
+| koşula bağlı | **Q-27** | **zincir:** Q-29 ortamı kurulur → Q-26 koşusu (37'yi görmemiş ajan) yapılır ve Q-12 listesi donar → Q-27 sorulur [DNs B-4; DN5]. Q-27 (a1) / (a2) / (c) seçilirse Q-3'ün paketine 8. dosya eklenir (sabah 1'de bu koşul kartta söylenir) [DN5; KR5] |
 Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 
 ---
@@ -46,7 +46,8 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 ## Q-3 — Kör okuyucunun gördüğü morph (+ K-1) · Seviye 3
 - (a) Ham `morph.txt`; i'râb taraması gizli altın küme olur [DB2 F1(a)] · (b) `morph_duzeltme` uygulanmış morph [DB2 F1(b)] · (c) İkisi yan yana [DB2 F1(c)].
 - (a) seçilirse bağlı maddeler: sızıntı taraması **izin listesiyle**; ham morph "izinli araç girdisi"; morph adres sütunu opak `birim_no:k` [DN3 K-1]; `POS:` / `LEM:` yasağı `morph_opak.tsv` dışında, morph dosyasında yalnız adres deseni taranır [MT3 §2]; tarama dosyaları yasak listesinde; altın küme ölçüm tasarımı; i'râb çelişkisi kuralı: okuyucu i'râbı ile `morph_duzeltme` çelişirse ikisi de yazılır, sayımlar (b) katmanıyla [MA3 §2]. Morph ile ana kol dabt farkı normalleştirilmez, manifestte [MT3 §2.3]. Tur 4–5: "Paket 7 dosya + Q-27'ye göre `ondolgu.jsonl`; konkordans ayrı ikinci pakettir (Q-9). md. 85e'nin 'araç çıktıları gizli' istisnası açıkça yazılır." [DN5]; enjeksiyon testi 11 tür, tür başına ≥ 4 [DN4 §10-6; DN5]. **md. 85e daraltması:** kullanıcı md. 85e'de "(a) kurallar açık, kayıtlar gizli" dedi ve araç çıktıları gizliydi; (a) seçilirse ham morph bir araç çıktısı olarak okuyucuya açılır — bu, Seviye 3 kararının daraltılmasıdır ve bu kartla sorulur [DNy (2)].
-- Eğilim: (a). "Okuyucunun hata yakalama duyarlılığını ölçmenin tek yolu bu. Ölçüm ve sayımlar (b) ile yapılır." [DB2 F1]
+- **md. 89a sonrası (DNs (3)):** `morph_duzeltme.json` artık 276 kayıt (246 i'râb düzeltmesi dahil; 188b854). **(b) / (c) seçilirse 246 düzeltme okuyucuya açılır — altın kümenin cevapları görünür ve altın küme ölçülemez.** **Sûre 37'de yalnız 6 `kesin` pozitif var (968: 1, 1038: 5); pilotta duyarlılık kestirilemez**, kestirim yalnız tüm metinde yapılır.
+- Eğilim: (a). "Okuyucunun hata yakalama duyarlılığını ölçmenin tek yolu bu. Ölçüm ve sayımlar (b) ile yapılır." [DB2 F1] — bu ölçüm pilotta değil, tüm metinde sonuç verir [DNs (3)].
 - **Sade:** "Okuyucuyu bilinen hatalarla sınamış oluruz." [DB2 F1] K-1 ile: okuyucuya giden paket yalnız izinli dosyalardan oluşur; morph'taki ayet adresi silinir.
 - **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ … → ٱلْمُؤْمِنُونَ mübtedâ, ٱلَّذِينَ haber (+ sıla) [DB2 A]. Okuyucu morph satırını `2:…` adresiyle değil `<birim_no>:k` ile görür.
 
@@ -152,7 +153,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Örnek (2:5):** أُو۟لَٰٓئِكَ — "İşte onlar"; ۟ (sıfır-müstatil) rasm izi Kur'an'ı ele verir; imlâî biçimde أولئك [MT2 A; MT3 §1].
 
 ## Q-18 — Okuyucu yalıtımı + okuyucu rol kartı · Seviye 3 (yeni üye) — **pilotu engeller (K-3)**
-- (a) Okuyucu ajan depo dışında, yalıtılmış dizinde yalnız paketle çalışır; okuyucu rol kartı yazılır (yeni üye); yalıtım denemesi: depo dosyasına erişim başarısız olmalı [DN3 K-3, (7)]; paketin içeriği 7 dosyalık izin listesi [DN4 §10-6] · (b) Okuyucu depoda çalışır, gizlilik talimatla sağlanır (0.1 durumu; DN3: KARARLAR md. 85a, Okuma 1 kayıtları, `git log`, `sunum/` okunabilir) (yönetici önerisi: karşılaştırma için).
+- (a) Okuyucu ajan depo dışında, yalıtılmış dizinde yalnız paketle çalışır; okuyucu rol kartı yazılır (yeni üye); yalıtım denemesi: depo dosyasına erişim başarısız olmalı [DN3 K-3, (7)]; paketin içeriği izin listesi: 7 dosya, Q-27'ye göre 8 (`ondolgu.jsonl`), sûre sonunda ayrıca paket 2 (konkordans, Q-9) [DN4 §10-6; DN5; DB5; DNs B-3]; yalıtım 8 kör rolün hepsine (okuyucu A / B, gölge hakem, meal yargıcı, "hangi sûre?", Q-25, Q-26, `kacirilan`) [DN5; DNs B-1] · (b) Okuyucu depoda çalışır, gizlilik talimatla sağlanır (0.1 durumu; DN3: KARARLAR md. 85a, Okuma 1 kayıtları, `git log`, `sunum/` okunabilir) (yönetici önerisi: karşılaştırma için).
 - Eğilim: (a) (yönetici önerisi; DN3 "körlük ancak erişilemeyen ile sağlanır").
 - **Sade:** Okuyucu ajan projenin dosyalarını göremeyeceği ayrı bir yerde çalışır; görebildiği tek şey ona verilen paket olur.
 - **Örnek (101:1–3):** ٱلْقَارِعَةُ · مَا ٱلْقَارِعَةُ · وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ — "Kâria! Nedir Kâria? Kâria'nın ne olduğunu sana ne bildirdi?" Model bunu tanır; (a) tanımayı engellemez, depodaki eski kayıtlara erişimi engeller [DB2 B örneği].
@@ -197,6 +198,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 ## Q-25 — i'râb altın kümesinin kör yeniden tahlili · **önerilen Seviye 3** (yeni ajan görevi; emin olunamadığı için bir üst, CLAUDE.md)
 - (a) Başka bir dilbilimci ajan ilk taramayı görmeden 60 `kesin` + 60 `dogru` vakayı kör tahlil eder; R1–R6 / ELLE tabakalı; tohum `[2026, 12, 8, 3, 1]`; ölçüt 0 hata; hata çıkarsa altın düzeltilir, duyarlılık iki altınla [MA3 §2] · (b) Mevcut 15/15 örneklemle yetinilir (MA3: alt sınır 0,78, "yetmez") (yönetici önerisi: karşılaştırma için) · (c) Altın küme ölçümü yapılmaz (yönetici önerisi).
 - Q-3 (a)'ya bağlı. Eğilim: (a) [MA3].
+- **md. 89a sonrası (DNs (3)):** 246 `kesin` artık `morph_duzeltme.json`'da (188b854); **altın kümeyi değiştirmek artık Seviye 3 `morph_duzeltme` değişikliğidir.** **Altın küme sürümü (SHA) okumadan önce donar**; 9 tartışmalı vaka sonradan karara bağlanırsa altın küme değişir. Kör tahlil ajanı yalıtılmış: metin + `morph_opak`, tarama etiketi yok [DN5 Y-3].
 - **Sade:** Okuyucuyu sınayacağımız "bilinen hatalar" listesinin kendisi de körce bir kez daha denetlenir; yoksa ölçüt yanlış olabilir.
 - **Örnek (8:2):** إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ … — mübtedâ / haber tahlili; kör ajan aynı tahlile ulaşıyor mu [DB2 A].
 
@@ -206,11 +208,11 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Kozmik kelime listesini, pilot sûreyi hiç okumamış biri aynı kuraldan bir kez daha kurar; iki liste farklıysa fark görünür olur.
 - **Örnek (14:46):** ٱلْجِبَالُ (dağlar) — A1 sınıfında; bağımsız ajan da aynı sınıfa koyuyor mu [KZ2 A; KZ3 §3].
 
-## Q-27 — Ön-dolgu görünürlüğü ve `ondolgu.jsonl` · Seviye 3 (körlük usulü) · **Q-26'dan sonra**
-- (a) Anlatı ön-dolguları gösterilmez; uç Kat 1 işaretleri ve 🜂 tetikleri gösterilir (açık kural, md. 85e); ön-dolgulu alanlarda kural ↔ okuyucu taban κ'sı ve onay / el-ek ayrımı raporlanır [KR3 §4.6; KR2 A; DN3 C-3]. Paket 8 dosya. `ondolgu.jsonl` `katman` kümesi: **{`uc_k1`, `k_tetik`}, kalıp / vakıf / anlatı `gizli/`de [KR5]** ya da **{`uc_k1`, `k_tetik`, `kalip`, `vakif`} [DN5]**; iki kartta da anlatı alanları yasak desen · (b) Bütün ön-dolgular gizli; paket 7 dosya kalır; okuyucunun her kaydı `el_ek`, `aday_yanit` boş; κ iki bağımsız kodlayıcı arasında, onay / el-ek ayrımı yok [KR5; DN5] · (c) Bütün ön-dolgular açık; paket 8 dosya, `katman` kümesine anlatı, kalıp, vakıf da girer; `gizli/ondolgu_gizli.jsonl` boş ama SHA'sı yazılır [KR5; DN5].
-- Bağlar: `k_tetik` adayı Q-12'de donan listeden gelir, Q-26 sonucu önce gelmeli [DN5]; Q-5 (b) / (d) ile `vakif` çatışır [DN5]; okuyucu yanıtı kayıt dosyasında `aday_yanit[]` [KR5] ya da şablonda `ondolgu_karar` [DN5] (taslak §5'te uzlaştırma, yönetici önerisi).
+## Q-27 — Ön-dolgu görünürlüğü ve `ondolgu.jsonl` · Seviye 3 (körlük usulü) · **Q-26 koşu sonucundan sonra** (zincir: Q-29 ortamı → Q-26 koşusu → Q-27; DNs B-4)
+- (a1) Anlatı ön-dolguları gösterilmez; uç Kat 1 işaretleri ve 🜂 tetikleri gösterilir (açık kural, md. 85e); paket 8 dosya, `ondolgu.jsonl` `katman` {`uc_k1`, `k_tetik`}, kalıp / vakıf / anlatı `gizli/`de; taban κ ve onay / el-ek ayrımı raporlanır [KR3 §4.6; KR2 A; KR5; DN3 C-3] · (a2) (a1) + `katman` kümesine `kalip` ve `vakif` [DN5] (iki kartta da anlatı alanları yasak desen; bölme DNs (2)) · (b) Bütün ön-dolgular gizli; paket 7 dosya kalır; okuyucunun her kaydı `el_ek`, `aday_yanit` boş; κ iki bağımsız kodlayıcı arasında, onay / el-ek ayrımı yok [KR5; DN5] · (c) Bütün ön-dolgular açık; paket 8 dosya, `katman` kümesine anlatı, kalıp, vakıf da girer; `gizli/ondolgu_gizli.jsonl` boş ama SHA'sı yazılır [KR5; DN5].
+- Bağlar: `k_tetik` adayı Q-12'de donan listeden gelir, Q-26 sonucu önce gelmeli [DN5]; Q-5 (b) / (d) ile `vakif` çatışır [DN5]; okuyucu yanıtı kayıt dosyasında `aday_yanit[]` [KR5] ya da şablonda `ondolgu_karar` [DN5] (taslak §5'te uzlaştırma, yönetici önerisi; değiştirilen aday `yerine_aday_id` ile tutulur [DNs (2)]). Q-26 koşusu Q-29 ortamında yapılmadan `k_tetik` adayı yoktur [DNs B-4].
 - **Gerekçe (C-3):** anlatı ön-dolguları okuyucudan istenen yargının (kim konuşuyor, alıntı derinliği) kendisini önceden verir; uç Kat 1 ve 🜂 tetikleri yalnız aday konum gösterir, zıtlık ve `tetik_gecerli` yargısı okuyucuda kalır (yönetici önerisi; kartlarda gerekçe cümlesi yok — DNy C-3).
-- Eğilim: (a) (yönetici önerisi); `katman` kümesinde KR5 / DN5 farkı denetçi son kontrolüne gider.
+- Eğilim: (a1) [KR3 §4.6: "anlatı ön-dolguları gösterilmez; uç Kat 1 işaretleri ve 🜂 tetikleri gösterilir"].
 - **Sade:** Betiğin önerdiği işaretler okuyucuya gösterilirse iki okuyucu aynı öneriyi onaylar ve uyum şişer; bu yüzden betiğe katılma oranı ayrıca ölçülür. "Kim konuşuyor" önerisi ise hiç gösterilmez, çünkü cevabın kendisidir.
 - **Örnek (2:30):** وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ … قَالُوٓا۟ أَتَجْعَلُ — "Hani Rabbin meleklere demişti … Dediler: kılacak mısın?" قَالَ işareti alıntı derinliği için kural ön-işarettir; (a)'da okuyucuya gösterilmez [KR2 A].
 
@@ -222,14 +224,14 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 
 ## Q-29 — Kör ajanların bellek ve proje bağlamı · Seviye 3 (araç / usul) — **bütün kör rolleri engeller**
 - Bulgu: dizin yalıtımı, harness'in ajana cwd'den bağımsız verdiği kullanıcı belleği anlık görüntüsünü ve proje belgelerini (oturum adları, okuma konumu) kapatmaz; "bu yol ancak belleksiz ve projesiz çalıştırmayla kapanır. Bu bir Seviye 3 araç kararıdır." [DN5 Y-3]. Kartta seçenek yazılmadı.
-- (a) Kör ajanlar bellek ve proje bağlamı olmadan, ayrı bir oturum / ortamda çalıştırılır (yönetici önerisi; DN5'in kapatma yolu) · (b) Bilinen sınır olarak kaydedilir, `kaynagi_tanidi` ile ölçülür (yönetici önerisi) · (c) Belleksiz ortam kurulana kadar kör roller (pilot dahil) çalıştırılmaz (yönetici önerisi).
+- (a) Kör ajanlar bellek ve proje bağlamı olmadan, ayrı bir oturum / ortamda çalıştırılır (yönetici önerisi; DN5'in kapatma yolu); **koşudan önce ortam doğrulanır:** kör ajana bağlamındaki proje bilgisi sorulur, belleksiz ve projesiz olduğu sınanır [DNs (2)] · (b) Bilinen sınır olarak kaydedilir, `kaynagi_tanidi` ile ölçülür (yönetici önerisi) — **K bulgusunu kapatmaz**: proje notundan öğrenilen sûre kimliği ölçülemez [DNs (2)] · (c) Belleksiz ortam kurulana kadar kör roller (pilot dahil) çalıştırılmaz (yönetici önerisi).
 - Eğilim: (a) (yönetici önerisi; DN5 kapanış yolunu yalnız bu olarak yazdı).
 - **Sade:** Kör okuyucu, projenin dosyalarını göremese bile, sistemin ona kendiliğinden verdiği proje notlarından pilot sûreyi öğrenebilir; bunu önlemenin yolu okuyucuyu hafızasız ve projesiz ayrı bir ortamda çalıştırmaktır.
 - **Örnek (101:1–3):** ٱلْقَارِعَةُ · مَا ٱلْقَارِعَةُ · وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ — "Kâria! Nedir Kâria? Kâria'nın ne olduğunu sana ne bildirdi?" Metni tanıması ölçülebilir (`kaynagi_tanidi`); ama proje notundan "hangi sûreyi okuduğunu" bilmesi ölçülemez [DB2 B örneği].
 
 ## Q-30 — md. 84b: dış araç birincil filtrede mi? · Seviye 3 (usul / tanım)
 - Bulgu: `kuram_kaynagi: dis_arac` etiketi dış kuramı görünür kılıyor ama birincil filtreden çıkarmıyor; kullanıcının sözü "birincil olmaz"; etiketin bu sözü karşılayıp karşılamadığı bir yorumdur ve hiçbir Q'da sorulmuyordu [DNy (4)].
-- (a) Etiketli dış araç birincil filtrede kalır, sonuçlar `metin_ici` / `dis_arac` ayrı raporlanır · (b) Dış araç yalnız aday üretir, birincil kayıt okuyucu onayıyla `metin_ici` sayılır · (c) Dış araç birincil filtreden çıkar (üçü yönetici önerisi; DNy (4) bulgusu üzerine, kartta seçenek yok).
+- (a) Etiketli dış araç birincil filtrede kalır, sonuçlar `metin_ici` / `dis_arac` ayrı raporlanır · (b) Dış araç yalnız aday üretir, birincil kayıt okuyucu onayıyla `metin_ici` sayılır — **not:** bu yazımla `dis_arac` izi silinir (C-8'in görünür kılmak istediği kaynak kaybolur); düzeltme: `dis_arac` etiketi kalır, okuyucu onayı ayrı alanda tutulur [DNs (2)] · (c) Dış araç birincil filtreden çıkar (üçü yönetici önerisi; DNy (4) bulgusu üzerine, kartta seçenek yok).
 - Eğilim: yazılmadı (kartta yok).
 - **Sade:** Belâgat ve nahiv kalıpları (tıbâk, hasr gibi) dışarıdan gelen bilgidir; bunların okumada aday göstermesine izin verilip verilmeyeceği, verilirse sonucun nasıl sayılacağı "her tanım Kur'an'a dayalı" sözünüzün yorumudur.
 - **Örnek (3:106):** تَبْيَضُّ وُجُوهٌۭ وَتَسْوَدُّ وُجُوهٌۭ — "Yüzler ağarır, yüzler kararır." Tıbâk kalıbı (dış araç) bu çifti aday gösterir; zıtlığı okuyucu onaylar [KR2 B; DB3 §1].
