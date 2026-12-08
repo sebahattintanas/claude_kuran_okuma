@@ -7,6 +7,8 @@ Sorulan madde burada `KARAR: md. N` diye işaretlenir (sabah oturumu işaretler)
 Kısaltmalar: DB dilbilimci, KR kriptolog, MA matematikçi, KZ kozmolog, MT metin tarihçi, KD korpus dilbilimci, DN denetçi; rakam tur (`notlar/ekip_masasi/okuma2_tur{2,3,4}/`).
 Kartta olmayan seçenek ya da sıra "(yönetici önerisi)" etiketlidir. Örnek ayetlerdeki Türkçe karşılık kartta yoksa yönetici yazdı (ilk okuma kaydı değildir).
 
+> **UYARI (yönetici, 2026-12-08):** Denetçi 0.3 yeniden denetimi (`okuma2_tur4/denetci_yeniden.md`): Tur 5'e gider (Y-1 ön-dolgu dosyası izin listesinde yok; Y-2 konkordans paket dışı; Y-3 öteki kör ajanların yalıtımı). **Q-3, Q-9, Q-27 ve izin listesine bağlı maddeler Tur 5 kapanana kadar sorulmaz.** Q-26 seviyesi 3'e çıkarılacak; Q-22 tek kart. Sabah oturumu, bu uyarı kalkana kadar sabah 1 yerine sabah 2 (Q-1, Q-2 tek tek) ile başlayabilir.
+
 ## Önerilen sabah sırası
 | Sabah | Kartlar | Gerekçe |
 |---|---|---|
