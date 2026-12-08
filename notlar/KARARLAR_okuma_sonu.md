@@ -1800,3 +1800,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       dilbilimci ajan ilk taramayı görmeden, yalıtılmış ve belleksiz ortamda (md. 96a/b) 60 `kesin` + 60 `dogru` vakayı kör tahlil eder; R1–R6 / ELLE tabakalı; tohum
       `[2026, 12, 8, 3, 1]`; ölçüt 0 hata; hata çıkarsa altın düzeltilir (Seviye 3 `morph_duzeltme`, kullanıcıya gelir), duyarlılık iki altınla; altın küme sürümü (SHA)
       okumadan önce donar · (b) mevcut 15/15 örneklem · (c) ölçülmez. Örnek 8:2.
+
+102. **Tur 11 — Seviye 2 toplu paket, kuyruk "sabah 10": Q-7 + Q-11 + Q-24 — kullanıcı: "Üçü de (a)".**
+    - **Q-7 kullanıcının ~60 ayeti:** (a) 20 pilot + 40 tüm metin örneklemi; pilotta amaç kod kitabının anlaşılırlığı (n < 30, bant yok); kullanıcı alanları anlatı + uç
+      + meal yargısı, ajan çıktısını görmeden · (b) 60'ı pilotta · (c) pilotta hiç. Örnek 2:21.
+    - **Q-11 pasaj sınırının kullanımı:** (a) el sınırı (`pasaj_siniri`) blok sonunda donar, `pasaj` değerini betik yazar; birincil pencere aynı sûre içinde sabit ±3 ayet
+      (sûre sınırında kesilir, kesilenler bayraklanır); duyarlılık kolları ±1, ±5 ve el sınırı; null model aynı pencereyi korur; N ve kollar pilot verisine bakılmadan
+      donar, değiştirmek sapmadır (Seviye 3) · (b) yalnız sabit pencere · (c) yalnız el sınırı. Örnek 4:143.
+    - **Q-24 pilot 20 ayet tohumu:** (a) 18 bloğun her birinden 1 + kalan ayetlerden rastgele 2; tohum `default_rng([37, 2026, 12, 8])`; liste SHA'sı okumadan önce donar
+      · (b) değişiklik.

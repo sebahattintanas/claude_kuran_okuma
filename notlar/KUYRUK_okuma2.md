@@ -74,7 +74,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Okuyucunun dikkati "farklı okunan" ayetlere kaymaz; bayrak sonradan eklenir, yeniden okuma gerekmez.
 - **Örnek (1:4):** مَٰلِكِ يَوْمِ ٱلدِّينِ — "Din gününün sahibi." مَلِكِ (hükümdar) okuyuşu da var (bellekten); kaynak gelene dek `bilinmiyor` [MT2 A].
 
-## Q-7 — Kullanıcının ~60 ayetinin bölünmesi · Seviye 2 (paket)
+## Q-7 — Kullanıcının ~60 ayetinin bölünmesi · Seviye 2 (paket) · **KARAR: md. 102 (kullanıcı: "Üçü de (a)")**
 - (a) 20 pilot + 40 tüm metin örneklemi [MA2 G1(a)] · (b) 60'ın hepsi pilotta [MA2 G1(b)] · (c) Pilotta hiç, 60'ı sonra [MA2 G1(c)].
 - Tur 3: 20 ayetle kullanıcı–okuyucu uyumu kestirilemez (n < 30, bant yok); pilotun amacı anlaşılırlık; kullanıcı alanları: anlatı + uç + meal yargısı; ajan çıktısını görmeden okur [MA3 §6; DN3 N-2].
 - Eğilim: (a). "Pilotta kod kitabı anlaşılır mı sorusu da sınanmış olur." [MA2 G1]
@@ -104,7 +104,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Karşıtlık, ayet okunurken metindeki işaretiyle birlikte yazılır; sûre sonunda yalnız aynı kutbun farklı sözcükleri birleştirilir. Kuralın okuyucuyu ne kadar yönlendirdiği ayrıca sayılır.
 - **Örnek (3:106):** تَبْيَضُّ وُجُوهٌۭ وَتَسْوَدُّ وُجُوهٌۭ — "Yüzler ağarır, yüzler kararır" → `tibak` [KR2 B].
 
-## Q-11 — Pasaj sınırının kullanımı · Seviye 2 (paket)
+## Q-11 — Pasaj sınırının kullanımı · Seviye 2 (paket) · **KARAR: md. 102 (kullanıcı: "Üçü de (a)")**
 - (a) El sınırı (`pasaj_siniri`) blok sonunda donar; `pasaj` değerini betik yazar. Birincil pencere: aynı sûre içinde sabit **±3 ayet**, sûre sınırında kesilir. Duyarlılık kolları: ±1 ve ±5 (aile dışı) + el sınırı; ikinci koldur, tek tabloda birlikte raporlanır. Testlerin null modeli aynı pencereyi korur. N ve kollar pilot verisine bakılmadan donar; değiştirmek sapmadır (Seviye 3) · (b) Yalnız sabit pencere · (c) Yalnız el sınırı [MA4 §3, son metin; özgün KR2 E3].
 - Tur 4: N = 3 onaylandı (uç penceresiyle aynı N; ayrı N ikinci bir ayar payı açar); kesilen pencereler bayraklanır [MA4 §2].
 - Eğilim: (a) [MA4; KR2].
@@ -190,7 +190,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Bir kelimeye "ikinci anlam" numarası vermek ancak iki ayet tanığıyla olur; ana sayımlar kelime düzeyinde kalır.
 - **Örnek (6:6):** وَأَرْسَلْنَا ٱلسَّمَآءَ عَلَيْهِم مِّدْرَارًۭا — "Göğü (yağmuru) üzerlerine bol bol gönderdik." سَماء burada "yağmur" anlamında: gerçek anlam ayrımı [KZ3 §3].
 
-## Q-24 — Pilot 20 ayet tohumu · Seviye 2 (paket)
+## Q-24 — Pilot 20 ayet tohumu · Seviye 2 (paket) · **KARAR: md. 102 (kullanıcı: "Üçü de (a)")**
 - (a) 18 bloğun her birinden 1 + kalan ayetlerden rastgele 2; tohum `default_rng([37, 2026, 12, 8])`; liste SHA'sı okumadan önce donar [MA2 D] · (b) Değişiklik (kullanıcı belirtir) (yönetici önerisi).
 - Eğilim: (a) [MA2].
 - **Sade:** Kodlayacağınız 20 ayeti kimse seçmez; sabit bir tohumla çekilir ve liste okumadan önce mühürlenir.
