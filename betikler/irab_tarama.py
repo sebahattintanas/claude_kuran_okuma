@@ -552,10 +552,18 @@ ELLE.update({
                'GEN', "إِسْحَاق üzerine ma'tûf (araya câr-mecrur girdiği için Basra nahvinde zayıf sayılan tahlil) — mevcut etiket bu tahlile uyar"),
   '12:43:14': ('ACC', 'tartismali', "ma'tûf: أَرَىٰ سَبْعَ بَقَرَٰتٍ ... وَسَبْعَ سُنۢبُلَٰتٍ خُضْرٍ وَأُخَرَ — سَبْعَ (mef'ûl) üzerine ('ve yedi başka')",
                'GEN', "ma'tûf: سُنۢبُلَٰتٍ (muzâfun ileyh, mecrur) üzerine — mevcut NOM etiketi iki tahlille de uyuşmaz (fetha yüzeyi ref' olamaz)"),
-  '2:200:9':  ('GEN', 'tartismali', "ma'tûf: كَذِكْرِكُمْ ءَابَآءَكُمْ أَوْ أَشَدَّ ذِكْرًا — ذِكْر (كَ ile mecrur) üzerine; fetha ile mecrur — mevcut etiket",
-               'ACC', "mahzûf mastarın sıfatı / hâl: ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا أَشَدَّ — mansub"),
-  '4:77:25':  ('ACC', 'tartismali', "hâl ya da mahzûf mastarın sıfatı: يَخْشَوْنَ ٱلنَّاسَ ... أَوْ أَشَدَّ خَشْيَةً — mansub — mevcut etiket",
-               'GEN', "ma'tûf: كَخَشْيَةِ ٱللَّهِ'deki خَشْيَة (كَ ile mecrur) üzerine; fetha ile mecrur"),
+  # C-C2 (denetim rapor_evre0_BC_2): 2:200 ve 4:77 aynı yapı — كَ + mastar + أَوْ أَشَدَّ + temyiz. Morph etiketine bakılmadan,
+  # yalnız sözdizimden yeniden tahlil edildi; iki vakaya TEK eğilim: ACC.
+  # Gerekçe: (1) كَ-öbeği (كَذِكْرِكُمْ / كَخَشْيَةِ ٱللَّهِ) mahzûf mastarın sıfatı ya da hâl olarak mahallen mansubdur; أَشَدَّ bu
+  # öbeğin mahalline ma'tûftur → mansub. (2) أَشَدَّ'yı كَ'nin mecruru olan mastara (ذِكْر / خَشْيَة) atfetmek, ardından gelen temyizle
+  # (ذِكْرًا / خَشْيَةً) 'zikirce daha şiddetli zikir' gibi aynı adı kendi kendine temyiz ettirir; bu yüzden zayıf. (3) GEN'in tutarlı
+  # tek savunulabilir biçimi 2:200'de كُم zamirine (mastarın muzâfun ileyhine) atıftır ('atalarını anan ya da onlardan daha şiddetle
+  # anan kimsenin anması gibi'); bu, câr tekrarlanmadan zamire atıf olduğu için Basra nahvinde zayıf; 4:77'de de aynı (ٱللَّه'a atıf
+  # anlamsız düştüğünden GEN ancak خَشْيَة'ya atıfla, yukarıdaki (2) sorunuyla kurulur).
+  '2:200:9':  ('ACC', 'tartismali', "كَذِكْرِكُمْ öbeği mahzûf mastarın sıfatı (ذِكْرًا كَذِكْرِكُمْ) / hâl, mahallen mansub; أَشَدَّ bu mahalle ma'tûf → mansub; ذِكْرًا temyiz. 4:77 ile aynı yapı, aynı eğilim",
+               'GEN', "atıf: كُم zamirine (ذِكْر'in muzâfun ileyhine) ya da ذِكْر'e — fetha ile mecrur; zamire atıf câr tekrarlanmadan (Basra'da zayıf), ذِكْر'e atıf temyizle çakışır"),
+  '4:77:25':  ('ACC', 'tartismali', "كَخَشْيَةِ ٱللَّهِ öbeği mahzûf mastarın sıfatı (خَشْيَةً كَخَشْيَةِ ٱللَّهِ) / hâl, mahallen mansub; أَشَدَّ bu mahalle ma'tûf → mansub; خَشْيَةً temyiz. 2:200 ile aynı yapı, aynı eğilim",
+               'GEN', "atıf: خَشْيَة'ya (كَ ile mecrur) — fetha ile mecrur; ardından gelen temyiz خَشْيَةً ile çakışır"),
   '10:61:34': ('ACC', 'tartismali', "لَا nâfiye li'l-cins ismi: وَلَآ أَصْغَرَ مِن ذَٰلِكَ — fetha üzere mebnî, mahallen mansub — mevcut etiket",
                'GEN', "ma'tûf: مِن مِّثْقَالِ ذَرَّةٍ'deki مِثْقَال'e lafzen atıf, fetha ile mecrur"),
   '10:61:38': ('ACC', 'tartismali', "لَا nâfiye li'l-cins ismi: وَلَآ أَكْبَرَ إِلَّا فِى كِتَٰبٍ — fetha üzere mebnî, mahallen mansub — mevcut etiket",
@@ -574,6 +582,8 @@ KURAL_KAYNAK = {
     'R6_nasb': 'kural R6 (cer amili yok → nasb) + liste tümüyle elle okundu',
 }
 
+NAKIS_KOK = {N(x) for x in ('كون', 'ظلل', 'صير', 'صبح', 'مسي', 'بيت', 'ليس', 'زيل', 'برح', 'فتأ', 'دوم')}
+
 def oto_gerekce(s, a, wi, r):
     k = r['kural']; kel = AYET[(s, a)][wi]
     if k == 'R1_bitisik_cer': return 'harf-i cer (bitişik %s) ile mecrur' % r['amil']
@@ -586,7 +596,19 @@ def oto_gerekce(s, a, wi, r):
         emph = any(x.has('EMPH') for x in kel[:govde(kel)])
         if am.startswith('inne'):
             return '%s ismi%s' % (am.split()[-1], ' (haberden sonra gelen muahhar isim, lâm-ı müzahlaka)' if emph else '')
+        onc = onceki(s, a, wi)
+        if onc and (onc[0], onc[1]) == (s, a) and any(x.has('RES') or x.has('EXP') for x in kel_al(onc)):
+            return "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
         if am.startswith('fiil'):
+            # en yakın fiil segmentini bul; nâkıs fiil ise haber
+            k = onc
+            while k is not None and (k[0], k[1]) == (s, a):
+                vs = [x for x in kel_al(k) if x.pos == 'V']
+                if vs:
+                    if N(vs[0].val('ROOT')) in NAKIS_KOK or N(vs[0].val('LEM')) == N('لَيْسَ'):
+                        return "nasb: nâkıs fiilin haberi (%s)" % vs[0].ar
+                    break
+                k = onceki(*k)
             return "nasb: fiilin mef'ûlü (amil %s)" % am.split()[-1]
         return 'nasb konumu: cer amili yok'
     return r['ayrinti']
@@ -620,6 +642,7 @@ def karar_kur():
                 rec['ikinci_tahlil'] = OrderedDict([('hal', h2), ('gerekce', g2)])
                 rec['egilim'] = hal
                 rec['onerilen'] = hal if hal != sg.case else sg.case
+                rec['mevcut_kesin_yanlis'] = sg.case not in (hal, h2)
             if sg.has('PN'): rec['pn'] = True
             kay.append(rec)
     eksik = sorted(set(ELLE) - cerceve_adr)
@@ -664,6 +687,7 @@ ELLE.update({
 
 # ================================================================ örneklem (tohumlu 15)
 ORNEKLEM_TOHUM = 20261208
+TARIH = '2026-12-08'   # tarama tarihi (sabit)
 def orneklem(kay):
     havuz = sorted(kay, key=lambda r: (r['tur'], tuple(map(int, r['adres'].split(':')))))
     return random.Random(ORNEKLEM_TOHUM).sample(havuz, 15)
@@ -791,7 +815,7 @@ def calistir():
     mk, mk_uyum = munsarif_kontrol()
     dag, dag_sure = dagilim(kay)
     betik_sha = sha(os.path.abspath(__file__)); morph_sha = sha(MORPH)
-    tarih = datetime.date.today().isoformat()
+    tarih = TARIH   # sabit: çıktı yeniden üretilebilir olsun (date.today() kullanılmaz)
 
     meta = OrderedDict([
         ('ne', "Okuma 2 Evre 0-C — i'râb borçları tam taraması (aday 968, 1038); KARARLAR md. 85c. YALNIZ ÖNERİ; morph_duzeltme.json'a yazılmadı."),
@@ -799,7 +823,10 @@ def calistir():
         ('morph', 'veri/morph.txt'), ('morph_sha256', morph_sha), ('tarih', tarih),
         ('calistirma', 'PYTHONHASHSEED=0 python3 -B betikler/irab_tarama.py'),
         ('cerceve_tanimi', OrderedDict([
-            ('968', "N gövdesi; sâlim müennes çoğul (-ات; kural salim_muennes: kök harfi ت ve tekil -ات / -اة dışlanır); son i'râb harekesi kesra ya da kesra tenvin; morph etiketi GEN."),
+            ('968', "N gövdesi; iskelet -ات ile biter; kök harfi ت olan -ات dışlanır. FP etiketli -ات tokenleri çerçeveye girer; FP etiketi olmayan -ات tokenleri YALNIZ şu dört durumda çerçeveye ALINIR: "
+                    "(c1) lemma -ة ve lemma[:-1]+ات = iskelet (رِسَالَات), (c2) MP etiketli -ات sıfat, (c3) M / MS taşımayan ACT/PASS_PCPL -ات (رَاسِيَات), (c4) yer adı عَرَفَات. "
+                    "Bu dört durumdan çerçeveye giren adresler: 7:144:7 رِسَٰلَٰتِ, 34:13:11 رَّاسِيَٰتٍ, 2:198:12 عَرَفَٰتٍ. Bunların dışındaki FP'siz -ات / -اة tokenleri (ذَات، صَلَاة، مَرْضَات، حَيَاة، آتٍ، ٱللَّات …) tekildir, dışlanır. "
+                    "Son i'râb harekesi kesra ya da kesra tenvin; morph etiketi GEN."),
             ('1038', "N gövdesi; harfi tarifsiz, zamir eksiz, tenvinsiz; LOC/T zarfı değil; -ين / -ون / ikil değil; 11–19 mürekkep sayı değil; son hareke fetha; "
                      "etiket GEN (sınıf şartsız) ya da etiket ACC / NOM ve gayr-i munsarif sınıfı (özel ad: tenvin ya da kesra almayan PN lemması; "
                      "أَفْعَل, فَعْلَاء / فُعَلَاء / أَفْعِلَاء, مَفَاعِل / مَفَاعِيل, فُعَل أُخَر)."),
@@ -811,7 +838,8 @@ def calistir():
         ('sinif_1038', dict(m['sin2'])),
         ('nfc', 'Bütün dizgi karşılaştırmaları NFC; morph ham okunur, her segment NFC\'lenir. Kök anahtarı kullanılmadı (yalnız ROOT son harfi ت kontrolü).'),
         ('eslesme', "morph_duzeltme'ye ileride eşleme morph_adres ile yapılmalı; segment alanı yalnız bilgi."),
-        ('orneklem', OrderedDict([('tohum', ORNEKLEM_TOHUM), ('n', 15), ('uyum', orn_uyum)])),
+        ('orneklem', OrderedDict([('tohum', ORNEKLEM_TOHUM), ('n', 15), ('uyum', orn_uyum),
+                                  ('kor', False), ('beyan', 'elle sütunu betik önerisi görüldükten sonra dolduruldu (kör değil)')])),
         ('elle_tahlil_kaydi', len(ELLE)),
         ('kaynak_notu', "Elle tahlil: dilbilimci, ayet metni okunarak. Klasik i'râb kitaplarıyla satır satır karşılaştırma yapılmadı (dış kaynak Seviye 3)."),
     ])
@@ -875,7 +903,9 @@ def calistir():
     A('**Çerçeve (betikteki `tur1_cerceve`, `tur2_cerceve`):**')
     A('')
     A("- *968:* ad (N) gövdesi; iskelet `ات` ile biter; kök harfi ت olan -ات dışlanır (kök ت ile biter ve iskeletten `ات` atılınca kalan ت ile bitmez: أَمْوَات، أَصْوَات، مِيقَات، نَبَات); "
-      "tekil -ات / -اة dışlanır (FP etiketi yoksa yalnız: lemma -ة + `ات` = iskelet, MP etiketli -ات sıfat, M / MS taşımayan ACT/PASS_PCPL -ات, yer adı عَرَفَات). "
+      "FP etiketli -ات tokenleri envantere girer; FP etiketi olmayan -ات tokenleri **yalnız şu dört durumda envantere alınır**: (c1) lemma -ة ve lemma[:-1] + `ات` = iskelet, "
+      "(c2) MP etiketli -ات sıfat, (c3) M / MS taşımayan ACT/PASS_PCPL -ات, (c4) yer adı عَرَفَات. Bu yolla çerçeveye giren adresler: 7:144:7 رِسَٰلَٰتِ, 34:13:11 رَّاسِيَٰتٍ, "
+      "2:198:12 عَرَفَٰتٍ (üçü de çerçevede). Bu dört durumun dışındaki FP'siz -ات / -اة tokenleri tekildir ve dışlanır (ذَات، صَلَاة، مَرْضَات، حَيَاة، آتٍ، ٱللَّات). "
       "Envanterden dışlanan: kök-ت %d, tekil %d. Envanterde son i'râb harekesi kesra / kesra tenvin ve etiketi GEN olanlar **çerçeve**dir." % (m['dis1'].get('kok_t', 0), m['dis1'].get('tekil', 0)))
     A("- *1038:* ad gövdesi; harfi tarifsiz, zamir eksiz, tenvinsiz; zarf (LOC / T) değil; -ين / -ون sâlim çoğul ve ikil değil (fetha nun harekesidir); 11–19 mürekkep sayı "
       "(fetha üzere mebnî) değil; son hareke fetha. Etiketi GEN olan her token (fetha + GEN ancak gayr-i munsarifte olur) ile etiketi ACC / NOM olup gayr-i munsarif "
@@ -924,12 +954,20 @@ def calistir():
                                                               r['egilim'], r['gerekce'], r['ikinci_tahlil']['hal'], r['ikinci_tahlil']['gerekce']))
     A('<!-- /tablo -->')
     A('')
-    A("Not: 12:43 أُخَرَ'nin mevcut NOM etiketi iki tahlille de uyuşmaz (fetha yüzeyi ref' olamaz); tartışma yalnız ACC / GEN arasındadır. "
-      "10:61 ve 58:7'de mevcut ACC, لَا nâfiye li'l-cins tahliline (mahallen mansub) uyar.")
+    A("Notlar:")
+    A("- **12:43:14 أُخَرَ:** mevcut **NOM etiketi kesin yanlış** (fetha yüzeyi ref' olamaz; iki tahlilin hiçbiri NOM vermez). Tartışma yalnız ACC / GEN arasındadır; "
+      "kullanıcı hangisini seçerse seçsin NOM değişir.")
+    A("- **2:200:9 ve 4:77:25 (denetim C-C2):** aynı yapı (كَ + mastar + أَوْ أَشَدَّ + temyiz). İlk sürümde eğilim iki ayette farklıydı ve ikisinde de mevcut etikete "
+      "eşitti, yani morph'u izlemişti. Morph etiketine bakılmadan yeniden tahlil edildi: iki vaka için **tek eğilim ACC** (كَ-öbeğinin mansub mahalline atıf; "
+      "GEN okuması temyizle çakışır ya da câr tekrarlanmadan zamire atıf gerektirir). Bu yüzden 2:200'de eğilim artık mevcut etiketten (GEN) farklıdır. "
+      "İkisi kullanıcıya birlikte sorulmalı.")
+    A("- 10:61 ve 58:7'de mevcut ACC, لَا nâfiye li'l-cins tahliline (mahallen mansub) uyar; üçü aynı yapı, eğilim üçünde de ACC.")
     A('')
     A('## 7. Kontroller')
     A('')
-    A('**Örneklem** (`random.Random(%d).sample`, çerçevenin tamamından 15; elle doğrulama ayet metni okunarak):' % ORNEKLEM_TOHUM)
+    A('**Örneklem** (`random.Random(%d).sample`, çerçevenin tamamından 15; elle doğrulama ayet metni okunarak). **Beyan: kör değil** — \"elle\" sütunu, '
+      'betiğin önerisi görüldükten sonra dolduruldu; bu yüzden betikten bağımsız bir doğrulama olarak değil, gözden geçirme olarak okunmalı. Kör tekrar için '
+      'denetçiye yalnız adres + ayet metni verilmesi önerilir.' % ORNEKLEM_TOHUM)
     A('')
     A('| # | tür | adres | segment | mevcut | betik | elle | uyum | not |')
     A('|---|---|---|---|---|---|---|---|---|')

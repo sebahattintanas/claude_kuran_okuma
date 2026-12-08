@@ -2,13 +2,13 @@
  "_meta": {
   "ne": "Okuma 2 Evre 0-C — i'râb borçları tam taraması (aday 968, 1038); KARARLAR md. 85c. YALNIZ ÖNERİ; morph_duzeltme.json'a yazılmadı.",
   "betik": "betikler/irab_tarama.py",
-  "betik_sha256": "98da5e09cefb3f89b8afcd1cb480ef8831fc8d1f229d44220546e353471857f2",
+  "betik_sha256": "0b3d7273134dafc3b974bcf114b5d7f131d7d72268f30a04973ad6656e1fb373",
   "morph": "veri/morph.txt",
   "morph_sha256": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
   "tarih": "2026-12-08",
   "calistirma": "PYTHONHASHSEED=0 python3 -B betikler/irab_tarama.py",
   "cerceve_tanimi": {
-   "968": "N gövdesi; sâlim müennes çoğul (-ات; kural salim_muennes: kök harfi ت ve tekil -ات / -اة dışlanır); son i'râb harekesi kesra ya da kesra tenvin; morph etiketi GEN.",
+   "968": "N gövdesi; iskelet -ات ile biter; kök harfi ت olan -ات dışlanır. FP etiketli -ات tokenleri çerçeveye girer; FP etiketi olmayan -ات tokenleri YALNIZ şu dört durumda çerçeveye ALINIR: (c1) lemma -ة ve lemma[:-1]+ات = iskelet (رِسَالَات), (c2) MP etiketli -ات sıfat, (c3) M / MS taşımayan ACT/PASS_PCPL -ات (رَاسِيَات), (c4) yer adı عَرَفَات. Bu dört durumdan çerçeveye giren adresler: 7:144:7 رِسَٰلَٰتِ, 34:13:11 رَّاسِيَٰتٍ, 2:198:12 عَرَفَٰتٍ. Bunların dışındaki FP'siz -ات / -اة tokenleri (ذَات، صَلَاة، مَرْضَات، حَيَاة، آتٍ، ٱللَّات …) tekildir, dışlanır. Son i'râb harekesi kesra ya da kesra tenvin; morph etiketi GEN.",
    "1038": "N gövdesi; harfi tarifsiz, zamir eksiz, tenvinsiz; LOC/T zarfı değil; -ين / -ون / ikil değil; 11–19 mürekkep sayı değil; son hareke fetha; etiket GEN (sınıf şartsız) ya da etiket ACC / NOM ve gayr-i munsarif sınıfı (özel ad: tenvin ya da kesra almayan PN lemması; أَفْعَل, فَعْلَاء / فُعَلَاء / أَفْعِلَاء, مَفَاعِل / مَفَاعِيل, فُعَل أُخَر).",
    "esitlik": "çerçeve = kesin + tartismali + dogru; açıkta kalan 0 (betik assert)"
   },
@@ -60,7 +60,9 @@
   "orneklem": {
    "tohum": 20261208,
    "n": 15,
-   "uyum": 15
+   "uyum": 15,
+   "kor": false,
+   "beyan": "elle sütunu betik önerisi görüldükten sonra dolduruldu (kör değil)"
   },
   "elle_tahlil_kaydi": 114,
   "kaynak_notu": "Elle tahlil: dilbilimci, ayet metni okunarak. Klasik i'râb kitaplarıyla satır satır karşılaştırma yapılmadı (dış kaynak Seviye 3)."
@@ -2191,7 +2193,8 @@
      "hal": "GEN",
      "gerekce": "na't: أُخَر, سُنۢبُلَٰتٍ üzerine ma'tûf ise mecrur — mevcut etiket bu tahlile uyar"
     },
-    "egilim": "ACC"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": false
    },
    {
     "tur": "968",
@@ -2209,7 +2212,8 @@
      "hal": "GEN",
      "gerekce": "ma'tûf: مِّنَ ٱللَّهِ'deki lafzatullah üzerine: 'Allah'tan ve O'nun risaletlerinden (gelen) tebliğ' — mevcut etiket bu tahlile uyar"
     },
-    "egilim": "ACC"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": false
    }
   ],
   "dogru": [
@@ -7475,17 +7479,18 @@
     "segment": "أَشَدَّ",
     "lemma": "أَشَدّ",
     "mevcut": "GEN",
-    "onerilen": "GEN",
+    "onerilen": "ACC",
     "sinif": "tartismali",
-    "gerekce": "ma'tûf: كَذِكْرِكُمْ ءَابَآءَكُمْ أَوْ أَشَدَّ ذِكْرًا — ذِكْر (كَ ile mecrur) üzerine; fetha ile mecrur — mevcut etiket",
+    "gerekce": "كَذِكْرِكُمْ öbeği mahzûf mastarın sıfatı (ذِكْرًا كَذِكْرِكُمْ) / hâl, mahallen mansub; أَشَدَّ bu mahalle ma'tûf → mansub; ذِكْرًا temyiz. 4:77 ile aynı yapı, aynı eğilim",
     "kural": "R2_atif",
     "kaynak": "elle tahlil (ayet metni okunarak); kural sonucu ACC [R2_atif]",
     "gm_sinif": "efal",
     "ikinci_tahlil": {
-     "hal": "ACC",
-     "gerekce": "mahzûf mastarın sıfatı / hâl: ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا أَشَدَّ — mansub"
+     "hal": "GEN",
+     "gerekce": "atıf: كُم zamirine (ذِكْر'in muzâfun ileyhine) ya da ذِكْر'e — fetha ile mecrur; zamire atıf câr tekrarlanmadan (Basra'da zayıf), ذِكْر'e atıf temyizle çakışır"
     },
-    "egilim": "GEN"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": false
    },
    {
     "tur": "1038",
@@ -7496,15 +7501,16 @@
     "mevcut": "ACC",
     "onerilen": "ACC",
     "sinif": "tartismali",
-    "gerekce": "hâl ya da mahzûf mastarın sıfatı: يَخْشَوْنَ ٱلنَّاسَ ... أَوْ أَشَدَّ خَشْيَةً — mansub — mevcut etiket",
+    "gerekce": "كَخَشْيَةِ ٱللَّهِ öbeği mahzûf mastarın sıfatı (خَشْيَةً كَخَشْيَةِ ٱللَّهِ) / hâl, mahallen mansub; أَشَدَّ bu mahalle ma'tûf → mansub; خَشْيَةً temyiz. 2:200 ile aynı yapı, aynı eğilim",
     "kural": "R2_atif",
     "kaynak": "elle tahlil (ayet metni okunarak); kural sonucu GEN [R2_atif]",
     "gm_sinif": "efal",
     "ikinci_tahlil": {
      "hal": "GEN",
-     "gerekce": "ma'tûf: كَخَشْيَةِ ٱللَّهِ'deki خَشْيَة (كَ ile mecrur) üzerine; fetha ile mecrur"
+     "gerekce": "atıf: خَشْيَة'ya (كَ ile mecrur) — fetha ile mecrur; ardından gelen temyiz خَشْيَةً ile çakışır"
     },
-    "egilim": "ACC"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": false
    },
    {
     "tur": "1038",
@@ -7523,7 +7529,8 @@
      "hal": "GEN",
      "gerekce": "ma'tûf: مِن مِّثْقَالِ ذَرَّةٍ'deki مِثْقَال'e lafzen atıf, fetha ile mecrur"
     },
-    "egilim": "ACC"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": false
    },
    {
     "tur": "1038",
@@ -7542,7 +7549,8 @@
      "hal": "GEN",
      "gerekce": "ma'tûf: مِن مِّثْقَالِ ذَرَّةٍ'deki مِثْقَال'e lafzen atıf, fetha ile mecrur"
     },
-    "egilim": "ACC"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": false
    },
    {
     "tur": "1038",
@@ -7562,6 +7570,7 @@
      "gerekce": "إِسْحَاق üzerine ma'tûf (araya câr-mecrur girdiği için Basra nahvinde zayıf sayılan tahlil) — mevcut etiket bu tahlile uyar"
     },
     "egilim": "ACC",
+    "mevcut_kesin_yanlis": false,
     "pn": true
    },
    {
@@ -7581,7 +7590,8 @@
      "hal": "GEN",
      "gerekce": "ma'tûf: سُنۢبُلَٰتٍ (muzâfun ileyh, mecrur) üzerine — mevcut NOM etiketi iki tahlille de uyuşmaz (fetha yüzeyi ref' olamaz)"
     },
-    "egilim": "ACC"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": true
    },
    {
     "tur": "1038",
@@ -7600,7 +7610,8 @@
      "hal": "GEN",
      "gerekce": "ma'tûf: مَا يَكُونُ مِن نَّجْوَىٰ'deki نَجْوَى'ya lafzen atıf (مِن zâide ile mecrur), fetha ile mecrur"
     },
-    "egilim": "ACC"
+    "egilim": "ACC",
+    "mevcut_kesin_yanlis": false
    }
   ],
   "dogru": [
@@ -7626,7 +7637,7 @@
     "segment": "إِبْلِيسَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil سَجَدُ)"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "2:40:2",
@@ -7642,7 +7653,7 @@
     "segment": "أَوَّلَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil تَكُونُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (تَكُونُ)"
    },
    {
     "adres": "2:47:2",
@@ -7674,7 +7685,7 @@
     "segment": "أَمَانِىَّ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil يَعْلَمُ)"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "2:83:5",
@@ -7826,7 +7837,7 @@
     "segment": "شُهَدَآءَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كُن)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كُن)"
    },
    {
     "adres": "2:133:6",
@@ -7938,7 +7949,7 @@
     "segment": "شُهَدَآءَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil تَكُونُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (تَكُونُ)"
    },
    {
     "adres": "2:184:13",
@@ -8178,7 +8189,7 @@
     "segment": "رَبَّٰنِيِّۦنَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كُونُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كُونُ)"
    },
    {
     "adres": "3:84:10",
@@ -8274,7 +8285,7 @@
     "segment": "أَكْثَرَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "4:31:3",
@@ -8538,7 +8549,7 @@
     "segment": "شُهَدَآءَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كُونُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كُونُ)"
    },
    {
     "adres": "5:12:6",
@@ -8594,7 +8605,7 @@
     "segment": "شُهَدَآءَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "5:46:6",
@@ -8762,7 +8773,7 @@
     "segment": "أَوَّلَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil أَكُونَ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (أَكُونَ)"
    },
    {
     "adres": "6:53:14",
@@ -8922,7 +8933,7 @@
     "segment": "شُهَدَآءَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كُن)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كُن)"
    },
    {
     "adres": "6:161:11",
@@ -8970,7 +8981,7 @@
     "segment": "إِبْلِيسَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil سَجَدُ)"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "7:18:10",
@@ -9346,7 +9357,7 @@
     "segment": "أَشَدَّ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "9:69:8",
@@ -9994,7 +10005,7 @@
     "segment": "إِبْلِيسَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb konumu: cer amili yok"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "15:51:4",
@@ -10154,7 +10165,7 @@
     "segment": "إِبْلِيسَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil سَجَدُ)"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "17:97:11",
@@ -10242,7 +10253,7 @@
     "segment": "إِبْلِيسَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil سَجَدُ)"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "18:50:18",
@@ -10482,7 +10493,7 @@
     "segment": "أَوَّلَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil نَّكُونَ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (نَّكُونَ)"
    },
    {
     "adres": "20:70:7",
@@ -10538,7 +10549,7 @@
     "segment": "إِبْلِيسَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil سَجَدُ)"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "21:31:4",
@@ -10682,7 +10693,7 @@
     "segment": "شُهَدَآءَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil تَكُونُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (تَكُونُ)"
    },
    {
     "adres": "23:14:17",
@@ -10754,7 +10765,7 @@
     "segment": "فُقَرَآءَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil يَكُونُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (يَكُونُ)"
    },
    {
     "adres": "24:38:3",
@@ -10866,7 +10877,7 @@
     "segment": "أَوَّلَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كُ)"
    },
    {
     "adres": "26:59:4",
@@ -11210,7 +11221,7 @@
     "segment": "أَشَدَّ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "30:9:19",
@@ -11378,7 +11389,7 @@
     "segment": "أَشَدَّ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "36:39:3",
@@ -11490,7 +11501,7 @@
     "segment": "إِبْلِيسَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb konumu: cer amili yok"
+    "gerekce": "nasb: istisna (إِلَّا'dan sonra müstesnâ)"
    },
    {
     "adres": "39:3:9",
@@ -11514,7 +11525,7 @@
     "segment": "أَوَّلَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil أَكُونَ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (أَكُونَ)"
    },
    {
     "adres": "39:21:10",
@@ -11594,7 +11605,7 @@
     "segment": "أَشَدَّ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "40:24:2",
@@ -11690,7 +11701,7 @@
     "segment": "أَكْثَرَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "40:82:15",
@@ -11778,7 +11789,7 @@
     "segment": "رَوَاكِدَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil يَظْلَلْ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (يَظْلَلْ)"
    },
    {
     "adres": "42:37:3",
@@ -11930,7 +11941,7 @@
     "segment": "أَحَقَّ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "49:13:10",
@@ -12042,7 +12053,7 @@
     "segment": "أَظْلَمَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كَانُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كَانُ)"
    },
    {
     "adres": "54:48:9",
@@ -12202,7 +12213,7 @@
     "segment": "طَرَآئِقَ",
     "etiket": "ACC",
     "kural": "R6_nasb",
-    "gerekce": "nasb: fiilin mef'ûlü (amil كُ)"
+    "gerekce": "nasb: nâkıs fiilin haberi (كُ)"
    },
    {
     "adres": "72:15:4",

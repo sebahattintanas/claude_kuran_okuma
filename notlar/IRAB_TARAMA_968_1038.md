@@ -4,7 +4,7 @@ Okuma 2 · Evre 0-C · KARARLAR md. 85c (kullanıcı: "(c) Önce tam tarama") ·
 
 **Durum: yalnız öneri.** `veri/morph.txt` ve `tablolar/morph_duzeltme.json` değişmedi. Uygulama Seviye 3 karardır (bkz. §10 karar kartı).
 
-- Betik: `betikler/irab_tarama.py` (salt okur) · SHA-256 `98da5e09cefb3f89b8afcd1cb480ef8831fc8d1f229d44220546e353471857f2`
+- Betik: `betikler/irab_tarama.py` (salt okur) · SHA-256 `0b3d7273134dafc3b974bcf114b5d7f131d7d72268f30a04973ad6656e1fb373`
 - Morph: `veri/morph.txt` · SHA-256 `742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f`
 - Çıktı: `tablolar/irab_tarama_oneri.json` · çalıştırma: `PYTHONHASHSEED=0 python3 -B betikler/irab_tarama.py`
 - Ölçüm / yorum: bu belge yalnız dil etiketi ölçümüdür; anlam yorumu yok. Kur'an'a özgülük iddiası yok.
@@ -27,7 +27,7 @@ Kesin düzeltmelerin yönü: 1038 ACC→GEN: 40 · 1038 GEN→ACC: 43 · 1038 NO
 
 **Çerçeve (betikteki `tur1_cerceve`, `tur2_cerceve`):**
 
-- *968:* ad (N) gövdesi; iskelet `ات` ile biter; kök harfi ت olan -ات dışlanır (kök ت ile biter ve iskeletten `ات` atılınca kalan ت ile bitmez: أَمْوَات، أَصْوَات، مِيقَات، نَبَات); tekil -ات / -اة dışlanır (FP etiketi yoksa yalnız: lemma -ة + `ات` = iskelet, MP etiketli -ات sıfat, M / MS taşımayan ACT/PASS_PCPL -ات, yer adı عَرَفَات). Envanterden dışlanan: kök-ت 25, tekil 56. Envanterde son i'râb harekesi kesra / kesra tenvin ve etiketi GEN olanlar **çerçeve**dir.
+- *968:* ad (N) gövdesi; iskelet `ات` ile biter; kök harfi ت olan -ات dışlanır (kök ت ile biter ve iskeletten `ات` atılınca kalan ت ile bitmez: أَمْوَات، أَصْوَات، مِيقَات، نَبَات); FP etiketli -ات tokenleri envantere girer; FP etiketi olmayan -ات tokenleri **yalnız şu dört durumda envantere alınır**: (c1) lemma -ة ve lemma[:-1] + `ات` = iskelet, (c2) MP etiketli -ات sıfat, (c3) M / MS taşımayan ACT/PASS_PCPL -ات, (c4) yer adı عَرَفَات. Bu yolla çerçeveye giren adresler: 7:144:7 رِسَٰلَٰتِ, 34:13:11 رَّاسِيَٰتٍ, 2:198:12 عَرَفَٰتٍ (üçü de çerçevede). Bu dört durumun dışındaki FP'siz -ات / -اة tokenleri tekildir ve dışlanır (ذَات، صَلَاة، مَرْضَات، حَيَاة، آتٍ، ٱللَّات). Envanterden dışlanan: kök-ت 25, tekil 56. Envanterde son i'râb harekesi kesra / kesra tenvin ve etiketi GEN olanlar **çerçeve**dir.
 - *1038:* ad gövdesi; harfi tarifsiz, zamir eksiz, tenvinsiz; zarf (LOC / T) değil; -ين / -ون sâlim çoğul ve ikil değil (fetha nun harekesidir); 11–19 mürekkep sayı (fetha üzere mebnî) değil; son hareke fetha. Etiketi GEN olan her token (fetha + GEN ancak gayr-i munsarifte olur) ile etiketi ACC / NOM olup gayr-i munsarif sınıfına giren tokenler çerçevededir. Sınıf: özel ad (PN lemması korpusta hiç tenvinli ya da harfi tarifsiz kesreli geçmiyorsa), أَفْعَل, فَعْلَاء / فُعَلَاء / أَفْعِلَاء (kök hemzeli mastar ve أَفْعَال hariç), مَفَاعِل / مَفَاعِيل, أُخَر. Sınıf dağılımı: efal 80, fealaa/efilaa 69, fual 15, mefail/mefail 81, ozel_ad 446.
 
 **Bağlam kuralları (`coz`), öncelik sırasıyla:** R1 bitişik harf-i cer (بِ، لِ، كَ، kasem وَ / تَ) → GEN · R2 atıf (و / ف / أَوْ / ثُمَّ): geriye doğru ilk ad (sıfat ve zamir atlanır), onun hâli · R3 ayrı harf-i cer doğrudan önde → GEN · R5 sıfat (ADJ): mevsûfun hâli · R4 izafet: önceki kelime harfi tarifsiz, tenvinsiz, zamirsiz, özel ad / zamir / işaret / mevsûl değil → GEN · R6 aksi hâlde nasb (amil türü bilgi olarak: fiil / inne ailesi). Yüzeyi belirleyici olmayan aleyh / mevsûf (-ات, gayr-i munsarif, -ين) zincirleme çözülür.
@@ -314,8 +314,8 @@ Kesin düzeltmelerin yönü: 1038 ACC→GEN: 40 · 1038 GEN→ACC: 43 · 1038 NO
 |---|---|---|---|---|---|---|---|
 | 1 | 968 | 12:43:15 | 12:43:15:1 | يَابِسَٰتٍ | GEN | **ACC** — na't: وَأُخَرَ يَابِسَٰتٍ — أُخَر, سَبْعَ (أَرَىٰ'nın mef'ûlü) üzerine ma'tûf ise ('ve yedi başka kuru') mansub | GEN — na't: أُخَر, سُنۢبُلَٰتٍ üzerine ma'tûf ise mecrur — mevcut etiket bu tahlile uyar |
 | 2 | 968 | 72:23:5 | 72:23:5:2 | رِسَٰلَٰتِ | GEN | **ACC** — ma'tûf: إِلَّا بَلَٰغًا مِّنَ ٱللَّهِ وَرِسَٰلَٰتِهِۦ — بَلَاغًا (müstesnâ, mansub) üzerine: 'Allah'tan tebliğ ve O'nun risaletleri(ni tebliğ)' | GEN — ma'tûf: مِّنَ ٱللَّهِ'deki lafzatullah üzerine: 'Allah'tan ve O'nun risaletlerinden (gelen) tebliğ' — mevcut etiket bu tahlile uyar |
-| 3 | 1038 | 2:200:9 | 2:200:9:1 | أَشَدَّ | GEN | **GEN** — ma'tûf: كَذِكْرِكُمْ ءَابَآءَكُمْ أَوْ أَشَدَّ ذِكْرًا — ذِكْر (كَ ile mecrur) üzerine; fetha ile mecrur — mevcut etiket | ACC — mahzûf mastarın sıfatı / hâl: ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا أَشَدَّ — mansub |
-| 4 | 1038 | 4:77:25 | 4:77:25:1 | أَشَدَّ | ACC | **ACC** — hâl ya da mahzûf mastarın sıfatı: يَخْشَوْنَ ٱلنَّاسَ ... أَوْ أَشَدَّ خَشْيَةً — mansub — mevcut etiket | GEN — ma'tûf: كَخَشْيَةِ ٱللَّهِ'deki خَشْيَة (كَ ile mecrur) üzerine; fetha ile mecrur |
+| 3 | 1038 | 2:200:9 | 2:200:9:1 | أَشَدَّ | GEN | **ACC** — كَذِكْرِكُمْ öbeği mahzûf mastarın sıfatı (ذِكْرًا كَذِكْرِكُمْ) / hâl, mahallen mansub; أَشَدَّ bu mahalle ma'tûf → mansub; ذِكْرًا temyiz. 4:77 ile aynı yapı, aynı eğilim | GEN — atıf: كُم zamirine (ذِكْر'in muzâfun ileyhine) ya da ذِكْر'e — fetha ile mecrur; zamire atıf câr tekrarlanmadan (Basra'da zayıf), ذِكْر'e atıf temyizle çakışır |
+| 4 | 1038 | 4:77:25 | 4:77:25:1 | أَشَدَّ | ACC | **ACC** — كَخَشْيَةِ ٱللَّهِ öbeği mahzûf mastarın sıfatı (خَشْيَةً كَخَشْيَةِ ٱللَّهِ) / hâl, mahallen mansub; أَشَدَّ bu mahalle ma'tûf → mansub; خَشْيَةً temyiz. 2:200 ile aynı yapı, aynı eğilim | GEN — atıf: خَشْيَة'ya (كَ ile mecrur) — fetha ile mecrur; ardından gelen temyiz خَشْيَةً ile çakışır |
 | 5 | 1038 | 10:61:34 | 10:61:34:1 | أَصْغَرَ | ACC | **ACC** — لَا nâfiye li'l-cins ismi: وَلَآ أَصْغَرَ مِن ذَٰلِكَ — fetha üzere mebnî, mahallen mansub — mevcut etiket | GEN — ma'tûf: مِن مِّثْقَالِ ذَرَّةٍ'deki مِثْقَال'e lafzen atıf, fetha ile mecrur |
 | 6 | 1038 | 10:61:38 | 10:61:38:1 | أَكْبَرَ | ACC | **ACC** — لَا nâfiye li'l-cins ismi: وَلَآ أَكْبَرَ إِلَّا فِى كِتَٰبٍ — fetha üzere mebnî, mahallen mansub — mevcut etiket | GEN — ma'tûf: مِن مِّثْقَالِ ذَرَّةٍ'deki مِثْقَال'e lafzen atıf, fetha ile mecrur |
 | 7 | 1038 | 11:71:9 | 11:71:9:1 | يَعْقُوبَ | GEN | **ACC** — mahzûf fiilin mef'ûlü: وَمِن وَرَآءِ إِسْحَٰقَ يَعْقُوبَ — 've İshak'ın ardından Yakub'u (müjdeledik / bağışladık)' | GEN — إِسْحَاق üzerine ma'tûf (araya câr-mecrur girdiği için Basra nahvinde zayıf sayılan tahlil) — mevcut etiket bu tahlile uyar |
@@ -323,11 +323,14 @@ Kesin düzeltmelerin yönü: 1038 ACC→GEN: 40 · 1038 GEN→ACC: 43 · 1038 NO
 | 9 | 1038 | 58:7:30 | 58:7:30:1 | أَكْثَرَ | ACC | **ACC** — لَا nâfiye li'l-cins ismi: وَلَآ أَدْنَىٰ مِن ذَٰلِكَ وَلَآ أَكْثَرَ — fetha üzere mebnî, mahallen mansub — mevcut etiket | GEN — ma'tûf: مَا يَكُونُ مِن نَّجْوَىٰ'deki نَجْوَى'ya lafzen atıf (مِن zâide ile mecrur), fetha ile mecrur |
 <!-- /tablo -->
 
-Not: 12:43 أُخَرَ'nin mevcut NOM etiketi iki tahlille de uyuşmaz (fetha yüzeyi ref' olamaz); tartışma yalnız ACC / GEN arasındadır. 10:61 ve 58:7'de mevcut ACC, لَا nâfiye li'l-cins tahliline (mahallen mansub) uyar.
+Notlar:
+- **12:43:14 أُخَرَ:** mevcut **NOM etiketi kesin yanlış** (fetha yüzeyi ref' olamaz; iki tahlilin hiçbiri NOM vermez). Tartışma yalnız ACC / GEN arasındadır; kullanıcı hangisini seçerse seçsin NOM değişir.
+- **2:200:9 ve 4:77:25 (denetim C-C2):** aynı yapı (كَ + mastar + أَوْ أَشَدَّ + temyiz). İlk sürümde eğilim iki ayette farklıydı ve ikisinde de mevcut etikete eşitti, yani morph'u izlemişti. Morph etiketine bakılmadan yeniden tahlil edildi: iki vaka için **tek eğilim ACC** (كَ-öbeğinin mansub mahalline atıf; GEN okuması temyizle çakışır ya da câr tekrarlanmadan zamire atıf gerektirir). Bu yüzden 2:200'de eğilim artık mevcut etiketten (GEN) farklıdır. İkisi kullanıcıya birlikte sorulmalı.
+- 10:61 ve 58:7'de mevcut ACC, لَا nâfiye li'l-cins tahliline (mahallen mansub) uyar; üçü aynı yapı, eğilim üçünde de ACC.
 
 ## 7. Kontroller
 
-**Örneklem** (`random.Random(20261208).sample`, çerçevenin tamamından 15; elle doğrulama ayet metni okunarak):
+**Örneklem** (`random.Random(20261208).sample`, çerçevenin tamamından 15; elle doğrulama ayet metni okunarak). **Beyan: kör değil** — "elle" sütunu, betiğin önerisi görüldükten sonra dolduruldu; bu yüzden betikten bağımsız bir doğrulama olarak değil, gözden geçirme olarak okunmalı. Kör tekrar için denetçiye yalnız adres + ayet metni verilmesi önerilir.
 
 | # | tür | adres | segment | mevcut | betik | elle | uyum | not |
 |---|---|---|---|---|---|---|---|---|
@@ -459,7 +462,7 @@ Okuma kayıtlarına geçmiş örnek: `notlar/okuma_metni.json` 37:114 ölçüm s
 - **9:72** وَعَدَ ٱللَّهُ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ خَٰلِدِينَ فِيهَا وَمَسَٰكِنَ طَيِّبَةًۭ فِى جَنَّٰتِ عَدْنٍۢ ۚ وَرِضْوَٰنٌۭ مِّنَ ٱللَّهِ أَكْبَرُ ۚ ذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ — "Allah, mümin erkeklere ve mümin kadınlara, içinde ebedî kalacakları, altından ırmaklar akan cennetler ve Adn cennetlerinde güzel meskenler vaad etti. Allah'tan bir hoşnutluk ise daha büyüktür. Büyük kurtuluş işte budur."  
   ٱلْمُؤْمِنَٰتِ (وَعَدَ'nin mef'ûlüne ma'tûf) ve جَنَّٰتٍ (ikinci mef'ûl) → mansub (kesra ile). Morph: ikisi de GEN.
 
-- **(a)** Liste olduğu gibi `morph_duzeltme.json`'a işlensin: 246 kesin kayıt (968: 162, 1038: 84), eşleme morph adresiyle, `cikar` / `yaz` biçiminde; 9 tartışmalı ayrı listede bekler, her biri ayrıca sorulur (5'inde eğilim mevcut etiketle aynı, değişiklik gerekmez; 4'inde eğilim farklı: 12:43:15, 72:23:5, 11:71:9, 12:43:14).
+- **(a)** Liste olduğu gibi `morph_duzeltme.json`'a işlensin: 246 kesin kayıt (968: 162, 1038: 84), eşleme morph adresiyle, `cikar` / `yaz` biçiminde; 9 tartışmalı ayrı listede bekler, her biri ayrıca sorulur (4'inde eğilim mevcut etiketle aynı, değişiklik gerekmez; 5'inde eğilim farklı: 12:43:15, 72:23:5, 2:200:9, 11:71:9, 12:43:14).
 - **(b)** Morph katmanına dokunulmasın; ayrı bir `irab_islev` alanı (token başına bağlamdan i'râb) kurulsun; aktör / defter yalnız bu alanı okusun.
 - **(c)** Başka: ör. (a) ile birlikte ek gözlem 1'deki 12 GEN → NOM vakası da aynı paketle işlensin; ya da elif-i maksûre (§9.3) taraması bitene kadar bekletilsin.
 

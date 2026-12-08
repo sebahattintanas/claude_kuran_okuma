@@ -118,9 +118,11 @@ Adresler:
   (K-B1) yanlıştı. Ritim ailesi de değişiyor: dişli biçimde ى ayrı bir Lo harfi olduğu için ilk tokenın birim sayısı ana kolda bir eksik.
 
 **Uyarı (ölçüm sınırı):** ritim kuralı eski veriden çıkarıldı. Ana koldaki U+0640 U+0670 dizisi eski `ar_saf`'ta **hiç geçmiyor** (rapor_evre0 C-A1).
-Bu yüzden kuralın 12:39 / 12:41 ana koldaki çıktısı bir **uzatmadır**, eski veriyle doğrulanmış değildir. rapor_evre0 C-A1'deki "üç biçimde `ritim_kod` da aynı çıkıyor"
-cümlesi bu sürümün kuralıyla **tutmuyor**. Birim sayısı farklı olduğu için hiçbir Lo-birimli kural aynı kodu veremez.
-Denetçinin bu cümleyi hangi uygulamayla ölçtüğü bilinmiyor, kayıp sürümle ölçmüş olabilir. **Açık soru.**
+Bu yüzden kuralın 12:39 / 12:41 ana koldaki çıktısı bir **uzatmadır**, eski veriyle doğrulanmış değildir.
+rapor_evre0 C-A1'deki "üç biçimde `ritim_kod` da aynı çıkıyor" cümlesi, dişsiz üç kodlamayı karşılaştırıyor: iki tatvîlli kanonik, tek tatvîlli ve tatvîlsiz.
+Bu sürümün kuralıyla da üçü **aynı** kodu veriyor (12:39'da 43, 12:41'de 85 birim). Bunu ilk token değiştirilerek, yalnız eşitlik ve uzunluk basılarak doğruladım.
+Ayrışan yalnız **dişli** biçim: ى ayrı birim olduğu için 44 / 86 birim. Yukarıdaki "ana ≠ dişli" farkı budur; C-A1 ile çelişki yok
+(rapor_evre0_BC_2 K-B1 düzeltmesi).
 
 ## 5. Gözlemler ("aranırken bulundu"; veri / araç hakkında; Kur'an metni hakkında değil)
 1. **`harf` tanımı.** Alan vakıf işaretlerini (ۖ ۗ ۚ …), ۞'yi, ۩'yi, sıla ve iklâb işaretlerini ve tatvîli harf sayıyor, U+0670 hançerî elifi saymıyor.
@@ -139,8 +141,7 @@ Denetçinin bu cümleyi hangi uygulamayla ölçtüğü bilinmiyor, kayıp sürü
 alan değerleridir (üreticinin çıktısı, depo dışı dizinde). Konsol hiçbir alan değerini basmaz. Hiçbir depo betiği ortalama, ortanca, sıklık, entropi ya da n-gram
 hesaplamaz. Tek istisna `fHz_ort`'un kendi formülü: havuzlanmış oran, alanın tanımı. Karşılaştırması yalnız eşit / değil olarak raporlandı.
 
-**Keşif betikleri** (hepsi depo dışı:
-`/tmp/claude-0/-home-claude-claude-kuran-okuma/f5b7e83c-1418-591d-bc93-87350bc863f4/scratchpad/kesif/`. Oturuma özgü dizin, silinebilir):
+**Keşif betikleri** (depoda: `notlar/denetim_okuma_sonu/kesif_evre0B/`, dal evre0-calisma; ilk yazıldıkları yer oturuma özgü scratch dizini):
 | Dosya | Ne bastı |
 |---|---|
 | `ortak.py` | yardımcı: `rapor()` eşitlik sayısı + std fark sayısı + ilk 15 fark adresi |
@@ -238,8 +239,6 @@ Eğilim: **(a)**. Tek metin, tek kural. Karışık kaynak aynı kayıtta tutars�
 fasila_tipi ve mukattaa ayrışmıyor. K-U2'de (b) seçilirse tatvîl harf sayılmaz. O durumda `harf` üzerindeki tatvîl etkisi kalkar. ى'nin düşmesi ise kalır.
 
 ## 9. Açık sorular
-1. rapor_evre0 C-A1'deki "`ritim_kod` üç biçimde aynı" cümlesi bu sürümle çelişiyor (§4 uyarı). Denetçi hangi uygulamayla ölçtü?
-2. Ritim kuralının 12:39 / 12:41 ana kol çıktısı eski veride hiç görülmeyen bir dizide (U+0640 U+0670) uzatma. K-U1 (a) seçilirse bu iki ayet "doğrulanmamış uzatma" bayrağı alsın mı?
-3. Keşif betikleri oturuma özgü scratch dizininde. Denetim için depoya (ör. `betikler/uretim/kesif/`) ya da arşive kopyalansın mı? Yönetici kararı.
-4. `onarim/11_harf_onarim.py` ve `README_ONARIM.md`'deki "harf tanımı geri çıkarılamadı" notu güncellensin mi? Belge düzeltmesi, Seviye 1 aday.
-5. `fHz_ort` adı (ortalama değil). Şema turunda (Evre 1) yeniden adlandırma önerilsin mi?
+1. Ritim kuralının 12:39 / 12:41 ana kol çıktısı eski veride hiç görülmeyen bir dizide (U+0640 U+0670) uzatma. K-U1 (a) seçilirse bu iki ayet "doğrulanmamış uzatma" bayrağı alsın mı?
+2. `onarim/11_harf_onarim.py` ve `README_ONARIM.md`'deki "harf tanımı geri çıkarılamadı" notu güncellensin mi? Belge düzeltmesi, Seviye 1 aday.
+3. `fHz_ort` adı (ortalama değil). Şema turunda (Evre 1) yeniden adlandırma önerilsin mi?
