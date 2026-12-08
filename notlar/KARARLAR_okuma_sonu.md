@@ -1639,3 +1639,8 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(d) `evre0-calisma` dalının `main`'e alınması — kullanıcı: "Evet, main'e al".** İçerik: Evre 0-B üretici betikler (`betikler/uretim/`, rapor, keşif betikleri),
       Evre 0-C i'râb tam taraması (`betikler/irab_tarama.py`, `tablolar/irab_tarama_oneri.json` — yalnız öneri, `morph_duzeltme`'ye işlenmedi), denetim `rapor_evre0_BC_2.md`
       (yeniden denetim bbae469: B GEÇER, C GEÇER). Temsilci Seviye 1 saydı, kullanıcı yokken `main`'e yazmayı kullanıcıya bıraktı. İleri sarma, 41 yeni dosya.
+
+88. **Kıraat listesinin çıkarım yolu (Seviye 2; md. 87b uygulaması) — kullanıcı: "Önce pilot: Saffât".** Bağlam: ketabonline 2878'den indirilen en-Neşr PDF'leri (ed-Dabbâ' / DKİ)
+    taranmış görüntü, metin katmanı yok; sayfa no = basılı sayfa no; 23:89 c. 2 s. 329'da doğrulandı (`KIRAAT_KAYNAK_PLANI.md` §9). Seçenekler: (a) önce pilot — sûre 37'nin
+    ferşi (c. 2 s. 356–361) taramadan iki okuyucu (metin tarihçi + denetçi) tarafından ayrı ayrı okunur, karşılaştırılır; kalan sûreler dijital metin bulununca · (b) bütün
+    ferş (c. 2 s. 206–404) taramadan · (c) dijital metin gelene kadar ertele. Çıktı taslak liste olarak girer; `tablolar/kiraat_bayrak.json` ancak kullanıcı onayıyla (plan §3.5).
