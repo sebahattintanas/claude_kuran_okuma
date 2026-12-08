@@ -1,5 +1,34 @@
 # Ön-kayıt — Aile 3 Aşama 1: T3 (Kasiski / periyot) testi, rasm-2 harf akışı, iki null (öz-vekil Markov-2 ∩ sûre içi sözcük karıştırma vekili)
 
+## Değişiklik günlüğü — sürüm 3.1 (32cd4397) → sürüm 3.2 (2026-12-08, kriptolog, Mercek Oturum 22)
+
+Girdiler: KARARLAR **md. 108** (b2fd5e50; Kart 11, kullanıcı: "(c) Aynı ya da katı periyot") · **md. 109** (caf2f37a; Kart 10, kullanıcı: "(b) Komşu tür korunarak") · md. 106, 107.
+Bu sürümde Kur'an verisi üzerinde hiçbir istatistik hesaplanmadı. `metin_taban.metin()` yalnız kart örneklerinin bayt denetimi için çağrıldı (§11.3 madde 22). **Kapı, güç ya da
+komşu sınıflı T3 ölçüm koşusu yapılmadı.** KARARLAR'a yazılmadı.
+
+**Bölüm 1 — md. 108 ve md. 109'un işlenmesi:**
+| Karar | Kullanıcı sözü | Ne yapıldı | Seçilmeyenler | Yer |
+|---|---|---|---|---|
+| md. 108 (AÇIK-11, Kart 11) | "(c) Aynı ya da katı periyot" | Karar kuralı tek anlamlı: iki null'da p ≤ α_T3 **ve** P*_M ile P*_S aynı ya da biri ötekinin katı. Kapı ölçütü (iii) yalnız bu biçimle (aynı ya da katı periyotlarda ortak yanlılık). §10 "geçmezse" cümlesine "iki karşılaştırmada ayırt edildi ama periyotlar ilişkisiz" durumu eklendi; §10.1'de bu durum "ayrılmıyor". Betik `KARAR_KESISIM = "kat_P"`. | "yalnız iki p" seçilmedi (md. 108); "iki p + aynı periyot" seçilmedi (md. 108) | §1, §6.4, §7.1, §8.1–8.3, §10, §10.1, betik |
+| md. 109 (AÇIK-10, Kart 10) | "(b) Komşu tür korunarak" | İkinci null = sûre içi, komşu sınıf korumalı karıştırma; §6.3'te bağlayıcı tanım bu alt bölüm, serbest kip maddeleri "seçilmedi" etiketli. Birim rasm-2 token (itiraz edilmedi). **Kapı 8 koşul**: sürüm 3.1'in 9. koşulu (D3v) ve ayetlendirme kuralı ana kapıdan çıktı; D3v yalnız K6 seçilirse K6'nın kol kapısı (düşerse yalnız K6 düşer). Kapı süresi ≈ 18 saat. Betik `KARAR_KARISTIRMA = "komsu_sinif"`. | "sûre içi serbest" seçilmedi (md. 109); "sûre içi, ayet son sözcüğü yerinde" seçilmedi (md. 109) | §1, §3.2, §6.3, §8.2, §8.3, §9.1, §10, betik |
+
+**Bölüm 2 — sonuçları (kriptolog; sonuç görülmeden):**
+| Konu | Ne yapıldı | Yer |
+|---|---|---|
+| K6 | md. 109 sonrası K6 kolun iki null'unun ikisinin de yerine geçer: Markov tarafı ayet ayet (boy + son 2 harf sabit); sözcük tarafı **ayet içi komşu sınıf + ayet son tokenı yerinde** (sürüm 2'deki "öteki tokenlar sûre içinde serbest" düştü: komşu uyumunu K6'da yeniden kaybettirirdi). K6 kol kapısı D3v. Matematikçi ve denetçi görmedi. | §8.2, §9.2, Kart 6 |
+| K5 / K7 parça kuralı | iki null kesim içi (çıkarılan ayetler arasındaki bitişik kesimler); sûre eşiği aynı; ayrı kapı yok. Kriptolog önerisi, görülmedi. | §9.2, Kart 6 |
+| Kollar ve P* | "kol geçti" = kolda `kat_P` kesişimi; kol P*'ları ana P*'la birlikte raporlanır, karar şartı değil. | §9.2 |
+| Kart 7 ara yol | "yalnız kapı heterojen koşulda düşerse önerilir" ifadesi §14 ile çelişiyordu (kapı sonrası tasarım değişikliği sapmadır) → düzeltildi. | Kart 7 |
+| (iii) yapısal not | `kat_P`'de P = 2, 12 periyotla; P = 3, 8 periyotla ilişkili (aritmetik). | §8.2, Kart 7 |
+| Tur 2 | Kart 10 ve 11 "karara bağlandı"; metinleri §17'den çıkarıldı (sürüm 3.1'de, git 32cd4397); kayıt satırları §17'de. | §15, §17 |
+| Tur 3 / 4 | Kart 4, 6, 7 md. 106–109 ışığında güncellendi ("md. 106–109 ne değiştirdi", maliyet, görüş satırları + "md. 109 sonrası görüş yok"); Kart 8 ve 9 kısaca. Kart 6'nın (b) seçeneği aynı kaldı; K6'sız yol kart dışı. | §17 |
+| Betik 3.2 | `KARAR_KESISIM`, `KARAR_KARISTIRMA` sabitleri; `KESISIM` / `KARISTIRMA` bunlara bağlı; `oz_sinama_3_2`; `--kuran` iletisi ve seçenek hata iletileri güncellendi. **Komut satırı varsayılanları değişmedi** (bayt eşit yeniden üretim); sürüm 3.1 dumanları ve komşu sınıf + `kat_P` dumanı bayt eşit (§16.2). | betik, §13, §16 |
+
+Betik sürüm 3.2 SHA256 `63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22`.
+
+---
+
+
 ## Değişiklik günlüğü — sürüm 3 (a0109cc6) → sürüm 3.1 (2026-12-08, kriptolog, Mercek Oturum 22)
 
 Girdiler: denetçi `notlar/denetim_okuma_sonu/rapor_aile3_asama1_3.md` (4dd50dde, KALIR; zorunlu Z-1…Z-5, önerilen Ö-1…Ö-3, §9 kart satırları, §10 ekip masası zayıf noktası) ·
@@ -198,15 +227,15 @@ Ayrıca: §13 madde 3'teki "karıştırılmış gerçek iskelet denemesi" sorusu
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 3.1, TASLAK (2026-12-08, kriptolog, Mercek Oturum 22). **DONDURULMADI.** Kur'an verisi üzerinde hiçbir T3 / T4 değeri,
-sıklık, otokorelasyon, entropi ya da p değeri hesaplanmadı (§11). Betik `betikler/aile3_t3.py` (sürüm 3.1) yalnız sentetik kipte çalışır; Kur'an kipi kapalıdır.
-md. 106 kararları (D_MIN = 1, iki null kesişimi, α_T3 = 0,05, md. 78 güç cümlesi aynen) ve md. 107 ("md. 28g aynen"; kapıya 8. koşul) işlendi.
-**İkinci karşılaştırmanın karıştırma kipi (AÇIK-10; sürüm 3'te komşu sınıf seçeneğiyle yeniden yazıldı) ve kesişimin biçimi (AÇIK-11) seçilmedi.**
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 28g · 53d · 58b · 58c · 71c · 71d · 71e · 71h · 72i · 72m · 72q · 77 · 77a · 78 · 79 (79a) · 83 · 83a · 83b · 86 · 89c · 90 · 91c · **106 (106a, 106b, 106c)** · **107**.
+**Durum:** SÜRÜM 3.2, TASLAK (2026-12-08, kriptolog, Mercek Oturum 22). **DONDURULMADI.** Kur'an verisi üzerinde hiçbir T3 / T4 değeri,
+sıklık, otokorelasyon, entropi ya da p değeri hesaplanmadı (§11). Betik `betikler/aile3_t3.py` (sürüm 3.2) yalnız sentetik kipte çalışır; Kur'an kipi kapalıdır.
+md. 106 kararları (D_MIN = 1, iki null kesişimi, α_T3 = 0,05, md. 78 güç cümlesi aynen), md. 107 ("md. 28g aynen"; kapıya 8. koşul), **md. 108** (kesişim: iki p + aynı ya da
+katı periyot, `kat_P`) ve **md. 109** (ikinci null: sûre içi, komşu sınıf korumalı karıştırma, `komsu_sinif`) işlendi. **Kapı 8 koşuldur** (§8.2).
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 28g · 53d · 58b · 58c · 71c · 71d · 71e · 71h · 72i · 72m · 72q · 77 · 77a · 78 · 79 (79a) · 83 · 83a · 83b · 86 · 89c · 90 · 91c · **106 (106a, 106b, 106c)** · **107** · **108** · **109**.
 **Kaynak belgeler:** `notlar/AILE3_ASAMA0_rapor.md` (§2.2 öz-vekil, §2.3, §4 K-A3-2, §5 N2 / N5, §6 körlük notu) · `notlar/KRIPTOLOG_TUR3_okuma_modelleri_ve_gizli_mesaj_testleri.md`
 (§2.1 T3, §2.8 program) · `notlar/AILE3_metin_tarihci_denetimi.md` · `betikler/aile3_t14_guc.py` (T3 kodu) · denetim `rapor_aile3_asama1_0.md`, `_1.md`, `_2.md`, `_3.md` · matematikçi kartı 1, 2, 3 ve 4 · biçim örneği `notlar/ONKAYIT_K3_H1k2.md`.
 **Öncelik kuralı:** Karar defteri bu metinden önce gelir. Bu metindeki her "eğilim" kriptoloğun önerisidir; kararı kullanıcı verir (§15).
-**Sıra:** §15 açık noktaları (kullanıcı; md. 91c; Tur 1 md. 106 ile, Kart 5 md. 107 ile kapandı; Tur 2'den Kart 10 ve 11, Tur 3–4 kaldı) → sürüm 4 (kararlar işlenir; kapı dilleri ve Kur'an kipi betiğe) → §8.2 kalibrasyon kapısı → §8.3 güç ölçümü →
+**Sıra:** §15 açık noktaları (kullanıcı; md. 91c; Tur 1 md. 106 ile, Tur 2 md. 107, 108, 109 ile kapandı; Tur 3–4 kaldı) → sürüm 4 (kararlar işlenir; kapı dilleri ve Kur'an kipi betiğe) → §8.2 kalibrasyon kapısı → §8.3 güç ölçümü →
 denetçi denetimi → betik tamamlanır (Kur'an kipi, parmak denetimi) → betik denetimi → **dondurma (Seviye 3)** → **T2'den sonra** tek gerçek koşu (Seviye 3; md. 71c).
 
 ---
@@ -216,8 +245,8 @@ denetçi denetimi → betik tamamlanır (Kur'an kipi, parmak denetimi) → betik
 **Soru:** Kur'an'ın rasm-2 harf akışında, sûre içinde, sabit bir periyotla (P = 2..25 harf) tekrarlayan ve metnin kendi yerel (2. derece Markov) yapısıyla
 açıklanamayan bir bileşen var mı? Bu, çok alfabeli (Vigenère tipi) bir şifrenin ya da kısa atlamalı eşit aralıklı bir gömmenin bırakacağı izdir (Aşama 0 §2, şema S1 / S2).
 
-- **Test:** yalnız **T3** (md. 78 (a)), **iki null'a karşı** (md. 106a): öz-vekil Markov-2 (§6.1–6.2) ve sûre içi sözcük karıştırma vekili (§6.3); karar kesişimdir,
-  iki null'da da p ≤ α_T3 (§6.4). Aşama 1 ailesinin tek hüküm taşıyan hücresi.
+- **Test:** yalnız **T3** (md. 78 (a)), **iki null'a karşı** (md. 106a): öz-vekil Markov-2 (§6.1–6.2) ve sûre içi, komşu sınıf korumalı sözcük karıştırma vekili (§6.3; md. 109);
+  karar kesişimdir: iki null'da da p ≤ α_T3 **ve** iki null'un P*'ı aynı ya da biri ötekinin katı (§6.4; md. 108). Aşama 1 ailesinin tek hüküm taşıyan hücresi.
 - **T4h / T4s:** md. 78 "betimleme" dedi. Bu taslak, T4'ün Aşama 3'teki (kontrol korpusu) test hâlini kör tutmak için **hiç hesaplanmamasını** önerir →
   **AÇIK-3** (Seviye 3, md. 78'in betimleme kısmından sapma). Karar verilene kadar betikte T4 yoktur.
 - **T3 tanımı:** d ≥ 1 (D_MIN = 1), md. 78'in onayladığı tanım aynen (md. 106a). Gecikme alt sınırı (D_MIN = 21) seçilmedi (md. 106a).
@@ -226,7 +255,7 @@ açıklanamayan bir bileşen var mı? Bu, çok alfabeli (Vigenère tipi) bir şi
 - **Kapsam dışı:** T15, T7 (Aşama 2), ELS (md. 71e, ayrı sıkı ön-kayıt), T1, T2-IC, T5, T12, T4 testi (Aşama 3), fâsıla sınıfı / `mora` / `harf3` dizilerinde
   spektral analiz (TUR3 §2.1'deki ayet düzeyi kol; bu ön-kayıtta YOK), "19" türü sayı araması (md. 71e: açılmaz).
 - **H0 = H0_M ∪ H0_S** (kesişim–birleşim; §6.4): sûre içi rasm-2 harf akışının T3 istatistiği ya aynı akışın kendi 2. derece Markov vekillerinin S'lerinden (H0_M)
-  ya da aynı sûrenin sözcüklerinin sûre içinde karıştırılmasıyla elde edilen vekillerin S'lerinden (H0_S) ayırt edilemez.
+  ya da aynı sûrenin sözcüklerinin sûre içinde, komşu sınıf çiftleri korunarak karıştırılmasıyla elde edilen vekillerin S'lerinden (H0_S; md. 109, tanım §6.3) ayırt edilemez.
 - **H1 (yön):** S iki karşılaştırmada da gözlenende büyüktür (S = max_P |z_P| iki yönlü bir sapmayı tek uçlu büyüklükle ölçer; p üst uçtan). İki yönlülük gerekli: S1 A_P'yi yükseltir, S2 düşürür (M3.5).
 
 ## §2 Aile, α ve payda (md. 58b, 71c, 71e, 106b)
@@ -275,7 +304,7 @@ md. 90: harf = rasm-2 token uzunluğu → T3'ün harf akışı md. 90 harf tanı
 | `betikler/aile3_t14_guc.py` (T3 kodu kaynağı) | 1e8b2cf0caa58e7e5ec548b32a6c65ad84cc1cd40e1275c9cad0059f75cd2a31 |
 | `ciktilar/aile3/t14_guc.json` (Aşama 0 güç tablosu) | 5765b7b0a06c76cd509140afebc3a982012d1968f6e19658cfd88abf84286ce9 |
 | `tablolar/nakarat_katmani.json` (§9.2 K5 için aday girdi) | e77b7c407f5dc31a16b55f17b23a5a9adbd177e1df075fbf02dd32572acbd1f2 |
-| `betikler/aile3_t3.py` (sürüm 3.1 iskelet; iki null, koşulamadı kuralı (tam eşitlikle), komşu sınıf seçeneği; dondurmada yeniden yazılır) | e52683d970d846133bbda0cb6af85dd53fbc30a2b24b9ecc0072c15c8b52c3cc |
+| `betikler/aile3_t3.py` (sürüm 3.2 iskelet; iki null, koşulamadı kuralı (tam eşitlikle), komşu sınıf kipi, karar sabitleri `KARAR_KESISIM` / `KARAR_KARISTIRMA` (md. 108 / 109); dondurmada yeniden yazılır) | 63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22 |
 | `notlar/ekip_masasi/aile3_asama1/matematikci_1_sentetik/mt_sentetik.py` (D3 / D3b / heterojen üreteçleri; kapı için kaynak) | 0d54603dbae5245fb54020c875f284632f4110f417860d2761fcada5bbfc992d |
 
 Gerçek kip, koşudan önce `metin_taban.akis_sha("ana","rasm2")` = abd31f92… eşitliğini ve yukarıdaki dosya SHA'larını denetler; tutmazsa durur.
@@ -287,7 +316,7 @@ Gerçek kip, koşudan önce `metin_taban.akis_sha("ana","rasm2")` = abd31f92… 
 | K2 dişli | 12:39 / 12:41 eski dişli biçim, rasm-2 | 29 | md. 83a ("eski dişli biçim duyarlılık kolu") | **koşulur (md. 83a gereği)** |
 | K3 ham | md. 79 ham kolu (düzeltmesiz `ar_saf`) | 29 | md. 79, 83 | açık → **AÇIK-5** (Seviye 2); eğilim koşulmaz |
 K3 ile ana arasındaki fark: 13 ilk ayette +25 harf (md. 83) ve 12:39 / 12:41'de −2 harf (diş; md. 86) → 322.581 + 25 − 2 = 322.604 (denetim B-3).
-Kollar ana kolla aynı tasarımı (birim, D_MIN = 1, iki null ve kesişim kuralı, AÇIK-10'da seçilen karıştırma kipi, B, tohum şeması) kullanır. K1 / K2 (ve koşulursa K3)
+Kollar ana kolla aynı tasarımı (birim, D_MIN = 1, iki null, kesişim kuralı `kat_P` (md. 108), komşu sınıf korumalı karıştırma (md. 109; sınıf kolun kendi sembolleriyle, §6.3), B, tohum şeması) kullanır. K1 / K2 (ve koşulursa K3)
 kesişim kararı "kırılgan" etiketini tetikler (md. 107; §2).
 
 ## §4 Birim, kesme ve sûre seçimi
@@ -348,7 +377,7 @@ kesişim kararı "kırılgan" etiketini tetikler (md. 107; §2).
   (basamak d = 2 → 3 arasında; matematikçi N3). Sözcük karıştırma vekili sûre başına harf sıklığını birebir koruduğundan basamağı vekillerinde de üretir, bu yanlılığa açık değildir →
   kesişimde etkisinin sınırlı kalması beklenir (öngörü, ölçülmedi). Heterojen kollar kapıya girer (§8.2).
   Mekkî / Medenî ya da fâsıla rejimi farkının gerçek büyüklüğü ölçülmedi (Kur'an'da ölçülmez; körlük).
-- **Model havuzu → AÇIK-6:** "tek model" (eğilim) · "sûre başına model" · "Markov-3". Sözcük null'u bu seçimden bağımsızdır.
+- **Model havuzu → AÇIK-6:** "tek model" (eğilim) · "sûre başına model" · "Markov-3". Sözcük null'u bu seçimden bağımsızdır (Kart 7; md. 108 / 109 ile ilişkisi kartta).
 
 ### 6.2 Markov vekil üretimi
 - Her sûre s için B vekil: gözlenen sûrenin ilk iki sembolünden başlar, model sembol üretir, boşluklar atılır, **ilk n_s harfe kesilir**. Vekil sûreler aynı eşik ve parça
@@ -364,29 +393,30 @@ kesişim kararı "kırılgan" etiketini tetikler (md. 107; §2).
   Markov vekili `[.., 93, dil, şema+1, ρ·1000+1, i+1 (, atlama), j+1]`, **sözcük vekili `[.., 95, dil, şema+1, ρ·1000+1, i+1 (, atlama), j+1]`** (sürüm 2); `S2_ELS_atlama` şema no 5.
   Kapı ve güç koşuları için kök bileşen **94** (matematikçinin 777 kökünden bağımsız; Ek B.4); alt bileşenleri §8.2 ve §8.3'te.
 
-### 6.3 İkinci null: sûre içi sözcük karıştırma vekili (md. 106a; tanım sürüm 2, seçenek (b) sürüm 3; sonuç görülmeden)
+### 6.3 İkinci null: sûre içi, komşu sınıf korumalı sözcük karıştırma vekili (md. 106a, md. 109; tanım sürüm 2, seçenek (b) sürüm 3; sonuç görülmeden)
 - **Karıştırma birimi: rasm-2 token** — ana akışın `aile3_taban.rasm2_tokenlar` tokenları (§3.1; md. 83, 83a, 83b, 86, 90). Token = akışta iki boşluk sembolü arasındaki harf
   dizisi. Bitişik yazılan önekler (و، ف، ب، ل، ال) ve ekli zamirler token'ın içindedir (ör. 33:35'te وَٱلْمُسْلِمَٰتِ tek token); md. 83b gereği بعدما tek token. **Token içi harf sırası korunur.**
   Morfoloji segmenti düzeyi (önekler ayrı birim) önerilmez ve kartta seçenek değildir: segment sınırları rasm-2 akışında yoktur, `veri/morph.txt` hattını harf akışına bağlar.
-  **Birim kullanıcıya sabit öneri olarak gider (Z-4; md. 106a notu "karıştırma birimi … yeni açık nokta"; md. 106b'deki "sabit öneri" emsali):** Kart 10'da "Birim (sabit öneri;
-  itiraz ederseniz ayrı kart): rasm-2 token" satırı; itiraz gelirse ayrı Seviye 3 kart.
-- **Kapsam ve kip (md. 106a lafzı "sûre içi") → AÇIK-10 (Seviye 3; Kart 10, sürüm 3'te yeniden yazıldı):** her sûrenin tokenları yalnız kendi sûresi içinde karıştırılır; sûreler arası
-  token geçişi yoktur. Seçenekler: **(a) sûre içi serbest** permütasyon · **(b) sûre içi, komşu sınıf korumalı** (aşağıda; matematikçi kartı 3 S4-1) · **(c) sûre içi, ayet son sözcüğü
-  yerinde**. "Ayet içi" sürüm 3'te kart dışına çıktı (kısa ayetlerde vekil gözlenene yapışır — öngörü, ölçülmedi — ve sözcükler arası uyumu çözmez); kullanıcı isterse ayrı kartla açılır.
-  Kriptolog eğilimi sürüm 3'te **(b)** (Kart 10). Aşağıdaki maddeler (a) için yazılmıştır; (b) ve (c)'de yalnız permütasyonun kümesi değişir (öteki her şey aynı).
+  **Birim sabit öneri olarak gitti ve itiraz edilmedi (md. 109: "Birim: rasm-2 token (sabit öneri, itiraz edilmedi)").**
+- **Kapsam ve kip — KARAR md. 109 (AÇIK-10, Kart 10; kullanıcı: "(b) Komşu tür korunarak"):** her sûrenin tokenları yalnız kendi sûresi içinde, **komşu sınıf çiftlerinin
+  sayıları korunarak** karıştırılır (tanım, algoritma, kesinlik aşağıda "Komşu sınıf korumalı karıştırma" alt bölümünde; bağlayıcı tanım odur). Sûreler arası token geçişi yoktur.
+  Betik sabiti `KARAR_KARISTIRMA = "komsu_sinif"`; kapı, güç ve Kur'an kipi yalnız bu kiple koşulur. Seçilmedi (md. 109): "(a) sûre içi serbest", "(c) sûre içi, ayet son sözcüğü
+  yerinde". Kart dışı kalan "ayet içi" ana null olarak açılmadı (K6'nın sözcük tarafında daraltılmış biçimiyle önerilir, §9.2). Betikte "serbest" yol yalnız sürüm 2 duman
+  çıktılarının bayt eşit yeniden üretimi için kalır (komut satırı varsayılanı bu yüzden değişmedi; §16.2). Aşağıdaki "Parçalar", "Harfsiz tokenlar", "İstatistik", "B ve tohum"
+  maddeleri seçilen kip için aynen geçerlidir; "Vekil (serbest)", "Kesinlik (serbest)" ve "Neyi taşır (serbest)" maddeleri seçilmeyen (a)'nın tanımıdır, karşılaştırma için kalır.
 - **Parçalar ve sınırlar:** parça = sûre; eşik ≥ 101 harf (104 sûre; §4, md. 106b) — Markov null'uyla aynı parça kümesi ve aynı c_d paydaları. 1:1 besmelesi sûre 1'in tokenlarıdır;
   öteki sûre başı besmeleleri akışta yoktur (§4). Hurûf-u mukattaa tokenları (ör. الٓمٓ) sıradan token gibi karıştırılır. Ayet sınırı akışta sembol değildir; "sûre içi serbest"te karıştırmada rol oynamaz.
 - **Harfsiz tokenlar:** akışta harf taşımayan token varsa permütasyona girer; düzgün permütasyonda yerleri harf akışının dağılımını değiştirmez (harfli tokenların göreli sırası
   yine düzgün permütasyondur). Betik bunu öz-sınamada boş token'la sınar (§16.2). md. 71d gereği ana akışta harfsiz token yoktur (atılır); kural sağlamlık içindir (Ö-4).
-- **Vekil:** sûre s'nin m_s tokenı için π ~ düzgün permütasyon (numpy `Generator.permutation(m_s)`); vekil harf akışı = tokenların π sırasıyla birleştirilmesi, boşluklar atılır.
-  Harf çok-kümesi, harf sayısı n_s ve token çok-kümesi gözlenenle **birebir aynıdır**; c_d paydaları Σ(n_s − d) gözlenenle aynıdır.
+- **Vekil (serbest; seçilmedi, md. 109):** sûre s'nin m_s tokenı için π ~ düzgün permütasyon (numpy `Generator.permutation(m_s)`); vekil harf akışı = tokenların π sırasıyla birleştirilmesi, boşluklar atılır.
+  Harf çok-kümesi, harf sayısı n_s ve token çok-kümesi gözlenenle **birebir aynıdır**; c_d paydaları Σ(n_s − d) gözlenenle aynıdır. (Bu üç eşitlik seçilen komşu sınıf kipinde de aynen tutar.)
 - **İstatistik:** aynı T3 (d ≥ 1, P = 2..25, DMAX 100, yerel taban ±3; §5.1) ve aynı gözlenen c_d. z_P bu null'un **kendi** B vekili + gözlenenle simetrik standartlaştırılır;
-  S_S = max_P |z_P^S|; p_S = (r_S + 1)/(B + 1), eşitlik gözlenen aleyhine (§5.2 madde 2). P*_S betimlemedir (AÇIK-11'de ek şart seçilirse karar şartına girer).
+  S_S = max_P |z_P^S|; p_S = (r_S + 1)/(B + 1), eşitlik gözlenen aleyhine (§5.2 madde 2). P*_S karar şartına girer (md. 108: P*_M ile aynı ya da katı; §6.4).
 - **B ve tohum:** gerçek koşu B = 999 (Markov null'uyla aynı). Tohum `numpy.random.default_rng([20261208, 32, kol, s])` (kol numaraları §6.2; s = sûre no 1..114, betikte
   `parca_no` ile geçirilir (Ö-3; §6.2); Markov akışı 31 ile çakışmaz; hiçbir bileşen 0 değil); sûrenin B permütasyonu bu tek akıştan sırayla çekilir. Sentetik kip `[.., 95, …]` (§6.2); kapı / güç kök 94 alt bileşenleri (§8.2, §8.3).
-- **Kesinlik:** Markov null'undan farklı olarak bu null bir **permütasyon testidir**: H0_S ("sûre içinde token sırası değiştirilebilir") altında gözlenen ve vekiller tam
+- **Kesinlik (serbest; seçilmedi, md. 109 — seçilen kipin kesinliği aşağıda):** Markov null'undan farklı olarak bu null bir **permütasyon testidir**: H0_S ("sûre içinde token sırası değiştirilebilir") altında gözlenen ve vekiller tam
   değiştirilebilir; simetrik standartlaştırma bunu bozmaz → p_S H0_S altında sonlu B'de de geçerlidir. Bu, H0_S'nin doğal dil için doğru olduğu anlamına gelmez (aşağıda).
-- **Neyi taşır / neyi taşımaz (seçenek (a)).** Taşır: sözcük içi bütün yapı (kök-kalıp şablonu, önek / sonek; md. 106a'nın amacı; 33:35'teki her sözcüğün kendi ال'si ve kendi
+- **Neyi taşır / neyi taşımaz (serbest; seçilmedi, md. 109).** Taşır: sözcük içi bütün yapı (kök-kalıp şablonu, önek / sonek; md. 106a'nın amacı; 33:35'teki her sözcüğün kendi ال'si ve kendi
   soneki), sûre başına harf ve sözcük sıklığı (sûreler arası heterojenlik; §6.1 bilinen sınır 2), sözcük boy dağılımı. Taşımaz: sözcükler arası bağımlılık (sıfat / isim uyumu;
   33:35'te **komşu sözcüklerin aynı ال ve aynı sonla dizilmesi** — sürüm 2'deki "33:35 türü biçimbilim taşınır" cümlesi bu yüzden yarım doğruydu (matematikçi kartı 3 S1.5);
   tamlama, "inna'llâha …" türü kalıp ifadeler, nakarat ayetlerinin iç sözcük sırası), ayet sonu kafiyesinin konumu (fâsıla; 91:1–3 türü), liste ayetlerinin paralel dizimi.
@@ -394,12 +424,14 @@ kesişim kararı "kırılgan" etiketini tetikler (md. 107; §2).
   gecikmede c_d'ye girer; (a)'nın vekilinde yoktur → sözcük null'u tek başına doğal dilde liberal olabilir. (2) Sentetik D3b'nin uyum mekanizması (izleyen sözcük `AL` önekini ve
   aynı soneki alır) tam olarak sözcükler arası bağımlılıktır; Markov-2 de taşımaz. Matematikçi (kart 3, S1.4) M1 çıktılarından (`d3.json`, `d3b.json`; yeni koşu değil) D3b − D3
   farkını ayrıştırdı: uyum payı d = 5, 6, 7, 8'de gözlenen c_d'yi Markov vekil ortalamasının +18,2 / +31,1 / +18,6 / +11,5 SS üstüne çıkarır; (a)'nın sözcük vekili bu komşuluğu
-  da yok eder → **(a) seçilirse kapının D3b'de, D3c'de (uyum 0,5) ve md. 107'nin 8. koşulunda düşmesi büyük olasılıkla beklenir** (kesişimin biçimi, AÇIK-11, bunu değiştirmez:
-  uyum tümseği iki null'a aynı yerde görünür). Kapı yine de karar verir; düşerse tasarım donmaz, kullanıcıya dönülür (md. 106a). (3) Fâsıla (91:1–3) ve nakarat iki null'u da
-  yükseltebilir; bunları ayırma işi K5 / K6'dır (AÇIK-4); (c) fâsıla payını ana null'a taşır.
+  da yok eder → (a) seçilseydi kapının D3b'de, D3c'de (uyum 0,5) ve md. 107'nin 8. koşulunda düşmesi büyük olasılıkla beklenirdi (kesişimin biçimi bunu değiştirmez: uyum tümseği
+  iki null'a aynı yerde görünür). **md. 109 ile seçilen komşu sınıf kipinde öngörü (matematikçi kart 4 S2.3, S4-1; ölçülmedi):** D3b'de (i) geçer, (iii) büyük olasılıkla düşer;
+  D3c ve 8. koşulda (iii) düşer, (i) sınırda; kesişim yanlış alarmı ≈ 0,06–0,07. Kapı yine de karar verir; düşerse tasarım donmaz, kullanıcıya dönülür (md. 106a, md. 109).
+  (3) Fâsıla (91:1–3) ve nakarat iki null'u da yükseltebilir (komşu sınıf kipi ayet sonlarını yerinde tutmaz; md. 109'da "ayet son sözcüğü yerinde" seçilmedi) → ikisinin de
+  ortak kör noktasıdır; ayırma işi K5 / K6'dır (AÇIK-4, Kart 6).
 
-#### Seçenek (b) — komşu sınıf korumalı karıştırma (tanım sürüm 3; sonuç görülmeden; AÇIK-10'da seçilmedi; matematikçi kartı 3 S4-1)
-- **Amaç:** sözcükler arası yazılı uyumun (komşu sözcüklerde aynı ال, aynı son harf) vekile taşınması; (a)'nın kesinliği korunarak.
+#### Komşu sınıf korumalı karıştırma — SEÇİLDİ (md. 109; tanım sürüm 3, düzeltmeler sürüm 3.1; sonuç görülmeden; matematikçi kartı 3 S4-1) — bağlayıcı tanım
+- **Amaç:** sözcükler arası yazılı uyumun (komşu sözcüklerde aynı ال, aynı son harf) vekile taşınması; serbest karıştırmanın kesinliği korunarak.
 - **Sınıf (önceden donmuş, yalnız token'ın kendi harflerinden, morfolojisiz):** sınıf = (ال_var, son_harf). **ال_var** ⇔ token ا ل ile başlar **ya da** tek harflik bir önek
   (و، ف، ب، ل) + ا ل ile başlar. **son_harf** = token'ın son harfi (28 rasm-2 harfinden biri). Harfsiz token ayrı sınıf (ana akışta yoktur; Ö-4). En çok 2 × 28 + 1 = 57 sınıf.
   Betik `token_sinifi` (kod: ال_var · 64 + son harf; harfsiz −1). Harf indisleri: Kur'an kipinde (sürüm 4) `aile3_taban` rasm-2 tip listesinden karakterle (ا، ل، و، ف، ب) kurulur;
@@ -424,35 +456,38 @@ kesişim kararı "kırılgan" etiketini tetikler (md. 107; §2).
   Öz-sınama (§16.2): 8 tokenlık bir dizide geçerli 432 dizilişin hepsi görüldü, geçersiz diziliş 0, 30 000 çekilişte ki-kare p = 0,0156 (önceden konan eşik 0,001); sürüm 3.1'de
   aynı dizide dört ek tohumla p 0,40 / 0,93 / 0,34 / 0,83 (denetçi Ö-1). Bağımsız sınamalar: denetçi (rapor 3 §4; altı dizi kaba kuvvetle, 2000 rastgele girdide 0 uyumsuzluk) ve
   matematikçi (kart 4 S1.3; 9 token, p = 0,19).
-- **Tohum:** (a) ile aynı akış ve aynı şema (`[20261208, 32, kol, s]`; sentetik 95; kapı alt 4; güç alt 15). Çekiliş sırası betikteki sıradır (Wilson → kenar sıraları →
+- **Tohum:** serbest kiple aynı akış ve aynı şema (`[20261208, 32, kol, s]`; sentetik 95; kapı alt 4; güç alt 15). Çekiliş sırası betikteki sıradır (Wilson → kenar sıraları →
   sınıf içi permütasyonlar) ve değiştirilmez; dondurmada betik SHA'sıyla donar.
-- **Taşır / taşımaz:** Taşır: (a)'nın taşıdıkları + komşu tokenlarda ال–ال ve son harf–son harf birlikteliği (D3b uyumunun ve 33:35 dizilişinin yazılı izi; sınıf sayısı kadar).
+- **Taşır / taşımaz:** Taşır: serbest kipin taşıdıkları + komşu tokenlarda ال–ال ve son harf–son harf birlikteliği (D3b uyumunun ve 33:35 dizilişinin yazılı izi; sınıf sayısı kadar).
   Taşımaz: sınıfa girmeyen uyum (yukarıdaki sınırlar), komşu olmayan sözcükler arası bağımlılık, tamlama / kalıp ifadelerin sözcük kimliği, fâsıla konumu, nakarat.
-- **Bedel (öngörü, ölçülmedi):** vekil gözlenene (a)'dakinden çok benzer → güç düşebilir; şifre izi sözcükler arası harf çiftlerinden geldiği ve karıştırma bunları yine bozduğu için
-  kaybın küçük olması beklenir (§8.3 ölçer). "Sûre içi" lafzına ek kısıt (md. 106a).
+- **Bedel (öngörü, ölçülmedi):** vekil gözlenene serbest kiptekinden çok benzer → güç düşebilir; şifre izi sözcükler arası harf çiftlerinden geldiği ve karıştırma bunları yine bozduğu için
+  kaybın küçük olması beklenir (§8.3 ölçer). "Sûre içi" lafzına ek kısıt (md. 106a); kullanıcı md. 109'da bu kısıtı seçti.
 - **Maliyet:** karıştırma fonksiyonu 6000 tokenlık bir dizide vekil başına ≈ 4,5 ms (yalnız fonksiyon süresi; T3 koşusu değil). Bütün tekrar daha yavaştır (sentetik metin ≈ 10 kat
   token taşır): denetçi duman ölçümü (rapor 3 §4; D2, ρ = 0, R = 2, B = 99, `--kenar-sabit`, metin üretimi dahil, 2 çekirdekli makine) sözcük null'u serbest ≈ 2,7 sn / tekrar,
   komşu sınıf ≈ 10,2 sn; iki null komşu sınıf ≈ 15,9 sn (serbestte ≈ 10,3) → kapı 8 × 500 tekrar (a) ≈ 11 saat, (b) **≈ 18 saat (≈ 1,5 kat)**. Sürüm 3'teki "(a) ile aynı
   mertebede" yanlıştı (Z-1).
-- **Sentetik kenar tokenları (S4-3; (a), (b), (c) için ortak öneri, V-6):** sentetik parçalar harf konumundan kesildiği için ilk / son token yarım olabilir; kapı ve güç koşularında
+- **Sentetik kenar tokenları (S4-3; seçilen kipte, V-6 ile onaya):** sentetik parçalar harf konumundan kesildiği için ilk / son token yarım olabilir; kapı ve güç koşularında
   parçanın **ilk ve son tokenı yerinde sabit** kalır, karıştırma iç tokenlarda yapılır (betik `--kenar-sabit`; (b)'de iç tokenların komşu çiftleri korunur, kenar–iç çiftleri de
   korunur çünkü iç dizinin ilk ve son sınıfı korunur). Kur'an kipinde kullanılmaz (sûre tokenları bütün).
 
 ### 6.4 Kesişim kuralı (md. 106a; α ve B ilişkisi)
-- **Karar:** "desteklendi" ⇔ **q · (r_M + 1) ≤ B_M + 1 ve q · (r_S + 1) ≤ B_S + 1** [+ AÇIK-11 ek şartı]. Kesir kuralı her null'da ayrı, aynı q ile (md. 106b: q = 20,
+- **Karar (md. 106a + md. 108):** "desteklendi" ⇔ **q · (r_M + 1) ≤ B_M + 1 ve q · (r_S + 1) ≤ B_S + 1 ve (P*_M mod P*_S = 0 ya da P*_S mod P*_M = 0)**. Kesir kuralı her null'da ayrı, aynı q ile (md. 106b: q = 20,
   α_T3 = 0,05). B_M = B_S = 999 → r_M ≤ 49 ve r_S ≤ 49. Kapı / güç B = 99 → her ikisinde r ≤ 4 (ulaşılabilir boyut α* = 5/100 = 0,05; §7.2). Betik `karar_kesisim`.
 - **α bölünmez:** kesişim–birleşim testidir (H0 = H0_M ∪ H0_S; ret ancak ikisi de reddedince). H0_M doğruysa ret olasılığı ≤ P(p_M ≤ α_T3) ≤ α_T3; H0_S doğruysa
   ≤ P(p_S ≤ α_T3) ≤ α_T3 → boyut ≤ α_T3. Düzeltme gerekmez, ek test sayılmaz (§2); iki p'nin bağımsızlığı gerekmez (aynı gözlenen c_d'yi kullanırlar). Sınır, her null'un
   kendi H0'ı altındaki geçerliliğine dayanır: Markov null'u yaklaşık (parametrik bootstrap, §6.2), sözcük null'u kesin (permütasyon, §6.3). Doğal metin iki H0'ı da sağlamayabilir;
   asıl kalibrasyon kanıtı kapıdır (§8.2).
-- **Tek p:** p_∩ = max(p_M, p_S) raporlanır ("yalnız iki p" kuralında karar p_∩ ≤ α_T3 ile aynıdır). Etki: S_M, S_S, P*_M, P*_S ve z işaretleri.
+- **Tek p:** p_∩ = max(p_M, p_S) raporlanır. md. 108 kuralında karar "p_∩ ≤ α_T3 **ve** P*'lar aynı ya da katı"dır (p_∩ ≤ α_T3 tek başına yetmez). Etki: S_M, S_S, P*_M, P*_S ve z işaretleri.
 - **Tek null sonuçları:** yalnız bir null'da p ≤ α_T3 hüküm değildir, etiket doğurmaz; betimleme başlığında "Markov-2 vekiline göre …" / "sözcük karıştırmaya göre …" diye raporlanır.
-- **Kesişimin biçimi → AÇIK-11 (Seviye 3):** "yalnız iki p" (md. 106a lafzı) · "iki p + aynı P*" (P*_M = P*_S) · "iki p + aynı ya da katı P*" (biri ötekini böler).
-  Ek şartlar ret bölgesini yalnız daraltır → boyut ≤ α_T3 korunur (iki H0'dan biri doğruysa), güç düşebilir. Karşılaştırma için (yapısal aritmetik): P = 2..25'ten
+  İki null'da p ≤ α_T3 olup P*'lar aynı ya da katı değilse hüküm "desteklenmedi"dir (md. 108); betimlemede "iki karşılaştırmada ayırt edildi, en belirgin periyotlar ilişkisiz" diye yazılır, etiket doğurmaz.
+- **Kesişimin biçimi — KARAR md. 108 (AÇIK-11, Kart 11; kullanıcı: "(c) Aynı ya da katı periyot"):** "iki p + aynı ya da katı P*" (biri ötekini böler; P*_M = P*_S dahil).
+  Betik sabiti `KARAR_KESISIM = "kat_P"` (`karar_kesisim(…, "kat_P")`); kapı, güç ve Kur'an kipi yalnız bu biçimle koşulur. Seçilmedi (md. 108): "yalnız iki p" (md. 106a lafzı),
+  "iki p + aynı P*". Betikte öteki iki biçim yalnız yeniden üretim ve öz-sınama için kalır. Ek şart ret bölgesini yalnız daraltır → boyut ≤ α_T3 korunur (iki H0'dan biri doğruysa), güç düşebilir. Karşılaştırma için (yapısal aritmetik): P = 2..25'ten
   **birbirinden bağımsız ve düzgün dağılan** iki P'nin aynı olma olasılığı 0,042, aynı ya da katı olma olasılığı 0,174 (Ö-5). Aynı gözlenen c_d'den çıkan P*_M ve P*_S bağımsız ve
   düzgün değildir (null altında P* küçük periyotlara çekilir, §6.1; P ile 2P ortak terim taşır) → gerçek çakışma oranı farklıdır; 0,174 bir yanlış alarm koruma oranı olarak
   okunmaz (matematikçi kart 3 S3). "Katı" ilişkisi geçişli değildir: 7'nin katları 14 ve 21 birbirinin katı değildir (Z-1). Ek şart iki karşılaştırmanın **ortak** kör noktasını
-  (uyum, kafiye, nakarat) ayırmaz: orada P*'lar zaten aynı yere düşer. Betik üç biçimi de taşır (`iki_p`, `ayni_P`, `kat_P`); seçilen biçim kapıdan önce sabitlenir.
+  (uyum, kafiye, nakarat) ayırmaz: orada P*'lar zaten aynı yere düşer. md. 108 kaydındaki sınırlar (kartta söylendi): yanlış alarm ≤ 0,05 yalnız iki karşılaştırmadan biri doğruysa;
+  ek şart ortak kör noktaları ayırmaz; 14 / 21 gibi birbirinin katı olmayan iki katı kaçırabilir. Eşitlik durumunda P* = en küçük argmax (numpy `argmax`; betik `_ozet`).
 - **Boyut güvencesinin koşulu (matematikçi S1.2, S4-4):** "≤ α_T3" yalnız H0_M ya da H0_S'den **biri doğruysa** geçerlidir. Arapça için ikisi de büyük olasılıkla yanlıştır
   (H0_M'yi biçimbilim, H0_S'yi sözcükler arası bağımlılık bozar); ikisi birlikte yanılırsa sınır yoktur, yalnız sentetik kapı sınar. Bu koşul §10 sonuç cümlesinin yanında basılır.
 
@@ -460,7 +495,7 @@ kesişim kararı "kırılgan" etiketini tetikler (md. 107; §2).
 
 ### 7.1 Eşik
 - Aşama 1 ailesi α = 0,05 (md. 58b, md. 106b); aile tek test içerir → **α_T3 = 0,05, q = 20**. Seçilmedi (md. 106b): "α harcama" (q = 40), "payda = program" (q = 180).
-- Karar tam sayı aritmetiğiyle, **her null'da ayrı**: p ≤ α_T3 ⇔ **(r + 1) · q ≤ B + 1** (betik `karar(r, B, q)`; M4); hüküm iki null'un kesişimi (§6.4, betik `karar_kesisim`).
+- Karar tam sayı aritmetiğiyle, **her null'da ayrı**: p ≤ α_T3 ⇔ **(r + 1) · q ≤ B + 1** (betik `karar(r, B, q)`; M4); hüküm iki null'un kesişimi + aynı ya da katı P* (§6.4; md. 108; betik `karar_kesisim(…, "kat_P")`).
   Tek yönlü (üst uç). Etki: S_M, S_S, P*_M, P*_S, z işaretleri, gözlenenin iki vekil dağılımındaki yüzdeliği; "anlamlı" kelimesi tek başına kullanılmaz.
 
 ### 7.2 B, q ve karar eşiği (p tabanı 1/(B + 1))
@@ -486,17 +521,18 @@ Not: Aşama 0 güçleri B = 19, α = 0,05, D_MIN = 1, tek metinde ve **tek null*
 
 ### 8.1 Güç eşiği (denetim N5, D-8; matematikçi M6)
 **Köken etiketi:** 0,80 değeri Aşama 0 güç tablosu görüldükten **sonra** seçildi (md. 78: "aranırken bulundu"). Burada yalnız §8.3 ölçümüne göre önceden konuyor.
-Bir şema × oran hücresi için "**T3'ün null sonucu bunu dışlar**" denebilmesi için: §8.3 ölçümünde, seçilen tasarımla (birim, eşik, D_MIN = 1, iki null ve AÇIK-11'de seçilen
-kesişim biçimi, AÇIK-10'da seçilen karıştırma kipi, α_T3 = 0,05, B_güç = 99), **kesişim kararının** gücü için, **güç dillerinin
+Bir şema × oran hücresi için "**T3'ün null sonucu bunu dışlar**" denebilmesi için: §8.3 ölçümünde, seçilen tasarımla (birim, eşik, D_MIN = 1, iki null, kesişim biçimi
+`kat_P` (md. 108), karıştırma kipi `komsu_sinif` (md. 109), α_T3 = 0,05, B_güç = 99), **kesişim kararının** gücü için, **güç dillerinin
 hepsinde** (D1, D2, D3) güç için **tek yönlü %95 Clopper–Pearson alt sınırı ≥ 0,80**; R = 200 → **≥ 170 / 200 başarı** (170 / 200'ün alt sınırı 0,802; 169 / 200'ün 0,797).
 Biri tutmazsa hücre "bilgisiz". B_güç < gerçek koşu B'si olduğundan ölçülen güç **tutucu kestirimdir** (§7.2) ve böyle raporlanır. Her null'un tek başına gücü betimlemedir.
 md. 106c gereği bu kural güç cümlesini değiştirmez; §8.5 tablosunu ve §8.4 çelişki notunu doldurur.
 Bu kural §8.3 çıktısı görüldükten sonra değiştirilemez (değişirse sapma, §14).
 
-### 8.2 Kalibrasyon kapısı (önceden; md. 106a ile iki null kesişimi için yeniden yazıldı, md. 107 ile 8. koşul; sonuç görülmeden, kapı koşusu yapılmadan)
-**Ne sınanır:** §6.4 kesişim kararı, AÇIK-11'de seçilen biçimle ve AÇIK-10'da seçilen karıştırma kipiyle; D_MIN = 1, q = 20. Tek null'ların kalibrasyonu kapı kararına
-girmez, betimleme olarak raporlanır (Markov null'unun D3 / D3b'de tek başına yanılması md. 106a'nın gerekçesidir ve beklenir). **Kapı bağlayıcıdır.** AÇIK-10 ve AÇIK-11
-seçilmeden kapı koşulmaz.
+### 8.2 Kalibrasyon kapısı (önceden; md. 106a ile iki null kesişimi için yeniden yazıldı, md. 107 ile 8. koşul, md. 108 / 109 ile biçim ve kip; sonuç görülmeden, kapı koşusu yapılmadan)
+**Ne sınanır:** §6.4 kesişim kararı, `kat_P` biçimiyle (md. 108) ve `komsu_sinif` karıştırma kipiyle (md. 109); D_MIN = 1, q = 20. Tek null'ların kalibrasyonu kapı kararına
+girmez, betimleme olarak raporlanır (Markov null'unun D3 / D3b'de tek başına yanılması md. 106a'nın gerekçesidir ve beklenir). **Kapı bağlayıcıdır.** AÇIK-10 (md. 109) ve
+AÇIK-11 (md. 108) seçildi; kapı yalnız bu kip ve biçimle koşulur (betik sabitleri `KARAR_KARISTIRMA`, `KARAR_KESISIM`; sürüm 4 kapı kodu bunları komut satırından değil sabitten alır).
+**Kapı 8 koşuldur** (aşağıdaki tablo); başka koşul eklenmez.
 **Kapı koşulları (hepsi sentetik; Kur'an'dan eğitilmez; parça boyları sentetik, V-4):**
 | k | Koşul | Kaynak | Ne zaman |
 |---|---|---|---|
@@ -508,12 +544,14 @@ seçilmeden kapı koşulmaz.
 | 6 | heterojen D2, γ = 0,15 | `het_metinler` | her zaman |
 | 7 | heterojen D2, γ = 0,3 | `het_metinler` | her zaman |
 | 8 | D3c iskelet izdüşümü | aşağıda (sürüm 3) | **her zaman (md. 107)** |
-| 9 | D3v (ayetli, kafiyeli D3c) | aşağıda | AÇIK-10'da "ayet son sözcüğü yerinde" seçilirse, ya da AÇIK-4'te K6 seçilirse |
+
+Sürüm 3.1'deki 9. satır (D3v) ana kapıdan çıktı: "ayet son sözcüğü yerinde" seçilmedi (md. 109). D3v yalnız Kart 6'da K6 seçilirse **K6'nın kendi kol kapısıdır** (aşağıda "K6 kol kapısı";
+ana kapının koşulu değildir, düşerse yalnız K6 düşer).
 **Sözcük null'u sentetik dillerde:** token = iki boşluk arası harf dizisi; sentetik parça başları / sonları harf konumundan kesildiği için ilk / son token yarım olabilir (yarım token
 da token sayılır; Kur'an'da sûre tokenları bütündür). **Kenar tokenları (sürüm 3, matematikçi S4-3; V-6 ile onaya):** kapıda ve güç ölçümünde parçanın ilk ve son tokenı yerinde
-sabit kalır (betik `--kenar-sabit`), karıştırma iç tokenlarda yapılır; böylece H0_S yarım token yüzünden bozulmaz. **Ayetli kapsam:** AÇIK-10'da "ayet son sözcüğü yerinde" seçilirse
-ayetsiz diller (1–8) bu kapsamla koşulamaz; o durumda 1–8'in hepsi D3v'deki ayet bölütleme kuralıyla (kafiyesiz) ayetlendirilerek koşulur ve D3v (kafiyeli) 9. koşul olur.
-**Komşu sınıf kipi (AÇIK-10 (b) seçilirse):** koşul kümesi değişmez (ayetsiz); sınıf tanımı §6.3; sentetik harf indisleri `mt_sentetik.py` satır 48.
+sabit kalır (betik `--kenar-sabit`), karıştırma iç tokenlarda yapılır; böylece H0_S yarım token yüzünden bozulmaz. Ayetli kapsam gerekmez ("ayet son sözcüğü yerinde" seçilmedi, md. 109;
+sürüm 3.1'deki ayetlendirme kuralı düştü).
+**Komşu sınıf kipi (md. 109):** koşul kümesi ayetsiz 8 koşuldur; sınıf tanımı §6.3; sentetik harf indisleri `mt_sentetik.py` satır 48.
 **D3c tanımı (sürüm 1.1; değişmedi):** D3 sınıfı, şu değişikliklerle — kök sayısı 2000; işlev sözcüğü oranı 0,25; KALIP ağırlıkları D3'teki sıranın tersi
 (13 kalıp aynı, ağırlık listesi ters çevrilir, toplam 1'e normalize); ÖNEK = ("",0,40) ("AL",0,30) ("W",0,12) ("WAL",0,08) ("F",0,04) ("B",0,03) ("L",0,03);
 SONEK = ("",0,45) ("WN",0,10) ("YN",0,10) ("H",0,08) ("A",0,07) ("HM",0,06) ("T",0,06) ("NA",0,04) ("K",0,02) ("WA",0,02); D3b'deki uyum mekanizması olasılık 0,5 ile.
@@ -530,12 +568,15 @@ indis 11–27 `tablolar/aile3_donusum.json` `rasm2_alfabe` sırasında bu 11 har
 (3) **Arapça harf → iskelet sınıfı:** aynı dosyanın `iskelet` alanı (md. 77a, konumlu 18 sınıf): `sabit` tablosu; `konuma_bagli` harfler (ن، ي، ق) token'ın son harfiyse
 `sozcuk_sonu`, değilse `sozcuk_ici` (`sozcuk_sonu_tanimi`: rasm-2 token'ının son harfi). Token = iki boşluk arası; yarım son token'ın son harfi akışta göründüğü gibi "sözcük sonu"
 sayılır. Boşluk 19. sembol. Eşleme D3c üretildikten sonra, token sınırları değişmeden uygulanır (konum token içi olduğundan izdüşüm ile karıştırmanın sırası sonucu değiştirmez).
-(4) **Null'lar:** 19 sembollü Markov-2 (K1 ile aynı model kuralı; vekil tohumu alt 3) ve izdüşüm akışında aynı token sınırlarıyla sözcük karıştırma (AÇIK-10'da seçilen kip; komşu sınıf
-kipinde sınıf kolun kendi sembolleriyle, §6.3; vekil tohumu alt 4; kenar tokenları sabit).
-**Öngörü (matematikçi kart 3 S1.4; ölçülmedi):** 8. koşul D3c'nin uyumunu taşır (ا ve ل iskelette ayrı sınıflardır, sonekler kısmen) → AÇIK-10'da (a) "sûre içi serbest" seçilirse
-büyük olasılıkla düşer; düşerse md. 107'nin etiketi kalibrasyonu gösterilmemiş bir kola bağlanmış olur — bu durum kapı raporunda kullanıcıya ayrıca yazılır.
-**D3v (k = 9):** D3c + ayet bölütleme (ayet harf boyu log-normal, medyan 60, log-SS 0,6, en az 8) + parça başına bir kafiye soneki (WN ya da YN, 0,5 / 0,5) ayetin son sözcüğüne
-0,8 olasılıkla eklenir. K6 null'ları D3v'de kapıdan geçmezse K6 kullanılmaz.
+(4) **Null'lar:** 19 sembollü Markov-2 (K1 ile aynı model kuralı; vekil tohumu alt 3) ve izdüşüm akışında aynı token sınırlarıyla komşu sınıf korumalı sözcük karıştırma (md. 109;
+sınıf kolun kendi sembolleriyle, §6.3; vekil tohumu alt 4; kenar tokenları sabit); karar `kat_P` (md. 108).
+**Öngörü (matematikçi kart 3 S1.4, kart 4 S2.3 / S4-1; ölçülmedi):** 8. koşul D3c'nin uyumunu taşır (ا ve ل iskelette ayrı sınıflardır, sonekler kısmen). Serbest karıştırmayla
+büyük olasılıkla düşerdi; md. 109'un komşu sınıf kipinde (iii) büyük olasılıkla düşer, (i) sınırdadır. Düşerse md. 107'nin etiketi kalibrasyonu gösterilmemiş bir kola bağlanmış olur —
+bu durum kapı raporunda kullanıcıya ayrıca yazılır.
+**K6 kol kapısı — D3v (yalnız Kart 6'da K6 seçilirse; ana kapının koşulu değil; sürüm 3.2):** D3c + ayet bölütleme (ayet harf boyu log-normal, medyan 60, log-SS 0,6, en az 8) +
+parça başına bir kafiye soneki (WN ya da YN, 0,5 / 0,5) ayetin son sözcüğüne 0,8 olasılıkla eklenir. Sınanan: K6'nın iki null'u (§9.2; ayet ayet Markov-2, ayet içi komşu sınıf
+karıştırma + ayet son tokenı yerinde) `kat_P` kesişimiyle; R0 = 500, B = 99, ölçütler (i)–(iii) aynen; tohum `[.., 94, 9, alt, …]` (alt 1–4 yukarıdaki gibi, alt 5 ayet bölütleme).
+Düşerse **yalnız K6 düşer** (tablo K5 + K7 ile kurulur, §9.2); ana kapı ve ana hüküm etkilenmez. Şansla düşme ≈ %1,1 (tek koşul).
 **Kapı tohum şeması (sürüm 2; sonuç görülmeden):** `default_rng([20261208, 94, k, alt, …])`, k = koşul no (tablo), tekrar i = 0..R0−1, parça j:
 alt 1 metin `[.., 94, k, 1, i+1]` · alt 2 parça boyu `[.., 94, k, 2, i+1]` · alt 3 Markov vekili `[.., 94, k, 3, i+1, j+1]` · alt 4 sözcük vekili `[.., 94, k, 4, i+1, j+1]` ·
 alt 5 ayet bölütleme (yalnız ayetli koşullar) `[.., 94, k, 5, i+1]`. Dil örneği `[.., 94, dil_no, 1000]` (yukarıda; son bileşen 1000 alt 1–5 ile çakışmaz). k = 8 metni kendi
@@ -547,10 +588,11 @@ tohumuyla üretilen D3c metninin izdüşümüdür (dil örneği D3c'ninki, dil_n
 - **(ii) p_∩ = max(p_M, p_S) ortalaması ≥ 0,468** (0,5 − 2,5 · 0,289 / √500; sürüm 1.1 eşiği). Null altında iki null'dan biri geçerliyse p_∩ o null'un p'sinden
   stokastik olarak büyüktür → E[p_∩] ≥ (B + 2)/(2(B + 1)) = 0,505 (B = 99). Ölçüt tek yönlüdür (liberalliği yakalar). **Okuma notu (denetçi rapor 2 §4):** max ile (ii) gevşektir;
   iki null birlikte liberal olsa bile ortalama 0,468'in üstünde kalabilir. Kesişimin liberalliğini fiilen ölçen ölçüt (i)'dir; (ii) kapı raporunda "tek null'dakinden zayıf" diye okunur.
-- **(iii) Ortak yanlılık yok.** Her null X ∈ {M, S} ve her P için m_P^X = R0 tekrarda ortalama z_P^X; "yanlı" ⇔ |m_P^X| > **0,179** (= 4 / √500). Kapı düşer ⇔
-  AÇIK-11 biçimine göre ortak yanlılık var: "yalnız iki p" → herhangi bir P'de Markov yanlı **ve** herhangi bir P′'de sözcük null'u yanlı; "iki p + aynı P*" → aynı P'de ikisi de
-  yanlı; "iki p + aynı ya da katı P*" → P ile P′ aynı ya da biri ötekinin katı iken ikisi de yanlı. Gerekçe: kesişim ancak iki null'un yanlılıkları karar kuralının
-  birleştirebileceği yerde buluşursa liberal olur.
+- **(iii) Ortak yanlılık yok.** Her null X ∈ {M, S} ve her P için m_P^X = R0 tekrarda ortalama z_P^X; "yanlı" ⇔ |m_P^X| > **0,179** (= 4 / √500). **Kapı düşer ⇔ (md. 108
+  biçimi) bir P'de Markov null'u yanlı ve P ile aynı ya da biri ötekinin katı olan bir P′'de sözcük null'u yanlı** (P = P′ dahil). Gerekçe: kesişim ancak iki null'un yanlılıkları
+  karar kuralının birleştirebileceği yerde buluşursa liberal olur. Seçilmeyen biçimlerin (iii) tanımları ("yalnız iki p": herhangi P ve P′; "aynı P*": aynı P) düştü (md. 108).
+  Yapısal not (aritmetik, sonuç görülmeden): `kat_P`'de küçük periyotlar çok periyotla ilişkilidir — P = 2, 2–25'te 12 periyotla (bütün çiftler), P = 3 sekiz periyotla ilişkili;
+  Markov null'u P = 2–3'te yanlıysa (iii) "yalnız iki p" biçimine yaklaşır.
 **Koşulamayan tekrarlar (sürüm 3, Z-3; §7.3):** bir tekrarda iki null'dan birinde ss_P = 0 / sonlu olmayan değer çıkarsa o tekrarın kesişim kararı None'dır: **red sayılmaz**, ayrıca
 sayılır ve raporlanır. Ölçüt (i)'nin paydası R0 = 500 kalır (koşulamayan tekrar "red değil" sayıldığı için bu kapıyı kolaylaştırır) → bu yüzden **bir koşulda koşulamayan tekrar
 sayısı > 5 (%1) ise o koşul düşmüş sayılır** (kullanıcıya dönülür). Ölçüt (ii) ve (iii) koşulabilen tekrarlar üzerinden hesaplanır (payda ve sayı yazılır). Beklenti: sentetik
@@ -561,19 +603,20 @@ kart 4 S4-2):** aynı koşulun (i) kesişim oranı Clopper–Pearson %95 aralı�
 `matematikci_1_sentetik/d3.json`, `d3b.json`'dan sürüm 4'te, kapıdan önce hesaplanıp SHA'sıyla buraya yazılır) korelasyonu. Ölçütler ve eşikler değişmez.
 **Kapı çıktısı alanları (denetçi rapor 3 Ö-3):** kapı çıktısı her koşulda `karistirma` ve `kenar_sabit` alanlarını **zorunlu** yazar (sürüm 4 kapı kodu); karıştırma kipi tohum
 bileşeni değildir (yalnız biri seçilir), parmak izine (`KARISTIRMA`) girer.
-**Ölçüt (iii) eşiği kapıdan önce açıkça onaya gider (denetçi rapor 3 §10; Kart 9 V-9):** 0,179 yanlış alarmı ≈ 0,001 kaydıran yanlılıkları da yakalar; Kart 10'da (b) seçilirse
-kapının (iii)'te düşmesi büyük olasılıkla beklenir (matematikçi kart 4 S2.3; öngörü, ölçülmedi). Eşik sonuç görülmeden kondu; kapıdan sonra gevşetilmesi sapmadır (§14).
-**Şansla düşme:** doğru kalibre bir kesişimde koşul başına ≤ ≈ %1,1 ((i) ≤ 0,77 % — boyut 0,05'in altındaysa daha az; (ii) ≲ %0,2; (iii) ≲ %0,15) → md. 107 ile koşul sayısı
-en az 8: **8 koşulda ≈ %8,7; 9 koşulda ≈ %9,7** (bağımsızlıkla, 1 − 0,9887^k; birleşim sınırıyla %9,0 / %10,1; denetçi Ö-2, matematikçi S4-5). (7 koşul artık yok: ≈ %7,6.)
+**Ölçüt (iii) eşiği kapıdan önce açıkça onaya gider (denetçi rapor 3 §10; Kart 9 V-9; md. 109 kaydı):** 0,179 yanlış alarmı ≈ 0,001 kaydıran yanlılıkları da yakalar; md. 109 ile
+komşu sınıf kipi seçildiği için kapının (iii)'te düşmesi büyük olasılıkla beklenir (matematikçi kart 4 S2.3; öngörü, ölçülmedi; kullanıcıya Kart 10'da söylendi). Eşik sonuç görülmeden kondu; kapıdan sonra gevşetilmesi sapmadır (§14).
+**Şansla düşme:** doğru kalibre bir kesişimde koşul başına ≤ ≈ %1,1 ((i) ≤ 0,77 % — boyut 0,05'in altındaysa daha az; (ii) ≲ %0,2; (iii) ≲ %0,15) → kapı 8 koşul
+(md. 107, md. 109): **≈ %8,7** (bağımsızlıkla, 1 − 0,9887⁸; birleşim sınırıyla %9,0; denetçi Ö-2, matematikçi S4-5). (iii)'ün koşul başı payı tek null'un şansla aşmasıdır
+(matematikçi kart 3 S2: 24 P'de ≈ %0,15); `kat_P` ortak yanlılık şartı bunu yalnız azaltır. K6 kol kapısı ayrı sayılır (§9.2).
 **Sürüm 1.1'den kalan, değişmeyen:** %99 üst sınır kuralı (7 koşulda %95 ile yalnız şansla en az bir düşme ≈ %30 olurdu), R0 = 500, D3c (matematikçinin Ek B.4 şartı:
 kapı en az bir bağımsız şablon varyantıyla sınanır), ölçüt (ii) eşiği. Sürüm 1.1'in "seçilen D_MIN ile" ifadesi md. 106a ile "D_MIN = 1, iki null" oldu.
-**Kapı düşerse:** tasarım donmaz; hangi koşul ve ölçütün düştüğü ve betimleme satırları yazılır, kullanıcıya dönülür (md. 72m emsali; md. 106a). Yeni tohumla yeniden koşmak
-**yasak** (çatal). Kapı sonucu görüldükten sonra AÇIK-10 / AÇIK-11 seçimi, koşul kümesi ya da ölçütler değiştirilirse sapmadır (§14).
+**Kapı düşerse:** tasarım donmaz; hangi koşul ve ölçütün düştüğü ve betimleme satırları yazılır, kullanıcıya dönülür (md. 72m emsali; md. 106a, md. 109). Yeni tohumla yeniden koşmak
+**yasak** (çatal). Kapı sonucu görüldükten sonra karıştırma kipi (md. 109), kesişim biçimi (md. 108), koşul kümesi ya da ölçütler değiştirilirse sapmadır (§14).
 **Sınır:** kapı yalnız sentetik dillere karşı kalibrasyon gösterir; Arapçaya karşı değil. Bu cümle §10 sonuç raporuna girer.
 **Maliyet (kestirim):** işlerlik / süre dumanında (D2, R = 1, B = 49, metin üretimi dahil; §16.2) sözcük null'u ≈ 2,9 sn, Markov null'u ≈ 6,5 sn. Matematikçinin ölçtüğü Markov
-hızıyla (≈ 6–8 sn / tekrar, B = 99) iki null ≈ 9–12 sn / tekrar → 8 × 500 ≈ 10–13 saat tek çekirdek; 9 koşulda ≈ 11–15 saat. **Komşu sınıf kipinde süre ≈ 1,5 kat**
-(denetçi duman ölçümü, rapor 3 §4; D2, B = 99: iki karşılaştırma ≈ 16 sn / tekrar, (a)'da ≈ 10 sn → 8 × 500 ≈ 18 saat; §6.3). Sürüm 3'teki "Komşu sınıf kipi süreyi
-değiştirmez" yanlıştı (Z-1). Arka plan koşusu.
+hızıyla (≈ 6–8 sn / tekrar, B = 99) iki null ≈ 9–12 sn / tekrar (serbest kip). **Seçilen komşu sınıf kipinde (md. 109) süre ≈ 1,5 kat** (denetçi duman ölçümü, rapor 3 §4;
+D2, B = 99: iki karşılaştırma ≈ 16 sn / tekrar, serbestte ≈ 10 sn) → **kapı 8 × 500 ≈ 18 saat** tek çekirdek (§6.3). K6 seçilirse K6 kol kapısı ≈ 2,5–3 saat ek (kestirim).
+Sürüm 3'teki "Komşu sınıf kipi süreyi değiştirmez" yanlıştı (Z-1). Arka plan koşusu.
 
 ### 8.3 Güç ölçümü (yalnız sentetik; kapıdan SONRA, son istatistikle)
 - Diller **D1, D2, D3** (kök 94). Şemalar: **S1 VIG blok** ve **S2 ELS aralık** (Aşama 0 tanımı: atlama = 1/ρ) × ρ ∈ {0,01; 0,05; 0,10; 0,25}; ayrıca
@@ -582,13 +625,14 @@ değiştirmez" yanlıştı (Z-1). Arka plan koşusu.
   (a = 20 × 0,05; a = 50 × 0,02) pencereyi bütün metne yayar ve Aşama 0 `S2_ELS_aralik` ile aynı dağılımdadır; bağımsız bilgi taşımadıkları için sürüm 1.1'de değiştirildi (Ö-3; sonuç görülmeden).
   S3, S4 yalnız ρ = 0,10'da doğrulama satırı.
 - R = 200 (tek değer), **B_güç = 99** her null için (md. 106b; §7.2). Gerçek koşu B = 999; B_güç gücü tutucu kestirim olarak raporlanır.
-- **Ölçülen güç kesişim kararının gücüdür** (AÇIK-11 biçimi, AÇIK-10 kipi); her null'un tek başına gücü betimleme sütunudur. Kesişimin gücü iki null'un güçlerinin küçüğünü aşamaz.
+- **Ölçülen güç kesişim kararının gücüdür** (`kat_P` biçimi, md. 108; `komsu_sinif` kipi, md. 109); her null'un tek başına gücü betimleme sütunudur. Kesişimin gücü iki null'un güçlerinin küçüğünü aşamaz.
 - **Beklenen güç kaybı (matematikçi S4-2; öngörü, ölçülmedi):** sözcük içi harf çiftleri gözlenende ve sözcük vekilinde aynıdır; d = kP sözcük içinde kalıyorsa şifrenin o çiftlerdeki
   izi iki tarafta birlikte bulunur ve götürülür. Ortalama token ≈ 4–5 harfken d = 2'de çiftlerin kabaca yarısı, d = 4'te ≈ %15'i sözcük içidir → P = 2–4'te ikinci null'un gücü,
   dolayısıyla kesişimin gücü, Aşama 0 tek null güçlerinin altında beklenir. Sentetik kenar tokenları kapıdaki gibi sabit (S4-3).
 - Tohum (sürüm 2): `[20261208, 94, k, alt, …]`, k güç dili (D1 = 1, D2 = 2, D3 = 3; §8.2 ile aynı numara), alt 11 metin `[.., 11, i+1]` · alt 12 parça boyu `[.., 12, i+1]` ·
   alt 13 gömme `[.., 13, şema+1, ρ·1000+1, i+1 (, atlama)]` · alt 14 Markov vekili `[.., 14, şema+1, ρ·1000+1, i+1 (, atlama), j+1]` · alt 15 sözcük vekili `[.., 15, …, j+1]` (kapının 1–5'iyle çakışmaz).
-- Maliyet (B = 99): 3 dil × (8 + 4) hücre ≈ 36 hücre; iki null ile hücre başına ≈ 35–40 dk (sürüm 1.1 kestirimi 25 dk × ≈ 1,5) ≈ 21–24 saat tek çekirdek (kestirim).
+- Maliyet (B = 99): 3 dil × (8 + 4) hücre ≈ 36 hücre; iki null ile hücre başına ≈ 35–40 dk (sürüm 1.1 kestirimi 25 dk × ≈ 1,5) ≈ 21–24 saat tek çekirdek (kestirim, serbest kip);
+  komşu sınıf kipinde (md. 109) sözcük null'u ≈ 1,5 kat yavaş olduğundan ≈ 30–36 saat (kestirim; denetçi duman oranıyla ölçeklendi, ölçülmedi).
 - Açık sınır: sentetik parça boyları Kur'an sûre boylarının dağılımı değildir (V-4).
 
 ### 8.4 Güç cümlesi (md. 106c; kullanıcı: "(b) md. 78 cümlesi aynen")
@@ -640,18 +684,29 @@ Tablo Aşama 0 tek null (Markov-2) kanıtıdır. Kesişimin gücü tek null güc
 8. **Metin tabanı kalıntıları:** md. 83b بعدما, ـٔ / ى kuralları harf akışını tek tük değiştirir; periyot üretmez.
 9. **(Sürüm 2) Sözcükler arası doğal düzen** (sıfat / isim uyumu, tamlama, kalıp ifadeler): sözcük karıştırma vekilinde yoktur, Markov-2'de de yoktur → **iki null'u birlikte
    yükseltebilir** (§6.3 öngörü). Etiket: tasarımdan çıkarım (sentetik D3b mekanizması; matematikçinin M1 ayrıştırması, +11…+31 SS); Kur'an'da ölçülmedi; kapı D3b, D3c ve
-   8. koşulda sınar. AÇIK-10 (b) "komşu sınıf korumalı" bunun yazılı izini (komşu sözcüklerde aynı ال, aynı son harf) vekile taşır; tamlama / kalıp ifade düzeyi yine dışarıda kalır.
-   Madde 1 (fâsıla) ve 2 (nakarat) (a) ve (b) karıştırmada da iki null'u birlikte yükseltebilir (AÇIK-10 (c), AÇIK-4 K5 / K6).
+   8. koşulda sınar. md. 109 ile seçilen komşu sınıf korumalı karıştırma bunun yazılı izini (komşu sözcüklerde aynı ال, aynı son harf) vekile taşır (≈ %85–90; matematikçi kart 4);
+   tamlama / kalıp ifade düzeyi yine dışarıda kalır. Madde 1 (fâsıla) ve 2 (nakarat) seçilen kipte de iki null'u birlikte yükseltebilir ("ayet son sözcüğü yerinde" seçilmedi,
+   md. 109); ayrımı AÇIK-4 K5 / K6'nındır.
 
 ### 9.2 Önceden yazılmış ayrıştırma kuralı (yalnız ana hüküm "desteklendi" çıkarsa yorumu seçer; hükmü değiştirmez) → AÇIK-4
 - P* ve katları raporlanır; sûre katkı tablosu (§9.4).
-- **Kollar (paydaya girmez; bütün kollar ana kolun D_MIN = 1, α_T3 = 0,05, B'si ve iki null kesişim kuralı ile — "kol geçti" = kolda kesişim kararı geçti):**
+- **Kollar (paydaya girmez; bütün kollar ana kolun D_MIN = 1, α_T3 = 0,05, B'si, iki null'u ve kesişim kuralıyla — md. 108 `kat_P`, md. 109 komşu sınıf; "kol geçti" = kolda iki
+  null'da p ≤ α_T3 **ve** kolun P*_M ile P*_S'si aynı ya da katı). Kol P*'ları ana kolun P*'larıyla birlikte raporlanır; ana kolun P*'ıyla ilişki karar şartı değildir (sürüm 3.2).
+  K5–K7 "kırılgan" etiketini tetiklemez (md. 107).**
   - **K5 nakarat çıkarılmış:** `tablolar/nakarat_katmani.json`'daki nakarat ayetleri akıştan çıkarılır; **çıkarılan ayetin yeri parça sınırı sayılır** (komşu ayetler birleştirilmez;
-    sûre kesme ilkesiyle aynı; M8). Kullanılacak alan / kural adı sürüm 3'te sabitlenir (alan adı okunur, harf akışı ölçülmez).
-  - **K6 fâsıla korumalı vekiller (iki null; sürüm 2):** Markov tarafı — vekiller ayet ayet; her ayetin harf boyu ve son 2 harfi gözlenenden sabit, gövde Markov-2'den.
-    Sözcük tarafı — her ayetin son tokenı yerinde, öteki tokenlar sûre içinde karıştırılır (AÇIK-10 "ayet son sözcüğü yerinde" tanımı; AÇIK-10'da bu seçenek ana null olursa
-    K6 yalnız Markov tarafını değiştirir). **Yeni null'lardır**; §8.2 kapısından D3v'de geçmeden kullanılmaz (geçmezse kol düşer, tablo K5 + K7 ile kurulur).
-  - **K7 liste ayetleri çıkarılmış:** listeyi dilbilimci dondurmadan önce, sonuç görülmeden yazar; çıkarılan yer parça sınırı.
+    sûre kesme ilkesiyle aynı; M8). Kullanılacak alan / kural adı sürüm 4'te sabitlenir (alan adı okunur, harf akışı ölçülmez). **İki null'da parça (sürüm 3.2; kriptolog önerisi,
+    matematikçi ve denetçi görmedi):** parça = sûrenin çıkarılan ayetler arasında kalan bitişik kesimi; Markov üçlüleri ve sözcük karıştırma (komşu sınıf) kesim içinde; sûre eşiği
+    (≥ 101 harf) ana kolla aynı sûre kümesine uygulanır, kesimlere ayrı eşik yok (havuzlamada tanımlılık için eşik gerekmez; §4). Nakaratı sık sûrelerde (55, 77) kesimler kısadır →
+    vekil gözlenene yaklaşır, kolun gücü düşer (öngörü, ölçülmedi). Ayrı kapı koşulu yok (aynı null'lar, daha kısa parçalar; kapının sentetik parça boyları kısa parçaları da içerir, V-4).
+  - **K6 fâsıla korumalı vekiller (iki null; sürüm 2, md. 109 sonrası sürüm 3.2'de yeniden yazıldı):** K6 kolun **iki null'unun ikisinin de yerine** geçer (üçüncü null eklenmez;
+    ana kolun null'ları K6'da kullanılmaz). Markov tarafı — vekiller ayet ayet; her ayetin harf boyu ve son 2 harfi gözlenenden sabit, gövde Markov-2'den (ana kolun tek modeli; AÇIK-6
+    seçimine bağlı). Sözcük tarafı — **her ayetin son tokenı yerinde; öteki tokenlar kendi ayeti içinde, komşu sınıf çiftleri korunarak karıştırılır** (§6.3 algoritması, ayet =
+    karıştırma birimi, son token sabit; `--kenar-sabit` kuralının yalnız son token hâli). Ayet sonu sabit ve sonraki ayetin ilk sınıfı korunduğu için sûrenin bütün komşu sınıf çift
+    sayımları da korunur → K6'nın sözcük null'u ana null'un (md. 109) daraltılmışıdır. Sürüm 2'deki "öteki tokenlar sûre içinde serbest" tanımı düştü: md. 109'un taşıdığı komşu
+    uyumunu K6'da yeniden kaybettirirdi; komşu sınıf korunarak ayet sonu sabitlemek sûre ölçeğinde düzgün örneklenemez (sabit konumlu Euler yolu; kriptolog). Bedel: 1–2 tokenlık
+    ayetlerde vekil = gözlenen (kısa ayetli sûrelerde kolun gücü düşer; öngörü, ölçülmedi). **Yeni null'lardır**; §8.2'deki K6 kol kapısından (D3v) geçmeden kullanılmaz
+    (geçmezse yalnız K6 düşer, tablo K5 + K7 ile kurulur). Tohum: kol 6 (§6.2), Markov 31, sözcük 32.
+  - **K7 liste ayetleri çıkarılmış:** listeyi dilbilimci dondurmadan önce, sonuç görülmeden yazar; çıkarılan yer parça sınırı (iki null'da parça kuralı K5 ile aynı).
 - **Kesişim–birleşim gerekçesi (M8):** tek olumlu yorum cümlesi (satır 1) ana + K5 + K6 + K7'nin **hepsinde** kesişim kararı geçerken kurulur; bu, α düzeyinde düzeltmesiz geçerli bir
   kesişim–birleşim testidir → kollar aileye girmez. "Geçmedi" reddetmeme demektir; kolların gücü ana kolunkinden düşüktür (K5 veri atar, K6 null'u daraltır), bu yüzden
   "geçmedi" bir açıklama kanıtı değildir.
@@ -679,30 +734,32 @@ havuzlanır, z_P **yeniden standartlaştırılır** (gözlenen + aynı B vekil),
 ## §10 Sonuç yorum kuralları (önceden)
 
 - **Geçerse (ana kol, kesişim kararı geçti):** "Kur'an'ın rasm-2 harf akışında, sûre içinde, periyodu P* (2–25) olan bir bileşen hem kendi 2. derece Markov vekillerinden
-  hem de sûre içi sözcük karıştırma vekillerinden ayırt edildi (S_M = …, p_M = …, P*_M = …; S_S = …, p_S = …, P*_S = …; B = 999; d ≥ 1; kesişim biçimi …; Kur'an içi;
-  kontrol korpusunda sınanmadı)." P*_M ≠ P*_S ise ("yalnız iki p" biçiminde olabilir) iki periyot da yazılır, "periyodu P*" yerine "periyotları P*_M ve P*_S". **Cümlenin hemen
+  hem de sûre içi, komşu sınıf korumalı sözcük karıştırma vekillerinden ayırt edildi (S_M = …, p_M = …, P*_M = …; S_S = …, p_S = …, P*_S = …; B = 999; d ≥ 1; iki karşılaştırmanın
+  en belirgin periyotları aynı ya da biri ötekinin katı; Kur'an içi; kontrol korpusunda sınanmadı)." P*_M ≠ P*_S ise (md. 108 gereği biri ötekinin katıdır) iki periyot da yazılır,
+  "periyodu P*" yerine "periyotları P*_M ve P*_S (biri ötekinin katı)". **Cümlenin hemen
   yanında (matematikçi S4-4):** "Yanlış alarm güvencesi (≤ 0,05) iki karşılaştırmadan birinin doğru sahte metin üretmesine bağlıdır; Kur'an için ikisi de varsayımdır, kanıt yalnız
   sentetik kalibrasyon kapısıdır." Ardından §9.2 yorum satırı.
-- **Geçmezse:** "Kur'an'ın rasm-2 harf akışında, sûre içinde, 2–25 harflik periyotlu bir bileşen iki karşılaştırmanın en az birinde (2. derece Markov vekilleri; sûre içi
-  sözcük karıştırma vekilleri) ayırt edilemedi (p_M = …, p_S = …)." Ardından md. 106c düzeni: §8.4 güç cümlesi (md. 78) **aynen**, hemen altında §8.4 çelişki notu,
+- **Geçmezse:** "Kur'an'ın rasm-2 harf akışında, sûre içinde, 2–25 harflik periyotlu bir bileşen iki karşılaştırmanın en az birinde (2. derece Markov vekilleri; sûre içi, komşu
+  sınıf korumalı sözcük karıştırma vekilleri) ayırt edilemedi (p_M = …, p_S = …)." **İki karşılaştırmada da p ≤ 0,05 ama periyotlar ilişkisizse (md. 108)** cümle şudur: "…bir bileşen
+  iki karşılaştırmada ayrı ayrı ayırt edildi, ancak en belirgin periyotlar aynı ya da biri ötekinin katı değildi (P*_M = …, P*_S = …; p_M = …, p_S = …); önceden konan karar kuralına
+  göre desteklenmedi." Ardından md. 106c düzeni: §8.4 güç cümlesi (md. 78) **aynen**, hemen altında §8.4 çelişki notu,
   yanında §8.3 güç tablosu ve §8.5 tablosu. "Gizli mesaj yoktur" / "şifre yoktur" **denmez**. Yalnız bir null'da ayırt edilme betimleme başlığında (§6.4).
 - **Sınırlar (her iki durumda):** (i) T3 olumlu sonucu **şifre ya da gizli mesaj kanıtı değildir**: doğal dil, biçimbilim, sözcükler arası düzen, fâsıla, nakarat periyodiklik
-  üretir (§9.1); (ii) Kur'an'a özgülük kurulamaz (md. 53d); (iii) "iki vekilden ayırt edildi" yalnız "metnin yerel harf yapısının ve sözcük içi yapısının ötesinde bir düzen var"
-  demektir; sözcükler arası doğal düzen dışlanmaz (§6.3); (iv) null sonucunun neyi dışladığı §8.5 tablosu ve §8.4 çelişki notuyla birlikte okunur; (v) kalibrasyon yalnız sentetik
-  dillere karşı gösterildi, Arapçaya karşı değil (§8.2); (vi) boyut güvencesi iki null'dan birinin doğruluğuna bağlıdır (§6.4); AÇIK-10 (b) seçilirse (iii)'teki "sözcük içi yapı"
-  "sözcük içi yapı ve komşu sözcüklerin sınıf uyumu" olarak yazılır.
+  üretir (§9.1); (ii) Kur'an'a özgülük kurulamaz (md. 53d); (iii) "iki vekilden ayırt edildi" yalnız "metnin yerel harf yapısının, sözcük içi yapısının ve komşu sözcüklerin sınıf
+  uyumunun (md. 109) ötesinde bir düzen var" demektir; sınıfa girmeyen sözcükler arası doğal düzen ve kafiye dışlanmaz (§6.3); (iv) null sonucunun neyi dışladığı §8.5 tablosu ve §8.4 çelişki notuyla birlikte okunur; (v) kalibrasyon yalnız sentetik
+  dillere karşı gösterildi, Arapçaya karşı değil (§8.2); (vi) boyut güvencesi iki null'dan birinin doğruluğuna bağlıdır (§6.4).
 - Raporda aile sayısı ve toplam test sayısı (md. 58b; md. 106b: program dört aile — Aşama 1, Aşama 2, ELS, Aşama 3; Aşama 1 ailesi 1 test); duyarlılık kolları "betimleme"
   başlığı altında; kırılgan etiketi md. 107'ye göre ("desteklenmedi — kırılgan"; §2).
 
 ### 10.1 Aşama 2'ye etkisi (TUR3 §2.8 kuralı, md. 71c; aynen uygulanır; md. 106b aile yapısıyla)
-**Etiket (Ö-5):** aşağıdaki işlemsel okuma kriptolog yorumudur: "profil … ayrılmıyor" ⇔ ana hüküm "desteklenmedi" (iki null'dan en az birinde ayırt edilemedi); "doğal dil
-sahte metinleri" ⇔ md. 106a'dan beri **iki null** (öz-vekil Markov-2 ve sûre içi sözcük karıştırma). TUR3 kuralının lafzı yalnız §2'deki tırnak içidir. Yorum dondurma kartıyla
+**Etiket (Ö-5):** aşağıdaki işlemsel okuma kriptolog yorumudur: "profil … ayrılmıyor" ⇔ ana hüküm "desteklenmedi" (iki null'dan en az birinde ayırt edilemedi, ya da md. 108
+gereği periyotlar ilişkisiz); "doğal dil sahte metinleri" ⇔ md. 106a'dan beri **iki null** (öz-vekil Markov-2 ve sûre içi, komşu sınıf korumalı sözcük karıştırma, md. 109). TUR3 kuralının lafzı yalnız §2'deki tırnak içidir. Yorum dondurma kartıyla
 kullanıcı onayına girer.
 - Ana hüküm **"desteklenmedi"** → **Aşama 2 (T15 + T7) yalnız betimleme** olarak ön-kayda girer; test olmaz. Aşama 2 ailesi (md. 106b) bu durumda test içermez; program
   raporunda "Aşama 2 ailesi: test yok" diye yazılır.
 - Ana hüküm **"desteklendi"** → Aşama 2'de **T3'ün yerel taraması** (periyot P* ve katlarının metin içinde nerede yoğunlaştığı) yapılır; P*_M ≠ P*_S ise iki periyot da taranır.
   Tasarımı ve α bölüşümü Aşama 2 ailesinin kendi ön-kaydındadır (α = 0,05, md. 106b).
-- Yalnız bir null'da ayırt edilme "ayrılıyor" sayılmaz (§6.4).
+- Yalnız bir null'da ayırt edilme, ya da iki null'da ayırt edilip periyotların ilişkisiz çıkması "ayrılıyor" sayılmaz (§6.4; md. 108).
 - **ELS ayrı aile (md. 106b):** md. 71e'deki "Aile 3 içinde" sözü md. 106b ile değişti; ELS kendi ailesidir, α'sı ve paydası kendi sıkı ön-kaydında. ELS ve Aşama 3 ailesi bu
   kuraldan etkilenmez.
 - α / payda: aileler ayrı olduğundan bir ailenin kullanılmayan α'sı başka aileye geçmez; programın bütününde yanlış alarm ≤ 0,20 (md. 106b; bağımsızlıkta ≈ 0,185).
@@ -741,6 +798,8 @@ hesaplanmadı ve görülmedi (denetçi bağımsız taraması bu çekirdeği doğ
     süre dumanı (§16.2). §6.3 öngörüleri ve AÇIK-10 / AÇIK-11 seçenekleri bu yüzden sonuç görülmeden yazıldı.
 14. **(Sürüm 3)** Komşu sınıf korumalı karıştırma (AÇIK-10 (b)) hiçbir T3 koşusunda kullanılmadı; yalnız öz-sınama ve karıştırma fonksiyonunun düzgünlük / süre sınaması (§16.2).
     §6.3'teki uyum payı sayıları (+11…+31 SS) matematikçinin M1'de görülmüş çıktılarının ayrıştırmasıdır (kart 3); yazar bu sayıları kart 3'ten okudu, `d3.json` / `d3b.json` açılmadı.
+15. **(Sürüm 3.2)** md. 108 ve md. 109 kararları hiçbir kapı, güç ya da T3 sonucu görülmeden verildi ve işlendi; K6'nın yeni sözcük tarafı (ayet içi komşu sınıf + ayet sonu sabit) ve
+    K5 / K7 parça kuralı sonuç görülmeden yazıldı. Sürüm 3.2'de komşu sınıflı bir duman koşusu yalnız bayt eşitlik için yapıldı (B = 9; red tanım gereği imkânsız; çıktı okunmadı).
 
 ### 11.2 Kriptoloğun bilgisi
 Kriptolog genel bilgi olarak Arapçada ال öneki, kök-kalıp biçimbilimi ve fâsıla düzeninin varlığını bilir; bu bilgi Kur'an harf akışının ölçümü değildir.
@@ -764,18 +823,24 @@ Sürüm 3 (2026-12-08): 17. **Kur'an metni açılmadı:** `veri/` açılmadı, `
 metninden bayt olarak kopyalandı (yazımdan sonra kopyaların eski metnin alt dizgisi olduğu bayt düzeyinde denetlendi); 33:35 meali eski kart metninden kısaltıldı (Ö-6). 18. KARARLAR
 md. 107 metni okundu. 19. `tablolar/aile3_donusum.json` `rasm2_alfabe` ve `iskelet` alanları okundu (yapısal tablo; 8. kapı koşulunun eşlemesi için; Kur'an metni değil).
 20. Kur'an verisi üzerinde hiçbir sayım yapılmadı. Sentetik: §16.2 sürüm 3 satırları.
+Sürüm 3.1 (2026-12-08): Kur'an metni açılmadı (günlük, belge başı).
+Sürüm 3.2 (2026-12-08): 21. KARARLAR md. 106–109 metni okundu. 22. Kart 6 örnekleri (55:13, 37:1, 37:2) ve Kart 10 / 11'den kalan örnekler (33:35 ilk tokenlar, 91:1–3) için
+`metin_taban.metin(s, a, "ana")` çağrıldı; belgedeki Arapçanın `metin()` çıktısının alt dizgisi olduğu bayt düzeyinde denetlendi (55:13, 37:1, 37:2, 91:1, 91:2, 91:3 tam ayet; 33:35
+belgede ilk tokenlarıyla). 23. Mealler `notlar/okuma_metni.json` `meal` alanından okundu (55:13, 37:1, 37:2; değişmedi). 24. Matematikçi kart 1–4 ve denetçi rapor 0–3'ün Tur 3–4
+kart satırları okundu (alıntı için). Kur'an verisi üzerinde hiçbir sayım yapılmadı.
 Başka hiçbir Kur'an verisi okunmadı; hiçbir sıklık, otokorelasyon, periyot, entropi ya da p hesaplanmadı.
 
 ## §12 Ortam
 Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (gerçek kipte denetlenir). `PYTHONHASHSEED=0` (betik yoksa durur).
 
 ## §13 Parmak izi, dondurma, koşu düzeni (yer tutucular)
-1. Sürüm 2: md. 106 kararları işlendi; ikinci null ve kesişim kararı betikte (sentetik kip). Sürüm 3 (bu sürüm): md. 107; koşulamadı kuralı (Z-3), komşu sınıf seçeneği, kenar sabit
-   seçeneği, `parca_no` (Ö-3) betikte. **Sürüm 4:** Tur 2 (Kart 10, 11) ve Tur 3–4 kararları işlenir; kapı dilleri (D3, D3b, D3c, het, D3c iskelet izdüşümü; seçilirse D3v ve
-   ayetlendirilmiş diller) ve kapı / güç tohum şeması (§8.2, §8.3) betiğe alınır (kaynak `mt_sentetik.py` SHA'sı §3.1); `aile3_t3.py`'ye Kur'an kipi (metin_taban `tum_ayetler`,
+1. Sürüm 2: md. 106 kararları işlendi; ikinci null ve kesişim kararı betikte (sentetik kip). Sürüm 3: md. 107; koşulamadı kuralı (Z-3), komşu sınıf seçeneği, kenar sabit
+   seçeneği, `parca_no` (Ö-3) betikte. Sürüm 3.2 (bu sürüm): md. 108 / 109 → betikte `KARAR_KESISIM = "kat_P"`, `KARAR_KARISTIRMA = "komsu_sinif"` (sentetik duman kipinin komut
+   satırı varsayılanları bayt eşitlik için değişmedi). **Sürüm 4:** Tur 3–4 kararları işlenir; kapı dilleri (D3, D3b, D3c, het, D3c iskelet izdüşümü; K6 seçilirse K6 kol kapısı için
+   D3v) ve kapı / güç tohum şeması (§8.2, §8.3) betiğe alınır (kaynak `mt_sentetik.py` SHA'sı §3.1); `aile3_t3.py`'ye Kur'an kipi (metin_taban `tum_ayetler`,
    rasm-2 / iskelet akışları ve token sınırları, komşu sınıf harf indisleri karakterle, SHA denetimleri, iki null, K5–K7, `TohumKaydi` (iki null, sûre numarasıyla, Ö-3), D_MIN = 1
-   assert'i, seçilen `KESISIM` ve `KARISTIRMA` sabitleri) yazılır.
-2. §8.2 kapısı (AÇIK-10 ve AÇIK-11 seçildikten ve sürüm 4 denetlendikten sonra) → `ciktilar/aile3/t3_kapi_onkayit.json` (SHA ‹…›). Düşerse kullanıcıya dönülür.
+   assert'i, `KESISIM` / `KARISTIRMA` sabitleri — sürüm 3.2'de `KARAR_*` değerlerine bağlandı; kapı / güç / Kur'an kodu komut satırından değil bu sabitlerden okur) yazılır.
+2. §8.2 kapısı (AÇIK-10 / AÇIK-11 md. 109 / md. 108 ile seçildi; sürüm 4 denetlendikten sonra; 8 koşul, K6 seçilirse ayrıca K6 kol kapısı) → `ciktilar/aile3/t3_kapi_onkayit.json` (SHA ‹…›). Düşerse kullanıcıya dönülür.
 3. §8.3 güç ölçümü → `ciktilar/aile3/t3_guc_onkayit.json` (SHA ‹…›); §8.5 tablosu ve §8.4 çelişki notunun ölçüm satırları §8.1 kuralıyla doldurulur (md. 78 cümlesi değişmez; md. 106c).
 4. Karıştırılmış gerçek iskelet denemesi (K-3 §13.3a emsali; Kur'an harflerini okur; S değeri raporlanmaz) — **dondurma kartıyla birlikte** kullanıcıya sorulur.
 5. Denetçi denetimi (ön-kayıt + betik). 6. **Dondurma (Seviye 3):** `tablolar/aile3_t3_parmak.json` (SHA ‹…›), içinde betikler, bu metin, girdi dosyaları ve akış SHA'ları (§3.1), kapı ve güç çıktıları.
@@ -785,22 +850,22 @@ Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (gerçek kipte denetlenir). `PYTHONHAS
 ## §14 Sapma usulü
 Dondurmadan sonra bu metin ve betikler değişmez. Her değişiklik: (i) gerekçe, (ii) sonucun görülüp görülmediği, (iii) etkilenen hücreler ile §16'ya "sapma" olarak
 yazılır; Seviye 3 kullanıcı kararı (md. 58c). Sonuç görüldükten sonraki değişiklik ana hükmü değiştirmez; yalnız betimleme kolu olur. Dondurma öncesi sürüm farkları
-sapma değildir, günlükte ve §16.1'de listelenir. §8.2 / §8.3 çıktısı görüldükten sonra §8.1 eşiği, §8.2 kapısı, D_MIN, karıştırma kipi (kapsam ya da komşu sınıf), sınıf tanımı, kesişim biçimi ve tasarım değiştirilirse bu bir sapmadır.
+sapma değildir, günlükte ve §16.1'de listelenir. §8.2 / §8.3 çıktısı görüldükten sonra §8.1 eşiği, §8.2 kapısı, D_MIN, karıştırma kipi (kapsam ya da komşu sınıf; md. 109), sınıf tanımı, kesişim biçimi (md. 108), betiğin karar sabitleri (`KARAR_KESISIM`, `KARAR_KARISTIRMA`) ve tasarım değiştirilirse bu bir
+sapmadır. md. 108 / 109'un kendisini dondurmadan önce değiştirmek de yeniden açmadır (Seviye 3).
 
 ## §15 Açık noktalar (dizin; kartların tam metni §17'de)
 
 **Karara bağlananlar:** AÇIK-7 → "(c) İkinci karşılaştırma" (md. 106a) · AÇIK-1/2 → "(c) Her aşama ayrı aile" (md. 106b) · AÇIK-8 → "(b) md. 78 cümlesi aynen" (md. 106c) ·
-**AÇIK-9 → "(b) md. 28g aynen" (md. 107; kapıya 8. koşul).**
+AÇIK-9 → "(b) md. 28g aynen" (md. 107; kapıya 8. koşul) · **AÇIK-11 → "(c) Aynı ya da katı periyot" (md. 108; `kat_P`)** · **AÇIK-10 → "(b) Komşu tür korunarak" (md. 109;
+`komsu_sinif`; birim rasm-2 token, itiraz edilmedi)**. Seçilmeyenler: AÇIK-11 "yalnız iki p", "iki p + aynı periyot" (md. 108); AÇIK-10 "sûre içi serbest", "sûre içi, ayet son sözcüğü yerinde" (md. 109).
 
 | Nokta | Konu | Seviye | Bağımlılık / sıra gerekçesi |
 |---|---|---|---|
-| AÇIK-10 (sürüm 3'te yeniden yazıldı; S4-1 birleşti) | İkinci karşılaştırmanın karıştırma kipi: "sûre içi serbest" · "sûre içi, komşu sınıf korumalı" · "sûre içi, ayet son sözcüğü yerinde"; birim sabit öneri (rasm-2 token) | 3 (md. 106a'daki "sûre içi sözcük karıştırma vekili"nin tanımı; (b) ve (c) lafza ek kısıt) | İlk: kapının D3b / D3c / 8. koşulda düşüp düşmeyeceği, kapı koşul kümesi (D3v) ve K6 tanımı buna bağlı |
-| AÇIK-11 (yeni) | Kesişimin biçimi: "yalnız iki p" · "iki p + aynı P*" · "iki p + aynı ya da katı P*" | 3 (md. 106a karar kuralına ek şart) | Kapı ölçütü (i) / (iii), §10 cümleleri ve §10.1 buna bağlı |
 | AÇIK-3 | T4h / T4s Aşama 1'de betimleme mi, hiç mi | 3 (md. 78'den kısmi sapma) | — |
-| AÇIK-4 | Ayrıştırma kolları K5–K7 (iki null'la) ve 8 durumlu yorum tablosu | 2 | AÇIK-10'dan sonra (K6'nın sözcük tarafı) |
-| AÇIK-6 | Markov-2 model havuzu (sözcük null'u bundan bağımsız) | 2 | AÇIK-10 / 11'den sonra |
+| AÇIK-4 | Ayrıştırma kolları K5–K7 (iki null + `kat_P`) ve 8 durumlu yorum tablosu; K6'nın iki null'u md. 109 sonrası yeniden tanımlandı (§9.2) | 2 | md. 109 ile açıldı; K6 seçilirse K6 kol kapısı (D3v) |
+| AÇIK-6 | Markov-2 model havuzu (sözcük null'u bundan bağımsız) | 2 | md. 108 / 109 ile açıldı; K6'nın Markov tarafı da bu seçimi kullanır |
 | AÇIK-5 | Ham kol (K3) koşulsun mu (iskelet, dişli karar gereği koşulur) | 2 | — |
-| V paketi | V-1 güç eşiği + kapı (iki null, 8 koşul), V-2, V-4, V-5, V-6 (kenar tokenları), V-7 (koşulamayan tekrar kuralı), V-8 ((iii) düşünce ek betimleme), V-9 (ölçüt (iii) eşiği 0,179, ayrı madde) | 2 (toplu) | Son: kapı md. 107, AÇIK-10, 11'e bağlı |
+| V paketi | V-1 güç eşiği + kapı (iki null, `kat_P`, komşu sınıf, 8 koşul), V-2, V-4, V-5, V-6 (kenar tokenları), V-7 (koşulamayan tekrar kuralı), V-8 ((iii) düşünce ek betimleme), V-9 (ölçüt (iii) eşiği 0,179, ayrı madde) | 2 (toplu) | Son: kapı md. 107, 108, 109'u taşır; AÇIK-4 (K6 kol kapısı) ve AÇIK-6'ya bağlı |
 Açık ön-kayıt kotası (≤ 2): bu taslak bir yer tutar; yönetici öteki açık ön-kayıtları denetlemeli.
 
 ## §16 Sürüm geçmişi, çatal kaydı, sonuç
@@ -822,6 +887,10 @@ Açık ön-kayıt kotası (≤ 2): bu taslak bir yer tutar; yönetici öteki aç
 - Sürüm 3.1 (2026-12-08, kriptolog): denetim rapor 3 (Z-1…Z-4, Ö-1…Ö-3; Z-5 yöneticide) ve matematikçi kartı 4 (S1.2, S2.4, S3, S4-1…S4-5) işlendi (günlük, belge başı); Kart 10
   metin düzeltmeleri, Kart 11'e denetçi satırı, Kart 8'e Ö-2, Kart 9'a V-8 / V-9. `aile3_t3.py` sürüm 3.1 SHA256 e52683d970d846133bbda0cb6af85dd53fbc30a2b24b9ecc0072c15c8b52c3cc: `_ozet` tam eşitlik
   dejenerelik denetimi (Z-4), `oz_sinama_3_1` (Z-4 örneği, Ö-1 çoklu tohum); dejenerelik yokken dönüşler ve çıktılar sürüm 3 ile bayt aynı.
+- Sürüm 3.2 (2026-12-08, kriptolog): md. 108 ve md. 109 işlendi (günlük, belge başı); §6.3 / §6.4 / §7 / §8 tek anlamlı (kapı 8 koşul, komşu sınıf + `kat_P`); K6 iki null'u ve
+  K5 / K7 parça kuralı yeniden yazıldı (§9.2); Kart 10 ve 11 karara bağlandı; Tur 3 kartları (4, 6, 7) md. 106–109 ışığında güncellendi, Kart 8 ve 9 kısaca. `aile3_t3.py` sürüm 3.2
+  SHA256 63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22: `KARAR_KESISIM = "kat_P"`, `KARAR_KARISTIRMA = "komsu_sinif"`, `KESISIM` / `KARISTIRMA` bunlara bağlı,
+  `oz_sinama_3_2`; komut satırı varsayılanları değişmedi; çıktılar sürüm 3.1 ile bayt aynı.
 
 ### 16.2 Sentetik denemeler (çatal kaydı; dürüst)
 Hepsi `aile3_t3.py --sentetik` ya da `--oz-sinama`, sentetik parça boyları, Kur'an verisi okunmadı.
@@ -891,6 +960,18 @@ bütün koşularda standart çıktı `/dev/null`'a yönlendirildi):
 | `--null iki --kesisim kat_P --karistirma komsu_sinif --kenar-sabit --dil D2 --oran 0 --R 1 --B 9`, sürüm 3 ve sürüm 3.1 betiğiyle, geçici çıktı adlarıyla | Z-4'ün komşu sınıf yolunu değiştirmediğinin sınaması (işlerlik; B = 9, q = 20: red tanım gereği imkânsız, sonuç bilgi taşımaz; çıktı okunmadı) | iki çıktı `cmp` **bayt eşit**; geçici dosyalar silindi | — |
 Çatal notu: tasarım seçimi için hiçbir sentetik deneme yapılmadı. Z-5 (anahtar denetimi tabanı) bu sürümde koşulmadı.
 
+**Sürüm 3.2** (betik değişikliği denemelerden önce yazıldı; **kapı, güç ya da komşu sınıflı T3 ölçüm koşusu yok**; bütün koşularda standart çıktı `/dev/null`'a yönlendirildi):
+| Deneme | Amaç | Sonuç | Çıktı |
+|---|---|---|---|
+| `--oz-sinama` | sürüm 3.2 öğeleri | sürüm 1.1, 2, 3 ve 3.1 alanlarının hepsi sürüm 3.1 betiğinin çıktısıyla **aynı değerlerde** (alan alan karşılaştırıldı); yeni `s32_*` alanları doğru: `KARAR_KESISIM` = kat_P, `KARAR_KARISTIRMA` = komsu_sinif, `KESISIM` / `KARISTIRMA` bunlara eşit, ikisi de seçenek listelerinde; kat_P örnekleri 7/7, 7/14, 7/21 geçer; 14/21, 21/14, 2/25 geçmez; 7/14 ama r = 5 (B = 99) geçmez | ekran |
+| `--kuran` | kapalılık | durdu (rc 1; ileti md. 108 / 109'u anar) | ekran |
+| `--sentetik --karistirma xx`; `--sentetik --null iki` (`--kesisim`'siz) | seçenek denetimi | ikisi de durdu (rc 1; iletiler karar değerlerini anar) | ekran |
+| `t3_v1_tekrar_D2_S1_10` komutu, `--null markov --dmin 1` ve `--null markov` (varsayılan D_MIN), geçici çıktı adlarıyla | sürüm 3.2 ile bayt eşit yeniden üretim | ikisi de `cmp` **bayt eşit** (a07e33cf…); geçici dosyalar silindi | — |
+| `t3_v1_duman_atlama20` komutu, `--null markov --dmin 21`, geçici çıktı adıyla | aynı | `cmp` **bayt eşit** (403ea22a…); stderr'de (B + 1) < q uyarısı; geçici dosya silindi | — |
+| `t3_v2_duman_iki_D2_rho0` komutu (`--null iki --kesisim iki_p --dil D2 --oran 0 --R 1 --B 9`), geçici çıktı adıyla | aynı | `cmp` **bayt eşit** (0bb5ff91…); geçici dosya silindi | — |
+| `--null iki --kesisim kat_P --karistirma komsu_sinif --kenar-sabit --dil D2 --oran 0 --R 1 --B 9`, sürüm 3.1 ve sürüm 3.2 betiğiyle, geçici çıktı adlarıyla | karar sabitlerinin seçilen yolu değiştirmediğinin sınaması (işlerlik; B = 9, q = 20: red tanım gereği imkânsız, sonuç bilgi taşımaz; çıktı okunmadı) | iki çıktı `cmp` **bayt eşit**; geçici dosyalar silindi | — |
+Çatal notu: tasarım seçimi için hiçbir sentetik deneme yapılmadı; K6 / K5 tanımları sonuç görülmeden yazıldı.
+
 ### 16.3 Sapma ve sonuç
 (boş — dondurma ve koşu yapılmadı)
 
@@ -898,125 +979,108 @@ bütün koşularda standart çıktı `/dev/null`'a yönlendirildi):
 
 Kota: tur başına en çok 3 kart (CLAUDE.md, md. 58c); Seviye 3'ler tek tek. Örnek Arapça metinler `metin_taban.metin(s, a, "ana")` ham baytı; mealler `notlar/okuma_metni.json`
 `meal` alanı. Kartlar kriptoloğun önerisidir; karar kullanıcınındır. Seçenekler kart içinde (a)/(b)/(c) sırasıyla dizilir, eğilim ve görüş satırlarında **adıyla** anılır (Y-3).
-**Sıra ve bağımlılık (sürüm 3):**
+**Sıra ve bağımlılık (sürüm 3.2):**
 - **Tur 1 — karara bağlandı (md. 106):** Kart 1 AÇIK-7 → "(c) İkinci karşılaştırma" (106a) · Kart 2 AÇIK-1/2 → "(c) Her aşama ayrı aile" (106b) · Kart 3 AÇIK-8 → "(b) md. 78 cümlesi aynen" (106c).
   Kart metinleri sürüm 1.1 §17'de (git `fb35a106`); bu belgeden çıkarıldı.
-- **Tur 2 — Kart 5 karara bağlandı (md. 107):** AÇIK-9 → "(b) md. 28g aynen"; kapıya 8. koşul (D3c iskelet izdüşümü). Kart metni sürüm 2 §17'de (git `133cf7d3`); bu belgeden çıkarıldı.
-  Kayıt satırları: **Matematikçi (kart 3, md. 107 sonrası; aynen):** "md. 28g aynen, kapının 8. koşuluyla; ancak 8. koşul D3c'nin uyumunu taşıdığı için S4-1 çözülmeden büyük
+- **Tur 2 — karara bağlandı (md. 107, 108, 109):** Kart 5 AÇIK-9 → "(b) md. 28g aynen" (md. 107; kapıya 8. koşul, D3c iskelet izdüşümü; kart metni sürüm 2 §17'de, git `133cf7d3`) ·
+  **Kart 11 AÇIK-11 → "(c) Aynı ya da katı periyot" (md. 108; `kat_P`)** · **Kart 10 AÇIK-10 → "(b) Komşu tür korunarak" (md. 109; `komsu_sinif`; birim rasm-2 token, itiraz
+  edilmedi)**. Kart 10 ve 11'in metinleri sürüm 3.1 §17'de (git `32cd4397`); bu belgeden çıkarıldı.
+  Kayıt satırları (Kart 5): **Matematikçi (kart 3, md. 107 sonrası; aynen):** "md. 28g aynen, kapının 8. koşuluyla; ancak 8. koşul D3c'nin uyumunu taşıdığı için S4-1 çözülmeden büyük
   olasılıkla düşer." **Denetçi (rapor 2 §6):** kart sürüm 2 denetimi bitmeden soruldu (kullanıcı: "Devam edelim"); usul ihlali değil, kayıtlı istisna; geriye dönük denetimde kart
-  kullanıcıyı yanıltacak hata içermiyor; küçük kusur: Sade cümle yalnız K1'i anlatıyordu, (b) K2'yi de kapsar. Kriptolog notu: 8. koşulun düşmesi AÇIK-10'a (Kart 10) bağlıdır.
-- **Tur 2 kalan (ikinci null tanımı önce):** **Kart 10 (AÇIK-10; sürüm 3'te yeniden yazıldı, matematikçinin S4-1 sorusu içinde) → Kart 11 (AÇIK-11).** İkisi de Seviye 3, tek tek.
-  Kart 10 ilk: kapının D3b / D3c / 8. koşulda düşme öngörüsü, kapının ayetli dilleri ve K6'nın sözcük tarafı onun seçimine bağlı. S4-1 ayrı kart değildir (Kart 10'un (a) / (b)'si).
-- **Tur 3:** Kart 4 (AÇIK-3; Seviye 3) → Kart 6 (AÇIK-4; Kart 10'dan sonra) → Kart 7 (AÇIK-6).
-- **Tur 4:** Kart 8 (AÇIK-5) → Kart 9 (V paketi; **son**, çünkü kapı md. 107, Kart 10 ve 11'in kararlarını taşır).
-- **Gitme şartları:** Kart 11 sürüm 2 denetiminde Z-1 / Z-2 yüzünden gidemezdi; sürüm 3'te düzeltildi (yönetici diff'i rapor 2 ile karşılaştırır). **Kart 10'un (b) seçeneği (komşu
-  sınıf korumalı) matematikçinin önerisidir ama tanımı ve betik kodu sürüm 3'te yazıldı; denetçi henüz görmedi** → Kart 10, sürüm 3'ün denetiminden (ve tercihen matematikçinin
-  §6.3 (b) tanımına bakışından) sonra gider. Kartlardaki denetçi satırları rapor 2 §5'ten aynen; o satırlar sürüm 2 kart metnine yazılmıştı (köşeli parantezli notlar kriptoloğun).
-  **Sürüm 3.1:** denetçi rapor 3 "Kart 11: gidebilir"; Kart 11'e yalnız rapor 3 §9 denetçi satırı eklendi. Kart 10'a rapor 3 Z-1…Z-3 ve matematikçi kart 4 (S2.4, S3, S4-1,
-  S4-3) işlendi; denetçiye göre yönetici diff'i rapor 3 ile karşılaştırıp doğrularsa Kart 10 yeni tam denetim beklemeden gidebilir. Kart 10'un görüş satırları artık matematikçi
-  kart 4 ve denetçi rapor 3'tendir.
-
-### Tur 2
-
-**Kart 10 — AÇIK-10: İkinci karşılaştırmanın sahte metni nasıl karıştırılsın (Seviye 3; md. 106a'daki "sûre içi sözcük karıştırma vekili"nin tanımı; sürüm 3'te matematikçinin S4-1 sorusuyla birleşti).**
-Örnek 33:35 إِنَّ ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ وَٱلْمُؤْمِنِينَ ("Müslüman erkekler ve müslüman kadınlar, mü'min erkekler …"; meal kısaltılmış): yan yana sözcükler aynı ال ile başlar, sonları ـين / ـات diye
-sırayla döner (komşu sözcük uyumu). Örnek 91:1–3 وَٱلشَّمْسِ وَضُحَىٰهَا · وَٱلْقَمَرِ إِذَا تَلَىٰهَا · وَٱلنَّهَارِ إِذَا جَلَّىٰهَا ("Güneşe ve kuşluğuna yemin olsun, onu izlediğinde aya, onu açığa çıkardığında gündüze,"): her ayet aynı sesle biter (fâsıla).
-**Neden yeniden soruluyor:** sözcükler serbestçe karıştırılırsa sahte metinde bu yan yana uyum kalmaz; birinci karşılaştırmanın (harf zinciri) sahte metninde de yoktur. Matematikçi,
-daha önce görülmüş yapay dil çıktılarından (yeni koşu değil) bu uyumun 5–8 harflik aralıklarda harf tekrarını sahte metinlerin ortalamasının 11–31 standart sapma üstüne çıkardığını
-ayrıştırdı. Bu yüzden uyumlu yapay dillerde (D3b, D3c ve md. 107'nin 8. koşulu) iki karşılaştırma birlikte yanılır; serbest karıştırmayla kalibrasyon kapısının **büyük olasılıkla
-düşeceği** şimdiden öngörülüyor (öngörü, ölçülmedi). Kapı düştükten sonra yapılacak her tasarım değişikliği "kapı sonucu görüldükten sonra" sayılır (§14).
-Üç seçenekte ortak: sözcük içi harf sırası korunur, sûreler arası geçiş yok, ≥ 101 harfli 104 sûre, B = 999, karar iki karşılaştırmanın ikisinde de p ≤ 0,05 (md. 106a, 106b),
-kesin permütasyon testi.
-**Birim (sabit öneri; itiraz ederseniz ayrı kart): rasm-2 token. Seçenek dışı bırakılan: morfoloji segmenti (önek / sonek ayrı birim; gerekçe §6.3).**
-- (a) **Sûre içi serbest (md. 106a kartındaki lafız; kapı olduğu gibi koşulur):** sûrenin bütün sözcükleri tek torbada karıştırılır. Kapı ayetsiz yapay dillerle kurulur (8 koşul).
-  Kapı D3b / D3c / 8. koşulda düşerse tasarım donmaz, size dönülür (md. 106a'nın öngördüğü yol; bedeli ≈ 10–13 saatlik kapı koşusu ve sonraki değişikliğin sapma sayılması).
-  Kafiye ve nakarat ayrımı Kart 6'daki K5 / K6 kollarının işi kalır.
-- (b) **Sûre içi, komşu sınıf korumalı (matematikçi önerisi):** her sözcüğe yalnız harflerinden bir sınıf verilir: başında ال var mı (و / ف / ب / ل önekinden sonra da) ve son
-  harfi (en çok 57 sınıf). Sûre içinde yan yana gelen sınıf çiftlerinin sayıları korunarak sınıf dizisi rastgele yeniden kurulur, sonra aynı sınıftaki sözcükler kendi aralarında
-  karıştırılır (tanım ve algoritma §6.3; betikte seçenek olarak hazır; öz-sınamayla ve denetçinin bağımsız sınamasıyla doğrulandı). Yan yana ال–ال (وال / بال dahil) ve aynı
-  son harf uyumunu sahte metne taşır; şifre izini yine bozması beklenir (öngörü, ölçülmedi; §8.3 ölçer). Sınırı: iki harflik soneklerin ilk harfi (ـون / ـين'deki و / ي) sınıfta
-  yok ve sınıf sözcük boyuna kör → D3b'nin uyumunun ≈ %85–90'ını taşır (aritmetik, ölçülmedi); kapının en duyarlı ölçütü kalan payı büyük olasılıkla yine yakalar. Bedel: sahte
-  metin gözlenene daha çok benzer, güç biraz düşebilir (öngörü, ölçülmedi); "sûre içi" lafzına ek kısıt. Kapı (a) ile aynı 8 koşul; süre ≈ 1,5 kat (denetçi duman ölçümü, D2,
-  B = 99: iki karşılaştırma ≈ 16 sn / tekrar, (a)'da ≈ 10 sn; 8 × 500 tekrar ≈ 18 saat).
-  **Beklenen kapı sonucu, ölçüt ölçüt (matematikçi kart 4 S2.3, S4-1; öngörü, ölçülmedi):** (b) ile D3b'de ölçüt (i) geçer, (iii) büyük olasılıkla düşer; D3c ve 8. koşulda (iii)
-  düşer, (i) sınırda; kesişimin yanlış alarmı ≈ 0,06–0,07. (a)'da iki ölçüt de düşer, oran ≈ 1. (b) açığı kapatan seçenek değil; kapı onunla da düşebilir, düşüş biçimi farklı.
-- (c) **Sûre içi, ayet son sözcüğü yerinde:** her ayetin son sözcüğü yerinde kalır, öteki sözcükler sûre içinde serbest karıştırılır. Kafiye düzeni sahte metne taşınır; komşu sözcük
-  uyumu taşınmaz (kapının D3b / D3c / 8. koşulda düşme öngörüsü (a)'daki gibi). Kapı ayetlendirilmiş dilleri ve D3v'yi ister (9 koşul). Lafza ek kısıt.
-**Kartta seçenek olmayan yollar (isterseniz ayrı kartla açılır):** "ayet içi" karıştırma (sürüm 2 kartının (b)'si; kısa ayetlerde sahte metin gözlenene yapışır — öngörü, ölçülmedi —
-ve uyumu çözmez) · md. 106a'yı yeniden açıp gecikme alt sınırı koymak (D_MIN = 21; uyum fazlalığı 10 harfin altında olduğundan yapı gereği keserdi; md. 106a'da seçilmedi;
-Seviye 3; kriptolog ve matematikçi önermiyor) · D3b / D3c'yi kapıdan çıkarmak (önerilmiyor: Arapçada yazılı uyum vardır; kapı bu özelliğe körleşir) · (b′) sınıfı (sınıfa
-sondan ikinci harf ا / و / ي / öteki eklenir; matematikçi kart 4 S4-3: kalan payı ≈ %3,4'e indirir ama (iii)'ü yine güvenle geçirmez, kapıya göre ayar riski taşır) — seçenek
-değil, istenirse ayrı kart.
-**Kriptolog eğilimi: sûre içi, komşu sınıf korumalı** — rastgele anahtar mantığı: karşılaştırma metni bilinen doğal düzeni taşımalı ki fazlalık "bilinen düzenin ötesinde" sayılabilsin;
-serbest karıştırmanın kapıda düşeceği şimdiden öngörülüyor (öngörü, ölçülmedi; matematikçi kart 3 S1.4), bunu saatlerce koşup doğrulamak ve ardından tasarımı sapma olarak
-değiştirmek yerine açığı şimdi büyük ölçüde kapatmak temizdir. (b) de kapıda düşerse size dönülür; (iii) eşiği sonradan gevşetilmez (sapma, §14), eşiğin kendisi kapıdan önce
-Kart 9'da (V-9) ayrıca sorulur. Sürüm 2'deki eğilim "sûre içi serbest"ti; matematikçinin S4-1 ayrıştırmasıyla değişti.
-**Matematikçi (kart 4):** "Sûre içi, komşu sınıf korumalı: kesin permütasyon testi ve sözcükler arası yazılı uyumun aritmetikle ≈ %85–90'ını sahte metne taşır, yani serbest karıştırmadan açıkça iyi; ama kalan pay (iki harflik soneklerin ilk harfi, sınıfın sözcük boyuna kör olması) kapının en duyarlı ölçütünü D3b / D3c'de büyük olasılıkla yine aşar — bu durumda yanlış alarm oranı 0,05 yerine ≈ 0,06–0,07 olur (öngörü, ölçülmedi)."
-**Denetçi (rapor 3 §9; aynen):** "Denetçi: tercih yok; (b)'nin algoritması bağımsız sınamada doğru çıktı (komşu sınıf çiftleri korunuyor, küçük dizilerde bütün geçerli dizilişler eşit sıklıkta), ama (b) kapı süresini yaklaşık 1,5 kat uzatır (≈ 18 saat) ve D3b / D3c'deki uyumu tam taşımadığı için kapı onunla da düşebilir."
-Sade: "İkinci karşılaştırma için sahte metni her sûrenin sözcüklerini karıştırarak üreteceğiz. Sözcükler tamamen serbest mi karışsın (o zaman yan yana sözcüklerin 'el-…-în,
-el-…-ât' gibi uyumu kaybolur ve deneme sınavının düşmesi bekleniyor), yan yana gelen sözcük türleri korunarak mı karışsın, yoksa ayet sonundaki kafiyeli sözcükler yerinde mi kalsın?"
-
-**Kart 11 — AÇIK-11: İki karşılaştırma birlikte nasıl okunur (Seviye 3; md. 106a karar kuralına ek şart seçenekleri).**
-Örnek 33:35 إِنَّ ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ وَٱلْمُؤْمِنِينَ ("Müslüman erkekler ve müslüman kadınlar, mü'min erkekler …"; meal kısaltılmış) ve 91:1 وَٱلشَّمْسِ وَضُحَىٰهَا ("Güneşe ve kuşluğuna
-yemin olsun,"). İlki sözcük içi kalıbın (biçimbilim) birinci karşılaştırmayı (harf zinciri sahte metni) yanıltabileceği türden, ikincisi kafiyenin ikinci karşılaştırmayı (sözcük
-karıştırma) yanıltabileceği türden yapıdır. İki ayrı doğal kaynak iki karşılaştırmayı **farklı periyotlarda** ayrı ayrı yanıltırsa, "iki karşılaştırmada da fazlalık" tek bir gizli
-periyot gibi görünebilir.
-- (a) **Yalnız iki p (md. 106a lafzı):** iki karşılaştırmada da p ≤ 0,05 yeter; en belirgin periyotlar (P*) yalnız raporlanır.
-- (b) **İki p + aynı periyot:** ayrıca iki karşılaştırmanın en belirgin periyodu aynı olmalı.
-- (c) **İki p + aynı ya da katı periyot:** en belirgin periyotlar aynı ya da biri ötekinin katı (ör. 7 ve 14) olmalı.
-İki karşılaştırmadan en az biri doğru sahte metin üretiyorsa yanlış alarm üç seçenekte de ≤ 0,05; ikisi birlikte yanılırsa bu sınır yoktur, kapı (Kart 9) bunu yapay dillerde sınar.
-Güç: tek periyotlu gerçek bir şifrede en belirgin periyot katları arasında oynayabilir (7, 14, 21); (b) bunu kaçırabilir; (c) aynı periyodun katları arasındaki oynamanın bir kısmını
-yakalar (7 / 14, 7 / 21), ama iki kat birbirinin katı değilse (14 / 21) o da kaçırır. Birbirinden bağımsız ve 2–25'te düzgün dağılan iki periyot için aynı olma olasılığı 0,042,
-aynı ya da katı olma olasılığı 0,174; aynı metinden çıkan iki periyot bağımsız ve düzgün değildir, gerçek oran farklıdır (0,174 bir koruma oranı değildir). Ek şart iki
-karşılaştırmanın **ortak** kör noktalarını (komşu sözcük uyumu, kafiye, nakarat) ayırmaz: orada iki periyot zaten aynı yere düşer (o iş Kart 10 ve Kart 6'nındır).
-Seçim kapıdan önce donar; kapı seçilen kuralla koşulur.
-**Kriptolog eğilimi: iki p + aynı ya da katı periyot** — rastgele anahtar kontrolü mantığı: tek bir gizli periyot iki karşılaştırmada aynı periyot ailesinde iz bırakır; iki ayrı
-doğal kaynağın iki ayrı periyodu bunu taklit etmesin. Bedel: güçte küçük kayıp (öngörü, ölçülmedi).
-**Matematikçi (kart 3, S3; aynen):** "İki p + aynı ya da katı periyot (zayıf eğilim): yanlış alarmı yalnız azaltır ve güç kaybı küçük, ama iki karşılaştırmanın ortak kör noktalarını
-(uyum, kafiye) ayırmaz; kart cümlesi düzeltilmeli — 14 ile 21 gibi iki katı kaçırır, 0,042 / 0,174 bağımsız periyotlar içindir." [Kriptolog notu: istenen düzeltmeler bu kartta yapıldı.]
-**Denetçi (rapor 2 §5; aynen):** "Denetçi: tercih yok. (c) de katlar arasında kaçırabilir (14 / 21). Üç seçenekte de ≤ 0,05 sınırı, iki karşılaştırmadan biri doğruysa geçerlidir;
-ikisi birlikte yanılırsa koruma kapıdır."
-**Denetçi (rapor 3 §9; aynen):** "Denetçi: tercih yok; düzeltmeler doğru: yanlış alarm sınırı yalnız iki karşılaştırmadan biri doğruysa geçerlidir (ikisi birlikte yanılırsa koruma kapıdır) ve (c) de 14 / 21 gibi katları kaçırabilir."
-Sade: "Test iki ayrı sahte metinle karşılaştırılıyor. İkisinde de 'fazlalık' çıkarsa, bu fazlalığın ikisinde de aynı (ya da katı olan) bir periyotta görünmesini şart koşalım mı?
-Bu, iki farklı doğal sebebin birlikte 'gizli düzen' gibi görünmesini azaltır."
+  kullanıcıyı yanıltacak hata içermiyor; küçük kusur: Sade cümle yalnız K1'i anlatıyordu, (b) K2'yi de kapsar.
+  Kayıt satırları (Kart 10 / 11; KARARLAR md. 108 / 109 ile aynı): Kart 11 — kriptolog (c), matematikçi (c) zayıf, denetçi tercihsiz. Kart 10 — kriptolog ve matematikçi (b), denetçi
+  tercihsiz; kayıttaki açık uyarı (öngörü, ölçülmedi): (b) uyumun ≈ %85–90'ını taşır, kapı D3b / D3c / 8. koşulda (iii)'te büyük olasılıkla yine düşer (kesişim yanlış alarmı
+  ≈ 0,06–0,07); kapı düşerse tasarım donmaz, kullanıcıya dönülür; (iii) eşiği sonradan gevşetilmez, kapıdan önce Kart 9 V-9'da ayrıca sorulur.
+- **Tur 3 (sürüm 3.2'de md. 106–109 ışığında güncellendi):** Kart 4 (AÇIK-3; Seviye 3) → Kart 6 (AÇIK-4; Seviye 2; md. 109 ile açıldı) → Kart 7 (AÇIK-6; Seviye 2). Üç kart da
+  md. 108 / 109 sonrası matematikçi ve denetçi tarafından görülmedi; kartlardaki görüş satırları önceki kartlardan aynen, yanlarında "md. 109 sonrası görüş yok" notuyla.
+  **Gitme şartı (kriptolog önerisi):** Kart 6'daki K6 ve K5 tanımları sürüm 3.2'de yeni yazıldı → Kart 6, matematikçi ve denetçinin bu tanımlara bakışından sonra gider; Kart 4 ve
+  Kart 7'nin seçenekleri değişmedi, yalnız bağlam ve maliyet satırları eklendi → yönetici diff'i doğrularsa gidebilir.
+- **Tur 4:** Kart 8 (AÇIK-5) → Kart 9 (V paketi; **son**, çünkü kapı md. 107, 108, 109'u taşır ve K6 kol kapısı Kart 6'ya bağlıdır).
 
 ### Tur 3
 
-**Kart 4 — AÇIK-3: T4h / T4s Aşama 1'de betimleme mi, hiç mi (Seviye 3; md. 78'den kısmi sapma).**
+**Kart 4 — AÇIK-3: T4h / T4s Aşama 1'de betimleme mi, hiç mi (Seviye 3; md. 78'den kısmi sapma; sürüm 3.2'de md. 106–109 ışığında güncellendi).**
 Örnek yok: usul sorusu (bir ölçünün ne zaman hesaplanacağı); bir ayetle gösterilecek metin özelliği yok.
-Aşama 0: T4h öz-vekil null'da geçersiz (gömme yokken yanlış alarm 0,72 / 1,00); T4 testi md. 78 ile Aşama 3'e (kontrol korpusu) gitti; md. 106b ile Aşama 3 ayrı bir ailedir.
-- (a) **Betimleme (md. 78 aynen):** T4h / T4s Kur'an'da hesaplanır, yalnız betimleme olarak raporlanır (Aşama 3 ailesindeki T4 testinin körlüğü bozulur).
-- (b) **Hiç hesaplanmaz:** T4 Aşama 1'de hesaplanmaz, Aşama 3'e kör kalır.
-- (c) **Yalnız SHA:** hesaplanır ama yalnız SHA'sı yazılır; değer Aşama 3 ön-kaydı donunca açılır.
-**Kriptolog eğilimi: hiç hesaplanmaz** — betimleme değerinin tek kullanımı Aşama 3'ü etkilemek olur; "yalnız SHA" aynı ekipte "görmemeyi" taahhüde dayanır. md. 106 bu kartı değiştirmez
-(T4 iki null tasarımına girmez). **Matematikçi: hiç hesaplanmaz.** **Denetçi:** sapma etiketi doğru; tercih yazmadı.
-Sade: "Harf düzeni ölçümünün ikinci türünü şimdi hesaplayıp not mu edelim, yoksa ileride karşılaştırma metniyle düzgün sınanacağı için şimdi hiç bakmayalım mı?"
+Aşama 0: T4h öz-vekil null'da geçersiz (gömme yokken yanlış alarm 0,72 / 1,00); T4 testi md. 78 ile Aşama 3'e (kontrol korpusu) gitti.
+**md. 106–109 ne değiştirdi:** (1) md. 106b: T4'ün test olarak yaşayacağı Aşama 3 artık **ayrı bir ailedir** (α 0,05, kendi ön-kaydı). Aşama 1'de T4'ün değerini görmek, o ailenin
+ön-kaydını sonucu bilinen bir ölçü üzerine yazdırır. (2) md. 106a / 108 / 109: Aşama 1'in kararı iki karşılaştırmayla (harf zinciri + sûre içi, komşu sınıf korumalı sözcük karıştırma)
+ve "aynı ya da katı periyot" kuralıyla verilir. T4 bu tasarımın parçası değildir: (a) ya da (c) seçilirse T4h / T4s'in **hangi karşılaştırmaya göre** betimleneceği ayrıca tanımlanmalı.
+Harf zinciri karşılaştırmasında T4h'nin geçersiz olduğu biliniyor; komşu sınıf karıştırmasıyla T4 hiç sınanmadı → betimleme sayısının ne anlama geldiği bilinmez (öngörü, ölçülmedi).
+(3) md. 107 / 108 / 109 kırılgan etiketini ve kapıyı değiştirir ama T4'e dokunmaz: T4 kapıya ve etikete girmez.
+- (a) **Betimleme (md. 78 aynen):** T4h / T4s Kur'an'da hesaplanır, yalnız betimleme olarak raporlanır (Aşama 3 ailesindeki T4 testinin körlüğü bozulur). Ek iş: T4 kodu
+  (`aile3_t3.py`'de yok; `aile3_t14_guc.py`'den alınır), hangi karşılaştırmayla betimleneceği kuralı, sentetik kalibrasyon olmadığı için "yorumlanamaz" etiketi.
+- (b) **Hiç hesaplanmaz:** T4 Aşama 1'de hesaplanmaz, Aşama 3'e kör kalır. Ek iş yok.
+- (c) **Yalnız SHA:** hesaplanır ama yalnız SHA'sı yazılır; değer Aşama 3 ön-kaydı donunca açılır. Ek iş: (a)'nın kodu + SHA kaydı; değeri görmeme aynı ekipte taahhüde dayanır.
+**Maliyet (kestirim):** (a) / (c) yeni kod ≈ yarım gün + denetim turu; Kur'an koşusunda ek süre küçük (öngörü, ölçülmedi). (b) sıfır.
+**Kriptolog eğilimi: hiç hesaplanmaz** — betimleme değerinin tek kullanımı Aşama 3'ü etkilemek olur; "yalnız SHA" aynı ekipte "görmemeyi" taahhüde dayanır. md. 106b'nin Aşama 3'ü ayrı
+aile yapması bu gerekçeyi güçlendirir; md. 108 / 109 bu kartı değiştirmez, yalnız (a) / (c)'nin işini büyütür (iki karşılaştırmalı betimleme kuralı gerekir).
+**Matematikçi (kart 1, md. 106 öncesi; tablo satırı aynen):** "(b) hiç hesaplanmasın | Betimleme değeri Aşama 3 körlüğünü bozar, test değeri yok. Kriptoloğa katılıyorum." (kart 2:
+eğilim "(b)", kart metni "doğru".) **md. 109 sonrası görüş yok.**
+**Denetçi (rapor 0; aynen):** "AÇIK-3 (b) "md. 78'den kısmi sapma", Seviye 3 olarak etiketli ✓." (rapor 1: "Kart 4 ve 6 temiz.") Tercih yazmadı. **md. 109 sonrası görüş yok.**
+Sade: "Harf düzenini ölçen ikinci bir ölçüyü şimdi hesaplayıp not mu edelim, yoksa ileride başka metinlerle karşılaştırılarak düzgünce sınanacağı için şimdi hiç bakmayalım mı?
+Şimdi bakarsak o sonraki sınavın tarafsızlığı bozulur; ayrıca bu ölçü, son kararlarınızla kurulan iki karşılaştırmalı düzende hiç denenmedi."
 
-**Kart 6 — AÇIK-4: Olumlu sonucu doğal kaynaklardan ayırma kolları (Seviye 2; Kart 10'dan sonra).**
+**Kart 6 — AÇIK-4: Olumlu sonucu doğal kaynaklardan ayırma kolları (Seviye 2; md. 109 ile açıldı; sürüm 3.2'de md. 106–109 ışığında yeniden yazıldı).**
 Örnek 55:13 فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ("Öyleyse ikiniz de Rabbinizin hangi nimetlerini yalanlarsınız?") — Rahmân sûresinde aynı ayet tekrar tekrar gelir; 37:1–2 وَٱلصَّٰٓفَّٰتِ صَفًّۭا · فَٱلزَّٰجِرَٰتِ زَجْرًۭا
-("Saf saf dizilenlere andolsun, sürüp azarlayanlara,") — ayet sonu kafiyesi.
-Bütün kollar ana kolun kararını aynen kullanır: iki karşılaştırma + Kart 11'deki birleştirme biçimi; "kol geçti" = kolda ikisi de geçti.
-- (a) **Üç kol:** K5 nakarat çıkarılmış (çıkarılan yer parça sınırı); K6 fâsıla korumalı sahte metinler — harf zinciri tarafında ayet boyu ve son 2 harf sabit, sözcük tarafında
-  ayet son sözcüğü yerinde (Kart 10'da "ayet son sözcüğü yerinde" seçilirse ana karşılaştırma zaten böyledir, K6 yalnız harf zinciri tarafını değiştirir); önce ayetli sentetik dil
-  D3v'de kapıdan geçmeli; K7 liste ayetleri çıkarılmış (liste dilbilimciden, sonuç görülmeden) + 8 durumlu yorum tablosu (§9.2); tek olumlu yorum "hepsi geçti" (kesişim–birleşim;
-  kollar aileye girmez).
-- (b) **Yalnız K5 + K6** (4 durumlu tablo).
-- (c) **Kol yok:** olumlu sonuç yalnız "periyodik bileşen var" diye yazılır.
-**Kriptolog eğilimi: üç kol**; K7 listesi gecikirse "yalnız K5 + K6". **Matematikçi (md. 106 öncesi): üç kol** koşullarıyla (hepsi §9.2'ye işlendi). Not: hiçbir kol Arapça biçimbilimini
-ayırmaz; md. 106a'dan beri o iş ikinci karşılaştırmanındır. **Denetçi:** kart biçimi tam; ayrı görüş yok. İki null uyarlamasını ikisi de henüz görmedi.
-Sade: "Test 'düzen var' derse, bunun bilinen nakarat, kafiye ve sıralı listelerden gelip gelmediğini anlamak için şimdiden hangi ek kontrolleri yazalım?"
+("Saf saf dizilenlere andolsun, sürüp azarlayanlara,") — ayet sonu kafiyesi. (Arapça `metin_taban.metin(s, a, "ana")` ham baytı; mealler `notlar/okuma_metni.json` `meal` alanı.)
+**md. 106–109 ne değiştirdi:** Ana karar artık harf zinciri karşılaştırması + sûre içi, komşu sınıf korumalı sözcük karıştırma (md. 109); ikisinde de p ≤ 0,05 **ve** en belirgin
+periyotlar aynı ya da katı (md. 108). Kollar bu kuralı aynen kullanır: "kol geçti" = kolda iki karşılaştırma da geçti ve kolun iki periyodu aynı ya da katı. md. 109'da "ayet son
+sözcüğü yerinde" seçilmediği için **kafiye iki karşılaştırmanın da ortak kör noktası kaldı** (ikisi de ayet sonlarını yerinde tutmaz) → kafiyeyi ayırmanın tek yolu K6'dır.
+Komşu sınıf karıştırması 33:35 türü yan yana uyumu büyük ölçüde taşıdığından K7'nin (liste ayetleri) yükü küçüldü ama bitmedi: listelerin paralel dizilişi sınıfa girmeyen yapı da
+taşır (öngörü, ölçülmedi). Kollar "kırılgan" etiketini tetiklemez (md. 107).
+- (a) **Üç kol + 8 durumlu yorum tablosu (§9.2):**
+  **K5 nakarat çıkarılmış** — nakarat ayetleri çıkarılır, çıkarılan yer parça sınırı; iki karşılaştırma da kalan bitişik ayet kesimleri içinde yapılır.
+  **K6 fâsıla korumalı** — kolun **iki karşılaştırmasının ikisinin de yerine** geçer (üçüncü bir karşılaştırma eklenmez): harf zinciri tarafında her ayetin harf boyu ve son 2 harfi
+  sabit, gövde Markov-2; sözcük tarafında her ayetin son sözcüğü yerinde, öteki sözcükler **kendi ayeti içinde, komşu sınıf korunarak** karıştırılır (ana karşılaştırmanın
+  daraltılmışı; sûredeki komşu sınıf çiftleri de korunur). Yeni karşılaştırmalar oldukları için önce kendi deneme sınavından (kafiyeli yapay dil D3v; **K6 kol kapısı**, ana kapıdan
+  ayrı) geçmeli; geçmezse yalnız K6 düşer, tablo K5 + K7 ile kurulur.
+  **K7 liste ayetleri çıkarılmış** — listeyi dilbilimci sonuç görülmeden dondurur; parça kuralı K5 ile aynı.
+  Tek olumlu yorum "hepsi geçti" (kesişim–birleşim; kollar aileye girmez).
+- (b) **Yalnız K5 + K6** (4 durumlu tablo; K7 listesi gecikirse).
+- (c) **Kol yok:** olumlu sonuç yalnız "periyodik bileşen var" diye yazılır; nakarat, kafiye ve liste ayrılmaz.
+**Maliyet (kestirim; öngörü, ölçülmedi):** gerçek koşuda her kol iki karşılaştırma × B = 999 ile ana koşu kadar sürer (denetçinin duman ölçümünden ölçekle ≈ 3 dk / kol, Kur'an
+boyunda). Asıl maliyet K6'dadır: yeni kod (ayetli yapay dil D3v, ayet içi komşu sınıf karıştırma ve ayet sonu sabitleme, ayet ayet Markov vekili) + K6 kol kapısı 500 tekrar
+≈ 2,5–3 saat (ana kapının koşul başına ≈ 2,2 saatinden). K5: nakarat alanı okunur, kod küçük. K7: dilbilimci listesi + küçük kod. (c): sıfır. Sentetik güç ölçümü (§8.3) kollar için
+yapılmaz; kolların gücü bilinmez ("geçmedi" açıklama kanıtı değildir, §9.2).
+**Kartta seçenek olmayan yollar (isterseniz ayrı kart):** "K5 + K7, K6'sız" (en ucuz; kafiye hiç ayrılmaz — md. 109'dan sonra kafiye iki karşılaştırmanın ortak kör noktası olduğu için
+önermiyorum) · kafiyeyi ana karşılaştırmaya taşımak (md. 109'u yeniden açmak; Seviye 3).
+**Kriptolog eğilimi: üç kol**; K7 listesi gecikirse "yalnız K5 + K6". Rastgele anahtar mantığı: bilinen her doğal kaynağı (nakarat, kafiye, liste) tek tek veriden çıkarıp ya da sahte
+metne taşıyıp sınamadan "açıklanamayan periyot" demek, rastgele anahtarı denemeden anahtar bulduk demektir. md. 109'dan sonra K6 kafiyeyi ayırmanın tek yoludur, bu yüzden (b)'de de kalır.
+**Matematikçi (kart 1, md. 106 öncesi; tablo satırı aynen):** "**(a)**, şu koşullarla: tam 8 durumlu tablo, K5 kesme kuralı, K6 kalibrasyonu, kollar aileye girmez (kesişim–birleşim
+gerekçesi)". (Kart 2; aynen: "Koşullarım §9.2'ye eksiksiz işlenmiş (8 durumlu tablo, K5 kesme, K6 kapısı D3v, aileye girmeme)." Kart 3 S3, Kart 10 bağlamında; aynen: "fâsıla
+Markov null'unda da yoktur, yani fâsıla zaten iki null'un **ortak** kör noktasıdır — onu ayırmak K6'nın işidir.") **md. 109 sonrası görüş yok** (K6'nın iki tarafının ve K5 parça
+kuralının sürüm 3.2 tanımını görmedi).
+**Denetçi (rapor 1; aynen):** "Kart 4 ve 6 temiz." (Rapor 0; aynen: "K5 ve K6 kolları nakarat ve fâsılayı ayırıyor, ama sûreler arası rejim farkını ayırmıyor.") **md. 109 sonrası
+görüş yok.**
+Sade: "Test 'düzen var' derse, bunun bilinen tekrar eden ayetlerden, ayet sonlarındaki kafiyeden ve sıralı listelerden gelip gelmediğini anlamak için şimdiden hangi ek kontrolleri
+yazalım? Son kararınızla kafiye, iki karşılaştırmanın da göremediği bir şey olarak kaldı; onu ayırabilecek tek kontrol, kafiyeyi yerinde tutan ek kontroldür. Bu kontrolün kendi deneme
+sınavı yaklaşık 3 saat sürer."
 
-**Kart 7 — AÇIK-6: Harf zinciri sahte metninin kuralı (birinci null, Markov-2) (Seviye 2; Kart 10 ve 11'den sonra).**
+**Kart 7 — AÇIK-6: Harf zinciri sahte metninin kuralı (birinci karşılaştırma, Markov-2) (Seviye 2; md. 108 / 109 ile açıldı; sürüm 3.2'de güncellendi).**
 Örnek yok: soru, karşılaştırma için üretilecek sahte metinlerin kuralıyla ilgili; bir ayetle gösterilebilecek metin özelliği değil. B bu karttan çıktı (md. 106b: B = 999).
-md. 106 sonrası: bu kart yalnız birinci karşılaştırmayı (harf zinciri) ilgilendirir; ikinci karşılaştırma (sözcük karıştırma) her sûrenin kendi sözcüklerini kullandığı için sûreler
-arası harf dağılımı farkını zaten taşır. Bu yüzden "sûre başına model"in artısı kesişim kararında küçülür (öngörü, ölçülmedi; kapının heterojen koşulları sınar).
-- (a) **Tek model:** Markov-2, tek model (bütün ana akışın sûre içi üçlüleri).
+**md. 106–109 ne değiştirdi:** Bu kart yalnız birinci karşılaştırmayı (harf zinciri) ilgilendirir; ikinci karşılaştırma (md. 109) bu seçimden teknik olarak bağımsızdır (aynı sûre
+kümesi, aynı gözlenen c_d). İkinci karşılaştırma her sûrenin kendi sözcüklerini kullandığı için sûreler arası harf dağılımı farkını (sûre başına harf sıklığını birebir) zaten taşır.
+Heterojenliğin birinci karşılaştırmada küçük periyotlarda (P = 2–5) yaratabileceği yanlılık karara tek başına geçemez: md. 108 gereği ikinci karşılaştırmanın da aynı ya da katı
+periyotta fazlalık bulması gerekir. Bu yüzden "sûre başına model"in kesişim kararına artısı küçülür (öngörü, ölçülmedi); kapının iki heterojen koşulu (6, 7) bunu iki karşılaştırma +
+komşu sınıf + `kat_P` ile sınar. **Dikkat (aritmetik, sonuç görülmeden):** `kat_P`'de P = 2, 2–25'teki 12 periyotla (bütün çiftler) ilişkilidir; birinci karşılaştırma P = 2'de yanlıysa
+kapının (iii) ölçütü ikinci karşılaştırmanın herhangi bir çift periyottaki yanlılığıyla birleşir. Heterojen koşullar uyum içermeyen D2 tabanlı olduğundan ikinci karşılaştırmanın orada
+yanlı olması beklenmez (öngörü, ölçülmedi). K6 seçilirse (Kart 6) K6'nın harf zinciri tarafı da bu kartta seçilen modeli kullanır.
+- (a) **Tek model:** Markov-2, tek model (bütün ana akışın sûre içi üçlüleri). Betikte hazır.
 - (b) **Sûre başına model:** Markov-2 — artısı: sûreler arası harf dağılımı farkını taşır (D-11); eksisi: kısa sûrelerde sahte metin gözleneni kopyalar, test körleşir.
-  (Ara yol: üç boy grubunda grup başına model; yalnız kapı heterojen koşulda düşerse önerilir.)
-- (c) **Markov-3** (sahte metin gözleneni kopyalamaya başlar; biçimbilim uyumsuzluğunu yine taşımaz; md. 106a'dan beri biçimbilim ikinci karşılaştırmanın işi).
-**Kriptolog eğilimi: tek model** + kapıda heterojen koşullar. **Matematikçi (md. 106 öncesi): tek model** (M2, M9). **Denetçi:** "sûre başına model"in artısı karta yazılsın dedi
-(yazıldı); örnek yok gerekçesi istedi (yazıldı).
-Sade: "Karşılaştırma için üretilecek 'sahte Kur'an' metinlerinden harf zinciriyle üretilenleri, bütün metinden çıkarılmış tek bir kuralla mı üretelim, her sûreye ayrı kuralla mı?"
+  (Ara yol: üç boy grubunda grup başına model.) **Sürüm 3.2 düzeltmesi:** sürüm 3.1'de ara yol için "yalnız kapı heterojen koşulda düşerse önerilir" yazıyordu; kapı sonucu
+  görüldükten sonra modeli değiştirmek §14 gereği sapmadır. Ara yol ya şimdi seçilir (ayrı kart) ya da kapı düşerse size sapma olarak ayrıca sorulur.
+- (c) **Markov-3** (sahte metin gözleneni kopyalamaya başlar; biçimbilim uyumsuzluğunu yine taşımaz; md. 106a'dan beri biçimbilim ikinci karşılaştırmanın işi, md. 109'dan beri
+  komşu sözcük uyumu da).
+**Maliyet (kestirim):** (a) sıfır. (b) yeni model kodu ≈ yarım gün + kısa sûre kuralı + denetim; koşu süresi değişmez (öngörü). (c) kod küçük, bellek ≈ 707 bin hücre; süre aynı
+mertebe, güç düşer (öngörü, ölçülmedi). Üç seçenekte de kapı seçilen modelle bir kez koşulur (≈ 18 saat; §8.2).
+**Kriptolog eğilimi: tek model** + kapıda heterojen koşullar — md. 109'dan sonra heterojenliği ikinci karşılaştırma taşıdığı ve md. 108 iki karşılaştırmanın aynı periyot ailesinde
+buluşmasını istediği için tek modelin bilinen yanlılığı karara tek başına geçemez; (b)'nin kısa sûrelerde körleşmesi ise kesin bir bedeldir. Rastgele anahtar mantığı: karşılaştırma
+metni ne kadar gözlenene benzerse anahtar o kadar "kendisiyle" denenmiş olur.
+**Matematikçi (kart 1, md. 106 öncesi; tablo satırı aynen):** "**(a)** Markov-2, tek model; **D_MIN ile birlikte**. B, AÇIK-2'den: (c) seçilirse B = 999." (Kart 2: eğilim
+"(a) (M2, M9)", kart metni "doğru".) [Kriptolog notu: "D_MIN ile birlikte" md. 106a'da seçilmedi; B = 999 md. 106b ile oldu.] **md. 109 sonrası görüş yok.**
+**Denetçi:** "sûre başına model"in artısı karta yazılsın dedi (yazıldı); örnek yok gerekçesi istedi (yazıldı); rapor 1: "örnek yok, gerekçeli ✓". **md. 109 sonrası görüş yok.**
+Sade: "Karşılaştırma için üretilecek sahte metinlerden harf harf üretilenleri, bütün metinden çıkarılmış tek bir kuralla mı üretelim, her sûreye ayrı kuralla mı? Sûreler arasındaki
+harf farklarını artık ikinci karşılaştırma zaten taşıdığı için bu seçimin sonuca etkisinin küçük olması bekleniyor."
 
 ### Tur 4
 
@@ -1028,35 +1092,38 @@ için açılmadı. İskelet (md. 79) ve dişli (md. 83a) kolları karar gereği 
 **Kırılgan etiketiyle ilişkisi (denetçi rapor 3 Ö-2):** (b) seçilirse ham kol da duyarlılık kolu olur ve md. 107 ("(b) md. 28g aynen"; md. 28g "bir kolda geçen") gereği, ana kol
 "desteklenmedi" iken iki karşılaştırmada geçerse sonuç **"desteklenmedi — kırılgan"** etiketini alabilir (§2). Kapının 8. koşulu (D3c iskelet izdüşümü) yalnız iskelet kolunu (K1) sınar;
 ham kol ana kolla aynı 29 sembollü harf akışını kullanır, ona ayrı kapı koşulu eklenmez.
+**md. 108 / 109 sonrası (sürüm 3.2):** (b)'de ham kol ana kolun tasarımını aynen kullanır: komşu sınıf korumalı karıştırma (md. 109; sınıf ham akışın kendi harfleriyle, aynı kural) ve
+"aynı ya da katı periyot" (md. 108); "kol geçti" = iki karşılaştırma + periyot şartı. Maliyet ≈ 3 dk gerçek koşu (kestirim) + ham akış SHA'sı zaten kayıtlı (§3.1); kapı 8 koşul kalır.
 **Kriptolog eğilimi: koşulmaz.** **Matematikçi: koşulmaz** (iskelet + dişli koşulur). **Denetçi:** "yalnız iskelet" seçeneğinin kalkmasını istedi (yapıldı); ham kol için görüş yok.
+md. 109 sonrası matematikçi ve denetçi görüşü yok.
 Sade: "Ana ölçümün yanında, düzeltmeden önceki eski metinle de bir kontrol ölçümü yapalım mı? Fark yalnız birkaç sûre başındaki 25 harftir."
 
-**Kart 9 — V paketi (Seviye 2, toplu onay önerisi; Kart 5, 10 ve 11'den sonra).**
+**Kart 9 — V paketi (Seviye 2, toplu onay önerisi; Kart 6 ve 7'den sonra; sürüm 3.2'de md. 108 / 109 işlendi).**
 Örnek yok: hepsi sentetik deneme ve hesap usulü.
 - **V-1** Güç eşiği: kesişim kararının gücü, güç dillerinin (D1, D2, D3) hepsinde Clopper–Pearson alt sınırı ≥ 0,80 (R = 200 → ≥ 170 / 200; B_güç = 99); eşiğin kökeni "aranırken
-  bulundu" (§8.1); md. 106c gereği güç cümlesini değil §8.5 tablosunu ve çelişki notunu doldurur. Kalibrasyon kapısı §8.2 (sürüm 3): iki null kesişimi; 8 sentetik koşul (D1, D2, D3,
-  D3b, D3c, heterojen γ 0,15 / 0,3, D3c iskelet izdüşümü — md. 107) + Kart 10'da "ayet son sözcüğü yerinde" ya da Kart 6'da K6 seçilirse D3v (ve ayetlendirilmiş diller);
-  R0 = 500, her null B = 99; üç ölçüt: (i) kesişim kararı sayısı ≤ 37 / 500 (α* = 0,05'ten %99 sınırı), (ii) max(p_M, p_S) ortalaması ≥ 0,468, (iii) Kart 11 biçimine göre iki
-  null'da ortak yanlılık yok (|ortalama z_P| ≤ 0,179). Doğru kalibre bir kesişimde 8 koşulda yalnız şansla en az bir düşme ≈ %8,7 (9 koşulda ≈ %9,7). Düşerse kullanıcıya dönülür,
-  yeni tohumla yeniden koşma yok.
-- **V-2** Her null'da eşitlik gözlenen aleyhine; tam sayı karar (r + 1)·q ≤ B + 1, q = 20, her null'da ayrı; tek yönlü üst uç; p_∩ = max(p_M, p_S) raporlanır.
+  bulundu" (§8.1); md. 106c gereği güç cümlesini değil §8.5 tablosunu ve çelişki notunu doldurur. Kalibrasyon kapısı §8.2: iki null kesişimi, `kat_P` (md. 108), komşu sınıf
+  karıştırma (md. 109); **8 sentetik koşul** (D1, D2, D3, D3b, D3c, heterojen γ 0,15 / 0,3, D3c iskelet izdüşümü — md. 107); D3v ana kapıda yok, Kart 6'da K6 seçilirse yalnız
+  K6'nın kol kapısıdır (düşerse yalnız K6 düşer). R0 = 500, her null B = 99; üç ölçüt: (i) kesişim kararı sayısı ≤ 37 / 500 (α* = 0,05'ten %99 sınırı), (ii) max(p_M, p_S) ortalaması
+  ≥ 0,468, (iii) aynı ya da katı periyotlarda iki null'da ortak yanlılık yok (|ortalama z_P| ≤ 0,179). Doğru kalibre bir kesişimde 8 koşulda yalnız şansla en az bir düşme ≈ %8,7.
+  Düşerse kullanıcıya dönülür, yeni tohumla yeniden koşma yok. Süre ≈ 18 saat (komşu sınıf kipi).
+- **V-2** Her null'da eşitlik gözlenen aleyhine; tam sayı karar (r + 1)·q ≤ B + 1, q = 20, her null'da ayrı; tek yönlü üst uç; p_∩ = max(p_M, p_S) raporlanır; P* eşitliğinde en küçük
+  periyot (§6.4).
 - **V-4** §8.2 / §8.3'te parça boyları sentetik (Kur'an sûre boyları kullanılmaz).
 - **V-5** Tohum şeması: gerçek koşu Markov `[20261208, 31, kol, s]`, sözcük `[20261208, 32, kol, s]` (s = sûre no, betikte `parca_no`); sentetik 93 / 95; kapı kök 94 alt 1–5,
   güç alt 11–15 (§6.2, §6.3, §8.2, §8.3); D3c dil örneği tohumu §8.2; ortam §12. Kapı çıktısı `karistirma` ve `kenar_sabit` alanlarını her koşulda yazar (sürüm 3.1, denetçi rapor 3 Ö-3).
+  Sürüm 3.2: kapı, güç ve Kur'an kodu karıştırma kipini ve kesişim biçimini komut satırından değil betik sabitlerinden alır (`KARAR_KARISTIRMA = "komsu_sinif"`, `KARAR_KESISIM = "kat_P"`).
 - **V-6** (sürüm 3, matematikçi S4-3) Sentetik kapı ve güç koşularında parçanın ilk ve son tokenı yerinde sabit; karıştırma iç tokenlarda (§6.3, §8.2).
 - **V-7** (sürüm 3, denetçi Z-3) Koşulamayan tekrar (ss_P = 0 / sonlu olmayan değer) red sayılmaz, ayrıca sayılır; bir koşulda > 5 / 500 ise o koşul düşmüş sayılır (§8.2).
   Sürüm 3.1 (denetçi rapor 3 Z-4): ss_P = 0 tam eşitlikle de denetlenir (sütunun bütün satırları aynıysa koşulamadı).
 - **V-8** (sürüm 3.1, matematikçi kart 4 S4-2; betimleme, karar kuralını değiştirmez) Bir koşulda ölçüt (iii) düşerse kapı raporu aynı koşulun (i) kesişim oranını Clopper–Pearson
-  %95 aralığıyla ve sözcük null'unun m_P profilinin M1 uyum profiliyle (Δz_P; kapıdan önce yazılır, §8.2) korelasyonunu yazar. Böylece "(iii) düştü" bilgisi "yanlılık şu
-  periyotta, şu büyüklükte; yanlış alarm şu aralıkta" diye gelir. Ölçütler ve eşikler değişmez.
-- **V-9** (sürüm 3.1, denetçi rapor 3 §10; ayrı madde) **Ölçüt (iii) eşiği 0,179 (= 4 / √500) kapıdan önce açıkça onaylanır.** Bu eşik, yanlış alarm oranını yalnız ≈ 0,001
-  kaydıran yanlılıkları da yakalar (matematikçi kart 4 S2.3: kalan uyum payı %3 iken en büyük |m_P| ≈ 0,17, kesişim yanlış alarmı ≈ 0,051); Kart 10'da "komşu sınıf korumalı"
-  seçilirse kapının (iii)'te düşmesi büyük olasılıkla beklenir (öngörü, ölçülmedi). Neden gevşetilmiyor (matematikçi kart 4 S4-4): eşik tasarımda istenen tutuculuktur ve sonuç
-  görülmeden konmuştur; düşmesi öngörülüyor diye gevşetilmesi önerilmez. Sözcük düzeyinde bir karıştırma doğal dilin sözcükler arası düzenini tam taşıyamadığı sürece (iii)'ü uyumlu
-  dillerde geçmek zordur; kapı bunu ölçecek. Kapı sonucu görüldükten sonra eşiği değiştirmek sapmadır (§14). Onaylanırsa eşik olduğu gibi kalır; itiraz edilirse ayrı Seviye 3 kart.
+  %95 aralığıyla ve sözcük null'unun m_P profilinin M1 uyum profiliyle (Δz_P; kapıdan önce yazılır, §8.2) korelasyonunu yazar. Ölçütler ve eşikler değişmez.
+- **V-9** (sürüm 3.1, denetçi rapor 3 §10; ayrı madde) **Ölçüt (iii) eşiği 0,179 (= 4 / √500) kapıdan önce açıkça onaylanır.** Bu eşik yanlış alarm oranını yalnız ≈ 0,001
+  kaydıran yanlılıkları da yakalar (matematikçi kart 4 S2.3); md. 109 ile komşu sınıf kipi seçildiği için kapının (iii)'te düşmesi büyük olasılıkla beklenir (öngörü, ölçülmedi;
+  md. 109 kaydı). Neden gevşetilmiyor (matematikçi kart 4 S4-4): eşik tasarımda istenen tutuculuktur ve sonuç görülmeden konmuştur. Kapı sonucu görüldükten sonra eşiği değiştirmek
+  sapmadır (§14). Onaylanırsa eşik olduğu gibi kalır; itiraz edilirse ayrı Seviye 3 kart.
 **Kriptolog eğilimi:** toplu onay. **Matematikçi (kart 3, S2):** kesişim kuralı ve §8.2 sayıları doğru; tek düzeltme şansla düşme %7,6 / %8,7 / %9,7 (işlendi). **Denetçi (rapor 2 §4):**
 §8.2 sayıları yeniden hesaplandı, doğru; yuvarlama Ö-2 (işlendi); ölçüt (ii)'nin gevşekliği okuma notu olarak §8.2'de. V-6 / V-7'yi ikisi de henüz görmedi. V-8 matematikçinin
-(kart 4 S4-2), V-9 denetçinin (rapor 3 §10) önerisidir; sürüm 3.1'de yazıldı, karşı uzmanın denetiminden geçmedi.
+(kart 4 S4-2), V-9 denetçinin (rapor 3 §10) önerisidir; karşı uzmanın denetiminden geçmedi. md. 108 / 109 sonrası (8 koşul, `kat_P` biçiminde (iii), K6 kol kapısı) görüş yok.
 Sade: "Testin kendisi doğru çalışıyor mu diye önce yapay metinlerde sınamanın kurallarını toplu olarak onaylar mısınız?"
 **Ek bilgi sorusu (karar kartı değil; körlük beyanı için, §11.1 madde 9):** "Mod C'de (kuran_v22) harf ya da sesli / sessiz dizisi üzerinde periyot, otokorelasyon ya da spektrum
 hesabı yapıldı mı?"

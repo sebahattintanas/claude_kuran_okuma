@@ -1,5 +1,5 @@
-"""Aile 3 — Aşama 1: T3 (Kasiski / periyot) ön-kayıt betiği — İSKELET, SÜRÜM 3.1, DONDURULMADI.
-Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md (sürüm 3.1). Kararlar: md. 58b, 71c–h, 77a, 78, 79, 83, 83a, 86, 90, 106, 107.
+"""Aile 3 — Aşama 1: T3 (Kasiski / periyot) ön-kayıt betiği — İSKELET, SÜRÜM 3.2, DONDURULMADI.
+Ön-kayıt: notlar/ONKAYIT_aile3_asama1.md (sürüm 3.2). Kararlar: md. 58b, 71c–h, 77a, 78, 79, 83, 83a, 86, 90, 106, 107, 108, 109.
 
 KÖRLÜK / KİP: Bu sürümde YALNIZ SENTETİK kip çalışır. Kur'an kipi KAPALIDIR: `kuran_parcalari()` NotImplementedError
 fırlatır ve `--kuran` bayrağı betiği durdurur. Betik veri/ altındaki hiçbir dosyayı açmaz; metin_taban / aile3_taban
@@ -47,13 +47,23 @@ Sürüm 3.1 (denetim rapor_aile3_asama1_3 Z-4, Ö-1, Ö-3):
     komşu sınıf düzgünlüğü 8 tokenlık dizide dört ek tohumla (Ö-1).
   - Ö-3: kapı çıktısına (sürüm 4) `karistirma` ve `kenar_sabit` alanları HER ZAMAN yazılacak (ön-kayıt §8.2); sentetik duman kipinde
     bayt eşitlik için yalnız varsayılan dışı kipte yazılmaya devam eder.
+Sürüm 3.2 (KARARLAR md. 108, md. 109; kullanıcı kararları, sonuç görülmeden):
+  - md. 108 (Kart 11, kullanıcı: "(c) Aynı ya da katı periyot") → KARAR_KESISIM = "kat_P"; md. 109 (Kart 10, kullanıcı: "(b) Komşu tür
+    korunarak") → KARAR_KARISTIRMA = "komsu_sinif". KESISIM / KARISTIRMA bu sabitlere bağlandı; Kur'an kipi (sürüm 4) ve kapı / güç
+    kipi YALNIZ bu değerlerle koşulur (ön-kayıt §6.3, §6.4, §8.2, §8.3).
+  - Sentetik duman kipinin komut satırı VARSAYILANLARI BİLEREK DEĞİŞTİRİLMEDİ (--karistirma varsayılanı "serbest", --kesisim iki null
+    kipinde zorunlu): sürüm 1 / 2 duman çıktılarının bayt eşit yeniden üretimi bu varsayılanlara bağlıdır. Seçilmeyen kipler
+    ("serbest", "iki_p", "ayni_P") yalnız yeniden üretim ve öz-sınama içindir; kapı / güç / Kur'an kipinde kullanılmaz.
+  - Öz-sınama `oz_sinama_3_2`: sabitlerin karar değerlerine eşitliği ve seçenek listelerinde bulunması; kat_P kuralının kart
+    örnekleri (7 / 14 geçer, 7 / 21 geçer, 14 / 21 geçmez — "katı" geçişli değil; 7 / 7 geçer). Veri okumaz, rastgelelik yok.
 
 Kipler:
   --oz-sinama                                 birebirlik ve karar kuralı sınamaları (veri okumaz)
   --sentetik [--null iki|markov|sozcuk] [--kesisim iki_p|ayni_P|kat_P] [--karistirma serbest|komsu_sinif] [--kenar-sabit]
         [--dmin D] --dil D1|D2 --sema S --oran ρ --R n --B b
         [--atlama a] [--q q] [--tek | --parca-sayisi k] [--lmin L] [--cikti ad]
-        --null varsayılanı iki (md. 106a); iki iken --kesisim zorunlu (AÇIK-11 seçilmedi). --dmin varsayılanı 1.
+        --null varsayılanı iki (md. 106a); iki iken --kesisim zorunlu (karar md. 108: kat_P; varsayılan yok). --karistirma varsayılanı
+        "serbest" yalnız bayt eşit yeniden üretim içindir (karar md. 109: komsu_sinif). --dmin varsayılanı 1.
         şema S2_ELS_atlama (sürüm 1, denetim B-4 / D-12): atlama a orandan BAĞIMSIZ; ρN harf, a aralıkla, uzunluğu ρNa olan
         bitişik bir pencerede (ρ·a ≤ 1 şart). Öteki şemalar aile3_t14_guc gom() ile aynı.
         sentetik metin (aile3_t14_guc D1 / D2) → gömme (aynı gom()) → parçalara kes → T3 öz-vekil testi.
@@ -73,10 +83,13 @@ TOHUM_A1 = 20261208
 Q_VARSAYILAN = 20                       # α_T3 = 1/q; sentetik çıktıda red_q alanı bu q ile (AÇIK-1/2 kararına göre --q)
 D_MIN = 1                               # md. 106a: d ≥ 1 kalır (md. 78 tanımı). D_MIN > 1 seçilmedi (md. 106a); kod yalnız yeniden üretim için.
 NULLER = ("markov", "sozcuk")           # md. 106a: öz-vekil Markov-2 + parça içi sözcük karıştırma vekili; karar kesişim
-KESISIM_KURALLARI = ("iki_p", "ayni_P", "kat_P")   # ön-kayıt AÇIK-11 (SEÇİLMEDİ); "iki_p" md. 106a lafzı
-KESISIM = None                          # SEÇİLMEDİ (AÇIK-11). Kur'an kipinde seçilen değer buraya yazılır ve parmak izine girer.
-KARISTIRMA_KIPLERI = ("serbest", "komsu_sinif")    # ön-kayıt §6.3, AÇIK-10 (Kart 10) seçenekleri (a), (b); (c) ayetli, sürüm 4'te
-KARISTIRMA = None                       # SEÇİLMEDİ (AÇIK-10). Kur'an kipinde seçilen değer buraya yazılır ve parmak izine girer.
+KESISIM_KURALLARI = ("iki_p", "ayni_P", "kat_P")   # ön-kayıt AÇIK-11 seçenekleri; "iki_p" md. 106a lafzı (seçilmedi, md. 108)
+KARAR_KESISIM = "kat_P"                 # md. 108 (Kart 11, kullanıcı: "(c) Aynı ya da katı periyot"); kapı / güç / Kur'an kipinde YALNIZ bu
+KESISIM = KARAR_KESISIM                 # Kur'an kipi (sürüm 4) bu değeri kullanır ve parmak izine yazar
+KARISTIRMA_KIPLERI = ("serbest", "komsu_sinif")    # ön-kayıt §6.3, AÇIK-10 (Kart 10) seçenekleri (a), (b); (c) seçilmedi (md. 109), betikte yok
+KARAR_KARISTIRMA = "komsu_sinif"        # md. 109 (Kart 10, kullanıcı: "(b) Komşu tür korunarak"); kapı / güç / Kur'an kipinde YALNIZ bu
+KARISTIRMA = KARAR_KARISTIRMA           # Kur'an kipi (sürüm 4) bu değeri kullanır ve parmak izine (`KARISTIRMA`) yazar
+# Sentetik duman kipinin komut satırı varsayılanları (--karistirma serbest; --kesisim zorunlu) bayt eşit yeniden üretim için DEĞİŞMEDİ (sürüm 3.2).
 # Komşu sınıf tanımı için harf kodları. Sentetik kip: mt_sentetik.py satır 48 (AL, LL, WW, …, BB, FF = 0, 1, 2, …, 8, 9) ile aynı
 # indis uzayı (D1 / D2 harfleri soyuttur; aynı indisler kullanılır). Kur'an kipinde (sürüm 4) aile3_taban rasm-2 tip listesinden
 # karakterle kurulur: ا (elif), ل (lam), önekler و ف ب ل.
@@ -455,6 +468,7 @@ def oz_sinama():
     sonuc |= oz_sinama_2()
     sonuc |= oz_sinama_3()
     sonuc |= oz_sinama_3_1()
+    sonuc |= oz_sinama_3_2()
     print(json.dumps(sonuc, ensure_ascii=False, indent=1))
     return sonuc
 
@@ -664,6 +678,20 @@ def oz_sinama_3_1():
                                                                 and all(p_ > 0.001 for p_ in ps))}
 
 
+def oz_sinama_3_2():
+    """Sürüm 3.2 sınamaları (md. 108, 109): karar sabitleri ve kat_P kuralının kart örnekleri. Veri okumaz, rastgelelik yok → önceki alanlar değişmez."""
+    def o(r, B, P):
+        return {"r": r, "B": B, "P_argmax": P}
+    ornek = {f"kat_P_{a}_{b}": karar_kesisim(o(0, 99, a), o(0, 99, b), 20, KARAR_KESISIM)
+             for a, b in ((7, 7), (7, 14), (7, 21), (14, 21), (21, 14), (2, 25))}
+    beklenen = {"kat_P_7_7": True, "kat_P_7_14": True, "kat_P_7_21": True, "kat_P_14_21": False, "kat_P_21_14": False, "kat_P_2_25": False}
+    ornek_p = {"kat_P_7_14_r5_B99": karar_kesisim(o(5, 99, 7), o(0, 99, 14), 20, KARAR_KESISIM)}   # p > 0,05 → katı olsa da geçmez
+    ok = (KARAR_KESISIM == "kat_P" and KARAR_KARISTIRMA == "komsu_sinif" and KESISIM == KARAR_KESISIM and KARISTIRMA == KARAR_KARISTIRMA
+          and KARAR_KESISIM in KESISIM_KURALLARI and KARAR_KARISTIRMA in KARISTIRMA_KIPLERI and ornek == beklenen and ornek_p["kat_P_7_14_r5_B99"] is False)
+    return {"s32_karar_sabitleri_md108_md109_dogru": bool(ok), "s32_KARAR_KESISIM": KARAR_KESISIM, "s32_KARAR_KARISTIRMA": KARAR_KARISTIRMA,
+            "s32_kat_P_ornekleri": ornek | ornek_p}
+
+
 def arg(ad, vars_):
     return sys.argv[sys.argv.index(ad) + 1] if ad in sys.argv else vars_
 
@@ -672,7 +700,7 @@ if __name__ == "__main__":
     if os.environ.get("PYTHONHASHSEED") != "0":
         sys.exit("PYTHONHASHSEED=0 gerekli")
     if "--kuran" in sys.argv:
-        sys.exit("DURDU: Kur'an kipi kapalı (ön-kayıt sürüm 3.1, DONDURULMADI, AÇIK-10 / AÇIK-11 seçilmedi; md. 71c, 79, 58c, 106a, 107).")
+        sys.exit("DURDU: Kur'an kipi kapalı (ön-kayıt sürüm 3.2, DONDURULMADI; AÇIK-10 md. 109, AÇIK-11 md. 108 ile karara bağlandı, Kur'an kipi sürüm 4'te; md. 71c, 79, 58c, 106a, 107).")
     if "--oz-sinama" in sys.argv:
         oz_sinama(); sys.exit()
     if "--sentetik" not in sys.argv:
@@ -685,11 +713,11 @@ if __name__ == "__main__":
     kural = arg("--kesisim", None)
     kar = arg("--karistirma", "serbest"); kenar = "--kenar-sabit" in sys.argv
     if kar not in KARISTIRMA_KIPLERI:
-        sys.exit(f"--karistirma {' | '.join(KARISTIRMA_KIPLERI)} (ön-kayıt AÇIK-10 seçilmedi)")
+        sys.exit(f"--karistirma {' | '.join(KARISTIRMA_KIPLERI)} (ön-kayıt AÇIK-10: md. 109 → {KARAR_KARISTIRMA})")
     if nul == "markov" and (kar != "serbest" or kenar):
         sys.exit("--karistirma / --kenar-sabit yalnız sözcük null'u içeren kiplerde")
     if nul == "iki" and kural not in KESISIM_KURALLARI:
-        sys.exit(f"--null iki iken --kesisim zorunlu: {' | '.join(KESISIM_KURALLARI)} (ön-kayıt AÇIK-11 seçilmedi)")
+        sys.exit(f"--null iki iken --kesisim zorunlu: {' | '.join(KESISIM_KURALLARI)} (ön-kayıt AÇIK-11: md. 108 → {KARAR_KESISIM})")
     if not 1 <= dmin <= DMIN_UST:
         sys.exit(f"--dmin 1..{DMIN_UST} aralığında olmalı (ön-kayıt §5.1; denetim Ö-2)")
     dsec = arg("--dil", "D2"); sema = arg("--sema", "S1_VIG_blok"); rho = float(arg("--oran", "0"))
