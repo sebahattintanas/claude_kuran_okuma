@@ -1744,3 +1744,17 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       önce, donmuş iki koddan; (2) `hakem_karar` + `hakem_kor: hayir` ayrı alan; (3) Okuma 1 karşılaştırması ve altın küme ham iki kodu kullanır, uzlaşılmış değer ikinci
       kol; (4) çapa denetimi (yalnız betimleme, p yok); ayrıca 37'yi okuyan uzman meal 0/1/2 yargıcı olmaz · (a)+(d) gölge hakem ajan · (b) md. 85f olduğu gibi.
       md. 85f değişmez. Örnek 2:177.
+
+97. **Tur 6 kartları — kuyruk "sabah 4b–5" (Seviye 3, tek tek).**
+    - **(a) Q-31 kör okuyucu tekrar sayısı (ön-kayıt tanımı) — kullanıcı: "(a) R=3 pilot + %10".** Seçenekler: (a) matematikçi önerisi olduğu gibi: pilotta R = 3
+      (182 × 2 × 3 = 1092 ayet-okuma, ≈ 108 çağrı); tüm metinde ~%10 tohumlu tabakalı alt örneklemde R = 3, kalanında R = 1; önce okuyucu-içi kararlılık K, sonra
+      okuyucular-arası U, Δ = K − U; birincil U önceden belirlenmiş 1. tekrarlar arası; tekrarlar ayrı okuyucu sayılmaz; K < 0,67 "kararsız"; çağrı başına kayıt alanları
+      (MQ31) · (b) R = 3 yalnız pilotta · (c) R = 1. Yöntem kartı.
+    - **(b) Q-30 md. 84b ve dış araç (usul / tanım) — kullanıcı: "Düzeltilmiş (b)".** Seçenekler: düzeltilmiş (b) dış araç (belâgat / nahiv kalıpları) yalnız aday
+      üretir, `dis_arac` etiketi kalıcı; birincil kayıt okuyucu onaylı (`okuyucu_onayi` ayrı alan; araçsız ekleme `el_ek`); rapor tabakalı (onaylanan aday / araçsız ekleme
+      / yalnız araç kaynaklı); matematikçinin iki şartı: iki tabaka ön-kayıtta betimsel tabaka olarak donar, iki tabaka ayrı test edilirse Bonferroni paydası şimdiden
+      ikiye katlanır; korpus sınırı: özgüllük iddiası okuyucu-onay düzeyinde ancak aynı kör protokol kontrol metinlerinde de uygulanırsa · (a) etiketli dış araç birincil
+      filtrede kalır · (c) birincil filtreden çıkar. Örnek 3:106. Not: md. 84b'deki "birincil olmaz" parantezi yönetici okumasıydı; kullanıcının sözü "her tanım kuran a
+      dayalı olacak şekilde"; bu madde o sözün yorumunu kullanıcının onayıyla bağlar.
+    - **(c) Q-17 kontrol parçası için yazım kolu (metin tabanı) — kullanıcı: "(a) Ana + kontrolde imlâî kol".** Seçenekler: (a) Okuma 2 rasm + hareke; kontrol turunda
+      Kur'an örneklemi kontrol metniyle aynı imlâî-harekesiz-vakıfsız biçimde yeniden okunur · (b) yalnız rasm · (c) ortak imlâî kol şimdi (dış kaynak). Örnek 2:5.

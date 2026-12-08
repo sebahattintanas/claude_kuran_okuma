@@ -146,7 +146,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Yukarıdaki alıntı [KD2 F2].
 - **Örnek (59:20):** لَا يَسْتَوِىٓ أَصْحَٰبُ ٱلنَّارِ وَأَصْحَٰبُ ٱلْجَنَّةِ — "Ateşin halkı ile cennetin halkı bir olmaz." يَسْتَوِى kalıbı genel Arapça (E), أَصْحَٰبُ … أَصْحَٰبُ formülü Kur'an üslubu (K) [KD3 §2].
 
-## Q-17 — Kontrol parçası için yazım kolu · Seviye 3 (metin tabanı)
+## Q-17 — Kontrol parçası için yazım kolu · Seviye 3 (metin tabanı) · **KARAR: md. 97c (kullanıcı: "(a) Ana + kontrolde imlâî kol")**
 - (a) Okuma 2 rasm + hareke; kontrol turunda Kur'an örneklemi kontrol metniyle aynı imlâî-harekesiz biçimde yeniden okunur [MT3 §4.6(a)] · (b) Yalnız rasm [MT3 §4.6(b)] · (c) Ortak imlâî kol şimdi kurulur (dış kaynak) [MT3 §4.6(c)].
 - Tur 2 özgün yazımı: (a) md. 83 rasm tabanı + kontrol için ayrıca imlâî kol · (b) yalnız rasm · (c) yalnız imlâî ortak normalleştirme [KD2 F3]. Korpus tur 3'te MT3 (a)'ya katıldı [KD3 §1]. Q-5 ile bağlı: kontrol kolu vakıfsızdır [KD3 §5.7].
 - Eğilim: (a) [MT3].
@@ -232,7 +232,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Kör okuyucu, projenin dosyalarını göremese bile, sistemin ona kendiliğinden verdiği proje notlarından pilot sûreyi öğrenebilir; bunu önlemenin yolu okuyucuyu hafızasız ve projesiz ayrı bir ortamda çalıştırmaktır.
 - **Örnek (101:1–3):** ٱلْقَارِعَةُ · مَا ٱلْقَارِعَةُ · وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ — "Kâria! Nedir Kâria? Kâria'nın ne olduğunu sana ne bildirdi?" Metni tanıması ölçülebilir (`kaynagi_tanidi`); ama proje notundan "hangi sûreyi okuduğunu" bilmesi ölçülemez [DB2 B örneği].
 
-## Q-30 — md. 84b: dış araç birincil filtrede mi? · Seviye 3 (usul / tanım)
+## Q-30 — md. 84b: dış araç birincil filtrede mi? · Seviye 3 (usul / tanım) · **KARAR: md. 97b (kullanıcı: "Düzeltilmiş (b)")**
 - Bulgu: `kuram_kaynagi: dis_arac` etiketi dış kuramı görünür kılıyor ama birincil filtreden çıkarmıyor; "birincil olmaz" ifadesi md. 84b'de **yönetici okuması** olarak durur (parantez içi); kullanıcının sözü yalnız "her tanım kuran a dayalı olacak şekilde" [DQ30 kayıt bulgusu; KARARLAR md. 84b]; etiketin bu sözü karşılayıp karşılamadığı bir yorumdur ve hiçbir Q'da sorulmuyordu [DNy (4)].
 - (a) Etiketli dış araç birincil filtrede kalır, sonuçlar `metin_ici` / `dis_arac` ayrı raporlanır · (b) Dış araç yalnız aday üretir, birincil kayıt okuyucu onayıyla `metin_ici` sayılır — **not:** bu yazımla `dis_arac` izi silinir (C-8'in görünür kılmak istediği kaynak kaybolur); düzeltme: `dis_arac` etiketi kalır, okuyucu onayı ayrı alanda tutulur [DNs (2)] · (c) Dış araç birincil filtreden çıkar (üçü yönetici önerisi; DNy (4) bulgusu üzerine, kartta seçenek yok).
 - Eğilim: yazılmadı (kartta yok).
@@ -245,7 +245,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Belâgat ve nahiv kalıpları (tıbâk, hasr gibi) dışarıdan gelen bilgidir; bunların okumada aday göstermesine izin verilip verilmeyeceği, verilirse sonucun nasıl sayılacağı "her tanım Kur'an'a dayalı" sözünüzün yorumudur.
 - **Örnek (3:106):** تَبْيَضُّ وُجُوهٌۭ وَتَسْوَدُّ وُجُوهٌۭ — "Yüzler ağarır, yüzler kararır." Tıbâk kalıbı (dış araç) bu çifti aday gösterir; zıtlığı okuyucu onaylar [KR2 B; DB3 §1].
 
-## Q-31 — Kör okuyucu tekrar sayısı (API, deterministik değil) · Seviye 3 (ön-kayıt tanımı) · Q-29 (2) seçilirse
+## Q-31 — Kör okuyucu tekrar sayısı (API, deterministik değil) · Seviye 3 (ön-kayıt tanımı) · Q-29 (2) seçilirse · **KARAR: md. 97a (kullanıcı: "(a) R=3 pilot + %10")**
 - Bulgu: Q-29 yol (2) denemesinde `claude-opus-5-5` `temperature` kabul etmedi (API 400); aynı girdi farklı yanıt verebilir [Q-29 deneme notu; `ciktilar/kor/dogrulama_2026-12-08.json`].
 - Matematikçi önerisi [MQ31, 2026-12-08, yanıt; dosya yazılmadı]:
   - Okuyucu-içi kararlılık (K) önce ölçülür; okuyucular-arası uyum (U) yanında Δ = K − U ile raporlanır; Δ ≈ 0 ise sonuç "model içi tekrar uyumu" adını alır, bağımsız güvenilirlik sayılmaz. Tekrarlar ayrı okuyucu sayılmaz.
