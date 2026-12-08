@@ -1880,3 +1880,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     denetçi tercihsiz. **Kayıtta açık uyarı (kartta söylendi; öngörü, ölçülmedi):** (b) uyumun ≈ %85–90'ını taşır; kapı D3b / D3c / 8. koşulda en duyarlı ölçüt (iii)'te büyük
     olasılıkla yine düşer (kesişim yanlış alarmı ≈ 0,06–0,07); (a)'da ≈ 1 beklenirdi. Kapı düşerse tasarım donmaz, kullanıcıya dönülür; (iii) eşiği sonradan gevşetilmez,
     kapıdan önce V paketinde (V-9) ayrıca sorulur.
+
+110. **Aile 3 Aşama 1 Tur 3 — Kart 4 ve Kart 7 (ön-kayıt sürüm 3.2, ef2e4c12; AskUserQuestion, iki ayrı soru).**
+    - **(a) Kart 4, AÇIK-3 T4h / T4s (Seviye 3; md. 78'den kısmi sapma) — kullanıcı: "(b) Hiç hesaplanmasın".** Seçenekler: (a) betimleme (md. 78 aynen; Aşama 3 körlüğü bozulur)
+      · (b) Aşama 1'de hiç hesaplanmaz, Aşama 3'e kör kalır · (c) hesaplanır, yalnız SHA. Örnek yok (usul). Kriptolog ve matematikçi (b); denetçi tercihsiz.
+      **Sapma kaydı:** md. 78'deki "T4h / T4s betimleme" ifadesi bu kararla değişir; T4 test olarak Aşama 3 ailesinde kalır (md. 106b).
+    - **(b) Kart 7, AÇIK-6 harf zinciri null modeli (Seviye 2) — kullanıcı: "(a) Tek model".** Seçenekler: (a) Markov-2, bütün ana akışın sûre içi üçlülerinden tek model ·
+      (b) sûre başına model · (c) Markov-3. Örnek yok. Kriptolog ve matematikçi (a). Kapının heterojen koşulları (6, 7) bu seçimi sınar; kapı sonrası model değişikliği sapmadır (§14).
+    - Not: iki kart, md. 109 sonrası matematikçi / denetçi görüşü yazılmadan soruldu (seçenekler sürüm 1.1'den beri değişmedi; sürüm 3.2 metni yönetici tarafından okundu).
