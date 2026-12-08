@@ -1,5 +1,51 @@
 # Ön-kayıt — Aile 3 Aşama 1: T3 (Kasiski / periyot) testi, rasm-2 harf akışı, iki null (öz-vekil Markov-2 ∩ sûre içi sözcük karıştırma vekili)
 
+## Değişiklik günlüğü — sürüm 4 (9f3cbe78) → sürüm 4.1 (2026-12-08, kriptolog, Mercek Oturum 24)
+
+Girdiler: KARARLAR **md. 114, 115, 116** (a96cee08) · matematikçi `notlar/ekip_masasi/aile3_asama1/matematikci_7.md` (kart 7; sürüm 3.5 incelemesi; bağlayıcı B1–B7, öneri 1–8) ·
+dilbilimci `notlar/ekip_masasi/aile3_asama1/dilbilimci_k7_1.md` (yalnız ölçüt tanımı). **Bu tur yalnız metindir.** Kur'an verisi üzerinde hiçbir istatistik hesaplanmadı;
+`metin_taban` çağrılmadı, `veri/` açılmadı; K7 taslak listesinden yalnız anahtar adları ve `liste` uzunluğu okundu (§11.3 madde 39). **Kapı, güç ya da T3 ölçüm koşusu yapılmadı;**
+Kur'an kipi çalıştırılmadı. KARARLAR'a yazılmadı. **Betik değişmedi** (sürüm 3.2, SHA256 `63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22`; `sha256sum` ile
+yeniden hesaplandı, eşit; sentetik öz-sınama `--oz-sinama` rc 0). md. 113'ün onayladığı hiçbir tanım değiştirilmedi; B1–B7 onaylanan V paketinin uygulama ayrıntılarıdır.
+
+**Bölüm 1 — md. 114–116'nın işlenmesi:**
+| Karar | Kullanıcı sözü | Ne yapıldı | Seçilmeyenler | Yer |
+|---|---|---|---|---|
+| md. 114 (ek bilgi sorusu; karar kartı değil) | "Hatırlamıyorum" | §11.1 madde 9 **"belirsiz"** olarak güncellendi (Mod C'de harf / sesli–sessiz dizisi üzerinde periyot hesabı yapılıp yapılmadığı bilinmiyor); §11 etiket satırına not; körlük etiketinin dondurma kartında nasıl yazılacağı sorusu ön şart 11'e not edildi (ön şart 11 KISMEN). Sondaki "Ek bilgi sorusu" paragrafı çıkarıldı (yanıtlandı). | — | §11, §11.1, §17 |
+| md. 115 (Kart 13, K5 girdisi) | "(a) İlk geçiş kalsın" | §9.2 K5 tanımı bağlayıcı: `nakarat_katmani.json` · `nakarat3` · `rol_ilk == "tekrar"` çıkar, ilk geçiş kalır. Kriptolog öneri metni (sürüm 4 §17 sonu, git 9f3cbe78) çıkarıldı; kayıt satırı §17 Tur 5'te. Ön şart 4 **TAMAM**. | "(b) `rol_ilk` ∈ {`temsilci`, `tekrar`} (ilk geçiş dahil)" | §0, §3.1, §9.2, §14, §15, §17 |
+| md. 116 (Kart 14, K7 ölçütü) | "(b) Orta — 67 ayet" | §9.2 K7'ye ölçüt (b), dilbilimci betiği `aile3_k7_liste.py` (00f83fe9…) ve taslak `aile3_k7_liste_TASLAK.json` (`liste`, 67 ayet; fc097bb3…) yazıldı; liste denetçi incelemesinden sonra dilbilimcice dondurulur, donmuş listenin SHA'sı parmak izine girer. Ön şart 5 **KISMEN** (ölçüt karara bağlandı, liste donmadı). | "(a) dar — yalnız و, ≥ 5 öğe, 24 ayet", "(c) geniş — (b) + yemin dizileri, 113 ayet" | §0, §3.1, §9.2, §14, §15, §17 |
+
+**Bölüm 2 — matematikçi kart 7, bağlayıcı B1–B7 (tek tanım; kapı koşusundan önce):**
+| No | Ne yapıldı | Yer |
+|---|---|---|
+| B1 | Ölçüt (ii): yazılı eşik 0,468 bağlayıcı; tam sayı biçimi **5 · Σ(r_∩ + 1) ≥ 234 · n**, n = koşulabilen tekrar sayısı, eşik n'e göre yeniden hesaplanmaz, kayan nokta karşılaştırması yok | §8.2 (ii) |
+| B2 | Ölçüt (iii): yazılı 0,179, n < 500'de değişmez; m_P^X = §5.1 simetrik z'nin koşulabilen tekrar ortalaması | §8.2 (iii) |
+| B3 | V-8 Δz_P kaynağı üst düzey `z_ort_P2..25` (`d3.json` 625e5d58…, `d3b.json` 4a3b2ce9…); korelasyon işaretli Pearson, 24 P, **p değeri yok**; ölçek / sıkışma notu | §3.1, §8.2 V-8 (b) |
+| B4 | İki ayrı Clopper–Pearson: V-1 tek yönlü %95 alt sınır (n = 200; koşulamayan güç tekrarı başarı sayılmaz); V-8 iki yönlü %95 aralık (n = 500) | §8.1, §8.2 V-8 (a) |
+| B5 | Tohum bileşenleri Python `int`, 1 ≤ bileşen < 2³²; tekillik tam demet üzerinden; ρ·1000 + 1 `round` ile; lognormal (ve öteki skaler) çekilişler tek tek; 250'lik parti kuralı kodda sabit | §6.2, §8.2 D3v (2)(b) |
+| B6 | Kesimli kollarda havuzlama: tam sayı toplamları, kesimler arası üçlü yok, payda eşitliği assert'i, Σ(n_k − d)⁺ = 0 → koşulamadı, k sayımı çıkarmadan sonra | §9.2 ortak kural 8 |
+| B7 | Örtük tek null boyutu formülü 1 − Π_P [Φ(c − m_P) − Φ(−c − m_P)], c = **3,0708**; varsayımlar yazıldı | §8.2 V-8 (c) |
+
+**Bölüm 3 — matematikçi kart 7 önerileri:**
+| No | Ne yapıldı | Yer |
+|---|---|---|
+| Öneri 1 | D3v: "parça ≥ 101 harftir, boşluksuz" → "…boşluksuz, sonek eklenmeden önce" | §8.2 D3v (2)(b) |
+| Öneri 2 | D3v: ayet sınırları token indisiyle tutulur; sonek ekleme sınırları kaydırmaz; K6 null'larının ayet boyu n_v sonek eklenmiş boydur | §8.2 D3v (2)(d) |
+| Öneri 3 | Şansla düşme yüzdeleri "en çok ≈" diye yazıldı (üst sınır) | §8.2 (K6 kol kapısı, şansla düşme) |
+| Öneri 4 | (= denetçi Ö-20) sürüm 4'te işlenmişti; ek iş yok | §6.3 |
+| Öneri 5 | %8,4 ile ana kapının %7,5'i birlikte yazıldı; tasarımı durduran yalnız ana kapıdır (md. 113'ün kayıt metni değişmedi; açıklama karar sonrası kayıt satırında) | §8.2, §17 Kart 9 |
+| Öneri 6 | Kart 9 kayıt satırına "V-3 → AÇIK-9 / Kart 5 (md. 107)" | §17 Kart 9 |
+| Öneri 7 | (= denetçi Ö-21) sürüm 4'te işlenmişti; durum notu güncellendi | §17 Kart 9 |
+| Öneri 8 | Öz-sınama ekleri (B1 sınır penceresi; yapay tohum çakışması) betik planına yazıldı; ön-kayıtta §6.2 ve §8.2'de gönderme | §6.2, §8.2, betik planı |
+| S7-1 betik tuzağı | Lognormal skaler çekiliş; "boy çekilişi sayısı = ayet sayısı" öz-sınama assert'i | §8.2 D3v (2)(b), §6.2 |
+| Usul notu | md. 113'teki "matematikçi (a)" kart 6'daki görüştür; kart 7 sonrası değişmedi | §17 Kart 9 |
+
+**Bölüm 4 — §0, §13, §14, §15, §16, §17:** durum, karar listesi, sürüm geçmişi ve dondurma ön şartları güncellendi (1 TAMAM; 2 KISMEN; 3 AÇIK; 4 TAMAM; 5 KISMEN; 6–10 AÇIK;
+11 KISMEN; 12–13 AÇIK). Betik iş planı `notlar/ekip_masasi/aile3_asama1/kriptolog_surum4_betik_plani.md` B1–B7 ve K5 / K7 girdileriyle güncellendi (kod yok).
+
+---
+
+
 ## Değişiklik günlüğü — sürüm 3.5 (3c4b944e) → sürüm 4 (2026-12-08, kriptolog, Mercek Oturum 24)
 
 Girdiler: KARARLAR **md. 113** (62dc0b6a; Kart 9, kullanıcı: "(a) Toplu onay") · denetçi `notlar/denetim_okuma_sonu/rapor_aile3_asama1_7.md` (GEÇER dar; Z-6 kapandı;
@@ -381,21 +427,23 @@ Ayrıca: §13 madde 3'teki "karıştırılmış gerçek iskelet denemesi" sorusu
 
 ## §0 Durum
 
-**Durum:** SÜRÜM 4 (metin), TASLAK (2026-12-08, kriptolog, Mercek Oturum 24). **DONDURULMADI.** Kur'an verisi üzerinde hiçbir T3 / T4 değeri,
-sıklık, otokorelasyon, entropi ya da p değeri hesaplanmadı (§11). Betik `betikler/aile3_t3.py` (sürüm 3.2; ön-kayıt sürüm 3.3, 3.4, 3.5 ve 4'te değişmedi) yalnız sentetik kipte çalışır; Kur'an kipi kapalıdır.
+**Durum:** SÜRÜM 4.1 (metin), TASLAK (2026-12-08, kriptolog, Mercek Oturum 24). **DONDURULMADI.** Kur'an verisi üzerinde hiçbir T3 / T4 değeri,
+sıklık, otokorelasyon, entropi ya da p değeri hesaplanmadı (§11). Betik `betikler/aile3_t3.py` (sürüm 3.2; ön-kayıt sürüm 3.3, 3.4, 3.5, 4 ve 4.1'de değişmedi) yalnız sentetik kipte çalışır; Kur'an kipi kapalıdır.
 **Açık nokta kalmadı:** AÇIK-1…AÇIK-12 ve V paketi md. 106–113 ile karara bağlandı (**md. 113**, Kart 9, kullanıcı: "(a) Toplu onay" — V-1…V-8, V-8'in örtük tek null boyutu eki dahil).
-Kalan işler dondurma ön şartlarıdır (§17 sonu); bunlardan K5 girdisi (ön şart 4) için bir Seviye 2 öneri §17'dedir (karar değil). Betik sürüm 4 (ön şart 3) henüz yazılmadı; iş planı
+Kalan işler dondurma ön şartlarıdır (§17 sonu). **Sürüm 4.1:** **md. 114** (Mod C bilgi sorusu, kullanıcı: "Hatırlamıyorum" → §11.1 madde 9 "belirsiz"), **md. 115** (K5 girdisi,
+kullanıcı: "(a) İlk geçiş kalsın" → `nakarat3` · `rol_ilk == "tekrar"`; ön şart 4 TAMAM) ve **md. 116** (K7 ölçütü, kullanıcı: "(b) Orta — 67 ayet"; liste henüz donmadı, ön şart 5
+KISMEN) işlendi; matematikçi kart 7'nin bağlayıcı B1–B7 maddeleri tek tanımla yazıldı. Betik sürüm 4 (ön şart 3) henüz yazılmadı; iş planı
 `notlar/ekip_masasi/aile3_asama1/kriptolog_surum4_betik_plani.md`.
 md. 106 kararları (D_MIN = 1, iki null kesişimi, α_T3 = 0,05, md. 78 güç cümlesi aynen), md. 107 ("md. 28g aynen"; kapıya 8. koşul), **md. 108** (kesişim: iki p + aynı ya da
 katı periyot, `kat_P`), **md. 109** (ikinci null: sûre içi, komşu sınıf korumalı karıştırma, `komsu_sinif`) ve **md. 110** (T4h / T4s Aşama 1'de hiç hesaplanmaz;
 Markov-2 tek model) ve **md. 111** (ayrıştırma kolları K5 + K6 + K7; K6 kol kapısı D3v; geri çekilme kuralı; K6 güç ≈ 0 uyarısı kayıtta) ve **md. 112** (ham kol K3 koşulmaz; kapı ölçütü (iii)
 yalnız raporlanır, kapı kararı (i) + (ii) + V-7; bedel cümlesi §10'da) ve **md. 113** (V paketi V-1…V-8 toplu onaylandı) işlendi. **Kapı 8 koşuldur** (§8.2);
 K6 kol kapısı (D3v, k = 9) ana kapının koşulu değildir, düşerse yalnız K6 düşer.
-**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 28g · 53d · 58b · 58c · 71c · 71d · 71e · 71h · 72i · 72m · 72q · 77 · 77a · 78 · 79 (79a) · 83 · 83a · 83b · 86 · 89c · 90 · 91c · **106 (106a, 106b, 106c)** · **107** · **108** · **109** · **110 (110a, 110b)** · **111** · **112 (112a, 112b)** · **113**.
+**Kararlar:** `notlar/KARARLAR_okuma_sonu.md` md. 28g · 53d · 58b · 58c · 71c · 71d · 71e · 71h · 72i · 72m · 72q · 77 · 77a · 78 · 79 (79a) · 83 · 83a · 83b · 86 · 89c · 90 · 91c · **106 (106a, 106b, 106c)** · **107** · **108** · **109** · **110 (110a, 110b)** · **111** · **112 (112a, 112b)** · **113** · **114** · **115** · **116**.
 **Kaynak belgeler:** `notlar/AILE3_ASAMA0_rapor.md` (§2.2 öz-vekil, §2.3, §4 K-A3-2, §5 N2 / N5, §6 körlük notu) · `notlar/KRIPTOLOG_TUR3_okuma_modelleri_ve_gizli_mesaj_testleri.md`
-(§2.1 T3, §2.8 program) · `notlar/AILE3_metin_tarihci_denetimi.md` · `betikler/aile3_t14_guc.py` (T3 kodu) · denetim `rapor_aile3_asama1_0.md`, `_1.md`, `_2.md`, `_3.md`, `_4.md`, `_5.md`, `_6.md`, `_7.md` · matematikçi kartı 1, 2, 3, 4, 5 ve 6 · biçim örneği `notlar/ONKAYIT_K3_H1k2.md`.
+(§2.1 T3, §2.8 program) · `notlar/AILE3_metin_tarihci_denetimi.md` · `betikler/aile3_t14_guc.py` (T3 kodu) · denetim `rapor_aile3_asama1_0.md`, `_1.md`, `_2.md`, `_3.md`, `_4.md`, `_5.md`, `_6.md`, `_7.md` · matematikçi kartı 1, 2, 3, 4, 5, 6 ve 7 · dilbilimci kartı `dilbilimci_k7_1.md` (K7 ölçütü) · biçim örneği `notlar/ONKAYIT_K3_H1k2.md`.
 **Öncelik kuralı:** Karar defteri bu metinden önce gelir. Bu metindeki her "eğilim" kriptoloğun önerisidir; kararı kullanıcı verir (§15).
-**Sıra:** §15 açık noktaları (kullanıcı; md. 91c; Tur 1 md. 106 ile, Tur 2 md. 107, 108, 109 ile, Tur 3 md. 110 ve md. 111 ile, Tur 4 md. 112 ve md. 113 ile kapandı; **açık nokta kalmadı**) → ön-kayıt sürüm 4 metni (md. 113 işlendi; bu sürüm) → dondurma ön şartları (§17 sonu; K5 girdisi önerisi kullanıcıya) → betik sürüm 4 (kapı dilleri, kollar ve Kur'an kipi betiğe) → §8.2 kalibrasyon kapısı → §8.3 güç ölçümü →
+**Sıra:** §15 açık noktaları (kullanıcı; md. 91c; Tur 1 md. 106 ile, Tur 2 md. 107, 108, 109 ile, Tur 3 md. 110 ve md. 111 ile, Tur 4 md. 112 ve md. 113 ile, Tur 5 md. 114–116 ile kapandı; **açık nokta kalmadı**) → ön-kayıt sürüm 4 metni (md. 113) → sürüm 4.1 (md. 114–116, matematikçi kart 7 B1–B7; bu sürüm) → dondurma ön şartları (§17 sonu; K7 listesinin denetimi ve dondurulması dahil) → betik sürüm 4 (kapı dilleri, kollar ve Kur'an kipi betiğe) → §8.2 kalibrasyon kapısı → §8.3 güç ölçümü →
 denetçi denetimi → betik tamamlanır (Kur'an kipi, parmak denetimi) → betik denetimi → **dondurma (Seviye 3)** → **T2'den sonra** tek gerçek koşu (Seviye 3; md. 71c).
 
 ---
@@ -464,7 +512,11 @@ md. 90: harf = rasm-2 token uzunluğu → T3'ün harf akışı md. 90 harf tanı
 | `veri/kuran_veri.json` | 64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853 |
 | `betikler/aile3_t14_guc.py` (T3 kodu kaynağı) | 1e8b2cf0caa58e7e5ec548b32a6c65ad84cc1cd40e1275c9cad0059f75cd2a31 |
 | `ciktilar/aile3/t14_guc.json` (Aşama 0 güç tablosu) | 5765b7b0a06c76cd509140afebc3a982012d1968f6e19658cfd88abf84286ce9 |
-| `tablolar/nakarat_katmani.json` (§9.2 K5 için aday girdi) | e77b7c407f5dc31a16b55f17b23a5a9adbd177e1df075fbf02dd32572acbd1f2 |
+| `tablolar/nakarat_katmani.json` (§9.2 K5 girdisi; md. 115: `nakarat3` · `rol_ilk == "tekrar"`) | e77b7c407f5dc31a16b55f17b23a5a9adbd177e1df075fbf02dd32572acbd1f2 |
+| `betikler/aile3_k7_liste.py` (§9.2 K7 listesini üreten dilbilimci betiği; md. 116; dondurmada yeniden doğrulanır) | 00f83fe9fed9a4fd13a4543c4abb2a74ae20e00fc73dee45bb05b5a4904bb878 |
+| `tablolar/aile3_k7_liste_TASLAK.json` (K7 taslağı, `liste` = (b), 67 ayet; **DONDURULMADI** — donmuş liste dosyasının SHA'sı dondurmada parmak izine girer, §9.2) | fc097bb315cd4f545be4b1e3e2bc0f595abf655b6baf39f89cc199579f131a51 |
+| `notlar/ekip_masasi/aile3_asama1/matematikci_1_sentetik/d3.json` (V-8 Δz_P kaynağı, `z_ort_P2..25`; B3) | 625e5d589aa91545ce13bc7e3522c6f99250a8930927acd5ece238be56458ebc |
+| `notlar/ekip_masasi/aile3_asama1/matematikci_1_sentetik/d3b.json` (V-8 Δz_P kaynağı, `z_ort_P2..25`; B3) | 4a3b2ce925c7ffad5668a181c282c0d270130286fbd4117ddb6e74db81b16830 |
 | `betikler/aile3_t3.py` (sürüm 3.2 iskelet; iki null, koşulamadı kuralı (tam eşitlikle), komşu sınıf kipi, karar sabitleri `KARAR_KESISIM` / `KARAR_KARISTIRMA` (md. 108 / 109); dondurmada yeniden yazılır) | 63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22 |
 | `notlar/ekip_masasi/aile3_asama1/matematikci_1_sentetik/mt_sentetik.py` (D3 / D3b / heterojen üreteçleri; kapı için kaynak) | 0d54603dbae5245fb54020c875f284632f4110f417860d2761fcada5bbfc992d |
 
@@ -559,6 +611,15 @@ kesişim kararı "kırılgan" etiketini tetikler (md. 107; §2); K3 koşulmadı�
 - Sentetik kip tohumları: metin `[20261208, 90, dil]`, gömme `[.., 91, dil, şema+1, ρ·1000+1, i+1 (, atlama)]`, parça boyu `[.., 92, dil, i+1]`,
   Markov vekili `[.., 93, dil, şema+1, ρ·1000+1, i+1 (, atlama), j+1]`, **sözcük vekili `[.., 95, dil, şema+1, ρ·1000+1, i+1 (, atlama), j+1]`** (sürüm 2); `S2_ELS_atlama` şema no 5.
   Kapı ve güç koşuları için kök bileşen **94** (matematikçinin 777 kökünden bağımsız; Ek B.4); alt bileşenleri §8.2 ve §8.3'te.
+- **Tohum bileşenleri, tekillik ve çekiliş düzeni — tek tanım (sürüm 4.1; matematikçi kart 7 B5 ve S7-1; bağlayıcı, kapı koşusundan önce; Kur'an, kapı ve güç kipleri):**
+  (1) **Tekillik** assert'i **tam demet** üzerinden yapılır (yalnız son bileşen değil): Kur'an kipinde (31 | 32, kol, s[, k]); kapıda (94, k, alt, i + 1[, j + 1]); güçte (94, k, 11–15, …).
+  (2) **Bileşenler** Python `int`'tir ve **1 ≤ bileşen < 2³²** (kök 20261208 dahil); betik her demeti kurarken bunu assert eder. Gerekçe (matematikçi, numpy 2.5.3'te denendi):
+  `SeedSequence` float'ı reddeder; 2³² ve üstü iki sözcüğe bölünür (`[1, 2**32]` ile `[1, 0, 1]` aynı akış); sondaki 0 yok sayılır (`[5, 0]` ≡ `[5]`). ρ·1000 + 1 bileşeni
+  `round` ile tam sayıya çevrilir (`int(round(ρ·1000)) + 1`). (3) **Parti kuralı:** bir parçanın B vekili kendi tek akışından **250'lik partilerle** üretilir (B = 999 → 250, 250,
+  250, 249; B = 99 → tek parti); parti boyu ve parti içi çekiliş sırası kodda sabittir, vektörleştirme değişikliği akışı değiştirir ve betik SHA'sıyla donar. (4) **Skaler çekilişler**
+  (D3v ayet boyları dahil; `rng.lognormal(math.log(medyan), lss)`) **tek tek** yapılır; `size=k` ile toplu çekip kesmek yasaktır (akışı ileri sarar, sonraki çekilişleri değiştirir).
+  (5) Öz-sınama: yapay bir tohum çakışmasında tekillik assert'inin tetiklendiği denetlenir (kart 7 Öneri 8). Bu kurallar öz-sınamanın kendi iç tohumlarına uygulanmaz (onlar
+  sürüm 1–3.2 çıktılarının bayt eşitliği için olduğu gibi kalır).
 
 ### 6.3 İkinci null: sûre içi, komşu sınıf korumalı sözcük karıştırma vekili (md. 106a, md. 109; tanım sürüm 2, seçenek (b) sürüm 3; sonuç görülmeden)
 - **Karıştırma birimi: rasm-2 token** — ana akışın `aile3_taban.rasm2_tokenlar` tokenları (§3.1; md. 83, 83a, 83b, 86, 90). Token = akışta iki boşluk sembolü arasındaki harf
@@ -693,6 +754,9 @@ Not: Aşama 0 güçleri B = 19, α = 0,05, D_MIN = 1, tek metinde ve **tek null*
 Bir şema × oran hücresi için "**T3'ün null sonucu bunu dışlar**" denebilmesi için: §8.3 ölçümünde, seçilen tasarımla (birim, eşik, D_MIN = 1, iki null, kesişim biçimi
 `kat_P` (md. 108), karıştırma kipi `komsu_sinif` (md. 109), α_T3 = 0,05, B_güç = 99), **kesişim kararının** gücü için, **güç dillerinin
 hepsinde** (D1, D2, D3) güç için **tek yönlü %95 Clopper–Pearson alt sınırı ≥ 0,80**; R = 200 → **≥ 170 / 200 başarı** (170 / 200'ün alt sınırı 0,802; 169 / 200'ün 0,797).
+**Tek tanım (sürüm 4.1; matematikçi kart 7 B4):** alt sınır = `scipy.stats.beta.ppf(0,05; x, n − x + 1)` (x = 0'da 0), x = kesişim kararının "desteklendi" sayısı, **n = 200**;
+koşulamayan güç tekrarı (§7.3) başarı sayılmaz, payda 200 kalır (kapı ölçütü (i) ile aynı mantık). Bu tek yönlü sınırdır; V-8'in iki yönlü aralığı (§8.2) ayrı işlevdir.
+`scipy.stats.binomtest(…).proportion_ci(0.95)` iki yönlüdür, V-1'de kullanılmaz.
 Biri tutmazsa hücre "bilgisiz". B_güç < gerçek koşu B'si olduğundan ölçülen güç **tutucu kestirimdir** (§7.2) ve böyle raporlanır. Her null'un tek başına gücü betimlemedir.
 md. 106c gereği bu kural güç cümlesini değiştirmez; §8.5 tablosunu ve §8.4 çelişki notunu doldurur.
 Bu kural §8.3 çıktısı görüldükten sonra değiştirilemez (değişirse sapma, §14).
@@ -754,18 +818,21 @@ parçanın başından); R = o sınırdan parçanın sonuna kadar kalan harf say�
 parçanın sonuna kadar sürer ve R = 0 olur; değilse **ayetin sınırı, ayet başından sayıldığında L'inci harfi içeren token'ın sonudur** (ayet token bölmez) ve R bu sınırdan
 sonra kalan harf sayısı olur; bu durumda 1 ≤ R ≤ 7 ise kalan harfler (tokenlarıyla) bu ayete katılır, sınır parçanın sonuna gider ve R = 0 olur. **R = 0 olunca boy çekilişi
 durur**; akışın bir sonraki çekilişi (c)'dir. **Boş ayet doğmaz:** her sınır, ayetin başından sonra gelen ve L'inci harfi içeren token'ın sonudur, yani her ayet en az bir
-token ve en az 8 harf içerir (parça ≥ 101 harftir, boşluksuz; tek ayetlik parçada bütün parça bir ayettir). Ham kümülatif toplamlardan (Σ L) sınır hesaplayıp sonra kaydırmak (denetçinin
+token ve en az 8 harf içerir (parça ≥ 101 harftir, boşluksuz, sonek eklenmeden önce — sürüm 4.1, matematikçi kart 7 Öneri 1; tek ayetlik parçada bütün parça bir ayettir).
+**Boy çekilişleri skaler, tek tek** yapılır (§6.2 tohum maddesi (4); matematikçi kart 7 S7-1); boy çekilişi sayısı ayet sayısına eşittir (öz-sınama assert'i).
+Ham kümülatif toplamlardan (Σ L) sınır hesaplayıp sonra kaydırmak (denetçinin
 (A) okuması) seçilmedi; tanım sonuç görülmeden yazıldı. (c) **kafiye soneki** — aynı akıştan bir çekiliş, < 0,5 → WN, değilse YN (parça başına bir kez); (d) **ekleme** — aynı
 akıştan, ayetler sırasıyla, ayet başına bir çekiliş; < 0,8 → sonek ayetin son tokenının sonuna eklenir (son token zaten WN / YN ile bitse de eklenir, ör. …WNWN; bilerek
-bırakıldı, sentetikte zararsız — matematikçi kart 6 S3 not 1). Sürüm 3.3'teki "rejim, parçanın alt 5 akışından ilk çekiliştir" ifadesi parça başına akış tanımlamıyordu (alt 5 tekrar
+bırakıldı, sentetikte zararsız — matematikçi kart 6 S3 not 1). **Ayet sınırları token indisiyle tutulur;** (d)'deki sonek ekleme sınırları kaydırmaz; K6 null'larında ayet boyu n_v
+sonek eklenmiş boydur (sürüm 4.1, matematikçi kart 7 Öneri 2). Sürüm 3.3'teki "rejim, parçanın alt 5 akışından ilk çekiliştir" ifadesi parça başına akış tanımlamıyordu (alt 5 tekrar
 başınaydı; Z-4); parça bileşeni eklendi, (b)'deki token sonuna kaydırma ve artık kuralı sürüm 3.4'te yazıldı (sürüm 3.3'te yoktu); sürüm 3.4'ün "kümülatif harf sayısının ulaştığı token"
 ifadesi iki türlü okunuyordu (denetçi rapor 6 Z-6) ve yukarıdaki tek tanımla değiştirildi.
 (3) **Sınanan:** K6'nın iki null'u (§9.2; ayet ayet, son 2 harfe bağlanan Markov-2 köprüsü; ayet içi komşu sınıf karıştırma + ayet son tokenı yerinde) `kat_P` kesişimiyle;
 vekil tohumları alt 3 `[.., 94, 9, 3, i+1, j+1]`, alt 4 `[.., 94, 9, 4, i+1, j+1]`. Markov modeli (md. 110b tek model; §9.2 ortak kural 3 "kolun kendi akışı") D3v'de
 **sonek eklenmiş** akışın parça içi üçlülerinden kurulur (sürüm 3.5; denetçi rapor 6 Ö-13). Parçanın ilk tokenı (yarım olabilir) da yerinde sabittir (V-6'nın ilk token hâli; son token
 zaten ayet sonu kuralıyla sabit; sürüm 3.4). R0 = 500, B = 99, ölçütler ana kapıyla aynı: karar (i) + (ii) + V-7, (iii) yalnız raporlanır (md. 112b; iki kapıda aynı).
-Düşerse **yalnız K6 düşer** (tablo K5 + K7 ile, K7 listesi de yoksa yalnız K5 ile kurulur, §9.2); ana kapı ve ana hüküm etkilenmez. Şansla düşme ≈ %1,0 (tek koşul; md. 112b
-sonrası) — **bu yalnız doğru kalibre durumdaki şans payıdır, beklenen düşme olasılığı değildir** (matematikçi kart 6 S1.2): D3v D3c dilinden kurulur ve Markov-2 tarafı
+Düşerse **yalnız K6 düşer** (tablo K5 + K7 ile, K7 listesi de yoksa yalnız K5 ile kurulur, §9.2); ana kapı ve ana hüküm etkilenmez. Şansla düşme en çok ≈ %1,0 (tek koşul; md. 112b
+sonrası; üst sınır, matematikçi kart 7 Öneri 3) — **bu yalnız doğru kalibre durumdaki şans payıdır, beklenen düşme olasılığı değildir** (matematikçi kart 6 S1.2): D3v D3c dilinden kurulur ve Markov-2 tarafı
 sentetik uyumlu dillerde yanlıdır (md. 106a gerekçesi); bu yanlılık kesişim yanlış alarmını yükseltirse K6 kol kapısının (i)'de düşmesi olasıdır (öngörü; yön ve büyüklük
 ölçülmedi). Düşerse Tablo C / D kullanılır.
 **Kapı gücü göstermez (matematikçi kart 5 S1.2):** D3v boyutu (yanlış alarmı) sınar; K6'nın sözcük tarafı zaten kesindir. K6'nın neredeyse sıfır gücü (kısa ayetlerde vekil ≈
@@ -779,11 +846,17 @@ tohumuyla üretilen D3c metninin izdüşümüdür (dil örneği D3c'ninki, dil_n
 raporlanır, kapıyı düşürmez. Her koşulda; ana kapıda ve K6 kol kapısında aynı.**
 - **(i) Kesişim kararı sayımı ≤ 37 / 500.** α* = (r_maks + 1)/(B + 1) = 5/100 = 0,05 (ulaşılabilir boyut, Y-4); Bin(500; 0,05)'in %99 üst sayımı 37 (P(X > 37) = 0,0077).
   Kesişimin boyutu ≤ 0,05 olduğundan sınır tutucu yöndedir. (Sürüm 1.1'deki "α harcama" ≤ 18 ve "payda = program" ≤ 7 sınırları seçilmedi, md. 106b.)
-- **(ii) p_∩ = max(p_M, p_S) ortalaması ≥ 0,468** (0,5 − 2,5 · 0,289 / √500; sürüm 1.1 eşiği). Null altında iki null'dan biri geçerliyse p_∩ o null'un p'sinden
+- **(ii) p_∩ = max(p_M, p_S) ortalaması ≥ 0,468** (sürüm 1.1 eşiği; kaynağı 0,5 − 2,5 · 0,289 / √500 = 0,46769; bağlayıcı olan yazılı değer **0,468**'dir, md. 113).
+  **Tek tanım (sürüm 4.1; matematikçi kart 7 B1):** B = 99'da p_∩ = (r_∩ + 1)/100, r_∩ = max(r_M, r_S) (B_M = B_S olduğu için); ölçüt tam sayı aritmetiğiyle
+  **5 · Σ(r_∩ + 1) ≥ 234 · n**, Σ koşulabilen tekrarlar üzerinden, n = koşulabilen tekrar sayısı (V-7); **eşik n'e göre yeniden hesaplanmaz**; kayan nokta karşılaştırması yapılmaz
+  (formül değeri ile yazılı değer n = 500'de Σ ∈ [23 385, 23 399] penceresinde farklı karar verirdi). Öz-sınama sınır penceresini (Σ = 23 384 / 23 385 / 23 400) sınar (Öneri 8).
+  Null altında iki null'dan biri geçerliyse p_∩ o null'un p'sinden
   stokastik olarak büyüktür → E[p_∩] ≥ (B + 2)/(2(B + 1)) = 0,505 (B = 99). Ölçüt tek yönlüdür (liberalliği yakalar). **Okuma notu (denetçi rapor 2 §4):** max ile (ii) gevşektir;
   iki null birlikte liberal olsa bile ortalama 0,468'in üstünde kalabilir. Kesişimin liberalliğini fiilen ölçen ölçüt (i)'dir; (ii) kapı raporunda "tek null'dakinden zayıf" diye okunur.
 - **(iii) Ortak yanlılık — betimleme (md. 112b; kapı kararına girmez).** Her null X ∈ {M, S} ve her P için m_P^X = R0 tekrarda ortalama z_P^X; "yanlı" ⇔ |m_P^X| > **0,179**
-  (= 4 / √500; sonuç görülmeden kondu, md. 112b ile betimleme eşiği olarak kalır). **"(iii) aşıldı" ⇔ (md. 108 biçimi) bir P'de Markov null'u yanlı ve P ile aynı ya da biri
+  (= 4 / √500; sonuç görülmeden kondu, md. 112b ile betimleme eşiği olarak kalır). **Tek tanım (sürüm 4.1; matematikçi kart 7 B2):** eşik yazılı **0,179**'dur (4 / √500 = 0,17889),
+  n < 500'de de değişmez; m_P^X = §5.1 **simetrik standartlaştırmalı** z_P^X'in (gözlenen + o null'un B vekili, ddof 1) **koşulabilen tekrarlar** üzerinden ortalamasıdır; başka z kullanılmaz.
+  **"(iii) aşıldı" ⇔ (md. 108 biçimi) bir P'de Markov null'u yanlı ve P ile aynı ya da biri
   ötekinin katı olan bir P′'de sözcük null'u yanlı** (P = P′ dahil). (iii) aşılan koşul **düşmez**; kapı raporunda "(iii) aşıldı" diye yazılır ve V-8 betimlemesi tetiklenir.
   Ölçüt mantığı: kesişim ancak iki null'un yanlılıkları karar kuralının birleştirebileceği yerde buluşursa liberal olur. Seçilmedi (md. 112b): "(a) 0,179 aynen" (kapıyı düşüren
   ölçüt olarak), "(b) 0,5". Seçilmeyen biçimlerin (iii) tanımları ("yalnız iki p": herhangi P ve P′; "aynı P*": aynı P) düştü (md. 108).
@@ -797,8 +870,20 @@ parçalarda (≥ 101 harf, çok token) koşulamama olasılığı çok düşükt�
 kat oranları. Tek null sayımları yalnız bilgi içindir; "Markov tek başına geçti / düştü" kapı sonucu sayılmaz. **(iii) aşılan koşulda ek betimleme (V-8; md. 113 ile onaylandı; matematikçi
 kart 4 S4-2; md. 112b: "(iii) eşiği aşıldığında yazılır"):** aynı koşulun (i) kesişim oranı Clopper–Pearson %95 aralığıyla ve sözcük null'unun m_P profilinin M1 uyum profiliyle
 (Δz_P = ort z_P(D3b) − ort z_P(D3); `matematikci_1_sentetik/d3.json`, `d3b.json`'dan sürüm 4'te, kapıdan önce hesaplanıp SHA'sıyla buraya yazılır) korelasyonu; ayrıca (sürüm 3.5,
-matematikçi kart 6 S3 isteğe bağlı ek) iki null'un m_P profillerinden (24 P'nin hepsi; normal yaklaşım, c = 3,071) her null için **örtük tek null boyutu**. Ölçütler ve eşikler
+matematikçi kart 6 S3 isteğe bağlı ek) iki null'un m_P profillerinden (24 P'nin hepsi; normal yaklaşım, c = 3,0708) her null için **örtük tek null boyutu**. Ölçütler ve eşikler
 değişmez; bu betimleme kapı kararına girmez ve kapıdan önce eklenir, sonra eklenmez.
+**V-8 tek tanımları (sürüm 4.1; matematikçi kart 7 B3, B4, B7; bağlayıcı, kapı koşusundan önce; üçü de yalnız betimleme):**
+(a) **Clopper–Pearson aralığı (B4):** iki yönlü %95; alt = `beta.ppf(0,025; x, n − x + 1)`, üst = `beta.ppf(0,975; x + 1, n − x)`; x = 0'da alt 0, x = n'de üst 1. x = ölçüt (i)'nin
+kesişim kararı sayımı, **n = 500** ((i)'nin paydası; koşulamayan tekrar red sayılmaz). V-1'in tek yönlü alt sınırı (§8.1) ayrı işlevdir.
+(b) **Δz_P korelasyonu (B3):** kaynak `d3.json` ve `d3b.json`'ın **üst düzey `z_ort_P2..25`** alanıdır (D_MIN = 1, T14 `t3_A` tasarımıyla uyumlu olan; dosya SHA'ları §3.1);
+`dmin.dmin12.z_ort` ve `dmin.dmin21.z_ort` kullanılmaz. Δz_P = z_ort_P(D3b) − z_ort_P(D3), P = 2..25 artan sırayla; vektör betik sürüm 4'te kapıdan önce hesaplanır, serileştirme
+biçimi betikte sabitlenir ve SHA'sı ‹…› buraya yazılır. Korelasyon **işaretli Pearson**, sözcük null'unun m_P^S profili ile Δz_P arasında, **24 P'nin hepsi**; **p değeri verilmez**
+(P'ler bağımsız değildir: P ile 2P ortak c_d taşır). Raporda yazılacak betimleme notu: M1'in z'si yalnız vekillerle standartlaştırılmıştır (gözlenen hariç), kapının m_P'si
+simetriktir → ölçek ve büyük değerlerde sıkışma farkı vardır; Pearson ölçekten bağımsızdır, sıkışmadan değil. M1 değerleri 2 ondalığa yuvarlı, kök 777, tek null (Markov),
+R = 30 (profil başına SE ≈ 0,183, Δz'de ≈ 0,26); bilgi P = 2–10'da yoğundur.
+(c) **Örtük tek null boyutu (B7):** her null X için 1 − Π_{P = 2..25} [Φ(c − m_P^X) − Φ(−c − m_P^X)], c = Φ⁻¹(1 − (1 − 0,95^{1/24})/2) = **3,0708** (önceki sürümlerdeki 3,071 bunun
+yuvarlağıdır), m_P^X (iii)'teki tanımla. Varsayımlar (raporda yazılır): z_P ~ N(m_P, 1) ve P'ler arası bağımsızlık — ikisi de yaklaşıktır (simetrik z'nin varyansı B/(B + 1);
+P ile 2P bağımlı). Çıktı yalnız betimlemedir, (i)'nin ölçtüğü oranın yerine geçmez.
 **Kapı çıktısı alanları (denetçi rapor 3 Ö-3):** kapı çıktısı her koşulda `karistirma` ve `kenar_sabit` alanlarını **zorunlu** yazar (sürüm 4 kapı kodu); karıştırma kipi tohum
 bileşeni değildir (yalnız biri seçilir), parmak izine (`KARISTIRMA`) girer.
 **Ölçüt (iii)'ün rolü karara bağlandı (md. 112b; Kart 12, eski V-9; denetçi rapor 3 §10; md. 109 kaydı):** (iii) yalnız raporlanır; kapı kararı (i) + (ii) + V-7. 0,179 yanlış
@@ -807,9 +892,11 @@ büyük olasılıkla beklenir (matematikçi kart 4 S2.3; öngörü, ölçülmedi
 yanlış alarmı 0,065 ise (i)'nin yakalama olasılığı ≈ %18, 0,07'de ≈ %32, 0,085'te ≈ %79; %95'e ≈ 0,096'da ulaşır (Bin(500; p) > 37; aritmetik; denetçi rapor 6 Ö-14, matematikçi
 kart 6 S1.1). Öngörülen bölge (≈ 0,06–0,085) (i)'nin kör olduğu aralıktır → bu bölgede kapının "geçti" sonucunun bilgi değeri düşüktür (matematikçi kart 6 S1.2). Sonuç raporu
 cümlesi §10'dadır. Rol ve 0,179 betimleme eşiği sonuç görülmeden kondu; kapıdan sonra değiştirilmesi sapmadır (§14).
-**Şansla düşme (md. 112b sonrası; sürüm 3.5, denetçi rapor 6 Ö-18):** doğru kalibre bir kesişimde koşul başına ≈ %0,97 ((i) ≤ %0,77 — boyut 0,05'in altındaysa daha az;
-(ii) ≲ %0,21; (iii) artık kapı ölçütü değildir) → kapı 8 koşul (md. 107, md. 109): **≈ %7,5** (bağımsızlıkla, 1 − 0,9903⁸; birleşim sınırıyla %7,8). K6 kol kapısı (k = 9) ayrı
-sayılır: şansla düşme ≈ %1,0; ana kapıyla birlikte en az bir düşme ≈ %8,4 (1 − 0,9903⁹), ama K6 kapısının düşmesi yalnız K6'yı düşürür (§9.2). Bu yüzdeler yalnız şans payıdır;
+**Şansla düşme (md. 112b sonrası; sürüm 3.5, denetçi rapor 6 Ö-18; sürüm 4.1'de "en çok", matematikçi kart 7 Öneri 3 ve 5):** doğru kalibre bir kesişimde koşul başına en çok ≈ %0,97 ((i) ≤ %0,77 — boyut 0,05'in altındaysa daha az;
+(ii) ≲ %0,21; (iii) artık kapı ölçütü değildir) → kapı 8 koşul (md. 107, md. 109): **en çok ≈ %7,5** (bağımsızlıkla, 1 − 0,9903⁸; birleşim sınırıyla %7,8). K6 kol kapısı (k = 9) ayrı
+sayılır: şansla düşme en çok ≈ %1,0; ana kapıyla birlikte en az bir düşme en çok ≈ %8,4 (1 − 0,9903⁹), ama K6 kapısının düşmesi yalnız K6'yı düşürür (§9.2). **Tasarımı durduran
+yalnız ana kapının düşmesidir (en çok ≈ %7,5);** md. 113 kaydındaki "≈ %8,4" K6 kol kapısını da sayan ikinci sayıdır. Yüzdeler üst sınırdır: iki null da geçerliyse kesişim
+boyutu 0,05'in altında, p_∩ ortalaması 0,505'in üstündedir ((ii) neredeyse hiç düşmez; matematikçi kart 7 S7-2). Bu yüzdeler yalnız şans payıdır;
 K6 kol kapısı için beklenen düşme olasılığı değildir (yukarıda, matematikçi kart 6 S1.2). Sürüm 3.4'teki %8,7 / %9,7 (iii) kapı ölçütüyken (Kart 12 (a) altında) geçerliydi.
 **Sürüm 1.1'den kalan, değişmeyen:** %99 üst sınır kuralı (7 koşulda %95 ile yalnız şansla en az bir düşme ≈ %30 olurdu), R0 = 500, D3c (matematikçinin Ek B.4 şartı:
 kapı en az bir bağımsız şablon varyantıyla sınanır), ölçüt (ii) eşiği. Sürüm 1.1'in "seçilen D_MIN ile" ifadesi md. 106a ile "D_MIN = 1, iki null" oldu.
@@ -924,12 +1011,21 @@ Tablo Aşama 0 tek null (Markov-2) kanıtıdır. Kesişimin gücü tek null güc
   6. **Tohum (denetçi rapor 4 Z-1):** kesimli kollarda Markov `[20261208, 31, kol, s, k]`, sözcük `[20261208, 32, kol, s, k]`, k = sûre s içindeki **boş olmayan** kesimin mushaf sırasıyla
      numarası (1, 2, …; tek kesimli sûrede k = 1; ardışık iki çıkarılan ayet arasında ya da sûre başında / sonunda harfsiz kalan aralık kesim sayılmaz, numara almaz — sürüm 3.4,
      denetçi rapor 5 Ö-8); kesimsiz kolda (K6) `[20261208, 31 | 32, 6, s]` (§6.2). Bir parçanın B vekili kendi tek akışından, 250'lik partilerle. Gerçek kip bütün kol
-     tohumlarının tekilliğini assert eder; betiğin `parca_no` kuralı sürüm 4'te (s, k) çiftine genişletilir (sürüm 3.3 betiği değişmedi).
+     tohumlarının tekilliğini assert eder (tam demet üzerinden, §6.2 B5); betiğin `parca_no` kuralı sürüm 4'te (s, k) çiftine genişletilir (sürüm 3.3 betiği değişmedi).
   7. **Kapı:** K5 ve K7 ana null'ların aynısını (kısalmış parçalarla) kullanır → ayrı kapı koşulu yok (kapının sentetik parça boyları kısa parçaları da içerir,
      V-4). K6 yeni null'dur ve K6 kol kapısından (§8.2, D3v) geçmeden kullanılmaz.
-  - **K5 nakarat çıkarılmış (md. 111):** `tablolar/nakarat_katmani.json`'daki nakarat ayetleri akıştan çıkarılır; kesimli kol (ortak kural 2). Kullanılacak alan / kural adı
-    dondurmadan önce sabitlenir (alan adı okunur, harf akışı ölçülmez); sürüm 4'te kriptolog önerisi (a)/(b) §17 sonunda ("Dondurma ön şartı 4 — K5 girdisi önerisi";
-    Seviye 2, kullanıcı kararı bekliyor; eğilim (a) `nakarat3` · `rol_ilk == "tekrar"`, md. 25 ana tanımı). Nakaratı sık sûrelerde (55, 77) kesimler çoğunlukla tek ayettir → vekil gözlenene yaklaşır; bu yanlılık değil
+  8. **Kesimli kollarda havuzlama — tek tanım (sürüm 4.1; matematikçi kart 7 B6; bağlayıcı):** (1) c_d = Σ_k eşleşme_k(d) / Σ_k (n_k − d)⁺, pay ve payda **tam sayı toplamlarıyla**
+     (bütün sûre ve kesimler üzerinden); kesim başına c_d'lerin ortalaması alınmaz (kısa kesimlere aşırı ağırlık verirdi). (2) Markov modelinin üçlüleri yalnız kesim içinden
+     sayılır; çıkarılan ayetin iki yanını birleştiren üçlü sayılmaz (ortak kural 3'ün açık hâli). (3) Her d için gözlenen ve vekil paydaları **birebir eşittir** (assert).
+     (4) Herhangi bir d'de Σ(n_k − d)⁺ = 0 ise kol koşulamadı (104 sûrede beklenmez; assert). (5) n_k < 3 → Markov vekili = gözlenen (ortak kural 4); tek tokenlık kesim sözcük
+     tarafında sabittir; Kur'an kipinde `kenar_sabit` yoktur (ortak kural 5). (6) Boş kesim numara almaz; k sayımı çıkarma işleminden **sonra**, harfi olan kesimler üzerinden
+     yapılır (ortak kural 6).
+  - **K5 nakarat çıkarılmış (md. 111; girdi **md. 115**, kullanıcı: "(a) İlk geçiş kalsın") — bağlayıcı tanım:** `tablolar/nakarat_katmani.json` (SHA256 `e77b7c40…acbd1f2`, §3.1)
+    alanı **`nakarat3`**, `ayet` sözlüğünde **`rol_ilk == "tekrar"`** olan ayetler akıştan çıkarılır; her nakarat öbeğinin sûredeki ilk tam geçişi (`temsilci`) kalır (md. 25 ana
+    tanımı; dosyanın `_meta.uyari`'sındaki kural). `nakarat2` ve `rol_son` kullanılmaz; kalıbın ayetin yalnız bir parçası olduğu ayetler (`temsilci_ic`, `ic_gecis`) çıkarılmaz.
+    Bu kolda "nakarat ayetleri" = md. 25 anlamında tekrar ayetleridir; Tablo A–D cümleleri değişmez. Seçilmedi (md. 115): "(b) `rol_ilk` ∈ {`temsilci`, `tekrar`} (ilk geçiş dahil)".
+    Kesimli kol (ortak kural 2). Betik dosyayı SHA denetimiyle okur; SHA parmak izine girer (§17 ön şart 12). Karar yalnız alan adlarıyla, sonuç görülmeden verildi (harf akışı
+    ölçülmedi; md. 115). Nakaratı sık sûrelerde (55, 77) kesimler çoğunlukla tek ayettir → vekil gözlenene yaklaşır; bu yanlılık değil
     seyrelmedir (matematikçi kart 5 S2; öngörü, ölçülmedi).
   - **K6 fâsıla korumalı vekiller — bağlayıcı tanım (md. 111; kullanıcı: "(b) Kafiye yerinde tutularak"; sürüm 2, md. 109 sonrası sürüm 3.2, Markov tarafı sürüm 3.3'te tamamlandı; sürüm 3.4'te değişmedi):** K6 kolun **iki null'unun ikisinin de yerine**
     geçer (üçüncü null eklenmez; ana kolun null'ları K6'da kullanılmaz). Kesimsiz kol (parça = sûre); kol akışı ana akış.
@@ -948,8 +1044,19 @@ Tablo Aşama 0 tek null (Markov-2) kanıtıdır. Kesişimin gücü tek null güc
     sûreler K6'da fiilen sınanmaz; K6'nın "geçmedi"si bilgi taşımaz; satır 1'e K6 ile ulaşmak çok zordur (öngörü, ölçülmedi). K6'nın sınayabildiği yer uzun ayetli sûrelerdir;
     sonucu sûreler arası rejim farkıyla karışır. **Uyarı md. 111 kaydındadır; K6'nın "ayırt edilemedi"si açıklama kanıtı değildir (yukarıdaki güç uyarısı, ek cümle 3).** **Yeni null'lardır**; §8.2'deki K6 kol kapısından (D3v) geçmeden kullanılmaz (geçmezse yalnız K6 düşer).
   - **K6′ ayet son sözcükleri çıkarılmış — seçilmedi (md. 111).** Tanımı sürüm 3.3 §9.2'de (git `28ca1aa6`); bu sürümde kurulmaz, kodu yazılmaz.
-  - **K7 liste ayetleri çıkarılmış (md. 111):** listeyi dilbilimci dondurmadan önce, sonuç görülmeden yazar; kesimli kol (ortak kural 2). **K7 listesi dondurma anına kadar
-    yazılmamışsa K7 kurulmaz** ve tablo kalan kollarla kurulur (md. 111'in geri çekilme kuralı; ayrıca sorulmaz; denetçi rapor 4 Ö-1): K5 + K6, K6 kol kapısı da düştüyse yalnız K5.
+  - **K7 liste ayetleri çıkarılmış (md. 111; ölçüt **md. 116**, kullanıcı: "(b) Orta — 67 ayet") — bağlayıcı ölçüt:** liste ayeti = bağlaç (و / ف öneki ya da ayrı yazılan
+    أَوْ / ثُمَّ / أَمْ) ile ya da bağlaçsız sıfat dizisiyle (bağlaçsız öğe yalnız bitişikse, iki öğe de sıfat sınıfındaysa — ADJ / ism-i fâil / ism-i mef'ûl — ve ال durumu ile
+    cinsiyet-sayısı aynıysa) art arda sayılan, öğe arası en çok 2 bağımlı kelime (tamlayan, aynı durumda sıfat, ayrı yazılmış harf-i cer) taşıyan, **≥ 4 aynı i'râb durumlu isim
+    öğeli** bir dizi içeren ayet; ayette en uzun dizi eşiği geçerse **bütün ayet** çıkarılır. Öğe / dizi çekirdeği ve tam tanım dilbilimci kartındadır (`notlar/ekip_masasi/aile3_asama1/dilbilimci_k7_1.md`;
+    `morph_duzeltme.json` üst katmanı uygulanır). Liste yalnız morfoloji / i'râb düzeyinde üretilir, harf istatistiği yoktur: betik `betikler/aile3_k7_liste.py` (SHA256
+    `00f83fe9fed9a4fd13a4543c4abb2a74ae20e00fc73dee45bb05b5a4904bb878`), taslak `tablolar/aile3_k7_liste_TASLAK.json` (SHA256 `fc097bb315cd4f545be4b1e3e2bc0f595abf655b6baf39f89cc199579f131a51`), **`liste` anahtarı**
+    (67 ayet; `secenek_a` ve `secenek_c` yalnız karşılaştırma içindir, K7'de kullanılmaz). Seçilmedi (md. 116): "(a) dar — yalnız و, ≥ 5 öğe, 24 ayet", "(c) geniş — (b) +
+    ayetler arası yemin dizileri, 113 ayet". Sınır vakaları md. 116 kaydındadır (7:54 / 2:155 / 5:97 dizi başına fazladan öğe; 4:23 ve 5:3 eksik sayım, listeye giriş etkilenmez;
+    2:125 / 22:26 iki öğe). **Liste DONDURULMADI:** dilbilimci (b) listesini denetçi incelemesinden sonra, sonuç görülmeden dondurur; **donmuş listenin SHA'sı** (ve üreten betiğin
+    SHA'sı) parmak izine girer (§13 madde 6, §17 ön şart 12); donmuş liste taslağın `liste` anahtarından farklıysa fark ve gerekçesi kayda yazılır. Kesimli kol (ortak kural 2).
+    **K7 listesi dondurma anına kadar yazılmamışsa K7 kurulmaz** ve tablo kalan kollarla kurulur (md. 111'in geri çekilme kuralı; ayrıca sorulmaz; denetçi rapor 4 Ö-1): K5 + K6,
+    K6 kol kapısı da düştüyse yalnız K5. *Kriptolog okuması (karar değil; dondurma kartıyla onaya):* md. 116'dan sonra "yazılmış" = dilbilimcice **dondurulmuş** liste; taslak
+    tek başına K7'yi kurmaz.
 - **Kesişim–birleşim gerekçesi (M8; matematikçi kart 5 S3):** tek olumlu yorum cümlesi (satır 1) ana kol ve kurulan **bütün** kollarda kesişim kararı geçerken kurulur; bu, α düzeyinde
   düzeltmesiz geçerli bir kesişim–birleşim testidir (`kat_P` ret bölgesini yalnız daraltır) → kollar aileye girmez. Koşul: her kolda iki null'dan en az birinin H0'ı doğru olmalı.
   **Sınır (S3(a)):** öteki satırlardaki "… ayırt edildi" parçaları tek tek α düzeyindedir, kollar arası toplamda değil (birden çok kolun H0'ı aynı anda doğruysa en az bir yanlış
@@ -1054,7 +1161,8 @@ kullanıcı onayına girer.
 ## §11 Körlük beyanı
 
 **Etiket önerisi: T3 için körlük KORUNMUŞ (dolaylı bilgi notlarıyla).** Hiçbir harf akışı otokorelasyonu, periyot ölçüsü ya da Markov modeli Kur'an üzerinde
-hesaplanmadı ve görülmedi (denetçi bağımsız taraması bu çekirdeği doğruladı, rapor §7). Aşağıdakiler bilinir:
+bu depoda hesaplanmadı ve görülmedi (denetçi bağımsız taraması bu çekirdeği doğruladı, rapor §7). **Mod C için durum belirsizdir** (md. 114; kullanıcı: "Hatırlamıyorum";
+§11.1 madde 9); etiketin dondurma kartındaki son yazımı ayrıca sorulur (§17 ön şart 11). Aşağıdakiler bilinir:
 
 ### 11.1 Önceki turlarda görülenler
 1. **md. 71h / TUR3 §3.3:** `ar_saf` tek-harf sıklıkları (tam liste) görüldü. *Kriptolog yorumu:* A_P yerel tabana göre fark, z vekillere göre olduğu için tek-harf
@@ -1076,6 +1184,10 @@ hesaplanmadı ve görülmedi (denetçi bağımsız taraması bu çekirdeği doğ
 9. **(Sürüm 1, D-9) Mod C / `kuran_v22.html` depoda yok** (`git ls-files`). Orada harf ya da bits dizisi üzerinde periyot / spektrum yapılıp yapılmadığı bu depodan
    **denetlenemedi**. Kullanıcıya tek satırlık bilgi sorusu (kart değil): "Mod C'de (kuran_v22) harf ya da sesli / sessiz dizisi üzerinde periyot, otokorelasyon ya da
    spektrum hesabı yapıldı mı?" Yanıt "evet" ise körlük etiketi "kısmen bozuk (Mod C)" olur ve yanıt kayda girer.
+   **Yanıt — md. 114 (2026-12-08), kullanıcı: "Hatırlamıyorum" → BELİRSİZ.** Mod C'de harf ya da sesli / sessiz dizisi üzerinde periyot, otokorelasyon ya da spektrum hesabı
+   yapılıp yapılmadığı bilinmiyor. Yönetici notu (md. 114): Mod C dosyası depoda yok; proje belleğine göre Mod C'de akustik ölçüm (formant, spektral analiz) ve ikili sesli / sessiz
+   kodlama var. Sonuç: "kısmen bozuk (Mod C)" etiketi tetiklenmedi (yanıt "evet" değil), ama "Mod C'de böyle bir hesap yapılmadı" da denemez. Körlük etiketinin dondurma
+   kartında nasıl yazılacağı (ör. "kısmen kör / belirsiz") dondurma kartıyla birlikte ayrıca sorulur (md. 114; §17 ön şart 11).
 10. **(Sürüm 1, D-9) `tablolar/matematikci_mercek.json`:** "Döngüsel '43 harf/satır' yakalandı (satir_tam = harf // 43, totoloji)". Depoda kayıtlı tek "harf periyodu" gözlemi;
     P = 43 > PMAX ve alan tanımından gelen yapay iz; T3'e bilgi taşımaz.
 11. **(Sürüm 1, D-9) Okuma 1:** bütün ekip 6.236 ayeti okudu; `fs` / `fasila_tipi` marjinalleri sûre sûre görüldü (aday 804 vb.). T3 ana istatistiği için bilgi değil;
@@ -1095,6 +1207,8 @@ hesaplanmadı ve görülmedi (denetçi bağımsız taraması bu çekirdeği doğ
     yazılı). Bu sürümde yalnız betik öz-sınaması ve kapalılık denetimi koşuldu.
 18. **(Sürüm 3.5)** md. 112 kararları hiçbir kapı, güç ya da T3 sonucu görülmeden verildi. D3v ayet sınırı tek tanımı (Z-6), (c) altındaki şansla düşme yüzdeleri ve V-8 örtük boyut
     eki sonuç görülmeden yazıldı; yüzdeler aritmetiktir (binom, normal yaklaşım). Bu sürümde yalnız betik öz-sınaması ve kapalılık denetimi koşuldu.
+19. **(Sürüm 4.1)** md. 114–116 kararları hiçbir kapı, güç ya da T3 sonucu görülmeden verildi: K5 kararı yalnız alan adlarıyla (md. 115), K7 ölçütü morfoloji / i'râb düzeyinde,
+    harf istatistiği olmadan (md. 116; dilbilimci kartı). B1–B7 aritmetik ve sentetik dayanaklıdır (matematikçi kart 7). Kriptolog K7 listesinin içeriğini okumadı (§11.3 madde 39).
 
 ### 11.2 Kriptoloğun bilgisi
 Kriptolog genel bilgi olarak Arapçada ال öneki, kök-kalıp biçimbilimi ve fâsıla düzeninin varlığını bilir; bu bilgi Kur'an harf akışının ölçümü değildir.
@@ -1139,6 +1253,12 @@ Sürüm 4 (2026-12-08, Mercek Oturum 24): 34. KARARLAR md. 25 ve md. 113 metni, 
 (`ayet`, `obek`, `sayim`; ayet kaydında `obek`, `rol_ilk`, `rol_son`), rol değer kümesi (`temsilci`, `tekrar`, `temsilci_ic`, `ic_gecis`), `_meta` tanım / uyarı metni ve
 üreten betiğin (`betikler/nakarat_katmani.py`) belge dizgisi ile `katman()` kuralı. Yapı dökümü yan ürün olarak sözlük boylarını ve birkaç öbek anahtarını (sûre no + kalıp
 metni) ekrana bastı; bunlar T3 ile ilişkilendirilmedi, `sayim` alanının değerleri okunmadı. Harf akışı ölçülmedi.
+Sürüm 4.1 (2026-12-08, Mercek Oturum 24): 37. KARARLAR md. 113–116 metni, matematikçi kart 7 ve dilbilimci kartı `dilbilimci_k7_1.md`'nin ölçüt bölümü okundu (kartta dilbilimcinin
+33:35, 4:23, 9:112, 59:23 parçaları ve mealleri görüldü; belgeye yeni Arapça örnek taşınmadı). 38. **Kur'an metni açılmadı:** `metin_taban` çağrılmadı, `veri/` açılmadı;
+`nakarat_katmani.json` yalnız `sha256sum` ile (içerik okunmadı). 39. `tablolar/aile3_k7_liste_TASLAK.json`'dan yalnız üst anahtarlar, `_meta` anahtar adları, `liste` öğesinin alan
+adları ve `liste` uzunluğu (67) okundu; ayet kimlikleri, öğe sayıları ve Arapça örnekler okunmadı. 40. Sentetik M1 dosyaları `d3.json` / `d3b.json`: yalnız üst anahtar adları ve
+`sha256sum` (Kur'an verisi değil). 41. Yapısal aritmetik (Kur'an verisi değil; scipy): c = Φ⁻¹(1 − (1 − 0,95^{1/24})/2) = 3,07079; 0,5 − 2,5 · 0,289 / √500 = 0,46769; B1'in iki
+eşiğinin ayrıştığı pencere Σ ∈ [23 385, 23 399] (n = 500); 170 / 200 ve 169 / 200 tek yönlü alt sınırları 0,8021 / 0,7966.
 Başka hiçbir Kur'an verisi okunmadı; hiçbir sıklık, otokorelasyon, periyot, entropi ya da p hesaplanmadı.
 
 ## §12 Ortam
@@ -1149,9 +1269,10 @@ Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (gerçek kipte denetlenir). `PYTHONHAS
    seçeneği, `parca_no` (Ö-3) betikte. Sürüm 3.2 (bu sürüm): md. 108 / 109 → betikte `KARAR_KESISIM = "kat_P"`, `KARAR_KARISTIRMA = "komsu_sinif"` (sentetik duman kipinin komut
    satırı varsayılanları bayt eşitlik için değişmedi). Sürüm 3.3: md. 110 (T4 hiç hesaplanmaz; Markov-2 tek model) — **betik değişmedi** (betikte T4 yok; tek model betiğin
    tek yolu); Kart 6 yeniden yazıldı. Sürüm 3.4: md. 111 (K5 + K6 + K7; K6 kol kapısı D3v) — **betik değişmedi**; D3v tohumu / çekiliş sırası (Z-4); Tur 4 kartları (8, 12, 9). Sürüm 3.5: md. 112 (K3 koşulmaz; (iii) yalnız raporlanır) — **betik değişmedi**;
-   D3v ayet sınırı tek tanımı (Z-6); Kart 9 son metni. **Ön-kayıt sürüm 4 (metin; bu sürüm):** md. 113 (V paketi toplu onay) — **betik değişmedi**; denetçi rapor 7 Ö-20…Ö-22;
-   K5 girdisi önerisi (§17). İş planı `notlar/ekip_masasi/aile3_asama1/kriptolog_surum4_betik_plani.md`.
-   **Betik sürüm 4 (sıradaki; dondurma ön şartı 3):** Tur 4 kararları (md. 112, 113) koda işlenir; md. 111 kollarının kodu (§9.2 ortak kurallar; kesimli kollarda (s, k) `parca_no`, boş olmayan kesim numarası; K6 Markov köprüsü, ayet içi
+   D3v ayet sınırı tek tanımı (Z-6); Kart 9 son metni. **Ön-kayıt sürüm 4 (metin):** md. 113 (V paketi toplu onay) — **betik değişmedi**; denetçi rapor 7 Ö-20…Ö-22;
+   K5 girdisi önerisi. **Ön-kayıt sürüm 4.1 (metin; bu sürüm):** md. 114 (Mod C belirsiz), md. 115 (K5 girdisi), md. 116 (K7 ölçütü); matematikçi kart 7 B1–B7 — **betik değişmedi**.
+   İş planı `notlar/ekip_masasi/aile3_asama1/kriptolog_surum4_betik_plani.md`.
+   **Betik sürüm 4 (sıradaki; dondurma ön şartı 3):** Tur 4 kararları (md. 112, 113), Tur 5 kararları (md. 115 K5 girdisi, md. 116 K7 ölçütü ve donmuş liste) ve B1–B7 tek tanımları (sürüm 4.1) koda işlenir; md. 111 kollarının kodu (§9.2 ortak kurallar; kesimli kollarda (s, k) `parca_no`, boş olmayan kesim numarası; K6 Markov köprüsü, ayet içi
    komşu sınıf karıştırma ve ayet son token sabitliği); kapı dilleri (D3, D3b, D3c, het, D3c iskelet izdüşümü; K6 kol kapısı için kısa ayet rejimli D3v, §8.2 sürüm 3.4 tohumu) ve kapı / güç tohum şeması (§8.2, §8.3) betiğe alınır (kaynak `mt_sentetik.py` SHA'sı §3.1); `aile3_t3.py`'ye Kur'an kipi (metin_taban `tum_ayetler`,
    rasm-2 / iskelet akışları ve token sınırları, komşu sınıf harf indisleri karakterle, SHA denetimleri, iki null, K5–K7, `TohumKaydi` (iki null, sûre numarasıyla, Ö-3), D_MIN = 1
    assert'i, `KESISIM` / `KARISTIRMA` sabitleri — sürüm 3.2'de `KARAR_*` değerlerine bağlandı; kapı / güç / Kur'an kodu komut satırından değil bu sabitlerden okur; md. 112b
@@ -1159,15 +1280,16 @@ Python 3.13.18, numpy 2.5.3, scipy 1.18.1 (gerçek kipte denetlenir). `PYTHONHAS
 2. §8.2 kapısı (AÇIK-10 / AÇIK-11 md. 109 / md. 108 ile seçildi; V paketi md. 113 ile onaylandı; betik sürüm 4 denetlendikten sonra; 8 koşul + K6 kol kapısı, md. 111; karar (i) + (ii) + V-7, (iii) yalnız raporlanır, md. 112b) → `ciktilar/aile3/t3_kapi_onkayit.json` (SHA ‹…›). Düşerse kullanıcıya dönülür.
 3. §8.3 güç ölçümü → `ciktilar/aile3/t3_guc_onkayit.json` (SHA ‹…›); §8.5 tablosu ve §8.4 çelişki notunun ölçüm satırları §8.1 kuralıyla doldurulur (md. 78 cümlesi değişmez; md. 106c).
 4. Karıştırılmış gerçek iskelet denemesi (K-3 §13.3a emsali; Kur'an harflerini okur; S değeri raporlanmaz) — **dondurma kartıyla birlikte** kullanıcıya sorulur.
-5. Denetçi denetimi (ön-kayıt + betik). 6. **Dondurma (Seviye 3):** `tablolar/aile3_t3_parmak.json` (SHA ‹…›), içinde betikler, bu metin, girdi dosyaları ve akış SHA'ları (§3.1), kapı ve güç çıktıları.
+5. Denetçi denetimi (ön-kayıt + betik). 6. **Dondurma (Seviye 3):** `tablolar/aile3_t3_parmak.json` (SHA ‹…›), içinde betikler, bu metin, girdi dosyaları ve akış SHA'ları (§3.1; K5 için `nakarat_katmani.json`, K7 için
+   donmuş liste ve `aile3_k7_liste.py`, V-8 için `d3.json` / `d3b.json` ve Δz_P vektörü), kapı ve güç çıktıları.
 7. **Gerçek koşu (Seviye 3, T2'den sonra, oturumun tek koşusu):** `AILE3_A1_KOSU_ONAYI=evet PYTHONHASHSEED=0 python3 betikler/aile3_t3.py --kuran`;
    çıktı `ciktilar/aile3/t3_sonuc.json` (SHA'ya giren; süre `t3_sonuc.gunluk.json`'da, D-10); ardından denetçi koşu denetimi; kayıt §16.3.
 
 ## §14 Sapma usulü
 Dondurmadan sonra bu metin ve betikler değişmez. Her değişiklik: (i) gerekçe, (ii) sonucun görülüp görülmediği, (iii) etkilenen hücreler ile §16'ya "sapma" olarak
 yazılır; Seviye 3 kullanıcı kararı (md. 58c). Sonuç görüldükten sonraki değişiklik ana hükmü değiştirmez; yalnız betimleme kolu olur. Dondurma öncesi sürüm farkları
-sapma değildir, günlükte ve §16.1'de listelenir. §8.2 / §8.3 çıktısı görüldükten sonra §8.1 eşiği, §8.2 kapısı, D_MIN, karıştırma kipi (kapsam ya da komşu sınıf; md. 109), sınıf tanımı, kesişim biçimi (md. 108), Markov model havuzu (md. 110b), betiğin karar sabitleri (`KARAR_KESISIM`, `KARAR_KARISTIRMA`), ölçüt (iii)'ün rolü ve betimleme eşiği (md. 112b), K6 kol kapısı (D3v, md. 111; ayet sınırı tanımı sürüm 3.5) ve tasarım değiştirilirse bu bir
-sapmadır. md. 108 / 109 / 110 / 111 / 112 / 113'ün kendisini dondurmadan önce değiştirmek de yeniden açmadır (Seviye 3).
+sapma değildir, günlükte ve §16.1'de listelenir. §8.2 / §8.3 çıktısı görüldükten sonra §8.1 eşiği, §8.2 kapısı, D_MIN, karıştırma kipi (kapsam ya da komşu sınıf; md. 109), sınıf tanımı, kesişim biçimi (md. 108), Markov model havuzu (md. 110b), betiğin karar sabitleri (`KARAR_KESISIM`, `KARAR_KARISTIRMA`), ölçüt (iii)'ün rolü ve betimleme eşiği (md. 112b), K6 kol kapısı (D3v, md. 111; ayet sınırı tanımı sürüm 3.5), K5 girdisi (md. 115), K7 ölçütü ve donmuş liste (md. 116), B1–B7 tek tanımları (sürüm 4.1) ve tasarım değiştirilirse bu bir
+sapmadır. md. 108 / 109 / 110 / 111 / 112 / 113 / 115 / 116'nın kendisini dondurmadan önce değiştirmek de yeniden açmadır (Seviye 3).
 
 ## §15 Açık noktalar (dizin; kartların tam metni §17'de)
 
@@ -1176,15 +1298,17 @@ AÇIK-9 → "(b) md. 28g aynen" (md. 107; kapıya 8. koşul) · **AÇIK-11 → "
 `komsu_sinif`; birim rasm-2 token, itiraz edilmedi)** · **AÇIK-3 → "(b) Hiç hesaplanmasın" (md. 110a; md. 78'den kısmi sapma)** · **AÇIK-6 → "(a) Tek model" (md. 110b)** · **AÇIK-4 → "(b) Kafiye yerinde tutularak"
 (md. 111; K5 + K6 + K7, K6 kol kapısı D3v, geri çekilme kuralı, güç ≈ 0 uyarısı kayıtta)** · **AÇIK-5 → "(a) Koşulmasın" (md. 112a; K3 yok, kırılgan yalnız K1 / K2)** ·
 **AÇIK-12 → "(c) Yalnız raporlansın" (md. 112b; kapı kararı (i) + (ii) + V-7; (iii) betimleme; bedel cümlesi §10)** ·
-**V paketi (Kart 9) → "(a) Toplu onay" (md. 113; V-1, V-2, V-4…V-8, V-8'in örtük tek null boyutu eki dahil)**.
+**V paketi (Kart 9) → "(a) Toplu onay" (md. 113; V-1, V-2, V-4…V-8, V-8'in örtük tek null boyutu eki dahil)** ·
+**K5 girdisi (Kart 13; ön şart 4) → "(a) İlk geçiş kalsın" (md. 115)** · **K7 ölçütü (Kart 14; ön şart 5) → "(b) Orta — 67 ayet" (md. 116)** · Mod C bilgi sorusu (karar kartı
+değil) → "Hatırlamıyorum" (md. 114; körlük beyanında "belirsiz").
 Seçilmeyenler: AÇIK-11 "yalnız iki p", "iki p + aynı periyot" (md. 108); AÇIK-10 "sûre içi serbest", "sûre içi, ayet son sözcüğü yerinde" (md. 109); AÇIK-3 "betimleme (md. 78
 aynen)", "yalnız SHA" (md. 110a); AÇIK-6 "sûre başına model", "Markov-3" (md. 110b); AÇIK-4 "(a) K5 + K6′ + K7", "(c) kol yok" (md. 111); AÇIK-5 "(b) koşulur, kırılgan
 tetikler", "(c) koşulur, yalnız betimleme" (md. 112a); AÇIK-12 "(a) 0,179 aynen", "(b) 0,5" (md. 112b); V paketi "(b) madde madde", "(c) sürüm 4 betiği ve denetiminden
-sonra" (md. 113).
+sonra" (md. 113); Kart 13 "(b) `rol_ilk` ∈ {`temsilci`, `tekrar`}" (md. 115); Kart 14 "(a) dar — 24 ayet", "(c) geniş — 113 ayet" (md. 116).
 
-**Açık nokta kalmadı (sürüm 4):** AÇIK-1…AÇIK-12 ve V paketi md. 106–113 ile karara bağlandı; bu dizinde bekleyen kart yoktur. Dondurmadan önce kalan işler karar noktası değil,
-dondurma ön şartlarıdır (§17 sonu). Bunlardan yalnız biri kullanıcı kararı ister: **ön şart 4, K5 girdisinin alan / kural adı** (Seviye 2; md. 111'in uygulama ayrıntısı; kriptolog
-önerisi (a)/(b) §17 sonunda). Bu bir AÇIK noktası olarak numaralanmadı: md. 111 K5'i "nakarat ayetleri çıkarılmış" diye tanımladı, öneri yalnız hangi alanın okunacağını sabitler.
+**Açık nokta kalmadı (sürüm 4.1):** AÇIK-1…AÇIK-12, V paketi ve iki uygulama ayrıntısı (K5 girdisi, K7 ölçütü) md. 106–116 ile karara bağlandı; bu dizinde bekleyen kart
+yoktur. Dondurmadan önce kalan işler karar noktası değil, dondurma ön şartlarıdır (§17 sonu). Dondurma kartıyla birlikte kullanıcıya gidecek iki soru kayıtlıdır: körlük etiketinin
+yazımı (md. 114; ön şart 11) ve karıştırılmış gerçek iskelet denemesi (§13 madde 4; ön şart 10).
 Açık ön-kayıt kotası (≤ 2): bu taslak bir yer tutar; yönetici öteki açık ön-kayıtları denetlemeli.
 
 ## §16 Sürüm geçmişi, çatal kaydı, sonuç
@@ -1224,6 +1348,10 @@ Açık ön-kayıt kotası (≤ 2): bu taslak bir yer tutar; yönetici öteki aç
   git e6cf17ff; kayıt satırı §17'de); denetçi rapor 7 Ö-20 (§6.3 "(iii) aşılır"), Ö-21 (Kart 9 denetçi notu güncellendi), Ö-22 (D3v "parça ≥ 101 harf, boşluksuz") işlendi;
   dondurma ön şartı 4 için K5 girdisi önerisi (a)/(b) (Seviye 2; karar değil); dondurma ön şartları güncellendi; betik iş planı ayrı dosyada. **Betik değişmedi** (sürüm 3.2,
   SHA256 63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22; `sha256sum` ile yeniden doğrulandı, eşit).
+- Sürüm 4.1 (2026-12-08, kriptolog, Mercek Oturum 24; yalnız metin): md. 114 (Mod C bilgi sorusu "Hatırlamıyorum" → §11.1 madde 9 belirsiz; etiket sorusu ön şart 11'e),
+  md. 115 (K5 girdisi `nakarat3` · `rol_ilk == "tekrar"`; ön şart 4 TAMAM), md. 116 (K7 ölçütü (b), betik 00f83fe9…, taslak fc097bb3…; liste donmadı; ön şart 5 KISMEN) işlendi;
+  matematikçi kart 7 B1–B7 tek tanımla (§6.2, §8.1, §8.2, §9.2 ortak kural 8) ve öneri 1–3, 5, 6 yazıldı; Kart 13 öneri metni çıkarıldı (sürüm 4 §17'de, git 9f3cbe78).
+  **Betik değişmedi** (sürüm 3.2, SHA256 63a2b1d44a796c8153af21393b398f2fafbda1d044bda8947394ac1a8f5bcb22; `sha256sum` ile yeniden doğrulandı, eşit).
 
 ### 16.2 Sentetik denemeler (çatal kaydı; dürüst)
 Hepsi `aile3_t3.py --sentetik` ya da `--oz-sinama`, sentetik parça boyları, Kur'an verisi okunmadı.
@@ -1331,6 +1459,13 @@ matematikçinin öngörüleri bilinirken seçildi ("aranırken bulundu"; §11.1 
 | `--kuran` | kapalılık | durdu (rc 1) | ekran |
 Çatal notu: tasarım seçimi için hiçbir sentetik deneme yapılmadı; D3v ayet sınırı tanımı (denetçinin (B) okuması) ve V-8 eki sonuç görülmeden yazıldı.
 
+**Sürüm 4.1** (betik değişmedi, SHA256 63a2b1d4…8f5bcb22 yeniden hesaplandı, eşit; **kapı, güç ya da T3 ölçüm koşusu yok**; sürüm 4'te yeni deneme yoktu):
+| Deneme | Amaç | Sonuç | Çıktı |
+|---|---|---|---|
+| `--oz-sinama` (`PYTHONHASHSEED=0`) | betik değişmedi; öz-sınama geçiyor mu | rc 0; `s32_karar_sabitleri_md108_md109_dogru` true, `s31_komsu_sinif_coklu_tohum_gecersiz` 0; `veri/` açılmadı | ekran |
+Kur'an kipi (`--kuran`) bu sürümde çağrılmadı (kapalılık denetimi de yapılmadı; yönetici talimatı). Çatal notu: B1–B7 matematikçinin aritmetiği ve sentetik sınamasıdır
+(kart 7); kriptolog yalnız aritmetiği yeniden hesapladı (§11.3 madde 41), tasarım seçimi için deneme yapılmadı.
+
 ### 16.3 Sapma ve sonuç
 (boş — dondurma ve koşu yapılmadı)
 
@@ -1338,7 +1473,7 @@ matematikçinin öngörüleri bilinirken seçildi ("aranırken bulundu"; §11.1 
 
 Kota: tur başına en çok 3 kart (CLAUDE.md, md. 58c); Seviye 3'ler tek tek. Örnek Arapça metinler `metin_taban.metin(s, a, "ana")` ham baytı; mealler `notlar/okuma_metni.json`
 `meal` alanı. Kartlar kriptoloğun önerisidir; karar kullanıcınındır. Seçenekler kart içinde (a)/(b)/(c) sırasıyla dizilir, eğilim ve görüş satırlarında **adıyla** anılır (Y-3).
-**Sıra ve bağımlılık (sürüm 4): bütün kartlar karara bağlandı (md. 106–113); bekleyen kart yok.**
+**Sıra ve bağımlılık (sürüm 4.1): bütün kartlar karara bağlandı (md. 106–116); bekleyen kart yok.**
 - **Tur 1 — karara bağlandı (md. 106):** Kart 1 AÇIK-7 → "(c) İkinci karşılaştırma" (106a) · Kart 2 AÇIK-1/2 → "(c) Her aşama ayrı aile" (106b) · Kart 3 AÇIK-8 → "(b) md. 78 cümlesi aynen" (106c).
   Kart metinleri sürüm 1.1 §17'de (git `fb35a106`); bu belgeden çıkarıldı.
 - **Tur 2 — karara bağlandı (md. 107, 108, 109):** Kart 5 AÇIK-9 → "(b) md. 28g aynen" (md. 107; kapıya 8. koşul, D3c iskelet izdüşümü; kart metni sürüm 2 §17'de, git `133cf7d3`) ·
@@ -1409,6 +1544,10 @@ gösterdi' ölçülmemiş bir öngörüdür, 'gerekçelendirdi (aritmetik; Kur'a
   Kayıt satırları (Kart 9; KARARLAR md. 113 ile aynı): kriptolog ve matematikçi (a); denetçi "gidebilir". Kartta söylenen: yalnız şansla en az bir koşulun düşmesi ≈ %8,4; K6 kol
   kapısı bilinen Markov-2 yanlılığıyla da düşebilir (öngörü, ölçülmedi); süre ≈ 20–21 saat (kestirim); takılırsa kullanıcıya dönülür, yeni tohumla yeniden koşma yok.
   Seçilen yol kriptoloğun ve matematikçinin eğilimiydi.
+  **Karar sonrası kayıt (sürüm 4.1; matematikçi kart 7; kararı değiştirmez):** **Öneri 5** — md. 113'teki "≈ %8,4" 8 ana koşul + K6 kol kapısıdır ve üst sınırdır; tasarımı
+  durduran ana kapı düşmesi yalnız şansla en çok ≈ %7,5'tir, K6 kol kapısının düşmesi yalnız K6'yı düşürür (§8.2'de iki sayı birlikte yazılı). **Öneri 6** — V paketinde V-3 yoktur:
+  **V-3 → AÇIK-9 / Kart 5 (md. 107)** (sürüm 1 denetimi D-4 ile V paketinden çıkarılmıştı); md. 113'ün "V-1…V-8" ifadesi V-3'ü içermez. **Usul notu (matematikçi kart 7):**
+  md. 113'teki "matematikçi (a)" kart 6'daki (sürüm 3.4) görüştür; sürüm 3.5 incelemesinden sonra görüş değişmedi: (a); kart 7'de md. 113'ün onayladığı hiçbir şeyle çelişen bulgu yok.
   **Matematikçi (kart 6, Kart 9 satırı; aynen):** "(a), Kart 12'den sonra: V-1'in sayıları ve 8 koşul + D3v kol kapısı doğru, D3v kısa ayet rejimi kart 5'teki eksiği kapatıyor;
   V-6 / V-7 doğru; K6 kol kapısının '≈ %1,1'i yalnız şans payıdır, beklenen düşme olasılığı değildir." (Not: md. 112b sonrası bu pay ≈ %1,0; uyarı V-1'de.)
   **Denetçi (rapor 6, Kart 9 satırı; aynen):** "Kart 9 Kart 12'den sonra ve Z-6 düzeltildikten sonra gidebilir: V-1, D3v'yi §8.2'ye gönderme yaparak onaylatıyor, D3v'de ayet
@@ -1417,17 +1556,25 @@ gösterdi' ölçülmemiş bir öngörüdür, 'gerekçelendirdi (aritmetik; Kur'a
   yeniden hesapta tutuyor, alıntılar kaynakla aynı ve Sade öngörüyü bilgi gibi sunmuyor."
   **Durum notu (sürüm 4; denetçi rapor 7 Ö-21):** sürüm 3.5'teki "Sürüm 3.5'i denetçi ve matematikçi henüz görmedi" notu eskidi. Denetçi sürüm 3.5'i rapor 7'de dar denetimle
   gördü (GEÇER; Z-6 kapandı, md. 112'nin işlenişi ve Kart 9 son metni uygun). Matematikçinin sürüm 3.5 incelemesi Kart 9 sorulduktan sonra yazıldı (kart 7, `notlar/ekip_masasi/aile3_asama1/matematikci_7.md`;
-  bu sürüm yazılırken commit edilmemişti ve bu turun girdisi değildi); Kart 9 için bağlayıcı şart yalnız Z-6'ydı. Kart 7 bu sürümde **işlenmedi** (dondurma ön şartı 2). Rapor 7'nin öteki önerileri: Ö-20 → §6.3 ("(iii) büyük olasılıkla aşılır"), Ö-22 → §8.2 D3v
+  bu sürüm yazılırken commit edilmemişti ve bu turun girdisi değildi); Kart 9 için bağlayıcı şart yalnız Z-6'ydı. Kart 7 sürüm 4'te işlenmedi; **sürüm 4.1'de işlendi** (B1–B7, öneriler; günlük). Rapor 7'nin öteki önerileri: Ö-20 → §6.3 ("(iii) büyük olasılıkla aşılır"), Ö-22 → §8.2 D3v
   (2)(b) ("parça ≥ 101 harftir, boşluksuz"); Z-3 devreder (ön şart 9).
+- **Tur 5 — karara bağlandı (md. 114, 115, 116):** **Kart 13 (K5 girdisi; ön şart 4) → "(a) İlk geçiş kalsın" (md. 115)** · **Kart 14 (K7 ölçütü; ön şart 5) → "(b) Orta — 67 ayet"
+  (md. 116)** · Mod C ek bilgi sorusu (karar kartı değil) → "Hatırlamıyorum" (md. 114; §11.1 madde 9 "belirsiz"). Seçilmedi: Kart 13 "(b) `rol_ilk` ∈ {`temsilci`, `tekrar`} (ilk
+  geçiş dahil)" (md. 115); Kart 14 "(a) dar — yalnız و, ≥ 5 öğe, 24 ayet", "(c) geniş — (b) + ayetler arası yemin dizileri, 113 ayet" (md. 116). Kart 13'ün kriptolog öneri metni
+  sürüm 4 §17 sonunda (git `9f3cbe78`); bu belgeden çıkarıldı. Kart 14'ün metni dilbilimci kartıdır (`notlar/ekip_masasi/aile3_asama1/dilbilimci_k7_1.md`).
+  Kayıt satırları (KARARLAR md. 115 / 116 ile aynı): Kart 13 — kriptolog ve yönetici (a); iki seçenekte de `nakarat2` ve `rol_son` kullanılmaz; yalnız alan adı okundu, harf
+  akışı ölçülmedi. Kart 14 — dilbilimci ve yönetici (b); seçenekler yalnız morfoloji / i'râb, harf istatistiği yok; ön-kayıt örnekleri 33:35, 4:23, 9:112, 66:5'in hepsi (b) içinde;
+  sınır vakaları (dilbilimci kartı): 7:54 / 2:155 / 5:97 dizi başına fazladan öğe; 4:23 ve 5:3 eksik sayım (listeye giriş etkilenmez); 2:125 / 22:26 iki öğe sayılır. Liste henüz
+  DONDURULMADI — dilbilimci (b) listesini denetçi incelemesinden sonra dondurur (sonuç görülmeden; §9.2); tasarım ön-kaydın kendi dondurmasıyla birlikte donar.
 
-### Dondurma kartı için ön şartlar (yalnız liste; bu oturumda yapılmayacak — sürüm 4)
+### Dondurma kartı için ön şartlar (yalnız liste; bu oturumda yapılmayacak — sürüm 4.1)
 Dondurma (Seviye 3) kartı ancak aşağıdakilerin hepsi tamamlanıp kayda geçince yazılır. Sıra önerisidir; yönetici sıralar. Durum işaretleri: **TAMAM** · **KISMEN** · **AÇIK**.
 1. **TAMAM — Tur 4'ün kalanı:** Kart 9 (V paketi) md. 113 ile karara bağlandı (kullanıcı: "(a) Toplu onay") ve ön-kayıt sürüm 4 metninde işlendi (§0, §15, §17). Kart 8 ve
    Kart 12 md. 112 ile, sürüm 3.5'te.
 2. **KISMEN — Denetçi ve matematikçi incelemesi:** denetçi sürüm 3.5'i rapor 7'de dar denetledi (GEÇER; Z-6 kapandı). Matematikçi sürüm 3.5'i kart 7'de inceledi
-   (`matematikci_7.md`; kart kendi beyanıyla "dondurmayı engelleyen bulgu yok"; bu sürüm yazılırken commit edilmemişti). Kalan: kart 7'nin **bağlayıcı B1–B7** maddelerinin ((ii) eşiğinin
-   tam sayı biçimi, (iii) z'si, Δz_P kaynağı, iki Clopper–Pearson, tohum tekilliği, kesimli havuzlama, örtük boyut formülü) ön-kayıtta tek tanımla yazılması (sürüm 4.1; kapı koşusundan
-   önce), sürüm 4 metninin (K5 önerisi dahil) matematikçi görüşü ve denetçinin sürüm 4 metin denetimi (ön şart 6 ile birleştirilebilir; yönetici karar verir).
+   (`matematikci_7.md`; "dondurmayı engelleyen bulgu yok"). Kart 7'nin **bağlayıcı B1–B7** maddeleri sürüm 4.1'de tek tanımla yazıldı (§6.2, §8.1, §8.2, §9.2 ortak kural 8).
+   Kalan: matematikçinin B1–B7'nin aktarımını ve sürüm 4 / 4.1 metnini (K5 kararı, K7 ölçütü dahil) görmesi; denetçinin sürüm 4.1 metin denetimi (ön şart 6 ile birleştirilebilir;
+   yönetici karar verir).
 3. **AÇIK — Betik sürüm 4 (`betikler/aile3_t3.py`):** (a) **kapı dilleri** — D3, D3b, D3c (`mt_sentetik.py` kaynaklı, SHA'sı §3.1), heterojen γ 0,15 / 0,3, D3c iskelet izdüşümü (8. koşul),
    **D3v** (K6 kol kapısı; §8.2 sürüm 3.4 tohumu ve çekiliş sırası, sürüm 3.5 ayet sınırı tek tanımı, sonek eklenmiş akıştan Markov modeli) ve kapı / güç tohum şeması (§8.2, §8.3);
    (b) **kapı karar kuralı (md. 112b)** — karar (i) + (ii) + V-7; (iii) hesaplanır, "(iii) aşıldı" işareti (0,179, `kat_P` biçimi) yazılır, kararı etkilemez; V-8 betimlemesi
@@ -1435,39 +1582,26 @@ Dondurma (Seviye 3) kartı ancak aşağıdakilerin hepsi tamamlanıp kayda geçi
    (c) **K5 / K6 / K7 kodu** — kesimli parça, (s, k) `parca_no` (boş olmayan kesim numarası), K6 Markov köprüsü (son 2 harfe koşullu, geri özyineleme), ayet içi komşu sınıf
    karıştırma + ayet son token sabit, geri çekilme kuralları ve Tablo A–D cümle üretimi; (d) **Kur'an kipi** — `metin_taban` `tum_ayetler`, rasm-2 / iskelet akışları ve token
    sınırları, komşu sınıf harf indisleri, SHA denetimleri, iki null, `TohumKaydi` (sûre ve kesim no ile), D_MIN = 1 assert'i, `KARAR_*` sabitleri; **ham kol kodu yazılmaz**
-   (md. 112a); (e) öz-sınama genişletmesi ve sentetik duman çıktılarının bayt eşit yeniden üretimi. İş planı (sürüm 4, kod yok):
+   (md. 112a); (e) öz-sınama genişletmesi ve sentetik duman çıktılarının bayt eşit yeniden üretimi; (f) **B1–B7 tek tanımları** (sürüm 4.1) ve K5 (md. 115) / K7 (md. 116) girdileri.
+   İş planı (sürüm 4; sürüm 4.1'de güncellendi, kod yok):
    `notlar/ekip_masasi/aile3_asama1/kriptolog_surum4_betik_plani.md`.
-4. **KISMEN — K5 girdisi:** `tablolar/nakarat_katmani.json`'da kullanılacak alan / kural adı. Kriptolog önerisi (a)/(b) aşağıda yazıldı (yalnız alan adları okundu; harf akışı
-   ölçülmedi). Kalan: kullanıcı kararı (Seviye 2) + KARARLAR kaydı + ön-kayıtta (§9.2) işlenmesi; dosya SHA'sı parmak izine (ön şart 12).
-5. **AÇIK — K7 listesi:** dilbilimci, sonuç görülmeden yazar ve dondurur (çalışma alanında taslak var: `dilbilimci_k7_1.md`, `tablolar/aile3_k7_liste_TASLAK.json`;
-   kullanıcı ölçüt kararını bekliyor; bu sürümde okunmadı); dondurma anına kadar yoksa geri çekilme kuralı işler (md. 111) ve bu kayda geçer.
-6. **AÇIK — Denetçi:** ön-kayıt sürüm 4 (ve sonraki) + betik sürüm 4 denetimi (D3v kuralları — Z-4, sürüm 3.4 eklemeleri, Z-6 tek tanımı — ve md. 112b karar kuralının kodu dahil).
+4. **TAMAM — K5 girdisi:** md. 115 (kullanıcı: "(a) İlk geçiş kalsın") → `nakarat3` · `rol_ilk == "tekrar"`; §9.2'de bağlayıcı (sürüm 4.1). Dosya SHA'sı
+   (`e77b7c40…acbd1f2`) parmak izine ön şart 12 ile girer.
+5. **KISMEN — K7 listesi:** ölçüt md. 116 ile karara bağlandı (kullanıcı: "(b) Orta — 67 ayet"; §9.2, sürüm 4.1); taslak `tablolar/aile3_k7_liste_TASLAK.json` (`liste`, 67 ayet;
+   fc097bb3…), betik `betikler/aile3_k7_liste.py` (00f83fe9…). Kalan: denetçinin liste incelemesi → dilbilimcinin listeyi sonuç görülmeden dondurması → donmuş listenin SHA'sı
+   parmak izine (ön şart 12). Dondurma anına kadar dondurulmazsa geri çekilme kuralı işler (md. 111; §9.2 kriptolog okuması) ve bu kayda geçer.
+6. **AÇIK — Denetçi:** ön-kayıt sürüm 4.1 (ve sonraki) + betik sürüm 4 denetimi (D3v kuralları — Z-4, sürüm 3.4 eklemeleri, Z-6 tek tanımı — ve md. 112b karar kuralının kodu dahil).
 7. **AÇIK — Kapı koşusu** (§8.2; 8 koşul + K6 kol kapısı; karar (i) + (ii) + V-7, (iii) betimleme; ≈ 20–21 saat, arka plan; kök 94) → `ciktilar/aile3/t3_kapi_onkayit.json` SHA; düşerse
    kullanıcıya dönülür (tasarım donmaz); (iii) aşılan koşullar ve V-8 betimlemesi kapı raporunda.
 8. **AÇIK — Güç ölçümü** (§8.3; kapıdan sonra; ≈ 30–36 saat kestirim) → `t3_guc_onkayit.json` SHA; §8.5 ve §8.4 çelişki notunun ölçüm satırları.
 9. **AÇIK — Anahtar denetimi tabanı** (denetçi rapor 3–7 Z-3; yöneticinin işi, Seviye 1): taranan 83654 / taban 83629 farkı yenilenir ya da gerekçesiyle kayda geçer.
 10. **AÇIK — Karıştırılmış gerçek iskelet denemesi** (§13 madde 4; Kur'an harflerini okur, S raporlanmaz) — dondurma kartıyla birlikte sorulur.
-11. **AÇIK — Ek bilgi sorusu** (Mod C periyot / spektrum; §11.1 madde 9) yanıtı ve körlük etiketinin güncellenmesi.
-12. **AÇIK — Parmak izi dosyası** (`tablolar/aile3_t3_parmak.json`): betikler, bu metin, girdi ve akış SHA'ları (K5 için `nakarat_katmani.json` dahil), kapı ve güç çıktıları; ortam (§12).
+11. **KISMEN — Ek bilgi sorusu (Mod C):** yanıt alındı (md. 114, kullanıcı: "Hatırlamıyorum"); §11.1 madde 9 "belirsiz" olarak güncellendi. **Kalan (md. 114):** körlük etiketinin
+    dondurma kartında nasıl yazılacağı kullanıcıya dondurma kartıyla birlikte ayrıca sorulur. Not (taslak seçenekler, karar değil; kart yazılırken yeniden kurulur): (a) "korunmuş;
+    Mod C belirsiz" · (b) "kısmen kör / belirsiz" (md. 114'teki örnek) · (c) "kısmen bozuk (Mod C)" (en tutucu). Kriptolog henüz eğilim bildirmiyor.
+12. **AÇIK — Parmak izi dosyası** (`tablolar/aile3_t3_parmak.json`): betikler, bu metin, girdi ve akış SHA'ları (K5 için `nakarat_katmani.json`, K7 için donmuş liste ve
+    `aile3_k7_liste.py`, V-8 için `d3.json` / `d3b.json` ve Δz_P vektörü dahil), kapı ve güç çıktıları; ortam (§12).
 13. **AÇIK — Açık ön-kayıt kotası** (≤ 2) ve oturum koşu kotası (≤ 1) denetimi. Gerçek koşu ayrıca T2'den sonradır (md. 71c); dondurmanın değil koşunun şartıdır.
 
-**Dondurma ön şartı 4 — K5 girdisi önerisi (kriptolog, sürüm 4; Seviye 2 — ön-kayıt tanımı; kullanıcıya gidecek; KARAR DEĞİL).**
-Girdi: `tablolar/nakarat_katmani.json` (SHA256 `e77b7c407f5dc31a16b55f17b23a5a9adbd177e1df075fbf02dd32572acbd1f2`; üreten `betikler/nakarat_katmani.py`; KARARLAR md. 25 "Nakarat
-ayrı kategori", md. 28b S1 okuması). Dosyada iki alan var: **`nakarat3`** (md. 25'in ana tanımı: defter `nakarat3`, 'tam' türü kalıp) ve **`nakarat2`** (md. 25'te duyarlılık).
-Her alanda `ayet` sözlüğü ("sûre:ayet" → `obek`, `rol_ilk`, `rol_son`); rol değerleri `temsilci` (kalıbın sûredeki ilk geçişi, tam ayet), `tekrar` (tam ayet; kalıp sûrede daha önce
-geçmiş), `temsilci_ic` / `ic_gecis` (kalıp ayetin yalnız bir parçası). Dosyanın kendi uyarısı (`_meta.uyari`): "Ayet silinmez; ana analizde rol_ilk = tekrar olanlar çıkar."
-- **(a) `nakarat3` · `rol_ilk == "tekrar"`:** öbeğin sûredeki ilk geçişi (temsilci) kalır, sonraki tam tekrarlar çıkar. md. 25 ana tanımı aynen; projenin öteki ön-kayıtlarıyla
-  aynı kural.
-- **(b) `nakarat3` · `rol_ilk` ∈ {`temsilci`, `tekrar`}:** öbeğin bütün tam geçişleri, ilki dahil, çıkar. md. 111'in "nakarat ayetleri çıkarılmış" lafzına daha yakın; daha çok
-  ayet çıkar, kesimler daha da kısalır.
-- **İki seçenekte ortak:** `nakarat2` ve `rol_son` K5'te kullanılmaz (md. 25'te duyarlılık kollarıdır; K5'e ikinci bir nakarat kolu eklemek md. 111'de olmayan yeni bir çatal olur);
-  kalıbın ayetin yalnız bir parçası olduğu ayetler (`temsilci_ic`, `ic_gecis`) çıkarılmaz (md. 25 / 28b'de 'ic' ayrı tutulur); seçim sonuç görülmeden, yalnız alan adlarıyla
-  yapılır; betik dosyayı SHA denetimiyle okur; Tablo A–D cümleleri değişmez ((a) seçilirse §9.2'ye "nakarat ayetleri = md. 25 anlamında tekrar ayetleri" açıklaması girer).
-- **Kriptolog eğilimi: (a).** Gerekçe: (1) yeni bir kural yazılmaz, projenin kayıtlı tanımı kullanılır → "aranırken bulundu" türü bir seçim açılmaz; (2) bir nakaratın
-  periyodik izi kopyalarının yinelenmesinden gelir; tek kopya kalınca kopyalar arası yineleme akıştan çıkar (öngörü; ölçülmedi); (3) daha az ayet çıktığı için kesimler daha az
-  bölünür, matematikçinin kart 5 S2'de yazdığı seyrelme daha hafif olur (öngörü; ölçülmedi). Bedeli: temsilci ayetin içindeki kalıp ile aynı sûredeki kısmi (`ic`) geçişler
-  arasındaki yineleme akışta kalır; bu (b)'de de kalır. Rastgele anahtar diliyle: K5 "nakarat olmasaydı bileşen yine görünür müydü" sorusudur; (a) ve (b) aynı soruyu sorar,
-  (b) daha sert keser.
-
-**Ek bilgi sorusu (karar kartı değil; körlük beyanı için, §11.1 madde 9):** "Mod C'de (kuran_v22) harf ya da sesli / sessiz dizisi üzerinde periyot, otokorelasyon ya da spektrum
-hesabı yapıldı mı?"
+Sürüm 4'teki "Dondurma ön şartı 4 — K5 girdisi önerisi" (Kart 13) md. 115 ile, sondaki "Ek bilgi sorusu" (Mod C) md. 114 ile yanıtlandı; iki metin sürüm 4 §17 sonundadır
+(git `9f3cbe78`), bu belgeden çıkarıldı (kayıt satırları yukarıda, Tur 5).
