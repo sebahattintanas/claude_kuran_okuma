@@ -1961,3 +1961,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     `fork`, "/" yol karşılaştırması, `killpg`/SIGKILL kullanıyor; depoda `.gitattributes` yok (denetim `rapor_aile3_kapi_1.md` Y-2…Y-7). Sonuç: kapı-2 Windows'a uyarlanır
     (Y-1 her platformda da engelleyici), ön-kayıt §12'deki "fork" cümlesi güncellenir; ortam sürümleri (3.13.18 / numpy 2.5.3 / scipy 1.18.1) değişmez — kapı için ayrı `.venv-kapi`.
     Kapı ile Kur'an koşusunun aynı platformda yapılması şartı (denetçi Y-8) ayrıca sorulacak.
+
+121. **Kart 19, kapı dosyasının üç ölçüm ayrıntısı (Seviye 2, toplu; temsilci taslağı `temsilci_seviye_25.md`) — kullanıcı: "(a) Üçü yazıldığı gibi onay".** U-4 (K6 Markov tarafının
+    "vekil vekil" parti içi vektörleştirilmiş çekiliş düzeni; dağılım aynı, akış farklı), U-6 (güçte D3 tek akış + parça boyu oranları tekrar başına bir kez, uzunluğa ölçekli) ve S3/S4
+    doğrulama satırlarına V-1 hükmünün "doğrulama satırı" işaretiyle yazılması onaylandı. Seçenekler: (a) üçü yazıldığı gibi · (b) madde madde · (c) S3/S4 çıkarılsın (12 hücre).
+    Yönetici ve kriptolog (a); denetçi U-4 / U-6 GEÇER (`rapor_aile3_kapi_1.md`).
+
+122. **Kart 20, Kur'an kipinin çekirdeği (Seviye 2; kriptoloğun sorusu (iv)) — kullanıcı: "(a) Aynı parça (içe aktar)".** `aile3_t3.py` sürüm 4 çekirdeği kapı dosyasından içe aktarır;
+    sınanan kod ile koşan kod aynıdır; kapı dosyası kapı koşusundan sonra değişmez (md. 119). Gereği: körlük kancası yalnız kapı / güç / öz-sınama kiplerinde kurulur (temsilci bulgusu:
+    kapı-1'de kanca modül düzeyinde, içe aktaran süreçte de kuruluyor) → kapı-2'ye girer. Seçenekler: (a) içe aktar · (b) kanıtlanmış ikiz kopya · (c) üçüncü ortak dosya. Yönetici ve kriptolog (a).
+
+123. **Kart 21, K6'da üç harfli ilk ayet (Seviye 2; kriptoloğun sorusu (ii)) — kullanıcı: "(a) Gözlenen hâliyle kalsın".** "İlk iki sembol" ve "son iki harf sabit" kuralları birlikte
+    üç harfin hepsini sabitlediğinde ayet karşılaştırma metninde gözlenen hâliyle kalır; ön-kayıtta açıkça "değişmez" diye yazılır ve etkilenen sûreler (ör. 2:1 الٓمٓ) listelenir
+    (liste yalnız harf sayısıyla, kriptolog; Kur'an kipi işi). Seçenekler: (a) gözlenen hâliyle · (b) ikinci ayetle tek parça · (c) önce kural önerisi. Yönetici (a).
