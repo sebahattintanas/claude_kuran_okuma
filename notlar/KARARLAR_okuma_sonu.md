@@ -1871,3 +1871,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     periyot · (c) iki p ≤ 0,05 + iki null'un en belirgin periyotları aynı ya da biri ötekinin katı (ör. 7 / 14). Örnek 33:35, 91:1. Kartta söylenen sınırlar: yanlış alarm ≤ 0,05
     yalnız iki karşılaştırmadan biri doğruysa (ikisi birlikte yanılırsa koruma kapıdır); ek şart ortak kör noktaları (komşu sözcük uyumu, kafiye) ayırmaz; (c) de 14 / 21 gibi
     birbirinin katı olmayan iki katı kaçırabilir. Kriptolog (c); matematikçi (c), zayıf; denetçi tercihsiz. Uygulama: betikte `--kesisim kat_P`; kapı bu kuralla koşulur.
+
+109. **Aile 3 Aşama 1 Tur 2 — Kart 10, AÇIK-10 ikinci null'un karıştırma biçimi (Seviye 3; md. 106a "sûre içi sözcük karıştırma vekili"nin tanımı; ön-kayıt sürüm 3.1, 32cd4397;
+    denetim `rapor_aile3_asama1_3.md` Z-1…Z-3 yönetici tarafından diff ile doğrulandı) — kullanıcı: "(b) Komşu tür korunarak".** Seçenekler: (a) sûre içi serbest (md. 106a lafzı;
+    kapı olduğu gibi, ≈ 11 saat) · (b) sûre içi, komşu sınıf korumalı: sınıf = (başta ال var mı, و / ف / ب / ل önekinden sonra da) × son harf (≤ 57 sınıf); sûre içinde komşu
+    sınıf çiftlerinin sayıları korunarak sınıf dizisi Wilson ağacı + Euler yolu ile düzgün yeniden kurulur, sonra sınıf içi permütasyon; kesin permütasyon testi; kapı ≈ 18 saat
+    (≈ 1,5 kat) · (c) sûre içi, ayet son sözcüğü yerinde (9 koşul). Birim: rasm-2 token (sabit öneri, itiraz edilmedi). Örnek 33:35, 91:1–3. Kriptolog ve matematikçi (b);
+    denetçi tercihsiz. **Kayıtta açık uyarı (kartta söylendi; öngörü, ölçülmedi):** (b) uyumun ≈ %85–90'ını taşır; kapı D3b / D3c / 8. koşulda en duyarlı ölçüt (iii)'te büyük
+    olasılıkla yine düşer (kesişim yanlış alarmı ≈ 0,06–0,07); (a)'da ≈ 1 beklenirdi. Kapı düşerse tasarım donmaz, kullanıcıya dönülür; (iii) eşiği sonradan gevşetilmez,
+    kapıdan önce V paketinde (V-9) ayrıca sorulur.
