@@ -1,0 +1,1716 @@
+{
+ "_meta": {
+  "ad": "Aile 3 Aşama 1 — K7 liste ayetleri (TASLAK)",
+  "durum": "DONDURULMADI — kullanıcı ölçüt kararını bekliyor",
+  "surum": "taslak-1",
+  "tarih": "2026-12-08",
+  "uretici": "betikler/aile3_k7_liste.py (dilbilimci)",
+  "dayanak": "ONKAYIT_aile3_asama1.md §9.1 madde 3, §9.2 K7; KARARLAR md. 111",
+  "korluk": "Yalnız kelime / morfoloji düzeyi (POS, i'râb, ال, cinsiyet-sayı, bağlaç). Harf istatistiği hesaplanmadı; aile3_t3.py ve ciktilar/aile3/ okunmadı.",
+  "girdi": [
+   "veri/morph.txt",
+   "tablolar/morph_duzeltme.json (cikar → yaz)",
+   "veri/kuran_veri.json (yalnız örnek metin)",
+   "tablolar/esma_listesi.json (yalnız tür etiketi)"
+  ],
+  "rastgelelik": "yok — tohum / PYTHONHASHSEED gerekmez",
+  "egilim": "b",
+  "olcut": {
+   "a": "Ayette, aynı i'râb durumunda (NOM / ACC / GEN) en az 5 isim öğesinin art arda sayıldığı bir dizi varsa ayet liste ayetidir. Öğe = isim çekirdekli kelime (zamir, ism-i mevsûl, işaret ismi, zarf hariç). İlk öğeden sonraki her öğe و (CONJ) önekiyle başlar. İki öğe arasında en çok 1 bağımlı kelime olabilir: tamlayan (GEN isim) ya da aynı durumda sıfat. Fiil, başka bağlaç, ayrı yazılmış harf-i cer veya durumu farklı bir bağlaçlı kelime diziyi keser.",
+   "b": "Ayette, aynı i'râb durumunda en az 4 isim öğesinin art arda sayıldığı bir dizi varsa ayet liste ayetidir. İlk öğeden sonraki her öğe ya bağlaçla (و / ف öneki ya da ayrı yazılan أو / ثم / أم) başlar ya da bağlaçsızdır; bağlaçsız öğe yalnız bir önceki öğeye bitişikse, ikisi de sıfat sınıfındaysa (ADJ / ism-i fâil / ism-i mef'ûl) ve ال durumu ile cinsiyet-sayısı aynıysa sayılır (esmâ dizisi 59:23, 9:112, 66:5 türü). İki öğe arasında en çok 2 bağımlı kelime olabilir: tamlayan (GEN isim), aynı durumda sıfat, ayrı yazılmış harf-i cer. Fiil, başka bağlaç veya durumu farklı bağlaçlı kelime diziyi keser.",
+   "c": "(b) ölçütü + yemin dizileri: kasem vâvıyla başlayan bir ayet (morph P|PREF|LEM:و; ya da sûrenin 1. ayeti و + GEN isimle başlıyorsa; ya da ayette قسم kökünden 1. tekil fiil varsa) ve onu izleyen, و / ف bağlacı + GEN isim (ya da mevsûl / işaret ismi) ile başlayan ardışık ayetler; dizi en az 3 ayetse dizideki bütün ayetler liste ayetidir (her ayet bir öğe)."
+  },
+  "secenek_adlari": {
+   "a": "DAR — yalnız و ile bağlanmış, aynı i'râb durumunda eş öğeler",
+   "b": "ORTA — و / ف / أو / ثم / أم ya da bağlaçsız sıfat dizisi; aynı i'râb durumu",
+   "c": "GENİŞ — (b) + ayetler arası yemin dizileri (her ayet bir öğe)"
+  },
+  "ayet_sayisi": {
+   "a": 24,
+   "b": 67,
+   "c": 113
+  },
+  "esik_duyarlilik_ayet_sayisi": {
+   "a": {
+    "N>=3": 156,
+    "N>=4": 54,
+    "N>=5": 24,
+    "N>=6": 10,
+    "N>=8": 3
+   },
+   "b": {
+    "N>=3": 179,
+    "N>=4": 67,
+    "N>=5": 31,
+    "N>=6": 16,
+    "N>=8": 9
+   },
+   "c": {
+    "N>=3": 179,
+    "N>=4": 67,
+    "N>=5": 31,
+    "N>=6": 16,
+    "N>=8": 9
+   }
+  },
+  "tur_dagilimi": {
+   "a": {
+    "isim dizisi": 15,
+    "özel isim dizisi": 7,
+    "nitelik dizisi (sıfat / ism-i fâil)": 2
+   },
+   "b": {
+    "isim dizisi": 42,
+    "özel isim dizisi": 12,
+    "nitelik dizisi (sıfat / ism-i fâil)": 9,
+    "esmâ / ilâhî sıfat dizisi": 4
+   },
+   "c": {
+    "isim dizisi": 42,
+    "özel isim dizisi": 12,
+    "nitelik dizisi (sıfat / ism-i fâil)": 9,
+    "esmâ / ilâhî sıfat dizisi": 4,
+    "yemin dizisi (ayetler arası)": 46
+   }
+  },
+  "not": "Ana liste = egilim anahtarı (b). Öteki seçenekler karşılaştırma içindir. Ayet bütünüyle çıkarılır (§9.2 ortak kural 2: kesimli kol)."
+ },
+ "liste": [
+  {
+   "ayet": "2:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بَقْلِهَا وَقِثَّآئِهَا وَفُومِهَا وَعَدَسِهَا …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:98",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "لِّلَّهِ وَمَلَٰٓئِكَتِهِۦ وَرُسُلِهِۦ وَجِبْرِيلَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:125",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: bağlaçsız ×1, و ×2; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:136",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:140",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:155",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِشَىْءٍۢ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:164",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:177",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:215",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "خَيْرٍۢ فَلِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ وَٱلْيَتَٰمَىٰ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:285",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:14",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلْمُقَنطَرَةِ مِنَ ٱلذَّهَبِ وَٱلْفِضَّةِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:17",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلصَّٰبِرِينَ وَٱلصَّٰدِقِينَ وَٱلْقَٰنِتِينَ وَٱلْمُنفِقِينَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:33",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ءَادَمَ وَنُوحًۭا وَءَالَ إِبْرَٰهِيمَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:48",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "أَبْنَآءَنَا وَأَبْنَآءَكُمْ وَنِسَآءَنَا وَنِسَآءَكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:84",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:190",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:23",
+   "tur": "isim dizisi",
+   "oge_sayisi": 8,
+   "ornek_ar": "أُمَّهَٰتُكُمْ وَبَنَاتُكُمْ وَأَخَوَٰتُكُمْ وَعَمَّٰتُكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi NOM; bağlaçlar: و ×7; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:36",
+   "tur": "isim dizisi",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "7 öğe, hepsi GEN; bağlaçlar: و ×6; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:69",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلنَّبِيِّۦنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:75",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "سَبِيلِ ٱللَّهِ وَٱلْمُسْتَضْعَفِينَ مِنَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:136",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:163",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 10,
+   "ornek_ar": "إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "10 öğe, hepsi GEN; bağlaçlar: و ×9; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:3",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:45",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "ٱلنَّفْسَ بِٱلنَّفْسِ وَٱلْعَيْنَ بِٱلْعَيْنِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:90",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَٰمُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:97",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْحَرَامَ قِيَٰمًۭا لِّلنَّاسِ وَٱلشَّهْرَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:110",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:84",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "دَاوُۥدَ وَسُلَيْمَٰنَ وَأَيُّوبَ وَيُوسُفَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:85",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَزَكَرِيَّا وَيَحْيَىٰ وَعِيسَىٰ وَإِلْيَاسَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:86",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَإِسْمَٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًۭا …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:99",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَجَنَّٰتٍۢ مِّنْ أَعْنَابٍۢ وَٱلزَّيْتُونَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:141",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "جَنَّٰتٍۢ مَّعْرُوشَٰتٍۢ وَغَيْرَ مَعْرُوشَٰتٍۢ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:162",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "7:54",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "حَثِيثًۭا وَٱلشَّمْسَ وَٱلْقَمَرَ وَٱلنُّجُومَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "7:133",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلطُّوفَانَ وَٱلْجَرَادَ وَٱلْقُمَّلَ وَٱلضَّفَادِعَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "8:41",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "9:24",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ وَإِخْوَٰنُكُمْ وَأَزْوَٰجُكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi NOM; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "9:70",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "قَبْلِهِمْ قَوْمِ نُوحٍۢ وَعَادٍۢ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi GEN; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "9:112",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 9,
+   "ornek_ar": "ٱلتَّٰٓئِبُونَ ٱلْعَٰبِدُونَ ٱلْحَٰمِدُونَ ٱلسَّٰٓئِحُونَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "9 öğe, hepsi NOM; bağlaçlar: bağlaçsız ×6, و ×2; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "11:24",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "كَٱلْأَعْمَىٰ وَٱلْأَصَمِّ وَٱلْبَصِيرِ وَٱلسَّمِيعِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "13:4",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "مُّتَجَٰوِرَٰتٌۭ وَجَنَّٰتٌۭ مِّنْ أَعْنَٰبٍۢ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "16:11",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلزَّرْعَ وَٱلزَّيْتُونَ وَٱلنَّخِيلَ وَٱلْأَعْنَٰبَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "16:12",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "21:33",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "22:18",
+   "tur": "isim dizisi",
+   "oge_sayisi": 8,
+   "ornek_ar": "وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi NOM; bağlaçlar: و ×7; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "22:26",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "لِلطَّآئِفِينَ وَٱلْقَآئِمِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: bağlaçsız ×1, و ×2; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "22:40",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "24:26",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْخَبِيثَٰتُ لِلْخَبِيثِينَ وَٱلْخَبِيثُونَ لِلْخَبِيثَٰتِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "24:31",
+   "tur": "isim dizisi",
+   "oge_sayisi": 9,
+   "ornek_ar": "لِبُعُولَتِهِنَّ أَوْ ءَابَآئِهِنَّ أَوْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "9 öğe, hepsi GEN; bağlaçlar: أَو ×8; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "24:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 9,
+   "ornek_ar": "بُيُوتِكُمْ أَوْ بُيُوتِ ءَابَآئِكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "9 öğe, hepsi GEN; bağlaçlar: أَو ×8; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:7",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "نُّوحٍۢ وَإِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَى",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:27",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "أَرْضَهُمْ وَدِيَٰرَهُمْ وَأَمْوَٰلَهُمْ وَأَرْضًۭا",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:35",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 17,
+   "ornek_ar": "ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ وَٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "17 öğe, hepsi ACC; bağlaçlar: و ×16; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:50",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّٰتِكَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:73",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْمُنَٰفِقِينَ وَٱلْمُنَٰفِقَٰتِ وَٱلْمُشْرِكِينَ وَٱلْمُشْرِكَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "34:13",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "مَّحَٰرِيبَ وَتَمَٰثِيلَ وَجِفَانٍۢ كَٱلْجَوَابِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "41:37",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلَّيْلُ وَٱلنَّهَارُ وَٱلشَّمْسُ وَٱلْقَمَرُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "48:6",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْمُنَٰفِقِينَ وَٱلْمُنَٰفِقَٰتِ وَٱلْمُشْرِكِينَ وَٱلْمُشْرِكَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "57:3",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْأَوَّلُ وَٱلْءَاخِرُ وَٱلظَّٰهِرُ وَٱلْبَاطِنُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "57:20",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "لَعِبٌۭ وَلَهْوٌۭ وَزِينَةٌۭ وَتَفَاخُرٌۢ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "58:22",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ءَابَآءَهُمْ أَوْ أَبْنَآءَهُمْ أَوْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: أَو ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "59:7",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "أَهْلِ ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi GEN; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "59:23",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 8,
+   "ornek_ar": "ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَٰمُ ٱلْمُؤْمِنُ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi NOM; bağlaçlar: bağlaçsız ×7; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "62:1",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْمَلِكِ ٱلْقُدُّوسِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: bağlaçsız ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "66:4",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "مَوْلَىٰهُ وَجِبْرِيلُ وَصَٰلِحُ ٱلْمُؤْمِنِينَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "66:5",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 8,
+   "ornek_ar": "مُسْلِمَٰتٍۢ مُّؤْمِنَٰتٍۢ قَٰنِتَٰتٍۢ تَٰٓئِبَٰتٍ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi ACC; bağlaçlar: bağlaçsız ×6, و ×1; öğe arası en çok 2 bağımlı kelime"
+  }
+ ],
+ "secenek_a": [
+  {
+   "ayet": "2:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بَقْلِهَا وَقِثَّآئِهَا وَفُومِهَا وَعَدَسِهَا …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "2:98",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "لِّلَّهِ وَمَلَٰٓئِكَتِهِۦ وَرُسُلِهِۦ وَجِبْرِيلَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "2:136",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "2:140",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "2:164",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "2:177",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "2:215",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "خَيْرٍۢ فَلِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ وَٱلْيَتَٰمَىٰ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "3:14",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلذَّهَبِ وَٱلْفِضَّةِ وَٱلْخَيْلِ ٱلْمُسَوَّمَةِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "3:17",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلصَّٰبِرِينَ وَٱلصَّٰدِقِينَ وَٱلْقَٰنِتِينَ وَٱلْمُنفِقِينَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "3:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "أَبْنَآءَنَا وَأَبْنَآءَكُمْ وَنِسَآءَنَا وَنِسَآءَكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "3:84",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "4:23",
+   "tur": "isim dizisi",
+   "oge_sayisi": 8,
+   "ornek_ar": "أُمَّهَٰتُكُمْ وَبَنَاتُكُمْ وَأَخَوَٰتُكُمْ وَعَمَّٰتُكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi NOM; bağlaçlar: و ×7; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "4:136",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "4:163",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 10,
+   "ornek_ar": "إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "10 öğe, hepsi GEN; bağlaçlar: و ×9; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "5:45",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "ٱلنَّفْسَ بِٱلنَّفْسِ وَٱلْعَيْنَ بِٱلْعَيْنِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "6:84",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "دَاوُۥدَ وَسُلَيْمَٰنَ وَأَيُّوبَ وَيُوسُفَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "6:86",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَإِسْمَٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًۭا …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "7:133",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلطُّوفَانَ وَٱلْجَرَادَ وَٱلْقُمَّلَ وَٱلضَّفَادِعَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "8:41",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "9:24",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ وَإِخْوَٰنُكُمْ وَأَزْوَٰجُكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi NOM; bağlaçlar: و ×5; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "9:70",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "قَوْمِ نُوحٍۢ وَعَادٍۢ وَثَمُودَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi GEN; bağlaçlar: و ×5; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "22:18",
+   "tur": "isim dizisi",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "7 öğe, hepsi NOM; bağlaçlar: و ×6; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "33:35",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 17,
+   "ornek_ar": "ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ وَٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "17 öğe, hepsi ACC; bağlaçlar: و ×16; öğe arası en çok 1 bağımlı kelime"
+  },
+  {
+   "ayet": "59:7",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ وَلِذِى …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi GEN; bağlaçlar: و ×5; öğe arası en çok 1 bağımlı kelime"
+  }
+ ],
+ "secenek_c": [
+  {
+   "ayet": "2:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بَقْلِهَا وَقِثَّآئِهَا وَفُومِهَا وَعَدَسِهَا …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:98",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "لِّلَّهِ وَمَلَٰٓئِكَتِهِۦ وَرُسُلِهِۦ وَجِبْرِيلَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:125",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "لِلطَّآئِفِينَ وَٱلْعَٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: bağlaçsız ×1, و ×2; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:136",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:140",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:155",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِشَىْءٍۢ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:164",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:177",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:215",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "خَيْرٍۢ فَلِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ وَٱلْيَتَٰمَىٰ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "2:285",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:14",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلْمُقَنطَرَةِ مِنَ ٱلذَّهَبِ وَٱلْفِضَّةِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:17",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلصَّٰبِرِينَ وَٱلصَّٰدِقِينَ وَٱلْقَٰنِتِينَ وَٱلْمُنفِقِينَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:33",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ءَادَمَ وَنُوحًۭا وَءَالَ إِبْرَٰهِيمَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:48",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "أَبْنَآءَنَا وَأَبْنَآءَكُمْ وَنِسَآءَنَا وَنِسَآءَكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:84",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "3:190",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَٰفِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:23",
+   "tur": "isim dizisi",
+   "oge_sayisi": 8,
+   "ornek_ar": "أُمَّهَٰتُكُمْ وَبَنَاتُكُمْ وَأَخَوَٰتُكُمْ وَعَمَّٰتُكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi NOM; bağlaçlar: و ×7; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:36",
+   "tur": "isim dizisi",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "7 öğe, hepsi GEN; bağlaçlar: و ×6; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:69",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلنَّبِيِّۦنَ وَٱلصِّدِّيقِينَ وَٱلشُّهَدَآءِ وَٱلصَّٰلِحِينَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:75",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "سَبِيلِ ٱللَّهِ وَٱلْمُسْتَضْعَفِينَ مِنَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:136",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "4:163",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 10,
+   "ornek_ar": "إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "10 öğe, hepsi GEN; bağlaçlar: و ×9; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:3",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:45",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "ٱلنَّفْسَ بِٱلنَّفْسِ وَٱلْعَيْنَ بِٱلْعَيْنِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:90",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَٰمُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:97",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْحَرَامَ قِيَٰمًۭا لِّلنَّاسِ وَٱلشَّهْرَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "5:110",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:84",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "دَاوُۥدَ وَسُلَيْمَٰنَ وَأَيُّوبَ وَيُوسُفَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi ACC; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:85",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَزَكَرِيَّا وَيَحْيَىٰ وَعِيسَىٰ وَإِلْيَاسَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:86",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَإِسْمَٰعِيلَ وَٱلْيَسَعَ وَيُونُسَ وَلُوطًۭا …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:99",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَجَنَّٰتٍۢ مِّنْ أَعْنَابٍۢ وَٱلزَّيْتُونَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:141",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "جَنَّٰتٍۢ مَّعْرُوشَٰتٍۢ وَغَيْرَ مَعْرُوشَٰتٍۢ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "6:162",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "7:54",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "حَثِيثًۭا وَٱلشَّمْسَ وَٱلْقَمَرَ وَٱلنُّجُومَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "7:133",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "ٱلطُّوفَانَ وَٱلْجَرَادَ وَٱلْقُمَّلَ وَٱلضَّفَادِعَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi ACC; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "8:41",
+   "tur": "isim dizisi",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَلِلرَّسُولِ وَلِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "5 öğe, hepsi GEN; bağlaçlar: و ×4; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "9:24",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "ءَابَآؤُكُمْ وَأَبْنَآؤُكُمْ وَإِخْوَٰنُكُمْ وَأَزْوَٰجُكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi NOM; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "9:70",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "قَبْلِهِمْ قَوْمِ نُوحٍۢ وَعَادٍۢ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi GEN; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "9:112",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 9,
+   "ornek_ar": "ٱلتَّٰٓئِبُونَ ٱلْعَٰبِدُونَ ٱلْحَٰمِدُونَ ٱلسَّٰٓئِحُونَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "9 öğe, hepsi NOM; bağlaçlar: bağlaçsız ×6, و ×2; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "11:24",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "كَٱلْأَعْمَىٰ وَٱلْأَصَمِّ وَٱلْبَصِيرِ وَٱلسَّمِيعِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "13:4",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "مُّتَجَٰوِرَٰتٌۭ وَجَنَّٰتٌۭ مِّنْ أَعْنَٰبٍۢ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "16:11",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلزَّرْعَ وَٱلزَّيْتُونَ وَٱلنَّخِيلَ وَٱلْأَعْنَٰبَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "16:12",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "21:33",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "22:18",
+   "tur": "isim dizisi",
+   "oge_sayisi": 8,
+   "ornek_ar": "وَٱلشَّمْسُ وَٱلْقَمَرُ وَٱلنُّجُومُ وَٱلْجِبَالُ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi NOM; bağlaçlar: و ×7; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "22:26",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "لِلطَّآئِفِينَ وَٱلْقَآئِمِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: bağlaçsız ×1, و ×2; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "22:40",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "صَوَٰمِعُ وَبِيَعٌۭ وَصَلَوَٰتٌۭ وَمَسَٰجِدُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "24:26",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْخَبِيثَٰتُ لِلْخَبِيثِينَ وَٱلْخَبِيثُونَ لِلْخَبِيثَٰتِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "24:31",
+   "tur": "isim dizisi",
+   "oge_sayisi": 9,
+   "ornek_ar": "لِبُعُولَتِهِنَّ أَوْ ءَابَآئِهِنَّ أَوْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "9 öğe, hepsi GEN; bağlaçlar: أَو ×8; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "24:61",
+   "tur": "isim dizisi",
+   "oge_sayisi": 9,
+   "ornek_ar": "بُيُوتِكُمْ أَوْ بُيُوتِ ءَابَآئِكُمْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "9 öğe, hepsi GEN; bağlaçlar: أَو ×8; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:7",
+   "tur": "özel isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "نُّوحٍۢ وَإِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَى",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:27",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "أَرْضَهُمْ وَدِيَٰرَهُمْ وَأَمْوَٰلَهُمْ وَأَرْضًۭا",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:35",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 17,
+   "ornek_ar": "ٱلْمُسْلِمِينَ وَٱلْمُسْلِمَٰتِ وَٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "17 öğe, hepsi ACC; bağlaçlar: و ×16; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:50",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّٰتِكَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "33:73",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْمُنَٰفِقِينَ وَٱلْمُنَٰفِقَٰتِ وَٱلْمُشْرِكِينَ وَٱلْمُشْرِكَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "34:13",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "مَّحَٰرِيبَ وَتَمَٰثِيلَ وَجِفَانٍۢ كَٱلْجَوَابِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "37:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلصَّٰٓفَّٰتِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "37:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "37:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "فَٱلزَّٰجِرَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "37:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "37:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "فَٱلتَّٰلِيَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "37:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "41:37",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلَّيْلُ وَٱلنَّهَارُ وَٱلشَّمْسُ وَٱلْقَمَرُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "48:6",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْمُنَٰفِقِينَ وَٱلْمُنَٰفِقَٰتِ وَٱلْمُشْرِكِينَ وَٱلْمُشْرِكَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "51:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَٱلذَّٰرِيَٰتِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "51:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "51:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "فَٱلْحَٰمِلَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "51:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "51:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "فَٱلْجَٰرِيَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "51:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "51:4",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "فَٱلْمُقَسِّمَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "51:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "57:3",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْأَوَّلُ وَٱلْءَاخِرُ وَٱلظَّٰهِرُ وَٱلْبَاطِنُ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "57:20",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "لَعِبٌۭ وَلَهْوٌۭ وَزِينَةٌۭ وَتَفَاخُرٌۢ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "58:22",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ءَابَآءَهُمْ أَوْ أَبْنَآءَهُمْ أَوْ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi ACC; bağlaçlar: أَو ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "59:7",
+   "tur": "isim dizisi",
+   "oge_sayisi": 6,
+   "ornek_ar": "أَهْلِ ٱلْقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "6 öğe, hepsi GEN; bağlaçlar: و ×5; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "59:23",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 8,
+   "ornek_ar": "ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَٰمُ ٱلْمُؤْمِنُ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi NOM; bağlaçlar: bağlaçsız ×7; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "62:1",
+   "tur": "esmâ / ilâhî sıfat dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "ٱلْمَلِكِ ٱلْقُدُّوسِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "4 öğe, hepsi GEN; bağlaçlar: bağlaçsız ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "66:4",
+   "tur": "isim dizisi",
+   "oge_sayisi": 4,
+   "ornek_ar": "مَوْلَىٰهُ وَجِبْرِيلُ وَصَٰلِحُ ٱلْمُؤْمِنِينَ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "4 öğe, hepsi NOM; bağlaçlar: و ×3; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "66:5",
+   "tur": "nitelik dizisi (sıfat / ism-i fâil)",
+   "oge_sayisi": 8,
+   "ornek_ar": "مُسْلِمَٰتٍۢ مُّؤْمِنَٰتٍۢ قَٰنِتَٰتٍۢ تَٰٓئِبَٰتٍ …",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "8 öğe, hepsi ACC; bağlaçlar: bağlaçsız ×6, و ×1; öğe arası en çok 2 bağımlı kelime"
+  },
+  {
+   "ayet": "74:32",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "كَلَّا",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "74:32–34 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "74:33",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلَّيْلِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "74:32–34 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "74:34",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلصُّبْحِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "74:32–34 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "77:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَٱلْمُرْسَلَٰتِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "77:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "77:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "فَٱلْعَٰصِفَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "77:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "77:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَٱلنَّٰشِرَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "77:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "77:4",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "فَٱلْفَٰرِقَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "77:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "77:5",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "فَٱلْمُلْقِيَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "77:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "79:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَٱلنَّٰزِعَٰتِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "79:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "79:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَٱلنَّٰشِطَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "79:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "79:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "وَٱلسَّٰبِحَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "79:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "79:4",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "فَٱلسَّٰبِقَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "79:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "79:5",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 5,
+   "ornek_ar": "فَٱلْمُدَبِّرَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "79:1–5 yemin dizisi, 5 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "84:16",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "فَلَآ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "84:16–18 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "84:17",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلَّيْلِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "84:16–18 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "84:18",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلْقَمَرِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "84:16–18 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "85:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلسَّمَآءِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "85:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "85:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلْيَوْمِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "85:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "85:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَشَاهِدٍۢ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "85:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "89:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَٱلْفَجْرِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "89:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "89:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَلَيَالٍ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "89:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "89:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَٱلشَّفْعِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "89:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "89:4",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 4,
+   "ornek_ar": "وَٱلَّيْلِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "89:1–4 yemin dizisi, 4 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "91:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَٱلشَّمْسِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "91:1–7 yemin dizisi, 7 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "91:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَٱلْقَمَرِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "91:1–7 yemin dizisi, 7 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "91:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَٱلنَّهَارِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "91:1–7 yemin dizisi, 7 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "91:4",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَٱلَّيْلِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "91:1–7 yemin dizisi, 7 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "91:5",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَٱلسَّمَآءِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "91:1–7 yemin dizisi, 7 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "91:6",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَٱلْأَرْضِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "91:1–7 yemin dizisi, 7 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "91:7",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 7,
+   "ornek_ar": "وَنَفْسٍۢ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "91:1–7 yemin dizisi, 7 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "92:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلَّيْلِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "92:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "92:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلنَّهَارِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "92:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "92:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَمَا",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "92:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "95:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلتِّينِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "95:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "95:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَطُورِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "95:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "95:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَهَٰذَا",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "95:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "100:1",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "وَٱلْعَٰدِيَٰتِ",
+   "ornek_kaynak": "morph.txt biçimleri",
+   "gerekce": "100:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "100:2",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "فَٱلْمُورِيَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "100:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  },
+  {
+   "ayet": "100:3",
+   "tur": "yemin dizisi (ayetler arası)",
+   "oge_sayisi": 3,
+   "ornek_ar": "فَٱلْمُغِيرَٰتِ",
+   "ornek_kaynak": "kuran_veri.json ar",
+   "gerekce": "100:1–3 yemin dizisi, 3 ayet; her ayet bir öğe"
+  }
+ ]
+}
