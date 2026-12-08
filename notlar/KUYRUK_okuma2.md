@@ -273,5 +273,22 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Okuyucu bir alanı dolduramadığında bunun nedenini nasıl işaretleyeceği: alan bu ayette anlamsız mı, ayet gerçekten iki yöne açık mı, yoksa okuyucu mu emin değil.
 - **Örnek (2:30):** وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌۭ فِى ٱلْأَرْضِ خَلِيفَةًۭ — "Hani Rabbin meleklere: 'Ben yeryüzünde bir halife yaratacağım' demişti." "Halife"nin kimin yerine geçtiği: metin mi açık bırakıyor (`belirsiz_metin`), okuyucu mu karar veremiyor (`belirsiz_okuyucu`)?
 
+
+## Q-34 — `anahtar_denetim` tabanı 70 → 221 · Seviye 2 (toplu onaya uygun) · Mercek Oturum 22, temsilci yükseltti
+Kaynak: `notlar/denetim_okuma_sonu/rapor_anahtar_taban_2.md` (c515ab06); aday `ciktilar/anahtar_denetim_raporu_tohum0_aday_0a6f88c.txt`. Araç onarımı temsilci onaylı (YAPILACAKLAR, af0dadd).
+- (a) Aday taban aynen: 150 satır "belgelenmiş yanlış pozitif" (çoğu kıraat pilotu okuyucu adları / harekeli biçimler, i'râb taramasının harekesiz iskeletleri), `irab_tarama.py` `مسي` "bilinen gerçek hata, etkisiz"; değişimden hemen önce aday o anki HEAD'de yeniden üretilir, iki SHA kaydı; muafiyet kuralı eklenmez [denetçi şartları] · (b) yalnız 150 yanlış pozitif tabana; `مسي` ayrı karar (onar / bilinen sınır) · (c) muafiyet kuralı kararı verilene kadar taban değişmez [temsilci].
+- Temsilci gerekçesi: 151 satırın sınıflaması tek rolün (denetçi) hem ürettiği hem denetlediği yargı; md. 87c yalnız eski 70'i kapsıyor; tabandaki her ihlâlin aday kaydı olması kuralı (58 → 70 emsali).
+- Eğilim (yönetici): (a).
+- **Sade:** Denetim aracının "bilinen ve zararsız uyarılar" listesini güncelliyoruz; yeni eklenecek uyarıların neredeyse hepsi araç yanılması, biri gerçek ama sonucu etkilemeyen küçük bir yazım hatası.
+- **Örnek:** yok (ayet düzeyi değil; araç kaydı).
+
+## Q-35 — `kavram_uzayi.py` çekirdeğinde iman / âyet anahtarları eşleşmiyor · Seviye 3 (tek tek) · Mercek Oturum 22, temsilci yükseltti
+Kaynak: `rapor_anahtar_taban_2.md` (23 BOZUK sınıflaması, (iii) sınıfı). `CEKIRDEK`'teki `امن` ve `ايي` hiçbir tablo sürümünde eşleşmiyor → İman ve Âyet çekirdekten sessizce düşüyor. Etkilenen: `bulgular/bulgu_matematikci_uzay.json`, `tablolar/karsilasmalar.json`, `ciktilar/kuran_okuma.html` (mercek paneli: "Allah'a en yakın kavram KÜFÜR (0,89)"). Denetçi yeniden ölçümü: güncel tabloyla iman 0,836 / küfür 0,897. Bulgunun 29'luk çekirdeği depodaki betik + tablolarla yeniden üretilemiyor (16 / 27). KARARLAR'da bu bulguya dayanan karar ya da aday yok. Usul: "bilinen bir araç açığı kanıt olarak kullanılmaz".
+- (a) Bulguya ve okuyucu sayfasına "araç açığı" bayrağı; onarım Okuma 2'den sonra (md. 87c ile tutarlı) [denetçi eğilimi] · (b) betik şimdi onarılır, bulgu yeniden ölçülür (koşu kotasından 1) · (c) bulgu "yeniden üretilemez" etiketiyle arşive.
+- Eğilim (yönetici): (a); okuyucu sayfasındaki cümle bayrak gelene dek yanlış izlenim veriyor.
+- **Sade:** Bir eski hesaplamada "iman" ve "âyet" kavramları yazım hatası yüzünden hesaba hiç girmemiş; "Allah'a en yakın kavram küfür" cümlesi bu eksik hesaba dayanıyor.
+- **Örnek (2:3, iman kökü):** ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ — "Onlar gayba inanırlar, namazı kılarlar, kendilerine verdiğimiz rızıktan harcarlar." (Türkçe yönetici yazdı.)
+- **Örnek (2:39, âyet kökü):** وَٱلَّذِينَ كَفَرُوا۟ وَكَذَّبُوا۟ بِـَٔايَٰتِنَآ أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَٰلِدُونَ — "İnkâr edip âyetlerimizi yalanlayanlar ise ateşin halkıdır; orada kalıcıdırlar." (Türkçe yönetici yazdı.)
+
 ---
 Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Beyân fî addi âyi'l-Kur'ân* (künye doğrulanmadı) — karar alınmazsa `add_farki` Okuma 2 boyunca `bilinmiyor` [MT2 A].
