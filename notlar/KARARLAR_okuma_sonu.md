@@ -1661,3 +1661,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - Uygulama notu (89a): `morph_duzeltme.json` 30 → 276 kayıt (SHA 67fb51c6… → 06577655…; `betikler/onarim_md89/irab_uygula.py`; denetim `rapor_md89a.md` GEÇER).
       K-3 / H1-k2 koşusu (md. 75) 30 kayıtlık katmanla alındı; `k3_parmak.json` eski SHA'yı taşır, yeniden üretim git geçmişindeki dosyayla yapılır.
       `aktor_tablosu.json` ve defter üst katmanı okumuyor: rol / i'râb alanları eski kalır (72 rol çifti, 221 ayet) — ayrı karar.
+
+90. **`harf` ayrıntı kuralı — md. 89c'nin açılımı (Seviye 3, tanım; `notlar/HARF_TANIMI_taslak.md`, metin tarihçi; AskUserQuestion ile tek tek).**
+    - **(a) Yazılıp okunmayan harfler (۟ / ۠ işaretli; ٱ) — kullanıcı: "(a) Yazı (rasm)".** Seçenekler: (a) işaretli harf 1, ٱ 1 (أُو۟لَٰٓئِكَ = 5) · (b) okunuş: 0 (= 4)
+      · (c) (a) ana, (b) kol. Örnek 2:5.
+    - **(b) Okunup yazılmayan harfler (ٰ hançerî elif; ۥ ۦ ۨ; ٓ medd; tenvin) — kullanıcı: "(a) Yazı (rasm)".** Seçenekler: (a) hepsi 0, ıvaz elifi 1 (إيلٰف = 4, إۦلٰف = 3)
+      · (b) okunuş: 1 (5 ve 5) · (c) ara kol. Örnek 106:1–2.
+    - **(c) Hemze — kullanıcı: "(a) Yazı (rasm)".** Seçenekler: (a) kürsülü hemze 1 (kürsü sayılır); ء, ـٔ, ٰٔ 0 (ءَادَمَ = 3) · (b) her hemze 1 (= 4; alan adı değişir)
+      · (c) md. 89c kümesi harfiyen (ء 1, ـٔ 0; önerilmedi). Örnek 2:31. **md. 89c'deki "U+0621 dahil" ifadesi bu maddeyle değişir: satır üstü ء sayılmaz.**
+    - Sonuç tanım: `harf` = yazılı (rasm) harf sayısı = U+0622–063A ∪ U+0641–064A ∪ U+0671 (açık kod noktası listesi); metin tarihçinin ölçümüne göre donmuş
+      `aile3_taban.rasm2_tokenlar` uzunluğuyla ayet ayet eşit (ana ve dişli kolda EVET); üretim betiği bu eşitliği her koşuda denetler. Sabit kurallar (taslak §2):
+      vakıf / sekte / ۞ ۩ / imâle-işmâm-teshîl işaretleri ve BOM 0; şeddeli harf 1; mukattaa yazıldığı kadar; ص üstü / altı sîn ve iklâb mîmi harf eklemez.
+      Harf kimliği (`bits`, `ebced`) metindeki yazılı harften alınır. Eski tanım `harf_ham` adıyla kalır.
