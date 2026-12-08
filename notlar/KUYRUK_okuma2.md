@@ -15,7 +15,7 @@ Kartta olmayan seçenek ya da sıra "(yönetici önerisi)" etiketlidir. Örnek a
 | 1 | **Q-4** (+ K-2 adres / opak kimlik) · **Q-3** (+ K-1 morph görünürlüğü ve izin listesi) · **Q-5** (korpus D3 seçeneği eklenmiş) | DN3 (6): üçü de girdi betiğini kilitler |
 | 2 | **Q-1** · **Q-2** · **Q-9** — tek tek | md. 85h: tanım farkları paketlenmez (DN3 (6)) |
 | 3 | **Seviye 2 paketi: Q-15 + Q-16** | DN3 (6) |
-| 4 | Q-18 · Q-29 · Q-19 | yalıtım ve kör roller, Seviye 3; Q-29 olmadan hiçbir kör rol çalışamaz [DN5]; Q-19 (d) Q-18 ile birlikte [MA4 §1] (yönetici önerisi: sıra) |
+| 4 | Q-18 · Q-29 · Q-19 (+ Q-31 Q-29 ile birlikte; kota için gerekirse sabah 4b) | yalıtım ve kör roller, Seviye 3; Q-29 olmadan hiçbir kör rol çalışamaz [DN5]; Q-19 (d) Q-18 ile birlikte [MA4 §1] (yönetici önerisi: sıra) |
 | 5 | Q-30 · Q-6 · Q-17 | md. 84b + metin tabanı (yönetici önerisi: sıra) |
 | 6 | Q-10 · Q-12 · Q-26 | uç zamanı, kozmik liste ve bağımsız yeniden kurma (yönetici önerisi: sıra) |
 | 7 | Q-13 · Q-28 · Q-14 | karşılaştırma kaydı ve rol kartı (yönetici önerisi: sıra) |
@@ -243,6 +243,19 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
   - **Yönetici notu (karar değil):** sabah kartında (b) "düzeltilmiş (b)" olarak yazılabilir: aday = dış araç (etiket kalıcı), birincil = okuyucu onaylı, rapor tabakalı; matematikçinin iki şartı ve korpus sınırı kartta. Sabah oturumu sorar.
 - **Sade:** Belâgat ve nahiv kalıpları (tıbâk, hasr gibi) dışarıdan gelen bilgidir; bunların okumada aday göstermesine izin verilip verilmeyeceği, verilirse sonucun nasıl sayılacağı "her tanım Kur'an'a dayalı" sözünüzün yorumudur.
 - **Örnek (3:106):** تَبْيَضُّ وُجُوهٌۭ وَتَسْوَدُّ وُجُوهٌۭ — "Yüzler ağarır, yüzler kararır." Tıbâk kalıbı (dış araç) bu çifti aday gösterir; zıtlığı okuyucu onaylar [KR2 B; DB3 §1].
+
+## Q-31 — Kör okuyucu tekrar sayısı (API, deterministik değil) · Seviye 3 (ön-kayıt tanımı) · Q-29 (2) seçilirse
+- Bulgu: Q-29 yol (2) denemesinde `claude-opus-5-5` `temperature` kabul etmedi (API 400); aynı girdi farklı yanıt verebilir [Q-29 deneme notu; `ciktilar/kor/dogrulama_2026-12-08.json`].
+- Matematikçi önerisi [MQ31, 2026-12-08, yanıt; dosya yazılmadı]:
+  - Okuyucu-içi kararlılık (K) önce ölçülür; okuyucular-arası uyum (U) yanında Δ = K − U ile raporlanır; Δ ≈ 0 ise sonuç "model içi tekrar uyumu" adını alır, bağımsız güvenilirlik sayılmaz. Tekrarlar ayrı okuyucu sayılmaz.
+  - Birincil U: iki okuyucunun önceden belirlenmiş 1. tekrarları arası; ikincil U: çoğunluk kodları arası, "yukarı yanlı" etiketiyle.
+  - R = 3 (tek sayı → çoğunluk kurulur; 3 ikili kararlılık). Pilot: 182 × 2 × 3 = 1092 ayet-okuma (blok paketiyle ≈ 108 çağrı). Tüm metinde tohumlu tabakalı ~%10 alt örneklemde R = 3, kalanında R = 1.
+  - Kararlılık ölçüsü: §4'teki alan ölçüsü, 3 tekrar arası α, blok kümeli BCa; eşik §4 bantları (≥ 0.80, %95 alt sınır ≥ 0.67); K < 0.67 alanı "kararsız" bayrağı, U raporlanır ama yorumlanmaz; birim düzeyinde tam eşleşme oranı.
+  - Kayıt (çağrı başına): `tekrar_no`, `okuyucu`, `istek_no`, `gonderilen_sha256`, `yanit_sha256`, `model_yanit`, `zaman_utc`, `durma`, `kullanim`; aynı okuyucunun tekrarlarında `gonderilen_sha256` aynı (doğrulayıcı denetler); çağrı sırası tohumla karıştırılır; `durma ≠ end_turn` geçersiz ama kayıtta, yenisi yapılır, okuyucu başına en çok 2.
+- (a) R = 3, matematikçi önerisi olduğu gibi (pilot + tüm metinde ~%10 alt örneklem) · (b) R = 3 yalnız pilotta, tüm metinde R = 1 (kararlılık pilottan taşınır) · (c) R = 1 her yerde; deterministik olmama bilinen sınır olarak kaydedilir (yönetici önerisi seçenekler (b)–(c); (a) MQ31).
+- Eğilim: (a) (matematikçi).
+- **Sade:** Model aynı soruya her seferinde biraz farklı yanıt verebildiği için her okuyucuyu üç kez çalıştırıp kendi kendisiyle ne kadar tutarlı olduğunu ölçmek; ancak bundan sonra iki okuyucunun birbiriyle uyumu anlamlı okunur.
+- **Örnek:** yöntem kartı, ayet örneği yok (yönetici notu).
 
 ---
 Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Beyân fî addi âyi'l-Kur'ân* (künye doğrulanmadı) — karar alınmazsa `add_farki` Okuma 2 boyunca `bilinmiyor` [MT2 A].
