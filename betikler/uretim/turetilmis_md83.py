@@ -108,7 +108,7 @@ def uret():
     meta = {
         "ad": "Türetilmiş alan katmanı, md. 83 metni (md. 89b) + yazılı harf tanımı (md. 90)",
         "tarih": TARIH, "hazirlayan": "korpus_dilbilimci",
-        "kararlar": ["md. 83", "md. 83a", "md. 86", "md. 89b", "md. 89c", "md. 90"],
+        "kararlar": ["md. 83", "md. 83a", "md. 86", "md. 89b", "md. 89c", "md. 90", "md. 92c"],
         "betik": {"dosya": "betikler/uretim/turetilmis_md83.py", "sha256": O.sha_dosya(os.path.abspath(__file__))},
         "moduller": {f"betikler/uretim/{f}": O.sha_dosya(os.path.join(D, f)) for f in MODULLER},
         "girdiler": {g: O.sha_dosya(os.path.join(O.K, g)) for g in GIRDILER},
@@ -121,6 +121,8 @@ def uret():
         "ertelenen": [],
         "eski_alanlar": "veri/kuran_veri.json'daki eski alanlar ham kol olarak kalır (değişmez); bu dosya onların yerine geçen katmandır.",
         "not": "satir_* için N = veri meta.N (43) aynen; metin kopyalanmaz (metin_sha256).",
+        "karar_md92c": "standart_arapca işaretli 13 ayette (" + " ".join(sorted(O.std_adresler(), key=lambda x: tuple(map(int, x.split(":"))))) +
+                       ") değerler kuralla üretilir; veri/'deki std değerler ham kol, deger_kaynagi tarihî not (md. 92c).",
         "bayrak_satir": "satir_*: N = 43'ün kaynağı depoda bilinmiyor; satir_* ölçü olarak kullanılmaz, kullanılacaksa kaynak araştırması + kullanıcı kararı.",
         "not_sesli_fHz": "sesli / fHz adları fonetik ölçü değil, yazıdaki illet harfi (ا و ى ي, kürsülü hemze, ٱ) payıdır; Evre 1 şemasında alan tanımı yazılmalı."
     }

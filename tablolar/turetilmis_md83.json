@@ -9,11 +9,12 @@
    "md. 86",
    "md. 89b",
    "md. 89c",
-   "md. 90"
+   "md. 90",
+   "md. 92c"
   ],
   "betik": {
    "dosya": "betikler/uretim/turetilmis_md83.py",
-   "sha256": "dd956d8b61fed019bd64e8a99cb1aaea240171ebf2068291897e875b71bbbffd"
+   "sha256": "2fac908e7270736a9ddef3a02eb8c7995ae449507bd9263e951ae30a816874e1"
   },
   "moduller": {
    "betikler/uretim/ortak.py": "91550da234f353e19484a7b3c083977872de8d9a76d30791a9d8970a631d5609",
@@ -67,6 +68,7 @@
   "ertelenen": [],
   "eski_alanlar": "veri/kuran_veri.json'daki eski alanlar ham kol olarak kalır (değişmez); bu dosya onların yerine geçen katmandır.",
   "not": "satir_* için N = veri meta.N (43) aynen; metin kopyalanmaz (metin_sha256).",
+  "karar_md92c": "standart_arapca işaretli 13 ayette (1:1 1:2 1:3 1:4 1:5 1:6 1:7 2:2 2:5 2:6 2:7 2:255 55:13) değerler kuralla üretilir; veri/'deki std değerler ham kol, deger_kaynagi tarihî not (md. 92c).",
   "bayrak_satir": "satir_*: N = 43'ün kaynağı depoda bilinmiyor; satir_* ölçü olarak kullanılmaz, kullanılacaksa kaynak araştırması + kullanıcı kararı.",
   "not_sesli_fHz": "sesli / fHz adları fonetik ölçü değil, yazıdaki illet harfi (ا و ى ي, kürsülü hemze, ٱ) payıdır; Evre 1 şemasında alan tanımı yazılmalı."
  },

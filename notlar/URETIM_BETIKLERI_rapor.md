@@ -261,7 +261,10 @@ md. 89c + md. 90 (`harf` = yazılı / rasm harf; Kart A, B, C üçü de (a)). Da
 - **`harf` denetimi:** her koşuda, iki kolda, ayet ayet `harf == len("".join(aile3_taban.rasm2_tokenlar(metin)))` sınanıyor; tutmazsa betik hata verir.
   Sonuç: ana **6236 / 6236**, dişli **6236 / 6236**. Donmuş `aile3_taban.py` (1ab258a5…) yalnız içe aktarılıyor, değiştirilmedi.
 - **Tekrar:** iki depo dışı koşu yapıldı (`cwd=/tmp`, `cwd=/`). Konsol ve çıktı bayt bayt aynı. `--tablolara-yaz` çıktısı da depo dışı çıktıyla bayt bayt aynı.
-  Çıktı SHA256 `9005e671…11778`, betik SHA256 `dd956d8b…bbffd` (README).
+  Çıktı SHA256 `0f89edd1…52cdd`, betik SHA256 `2fac908e…874e1` (README; md. 92c sonrası).
+  md. 92c (K-U3, kullanıcı: "(a) Kural değeri"): standart_arapca işaretli 13 ayette (1:1–1:7, 2:2, 2:5, 2:6, 2:7, 2:255, 55:13) değerler kuralla üretilir;
+  veri/'deki std değerler ham kol, `deger_kaynagi` tarihî not. Katman bu ayetleri zaten kuralla hesaplıyordu. Bu yüzden yalnız `_meta` değişti
+  (`karar_md92c`, `kararlar` += md. 92c, betik SHA'sı); `kollar` bölümü bayt bayt aynı. Ara sürüm: çıktı `9005e671…`, betik `dd956d8b…`.
   Denetim (rapor_md90_katman) C-1 sonrası yeniden üretildi; önceki çıktı `ed43c95f…`, önceki betik `98f48ca9…`.
   Yalnız `_meta` değişti (`bayrak_satir`, `not_sesli_fHz`, betik SHA'sı); `kollar` bölümü eski çıktıyla bayt bayt aynı (`_meta` hariç karşılaştırma).
 - **Denetimler:** `anahtar_denetim.py` yeni betikte 0 isabet verdi, `turkce_denetim.py` 0 verdi.
@@ -317,7 +320,7 @@ Dosyada şimdilik formül aynen uygulanmış hâliyle duruyor.
 | sûre satir_artik | 112 |
 | sûre fHz_ort | 113 (değişmeyen: 1) |
 
-*Dipnot (denetim N):* standart_arapca 13 ayetin (1:1–1:7, 2:2, 2:5, 2:6, 2:7, 2:255, 55:13) eski harf / sesli / fHz değerleri başka bir metinden geldiği için değişen-adres sayılarına karışıyor. Bu ayetler için karar K-U3 bekliyor.
+*Dipnot (denetim N):* standart_arapca 13 ayetin (1:1–1:7, 2:2, 2:5, 2:6, 2:7, 2:255, 55:13) eski harf / sesli / fHz değerleri başka bir metinden geldiği için değişen-adres sayılarına karışıyor. K-U3 md. 92c ile karara bağlandı: katmanda bu ayetler kural değeriyle duruyor, sayılardaki fark eski std değerlerden geliyor.
 
 Dişli kol yalnız 12:39 / 12:41 ve sûre 12 kayıtlarında ana koldan ayrışıyor (dosyada `ayetler_fark` / `sureler_fark`).
 Yeni `harf`'in eski alanla bu kadar çok ayette ayrışması beklenen bir sonuç: tanım değişti (ء, tatvîl ve işaretler çıktı). Metin hakkında bir şey söylemez.
