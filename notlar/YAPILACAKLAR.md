@@ -16,6 +16,15 @@
 - [ ] `anahtar_denetim.py` taban (`ciktilar/anahtar_denetim_raporu_tohum0.txt`, 051d40f) ile diff 0 değil: 4 yeni BOZUK —
       `betikler/e4c_yayilim.py` sat. 20 ve 26, `betikler/o11_mecrur_ilgi.py` sat. 22, `betikler/p1_girdi.py` sat. 47 (dosyalar tabandan
       sonra değişmiş). H1 koşusuyla ilgisiz. Onarım ayrı iş; seviyesi onarımın ölçüm sonucuna dokunup dokunmadığına göre belirlenir.
+- [x] **Araç onarımı (2026-12-08, Mercek Oturum 22):** 4 yanlış pozitif denetim betiğinde giderildi (kaynak betikler değişmedi).
+      temsilci onayı (md. 58c yetkisiyle) — anahtar_denetim.py 4 değişiklikli onarımı (c515ab06; SHA 061f8835…3fd8 → 946a0669…4cf8) —
+      öneren: denetçi (rapor_anahtar_taban.md §6 S1-1), denetçi: GEÇER (rapor_anahtar_taban_2.md §2, §6); not: öneren ve denetleyen aynı rol,
+      onay mekanik diff/SHA kanıtına dayanır. Yönetici koşulu denetledi: `git show --stat c515ab06` = yalnız anahtar_denetim.py + aday taban + rapor.
+- [ ] **Taban değişimi 70 → 221 (aday `ciktilar/anahtar_denetim_raporu_tohum0_aday_0a6f88c.txt`)** — temsilci YÜKSELTTİ (Seviye 2): 151 yeni satırın
+      sınıflaması tek rolün yargısı; `مسي` gerçek hatası; aday kaydı kuralı (K-2). Kullanıcı kartı bekliyor (sabah kuyruğu). Mevcut taban değişmedi.
+- [ ] **kavram_uzayi.py `CEKIRDEK` `امن` / `ايي` eşleşmiyor (gerçek hata, etkili; rapor_anahtar_taban_2.md)** — İman / Âyet çekirdekten düşüyor;
+      `bulgu_matematikci_uzay.json`, `karsilasmalar.json`, `kuran_okuma.html` "Allah'a en yakın KÜFÜR" cümlesi etkileniyor. temsilci YÜKSELTTİ (Seviye 3).
+      Kullanıcı kartı bekliyor (sabah kuyruğu).
 
 ## ÖN-KAYITLI TAKİP TESTLERİ (2026-08-04 oturumundan, kurtarıldı)
 - [x] **İplik tam taraması TAMAMLANDI (2026-08-06)** → bulgu_iplik_haritasi.json (+ham liste):
