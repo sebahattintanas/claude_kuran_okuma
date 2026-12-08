@@ -57,3 +57,9 @@ Bu betik `irab_uygula.py`'yi, `k3_olcum`'u ve `uret.py`'yi kullanmıyor. Koşula
 
 ## Commit şartı
 K bulgusu yok; commit edilebilir.
+
+## C-1 kapanış teyidi (denetçi, 2026-12-08, Mercek Oturum 23) — GEÇER
+1. `git diff -- betikler/o7_morph_duzeltme.py`: numstat 7 / 0; yalnız `json.dump` öncesi 2 yorum + koruma (30'dan fazla kayıt ya da `_meta.ek_md89a` varsa `SystemExit`).
+2. `git archive HEAD` kopyasında yeni o7: "DUR", rc 1; `morph_duzeltme.json` SHA f0ab7100… değişmedi.
+3. 868f56a'daki 30 kayıtlı dosyayla kopyada: betik eskisi gibi yazdı, rc 0; çıktı eski dosyayla bayt bayt aynı (67fb51c6…). Dosya yoksa koruma devreye girmez.
+Yeni `o7_morph_duzeltme.py` SHA256 b711a6867579428f24d9445d8ab3c9240823bead80692fcdd9dc1c6a29d9692d; `morph_duzeltme.json` f0ab71003bf76d2a8d7d359f1a433d2e257c87819714c832664c824ae459c7b8 (değişmedi).

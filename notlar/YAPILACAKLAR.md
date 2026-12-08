@@ -8740,3 +8740,7 @@ Beş sûre, 23 ayet, beş tek blok. Yeni kök 6 (جيد, مسد, صمد, كفأ,
 - Yeni taban, main d41cbfe'nin `git archive` kopyasında (`PYTHONHASHSEED=0`, `-I` yok) yeniden üretildi; 710c1d3 adayıyla bayt bayt aynı (cmp).
 - Adaylar: `..._aday_0a6f88c.txt` (221; Mercek Oturum 22, `rapor_anahtar_taban_2.md`) ve `..._aday_710c1d3.txt` (258; `rapor_md103_105.md` §C: +37 satır `betikler/kiraat/kiraat_tablo_uret.py`, hepsi yanlış pozitif).
 - Bilinen gerçek hata (etkisiz): `irab_tarama.py` `مسي`. Muafiyet kuralı eklenmedi. Her yeni dosya tabanı yeniden değiştirir; ölçüt BOZUK listesi farkıdır.
+
+## KAPANDI — o7_morph_duzeltme.py koruması (rapor_md89a C-1; 2026-12-08)
+temsilci onayı (md. 58c yetkisiyle) — betikler/o7_morph_duzeltme.py yazma öncesi koruma (morph_duzeltme.json md. 89a / 105 eklerini taşıyorsa "DUR"; rapor_md89a C-1 kapanır) — öneren: denetçi, denetçi: GEÇER (teyit: `rapor_md89a.md` "C-1 kapanış teyidi").
+o7 SHA b711a6867579428f24d9445d8ab3c9240823bead80692fcdd9dc1c6a29d9692d; morph_duzeltme.json f0ab71003bf76d2a8d7d359f1a433d2e257c87819714c832664c824ae459c7b8 değişmedi. Not: koruma o7'nin 30 kayıtlık meşru yeniden üretimini de durdurur; gerekirse dosya önce git geçmişinden alınır. Bir sonraki oturum başında kullanıcıya listelenir.

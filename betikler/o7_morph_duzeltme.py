@@ -38,5 +38,12 @@ for a, w in [('4:171', 4), ('5:77', 5)]:
 meta = {'karar': 'KARARLAR md. 54k', 'tarih': '2026-12-06', 'kayit': len(K),
         'kural': 'morph.txt değişmez; donmuş testler okumaz; sonraki analizler üst katman olarak uygular (etiket içinde cikar → yaz).',
         'ek': "md. 55k: 4:171, 5:77 تغلوا 2D→2MP (4 token)"}
+# KORUMA (rapor_md89a C-1; 2026-12-08): dosya artık md. 89a (246) ve md. 105 (5) kayıtlarını da taşıyor; bu betik
+# yalnız ilk 30 kaydı üretir. Mevcut dosyada sonraki eklemeler varsa YAZMA, dur (yoksa 251 kayıt sessizce silinirdi).
+_mevcut = os.path.join(KOK, 'tablolar/morph_duzeltme.json')
+if os.path.exists(_mevcut):
+    _m = json.load(open(_mevcut, encoding='utf-8'))
+    if len(_m.get('duzeltmeler', [])) > len(K) or 'ek_md89a' in _m.get('_meta', {}):
+        raise SystemExit('DUR: morph_duzeltme.json md. 89a / 105 eklerini taşıyor; o7 yeniden yazmaz (rapor_md89a C-1).')
 json.dump({'_meta': meta, 'duzeltmeler': K}, open(os.path.join(KOK, 'tablolar/morph_duzeltme.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(K), 'kayıt')
