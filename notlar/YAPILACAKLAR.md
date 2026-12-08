@@ -8734,3 +8734,9 @@ Beş sûre, 23 ayet, beş tek blok. Yeni kök 6 (جيد, مسد, صمد, كفأ,
 - Okuyucu sitesi (`sunum/okuyucu/uret.py`) yeni katmanla yeniden üretilmeli.
 - 9 tartışmalı i'râb vakası (`IRAB_UYGULAMA_md89.md` §5): 5'inde eğilim değişiklik; 10:61, 11:71, 58:7 kıraat notları metin tarihçiye.
 - md. 89c: harf ayrıntı kuralı kartları (`HARF_TANIMI_taslak.md`, Kart A/B/C) kullanıcıya.
+
+## KAPANDI — anahtar_denetim tabanı 70 → 258 (2026-12-08, md. 104a + kullanıcı toplu onayı "(a) 258 ile değiştir")
+- Taban `ciktilar/anahtar_denetim_raporu_tohum0.txt`: eski SHA önek 4d7b61ed5094 (31102 / 70) → yeni eaf0b597fa7ce37435d98f6bc59112f678fb458bf1acd1fe7e2cac42f9559162 (83629 / 258).
+- Yeni taban, main d41cbfe'nin `git archive` kopyasında (`PYTHONHASHSEED=0`, `-I` yok) yeniden üretildi; 710c1d3 adayıyla bayt bayt aynı (cmp).
+- Adaylar: `..._aday_0a6f88c.txt` (221; Mercek Oturum 22, `rapor_anahtar_taban_2.md`) ve `..._aday_710c1d3.txt` (258; `rapor_md103_105.md` §C: +37 satır `betikler/kiraat/kiraat_tablo_uret.py`, hepsi yanlış pozitif).
+- Bilinen gerçek hata (etkisiz): `irab_tarama.py` `مسي`. Muafiyet kuralı eklenmedi. Her yeni dosya tabanı yeniden değiştirir; ölçüt BOZUK listesi farkıdır.
