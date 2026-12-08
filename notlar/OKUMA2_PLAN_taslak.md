@@ -75,3 +75,7 @@ Buradan çıkan üç soru her ayette sorulur:
 10. Kontrol metninden kör parça; Kur'an tarafının otomatik hattan geçmesi.
 11. Kıraat / nüzul kaynakları (dış kaynak).
 12. Pano paylaşımı; fizikçi mercek metinleri; özet sıklığı ve "Sade" satırı.
+
+## İş bölümü notu (2026-12-08)
+Evre 0 ve bütün kullanıcı kararları: sabah oturumu (zamanlanmış görev). Evre 1 şema turu: ayrı ("gece") oturum — ekip masası tur 2 (`notlar/EKIP_MASASI.md`).
+Evre 1'den çıkan kararlar `notlar/KUYRUK_okuma2.md`'ye yazılır ve sabah oturumunda sorulur.

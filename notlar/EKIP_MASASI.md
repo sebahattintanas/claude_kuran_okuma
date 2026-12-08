@@ -246,3 +246,11 @@ Kullanıcının isteği: "bu okumadan çıkardığımız dersler neler, okumaya 
 neler kayıt altına alınmalı; sonra okuma planı çıkaralım." Kapsam: ilk okumanın (6236 / 6236) dersleri; ikinci okumanın amacı, rolleri, kayıt şeması,
 körlük ve usul. Uzmanlar: on uzmanın hepsi. Kartlar: `notlar/ekip_masasi/okuma2_tur1/<uzman>.md`. Bu turda karar yok; kartlar yönetici sentezine gider.
 - Tur 1 kapandı (2026-12-07): 10 kart + yönetici sentezi `notlar/ekip_masasi/okuma2_tur1/SENTEZ.md`. Temsilci kartını (salt okur araç) yönetici dosyaya koydu. Kararlar kullanıcıya tek tek gidecek.
+
+## Tur — Okuma 2 şeması, tur 2 (açıldı 2026-12-08, yönetici; "gece oturumu")
+**İş bölümü (kullanıcı, 2026-12-08):** "sabah kararları hep o oturum ve demında olmalı" / "biz buradan kendi gündemimize devam edeceğiz" → gündem: "Şema tasarımı (Evre 1)".
+Sabah oturumu kararları sorar ve Evre 0'ı yürütür; bu oturum Evre 1 şema turunu yürütür ve kararları sormaz — çıkan kararlar `notlar/KUYRUK_okuma2.md`'ye yazılır,
+sabah oturumu sorar. Sabah oturumu Evre 1 dosyalarına (`notlar/ekip_masasi/okuma2_tur2/`, `notlar/ONKAYIT_okuma2_sema_taslak.md`) yazmaz.
+Kapsam: md. 84 (yeni sürüm + kör uyum; Kur'an'a dayalı tanımlar: ne anlatıyor / kavramlar / uçlar), md. 85 (pilot 37, körlük (e), hakem (f), kozmik karşılaştırma (i),
+kıraat (l)). Uzmanlar: dilbilimci, kriptolog, matematikçi, kozmolog, metin tarihçi, korpus dilbilimci; sonra denetçi. Pilot sûre 37 örnek olarak KULLANILMAZ (pilot temiz kalır).
+Kartlar: `notlar/ekip_masasi/okuma2_tur2/<uzman>.md`.
