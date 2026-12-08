@@ -1788,3 +1788,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Q-8 B okuyucusunun kapsamı (tüm metin) — kullanıcı: "(a) Tabakalı ~700–840".** Seçenekler: (a) tabakalı ~700–840 ayet; seyrek alanların (uç, kozmik)
       tabakaları betik çıktısından okumadan önce kurulur, ağırlık kuralı ön-kayıtta; "700–840" güç varsayımı · (b) 6236 ayetin tamamı · (c) B yok. Örnek 59:20.
       Pilotta (37) iki okuyucu da 182 ayetin tamamını okur (md. 97a).
+
+101. **Tur 10 kartları — kuyruk "sabah 9 ve 11".**
+    - **(a) Q-23 `anlam_no` açılış eşiği (Seviye 2, tanım) — kullanıcı: "(a) ≥ 2 tanık ayet".** Seçenekler: (a) birincil analiz lemma, `anlam_no` ikincil kol; açılış:
+      her anlam ≥ 2 tanık ayet, en az biri ayet içi işaretli; karar sûre sonunda, gerekçe + SHA; sayısı raporlanır · (b) aday kuyruğu, sayısal eşik yok · (c) hiç
+      açılmaz. Örnek 6:6 سَمَاء "yağmur".
+    - **(b) Q-22 pilot başarı eşikleri + ikinci pilot kuralı + H1–H3 + bantlar (Seviye 2, ön-kayıt; tek kart) — kullanıcı: "(a) Taslak §6 aynen".** Seçenekler: (a)
+      taslak 0.3 §6 tablosu aynen; alanların %20'sinden fazlası değişirse başka sûrede ikinci pilot (Seviye 3); H1 > H2 > H3; bant ≥ 0,80 ve alt sınır ≥ 0,67, n < 30
+      bant yok · (b) madde madde değişiklik. Örnek 92:5 / 92:8.
+    - **(c) Q-25 i'râb altın kümesinin kör yeniden tahlili (önerilen Seviye 3, yeni ajan görevi) — kullanıcı: "(a) Kör yeniden tahlil".** Seçenekler: (a) başka bir
+      dilbilimci ajan ilk taramayı görmeden, yalıtılmış ve belleksiz ortamda (md. 96a/b) 60 `kesin` + 60 `dogru` vakayı kör tahlil eder; R1–R6 / ELLE tabakalı; tohum
+      `[2026, 12, 8, 3, 1]`; ölçüt 0 hata; hata çıkarsa altın düzeltilir (Seviye 3 `morph_duzeltme`, kullanıcıya gelir), duyarlılık iki altınla; altın küme sürümü (SHA)
+      okumadan önce donar · (b) mevcut 15/15 örneklem · (c) ölçülmez. Örnek 8:2.

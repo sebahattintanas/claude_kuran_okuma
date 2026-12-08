@@ -178,13 +178,13 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Bilim tarafının kaynağı da dış kaynaktır; künye doğrulanmadan "yerleşik bilgi" denmez.
 - **Örnek (51:47):** `bilim_kaynagi` "Lemaître 1927; Hubble 1929, PNAS 15:168" [KZ2 C].
 
-## Q-22 — Pilot başarı eşikleri + ikinci pilot kuralı + H1–H3 + bantlar · Seviye 2 (ön-kayıt; **tek kart**, DNy (5))
+## Q-22 — Pilot başarı eşikleri + ikinci pilot kuralı + H1–H3 + bantlar · Seviye 2 (ön-kayıt; **tek kart**, DNy (5)) · **KARAR: md. 101b (kullanıcı: "(a) Taslak §6 aynen")**
 - (a) Taslak 0.3 §6 tablosu aynen [MA3 §4]; alanların %20'sinden fazlası değişirse başka sûrede ikinci pilot (Seviye 3) [MA2 D]; H1 > H2 > H3 hizalama [MA2 C]; bant: ≥ 0,80 ve alt sınır ≥ 0,67, n < 30 bant yok [MA2 B] · (b) Madde madde değişiklik (kullanıcı belirtir) (yönetici önerisi).
 - Eğilim: (a) [MA3].
 - **Sade:** Pilotun "başarılı" sayılması için gereken ölçütler okumadan önce yazılır; sonuç görüldükten sonra eşik değiştirilemez.
 - **Örnek (92:5 / 92:8):** فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ · وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ — "Kim verir ve sakınırsa … Kim de cimrilik eder ve kendini yeterli görürse …" → uç {أَعْطَى, بَخِلَ}, `iki_grup`; iki okuyucu aynı çifti yazarsa H1 eşleşmesi [KR3 §3].
 
-## Q-23 — `anlam_no` açılış eşiği · Seviye 2 (tek tek)
+## Q-23 — `anlam_no` açılış eşiği · Seviye 2 (tek tek) · **KARAR: md. 101a (kullanıcı: "(a) ≥ 2 tanık ayet")**
 - (a) Birincil analiz lemma; `anlam_no` ikincil kol; açılış: her anlam ≥ 2 tanık ayet, en az biri ayet içi işaretli; karar sûre sonunda, gerekçe + SHA; sayısı raporlanır [MA3 §1] · (b) Okuma sırasında açılmaz, "anlam ayrımı adayı" kuyruğa, ayrım sûre sonunda ayet kanıtıyla; sayısal eşik yok [DB2 B1] · (c) Okuma 2'de `anlam_no` hiç açılmaz (yönetici önerisi).
 - Eğilim: (a) [MA3: "`anlam_no` açılışı bir çataldır"].
 - **Sade:** Bir kelimeye "ikinci anlam" numarası vermek ancak iki ayet tanığıyla olur; ana sayımlar kelime düzeyinde kalır.
@@ -196,7 +196,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Kodlayacağınız 20 ayeti kimse seçmez; sabit bir tohumla çekilir ve liste okumadan önce mühürlenir.
 - **Örnek:** Yok — tohum sûre 37 ayetlerini seçer; 37 dışı kuralı gereği gösterilmez (yönetici notu).
 
-## Q-25 — i'râb altın kümesinin kör yeniden tahlili · **önerilen Seviye 3** (yeni ajan görevi; emin olunamadığı için bir üst, CLAUDE.md)
+## Q-25 — i'râb altın kümesinin kör yeniden tahlili · **önerilen Seviye 3** (yeni ajan görevi; emin olunamadığı için bir üst, CLAUDE.md) · **KARAR: md. 101c (kullanıcı: "(a) Kör yeniden tahlil")**
 - (a) Başka bir dilbilimci ajan ilk taramayı görmeden 60 `kesin` + 60 `dogru` vakayı kör tahlil eder; R1–R6 / ELLE tabakalı; tohum `[2026, 12, 8, 3, 1]`; ölçüt 0 hata; hata çıkarsa altın düzeltilir, duyarlılık iki altınla [MA3 §2] · (b) Mevcut 15/15 örneklemle yetinilir (MA3: alt sınır 0,78, "yetmez") (yönetici önerisi: karşılaştırma için) · (c) Altın küme ölçümü yapılmaz (yönetici önerisi).
 - Q-3 (a)'ya bağlı. Eğilim: (a) [MA3].
 - **md. 89a sonrası (DNs (3)):** 246 `kesin` artık `morph_duzeltme.json`'da (188b854); **altın kümeyi değiştirmek artık Seviye 3 `morph_duzeltme` değişikliğidir.** **Altın küme sürümü (SHA) okumadan önce donar**; 9 tartışmalı vaka sonradan karara bağlanırsa altın küme değişir. Kör tahlil ajanı yalıtılmış: metin + `morph_opak`, tarama etiketi yok [DN5 Y-3].
