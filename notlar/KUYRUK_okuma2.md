@@ -23,6 +23,7 @@ Kartta olmayan seçenek ya da sıra "(yönetici önerisi)" etiketlidir. Örnek a
 | 9 | Q-23 · **Q-22 (tek kart)** | DNy (5): Q-22 md. 85h "küçük fark" ölçüsüne sığmaz |
 | 10 | **Seviye 2 paketi: Q-7 + Q-11 + Q-24** | ölçüm ayrıntıları (yönetici önerisi: paket içeriği) |
 | 11 | Q-25 | (yönetici önerisi: sıra) |
+| 12 | **Seviye 2 paketi: Q-32 + Q-33** | kural özeti TASLAK 0 (`notlar/okuma2/kural_ozeti_*_TASLAK0.md`); son sürüm Q kararlarından sonra (yönetici önerisi) |
 | koşula bağlı | **Q-27** | **zincir:** Q-29 ortamı kurulur → Q-26 koşusu (37'yi görmemiş ajan) yapılır ve Q-12 listesi donar → Q-27 sorulur [DNs B-4; DN5]. Q-27 (a1) / (a2) / (c) seçilirse Q-3'ün paketine 8. dosya eklenir (sabah 1'de bu koşul kartta söylenir) [DN5; KR5] |
 Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 
@@ -256,6 +257,21 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - Eğilim: (a) (matematikçi).
 - **Sade:** Model aynı soruya her seferinde biraz farklı yanıt verebildiği için her okuyucuyu üç kez çalıştırıp kendi kendisiyle ne kadar tutarlı olduğunu ölçmek; ancak bundan sonra iki okuyucunun birbiriyle uyumu anlamlı okunur.
 - **Örnek:** yöntem kartı, ayet örneği yok (yönetici notu).
+
+## Q-32 — Kural özeti: pilot dışı örnekler ve gloss bölümü · Seviye 2 (ön-kayıt metni) · kural özeti TASLAK 0'a bağlı
+- Bulgu: ONKAYIT 1.0 §5 C-4 "pilot dışı örnekler 14:22 (şeytan, وَعَدتُّكُمْ) ve 2:30 (melekler, نَحْنُ) kalır" der [DB4 §2]. Dilbilimcinin kural özeti TASLAK 0'ı ikisini de çıkardı; tek örnek 72:1 (cinler, إِنَّا سَمِعْنَا). Gerekçe: 2:30 (melek + نَحْنُ) pilottaki meleklerin "biz" sözüne, 14:22 (âhirette saptıranın konuşması) pilottaki âhiret tartışma sahnesine yapıca yakın [DLKO iç sürüm SAPMA NOTU; denetçi 1. tur bulgu 4 2:30 için önerdi, 14:22'yi dilbilimci kendisi çıkardı]. Ayrıca md. 55q (mü'min / iman et-) ve md. 55h (teveffî üçlüsü) çıkarıldı (Okuma 1 sözcük kararları; uyum şişmesi riski); gloss bölümünde tek kural kaldı [DLKO]. Denetçi: gerekçe makul, kural kaybı sayılmaz, ama ön-kayıt metni değişikliğidir, kullanıcıya sorulmalı [DKO2]. 72:1'in ipucu riski düşük (37'de cinlerin sözü yok) [DKO2].
+- (a) Taslaktaki gibi: 72:1 tek örnek, 55q/55h çıkar; ONKAYIT §5 notu buna göre güncellenir (yönetici önerisi) · (b) ONKAYIT'taki gibi: 14:22 ve 2:30 kalır, ipucu riski bilinen sınır olarak kör "hangi sûre?" sınamasında ölçülür · (c) Örneksiz: kural özetinde hiç ayet örneği olmaz (her örnek bir sızıntı yüzeyi) (yönetici önerisi seçenekler).
+- Eğilim: (a) (dilbilimci + denetçi gerekçesi; yönetici).
+- **Sade:** Okuyucuya kuralları anlatırken verilen örnek ayetler, pilot sûredeki sahnelere benzerse okuyucuya hangi sûreyi okuyacağını sezdirebilir; bu yüzden örnekler değişti, kararınız gerekiyor.
+- **Örnek (72:1):** قُلْ أُوحِىَ إِلَىَّ أَنَّهُ ٱسْتَمَعَ نَفَرٌۭ مِّنَ ٱلْجِنِّ فَقَالُوٓا۟ إِنَّا سَمِعْنَا قُرْءَانًا عَجَبًۭا — "De ki: Bana vahyolundu ki cinlerden bir topluluk dinledi ve 'Gerçekten biz hayranlık verici bir Kur'an dinledik' dediler."
+
+## Q-33 — Eksik değer tanımları · Seviye 2 (ön-kayıt tanımı)
+- Bulgu: kural özeti TASLAK 0 ilk sürümünde eksik değer tanımlarını Q-15'e bağlayarak yazmıştı; bu tanımlar KARARLAR'da da ONKAYIT §4'te de yok (§4 yalnız üç adı sayar) ve Q-15 soyağacı meta alanlarıyla ilgilidir [DKO1 bulgu 2]. Paketten çıkarıldı, yerine `[eksik değer tanımları — karar bekliyor]` kondu [DLKO].
+- Dilbilimci önerisi [DLKO iç sürüm İÇ EK B, "ÖNERİ (karar değil)"]: `uygulanmaz` — alan bu birimde sorulamaz (ör. konuşan yoksa konuşan alanı); `belirsiz_metin` — metin iki okumaya da açık, belirsizlik metnin kendisinde; `belirsiz_okuyucu` — metin belki açık ama okuyucu karar veremiyor; üçü ayrı kategori, birbirinin ve boş bırakmanın yerine geçmez.
+- (a) Dilbilimci önerisi olduğu gibi · (b) İki kategori: `uygulanmaz` + tek `belirsiz` (metin / okuyucu ayrımı yapılmaz) · (c) Tanımları matematikçi uyum ölçüsüne göre yeniden yazar (eksik değerlerin κ / α'ya girişiyle birlikte) (yönetici önerisi seçenekler (b)–(c)).
+- Eğilim: yazılmadı (yönetici notu: (a)'nın metin/okuyucu ayrımı okuyucuya ince bir öz-değerlendirme yükler; matematikçi görüşü alınmadı).
+- **Sade:** Okuyucu bir alanı dolduramadığında bunun nedenini nasıl işaretleyeceği: alan bu ayette anlamsız mı, ayet gerçekten iki yöne açık mı, yoksa okuyucu mu emin değil.
+- **Örnek (2:30):** وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌۭ فِى ٱلْأَرْضِ خَلِيفَةًۭ — "Hani Rabbin meleklere: 'Ben yeryüzünde bir halife yaratacağım' demişti." "Halife"nin kimin yerine geçtiği: metin mi açık bırakıyor (`belirsiz_metin`), okuyucu mu karar veremiyor (`belirsiz_okuyucu`)?
 
 ---
 Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Beyân fî addi âyi'l-Kur'ân* (künye doğrulanmadı) — karar alınmazsa `add_farki` Okuma 2 boyunca `bilinmiyor` [MT2 A].
