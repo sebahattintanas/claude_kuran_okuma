@@ -103,3 +103,17 @@ ile doğrulanır; o zamana kadar ayet bayrağı `belirsiz`.
 1. Ana kaynak: (a) en-Neşr basılı / PDF + sayfa numaralı dijital metin (eğilim) · (b) yalnız *Mu'cem* (K3 / K4) · (c) K6 resmî rivayet metinleri, yoksa liste ertelensin.
 2. Üçüncü taraf dijital metin (K2, K7) "resmî değil" etiketiyle çıkarım aracı olarak kullanılabilir mi: (a) yalnız K2 (sayfası taramayla doğrulanmak şartıyla) · (b) K2 ve K7 · (c) hiçbiri.
 3. Elinizde hangi baskı var / hangisini indirebilirsiniz (künye sayfası yeter).
+
+## 9. Yüklenen dosyalar (2026-12-08; md. 87b uygulaması, kayıt)
+Kullanıcı sohbete iki PDF yükledi; depo dışına kopyalandı (`/home/claude/dis_kaynak/kiraat/nesr_metin/`, salt okunur), depoya konmadı.
+| Dosya | SHA256 | Sayfa | Künye (kapak / içerikten) |
+|---|---|---|---|
+| `nesr_cilt1.pdf` | `2046457c0ac5b43753faef1e485c19008675f875174f7def4efd5663381688f1` | 510 | en-Neşr c. 1; PDF künyesi "النشر فى القراءات العشر - ج 1", Adobe Acrobat 7.0 Image Conversion (2009). Kapak sayfası yok, PDF s. 1 = metin s. 1. Son sayfalar ricâl fihristi (s. 505–510). |
+| `nesr_cilt2.pdf` | `bc28da0bc0005463ac8efbd9dbc38e16efeec2cb36f549a476f65f79be90ff9c` | 475 | Kapak: "أشرف على تصحيحه ومراجعته للمرة الأخيرة … علي محمد الضباع", Dâru'l-Kütübi'l-İlmiyye, Beyrut (ed-Dabbâ' baskısının DKİ ofseti); fihrist s. 471–475. |
+- **Tür:** taranmış görüntü (metin katmanı yok; `pdftotext` boş). Yani bu iki dosya **K1** (basılı baskının taraması) rolündedir; **K2** (sayfa numaralı aranabilir dijital metin) hâlâ yok.
+- **Sayfa eşlemesi:** iki ciltte de PDF sayfa no = basılı sayfa no (c. 2 s. 474 başlığında ٤٧٤; c. 1 s. 2 başlığında ٢).
+- **Ferşu'l-hurûf:** c. 2 s. 206 "باب فرش الحروف"; Bakara 210 … Mü'minûn 328 … Saffât 356 … "ومن سورة الأعلى إلى آخر القرآن" 399; tekbîr bâbı 405 (c. 2 fihristinden).
+- **Doğrulama örneği (§6 kaydı):** 23:87 / 23:89 — c. 2 s. 329: "سيقولون لله، سيقولون لله الأخيرين فقرأ البصريان بإثبات ألف الوصل قبل اللام فيهما ورفع الهاء من الجلالتين
+  وكذلك رسماً في المصاحف البصرية … وقرأ الباقون (لله) بغير ألف وخفض الهاء وكذا رسماً في مصاحف الحجاز والشام والعراق". Basrîyân = Ebû Amr ve Ya'kûb; §6'daki bellekten kayıt
+  sayfada **doğrulandı** (yönetici gözle okudu; kayıt tablosu henüz açılmadı).
+- **Eksik:** K2 dijital metin (ketabonline 2878 ya da Şâmile 22642, aynı ed-Dabbâ' baskısı, "ترقيم الكتاب موافق للمطبوع"). Gelince kayıtlar ondan çıkarılır, bu taramalarla sayfa doğrulanır.
