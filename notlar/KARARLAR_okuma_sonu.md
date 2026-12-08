@@ -1910,3 +1910,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       denemeyle (i) küçük kaymaları göremez; kesişimin gerçek yanlış alarmı ≈ 0,096'ya kadar kapıda görünmeyebilir (0,065'te yakalama ≈ %18, 0,07'de ≈ %32, 0,085'te ≈ %79).
       Sonuç raporuna girecek cümle (ön-kayıt Kart 12 (c)): "Kapı ortak yanlılığı karar ölçütü olarak sınamadı; yanlış alarm ≈ 0,096'ya kadar kapıda görünmeyebilir." Aynı kural
       K6 kol kapısında (md. 111) da geçerli. V-8 betimlemesi (iii) eşiği aşıldığında yazılır.
+
+113. **Aile 3 Aşama 1 Tur 4 — Kart 9, V paketi (Seviye 2; ön-kayıt sürüm 3.5, e6cf17ff; denetim `rapor_aile3_asama1_7.md` GEÇER, Z-6 kapandı) — kullanıcı: "(a) Toplu onay".**
+    Seçenekler: (a) V-1…V-8 birlikte (V-8'in örtük tek null boyutu eki dahil) · (b) madde madde · (c) sürüm 4 betiği ve denetiminden sonra. Onaylanan: V-1 güç eşiği (Clopper–Pearson
+    alt sınırı ≥ 0,80, R = 200, B_güç = 99) ve kalibrasyon kapısı (8 koşul + K6 kol kapısı D3v; R0 = 500, her null B = 99; karar (i) + (ii) + V-7, (iii) betimleme — md. 112b; D3v ayet
+    sınırı tek tanımı) · V-2 eşitlik ve tam sayı karar kuralı · V-4 sentetik parça / ayet boyları · V-5 tohum şeması · V-6 kenar token sabit · V-7 koşulamayan tekrar kuralı · V-8
+    betimleme dökümü. Kartta söylenen: yalnız şansla en az bir koşulun düşmesi ≈ %8,4; K6 kol kapısı bilinen Markov-2 yanlılığıyla da düşebilir (öngörü, ölçülmedi); süre ≈ 20–21 saat
+    (kestirim); takılırsa kullanıcıya dönülür, yeni tohumla yeniden koşma yok. Kriptolog ve matematikçi (a); denetçi "gidebilir". **Aile 3 Aşama 1 ön-kaydının açık noktalarının
+    hepsi karara bağlandı (md. 106–113); ön-kayıt DONDURULMADI** — dondurma ön şartları ön-kayıt §17 sonunda (sürüm 4 betiği, K7 listesi, denetim, kapı koşusu, güç ölçümü, parmak izi).
