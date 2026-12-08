@@ -197,3 +197,54 @@ Kayıp sürümün adres listesi yok. Elde yalnız sayılar, eski örneklemin 15 
 ## Ekip masası için kart önerisi (denetçi; yazılmadı, yönetici açarsa)
 "Tartışmalı eğilimin morph'u izlemesi": tartışmalı vakalarda eğilim sütunu mevcut etikete eşit çıkıyorsa, bu sütun bağımsız bir tahlil değil, morph'un yankısıdır.
 Ölçü: aynı yapıdaki ayet çiftlerinde (2:200 ↔ 4:77 gibi) eğilim eşit mi? Eğilim, mevcut etiket gizlenerek ikinci bir okuyucuya kör olarak verilip κ ile ölçülebilir.
+
+---
+
+## § Yeniden denetim (bbae469)
+
+Denetçi, 2026-12-08. Dal `evre0-calisma`, commit bbae469. Commit atılmadı. Betik `git archive bbae469` ile çıkarılan iki ayrı kopyada koşuldu.
+
+| İş | Hüküm |
+|---|---|
+| **B** | **GEÇER** (K-B1 ve C-B2 kapandı) |
+| **C** | **GEÇER** (C-C1, C-C2, N-C3 (kısmen), N-C5 ve N-C6 kapandı) |
+
+### B
+- `git diff f232460..bbae469 -- notlar/URETIM_BETIKLERI_rapor.md` üç yeri değiştiriyor, başka değişiklik yok:
+  1. **§4 Uyarı:** "tutmuyor / hiçbir Lo-birimli kural …" cümleleri çıkmış. Yerine şu yazılmış: C-A1'in üç dişsiz kodlaması aynı kodu veriyor (12:39'da 43, 12:41'de 85 birim), ayrışan yalnız dişli biçim (44 / 86).
+     Bu, benim hesabımla (§B tablosu) birebir aynı. "Uzatma" uyarısı yerinde kalmış; doğru.
+  2. **§6:** keşif betiklerinin depo yolu `notlar/denetim_okuma_sonu/kesif_evre0B/` olarak yazılmış.
+  3. **§9:** eski soru 1 (C-A1) ve soru 3 (kopyalama) silinmiş. Kalan üç soru yeniden numaralanmış.
+- §8'deki "C-A1'e ek bilgi" bölümü değişmemiş ve hâlâ doğru.
+- Kod, README ve SHA'lar değişmedi. Yeniden koşu gerekmiyor.
+- C-B3'teki anahtar isabetleri hâlâ duruyor; bunlar taban yenileme işine aktarıldı.
+
+### C
+- **Tekrar:** iki kopyada iki koşu yapıldı. JSON ve md iki koşuda **bayt bayt aynı**, commit'teki dosyalarla da aynı. Tarih artık sabit (`TARIH = '2026-12-08'`).
+  md'deki betik SHA'sı (0b3d7273…) betiğin gerçek SHA'sıyla aynı. Sayı sınaması GEÇTİ.
+- **Sayılar değişmedi:**
+  - 968: 664 / 162 / 2 / 500.
+  - 1038: 691 / 84 / 7 / 600; yön 40 / 43 / 1.
+  - Örneklem 15 / 15. Aktör 72; defter 221 ayet, +166 / −165 / −1.
+- **f232460 ↔ bbae469 JSON karşılaştırması** (morph adresiyle, alan alan):
+  - Kesin, tartışmalı ve doğru adres kümeleri altı listenin altısında da aynı. Kesin kayıtlarda hiçbir alan değişmemiş (162 + 84).
+  - Değişen yalnız şunlar:
+    - (i) 1038 doğru kayıtlarının **31**'inde gerekçe metni. Bunlar 23 nâkıs fiil haberi (كان / كون ve 42:33 يَظْلَلْ) ve 8 istisna (إِبْلِيسَ ×6, 2:78 أَمَانِىَّ dahil); 31'ini tek tek okudum, hepsi doğru adlandırılmış.
+      Bu düzeltmeyle N-C3'teki adlandırma hatalarının hepsi kapandı (bir yeniden taramada kalan tek isabet 17:100:5 تَمْلِكُونَ; o gerçek bir mef'ûl).
+    - (ii) 9 tartışmalı kayda `mevcut_kesin_yanlis` alanı eklenmiş. Yalnız 12:43:14'te `True`, ki doğru.
+    - (iii) 2:200 ve 4:77'nin gerekçe metinleri değişmiş.
+    - (iv) `_meta`'da çerçeve tanımı, örneklem beyanı (`kor: false`) ve betik SHA'sı değişmiş.
+  - **Bir öneri etiketi değişti:** 2:200:9'da eğilim GEN'den ACC'ye döndü, bu yüzden `onerilen` de GEN'den ACC'ye döndü. Bu, C-C2 düzeltmesinin beklenen sonucu, kayıt değil karar değişikliği.
+    md'deki karar kartı (a) buna göre güncellenmiş: "4'ünde eğilim mevcutla aynı, 5'inde farklı (… 2:200:9 …)". Tutarlı.
+- **C-C1:** çerçeve cümlesi md'de ve `_meta`'da "yalnız şu dört durumda çerçeveye **alınır**" diye yazılmış. Giren 3 adres (7:144:7, 34:13:11, 2:198:12) adlarıyla verilmiş. Kapandı.
+- **C-C2, yeni tahlil.** **İkna edici.** Gerekçesi:
+  - İki ayet artık tek eğilimde (ACC) ve bu eğilim morph etiketinden bağımsız. 2:200'de eğilim mevcut etiketle ters düştü; bu, eğilimin artık morph'u izlemediğini gösteriyor.
+  - ACC tahlili nahiv geleneğinde bilinen bir tahlil: كَ-öbeği mahzûf mastarın sıfatı ya da hâl olarak mahallen mansub, أَشَدَّ bu mahalle ma'tûf, ardından gelen mastar temyiz.
+  - GEN tahlilinin iki zayıflığı da doğru tarif edilmiş:
+    - أَشَدَّ'yı mastara atfetmek, ardından gelen temyizle çakışıyor.
+    - كُم zamirine atıf, câr tekrarlanmadan zamire atıf demek. Bunu Kûfe nahvi kabul eder, Basra nahvi zayıf sayar. Belgede "Basra'da zayıf" diye yazılmış, doğru.
+  - Sınır: bu değerlendirme genel nahiv bilgisine dayanıyor. Klasik i'râb kitaplarıyla satır satır karşılaştırma yapılmadı (dış kaynak Seviye 3).
+  - Bir eksik: 2:200'de ءَابَآءَكُمْ'e atıfla kurulan ikinci bir ACC tahlili de var ("atalarınızı ya da daha şiddetli olanı anar gibi"). Bu tahlil eğilimi değiştirmez, belgede anılmamış (N).
+- **Kalan notlar (N, commit'i engellemez):**
+  - N-C3'ün ikinci yarısı duruyor. Atıf satırlarında yanlış aleyh hâlâ var (9:72:12, 89:9:1, 89:10:1, 16:81:17, 9:69:8), 7:137:6'da amil hâlâ يُسْتَضْعَفُ yazıyor. Sonuçlar doğru, hepsi doğru sınıfında.
+  - Örneklemin kör olmadığı artık beyan ediliyor (N-C4 karşılandı).
