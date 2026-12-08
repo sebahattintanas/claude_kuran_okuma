@@ -1625,3 +1625,20 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     (يَـٰصَـٰحِبَىِ, iki tatvîl) kalsın, bilinen sınır · (b) aynı rasm, tatvîlsiz proje kodlaması (يَٰصَٰحِبَىِ; öteki صَٰحِب yerleriyle tutarlı) · (c) ikisi de kol.
     Rasm-2, iskelet ve ritim etkilenmez; yalnız kod noktası sayan ölçüler (harf, bits) bu iki ayette değişir. Uygulama: `tablolar/metin_duzeltme.json` K2 kayıtları,
     `aile3_parmak_2.json` ve `taban_kunyesi.json` yeniden üretilir; `metin_taban.py --denetim` yeniden koşulur; denetçi denetimi. Kararı bu (gece başlayan) oturum aldı.
+
+## 2026-12-08 — Sabah kararları (zamanlanmış sabah oturumu; kartlar AskUserQuestion ile tek tek soruldu)
+
+86. **Sabah kartları 1–3 ve Evre 0-B / 0-C birleştirmesi.**
+    - **(a) 12:39 / 12:41 tatvîl kodlaması (Seviye 3, metin tabanı; denetim `rapor_evre0.md` C-A1) — kullanıcı: "(b) Kendi kodlamamız".** Seçenekler: (a) Tanzil 1.1 biçimi
+      (يَـٰصَـٰحِبَىِ, U+0640 U+0670) kalsın, bilinen sınır · (b) `ar_saf`'ın kendi kodlamasına çevrilsin (tatvîl düşer, U+0670 doğrudan harfe bağlanır) · (c) iki biçim de kol.
+      Gerekçe: `ar_saf`'ta U+0640 U+0670 dizisi 0 kez; öteki صاحب yerleri tatvîlsiz. Rasm-2 / iskelet etkilenmez; kod noktası sayan ölçülerde (`harf`) yalnız bu iki ayet.
+      md. 83a'nın dişsiz ana kol kararı değişmez; yalnız kodlaması. Uygulama: `tablolar/metin_duzeltme.json` K2 kaydı + `taban_kunyesi.json` + `aile3_parmak_2.json` yenilenir, denetim.
+    - **(b) Kıraat bayrağının ana kaynağı (Seviye 3, dış kaynak; `notlar/KIRAAT_KAYNAK_PLANI.md` §8) — kullanıcı: "(a) en-Neşr PDF + dijital".** Seçenekler: (a) en-Neşr
+      (İbnü'l-Cezerî) PDF + sayfa numaralı dijital metin; dijital metin "resmî değil" etiketiyle çıkarım aracı, her kayıt PDF sayfasıyla doğrulanır · (b) yalnız *Mu'cemü'l-kırâ'ât*
+      · (c) KFGQPC rivayet metinleri, yoksa ertele. Dosyaları kullanıcı yükler (ağ kapalı); baskı bilgisi henüz verilmedi.
+    - **(c) Denetim tabanındaki eski gerçek hatalar (Seviye 2–3; `rapor_anahtar_taban.md` K-1 / K-2) — kullanıcı: "(b) Bilinen sınır + sınıflama".** Seçenekler: (a) şimdi
+      onar, `varlik_katalog.json` yeniden üretilsin · (b) `zaman_of()` / `varlik_katalog` hataları "bilinen sınır" olarak etiketlenir, onarım Okuma 2'den sonra; hiç sınıflanmamış
+      23 BOZUK için şimdi denetçi sınıflama turu · (c) eski araçlar kullanım dışı.
+    - **(d) `evre0-calisma` dalının `main`'e alınması — kullanıcı: "Evet, main'e al".** İçerik: Evre 0-B üretici betikler (`betikler/uretim/`, rapor, keşif betikleri),
+      Evre 0-C i'râb tam taraması (`betikler/irab_tarama.py`, `tablolar/irab_tarama_oneri.json` — yalnız öneri, `morph_duzeltme`'ye işlenmedi), denetim `rapor_evre0_BC_2.md`
+      (yeniden denetim bbae469: B GEÇER, C GEÇER). Temsilci Seviye 1 saydı, kullanıcı yokken `main`'e yazmayı kullanıcıya bıraktı. İleri sarma, 41 yeni dosya.
