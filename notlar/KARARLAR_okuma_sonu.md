@@ -1841,3 +1841,21 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       kayıtları (4:77:25, 10:61:34, 10:61:38, 58:7:30) ayrı not. Altın küme (md. 101c) bu değişiklikten sonra donar.
     - **Ek (md. 104a kapsamı, tur 15) — kullanıcı: "(a) 258 ile değiştir".** Seçenekler: (a) taban 70 → 258 (221 + bugünkü kıraat betiğinin 37 yanlış pozitifi; denetim
       `rapor_md103_105.md` §C) · (b) yalnız onaylanan 221. Uygulandı: `ciktilar/anahtar_denetim_raporu_tohum0.txt` (YAPILACAKLAR "KAPANDI — anahtar_denetim tabanı").
+
+## 2026-12-08 — Mercek Oturum 22 (kripto hattı, md. 91c): Aile 3 Aşama 1 ön-kayıt Tur 1 (`notlar/ONKAYIT_aile3_asama1.md` sürüm 1.1, fb35a106; denetim `rapor_aile3_asama1_0.md` KALIR → `rapor_aile3_asama1_1.md` Y-1…Y-4 işlendi; matematikçi kartları 1–2)
+
+106. **Aile 3 Aşama 1 Tur 1 kartları (Seviye 3; AskUserQuestion, üç kart ayrı soru).** Üç kartta da kullanıcı seçimi ekip eğiliminden farklı; eğilimler ve bedeller kartlarda yazılıydı.
+    - **(a) AÇIK-7, T3'ün yakın mesafeleri (md. 78 T3 tanımını değiştirir) — kullanıcı: "(c) İkinci karşılaştırma".** Seçenekler: (a) D_MIN = 21 (yalnız 21 ≤ d ≤ 100) ·
+      (b) md. 78 tanımı aynen (d ≥ 1, tek null) · (c) ikinci null: d ≥ 1 kalır, sûre içi sözcük karıştırma vekili eklenir; karar iki null'da da p ≤ α_T3. Örnek 33:35.
+      Bağlam: matematikçi M1 (yalnız sentetik): kök-kalıp yapılı dilde d ≥ 1 tanımı şifresizken yanlış alarm 0,37 (D3) / 1,00 (D3b). Kriptolog ve matematikçi eğilimi (a);
+      denetçi tercihsiz. Sonuç (yönetici notu): (c) sentetikte sınanmadı; ön-kayıt §8.2 kalibrasyon kapısı iki null'un kesişim kuralıyla **yeniden yazılır** (sürüm 1.1 §8.2'de
+      öngörüldü); sözcük karıştırma vekilinin tanımı (karıştırma birimi, sûre içi, tohum) yeni açık nokta olarak gelir. Kapı bağlayıcıdır: düşerse tasarım donmaz, kullanıcıya dönülür.
+    - **(b) AÇIK-1/2, birim ve şans payı (md. 58b uygulaması) — kullanıcı: "(c) Her aşama ayrı aile".** Seçenekler: (a) α harcama: T3 0,025, kalan 0,025 sonraki 8 teste eşit ·
+      (b) payda = program (9 test, T3 ≈ 0,0056) · (c) yalnız Aşama 1 (0,05); sonraki aşamalar ayrı aileler. Birim (sabit öneri, itiraz yok): havuzlu tek test, ≥ 101 harf.
+      **Bu seçim md. 71c ("Ayrı aile: Aile 3") ve md. 71e ("Aile 3 içinde") kayıtlarını değiştirir** (kartta etiketliydi): tek "Aile 3" programı aşama başına ayrı ailelere
+      bölünür; ELS kendi ailesi olur. Kullanıcıya kartta bildirilen bedel: programın bütününde yanlış alarm olasılığı ≤ 0,20 (bağımsızlıkta ≈ 0,185). T3 eşiği α_T3 = 0,05.
+      Kriptolog ve matematikçi eğilimi (a).
+    - **(c) AÇIK-8, md. 78 güç cümlesi — kullanıcı: "(b) md. 78 cümlesi aynen".** Seçenekler: (a) kanıta uygun cümle ("toplamı ≥ %10 aynı periyotlu blok(lar)", "atlama ≤ 10")
+      · (b) md. 78 cümlesi aynen · (c) cümle yok, yalnız tablo. **Açık uyarı kayda (denetim D-1, kullanıcıya kartta söylendi):** md. 78 cümlesi Aşama 0 güç tablosuyla çelişir
+      (%5 blokta güç D1 0,525 < 0,80; "atlama ≤ 25" ≥ %10 oranla desteklenmez, kanıt "atlama ≤ 10"). Kriptolog, matematikçi ve denetçi (a) önerdi. Uygulama (yönetici):
+      ön-kayıtta md. 78 cümlesi aynen kalır; §8.3 güç tablosu ve §8.5 "dışlar / dışlamaz" tablosu yanında verilir ve çelişki notu cümlenin hemen altında durur (tablo silinmez).
