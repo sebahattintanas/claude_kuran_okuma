@@ -19,7 +19,7 @@ import hashlib, json, os, re, sys, unicodedata
 from collections import OrderedDict, Counter
 
 KOK = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # Ö-3
-SURUM = 'k7-1.1'
+SURUM = 'k7-1.2'
 TARIH = '2026-12-08'
 GIRDILER = ['veri/morph.txt', 'tablolar/morph_duzeltme.json', 'veri/kuran_veri.json', 'tablolar/esma_listesi.json']
 
@@ -185,7 +185,7 @@ OLCUT_METNI = (
     "(ADJ / ACT_PCPL ism-i fâil / PASS_PCPL ism-i mef'ûl), ال durumları aynıysa ve cinsiyet-sayı etiketleri aynı ve boş değilse (59:23, 9:112, 66:5 türü). "
     "[4. Bağımlı kelime] İki öğe arasında en çok 2 bağımlı kelime bulunabilir (sayaç her yeni öğede sıfırlanır; bağlaç kelimesi bağımlı sayılmaz). Bağlaç öneki taşımayan şu kelimeler bağımlıdır: "
     "(a) durumu GEN olan her isim (tamlayan da, harf-i cer önekiyle mecrûr isim de: 5:97 لِّلنَّاسِ، 9:112 بِٱلْمَعْرُوفِ); "
-    "(b) dizinin durumunda sıfat sınıfı isim; (c) ayrı yazılmış harf-i cer: eksiz tek kelime (مِن، فِي، عَنِ) ya da yalnız zamir eki taşıyan harf-i cer "
+    "(b) dizinin durumunda sıfat sınıfı isim; (c) harf-i cer kelimesi: eksiz tek kelime (مِن، فِي، عَنِ) ya da harf-i cer (ayrı yazılan ya da ب / ل / ك öneki) + yalnız zamir "
     "(عَلَيْهَا، لَهُمْ، بِهِ — md. 117 geniş okuma; 9:60 bu yüzden içeride). "
     "[5. Öncelik] Bağlaçsız sıfat kuralının (3-iii) şartlarını tutan kelime öğedir, bağımlı sayılmaz (2:125 / 22:26 ٱلرُّكَّعِ ٱلسُّجُودِ iki öğe). "
     "[6. Kesme] Şunlardan biri diziyi keser: fiil segmenti içeren kelime; kasem vâvı (morph P|PREF|LEM:و) taşıyan kelime (dizinin içinde keser; isim çekirdeği öğe olabiliyorsa dizi başı olabilir); CONJ و / ف önekli olup öğe olamayan kelime "
@@ -340,13 +340,12 @@ SINIR = OrderedDict([
 cikti = OrderedDict([
     ('_meta', OrderedDict([
         ('ad', 'Aile 3 Aşama 1 — K7 liste ayetleri'),
-        ('durum', 'donma adayı (k7-1.1). Donmuş sayılması yalnız KARARLAR\'daki dondurma kararı ve ön-kayıt parmak izindeki bu dosyanın SHA256\'sı ile olur; bu alan dondurmadan sonra da değişmez.'),
-        ('dondurma', None),
-        ('dondurma_notu', 'null = dondurma kararı yok. Dondurma kaydı (KARARLAR md. no, tarih, parmak izi) yönetici / kullanıcı kararıyla ön-kayıtta tutulur; bu dosya değiştirilmez.'),
+        ('durum', 'donma adayı (k7-1.2). Donmuş sayılması yalnız KARARLAR\'daki dondurma kararı ve ön-kayıt parmak izindeki bu dosyanın SHA256\'sı ile olur; bu alan dondurmadan sonra da değişmez.'),
+        ('dondurma_kaydi', 'dosya dışında — KARARLAR ve ön-kayıt parmak izi (aile3_t3_parmak.json); bu dosya dondurmadan sonra değiştirilmez.'),
         ('surum', SURUM), ('tarih', TARIH),
         ('secim', 'b + md. 117 geniş okuma (kullanıcı)'),
         ('kullanici_sozu', OrderedDict([('md. 116', '(b) Orta — 67 ayet'), ('md. 117', '(b) Geniş okuma — 68 ayet')])),
-        ('dayanak', 'ONKAYIT_aile3_asama1.md §9.1 madde 3, §9.2 K7; KARARLAR md. 111, md. 116, md. 117; denetim rapor_aile3_k7_1.md (Z-1…Z-3, Ö-1, Ö-3, Ö-4), rapor_aile3_k7_2.md (Z-5, Z-6, Ö-2, Ö-7, Ö-8)'),
+        ('dayanak', 'ONKAYIT_aile3_asama1.md §9.1 madde 3, §9.2 K7; KARARLAR md. 111, md. 116, md. 117; denetim rapor_aile3_k7_1.md (Z-1…Z-3, Ö-1, Ö-3, Ö-4), rapor_aile3_k7_2.md (Z-5, Z-6, Ö-2, Ö-7, Ö-8), rapor_aile3_k7_3.md (Z-7, Ö-10)'),
         ('uretici', 'betikler/aile3_k7_liste.py (dilbilimci)'),
         ('betik_sha256', sha(os.path.abspath(__file__))),
         ('girdi_sha256', OrderedDict((g, sha(f'{KOK}/{g}')) for g in GIRDILER)),

@@ -43,3 +43,10 @@ Dizi: ٱلْفُقَرَآءِ, ٱلْمَسَٰكِينِ, ٱلْعَٰمِلِ
 - **Ö-7:** Ölçüt [6]'ya şu eklendi: kasem vâvlı kelime dizinin içinde keser, dizi başı olabilir. **Ö-8:** `SINIR`'a 9:60 eklendi.
 - **SHA256:** betik 6cf26bad9d9b772832c2b460e0c3dbc63dee80afa96546ce164ab0691832a84a · `tablolar/aile3_k7_liste.json` 62f1cec604cd26a587aebb8e456ff35fdf68c8cd6d18079a375cc29c7826d2cf.
   İki koşu bayt eşit: cwd `/tmp` + `PYTHONHASHSEED=0`, cwd `/` + `=987`. Kimlik özeti 52b0cfbc543a6b7a5fad4b7b62fc75092a62248c07ac290260227ac084a3a976.
+
+## Ek 2 — denetim K7-3 sonrası (k7-1.2, 2026-12-09)
+- **Z-7:** `dondurma` ve `dondurma_notu` alanları kaldırıldı. Yerlerine her zaman doğru kalan tek alan geldi: `dondurma_kaydi`: "dosya dışında — KARARLAR ve ön-kayıt parmak izi (aile3_t3_parmak.json); bu dosya dondurmadan sonra değiştirilmez."
+- **Ö-10:** Ölçüt [4](c) başlığı "harf-i cer kelimesi" oldu: eksiz tek kelime ya da harf-i cer (ayrı yazılan ya da ب / ل / ك öneki) + yalnız zamir.
+- Liste değişmedi: 68 ayet, kimlik özeti 52b0cfbc… (assert). N ≥ 3 sayısı 183.
+- **SHA256:** betik be7e7b21d7adacf254187d73d06f5a61dc7d777b3bd99c118473b0ce56d6584f · JSON 539be6ca7a6a9d016cc82ccf8832806a515fb243c946ed0d7202936fe3399dd3.
+  İki koşu bayt eşit: cwd `/tmp` + `PYTHONHASHSEED=0`, cwd `/` + `=987`.
