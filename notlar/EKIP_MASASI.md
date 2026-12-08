@@ -254,3 +254,4 @@ sabah oturumu sorar. Sabah oturumu Evre 1 dosyalarına (`notlar/ekip_masasi/okum
 Kapsam: md. 84 (yeni sürüm + kör uyum; Kur'an'a dayalı tanımlar: ne anlatıyor / kavramlar / uçlar), md. 85 (pilot 37, körlük (e), hakem (f), kozmik karşılaştırma (i),
 kıraat (l)). Uzmanlar: dilbilimci, kriptolog, matematikçi, kozmolog, metin tarihçi, korpus dilbilimci; sonra denetçi. Pilot sûre 37 örnek olarak KULLANILMAZ (pilot temiz kalır).
 Kartlar: `notlar/ekip_masasi/okuma2_tur2/<uzman>.md`.
+- Tur 2 kartları geldi (6/6); yönetici taslağı `notlar/ONKAYIT_okuma2_sema_taslak.md` (0.1) ve karar kuyruğu `notlar/KUYRUK_okuma2.md` (Q-1…Q-17, sabah oturumu sorar). Sıradaki: tur 3 (çapraz yanıtlar) + denetçi.
