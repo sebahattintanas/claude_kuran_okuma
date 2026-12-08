@@ -67,7 +67,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** "(b) seçilirse okuyucu cümle sınırlarını kendisi bulur; tanıma ve i'râb farkı artabilir." [MT2 E1] (d) kontrol metniyle aynı görünüşü sağlar, ama Kur'an metnini yeniden yazar.
 - **Örnek (2:2):** ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ — "Bu kitap; onda şüphe yoktur; müttakiler için yol göstericidir." ۛ işaretleri فِيهِ'nin hangi cümleye bağlandığını etkiler [DB3 §1].
 
-## Q-6 — Kıraat bayrağının zamanı · Seviye 3
+## Q-6 — Kıraat bayrağının zamanı · Seviye 3 · **KARAR: md. 92a (kullanıcı: "(a) Okuyucu görmez")**
 - (a) Okuyucu görmez; bayrak kaynak gelince kuralla birleştirilir; o zamana kadar `bilinmiyor`; okuma beklemez [MT2 E3(a)] · (b) Okuma 2 kaynak gelene kadar bekler; bayrak okuyucuya verilir [MT2 E3(b)] · (c) Okuyucu bayrağı görür; kaynak gelmezse `bilinmiyor` kalır [MT2 E3(c)].
 - Not: plan §7'deki "kör okuyucuya verilebilir" cümlesi (a) ile çelişir; soru sorulurken gösterilsin [MT3 §3]. Bağlı: `bilinmiyor` ≠ `belirsiz`, `kiraat_kapsam` [MT3 §3].
 - Eğilim: (a) [MT2].

@@ -1685,3 +1685,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Kripto hattının kararları — kullanıcı: "kripto için cevabım a".** Seçenekler: (a) kriptolog hattının (Aile 3 Aşama 1 ön-kaydı, K-4 / K-5, ELS) kararları o
       oturumda doğrudan kullanıcıya sorulur · (b) kuyruğa yazılır, sabah oturumu sorar. Yönetici eğilimi (a). Önlem: iki hat aynı dosyaya yazdığı için her KARARLAR
       yazımından önce `git pull`, ardından madde numarası yeniden denetlenir (md. 86/87 çakışması dersi).
+
+## 2026-12-08 — Mercek Oturum 23 (sabah / Okuma 2 karar hattı), tur 1
+
+92. **Tur 1 kartları (AskUserQuestion ile tek tek).**
+    - **(a) Q-6 kıraat bayrağının zamanı (Seviye 3; `KUYRUK_okuma2.md` Q-6) — kullanıcı: "(a) Okuyucu görmez".** Seçenekler: (a) okuyucu görmez; bayrak okumadan sonra
+      kuralla birleştirilir, liste olmayan sûrelerde `bilinmiyor`, okuma beklemez · (b) Okuma 2 liste tamamlanana kadar bekler, bayrak okuyucuya verilir · (c) okuyucu
+      bayrağı görür. Örnek 1:4. Sonuç: `KIRAAT_KAYNAK_PLANI.md` §7'deki "kör okuyucuya verilebilir" cümlesi bu kararla düzeltilir.
+    - **(b) Saffât kıraat taslağının kayda girişi (Seviye 3; plan §3.5; `notlar/kiraat/pilot37/UYUM.md`) — kullanıcı: "(a) Tabloya girsin".** Seçenekler: (a)
+      `tablolar/kiraat_bayrak.json` açılır; iki okuyucunun ortak içeriği (20 madde + atıflar), `dogrulama: sayfada_dogrulandi` (iki okuyucu), tartışmalı etiketler şema
+      kararına kadar iki okuyucunun etiketiyle birlikte · (b) taslak kalsın · (c) kalan sûreleri bekle. Örnek 37:12 عَجِبْتُ (Hamza, Kisâî, Halef).
+    - **(c) K-U3 standart_arapca 13 ayet (Seviye 3; `URETIM_BETIKLERI_rapor.md` §8) — kullanıcı: "(a) Kural değeri".** Seçenekler: (a) bu 13 ayette de yeni katmanın
+      (md. 89b) kural değeri; eski std değerler ham kolda, `deger_kaynagi` tarihî not · (b) ölçülerden dışla · (c) std değerler korunsun. Örnek 1:2.
+      Uygulama: `tablolar/turetilmis_md83.json` bu ayetleri zaten kuralla hesaplıyor; yalnız `_meta`'ya md. 92c notu.
