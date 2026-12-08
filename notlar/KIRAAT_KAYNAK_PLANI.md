@@ -105,7 +105,7 @@ ile doğrulanır; o zamana kadar ayet bayrağı `belirsiz`.
 3. Elinizde hangi baskı var / hangisini indirebilirsiniz (künye sayfası yeter).
 
 ## 9. Yüklenen dosyalar (2026-12-08; md. 87b uygulaması, kayıt)
-Kullanıcı sohbete iki PDF yükledi; depo dışına kopyalandı (`/home/claude/dis_kaynak/kiraat/nesr_metin/`, salt okunur), depoya konmadı.
+Kullanıcı sohbete iki PDF yükledi (kaynak, kullanıcının sözüyle: "bu dosyalar ketabonline dan indirildi kitap 2878"; indirme tarihi 2026-12-08). Not: ketabonline sayfası nüshayı "كتاب نصي" (metin) diye etiketliyor, ama indirilen PDF'ler taranmış görüntü; metin yalnız sitenin çevrimiçi okuyucusunda. Dosyalar depo dışına kopyalandı (`/home/claude/dis_kaynak/kiraat/nesr_metin/`, salt okunur), depoya konmadı.
 | Dosya | SHA256 | Sayfa | Künye (kapak / içerikten) |
 |---|---|---|---|
 | `nesr_cilt1.pdf` | `2046457c0ac5b43753faef1e485c19008675f875174f7def4efd5663381688f1` | 510 | en-Neşr c. 1; PDF künyesi "النشر فى القراءات العشر - ج 1", Adobe Acrobat 7.0 Image Conversion (2009). Kapak sayfası yok, PDF s. 1 = metin s. 1. Son sayfalar ricâl fihristi (s. 505–510). |
