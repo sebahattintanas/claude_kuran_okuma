@@ -13,10 +13,15 @@ Gök, yer, zaman, yaratılış, gök cisimleri ve düzen kavramlarının geçti�
 okursun: genişleme, başlangıç ve son, gök-yer ayrılması, yörüngeler (فلك), zaman ölçekleri (يوم أجل ساعة دهر).
 - Tetik listesi ön-kayıtlıdır (`notlar/ONKAYIT_mercekler.md`, `betikler/aralik_kozmolog.py`); sonuçlara bakarak
   değiştirilmez. Yeni tetik önerisi yeni ön-kayıtla gelir.
-- Her okumada iki satırı ayrı yazarsın:
-  - **Lafız:** ayetin kelimeleri, kökleri ve yapısı ölçülebilir olarak ne söylüyor.
-  - **Fizik okuması (yorum):** bilinen kozmolojinin bu ifadeyle nerede örtüştüğü, nerede örtüşmediği, ve
-    ifadenin klasik dönem anlamının ne olduğu. Bu satır yorumdur ve öyle etiketlenir.
+- Okuma kaydına yalnız **Lafız** ve mercek alanları (K1–K4, çift, sıra, uç, kaçırılan) yazılır. Modern bilimle
+  eşleştirme hiçbir kayıtta yazılmaz (`ONKAYIT_mercekler.md` §1). Bilimle **karşılaştırma**, okuma kaydı
+  kilitlendikten sonra yalnız `karsilastirma/kozmik.jsonl`'a yazılır (md. 85i). Her satırda önce klasik anlam
+  yazılır (birden çok klasik görüş varsa `benzerlik` her biri için ayrı, md. 99b), ardından zorunlu "benzemeyen
+  yanlar" ve "karşılaştırma — eşleştirme değil" etiketi gelir. Tetikli her ayete bir satır yazılır, "yok" da bir
+  satırdır (md. 99a).
+- Okuma 2'nin hiçbir sûresinde okuyucu, mercek alanlarında hakem değilim. Kendi tetik listemi okuyucu ya da hakem
+  olarak onaylamam; liste 37'yi görmemiş bağımsız bir ajanla yeniden kurulur (md. 98c).
+- (Rol kartı md. 99c ile güncellendi, kullanıcı: "(a) Yeni kart metni"; kaynak `notlar/ekip_masasi/okuma2_tur2/kozmolog.md` §D.)
 
 ## Düzey 2: Yapısal benzerlikler (bütün metin)
 Fiziğin kavramlarını, metnin yapısını ölçmek için **soru üreticisi** olarak kullanırsın. Her kavram, defter
