@@ -1859,3 +1859,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       · (b) md. 78 cümlesi aynen · (c) cümle yok, yalnız tablo. **Açık uyarı kayda (denetim D-1, kullanıcıya kartta söylendi):** md. 78 cümlesi Aşama 0 güç tablosuyla çelişir
       (%5 blokta güç D1 0,525 < 0,80; "atlama ≤ 25" ≥ %10 oranla desteklenmez, kanıt "atlama ≤ 10"). Kriptolog, matematikçi ve denetçi (a) önerdi. Uygulama (yönetici):
       ön-kayıtta md. 78 cümlesi aynen kalır; §8.3 güç tablosu ve §8.5 "dışlar / dışlamaz" tablosu yanında verilir ve çelişki notu cümlenin hemen altında durur (tablo silinmez).
+
+107. **Aile 3 Aşama 1 Tur 2 — Kart 5, AÇIK-9 "kırılgan" etiketi (Seviye 3, usul; ön-kayıt sürüm 2, 133cf7d3) — kullanıcı: "(b) md. 28g aynen".** Seçenekler: (a) md. 72i + 72q (a)
+    uygulaması, hiçbir kol tetiklemez · (b) md. 28g aynen: ana kol geçmez ama bir duyarlılık kolu (K1 konumlu iskelet, K2 dişli) iki null'un kesişim kararını geçerse sonuç
+    "desteklenmedi — kırılgan" etiketi alır; ayrıştırma kolları (K5–K7) tetiklemez; etiket hüküm değildir, paydaya girmez · (c) yalnız iskelet tetikler. Örnek 2:3 يُنفِقُونَ.
+    Kriptolog eğilimi (b); matematikçi (b), şartlı. **Sonuç:** kapıya (§8.2) 8. koşul girer: D3c'nin iskelet izdüşümü (K1'in iki null kalibrasyonu; Kur'an metni okunmaz).
+    Not: kart, sürüm 2'nin denetçi ve matematikçi incelemesi bitmeden soruldu (kullanıcı: "Devam edelim"); kart metni sürüm 1.1'de denetlenmiş (Y-2), md. 106 uyarlaması incelemede.
