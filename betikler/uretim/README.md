@@ -37,7 +37,7 @@ bsm_katman (el kodu, denenmedi), deger_kaynagi (işaret alanı), sûre ad / ad_t
 
 Girdi SHA'ları: `veri/kuran_veri.json` `64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853` ·
 `betikler/metin_taban.py` `5b83779acbe0099877d96e0ef0c72ca5cf10455970981e31a7374389349b4eeb` ·
-`tablolar/metin_duzeltme.json` `edec4cffdd6c24de36495ea3503b427fe659d134747ff94ed5508f4fa5994eba` ·
+`tablolar/metin_duzeltme.json` `600b486091d5376a830aa94843454a7a3abbb0f3efaa9839d7de0fc9e60498bc` (md. 86 sonrası; önce `edec4cff…`) ·
 `tablolar/harf_sayilan_kodnoktalari.json` `1e35a92738a29e97fdac676d952fffb100e46ec4ac26fad177d01dac28a43249`.
 
 ## Sonuç (eşit / toplam)
@@ -50,7 +50,8 @@ Fark adresleri ve md. 83 etki tablosu: rapor §3–§4.
 ## Çıktılar ve tekrar üretilebilirlik
 
 İki ayrı dizine iki koşu (`cwd=/tmp` ve `cwd=/`; `PYTHONHASHSEED=0 python3 -B`): konsol çıktısı **bayt bayt aynı** (`cmp`), 17 çıktı dosyası
-**bayt bayt aynı** (`diff -r`). Çıktı SHA256'ları:
+**bayt bayt aynı** (`diff -r`). md. 86 sonrası (dal `md86-uygulama`, 4337dac) aynı sınama yeniden yapıldı, yine bayt bayt aynı çıktı.
+md. 86 öncesine göre yalnız `md83_etki.json` değişti (`880a9276…` → aşağıdaki); öteki 16 dosya aynı. Çıktı SHA256'ları (md. 86 sonrası):
 
 ```
 acfdd44a8e739293b8e8f84725b82edc6675b4b08f52bc2682412fe16f53fc22  ar_saf.json
@@ -64,7 +65,7 @@ f376eefe47028c037cc5f48593db968c0f7c9a1f9c38d678aa9b131120012214  deger_sure.jso
 130372bfaa72a05037cd5e776345866fef307e3469e1c66ee490c8500da66877  ebced.json
 a3c961c0e64930a5c21fa0ffb8ac356578a43943793e622728e990e17cae4fd3  fasila.json
 2a3f575c552ed6add42c3103b04cc892683af45771836850fcc03e5153acb35d  harf.json
-880a9276f16a282a196553672d35aed7923dd510ae8cf105f02004d62b75b2b3  md83_etki.json
+094f9d52efa5c4b02b1f2864d50c8de1359d6c8ee6e110b4f95a43d03fad3dde  md83_etki.json
 02f9dc70e6928abc1ac20f0b2d557e1bb6240ccaa4c9a509ad99ae23205d1f77  mukattaa.json
 88d7dc62d77f437a12330570d3ad68192e0a7ef33fa09bd6a81b09dbc180ef25  ozet.json
 01c730e2581ecd89b71ea0ad143bbd30d662779ed16cfe0c6da35c80cfe98a7f  ritim.json

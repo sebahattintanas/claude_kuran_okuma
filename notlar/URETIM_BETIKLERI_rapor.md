@@ -15,12 +15,12 @@ Eski betiklerin hiçbiri görülmedi (`/tmp/uretim` bu makinede yok). Kurallar y
   o da ana kolda. fasila_tipi ve mukattaa hiçbir kolda değişmiyor. `ar` girdili alanların (harf, bits, sesli, fHz, ebced, mod19, p0110) değişimi
   büyük: girdi besmeleli `ar` olduğu için, md. 83 metninde besmele düşünce 112 ilk ayetin hepsi değişiyor.
 - Kullanıcıya üç kart öneriliyor (§8): K-U1 yeniden üretim, K-U2 `harf` ailesinin tanımı, K-U3 standart_arapca ayetleri.
-  C-A1'e (tatvîl) ek ölçüm bilgisi de §8'de.
+  C-A1 md. 86 ile karara bağlandı; md. 86 sonrası durum §4 ve §8'de.
 
 ## 1. Yöntem
 1. **Girdi:** `veri/kuran_veri.json` (SHA 64f9f07d…, yazılmadı). md. 83 metni yalnız `betikler/metin_taban.py`'den okundu (5b83779a…, değiştirilmedi;
-   kanonik kayıt `tablolar/metin_duzeltme.json` edec4cff…). `metin_taban --denetim` koşulmadı: Tanzil dosyası bu makinede yok.
-   `tum_ayetler()` / `birlesik_sha()` Tanzil istemiyor. Birleşik metin SHA'ları künyedekilerle aynı: ana 99c44a8e…, dişli 4e94bccf….
+   kanonik kayıt `tablolar/metin_duzeltme.json`; md. 86 sonrası 600b4860…, önce edec4cff…). `metin_taban --denetim` koşulmadı: Tanzil dosyası bu makinede yok.
+   `tum_ayetler()` / `birlesik_sha()` Tanzil istemiyor. Birleşik metin SHA'ları künyedekilerle aynı: ana 9d071b4b… (md. 86 sonrası; önce 99c44a8e…), dişli 4e94bccf….
 2. **Karşılaştırma bayt düzeyinde:** her değer kanonik JSON metnine çevrilir (`ensure_ascii=False, sort_keys=True`) ve kayıtlı değerin JSON metniyle karşılaştırılır.
    Böylece 0 ile 0.0 ayrı sayılır. Bunun yanında alan başına izdüşüm SHA'sı hesaplanır: adres sırasıyla `adres\t değer\n`. Kayıtlı ve üretilmiş SHA'lar
    eşit olan alanlarda dosya bayt bayt aynıdır. Unicode normalleştirmesi uygulanmadı (md. 83 tanımı ham kod noktası). Elle kurulan Arapça sabitler kod noktasıyla
@@ -112,17 +112,26 @@ Adresler:
 - **p0110 K1 (ar'a göre) 5:** 24:1, 70:1, 75:1, 90:1, 106:1.
   **p0110 besmele dışı K1 20:** 4:1 5:1 8:1 17:1 24:1 33:1 35:1 48:1 49:1 57:1 59:1 60:1 61:1 63:1 65:1 66:1 70:1 71:1 76:1 98:1.
 - **Sûre alanları** (md. 83 metniyle yeniden hesaplanıp kayıtlıyla karşılaştırıldı): harf_top ve satir_artik 112 sûrede değişiyor, değişmeyenler 1 ve 9.
-  satir_tam 54 sûrede değişiyor, iki kolda aynı. fHz_ort ana kolda 89, dişli kolda 88 sûrede değişiyor. Değişmeyenler: 1–11, 16, 18, 20–22, 25–30, 33, 37, 39;
-  dişli kolda bunlara 12 de eklenir. elm hiçbir sûrede değişmiyor.
-- **12:39 / 12:41 (K2), ana kol:** kanonik token (`يَـٰصَـٰحِبَىِ`, iki tatvîl) ile `harf` değişiyor. Bunu bu sürüm ölçtü. Önceki sürümün "değişmez" hükmü
-  (K-B1) yanlıştı. Ritim ailesi de değişiyor: dişli biçimde ى ayrı bir Lo harfi olduğu için ilk tokenın birim sayısı ana kolda bir eksik.
+  satir_tam 54 sûrede değişiyor, iki kolda aynı. fHz_ort iki kolda da 88 sûrede değişiyor. Değişmeyenler: 1–12, 16, 18, 20–22, 25–30, 33, 37, 39.
+  md. 86 öncesi ana kolda 89'du, sûre 12 de değişiyordu. elm hiçbir sûrede değişmiyor.
+- **12:39 / 12:41 (K2), ana kol (md. 86 sonrası):** ana kol tokenı artık tatvîlsiz proje kodlamasıdır: `يَٰصَٰحِبَىِ`
+  (U+064A U+064E U+0670 U+0635 U+064E U+0670 …, U+0640 yok). Eski (dişli) girdiye göre bu iki ayette `harf`, `bits`, `sesli`, `fHz`, `p0110`, `ebced`, `mod19` değişiyor
+  (ى düşüyor). Ritim ailesi (`ritim_kod`, `mora`, `med_yuku_waqf`) da **değişiyor**: dişli biçimde ى ayrı bir Lo harfi olduğu için ilk tokenın birim sayısı ana kolda bir eksik.
+  Bu, md. 86'dan bağımsızdır; diş kaldırıldığı sürece her dişsiz kodlamada olur. `fasila_tipi` ve `mukattaa` değişmiyor.
+  Önceki sürümün "`harf` değişmez" hükmü (K-B1) yanlıştı; bu sürüm değişimi ölçüyor.
 
-**Uyarı (ölçüm sınırı):** ritim kuralı eski veriden çıkarıldı. Ana koldaki U+0640 U+0670 dizisi eski `ar_saf`'ta **hiç geçmiyor** (rapor_evre0 C-A1).
-Bu yüzden kuralın 12:39 / 12:41 ana koldaki çıktısı bir **uzatmadır**, eski veriyle doğrulanmış değildir.
+**Uyarı (ölçüm sınırı), md. 86 ile kapandı:** md. 86 öncesi ana kol tokenı U+0640 U+0670 dizisini içeriyordu. Bu dizi eski `ar_saf`'ta **hiç geçmiyor**
+(rapor_evre0 C-A1), bu yüzden ritim kuralının çıktısı orada bir uzatmaydı. md. 86 tokenında U+0640 yok. Tokenın U+064A U+064E U+0670 U+0635 ve U+0635 U+064E U+0670 dizileri
+eski `ar_saf`'ta geçiyor (EVET; yalnız varlık sınandı), yani kural artık eski veride görülen bir yapıya uygulanıyor.
 rapor_evre0 C-A1'deki "üç biçimde `ritim_kod` da aynı çıkıyor" cümlesi, dişsiz üç kodlamayı karşılaştırıyor: iki tatvîlli kanonik, tek tatvîlli ve tatvîlsiz.
 Bu sürümün kuralıyla da üçü **aynı** kodu veriyor (12:39'da 43, 12:41'de 85 birim). Bunu ilk token değiştirilerek, yalnız eşitlik ve uzunluk basılarak doğruladım.
 Ayrışan yalnız **dişli** biçim: ى ayrı birim olduğu için 44 / 86 birim. Yukarıdaki "ana ≠ dişli" farkı budur; C-A1 ile çelişki yok
-(rapor_evre0_BC_2 K-B1 düzeltmesi).
+(rapor_evre0_BC_2 K-B1 düzeltmesi). Tatvîlsiz biçim md. 86'nın seçtiği biçimdir. O biçim bu üçlünün içinde olduğu için `ritim_kod` sonucu md. 86 ile değişmedi.
+
+**md. 86 sonrası (2026-12-08; dal `md86-uygulama`, 4337dac):** `hepsi.py` iki depo dışı dizinde koşuldu, konsol ve 17 dosya bayt bayt aynı çıktı.
+md. 86 öncesine göre yalnız `md83_etki.json` değişti (880a9276… → 094f9d52…); öteki 16 çıktı dosyasının SHA'sı aynı. Konsolda değişen satırlar:
+ana kolun birleşik metin SHA'sı (99c44a8e… → 9d071b4b…) ve ana kolda fHz_ort (89 → 88 sûre; sûre 12 artık değişmiyor). Ayet alanı satırlarının hiçbiri
+değişmedi: K2'deki EVET / HAYIR hükümleri iki tatvîlli ve tatvîlsiz ana kolda aynı.
 
 ## 5. Gözlemler ("aranırken bulundu"; veri / araç hakkında; Kur'an metni hakkında değil)
 1. **`harf` tanımı.** Alan vakıf işaretlerini (ۖ ۗ ۚ …), ۞'yi, ۩'yi, sıla ve iklâb işaretlerini ve tatvîli harf sayıyor, U+0670 hançerî elifi saymıyor.
@@ -234,11 +243,10 @@ Eğilim: **(a)**. Tek metin, tek kural. Karışık kaynak aynı kayıtta tutars�
 **Sade: bu seçim neyi değiştirir?** Fâtiha'nın ve Bakara'nın birkaç ayetinin harf ve ses sayıları öteki ayetlerle aynı yöntemle sayılır.
 (c) seçilirse bu ayetler başka bir metinden sayılmış olarak kalır.
 
-### C-A1'e ek bilgi (yeni kart değil; bekleyen tatvîl kararına girdi)
-12:39 / 12:41'de kanonik ana kol (Tanzil biçimi, iki tatvîl) ile dişli kol 13 alanın 11'inde ayrışıyor: ar_saf, ritim_kod, mora, med_yuku_waqf, harf, bits, p0110, sesli, fHz, ebced, mod19.
-fasila_tipi ve mukattaa ayrışmıyor. K-U2'de (b) seçilirse tatvîl harf sayılmaz. O durumda `harf` üzerindeki tatvîl etkisi kalkar. ى'nin düşmesi ise kalır.
+### C-A1 (md. 86 ile karara bağlandı; bilgi)
+md. 86 sonrası ana kol (tatvîlsiz, `يَٰصَٰحِبَىِ`) ile dişli kol 12:39 / 12:41'de 13 alanın 11'inde ayrışıyor: ar_saf, ritim_kod, mora, med_yuku_waqf, harf, bits, p0110, sesli, fHz, ebced, mod19.
+fasila_tipi ve mukattaa ayrışmıyor. Ayrışmanın nedeni ى'nin düşmesi; tatvîl artık metinde yok.
 
 ## 9. Açık sorular
-1. Ritim kuralının 12:39 / 12:41 ana kol çıktısı eski veride hiç görülmeyen bir dizide (U+0640 U+0670) uzatma. K-U1 (a) seçilirse bu iki ayet "doğrulanmamış uzatma" bayrağı alsın mı?
-2. `onarim/11_harf_onarim.py` ve `README_ONARIM.md`'deki "harf tanımı geri çıkarılamadı" notu güncellensin mi? Belge düzeltmesi, Seviye 1 aday.
-3. `fHz_ort` adı (ortalama değil). Şema turunda (Evre 1) yeniden adlandırma önerilsin mi?
+1. `onarim/11_harf_onarim.py` ve `README_ONARIM.md`'deki "harf tanımı geri çıkarılamadı" notu güncellensin mi? Belge düzeltmesi, Seviye 1 aday.
+2. `fHz_ort` adı (ortalama değil). Şema turunda (Evre 1) yeniden adlandırma önerilsin mi?

@@ -1,7 +1,7 @@
 {
  "ad": "Metin tabanı künyesi",
- "surum": 1,
- "tarih": "2026-12-07",
+ "surum": 2,
+ "tarih": "2026-12-08",
  "hazirlayan": "metin_tarihci",
  "durum": "Evre 0 kaydı (Okuma 2 plan taslağı). Dondurulmadı; dondurma Seviye 3 (kullanıcı). Gelenek bilgisi 'önceki bilgi'dir, ölçüm yerine geçmez.",
  "kararlar": [
@@ -17,7 +17,9 @@
   "md. 83b",
   "md. 84",
   "md. 85d",
-  "md. 85l"
+  "md. 85l",
+  "md. 86",
+  "md. 87a"
  ],
  "metin": {
   "kaynak": "alquran.cloud API, baskı `quran-uthmani` (veri/kuran_veri.json meta.kaynak; meta.tarih 2026-05-11)",
@@ -45,7 +47,7 @@
   "bicim": "her ayet için 's:a\\t' + alan metni + '\\n', UTF-8, mushaf sırası, 6236 satır",
   "ar": "873765d9f321b8419b14b3173313647d3b29af7e861ec7fd381af3fa1231573a",
   "ar_saf_ham": "83133e06f0b796d336c20389105724918814b565a1e7afac1db2f55402105a6e",
-  "duzeltilmis_ana": "99c44a8e07dfa28c68872325a337ca7b44f99ed571ec948223bf269992f73a14",
+  "duzeltilmis_ana": "9d071b4bdd6e585b140694cfa7236aff762e48dd4396775116bdb911095f32d8",
   "duzeltilmis_disli": "4e94bccfdc8ed4440eef332235857fde7161033078ce52c3ff545529552b352b"
  },
  "aile3_akis_sha256": {
@@ -70,11 +72,11 @@
  },
  "duzeltme_katmani": {
   "dosya": "tablolar/metin_duzeltme.json",
-  "sha256": "edec4cffdd6c24de36495ea3503b427fe659d134747ff94ed5508f4fa5994eba",
+  "sha256": "600b486091d5376a830aa94843454a7a3abbb0f3efaa9839d7de0fc9e60498bc",
   "yukleyici": "betikler/metin_taban.py",
   "yukleyici_sha256": "5b83779acbe0099877d96e0ef0c72ca5cf10455970981e31a7374389349b4eeb",
-  "ozet": "K1 (md. 83): 50 ilk ayet `ar` eksi besmele (13'ünde rasm-2 değişir); K2 (md. 83a): 12:39, 12:41 dişsiz ana + dişli kol",
-  "denetim": "PYTHONHASHSEED=0 python3 -B betikler/metin_taban.py --denetim → SONUÇ: GEÇER"
+  "ozet": "K1 (md. 83): 50 ilk ayet `ar` eksi besmele (13'ünde rasm-2 değişir); K2 (md. 83a, md. 86): 12:39, 12:41 dişsiz ana (proje kodlaması, tatvîlsiz) + dişli kol",
+  "denetim": "PYTHONHASHSEED=0 python3 -B betikler/metin_taban.py --denetim → SONUÇ: GEÇER (surum 1, Tanzil dosyalı makine). md. 86 sonrası (2026-12-08): GEÇER; (ii) Tanzil bölümü bu makinede ATLANDI (dosya yok) — Tanzil dosyalı makinede yeniden koşulmalı."
  },
  "tanik": {
   "ad": "Tanzil Uthmani 1.1",
@@ -91,7 +93,7 @@
  },
  "bilinen_sinirlar": [
   "بَعْدَمَا / بَعْدَ مَا (2:181, 8:6, 13:37): birleşik kalır, Tanzil 1.1 bölmesi bilinen sınır (md. 83b); Medine baskısındaki boşluk doğrulanmadı.",
-  "12:39 / 12:41 يَـٰصَـٰحِبَىِ: ana kol dişsiz (Tanzil 1.1), dişli eski biçim duyarlılık kolu (md. 83a); tek dış tanık + iç tutarlılık, KFGQPC görülmedi. Ana kol tokenı Tanzil kodlamasıyla (U+0640 tatvîl) alındı; ar_saf'ın öteki صَٰحِ yerleri tatvîlsiz — rasm-2 / iskelet etkilenmez, kod noktası düzeyi ölçülerde fark.",
+  "12:39 / 12:41 يَٰصَٰحِبَىِ: ana kol dişsiz (Tanzil 1.1 biçimi), dişli eski biçim duyarlılık kolu (md. 83a); tek dış tanık + iç tutarlılık, KFGQPC görülmedi. Tatvîl kodlaması KAPANDI (md. 86): ana kol tokenı proje kodlamasında (U+0640'sız, ar_saf'ın öteki صَٰحِ yerleriyle aynı); Tanzil biçimi metin_duzeltme.json tanik_token alanında.",
   "Besmele: düzeltilmiş tabanda yalnız 1:1 ve 27:30'da; sûre başı besmeleleri metinde yok.",
   "Morph 23:85 / 87 / 89 لِلَّهِ: Tanzil 1.1 ile aynı (Hafs); merfû ٱللَّهُ başka kıraat (md. 85d; okuyan imamlar bellekten, doğrulanmadı) — kıraat bayrağı kaynağı: notlar/KIRAAT_KAYNAK_PLANI.md.",
   "Bölgesel mushaflar arası rasm farkları ve öteki kıraatler kapsam dışı; metin 'kıraat-bağımsız' değildir (aile3_donusum.json bilinen_sinirlar).",
