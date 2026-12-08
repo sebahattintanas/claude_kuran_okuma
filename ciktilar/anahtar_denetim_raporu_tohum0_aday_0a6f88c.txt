@@ -1,0 +1,250 @@
+korpus: 1651 kök, 106 PN lemma
+taranan anahtar/sabit: 83361   BOZUK: 221
+
+── betikler/aktor.py (7)
+   ✗ sat.28 داوُۥد           T2 YAZIM → korpustaki hâli: داوُد
+   ✗ sat.33 ٱلْيَسَع         T4 korpusta HİÇ YOK
+   ✗ sat.35 ٱللَّه           T4 korpusta HİÇ YOK
+   ✗ sat.38 طُوَى            T3 SIRA/VARYANT → korpustaki hâli: طُوًى
+   ✗ sat.38 ٱلطُّور          T4 korpusta HİÇ YOK
+   ✗ sat.41 ٱمْرَأَة         T4 korpusta HİÇ YOK
+   ✗ sat.66 ٱللَّه           T4 korpusta HİÇ YOK
+── betikler/anlati_uretici.py (1)
+   ✗ sat.59 الله             T2 YAZIM → korpustaki hâli: اللَّه
+── betikler/irab_tarama.py (34)
+   ✗ sat.155 عرفات            T2 YAZIM → korpustaki hâli: عَرَفات
+   ✗ sat.201 بنين             T4 korpusta HİÇ YOK
+   ✗ sat.201 بنون             T4 korpusta HİÇ YOK
+   ✗ sat.201 عليين            T4 korpusta HİÇ YOK
+   ✗ sat.201 عليون            T4 korpusta HİÇ YOK
+   ✗ sat.201 ارضين            T4 korpusta HİÇ YOK
+   ✗ sat.201 اولين            T4 korpusta HİÇ YOK
+   ✗ sat.201 اخرين            T4 korpusta HİÇ YOK
+   ✗ sat.201 عشرين            T4 korpusta HİÇ YOK
+   ✗ sat.201 ثلثين            T4 korpusta HİÇ YOK
+   ✗ sat.201 ثلاثين           T4 korpusta HİÇ YOK
+   ✗ sat.201 اربعين           T4 korpusta HİÇ YOK
+   ✗ sat.202 خمسين            T2 YAZIM → korpustaki hâli: خَمْسِين
+   ✗ sat.202 ستين             T2 YAZIM → korpustaki hâli: سِتِّين
+   ✗ sat.202 سبعين            T4 korpusta HİÇ YOK
+   ✗ sat.202 ثمنين            T4 korpusta HİÇ YOK
+   ✗ sat.202 ثمانين           T2 YAZIM → korpustaki hâli: ثَمانِين
+   ✗ sat.202 تسعين            T4 korpusta HİÇ YOK
+   ✗ sat.202 سنين             T2 YAZIM → korpustaki hâli: سِنِين
+   ✗ sat.202 عضين             T2 YAZIM → korpustaki hâli: عِضِين
+   ✗ sat.202 عزين             T2 YAZIM → korpustaki hâli: عِزِين
+   ✗ sat.202 اهلين            T4 korpusta HİÇ YOK
+   ✗ sat.202 اهلون            T4 korpusta HİÇ YOK
+   ✗ sat.202 ذوين             T4 korpusta HİÇ YOK
+   ✗ sat.222 أشياء            T4 korpusta HİÇ YOK
+   ✗ sat.223 أإاٱت            T4 korpusta HİÇ YOK
+   ✗ sat.224 أإاٱت            T4 korpusta HİÇ YOK
+   ✗ sat.230 اخر              T4 korpusta HİÇ YOK
+   ✗ sat.539 كَانَ            T2 YAZIM → korpustaki hâli: كانَ
+   ✗ sat.541 يَقُصُّ          T4 korpusta HİÇ YOK
+   ✗ sat.543 أَدْخِلُوٓا۟     T4 korpusta HİÇ YOK
+   ✗ sat.548 كُونُوا۟         T4 korpusta HİÇ YOK
+   ✗ sat.549 ٱتَّخَذُوا۟      T4 korpusta HİÇ YOK
+   ✗ sat.585 مسي              T4 korpusta HİÇ YOK
+── betikler/kavram_arac.py (14)
+   ✗ sat.46 نوح              T2 YAZIM → korpustaki hâli: نُوح
+   ✗ sat.46 ابر              T4 korpusta HİÇ YOK
+   ✗ sat.46 موسي             T4 korpusta HİÇ YOK
+   ✗ sat.46 فرعن             T4 korpusta HİÇ YOK
+   ✗ sat.46 ثمد              T4 korpusta HİÇ YOK
+   ✗ sat.46 لوط              T2 YAZIM → korpustaki hâli: لُوط
+   ✗ sat.46 ارسل             T4 korpusta HİÇ YOK
+   ✗ sat.47 قيم              T2 YAZIM → korpustaki hâli: قَيِّم
+   ✗ sat.47 ساع              T4 korpusta HİÇ YOK
+   ✗ sat.47 اخر              T4 korpusta HİÇ YOK
+   ✗ sat.48 ايي              T4 korpusta HİÇ YOK
+   ✗ sat.48 ءمن              T4 korpusta HİÇ YOK
+   ✗ sat.48 تقو              T4 korpusta HİÇ YOK
+   ✗ sat.48 امر              T4 korpusta HİÇ YOK
+── betikler/kavram_uzayi.py (4)
+   ✗ sat.23 الله             T2 YAZIM → korpustaki hâli: اللَّه
+   ✗ sat.59 الله             T2 YAZIM → korpustaki hâli: اللَّه
+   ✗ sat.59 امن              T4 korpusta HİÇ YOK
+   ✗ sat.60 ايي              T4 korpusta HİÇ YOK
+── betikler/keskin.py (3)
+   ✗ sat.42 اما              T4 korpusta HİÇ YOK
+   ✗ sat.42 فاما             T4 korpusta HİÇ YOK
+   ✗ sat.42 واما             T4 korpusta HİÇ YOK
+── betikler/keskin2.py (3)
+   ✗ sat.34 إما              T2 YAZIM → korpustaki hâli: إِمّا
+   ✗ sat.34 وإما             T4 korpusta HİÇ YOK
+   ✗ sat.34 فإما             T4 korpusta HİÇ YOK
+── betikler/kuran_akis.py (1)
+   ✗ sat.62 الله             T2 YAZIM → korpustaki hâli: اللَّه
+── betikler/metin_taban.py (1)
+   ✗ sat.29 بِّسْمِ          T2 YAZIM → korpustaki hâli: بسم
+── betikler/onarim/28_olgu_lemma.py (6)
+   ✗ sat.75 ثلج              T4 korpusta HİÇ YOK
+   ✗ sat.76 زتن              T4 korpusta HİÇ YOK
+   ✗ sat.91 روس              T4 korpusta HİÇ YOK
+   ✗ sat.92 ريح              T2 YAZIM → korpustaki hâli: رِيح
+   ✗ sat.93 زتن              T4 korpusta HİÇ YOK
+   ✗ sat.94 ثلج              T4 korpusta HİÇ YOK
+── betikler/onarim/30_lemma_kapanis.py (6)
+   ✗ sat.96 روس              T4 korpusta HİÇ YOK
+   ✗ sat.102 روس              T4 korpusta HİÇ YOK
+   ✗ sat.113 ريح              T2 YAZIM → korpustaki hâli: رِيح
+   ✗ sat.113 زتن              T4 korpusta HİÇ YOK
+   ✗ sat.114 روس              T4 korpusta HİÇ YOK
+   ✗ sat.115 ثلج              T4 korpusta HİÇ YOK
+── betikler/sicak_anlati.py (1)
+   ✗ sat.31 الا              T4 korpusta HİÇ YOK
+── betikler/tilavet_sentez.py (1)
+   ✗ sat.81 صضطظ             T4 korpusta HİÇ YOK
+── betikler/varlik_katalog.py (7)
+   ✗ sat.19 امن              T4 korpusta HİÇ YOK
+   ✗ sat.52 ثمود             T2 YAZIM → korpustaki hâli: ثَمُود
+   ✗ sat.59 جهنم             T2 YAZIM → korpustaki hâli: جَهَنَّم
+   ✗ sat.61 ارض              T4 korpusta HİÇ YOK
+   ✗ sat.80 عنكبوت           T2 YAZIM → korpustaki hâli: عَنكَبُوت
+   ✗ sat.81 ذباب             T2 YAZIM → korpustaki hâli: ذُباب
+   ✗ sat.106 امر              T4 korpusta HİÇ YOK
+── betikler/varlik_makinesi.py (16)
+   ✗ sat.48 نوح              T2 YAZIM → korpustaki hâli: نُوح
+   ✗ sat.48 ابر              T4 korpusta HİÇ YOK
+   ✗ sat.48 موسي             T4 korpusta HİÇ YOK
+   ✗ sat.48 فرعن             T4 korpusta HİÇ YOK
+   ✗ sat.48 ثمد              T4 korpusta HİÇ YOK
+   ✗ sat.48 لوط              T2 YAZIM → korpustaki hâli: لُوط
+   ✗ sat.48 ارسل             T4 korpusta HİÇ YOK
+   ✗ sat.49 قيم              T2 YAZIM → korpustaki hâli: قَيِّم
+   ✗ sat.49 ساع              T4 korpusta HİÇ YOK
+   ✗ sat.49 اخر              T4 korpusta HİÇ YOK
+   ✗ sat.50 ايي              T4 korpusta HİÇ YOK
+   ✗ sat.50 ءمن              T4 korpusta HİÇ YOK
+   ✗ sat.50 تقو              T4 korpusta HİÇ YOK
+   ✗ sat.50 امر              T4 korpusta HİÇ YOK
+   ✗ sat.183 موسى             T2 YAZIM → korpustaki hâli: مُوسَى
+   ✗ sat.184 ثمود             T2 YAZIM → korpustaki hâli: ثَمُود
+── notlar/denetim_okuma_sonu/kesif_evre0B/kesif04.py (4)
+   ✗ sat.5 أؤإئاوىيٱ        T4 korpusta HİÇ YOK
+   ✗ sat.5 اوىيٱ            T4 korpusta HİÇ YOK
+   ✗ sat.5 أؤإئاوىيٱء       T4 korpusta HİÇ YOK
+   ✗ sat.5 اويٱ             T4 korpusta HİÇ YOK
+── notlar/denetim_okuma_sonu/kesif_evre0B/kesif12.py (1)
+   ✗ sat.6 اوىيٱأإؤئء       T4 korpusta HİÇ YOK
+── notlar/denetim_okuma_sonu/kesif_evre0B/kesif13.py (1)
+   ✗ sat.5 اوىيٱأإؤئء       T4 korpusta HİÇ YOK
+── notlar/denetim_okuma_sonu/kesif_evre0B/kesif14.py (1)
+   ✗ sat.6 اوىيٱأإؤئء       T4 korpusta HİÇ YOK
+── notlar/denetim_okuma_sonu/kesif_evre0B/kesif15.py (3)
+   ✗ sat.5 ءأإؤئ            T4 korpusta HİÇ YOK
+   ✗ sat.5 اوىيٱ            T4 korpusta HİÇ YOK
+   ✗ sat.15 اوىي             T4 korpusta HİÇ YOK
+── notlar/denetim_okuma_sonu/kesif_evre0B/kesif21.py (1)
+   ✗ sat.8 أؤإئاوىيٱ        T4 korpusta HİÇ YOK
+── notlar/denetim_okuma_sonu/kesif_evre0B/ritim_aday.py (1)
+   ✗ sat.2 ءأإؤئ            T4 korpusta HİÇ YOK
+── notlar/kiraat/pilot37/betik/uret_B.py (65)
+   ✗ sat.39 نافع             T4 korpusta HİÇ YOK
+   ✗ sat.40 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.72 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.76 بِزِينَةِ        T4 korpusta HİÇ YOK
+   ✗ sat.78 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.82 ٱلْكَوَاكِبَ     T4 korpusta HİÇ YOK
+   ✗ sat.89 يَسْمَعُونَ      T4 korpusta HİÇ YOK
+   ✗ sat.91 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.92 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.92 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.92 حفص              T4 korpusta HİÇ YOK
+   ✗ sat.97 رويس             T4 korpusta HİÇ YOK
+   ✗ sat.100 عَجِبْتُ         T4 korpusta HİÇ YOK
+   ✗ sat.102 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.102 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.103 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.116 قالون            T4 korpusta HİÇ YOK
+   ✗ sat.117 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.129 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.133 البزي            T4 korpusta HİÇ YOK
+   ✗ sat.146 يُنزِفُونَ       T4 korpusta HİÇ YOK
+   ✗ sat.148 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.148 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.153 يُزِفُّونَ       T4 korpusta HİÇ YOK
+   ✗ sat.155 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.155 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.160 حفص              T4 korpusta HİÇ YOK
+   ✗ sat.165 تُرِى            T4 korpusta HİÇ YOK
+   ✗ sat.166 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.166 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.167 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.171 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.172 تقدم             T2 YAZIM → korpustaki hâli: تَقَدَّمَ
+   ✗ sat.175 ٱلْيَاسَ         T4 korpusta HİÇ YOK
+   ✗ sat.183 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.191 والياس           T4 korpusta HİÇ YOK
+   ✗ sat.194 ٱللَّهُ          T4 korpusta HİÇ YOK
+   ✗ sat.194 رَبُّكُمْ        T4 korpusta HİÇ YOK
+   ✗ sat.194 وَرَبُّ          T4 korpusta HİÇ YOK
+   ✗ sat.197 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.198 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+   ✗ sat.198 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.198 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.198 حفص              T4 korpusta HİÇ YOK
+   ✗ sat.204 نافع             T4 korpusta HİÇ YOK
+   ✗ sat.204 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+   ✗ sat.205 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.206 بذلك             T4 korpusta HİÇ YOK
+   ✗ sat.213 هؤلاء            T4 korpusta HİÇ YOK
+   ✗ sat.214 هؤلاء            T4 korpusta HİÇ YOK
+   ✗ sat.218 ٱصْطَفَى         T4 korpusta HİÇ YOK
+   ✗ sat.223 ٱصْطَفَى         T4 korpusta HİÇ YOK
+   ✗ sat.234 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+   ✗ sat.237 إِنِّىَ          T2 YAZIM → korpustaki hâli: إِنَى
+   ✗ sat.237 المدنيان         T4 korpusta HİÇ YOK
+   ✗ sat.238 أَنِّىَ          T2 YAZIM → korpustaki hâli: أَنَّى
+   ✗ sat.238 المدنيان         T4 korpusta HİÇ YOK
+   ✗ sat.239 سَتَجِدُنِىَ     T4 korpusta HİÇ YOK
+   ✗ sat.239 المدنيان         T4 korpusta HİÇ YOK
+   ✗ sat.248 سَيَهْدِينِى     T4 korpusta HİÇ YOK
+   ✗ sat.249 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+   ✗ sat.250 لَتُرْدِينِى     T4 korpusta HİÇ YOK
+   ✗ sat.251 ورش              T4 korpusta HİÇ YOK
+   ✗ sat.252 لَتُرْدِينِى     T4 korpusta HİÇ YOK
+   ✗ sat.253 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+── notlar/kiraat/pilot37/betik/yaz_A.py (39)
+   ✗ sat.60 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.63 بِزِينَةِ        T4 korpusta HİÇ YOK
+   ✗ sat.64 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.67 ٱلْكَوَاكِبَ     T4 korpusta HİÇ YOK
+   ✗ sat.69 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.72 يَسْمَعُونَ      T4 korpusta HİÇ YOK
+   ✗ sat.73 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.80 رويس             T4 korpusta HİÇ YOK
+   ✗ sat.83 عَجِبْتُ         T4 korpusta HİÇ YOK
+   ✗ sat.85 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.90 الموضعين         T4 korpusta HİÇ YOK
+   ✗ sat.105 الكسائي          T4 korpusta HİÇ YOK
+   ✗ sat.121 يُنزِفُونَ       T4 korpusta HİÇ YOK
+   ✗ sat.123 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.126 يُزِفُّونَ       T4 korpusta HİÇ YOK
+   ✗ sat.127 حمزة             T4 korpusta HİÇ YOK
+   ✗ sat.128 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.133 حفص              T4 korpusta HİÇ YOK
+   ✗ sat.136 تُرِى            T4 korpusta HİÇ YOK
+   ✗ sat.138 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.159 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.171 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.177 الباقون          T4 korpusta HİÇ YOK
+   ✗ sat.182 بذلك             T4 korpusta HİÇ YOK
+   ✗ sat.186 هؤلاء            T4 korpusta HİÇ YOK
+   ✗ sat.187 هؤلاء            T4 korpusta HİÇ YOK
+   ✗ sat.189 ٱصْطَفَى         T4 korpusta HİÇ YOK
+   ✗ sat.193 ٱصْطَفَى         T4 korpusta HİÇ YOK
+   ✗ sat.204 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+   ✗ sat.208 إِنِّىَ          T2 YAZIM → korpustaki hâli: إِنَى
+   ✗ sat.209 المدنيان         T4 korpusta HİÇ YOK
+   ✗ sat.213 أَنِّىَ          T2 YAZIM → korpustaki hâli: أَنَّى
+   ✗ sat.214 المدنيان         T4 korpusta HİÇ YOK
+   ✗ sat.218 سَتَجِدُنِىَ     T4 korpusta HİÇ YOK
+   ✗ sat.219 المدنيان         T4 korpusta HİÇ YOK
+   ✗ sat.223 سَيَهْدِينِى     T4 korpusta HİÇ YOK
+   ✗ sat.224 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+   ✗ sat.228 ورش              T4 korpusta HİÇ YOK
+   ✗ sat.231 يعقوب            T2 YAZIM → korpustaki hâli: يَعْقُوب
+
+(SALT-OKUR — hiçbir dosya değiştirilmedi.)

@@ -32,8 +32,9 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ARAPCA = lambda cp: 0x600 <= cp <= 0x6FF or 0x750 <= cp <= 0x77F
 
 def govde(s):
-    """muafiyet: alt çizgiden sonrasını at"""
-    return s.split('_')[0]
+    """muafiyet: alt çizgiden sonrasını ve sondaki rakam etiketini at
+    (ör. e4c_yayilim.py 'أمن4' = أمن kökü + IV. bab sayaç etiketi; 2026-12-08 onarımı)"""
+    return re.sub(r'[0-9\u0660-\u0669]+$', '', s.split('_')[0])
 
 # ---------- korpus referansı ----------
 def korpus_yukle():
@@ -56,9 +57,16 @@ KOKLER, PN_LEM, LEMLER = korpus_yukle()
 HARFSIZ = lambda s: re.sub(r'[^\u0621-\u064A]', '', s)
 
 # ham metinde aranan parçacıklar — kök envanterinde OLMAMASI normal
-EDAT_MUAF = {'أما','فأما','وأما','كلا','مائة','ين','قرى','مصب','ستو','أدرىك'}
-KOK_HARFSIZ = {HARFSIZ(k): k for k in KOKLER}
-LEM_HARFSIZ = {HARFSIZ(k): k for k in LEMLER}
+EDAT_MUAF = {'أما','فأما','وأما','كلا','مائة','ين','قرى','مصب','ستو','أدرىك',
+             # 'الذي': harekesiz karşılaştırma iskeleti (o11_mecrur_ilgi.py: N(LEM) == 'الذي');
+             # korpustaki REL lemması الَّذِي'nin 1468 tokeninin hepsi harekesiz hâlde buna iner.
+             # Gerekçe: notlar/denetim_okuma_sonu/rapor_anahtar_taban.md §2 (2026-12-08 onarımı)
+             'الذي'}
+# Sıralı kümeden kurulur: aynı harekesiz iskelete düşen birden çok korpus biçimi
+# varsa öneri hash tohumundan bağımsız olsun (ilk gelen kalır; ör. قيم → قَيِّم).
+KOK_HARFSIZ, LEM_HARFSIZ = {}, {}
+for _k in sorted(KOKLER): KOK_HARFSIZ.setdefault(HARFSIZ(_k), _k)
+for _k in sorted(LEMLER): LEM_HARFSIZ.setdefault(HARFSIZ(_k), _k)
 
 def denetle(s):
     g = govde(s)
@@ -99,11 +107,16 @@ def py_sabitleri(yol):
     """.py içindeki tırnak içi Arapça dizgiler"""
     try: src = open(yol, encoding='utf-8').read()
     except Exception: return []
+    satirlar = src.split('\n')
     out = []
     for m in re.finditer(r"['\"]((?:[^'\"\\\n]|\\.){1,40})['\"]", src):
         s = m.group(1)
         if any(ARAPCA(ord(c)) for c in s):
-            out.append((s, src[:m.start()].count('\n') + 1))
+            no = src[:m.start()].count('\n') + 1
+            # '#' ile başlayan yorum satırındaki dizgiler kod değildir, taranmaz
+            # (ör. p1_girdi.py sat. 47; 2026-12-08 onarımı). Eşleştirme aynen kalır.
+            if satirlar[no - 1].lstrip().startswith('#'): continue
+            out.append((s, no))
     return out
 
 rapor = defaultdict(list)
