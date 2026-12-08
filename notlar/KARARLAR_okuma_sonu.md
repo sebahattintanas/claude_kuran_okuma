@@ -1731,3 +1731,16 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **Q-16 T / E / K etiketi ve yöntem / içerik ayrımı:** (a) her alana `tasinabilirlik`; kavram ve uç alanlarına `yontem_sinif` + `icerik_sinif` (kod kitabında üç
       sütun, `deger_sinif` dahil; satır yalnız `kodkitabi_surum` taşır; `kuram_kaynagi` {`metin_ici`, `dis_arac`}) · (b) alan düzeyinde tek etiket · (c) etiket kontrol
       aşamasında. Örnek 59:20.
+
+96. **Tur 5 kartları — kuyruk "sabah 4" (yalıtım ve kör roller; Seviye 3, tek tek).**
+    - **(a) Q-18 okuyucu yalıtımı + okuyucu rol kartı (yeni üye) — kullanıcı: "(a) Yalıtılmış dizin + rol kartı".** Seçenekler: (a) okuyucu ajan depo dışında,
+      yalıtılmış dizinde yalnız paketle çalışır; okuyucu rol kartı yazılır (yeni üye); yalıtım denemesi (depo dosyasına erişim başarısız olmalı); izin listesi 7 dosya
+      (+ `ondolgu.jsonl` Q-27'ye göre), sûre sonunda paket 2 (konkordans, md. 94c); yalıtım 8 kör rolün hepsine · (b) depoda, gizlilik talimatla. Örnek 101:1–3.
+    - **(b) Q-29 kör ajanların bellek ve proje bağlamı (araç / usul) — kullanıcı: "(a) Belleksiz ayrı ortam, API".** Seçenekler: (a) kör ajanlar bellek ve proje bağlamı
+      olmadan ayrı ortamda; yol: API (`betikler/kor/kor_api.py`, kullanıcının bilgisayarında, kullanıcının anahtarıyla); her koşudan önce ortam doğrulama + kanarya;
+      `gonderilen_sha256` kayıtta · (a') aynı, gizli sohbet yolu · (b) bilinen sınır · (c) ortam kurulana kadar dur. Örnek 101:1–2. Q-31 (tekrar sayısı) bu yolla açıldı;
+      sonraki turda sorulur.
+    - **(c) Q-19 hakem görünürlüğü — kullanıcı: "(a) + dört şart".** Seçenekler: (a) hakem yalnız iki kodu, metni ve kod kitabını görür + dört şart: (1) uyum hakemden
+      önce, donmuş iki koddan; (2) `hakem_karar` + `hakem_kor: hayir` ayrı alan; (3) Okuma 1 karşılaştırması ve altın küme ham iki kodu kullanır, uzlaşılmış değer ikinci
+      kol; (4) çapa denetimi (yalnız betimleme, p yok); ayrıca 37'yi okuyan uzman meal 0/1/2 yargıcı olmaz · (a)+(d) gölge hakem ajan · (b) md. 85f olduğu gibi.
+      md. 85f değişmez. Örnek 2:177.

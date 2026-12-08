@@ -153,13 +153,13 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Ana okuma Kur'an'ın kendi yazımıyla yapılır; kontrol metniyle karşılaştırma için ayrı bir turda Kur'an'dan bir örneklem kontrol metniyle aynı sade yazımla yeniden okunur.
 - **Örnek (2:5):** أُو۟لَٰٓئِكَ — "İşte onlar"; ۟ (sıfır-müstatil) rasm izi Kur'an'ı ele verir; imlâî biçimde أولئك [MT2 A; MT3 §1].
 
-## Q-18 — Okuyucu yalıtımı + okuyucu rol kartı · Seviye 3 (yeni üye) — **pilotu engeller (K-3)**
+## Q-18 — Okuyucu yalıtımı + okuyucu rol kartı · Seviye 3 (yeni üye) — **pilotu engeller (K-3)** · **KARAR: md. 96a (kullanıcı: "(a) Yalıtılmış dizin + rol kartı")**
 - (a) Okuyucu ajan depo dışında, yalıtılmış dizinde yalnız paketle çalışır; okuyucu rol kartı yazılır (yeni üye); yalıtım denemesi: depo dosyasına erişim başarısız olmalı [DN3 K-3, (7)]; paketin içeriği izin listesi: 7 dosya, Q-27'ye göre 8 (`ondolgu.jsonl`), sûre sonunda ayrıca paket 2 (konkordans, Q-9) [DN4 §10-6; DN5; DB5; DNs B-3]; yalıtım 8 kör rolün hepsine (okuyucu A / B, gölge hakem, meal yargıcı, "hangi sûre?", Q-25, Q-26, `kacirilan`) [DN5; DNs B-1] · (b) Okuyucu depoda çalışır, gizlilik talimatla sağlanır (0.1 durumu; DN3: KARARLAR md. 85a, Okuma 1 kayıtları, `git log`, `sunum/` okunabilir) (yönetici önerisi: karşılaştırma için).
 - Eğilim: (a) (yönetici önerisi; DN3 "körlük ancak erişilemeyen ile sağlanır").
 - **Sade:** Okuyucu ajan projenin dosyalarını göremeyeceği ayrı bir yerde çalışır; görebildiği tek şey ona verilen paket olur.
 - **Örnek (101:1–3):** ٱلْقَارِعَةُ · مَا ٱلْقَارِعَةُ · وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ — "Kâria! Nedir Kâria? Kâria'nın ne olduğunu sana ne bildirdi?" Model bunu tanır; (a) tanımayı engellemez, depodaki eski kayıtlara erişimi engeller [DB2 B örneği].
 
-## Q-19 — Hakem görünürlüğü · Seviye 3
+## Q-19 — Hakem görünürlüğü · Seviye 3 · **KARAR: md. 96c (kullanıcı: "(a) + dört şart")**
 - (a) Hakem yalnız iki kodu, metni ve kod kitabını görür; hakem kararı ayrı alanda; uyum donmuş iki koddan hakemden önce [DN3 C-5; MA2 D] · (b) md. 85f olduğu gibi, görünürlük sınırı yazılmaz (0.1 durumu) (yönetici önerisi: karşılaştırma için) · (c) İlk okumada 37'yi okuyan uzman pilotta hakem olmaz → pilotta başka hakem [MA3 §5; **dayanağı MA4 §1'de geri çekildi**] · **(d) Pilotta 37'yi görmemiş kör bir gölge hakem ajan ayrışmaları ayrıca karara bağlar; karar yine dilbilimci önerisi + kullanıcı onayıyla; iki hakemin uyumu raporlanır — yeni ajan görevi, Seviye 3 (Q-18 ile birlikte)** [MA4 §1].
 - (a)'ya MA4'ün dört şartı: (1) uyum hakemden önce, donmuş iki koddan; (2) `hakem_karar` + `hakem_kor: hayir` ayrı alan; (3) Okuma 1 karşılaştırması ve altın küme **ham iki kodu** kullanır, uzlaşılmış değer yalnız ikinci kol; (4) çapa denetimi (yalnız betimleme, p yok): ayrışan birimlerde hakem kodunun ve iki okuyucu kodunun Okuma 1'e eşitlik oranları yan yana [MA4 §1]. Ayrıca: 37'yi okuyan uzman **meal 0/1/2 yargıcı olmaz** (yargı kendisi bir ölçümdür) [MA4 §1]. md. 85f değişmez.
 - Eğilim: **(a) + dört şart** [MA4 §1].
@@ -223,7 +223,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** Klasik tefsir bir ayete iki anlam veriyorsa, bilimle benzerlik yalnız birine göre kurulamaz; ya her biri ayrı yazılır ya da seçilmeyen görüş açıkça not edilir.
 - **Örnek (51:47):** مُوسِعُون — "güç / imkân sahibi" ya da "genişleten"; benzerlik yalnız ikincisine göre yazılmıştı [DN3 C-9; KZ2 C].
 
-## Q-29 — Kör ajanların bellek ve proje bağlamı · Seviye 3 (araç / usul) — **bütün kör rolleri engeller**
+## Q-29 — Kör ajanların bellek ve proje bağlamı · Seviye 3 (araç / usul) — **bütün kör rolleri engeller** · **KARAR: md. 96b (kullanıcı: "(a) Belleksiz ayrı ortam, API")**
 - Bulgu: dizin yalıtımı, harness'in ajana cwd'den bağımsız verdiği kullanıcı belleği anlık görüntüsünü ve proje belgelerini (oturum adları, okuma konumu) kapatmaz; "bu yol ancak belleksiz ve projesiz çalıştırmayla kapanır. Bu bir Seviye 3 araç kararıdır." [DN5 Y-3]. Kartta seçenek yazılmadı.
 - (a) Kör ajanlar bellek ve proje bağlamı olmadan, ayrı bir oturum / ortamda çalıştırılır (yönetici önerisi; DN5'in kapatma yolu); **koşudan önce ortam doğrulanır:** kör ajana bağlamındaki proje bilgisi sorulur, belleksiz ve projesiz olduğu sınanır [DNs (2)] · (b) Bilinen sınır olarak kaydedilir, `kaynagi_tanidi` ile ölçülür (yönetici önerisi) — **K bulgusunu kapatmaz**: proje notundan öğrenilen sûre kimliği ölçülemez [DNs (2)] · (c) Belleksiz ortam kurulana kadar kör roller (pilot dahil) çalıştırılmaz (yönetici önerisi).
 - Eğilim: (a) (yönetici önerisi; DN5 kapanış yolunu yalnız bu olarak yazdı).
