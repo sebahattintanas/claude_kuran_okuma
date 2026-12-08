@@ -1865,3 +1865,9 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     "desteklenmedi — kırılgan" etiketi alır; ayrıştırma kolları (K5–K7) tetiklemez; etiket hüküm değildir, paydaya girmez · (c) yalnız iskelet tetikler. Örnek 2:3 يُنفِقُونَ.
     Kriptolog eğilimi (b); matematikçi (b), şartlı. **Sonuç:** kapıya (§8.2) 8. koşul girer: D3c'nin iskelet izdüşümü (K1'in iki null kalibrasyonu; Kur'an metni okunmaz).
     Not: kart, sürüm 2'nin denetçi ve matematikçi incelemesi bitmeden soruldu (kullanıcı: "Devam edelim"); kart metni sürüm 1.1'de denetlenmiş (Y-2), md. 106 uyarlaması incelemede.
+
+108. **Aile 3 Aşama 1 Tur 2 — Kart 11, AÇIK-11 iki karşılaştırmanın birlikte okunması (Seviye 3; md. 106a karar kuralına ek şart; ön-kayıt sürüm 3, a0109cc6; denetim
+    `rapor_aile3_asama1_3.md`: Kart 11 gidebilir) — kullanıcı: "(c) Aynı ya da katı periyot".** Seçenekler: (a) yalnız iki p (md. 106a lafzı; P* yalnız raporlanır) · (b) iki p + aynı
+    periyot · (c) iki p ≤ 0,05 + iki null'un en belirgin periyotları aynı ya da biri ötekinin katı (ör. 7 / 14). Örnek 33:35, 91:1. Kartta söylenen sınırlar: yanlış alarm ≤ 0,05
+    yalnız iki karşılaştırmadan biri doğruysa (ikisi birlikte yanılırsa koruma kapıdır); ek şart ortak kör noktaları (komşu sözcük uyumu, kafiye) ayırmaz; (c) de 14 / 21 gibi
+    birbirinin katı olmayan iki katı kaçırabilir. Kriptolog (c); matematikçi (c), zayıf; denetçi tercihsiz. Uygulama: betikte `--kesisim kat_P`; kapı bu kuralla koşulur.
