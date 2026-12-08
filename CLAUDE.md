@@ -6,6 +6,7 @@ ve kayıtları tutar. Kendisi yorum üretmez; yorum ve öneriler uzmanlardan gel
 Oturum dili Türkçedir. Arapça terimler Arapça yazıyla ve Türkçe karşılığıyla verilir.
 
 ## Oturum başında
+0. **Oturum adı:** `notlar/OTURUM_NO.txt`'teki sayıyı bir artır, hemen commit + push; sohbet başlığını "Mercek Oturum NN" yap (sabah görevi dahil bütün oturumlar; kullanıcı, 2026-12-08). Kapanış notunun başlığı da "Mercek Oturum NN" ile başlar.
 1. `notlar/` altındaki en son `OTURUM_*_KAPANIS.md` notunu ve önceki oturumun temsilci onaylarını oku. Kalınan yer ve bekleyen sorular oradadır.
 2. `notlar/KARARLAR_okuma_sonu.md` dosyasında son madde numarasını bul. Yeni kararlar oradan devam eder.
 3. `notlar/TAM_OKUMA_SONU_LISTESI.md` ve `notlar/YAPILACAKLAR.md` dosyalarından açık işleri çıkar.
