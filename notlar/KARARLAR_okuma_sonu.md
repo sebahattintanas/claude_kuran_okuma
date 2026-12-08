@@ -1898,3 +1898,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     ulaşmak çok zordur ve K6'nın "ayırt edilemedi" sonucu açıklama kanıtı sayılmaz (§9.2). Kafiyeyi yerinde tutup gücü artıran K6-BC (Besag–Clifford MCMC) seçenek değildi; istenirse ayrı kart.
     **Sonuç (yönetici):** geri çekilme kuralı (K7 listesi yoksa K5 + K6) ve K6 kol kapısı (D3v; düşerse yalnız K6 düşer) ön-kayda girer; dondurmadan önce denetim rapor 5 Z-4 (D3v kısa ayet
     rejimi tohum akışı) düzeltilir.
+
+112. **Aile 3 Aşama 1 Tur 4 — Kart 8 ve Kart 12 (ön-kayıt sürüm 3.4, 8b9951b4; denetim `rapor_aile3_asama1_6.md`: Kart 8 gidebilir, Kart 12 Z-7 Sade düzeltmesiyle — soruda
+    düzeltilmiş Sade kullanıldı; matematikçi kart 6; AskUserQuestion, iki ayrı soru).**
+    - **(a) Kart 8, AÇIK-5 ham kol (Seviye 3) — kullanıcı: "(a) Koşulmasın".** Seçenekler: (a) ham kol (K3) koşulmaz; "kırılgan" etiketini yalnız K1 iskelet ve K2 dişli tetikler
+      (md. 107) · (b) koşulur, kırılgan tetikler · (c) koşulur, yalnız betimleme (md. 107 parantezi lafzı; ana kolla aynı tohumlar). Örnek yok. Kriptolog ve matematikçi (a); denetçi
+      tercihsiz. Matematikçi bulgusu kartta söylendi: ayrı tohumla sınırdaki sonuçta etiketi tohum şansı (%8–37) belirlerdi.
+    - **(b) Kart 12, AÇIK-12 kapı ölçütü (iii) (Seviye 3; md. 109 kaydının "kapıdan önce sorulur" sorusu) — kullanıcı: "(c) Yalnız raporlansın".** Seçenekler: (a) 0,179 aynen ·
+      (b) 0,5 ("aranırken bulundu"; çok periyotlu kaymada güvencesi tutmaz, ilkeden ≈ 0,64 çıkar — denetçi Ö-15) · (c) (iii) hesaplanır ve raporlanır, kapıyı düşürmez; kapı kararı
+      (i) + (ii) (+ koşulamayan tekrar kuralı V-7). Kriptolog (a) zayıf; matematikçi (a), ikinci tercih (c); denetçi tercihsiz. **Kayıtta açık bedel (kartta söylendi):** 500
+      denemeyle (i) küçük kaymaları göremez; kesişimin gerçek yanlış alarmı ≈ 0,096'ya kadar kapıda görünmeyebilir (0,065'te yakalama ≈ %18, 0,07'de ≈ %32, 0,085'te ≈ %79).
+      Sonuç raporuna girecek cümle (ön-kayıt Kart 12 (c)): "Kapı ortak yanlılığı karar ölçütü olarak sınamadı; yanlış alarm ≈ 0,096'ya kadar kapıda görünmeyebilir." Aynı kural
+      K6 kol kapısında (md. 111) da geçerli. V-8 betimlemesi (iii) eşiği aşıldığında yazılır.
