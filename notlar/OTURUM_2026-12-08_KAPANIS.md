@@ -7,7 +7,8 @@ Bu oturum **21** (önceki 20 kapanış notu sayıldı); sıradaki **22**.
 
 Önceki kapanış: `notlar/OTURUM_2026-12-07_3_KAPANIS.md` (Ek 1, Ek 2). Bu oturumun ilk kısmı oradadır (md. 75–86).
 **İş bölümü (kullanıcı, 2026-12-08: "sabah kararları hep o oturum ve demında olmalı"; "biz buradan kendi gündemimize devam edeceğiz"):** bu oturum karar sormadı,
-karar adaylarını `notlar/KUYRUK_okuma2.md`'ye yazdı. KARARLAR'a bu oturumun yeni maddesi yok; md. 87–90 sabah oturumunundur. Sıradaki madde: dosyadan bak (≥ 91).
+karar adaylarını `notlar/KUYRUK_okuma2.md`'ye yazdı. md. 87–90 sabah oturumunundur. Bu oturumun tek maddesi **md. 91** (oturum adı; sabah = Okuma 2 karar hattı;
+**kripto hattının kararları o oturumda doğrudan sorulur**, kullanıcı: "kripto için cevabım a"). Sıradaki madde: **92** (yazmadan önce `git pull` ile denetle).
 Temsilci onayı: bu oturumun bu kısmında verilmedi.
 
 ## Yapılan
@@ -40,3 +41,6 @@ Temsilci onayı: bu oturumun bu kısmında verilmedi.
 ## Yeni oturum için (Mercek Oturum 22)
 `notlar/OTURUM_NO.txt`'i 22 yap, commit + push, sohbet başlığını "Mercek Oturum 22" yap. Sonra bu not, `notlar/KUYRUK_okuma2.md` başı (sabah sırası),
 `notlar/ONKAYIT_okuma2_sema_taslak.md` §5, §8, §11. Sabah oturumu açıksa kararlar orada; bu hattaki iş: bekleyenler 2–4.
+Kullanıcı yeni oturumda ayrıca **kriptolog hattına** dönecek: Aile 3 Aşama 1 ön-kaydı (yalnız T3, md. 78; `notlar/AILE3_ASAMA0_rapor.md`, md. 71–79,
+`notlar/OTURUM_2026-12-07_2_KAPANIS.md`, `notlar/OTURUM_2026-12-07_3_KAPANIS.md`); K-4 / K-5 ertelendi; ELS açılmadı. Bu hattın kararları o oturumda sorulur (md. 91c).
+Ön-kayıt kotası: açık ön-kayıt en çok 2 (Okuma 2 şeması 1).

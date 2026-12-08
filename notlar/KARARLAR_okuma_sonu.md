@@ -1673,3 +1673,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       `aile3_taban.rasm2_tokenlar` uzunluğuyla ayet ayet eşit (ana ve dişli kolda EVET); üretim betiği bu eşitliği her koşuda denetler. Sabit kurallar (taslak §2):
       vakıf / sekte / ۞ ۩ / imâle-işmâm-teshîl işaretleri ve BOM 0; şeddeli harf 1; mukattaa yazıldığı kadar; ص üstü / altı sîn ve iklâb mîmi harf eklemez.
       Harf kimliği (`bits`, `ebced`) metindeki yazılı harften alınır. Eski tanım `harf_ham` adıyla kalır.
+
+## 2026-12-08 — Mercek Oturum 21 (iş bölümü ve oturum adı)
+
+91. **Oturum hatları ve kararların yeri (Seviye 3, usul).**
+    - **(a) Oturum adı — kullanıcı: "bu başlıkta açacağımız tüm oturumlara tek bir isim ve devamı verelim, başlıklar kafa karıştırıcı oluyor".** Uygulama (yönetici):
+      bütün oturumlar "Mercek Oturum NN"; NN `notlar/OTURUM_NO.txt`'ten (oturum başında artırılır, hemen commit + push); CLAUDE.md "Oturum başında" adım 0; eski
+      sohbetler için önerilen ad "Mercek Arşiv · tarih · konu" (kullanıcı elle değiştirir).
+    - **(b) Sabah hattı — kullanıcı: "sabah kararlarına bir şey yazmayacağım o 2. okumanın ana sohbeti eğer dolarsa yeni oturuma geçeceğim o sohbette kendine numara verecek".**
+      Sabah oturumu Okuma 2'nin ana karar hattıdır; Okuma 2 kararları orada sorulur (md. 85h iş bölümü sürer).
+    - **(c) Kripto hattının kararları — kullanıcı: "kripto için cevabım a".** Seçenekler: (a) kriptolog hattının (Aile 3 Aşama 1 ön-kaydı, K-4 / K-5, ELS) kararları o
+      oturumda doğrudan kullanıcıya sorulur · (b) kuyruğa yazılır, sabah oturumu sorar. Yönetici eğilimi (a). Önlem: iki hat aynı dosyaya yazdığı için her KARARLAR
+      yazımından önce `git pull`, ardından madde numarası yeniden denetlenir (md. 86/87 çakışması dersi).
