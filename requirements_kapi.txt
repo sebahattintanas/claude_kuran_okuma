@@ -1,5 +1,5 @@
 # Aile 3 Aşama 1 kapı dosyası (betikler/aile3_t3_kapi.py, kapi-2) için ortam — ön-kayıt §12, KARARLAR md. 120.
-# Python 3.13.18 (uv ile: `uv python install 3.13.18`; python.org'da Windows kurucusu yok). Ayrı sanal ortam: .venv-kapi
+# Python 3.13.18 (uv ile: `uv python install 3.13.18`; python.org'da Windows kurucusu yok). Ayrı sanal ortam DEPO DIŞINDA: $HOME\kapi-venv (depo içi venv körlük kancasına takılır)
 # Kapı dosyası ve yüklediği betikler (aile3_t14_guc.py; öz-sınamada aile3_t3.py sürüm 3.2 ve mt_sentetik.py) standart kitaplık dışında
 # yalnız numpy ve scipy içe aktarır. Sürümler katı denetlenir (kapı dosyası tutmazsa DURUR). requirements.txt (numpy 2.5.5) kapıya UYGULANMAZ.
 numpy==2.5.3

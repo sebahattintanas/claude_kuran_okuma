@@ -1974,3 +1974,7 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 123. **Kart 21, K6'da üç harfli ilk ayet (Seviye 2; kriptoloğun sorusu (ii)) — kullanıcı: "(a) Gözlenen hâliyle kalsın".** "İlk iki sembol" ve "son iki harf sabit" kuralları birlikte
     üç harfin hepsini sabitlediğinde ayet karşılaştırma metninde gözlenen hâliyle kalır; ön-kayıtta açıkça "değişmez" diye yazılır ve etkilenen sûreler (ör. 2:1 الٓمٓ) listelenir
     (liste yalnız harf sayısıyla, kriptolog; Kur'an kipi işi). Seçenekler: (a) gözlenen hâliyle · (b) ikinci ayetle tek parça · (c) önce kural önerisi. Yönetici (a).
+
+124. **Kart 22, kapı ile Kur'an koşusunun platformu (Seviye 2; ön-kayıt 4.3 §17 ön şart 15) — kullanıcı: "(a) Aynı platform (Windows)".** Kur'an koşusu da kapı koşusunun
+    yapıldığı Windows makinesinde, aynı Python 3.13.18 / numpy 2.5.3 / scipy 1.18.1 ortamıyla yapılır; çapraz duman parmak izi eşitliği tek başına yetmez (denetim KAPI-2 Z-5).
+    Seçenekler: (a) aynı platform · (b) çapraz parmak izi yeter (eşitse bulut / Linux da olur) · (c) dondurma kartında karar. Yönetici (a). Ön şart 15 kapandı (ön-kayıt 4.3.1).
