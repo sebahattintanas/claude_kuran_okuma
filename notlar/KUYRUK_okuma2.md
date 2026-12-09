@@ -296,7 +296,7 @@ Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Bey
 ---
 ## Mercek Oturum 26 ekleri (şema taslağı 1.1.1 denetiminden; `rapor_okuma2_taslak11.md`, `_2.md` GEÇER)
 
-## Q-36 — Kör rol sayısı 8 → 7 (gölge hakem yok) · Seviye 2 (teyit) · taslak §12-1, denetim Ö-2
+## Q-36 — Kör rol sayısı 8 → 7 (gölge hakem yok) · Seviye 2 (teyit) · taslak §12-1, denetim Ö-2 · **KARAR: md. 125a (kullanıcı: "(a)")**
 - Bulgu: md. 96a "8 kör rolün hepsine" der; o sayım gölge hakemi de sayıyordu (Q-18 (a) listesi). md. 96c'de gölge hakem (d) seçilmedi → kalan kör roller 7: okuyucu A, okuyucu B, meal yargıcı, "hangi sûre?", Q-25 i'râb tahlilcisi, Q-26 tetik kurucu, `kacirilan`.
 - (a) 7 rol; taslaktaki "8 rol" ifadeleri 7'ye düzeltilir (§5 Y-3, §8) · (b) 8 kalsın: gölge hakem ileride açılabilsin diye yalıtım ortamı yine 8 rol için kurulur · (c) önce rol listesi ayrıca gözden geçirilsin (yönetici önerisi seçenekler).
 - Eğilim (yönetici, denetçi): (a).
@@ -305,7 +305,7 @@ Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Bey
 
 ## Q-37 — Eksik değer tanımlarının kural özetine girişi · Seviye 2 (teyit) · taslak §12-3 · **kural özeti son sürümüyle birlikte sorulur** (yönetici önerisi; şimdi sorulmaz)
 
-## Q-38 — en-Neşr kıraat doğrulamasının sırası ve i'râb altın kümesi · Seviye 3 (dış kaynak sırası) · taslak §11, denetim Ö-8
+## Q-38 — en-Neşr kıraat doğrulamasının sırası ve i'râb altın kümesi · Seviye 3 (dış kaynak sırası) · taslak §11, denetim Ö-8 · **KARAR: md. 125b (kullanıcı: "(a)")**
 - Bulgu: md. 105b–c "kıraat notu (en-Neşr) doğrulanacak" der; md. 101c altın kümenin SHA'sı kör tahlilden önce donar. Sıra kararda yok. en-Neşr PDF'i kullanıcıdan bekleniyor (md. 87b).
 - (a) Altın küme şimdi (Hafs i'râbıyla) donar; kıraat notları en-Neşr gelince ayrı katmanda doğrulanır, altın değerleri değiştirmez · (b) en-Neşr gelene kadar altın küme donmaz; önce doğrulama · (c) kıraat notu taşıyan 4 teyit kaydı (11:71:9, 10:61:34, 10:61:38, 58:7:30) altın kümeden çıkarılır, kalan donar (yönetici önerisi seçenekler).
 - Eğilim (yönetici): (a) — altın küme Hafs okuyuşunun i'râbıdır; başka kıraatin ref'i Hafs'taki nasbı değiştirmez; (b) Q-25 kör tahlilini ve pilotu dış kaynağa bağlar.

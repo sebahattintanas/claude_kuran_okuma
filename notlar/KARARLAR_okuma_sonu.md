@@ -1978,3 +1978,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
 124. **Kart 22, kapı ile Kur'an koşusunun platformu (Seviye 2; ön-kayıt 4.3 §17 ön şart 15) — kullanıcı: "(a) Aynı platform (Windows)".** Kur'an koşusu da kapı koşusunun
     yapıldığı Windows makinesinde, aynı Python 3.13.18 / numpy 2.5.3 / scipy 1.18.1 ortamıyla yapılır; çapraz duman parmak izi eşitliği tek başına yetmez (denetim KAPI-2 Z-5).
     Seçenekler: (a) aynı platform · (b) çapraz parmak izi yeter (eşitse bulut / Linux da olur) · (c) dondurma kartında karar. Yönetici (a). Ön şart 15 kapandı (ön-kayıt 4.3.1).
+## 2026-12-09 — Mercek Oturum 26 (sabah hattı): şema taslağı 1.1.1 denetiminden iki soru (`notlar/KUYRUK_okuma2.md` Q-36, Q-38; md. 124 aynı saatte kripto hattında yazıldığı için bu madde 125; denetim `rapor_okuma2_taslak11.md` Ö-2, Ö-8)
+
+125. **Sabah kartları (düz metinle soruldu; kullanıcı tek satırda yanıtladı) — kullanıcı: "Q-36 (a), Q-38 (a)".**
+    - **(a) Q-36 kör rol sayısı (Seviye 2, teyit) — kullanıcı: "(a)".** Seçenekler: (a) 7 rol; taslaktaki "8" ifadeleri 7'ye düzeltilir · (b) 8 kalsın (gölge hakem ileride
+      açılabilsin diye yalıtım 8 rol için kurulur) · (c) önce rol listesi ayrıca gözden geçirilsin. Yönetici ve denetçi (a). Gerekçe: md. 96a'daki "8" gölge hakemi sayıyordu; md. 96c'de
+      (d) seçilmedi. Kör roller: okuyucu A, okuyucu B, meal yargıcı, "hangi sûre?", Q-25 kör tahlilci, Q-26 tetik kurucu, `kacirilan`. md. 96a'yı yalnız sayıda netleştirir.
+    - **(b) Q-38 en-Neşr doğrulamasının sırası (Seviye 3, dış kaynak sırası) — kullanıcı: "(a)".** Seçenekler: (a) altın küme şimdi Hafs i'râbıyla donar; kıraat notları
+      (md. 105b–c) en-Neşr gelince ayrı katmanda doğrulanır, altın değerleri değiştirmez · (b) en-Neşr gelene kadar altın küme donmaz · (c) kıraat notlu 4 teyit kaydı
+      (11:71:9, 10:61:34, 10:61:38, 58:7:30) altın kümeden çıkar, kalanı donar. Yönetici (a). Örnek 11:71 يَعْقُوبَ (Hafs fetha; bazı kıraatlerde ref', doğrulanmadı).
+      md. 101c'deki "altın küme sürümü okumadan önce donar" adımını en-Neşr'e bağlamaz.

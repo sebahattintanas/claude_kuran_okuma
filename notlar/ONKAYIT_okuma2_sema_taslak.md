@@ -1,6 +1,6 @@
 # ÖN-KAYIT TASLAĞI — Okuma 2 kayıt şeması (Evre 1)
 
-**Durum: TASLAK 1.1.1 — DONDURULMADI; md. 92–105 işlendi; Q-27 açık; dondurma Seviye 3.** 2026-12-09 (1.0: 2026-12-08; 1.1.1: denetim `notlar/denetim_okuma_sonu/rapor_okuma2_taslak11.md` Z-1…Z-4, Ö-1…Ö-10). 0.4 (e5e5f67) + denetçi son kontrolü (`okuma2_tur5/denetci_son.md` = DNs: "1.0'a hazır, kararlar beklenir"). Önceki: denetçi yeniden denetimi (`okuma2_tur4/denetci_yeniden.md` = DNy), tur 5 (DN5, KR5, DB5). Bağlayıcı: md. 83–89, 92–105.
+**Durum: TASLAK 1.1.2 — DONDURULMADI; md. 92–105 ve 125 işlendi; Q-27 açık; dondurma Seviye 3.** 2026-12-09 (1.0: 2026-12-08; 1.1.1: denetim `notlar/denetim_okuma_sonu/rapor_okuma2_taslak11.md` Z-1…Z-4, Ö-1…Ö-10). 0.4 (e5e5f67) + denetçi son kontrolü (`okuma2_tur5/denetci_son.md` = DNs: "1.0'a hazır, kararlar beklenir"). Önceki: denetçi yeniden denetimi (`okuma2_tur4/denetci_yeniden.md` = DNy), tur 5 (DN5, KR5, DB5). Bağlayıcı: md. 83–89, 92–105.
 Kullanıcı kararları (md. 92–105) metne işlendi; her değişen cümlenin sonunda "(md. N)" atfı vardır. Açık kalan tek kuyruk maddesi Q-27'dir ("Q-27 bekliyor (Q-26 koşusu sonrası)"); kuyruk `notlar/KUYRUK_okuma2.md`. İşlemesi tek anlamlı olmayan yerler §12'dedir. Kartlarda olmayan her şey "(yönetici önerisi)" etiketlidir.
 Kaynak kısaltmaları (`notlar/ekip_masasi/okuma2_tur{2,3}/`): DB = dilbilimci, KR = kriptolog, MA = matematikçi, KZ = kozmolog, MT = metin tarihçi,
 KD = korpus dilbilimci, DN = denetçi; rakam tur no (`okuma2_tur{2,3,4,5}/`; DB3 §2 = dilbilimci tur 3, bölüm 2).
@@ -207,9 +207,8 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 - **K-2 — adres yok:** şablon ve dosya adları adres taşımaz; s:a:k eşlemesi okuma sonrası betikle (§1).
 - **K-3 — erişilemezlik:** okuyucu ajan depo dışında, yalıtılmış dizinde **yalnız paketle** çalışır; körlük "gösterilmeyen" ile değil "erişilemeyen" ile sağlanır;
   yalıtım denemesi zorunlu (DN3 K-3). Q-18'de kullanıcı: "(a) Yalıtılmış dizin + rol kartı" — okuyucu rol kartı yazılır (yeni üye); yalıtım denemesi: depo dosyasına
-  erişim başarısız olmalı; yalıtım 8 kör rolün hepsine (md. 96a). Seçilmedi: (b) depoda, gizlilik talimatla (md. 96a).
-- **Y-3 — yalıtım bütün kör rollere** (DNy Y-3; DN5; DNs B-1; md. 96a): 8 rol, rol başına izin listesi — okuyucu A ve B: paket 1 (+ paket 2) · gölge hakem (Q-19 d; md. 96c'de (d) seçilmedi → §12-1): metin, iki kod, kod
-  kitabı · "hangi sûre?" sınaması: yalnız `kural_ozeti.md` · Q-25 kör tahlil (md. 101c): metin + `morph_opak`, tarama etiketi yok · Q-26 yeniden kurma (md. 98c): sınıf ölçütü + sıklıksız lemma
+  erişim başarısız olmalı; yalıtım 7 kör rolün hepsine (md. 96a; sayı md. 125a). Seçilmedi: (b) depoda, gizlilik talimatla (md. 96a).
+- **Y-3 — yalıtım bütün kör rollere** (DNy Y-3; DN5; DNs B-1; md. 96a): 7 rol (md. 125a; gölge hakem yok, md. 96c), rol başına izin listesi — okuyucu A ve B: paket 1 (+ paket 2) · "hangi sûre?" sınaması: yalnız `kural_ozeti.md` · Q-25 kör tahlil (md. 101c): metin + `morph_opak`, tarama etiketi yok · Q-26 yeniden kurma (md. 98c): sınıf ölçütü + sıklıksız lemma
   listesi · `kacirilan` sınaması: **denetçiden yeni yalıtılmış ajana geçer** (denetçi 37'yi gördü; DN5); izin listesi: karışık örneklemin opak `metin.jsonl` satırları + donmuş
   sınıf ölçütü; morph ve tetik listesi yok, kanarya var (DNs (5)-6) · **meal 0/1/2 yargıcı** (MA4 §1 "kör olur"): Arapça metin + kaynak etiketsiz iki meal + 0/1/2 ölçütü (DNs B-1). **Yasak yollar:** depo kökü
   bütünüyle (özellikle `notlar/` — KARARLAR, `ekip_masasi/`, `kiraat/pilot37/` —, `tablolar/`, `ciktilar/`, `veri/`, `betikler/`, `sunum/`, `.git/`, `.claude/`) ve uzak depo
@@ -311,7 +310,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 | altın küme isabeti | duyarlılık, yanlış alarm | okuma bitmeden koşmaz |
 | `anlam_no` raporu | açılış denetimi, sayısı, `tetik_gecerli` tutarlılığı | kural dışı açılış 0 |
 | örnek denetimi | kod kitabı + özet örnekleri | örnekler pilot dışı; kural kaynağı iç sürümde %100 (DN4) |
-| yalıtım denemesi | 8 rol (sayı → §12-1: gölge hakem seçilmedi, md. 96c), kanarya dizgesi | kanarya hiçbir rolün çıktısında yok; depo ve uzak depo erişimi başarısız (DN5) |
+| yalıtım denemesi | 7 rol (md. 125a), kanarya dizgesi | kanarya hiçbir rolün çıktısında yok; depo ve uzak depo erişimi başarısız (DN5) |
 | sızıntı enjeksiyon testi (`okuma2_girdi.py --enjeksiyon`) | 11 tür, tür başına ≥ 4 (DN5); NFD türü `LEM:` sütunu dışında (DNs B-2) | duyarlılık %100 tür başına; temiz pakette yanlış alarm 0; iki koşu aynı SHA (DN4) |
 | `kural_ozeti_denetim.py` | 37 taraması | `\b37:\d+`, sûre adı varyantları, yalnız 37'de geçen düşük sıklıklı lemmalar, 37'ye özgü özel adlar, 37'nin ≥ 4 sözcük n-gramları; listeler okumadan önce betikle donar; isabet 0 ya da gerekçeli; listeleri denetçi üretir, çıktı okuyuculara verilmez (DN4; DNy (6)-10) |
 `morph_sha` üreticisi: `metin_taban.py`'de morph işlevi yok (DN3 (3)) → girdi betiği üretir (yönetici önerisi). `rasm_kaynakli`, `add_farki`: kaynak yok, değer sabit
@@ -382,6 +381,8 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 13. Ö-9: §0 "dış sözlük / tefsir ikincildir" cümlesi md. 97b kalıp araçlarına bağlandı.
 14. Ö-10: 1.1 satırına Q-12 (md. 98b) atfı; Z-1 / Z-3 / Z-4 bu satırda.
 
+- **1.1.2 (2026-12-09, Mercek Oturum 26):** md. 125a — kör rol sayısı 7 (§5 Y-3 iki yer, §8 yalıtım denemesi; gölge hakem izin listesi satırı Y-3'ten çıktı), §12-1 kapandı; md. 125b — §11 altın küme maddesindeki sıra sorusu karara bağlandı.
+
 ## 10. Tur 4, tur 5 ve son kontrol sonucu
 0.2 §10 maddeleri 0.3'te, DNy'nin karar beklemeyen 1–10 maddesi 0.4'te, DNs'nin karar beklemeyen 1–8 maddesi 1.0'da kapandı. DNs (5)-9 (anahtar tabanı, kozmolog yanıtı) §11'de.
 
@@ -395,7 +396,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 3. Q-12 🜂 tetik listesinin dondurulması — Seviye 3, kullanıcının açık sözüyle (md. 98b: "dondurma ayrıca Seviye 3"); Q-26 diff'i kullanıcıya gösterilerek (kuyruk sabah sırası: "Q-26 koşusu (37'yi görmemiş ajan) yapılır ve Q-12 listesi donar → Q-27 sorulur").
 4. Q-27 kararı (Seviye 3): Q-26 koşu sonucundan ve Q-12 listesi donduktan sonra sorulur (md. 98c; DNs B-4); 8. paket dosyası ve `ondolgu.jsonl` şeması buna bağlı (§5).
 5. Altın küme (md. 101c): kör yeniden tahlil (60 `kesin` + 60 `dogru`, tohum `[2026, 12, 8, 3, 1]`, 1. maddenin ortamında); hata çıkarsa Seviye 3 `morph_duzeltme`; altın küme sürümü (SHA) md. 104b–c / 105 düzeltmelerinden sonra (281 kayıtlık durumdan), okumadan önce donar.
-   **Soru (yönetici önerisi; sıra kararda yok — Ö-8):** md. 105b–c "kıraat notu (en-Neşr) doğrulanacak" der; teyit kayıtları (11:71:9, 10:61:34, 10:61:38, 58:7:30) altın küme sürümüne girecekse bu doğrulama (dış kaynak, Seviye 3) altın SHA'sından önce mi sonra mı yapılır?
+   **Sıra (md. 125b, kullanıcı: "(a)"):** altın küme şimdi Hafs i'râbıyla donar; md. 105b–c kıraat notları en-Neşr gelince ayrı katmanda doğrulanır, altın değerleri değiştirmez. Seçilmedi: (b) en-Neşr'i bekle, (c) 4 teyit kaydını çıkar.
 6. Kural özeti — dilbilimci yazar; son sürüm Q kararlarından sonra (DN4 §10-7; DB4 §2); md. 103a (Q-32: tek örnek 72:1, md. 55q / 55h çıkar) ve md. 103b (Q-33 eksik değer kuralları) ile; denetçi `kural_ozeti_denetim.py` + kör "hangi sûre?" sınaması.
 7. Okuyucu rol kartı (yeni üye; md. 96a).
 8. Kozmolog yanıtı — KR4'ün "K2 alt değeri, `dis_arac` etiketli konum sınıfı" önerisine (DNy (6)-11).
@@ -410,9 +411,9 @@ seçildi (md. 93b): 246 düzeltme okuyucuya açılmaz, i'râb taraması gizli al
 değişikliğidir (DNs (3); md. 101c). md. 104b–c ve 105a–b ile 5 kayıt eklendi: 276 → 281 (md. 105; `_meta.ek_md105`; betik `betikler/onarim_md105/irab_tartismali_uygula.py`; önceki 276 kayıt değişmedi; 4 teyit `_meta.teyit_md105`'te, düzeltme kaydı değil).
 
 ## 12. İşleme belirsizlikleri (1.1; 1.1.1'de güncellendi)
-1. **Gölge hakem rolü (§5 Y-3, §8 yalıtım denemesi).** Rol sayısı 7 (gölge hakem seçilmedi, md. 96c); kullanıcıya bilgi / teyit. md. 96a'daki "8" kartın o anki sayımıydı
+1. **Gölge hakem rolü (§5 Y-3, §8 yalıtım denemesi) — kapandı (1.1.2, md. 125a: kullanıcı "(a)").** Rol sayısı 7 (gölge hakem seçilmedi, md. 96c); kullanıcıya bilgi / teyit. md. 96a'daki "8" kartın o anki sayımıydı
    (kuyruk Q-18 (a) listesi gölge hakemi sayar); kalan kör roller: okuyucu A, okuyucu B, meal yargıcı, "hangi sûre?", Q-25, Q-26, `kacirilan` (denetim Ö-2). Metindeki "8 rol"
-   sayıları değiştirilmedi, yalnız işaretlendi (§5 Y-3, §8); kullanıcı teyidinden sonra düzeltilir.
+   sayıları 1.1.2'de 7 olarak düzeltildi (§5 Y-3, §8).
 2. **T / E / K sütunları (§2) — kapandı (1.1.1, Ö-1).** md. 95 + kuyruk Q-16 (KD4 §10-4): üç sütun = `yontem_sinif` + `icerik_sinif` + `deger_sinif`; `tasinabilirlik`
    her alan girişinde ayrı. §2 "üç sütunla" olarak düzeltildi.
 3. **Eksik değer tanımlarının metni (§4, §5 C-4).** Tanımlar (DLKO İÇ EK B) seçilen (a)'nın içeriği olarak kaynak etiketiyle §4'e işlendi (1.1.1, Ö-3). Kural özetine bu
