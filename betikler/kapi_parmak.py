@@ -9,7 +9,7 @@ Referans komutları:
 Çıkış kodu: 0 = bulunan her dosya referansla eşit; 1 = fark var; 2 = hiç dosya yok.
 
   python betikler/kapi_parmak.py --dosyalar
-kapı-2 ve okuduğu / öz-sınamada yüklediği 7 dosyanın SHA256'sını beklenenle karşılaştırır (Windows satır sonu denetimi; kılavuz 1.2).
+kapı-2 ve okuduğu / öz-sınamada yüklediği 7 dosyanın SHA256'sını beklenenle karşılaştırır (Windows satır sonu denetimi; kılavuz 1.4).
 Çıkış kodu 0 = hepsi eşit.
 """
 import hashlib, json, os, sys
@@ -41,7 +41,7 @@ def dosya_denetimi():
         ok = sha == ref
         fark += not ok
         print(f"{'EŞİT ' if ok else 'FARKLI'} {rel}")
-    print("SONUÇ:", "7 dosyanın hepsi eşit" if fark == 0 else f"{fark} dosya FARKLI — kılavuz 1.2'deki yeniden çıkarma adımını uygulayın")
+    print("SONUÇ:", "7 dosyanın hepsi eşit" if fark == 0 else f"{fark} dosya FARKLI — kılavuz 1.4'teki yeniden çıkarma adımını uygulayın")
     sys.exit(0 if fark == 0 else 1)
 
 

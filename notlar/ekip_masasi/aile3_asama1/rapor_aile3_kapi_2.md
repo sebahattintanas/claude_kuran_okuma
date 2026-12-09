@@ -234,3 +234,70 @@ Doğrulananlar (hata yok):
 3. Önerilenler (Z-3, Z-4, K-3, K-5…K-9) aynı belge düzeltmesinde yapılabilir. GEÇER için şart değiller.
 
 Denetçi bu belge düzeltmelerini diff ile yeniden sınar. Kapı dosyası 46f666cf… değişmediği sürece kod yeniden denetlenmez.
+
+---
+
+## Ek — belge düzeltmesi yeniden sınaması (1a9cc23d)
+
+**HÜKÜM: GEÇER.** İki engelleyici (Z-1 / K-2 ve K-1) kapandı. Kalan maddeler önerilen düzeyinde (aşağıda E-1…E-5); hiçbiri kapı koşusunu engellemiyor.
+
+**Tarih:** 2026-12-09 (Mercek Oturum 25). **Denetlenen:** commit 1a9cc23d (`git show --stat`: yalnız 6 dosya — `kapi_parmak.py`, kılavuz, KARARLAR, ön-kayıt, bu rapor, `requirements_kapi.txt`). `72a08b93..1a9cc23d` aralığındaki öteki dosyalar (okuma-2 şeması, kuyruk, pano) ara commit'lerden geliyor, bu düzeltmenin parçası değil.
+Kapı dosyası `sha256sum` ile ölçüldü: `46f666cf068a6fb6970548dc0c7676ff2b28484eb913a212033a2e925f7058f4`. **Değişmedi.** Kod yeniden denetlenmedi.
+**Körlük:** `veri/` açılmadı. Depo kopyası `git archive 1a9cc23d -- . ':(exclude)veri'` ile `/tmp/den3/kopya` altına çıkarıldı (kopyada `veri/` yok). `--kapi` / `--guc` başlatılmadı. `turkce_denetim.py` / `anahtar_denetim.py` koşulmadı: ikisi de `veri/` okuyor ve commit `tablolar/`'a dokunmuyor. Depoya yazılan tek şey bu ek. `git status` temiz kaldı.
+
+### 1. Z-1 kapandı mı — EVET
+| Koşu (cwd `/tmp/den3/kopya`, `PYTHONHASHSEED=0 PYTHONUTF8=1`) | Sonuç |
+|---|---|
+| Depo **dışı** yalıtılmış venv `/tmp/den3/kv2` (sistem paketleri kapalı; numpy 2.5.3 / scipy 1.18.1 venv'in kendi site-packages'ına kopyalandı = Windows'taki `$HOME\kapi-venv` düzeninin benzeri), `--ozsinama` | **rc 0**, `"HEPSI_GECTI": true`, 4 dk 41 sn, stderr'de KÖRLÜK yok |
+| Aynı venv, `--duman --R 2 --B 9 --isci 1` | **rc 0**; son satır `[kapi] birim (9, 1) bitti (8.0 sn) — 18/18; geçen 0 sa 01 dk 57 sn; kalan ≈ 0 sa 00 dk 00 sn` |
+| Aynı venv, `--duman --guc --R 1 --B 9 --diller 3` (kılavuz 2.2'nin ikinci satırı) | **rc 0** |
+| `python3 betikler/kapi_parmak.py /tmp/den3/kopya/ciktilar/aile3/kapi_duman` | `EŞİT t3_kapi_duman.json [kosullar] 95d788206abb0180…`, `EŞİT t3_guc_duman.json [tablo] c59e30a81cc07366…`, `SONUÇ: Linux ile bayt eşit`, rc 0. `kosullar` kanonik SHA'sı betikten bağımsız olarak da hesaplandı: `95d788206abb01803ff8253cdcb1df54da13f2e2d472238bf3359f16c2097f7b` |
+| Depo **içi** venv `/tmp/den3/kopya/.venv-kapi` (aynı paketler), `--ozsinama` ve `--duman --R 2 --B 9 --isci 1` | İkisi de **rc 1**, `PermissionError: KÖRLÜK: kapı dosyası depo içinde '.venv-kapi/lib/python3.13/site-packages/scipy/__init__.py' dosyasını açamaz …`. Kılavuz 1.2'deki uyarı ("depo içindeki bir ortamı kapının körlük kilidi reddeder") doğru. Kopyadaki venv sınamadan sonra silindi. |
+
+`--system-site-packages` ile kurulan venv yerine yalıtılmış venv seçildi, çünkü Windows'taki düzeni (paketler venv'in içinde, venv depo dışında) birebir benzetiyor. Sistem paketleriyle kurulan venv'de paketler zaten `/usr/local` altında kalırdı; o düzen kanıt değeri düşük olurdu.
+
+### 2. `kapi_parmak.py --dosyalar` — GEÇER
+- **Salt okur:** `strace -f -e openat,open,rename,unlink,mkdir` ile koşuldu. Yazma, oluşturma, silme ya da yeniden adlandırma çağrısı **0**. `veri/` erişimi **0**. `git status` değişmedi. rc 0, `SONUÇ: 7 dosyanın hepsi eşit`.
+- **Liste eşitliği:** `DOSYALAR` sözlüğü, kapı dosyasının `BAGIMLILIK` (4) ve `OZSINAMA_BAGIMLILIK` (2) sözlükleri ile kapının kendi SHA'sının birleşimine **eşit** (7 öğe; iki dosyadan ayrı ayrı yürütülerek karşılaştırıldı). Diskteki 7 dosyanın SHA'sı da beklenenle eşit. `M1` yolu iki dosyada aynı.
+- **CRLF:** `/tmp/den3/crlf` kopyasında `aile3_t14_guc.py` CRLF'ye çevrildi → `FARKLI betikler/aile3_t14_guc.py`, `SONUÇ: 1 dosya FARKLI …`, rc 1. Kapı dosyası da çevrildi → 2 FARKLI, rc 1.
+- **Eksik dosya:** `d3b.json` silindiğinde `FileNotFoundError` izleme dökümü çıkıyor ve rc 1 dönüyor. Güvenli yönde kapanıyor, ama ileti "FARKLI" değil (E-2).
+
+### 3. Kılavuz ↔ kod tutarlılığı
+- **Bayraklar ve dosya adları:** `--ozsinama`, `--duman`, `--R`, `--B`, `--isci`, `--guc`, `--diller`, `--kapi`, `AILE3_A1_KAPI_ONAYI=evet`, `--dosyalar`, `ciktilar\aile3\kapi_duman`, `t3_kapi_onkayit(.gunluk).json`, `ara\t3_kapi` kodla aynı. Bölüm 4'te `--R` / `--B` verilmiyor; doğru, çünkü kod bu durumda DURDU verir.
+- **4 500 birim:** `KAPI_R0 = 500` × 9 koşul = 4 500.
+- **İlerleme satırı:** kılavuzdaki örnek `[kapi] birim (3, 120) bitti (17.4 sn) — 912/4500; geçen 1 sa 12 dk 05 sn; kalan ≈ …`, kodun sat. 1255–1256 ve `_sure_yaz` biçimiyle aynı; gerçek koşu satırıyla da karşılaştırıldı.
+- **Öz-sınama çıktısı:** kod `indent=1` ile yazıyor ve gerçek çıktıda `"HEPSI_GECTI": true` görünüyor (2.1 doğru).
+- **Sorun tablosu:** satırlardaki ileti metinleri kodla birebir eşleşiyor: `DURDU: ortam {…} ≠ ön-kayıt §12` (sat. 297), `DURDU: PYTHONHASHSEED=0 gerekli` (295), `DURDU (md. 119): bağımlılık SHA'ları koşu sırasında değişti` (1283), `DURDU (md. 118)` (1212–1234), `DURDU: körlük kancası bu platformda canlı değil` (1890), `KÖRLÜK:` (168). SHA satırının kapsamı için bkz. E-3.
+- **Bölüm iç göndermeleri:** 1.1 / 1.2 / 1.3 / 1.4 / 1.5 hepsi doğru bölüme gidiyor. Tek istisna betik iletisi (E-1).
+- **K-1:** SHA başlıkta tam olarak yazılı. "Bölüm 1.4 denetler" doğru.
+- **Ön-kayıt 4.3.1:** `.venv-kapi` geçişi **0**. `requirements_kapi.txt` ve kılavuzda da 0; kılavuzdaki tek `.venv` geçişi "projenin mevcut `.venv`'ine dokunmuyoruz" cümlesi. §12, §13 madde 1 ve §17 madde 7'nin hepsi `$HOME\kapi-venv` (depo dışı) diyor.
+- **md. 124 ↔ ön şart 15:** tutarlı. md. 124 KARARLAR'ın son maddesi (123'ten sonra, boşluksuz). Kullanıcının sözü tırnak içinde, seçenekler ve yönetici eğilimi yazılı. Ön şart 15 "KAPANDI (md. 124 …)" olarak işaretli. §12'ye md. 124 cümlesi eklendi. Kılavuz sat. 8 ve 193 de md. 124'e uyuyor. Not: kullanıcının sözünün özgün kaydı (sohbet) buradan doğrulanamıyor; denetim KARARLAR kaydına dayanıyor.
+
+### 4. Önceki raporun öteki maddeleri
+| Madde | Durum |
+|---|---|
+| Z-1 / K-2 | **Kapandı** (madde 1) |
+| K-1 / Z-2 | **Kapandı** |
+| Z-3 | **Kapandı.** Sat. 1191'e "çekilecek gövde harfi kalmayan ilk ayet … 4 harfli المص biçimi de" ölçütü eklendi; kuralın değişmediği yazılı |
+| Z-4 | **Kısmen.** Kılavuza 30 dk uyarısı eklendi. Ön-kayıt sat. 30'daki "(havuz takılmaz)" ifadesi **daraltılmadı** (E-4) |
+| Z-5 | **Kapandı** (md. 124; "çapraz parmak izi tek başına yetmez") |
+| Z-7 | **Kısmen.** Cümle §3.3 yerine §12'ye eklendi. `\\.\` önekli aygıt yolu eksik (E-5) |
+| K-3 | **Kapandı.** Adım 1.4 artık 7 dosyayı denetliyor |
+| K-4 | **Kapandı.** 1.4'te `cd` satırı var |
+| K-5 | **Kapandı** |
+| K-6 | **Kapandı.** `OutputEncoding` hem 1.3'te hem Bölüm 4'te var |
+| K-7 | **Kapandı.** Filtre kaldırıldı; AC / DC açıklaması powercfg çıktı düzeniyle uyumlu |
+| K-8 | **Kapandı** |
+| K-9 | **Kapandı.** Genel kural (DURDU / KÖRLÜK → dur) sat. 13'te; iletiler gerçek. Küçük kapsam notu E-3'te |
+
+### Kalan bulgular (hepsi önerilen; GEÇER'i engellemez)
+| # | Dosya (satır) | Ne yanlış | Düzeltme |
+|---|---|---|---|
+| E-1 | `betikler/kapi_parmak.py` sat. 12 ve **44** | Kullanıcıya görünen ileti `kılavuz 1.2'deki yeniden çıkarma adımını uygulayın` diyor. Kılavuz yeniden numaralandı: 1.2 artık uv / venv kurulumu, yeniden çıkarma adımı **1.4**. Kılavuz metni adımı doğru yerde tarif ettiği için zarar yok, ama kullanıcı ileti yüzünden 1.2'ye dönebilir. | İki yerde "1.2" → "1.4". Salt okur araçta ileti onarımı; Seviye 1, sonucu etkilemez. **Koşudan önce yapılması önerilir.** |
+| E-2 | `kapi_parmak.py` `dosya_denetimi` | Eksik dosyada iz dökümü çıkıyor (rc 1, güvenli yönde). | İsteğe bağlı: `FileNotFoundError` → `FARKLI (yok)`. |
+| E-3 | Kılavuz sat. 202 | Satırdaki desen `DURDU: betikler/… SHA256 …`. Oysa kodun iletisi `DURDU: {rel} SHA256 …` ve `rel` `tablolar/…` ya da `notlar/…` de olabilir. | `DURDU: <dosya> SHA256 … ≠ beklenen …`. |
+| E-4 | `ONKAYIT_aile3_asama1.md` sat. 30 (günlük, Y-4) | "(havuz takılmaz)" daraltılmadı (Z-4). | "(görev hatasında havuz takılmaz; işçi önyükleme hatasında takılabilir → kılavuz 30 dk kuralı)". |
+| E-5 | Ön-kayıt §12 (md. 124 cümlesinin ardı); §17 madde 15 | (i) Z-7 cümlesinde `\\.\` eksik, ve cümle §3.3'teki kapsam dışı listesine (sat. 633) eklenmedi. (ii) Madde 15 "KAPANDI" diye işaretli, ama devamında hâlâ "kullanıcıya sorulur; … önerilir" kipi duruyor. | (i) `\\.\` eklensin, §3.3 sat. 633'ten §12'ye gönderme yapılsın. (ii) Devamı geçmiş kipe çevrilsin. |
+
+**Hata türü notu (araştırma):** E-1, K-1'in aynı türden bir hatası: belge yeniden numaralandı, ama koda gömülü bölüm göndermesi güncellenmedi. Belge yeniden numaralandığında `grep -rn "kılavuz [0-9]"` taraması düzeltme adımına eklenmeli.
+Sınama düzeneği `/tmp/den3/` altında (kopya, `kv2` venv, `strace.txt`, `crlf/`).

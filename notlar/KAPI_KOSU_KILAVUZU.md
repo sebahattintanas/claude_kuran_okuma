@@ -199,7 +199,7 @@ Bu ayarları Kur'an koşusu ve güç ölçümü için yeniden kullanacağız; `$
 |---|---|
 | `DURDU: ortam {…} ≠ ön-kayıt §12` | `$PY` yerine başka bir Python çalıştı ya da sürüm tutmuyor → 1.2'deki son komutu tekrarlayın, sonra 1.3 |
 | `DURDU: PYTHONHASHSEED=0 gerekli` | 1.3'teki satırları bu pencerede çalıştırın |
-| `DURDU: betikler/… SHA256 … ≠ beklenen …` (koşu başında) | satır sonu dönüşmüş ya da dosya değişmiş → 1.4 |
+| `DURDU: <dosya yolu> SHA256 … ≠ beklenen …` (koşu başında; `betikler/`, `tablolar/` ya da `notlar/` altındaki bir dosya) | satır sonu dönüşmüş ya da dosya değişmiş → 1.4 |
 | `DURDU (md. 119): bağımlılık SHA'ları koşu sırasında değişti` | koşu sırasında bir dosya değişti → durun, yöneticiye yazın |
 | `DURDU (md. 118): …` | ara kayıt başka bir koşuya ait → durun, yöneticiye yazın; hiçbir şey silmeyin |
 | `DURDU: körlük kancası bu platformda canlı değil` / `KÖRLÜK: …` | kilit beklenmedik bir yolda devreye girdi ya da çalışmadı (ör. ortam depo içinde) → 1.2'deki ortam yolunu denetleyin, sonra yöneticiye yazın |
