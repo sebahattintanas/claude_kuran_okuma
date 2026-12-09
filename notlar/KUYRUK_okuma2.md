@@ -311,3 +311,11 @@ Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Bey
 - Eğilim (yönetici): (a) — altın küme Hafs okuyuşunun i'râbıdır; başka kıraatin ref'i Hafs'taki nasbı değiştirmez; (b) Q-25 kör tahlilini ve pilotu dış kaynağa bağlar.
 - **Sade:** Bilinen doğru cevaplar listesini (altın küme) şimdi mi donduralım, yoksa klasik kıraat kitabından doğrulama gelene kadar bekleyelim mi?
 - **Örnek (11:71):** وَٱمْرَأَتُهُۥ قَآئِمَةٌۭ فَضَحِكَتْ فَبَشَّرْنَٰهَا بِإِسْحَٰقَ وَمِن وَرَآءِ إِسْحَٰقَ يَعْقُوبَ — "Karısı ayakta duruyordu, güldü; ona İshak'ı, İshak'ın ardından da Yakub'u müjdeledik." Hafs يَعْقُوبَ (fetha, md. 105b ACC); bazı kıraatlerde يَعْقُوبُ (ref', mübtedâ) — doğrulanacak not (`IRAB_UYGULAMA_md89.md` T8).
+
+## Q-39 — Q-26 koşusunda tekrar sayısı R · Seviye 3 · `Q26_KOSU_TASLAK.md` §5-1 · **KARAR: md. 126a (kullanıcı: "(b) R=3, birincil 1. tekrar")**
+## Q-40 — Q-26 diff'inin karşı tarafı · Seviye 3 · §5-4 · **KARAR: md. 126b (kullanıcı: "(a) KZ2 A olduğu gibi")**
+## Q-41 — Q-26 koşusu kotaya girer mi · Seviye 3 · §5-6 · **KARAR: md. 126c (kullanıcı: "(a) Girer")**
+## Q-42 — Q-26 lemma alt kümesi · Seviye 2 · §5-2 · sonraki tur (eğilim (a) geniş, 3159)
+## Q-43 — Q-26 sınıf ölçütü metni · Seviye 2 · §5-5 · sonraki tur (eğilim (a) paketteki hâli)
+## Q-44 — Q-26 paketi ve koşunun kendisi · Seviye 3 · §5-0 · Q-42 ve Q-43'ten sonra (koşu kullanıcının bilgisayarında, API anahtarı kullanıcıda)
+

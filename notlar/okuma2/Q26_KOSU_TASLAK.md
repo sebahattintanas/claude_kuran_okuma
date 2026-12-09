@@ -98,6 +98,8 @@ kayda geçirir: dosya SHA'ları, istek no'ları, `gonderilen_sha256` eşitliği,
 
 ## 5. Açık sorular ve onay maddeleri (kullanıcıya gitmeden önce yönetici sınıflandırır)
 
+**Karara bağlananlar (md. 126, 2026-12-09):** madde 1 → (b) R = 3, birincil 1. tekrar (md. 126a); madde 4 → (a) KZ2 A olduğu gibi (md. 126b); madde 6 → (a) kotaya girer (md. 126c). Açık: madde 0, 2, 5 (kuyruk Q-44, Q-42, Q-43).
+
 0. **Koşunun kendisi — Seviye 3 (yeni madde, Ö-9).** md. 98c görevi onayladı; gönderilecek paketin içeriği (izin listesi: §1'deki iki dosya, SHA'larıyla) ve
    gerçek koşu (CLAUDE.md: gerçek koşu Seviye 3) için ayrı onay gerekir. (a) Paket ve koşu §1–§2'deki gibi onaylanır · (b) önce aşağıdaki sorular kapanır, paket
    yeniden üretilir, sonra onay · (c) koşu ertelenir. Eğilim (b).

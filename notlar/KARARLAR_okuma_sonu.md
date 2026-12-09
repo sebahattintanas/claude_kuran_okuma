@@ -1988,3 +1988,12 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       (md. 105b–c) en-Neşr gelince ayrı katmanda doğrulanır, altın değerleri değiştirmez · (b) en-Neşr gelene kadar altın küme donmaz · (c) kıraat notlu 4 teyit kaydı
       (11:71:9, 10:61:34, 10:61:38, 58:7:30) altın kümeden çıkar, kalanı donar. Yönetici (a). Örnek 11:71 يَعْقُوبَ (Hafs fetha; bazı kıraatlerde ref', doğrulanmadı).
       md. 101c'deki "altın küme sürümü okumadan önce donar" adımını en-Neşr'e bağlamaz.
+
+126. **Q-26 koşusunun üç Seviye 3 noktası (AskUserQuestion ile tek tek; `notlar/okuma2/Q26_KOSU_TASLAK.md` §5 madde 1, 4, 6; paket denetimi `rapor_q26_paket_4.md` GEÇER; kuyruk Q-39–Q-41).**
+    - **(a) Q-39 tekrar sayısı — kullanıcı: "(b) R=3, birincil 1. tekrar".** Seçenekler: (b) üç ayrı çağrı; önceden belirlenmiş 1. tekrar birincil, çoğunluk ve seçilme
+      sayısı ikincil (Q-31 emsali) · (a) R = 1 · (c) R = 3, birincil çoğunluk. Yönetici (b). Örnek 14:46 ٱلْجِبَالُ. Çoğunluk eşiği planlanan R'den (`q26_diff.py --planlanan-r 3`).
+    - **(b) Q-40 diff'in karşı tarafı — kullanıcı: "(a) KZ2 A olduğu gibi".** Seçenekler: (a) KZ2 A (`notlar/ekip_masasi/okuma2_tur2/kozmolog.md` satır 8–11, 26 ad lemması;
+      dosya SHA 0b568c85…1ebf) · (b) kozmolog yeni JSON yazar, SHA ile kilitlenir · (c) KZ2 A + KZ3 §5.7 notu. Yönetici (a). Ajan yanıtı görülmeden kilitli (`--kozmolog-sha`).
+    - **(c) Q-41 kota — kullanıcı: "(a) Girer".** Seçenekler: (a) Q-26 koşusu "oturum başına en fazla 1 yeni gerçek koşu" kotasına girer · (b) kör ajan görevleri kotadan
+      sayılmaz. Yönetici (a), ihtiyat.
+    - Açık kalan (sonraki tur): §5 madde 2 lemma alt kümesi (Seviye 2), madde 5 ölçüt metni (Seviye 2), madde 0 paket ve koşunun kendisi (Seviye 3).
