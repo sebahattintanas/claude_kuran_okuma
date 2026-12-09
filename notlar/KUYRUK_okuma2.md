@@ -274,7 +274,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Örnek (2:30):** وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌۭ فِى ٱلْأَرْضِ خَلِيفَةًۭ — "Hani Rabbin meleklere: 'Ben yeryüzünde bir halife yaratacağım' demişti." "Halife"nin kimin yerine geçtiği: metin mi açık bırakıyor (`belirsiz_metin`), okuyucu mu karar veremiyor (`belirsiz_okuyucu`)?
 
 
-## Q-34 — `anahtar_denetim` tabanı 70 → 221 · Seviye 2 (toplu onaya uygun) · Mercek Oturum 22, temsilci yükseltti
+## Q-34 — `anahtar_denetim` tabanı 70 → 221 · Seviye 2 (toplu onaya uygun) · Mercek Oturum 22, temsilci yükseltti · **KARAR: md. 104a (kullanıcı: "(a) Aday taban aynen"; kapsam eki: "(a) 258 ile değiştir")** (işaret Mercek Oturum 26)
 Kaynak: `notlar/denetim_okuma_sonu/rapor_anahtar_taban_2.md` (c515ab06); aday `ciktilar/anahtar_denetim_raporu_tohum0_aday_0a6f88c.txt`. Araç onarımı temsilci onaylı (YAPILACAKLAR, af0dadd).
 - (a) Aday taban aynen: 150 satır "belgelenmiş yanlış pozitif" (çoğu kıraat pilotu okuyucu adları / harekeli biçimler, i'râb taramasının harekesiz iskeletleri), `irab_tarama.py` `مسي` "bilinen gerçek hata, etkisiz"; değişimden hemen önce aday o anki HEAD'de yeniden üretilir, iki SHA kaydı; muafiyet kuralı eklenmez [denetçi şartları] · (b) yalnız 150 yanlış pozitif tabana; `مسي` ayrı karar (onar / bilinen sınır) · (c) muafiyet kuralı kararı verilene kadar taban değişmez [temsilci].
 - Temsilci gerekçesi: 151 satırın sınıflaması tek rolün (denetçi) hem ürettiği hem denetlediği yargı; md. 87c yalnız eski 70'i kapsıyor; tabandaki her ihlâlin aday kaydı olması kuralı (58 → 70 emsali).
