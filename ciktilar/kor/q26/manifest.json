@@ -1,0 +1,34 @@
+{
+  "tur": "q26_paket_manifest",
+  "durum": "TASLAK — gönderilmez",
+  "karar": "md. 98c (kapsam md. 98b; yalıtım md. 96a/b; rol md. 125a)",
+  "secenekler": {
+    "evren": "genis",
+    "morph_katman": "ham",
+    "olcut": "a",
+    "sira": "NFC kod noktası, alfabetik"
+  },
+  "lemma_sayisi": 3159,
+  "katman_esitligi": {
+    "ham_sayi": 3159,
+    "duzeltilmis_sayi": 3159,
+    "ayni_liste": true
+  },
+  "girdi_sha256": {
+    "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
+    "tablolar/kok_envanteri.json": "9c79c3ac89f9588667589b56d1d5d7fca3fccf7e0c958f91d138ad20cb9c2126",
+    "tablolar/morph_duzeltme.json": "f0ab71003bf76d2a8d7d359f1a433d2e257c87819714c832664c824ae459c7b8",
+    "notlar/ekip_masasi/okuma2_tur2/kozmolog.md (yalnız denetim yasak listesi)": "0b568c85aa19b0aa03e6afcdd4b4ba0c4b4a3468f602ac60112d4d348b1a1ebf",
+    "betikler/kor/q26_paket.py": "f3450ce45d91b5fd091a3b39f6cc71fca6ef716d1d3141cf1998ff3eb8e1e7d5"
+  },
+  "cikti_sha256": {
+    "paket/paket.json": "961f1e452bad2c7cee2f0ddc3f2aae0c843f72c987d493f9ec8f8a7ef0ad43b7",
+    "talimat.md": "f8c477a3697024d674c4ca784441e6e109a9c36759c47a48231168c70217e43e"
+  },
+  "beklenen_gonderilen_sha256": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 16000,
+    "deger": "e70518d9ec1b9d2d11eb286ffdfa7a9c89d3bdf71a2d565fe334feaa66fce4f1"
+  },
+  "not": "Depoda .gitattributes '* -text' (md. 120): Windows checkout dosyayı değiştirmez; dosya SHA'ları tabloyla EŞİT olmalı, değilse koşu yapılmaz. gonderilen_sha256 her kayıtta beklenen değere eşit olmalı."
+}
