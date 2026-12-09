@@ -1997,3 +1997,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Q-41 kota — kullanıcı: "(a) Girer".** Seçenekler: (a) Q-26 koşusu "oturum başına en fazla 1 yeni gerçek koşu" kotasına girer · (b) kör ajan görevleri kotadan
       sayılmaz. Yönetici (a), ihtiyat.
     - Açık kalan (sonraki tur): §5 madde 2 lemma alt kümesi (Seviye 2), madde 5 ölçüt metni (Seviye 2), madde 0 paket ve koşunun kendisi (Seviye 3).
+
+127. **Q-26 paketi ve koşusu (AskUserQuestion; kuyruk Q-42–Q-44).**
+    - **(a) Q-42 + Q-43 (Seviye 2 paket) — kullanıcı: "İkisi de (a)".** Seçenekler: Q-42 lemma evreni (a) envanterdeki bütün ad lemmaları, 3159 · (b) dar, 2187 · (c) 3127;
+      Q-43 ölçüt (a) paketteki hâli (KZ2 A cümlesi + md. 98b sınıf adları) · (b) + ışık / atmosfer dışlama cümlesi · (c) kozmolog yeniden yazar. Örnek 53:49 ٱلشِّعْرَىٰ.
+      Paket değişmez: `ciktilar/kor/q26/paket/paket.json` 961f1e45…, `talimat.md` f8c477a3…, beklenen gövde e70518d9….
+    - **(b) Q-44 paket ve koşunun kendisi (Seviye 3) — kullanıcı: "(a) Onay, adımları ver".** Seçenekler: (a) paket ve koşu `notlar/okuma2/Q26_KOSU_TASLAK.md` §1–§2'deki gibi
+      · (b) önce sorular kapansın · (c) ertele. Koşu kullanıcının bilgisayarında, kullanıcının anahtarıyla (`betikler/kor/kor_api.py`; önce `dogrulama`, sonra R = 3 `oku`,
+      md. 126a); bu oturumun tek gerçek koşusu (md. 126c). Yönetici anahtarı görmez, kullanmaz. Sonuç gelince diff (`q26_diff.py --planlanan-r 3 --kozmolog-sha 0b568c85…`),
+      ardından Q-12 dondurma kartı (Seviye 3, md. 98b).
+
