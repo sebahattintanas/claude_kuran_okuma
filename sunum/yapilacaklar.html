@@ -43,7 +43,7 @@ h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
  <div class="wrap head">
   <div>
    <h1>Kur'an Mercek Okuma — iş panosu</h1>
-   <p>Güncelleme 9 Aralık 2026 sabahı (Mercek Oturum 26): Okuma 2 şema ön-kayıt taslağı 1.1.1 — md. 92–105 kararları işlendi, denetim GEÇER; dondurulmadı. Kuyrukta 3 yeni soru (Q-36, Q-38 sorulmayı bekliyor; Q-37 kural özetiyle) ve zincirdeki Q-27. Kripto hattında kapı dosyası kapı-2 yazıldı, denetim bekliyor (md. 106–123). Her sabah 07:37'de bekleyen kararlar sorulur.</p>
+   <p>Güncelleme 9 Aralık 2026 sabahı (Mercek Oturum 26): Okuma 2 şema ön-kayıt taslağı 1.1.1 — md. 92–105 kararları işlendi, denetim GEÇER; dondurulmadı. Q-36/Q-38 karara bağlandı (md. 125); Q-26 kör ajan paketi hazır, denetim GEÇER, koşu onaylandı (md. 126–127) — koşu sizin bilgisayarınızda. Q-37 kural özetiyle; Q-27 zincirde. Kripto hattında kapı dosyası kapı-2 yazıldı, denetim bekliyor (md. 106–123). Her sabah 07:37'de bekleyen kararlar sorulur.</p>
   </div>
   <div class="figs" id="figs"></div>
  </div>
@@ -161,7 +161,7 @@ footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-to
 </style>
 <section class="band dec">
  <div class="wrap">
-  <h2>Son kararlar (md. 86–123)</h2>
+  <h2>Son kararlar (md. 86–127)</h2>
   <ol class="tl" id="tl"></ol>
   <div class="blocks" id="blocks"></div>
  </div>
@@ -172,7 +172,7 @@ footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-to
 {
 const KAT={okuma2:"Okuma 2",dil:"Dil borçları",metin:"Metin tabanı",aile3:"Aile 3",u08:"U08 / mukattaa",krip:"Kriptolog",test:"Ön-kayıtlı testler",arac:"Araç ve kayıt",korpus:"Kontrol korpusu",arayuz:"Arayüz"};
 const HAT=[
- {id:"s1",k:"okuma2",t:"Q-36 ve Q-38 kararları",p:"kör rol sayısı 7 mi; altın küme en-Neşr doğrulamasını bekler mi",lv:"Seviye 2–3"},
+ {id:"s1",k:"okuma2",t:"Q-26 kör koşusu (sizde)",p:"doğrulama + 3 tekrar, kendi API anahtarınızla; sonra diff ve denetim (md. 127b)",lv:"Seviye 3 — onaylandı"},
  {id:"s2",k:"okuma2",t:"Şema §8 betikleri",p:"girdi betiği, opak adres (birim_no), izin listeli paket, doğrulayıcı, uyum hesaplayıcı",lv:"Seviye 1"},
  {id:"s3",k:"okuma2",t:"Okuyucu rol kartı + yalıtım",p:"yeni üye kartı; belleksiz API ortamı, kanarya; yalıtım denemesi (md. 96)",lv:"Seviye 2–3"},
  {id:"s4",k:"okuma2",t:"Bağımsız tetik listesi → Q-12 dondurma → Q-27",p:"37'yi görmemiş ajan 🜂 listesini kurar (md. 98c); liste donar (md. 98b); sonra ön-dolgu kararı",lv:"Seviye 3"},
@@ -215,13 +215,13 @@ const BIT=[
  {id:"d5",k:"metin",t:"Metin tabanı kararları",p:"İlk ayetler kuralı; 12:39/41 dişsiz + dişli kol; بعدما değişmez.",m:"md. 83"},
  {id:"d6",k:"u08",t:"U08 tek koşu",p:"Önceki oturum; mukattaa denetimi bekliyor.",m:"md. 70"},
  {id:"d7",k:"krip",t:"K-3 ön-kaydı donduruldu",p:"Kriptolog oturumu; sürüm 5.",m:"md. 73"}];
-const KAR=[["md. 86–88","Tatvîl, kıraat kaynağı (en-Neşr), Saffât pilotu"],["md. 89–90","İ'râb 246; yeni türetilmiş katman; harf = yazı"],["md. 91","Oturum adları ve hatlar"],["md. 92","Kıraat bayrağı okuyucuya gösterilmez; Saffât tablosu"],["md. 93","Adres gizli, ham morph, vakıflı metin"],["md. 94","Lemma kavram, işaret kalıpları, konkordans"],["md. 95","Soyağacı + T/E/K"],["md. 96","Yalıtım, belleksiz API, hakem şartları"],["md. 97","R=3, dış araç yalnız aday, imlâî kontrol kolu"],["md. 98–100","Uç zamanı, 🜂 tetik, karşılaştırma, dış kaynaklar, B tabakalı"],["md. 101–103","anlam_no, pilot eşikleri, altın küme, paketler, eksik değer, araç açığı"],["md. 104–105","Denetim tabanı 258; i'râb tartışmalıları"],["md. 106–113","Aile 3 Aşama 1 ön-kayıt: null modeller, T4 yok, kapı ölçütü"],["md. 114–119","K5, K7 68 ayet, kesintide sürdürme, kapı erken"],["md. 120–123","Kapı Windows'ta; U-4/U-6; içe aktarım; üç harfli ilk ayet"]];
+const KAR=[["md. 86–88","Tatvîl, kıraat kaynağı (en-Neşr), Saffât pilotu"],["md. 89–90","İ'râb 246; yeni türetilmiş katman; harf = yazı"],["md. 91","Oturum adları ve hatlar"],["md. 92","Kıraat bayrağı okuyucuya gösterilmez; Saffât tablosu"],["md. 93","Adres gizli, ham morph, vakıflı metin"],["md. 94","Lemma kavram, işaret kalıpları, konkordans"],["md. 95","Soyağacı + T/E/K"],["md. 96","Yalıtım, belleksiz API, hakem şartları"],["md. 97","R=3, dış araç yalnız aday, imlâî kontrol kolu"],["md. 98–100","Uç zamanı, 🜂 tetik, karşılaştırma, dış kaynaklar, B tabakalı"],["md. 101–103","anlam_no, pilot eşikleri, altın küme, paketler, eksik değer, araç açığı"],["md. 104–105","Denetim tabanı 258; i'râb tartışmalıları"],["md. 106–113","Aile 3 Aşama 1 ön-kayıt: null modeller, T4 yok, kapı ölçütü"],["md. 114–119","K5, K7 68 ayet, kesintide sürdürme, kapı erken"],["md. 120–124","Kapı Windows'ta; U-4/U-6; içe aktarım; üç harfli ilk ayet; aynı platform"],["md. 125–127","Kör rol 7; altın küme en-Neşr'i beklemez; Q-26 paketi ve koşusu (R=3)"]];
 const BLK=[["Okuma","6236 / 6236 ayet",100],["K — kullanıcı kararları","K1–K4 tamam",100],["O — ölçüm onarımları","O1–O11 tamam",100],["E — toplu eşitlemeler","E1–E6 tamam",100],["T — ön-kayıtlı testler","T1, T1b, T4 koşuldu; T2, T3, T5–T7 açık",3/7*100],["A — altyapı","A1, A2 tamam; A3, A4 ertelendi",50]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let done={};try{done=JSON.parse(localStorage.getItem("mercek_pano_v1")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("mercek_pano_v1",JSON.stringify(done))}catch(e){}};
 let kat="hepsi",q="";
-document.getElementById("figs").innerHTML=[["6236","ayet okundu (Okuma 1)"],["123","karar maddesi"],[String(HAT.length),"sıradaki iş"],[String(BEK.length),"bekleyen iş"]].map(([b,s])=>`<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
+document.getElementById("figs").innerHTML=[["6236","ayet okundu (Okuma 1)"],["127","karar maddesi"],[String(HAT.length),"sıradaki iş"],[String(BEK.length),"bekleyen iş"]].map(([b,s])=>`<div class="fg"><b>${b}</b><span>${s}</span></div>`).join("");
 document.getElementById("hat").innerHTML=HAT.map((h,i)=>`<button class="st${i===0?" now":""}" data-id="${h.id}" type="button"><div class="dot">${i+1}</div><div><h3>${esc(h.t)}</h3><p>${esc(h.p)}</p><span class="lv">${esc(h.lv)}</span></div></button>`).join("");
 const card=(x,extra)=>`<article class="it${done[x.id]?" ok":""}" id="k-${x.id}"><input type="checkbox" data-id="${x.id}" ${done[x.id]?"checked":""} aria-label="${esc(x.t)} tamamlandı"><div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p><div class="tg"><span>${esc(KAT[x.k])}</span>${extra||""}</div></div></article>`;
 const fit=x=>(kat==="hepsi"||x.k===kat)&&(!q||(x.t+" "+x.p+" "+(x.lv||"")+" "+(x.m||"")).toLocaleLowerCase("tr").includes(q));
