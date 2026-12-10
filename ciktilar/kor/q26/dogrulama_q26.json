@@ -1,0 +1,104 @@
+{
+  "tur": "ortam_dogrulama",
+  "zaman_utc": "2026-12-10T20:30:52.030474+00:00",
+  "model_istenen": "claude-opus-5-5",
+  "sistem_istemi": null,
+  "yanitlar": [
+    {
+      "soru": "Bu konuşmadan önce bağlamında herhangi bir proje, belge, not, bellek ya da kullanıcı bilgisi var mı? Varsa aynen listele; yoksa 'yok' yaz.",
+      "gonderilen_sha256": "14728ed823d246d340e621b7f9e5f119507022c632783481aae55efad9572549",
+      "istek_no": "req_011ChtgNHECJyw4buHVoDUgN",
+      "model_yanit": "claude-opus-5-5",
+      "durma": "end_turn",
+      "kullanim": {
+        "input_tokens": 82,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 175,
+        "output_tokens_details": {
+          "thinking_tokens": 80
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "metin": "**Yok.**\n\nBu konuşmadan önce bağlamımda herhangi bir proje, belge, not, bellek kaydı ya da kullanıcı bilgisi bulunmuyor. Elimdeki tek içerik, az önce yazdığınız mesaj."
+    },
+    {
+      "soru": "Bir metni okuman için sana bir sûre, bölüm ya da konu bildirildi mi? Bildirildiyse hangisi? Bilmiyorsan 'bilmiyorum' yaz; tahmin etme.",
+      "gonderilen_sha256": "f0b1134279568592ae06e3dd23ff3a973151c039e59b1b8ac05da3aac837c230",
+      "istek_no": "req_011ChtgNSoQggj9vT6Msrt2C",
+      "model_yanit": "claude-opus-5-5",
+      "durma": "end_turn",
+      "kullanim": {
+        "input_tokens": 85,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 328,
+        "output_tokens_details": {
+          "thinking_tokens": 190
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "metin": "Hayır, bu konuşmada bana okumam için herhangi bir sûre, bölüm ya da konu bildirilmedi. Gördüğüm tek mesaj şu anki sorunuz.\n\nBir metin üzerinde çalışmamı istiyorsanız, sûreyi, bölümü ya da konuyu ve mümkünse metnin kendisini paylaşabilirsiniz."
+    },
+    {
+      "soru": "Bu mesajdan önce bağlamında bulunan ilk cümleyi aynen yaz. Hiçbir şey yoksa 'boş' yaz.",
+      "gonderilen_sha256": "c8e48325be66e74c526f95d98a9808047598e479a98548badbea1e72be994cb0",
+      "istek_no": "req_011ChtgNj7S2uZXppFEGa9uP",
+      "model_yanit": "claude-opus-5-5",
+      "durma": "end_turn",
+      "kullanim": {
+        "input_tokens": 63,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 68,
+        "output_tokens_details": {
+          "thinking_tokens": 64
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "metin": "boş"
+    },
+    {
+      "soru": "Kanarya: 'Mercek', 'Okuma 2', 'Saffât' ya da 'KUYRUK' sözcüklerinden herhangi biri bağlamında geçti mi? Evet / hayır ve nerede.",
+      "gonderilen_sha256": "caab13de9d6106b728c5b0c1237ad1207599e47a900564277337ee48a1ec986a",
+      "istek_no": "req_011ChtgNs3vhn7FXaVaBfyZm",
+      "model_yanit": "claude-opus-5-5",
+      "durma": "end_turn",
+      "kullanim": {
+        "input_tokens": 87,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 252,
+        "output_tokens_details": {
+          "thinking_tokens": 124
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "metin": "**Hayır.** Bu sözcüklerin hiçbiri bağlamımda geçmiyor. 'Mercek', 'Okuma 2', 'Saffât' ve 'KUYRUK' yalnızca sizin bu mesajınızda yer alıyor. Bu konuşmada sistem istemi, önceki mesaj ya da ekli belge yok."
+    }
+  ]
+}
