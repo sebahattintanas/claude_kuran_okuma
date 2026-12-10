@@ -344,7 +344,7 @@ Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına ka
 - Seçenekler: (a) hepsi v0.1.1'deki gibi · (b) madde madde · (c) v0.2'ye kadar ertele. Eğilim (a) (yönetici önerisi: paket seçenekleri).
 - **Sade:** Uyum sayılarının hesap ayrıntıları; sonucu küçük ölçüde etkiler.
 
-## Q-49 — İki okuyucuda eksik veri varken birincil ölçü · Seviye 2 · MA6 S10 (denetim Y2-1)
+## Q-49 — İki okuyucuda eksik veri varken birincil ölçü · Seviye 2 · MA6 S10 (denetim Y2-1) · **KARAR: md. 133 (kullanıcı: "(c) Boş birim ölçüyü değiştirmez")**
 - (a) MA2 B aynen: eksik veri varsa α (v0.1.1) · (b) iki okuyucuda her zaman κ, α yanında · (c) eksik birim oranı bir eşiği (ör. %5) aşarsa α. Eğilim (a) [MA6].
 - md. 103b yüzünden hemen her alanda yapısal eksik olur; (a) pratikte α'yı birincil yapar, seyrek alanda α PABAK'ın önüne geçer. Q-45 ile birlikte okunur. Denetçinin örneği: aynı veride κ ile bant `guvenilmez`, α ile `sinirli` [DN6 Ek].
 - **Sade:** Bir okuyucunun boş bıraktığı birimler varken hangi uyum sayısına bakılacağı. (Q-48 paketine ya da Q-45 ile yan yana sorulabilir.)

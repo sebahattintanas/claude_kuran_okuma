@@ -2072,3 +2072,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     Seçenekler 2026-12-08'de, Q-26 diff'inden önce yazıldı. Yönetici (a1); kriptolog (a1) [KR3 §4.6]. Kota: koşu yok.
     Gereği: şema §4 / §5 "Q-27 bekliyor" satırları tek düzeltmede, diff ile (denetim listesi: şema sat. 3–4, 145, 162, 174, 181, 191–192, 233, 397; kuyruk sat. 10, 27); `ifade` adayı (şema §3)
     hangi tarafa — yönetici şema dondurmadan önce yazar; `okuma2_girdi.py` denetimi: her `k_tetik` adayı 26'dan, gölge 51'e ait hiçbir aday yok (paket ya da `gizli/`).
+
+133. **Q-49 iki okuyuculu alanda eksik veri varken birincil ölçü (Seviye 2; AskUserQuestion, tek kart, örnekli) — kullanıcı: "(c) Boş birim ölçüyü değiştirmez".**
+    Kart: denetim `notlar/denetim_okuma_sonu/rapor_q48_q49_kart.md` (kuyruktaki hâl KALIR; B-1: v0.1.1 sırası "alan tanımı > eksik varsa α > seyrekse PABAK > κ" md. 128a'yı fiilen daraltıyor —
+    sentetik 1600 birimlik seyrek alanda tek asimetrik eksik birim bandı `guvenilir` (PABAK 0,988) → `guvenilmez` (α 0,664) çeviriyor; B-2: iki okuyucuda α ve κ aynı birimlerden, α eksik veriyi kullanmıyor).
+    Sonuç: iki okuyuculu nominal alanda sıra **alan tanımı > seyrekse PABAK (md. 128a) > κ**; α ve asimetrik eksik birim sayısı her zaman yanında raporlanır; üç ve daha fazla okuyucuda ve
+    çok etiketli / sıralı alanlarda α birincil kalır. Seçenekler: (a) v0.1.1 aynen (MA2 B) · (b) 128a önce, sonra eksik varsa α · **(c)** · (d) %5 eksik eşiği. (b)–(d) md. 128a'dan sonra bu
+    denetimde yazıldı; (a) 74bf1831'de, 128a'dan önce. Yönetici (c); matematikçi eski görüşü (a). Kota: koşu yok. Gereği: `uyum.py` v0.2 (kod sırası) + `uyum_sinama.py`'ye iki sınama
+    (iki okuyucuda n(α) = n(κ); seyrek alanda tek asimetrik eksik birim bandı değiştirmez); şema §4 metni; kuyruk / MA6 "md. 103b yüzünden" ifadesi (B-3) düzeltilir.
