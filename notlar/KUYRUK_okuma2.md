@@ -349,7 +349,7 @@ Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına ka
 - Kapılı alanların çoğunda en az bir asimetrik eksik birim çıkar (bir okuyucu kapıyı açar, öteki kapatır; bir okuyucuda satır yok; tek taraflı kural `uygulanmaz`; `ikincil_bo_eksik` kolunda tek taraflı `belirsiz_okuyucu`); iki okuyucunun da boş bıraktığı birim sayılmaz. Bu yüzden (a) pratikte α'yı birincil yapar, seyrek alanda α PABAK'ın önüne geçer. [Düzeltme, denetim `rapor_q48_q49_kart.md` B-3: eski ifade "md. 103b yüzünden hemen her alanda yapısal eksik olur" idi; gerekçe md. 103b değil, kapı / satır asimetrisidir.] Q-45 ile birlikte okunur. Denetçinin örneği: aynı veride κ ile bant `guvenilmez`, α ile `sinirli` [DN6 Ek].
 - **Sade:** Bir okuyucunun boş bıraktığı birimler varken hangi uyum sayısına bakılacağı. (Q-48 paketine ya da Q-45 ile yan yana sorulabilir.)
 
-## Q-50 — Okuyucu token adresi `<birim_no>:k` neye dayanır · Seviye 2 (şema tanımı) · MT6 §6-1, DB6 soru 1
+## Q-50 — Okuyucu token adresi `<birim_no>:k` neye dayanır · Seviye 2 (şema tanımı) · MT6 §6-1, DB6 soru 1 · **KARAR: md. 135 (kullanıcı: "(c) Hazır numaralı liste")**
 - (a) morph k'si; 37:130 إِلْ يَاسِينَ manifestte tek istisna; talimata "k'yi `morph_opak.tsv`'den al, boşluk sayma" · (b) taban tokenı (boşlukla) · (c) (a) + `metin.jsonl`'a açık etiketli kelime dizisi (yüzey taban, k morph, vakıf işareti numara almaz; yeni alan). Eğilim: DB (c), MT (a).
 - Bilgi: ana kolda 82 008 ham token; 2 720 ayette vakıf işaretleri yüzünden boşluk sayımı morph k'sinden farklı [DB6].
 - **Sade:** "3. kelime" herkes için aynı kelime olmalı; numara morph listesinden gelir, durak işaretleri numara almaz.

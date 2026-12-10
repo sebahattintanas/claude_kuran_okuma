@@ -2088,3 +2088,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     `belirsiz_okuyucu` yalnız gözlenirse sayılır)** — (ii); PABAK kod kitabı yazımına göre kaymaz. Seçenekler: (a) hepsi v0.1.1 · (a′) · (b) madde madde · (c) ertele. S5/S7/S9 alternatifleri,
     S8 (ii)/(iii) ve (a′) md. 128'den sonra denetimde yazıldı. Yönetici (a′). Kota: koşu yok. Gereği: `uyum.py` v0.2 (S8 + md. 133 sırası) + sınamalar; S9 ikinci yarı (tohum akışı belge satırı,
     B-10) Seviye 1 belge düzeltmesi.
+
+135. **Q-50 okuyucunun kelime numarası `<birim_no>:k` neye dayanır (Seviye 2, şema tanımı; pilotu engelliyordu; AskUserQuestion, tek kart, örnekli) — kullanıcı: "(c) Hazır numaralı liste".**
+    Kart: denetim `notlar/denetim_okuma_sonu/rapor_q50_q52_kart.md` Ek 1 (kuyruktaki hâl KALIR; B-1 kuyruktaki "(b) boşlukla" dilbilimcinin (b)'si değildi; boşlukla bölme 82 008 parça,
+    2 720 ayette morph k'sinden farklı). Sonuç: k = morph kelime numarası; girdi betiği `metin.jsonl`'a metnin yanında numaralı kelime dizisi koyar (yüzey ana koldan, numara morph'tan; vakıf işareti
+    numara almaz, önceki kelimeye iliştirilir; morph'un tek saydığı iki parçalı tek yer tek kayıt); okuyucu numarayı saymaz, okur. Yeni alan şema §5 izin listesi, yasak desen taraması ve sızıntı
+    enjeksiyon testine girer; md. 93a ile çelişmez (k sûre / ayet adresi değildir). Örnek 2:2 فِيهِ (morph 5., boşlukla 6.). Seçenekler: (a) morph numarası, talimatla · (b) durak işareti hariç
+    harf içeren parça · **(c)**; erteleme yok (paket betiği bu tanımsız yazılamaz). Seçenekler 74bf1831'de (2026-12-10). Yönetici (c); dilbilimci (c), olmazsa (a); metin tarihçi (a).
+    Gereği: şema §1 / §3 / §5'e işlenir; manifestte bilinen farklar (MT6 §5) opak yazımla; §11-8'deki "kuyruk Q-50" atfı Q-51 olarak düzeltilir (Seviye 1). Q-51 ve Q-52 pilottan sonra sorulur.
