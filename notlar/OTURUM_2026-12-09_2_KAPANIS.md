@@ -39,6 +39,14 @@ Kararlar **md. 120–124**. Sıradaki madde: KARARLAR'ın sonundan + 1 (yazmadan
 - Kilit (kanca) doğru çalıştığında kurulum belgesindeki bir yol (depo içi venv) bütün koşuyu durdurur: belge de kodla birlikte denetlenmeli.
 - Python yama sürümü pinlenirken o sürümün hedef platformda ikili dağıtımı olup olmadığı önceden denetlenmeli (3.13.18 yalnız kaynak; uv'de Windows ikilisi burada doğrulanamadı).
 
+## Ek — 2026-12-10, kullanıcının Windows makinesinde duman
+- `uv python list 3.13.18` → `cpython-3.13.18-windows-x86_64-none` mevcut (Z-6 kapandı). Kurulum 1.1–1.4 tamam (kullanıcı: "tamam buraya kadar").
+- İlk `--ozsinama`: FileNotFoundError — `mt_sentetik.py` (öz-sınama bağımlılığı, SHA 0d54603d…) sat. 8'de depo yolu sabit `K = "/home/claude/claude_kuran_okuma"`
+  → Windows'ta `C:\home/claude/...`. Kapı dosyası, `aile3_t3.py`, `aile3_t14_guc.py` K'yi `__file__`'dan türetir; tam `--kapi` bu dosyayı yüklemez.
+  **Geçici çözüm (dosya değişmedi, SHA'lar aynı):** `C:\home\claude\claude_kuran_okuma` → depo junction'ı. Sonra 2.1–2.3 kullanıcı: "2.3 adımıda bitti hepsinde aynı mesajları aldım"
+  (beklenen iletiler: HEPSI_GECTI, iki kez "Linux ile bayt eşit").
+- **Ders:** öz-sınama yardımcılarında da sabit mutlak yol aranmalı (denetim 1 ve 2 bunu kaçırdı). Kalıcı düzeltme (mt_sentetik K'yi `__file__`'dan) bir sonraki kapı değişikliğine; junction o zamana dek kalır.
+
 ## Bekleyen (sırayla)
 1. **Kullanıcı:** kılavuz Bölüm 1–2 (kurulum + üç adımlı duman); geçerse Bölüm 3–4 ile **tam kapı koşusu** (Windows; ≈ 20 sa ÷ işçi). Çıktı `ciktilar/aile3/t3_kapi_onkayit.json` (+ `.gunluk.json`) depoya ya da sohbete.
    `uv python install 3.13.18` bulunamazsa → sürüm kartı (Seviye 3). Çapraz parmak izi FARKLI çıkarsa → kayıt + kullanıcı kararı (md. 124 gereği yine Windows).
