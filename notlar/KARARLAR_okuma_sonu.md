@@ -2096,3 +2096,23 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     enjeksiyon testine girer; md. 93a ile çelişmez (k sûre / ayet adresi değildir). Örnek 2:2 فِيهِ (morph 5., boşlukla 6.). Seçenekler: (a) morph numarası, talimatla · (b) durak işareti hariç
     harf içeren parça · **(c)**; erteleme yok (paket betiği bu tanımsız yazılamaz). Seçenekler 74bf1831'de (2026-12-10). Yönetici (c); dilbilimci (c), olmazsa (a); metin tarihçi (a).
     Gereği: şema §1 / §3 / §5'e işlenir; manifestte bilinen farklar (MT6 §5) opak yazımla; §11-8'deki "kuyruk Q-50" atfı Q-51 olarak düzeltilir (Seviye 1). Q-51 ve Q-52 pilottan sonra sorulur.
+
+136. **K-A2a iki kör okuyucuyu ne ayırır (Seviye 3; ön-kayıt + yeni okuyucu tanımı; kart: denetim `rapor_ka2_ka3_kart.md` Ek 1) — kullanıcı: "(b) Farklı model".**
+    A ile B aynı talimat, aynı paket, aynı rol kartıyla; yalnız model farklı. Atama: okuyucu A = `claude-opus-5-5` (Q-26'da çalıştı), okuyucu B = `claude-fable-5-2` (kullanıcı beyanı, 2026-12-11 01:13:
+    "sanırım fable da kullanabilir"; **doğrulanmadı** — ortam doğrulaması `kor_api.py dogrulama --model claude-fable-5-2`, 4 çağrı, Kur'an metni yok; başarısız olursa (b) düşer ve kart kullanıcıya
+    döner, (c)'ye kendiliğinden geçilmez). Doğrulamada sınanır: `max_tokens` 16000 iki modelde eşit, `temperature` gönderilmeden geçiş, düşünme belirteçleri, `model_yanit`, güvenlik önlemleri.
+    Gövde iki okuyucuda yalnız `model` alanında farklı; `govde_modelsiz_sha256` iki okuyucuda aynı (P-A2). U = model farkı + gürültü; K, doldurma ve `belirsiz_*` oranları okuyucu başına ayrı
+    raporlanır; pilot uyumu güvenilirlik raporu değildir (şema §6). Seçenekler: (a) aynı model, farklı rol (md. 95 yeniden açılır) · **(b)** · (c) fark yok (sapma) · (d) ertele. Çağrı ≈ 122.
+    Soru plan (`PILOT_KRITIK_YOL.md`, Oturum 25 gece), seçenekler matematikçi taslağı, düzeltmeler denetim. Yönetici (b); matematikçi (b).
+
+137. **K-A2b blok çağrısı ve bağlam (Seviye 3; Ek 2) — kullanıcı: "(ii) Blok + önceki 3 ayet".** Her (okuyucu, tekrar, blok) ayrı, geçmişsiz çağrı; önceki blok çıktısı verilmez; bloğun önündeki
+    3 ayet kendi `birim_no`'larıyla "bağlam — kodlanmaz" işaretiyle salt okur verilir (1. blokta bağlam yok); doğrulayıcı bağlam `birim_no`'suna kayıt 0 denetler. Blok sınırları MA2 §B (18 blok,
+    son blok 12 ayet) değişmez. Şema §2 sat. 42: "aynı (okuyucu, blok) için tekrarlarda `gonderilen_sha256` aynı". Örnek 2:10 | 2:11 لَهُمْ. Seçenekler (i) yalnız blok · **(ii)** · (iii) tüm sûre ·
+    (iv) zincirli · (d). Yönetici (ii); matematikçi (ii).
+
+138. **K-A3 §8 betiklerinin zamanı (Seviye 3, usul; Ek 3) — kullanıcı: "(e) Ölçüme dokunan önce".** Kural: ölçüme girdi üreten ya da başarı ölçütü hesaplayan betik, ölçtüğü verinin ham çıktısı
+    görülmeden donar. A grubu + `turet_gorunum.py` + uç grafı Kat 3 + `anlam_no` raporu pilottan önce donar; mekanik dört B betiği (adres birleştirme, kıraat birleştirme, `rasm_ozel`, keşif günlüğü
+    denetçisi) kilitten sonra yazılır, ilk koşudan önce donar; altın küme isabetini pilot ham çıktısını görmemiş ajan yazar; kalan C (tüm metin) ertelenir. Her seçenekte ortak (kartta açık):
+    `karsilastirma_denetim.py` bütünüyle pilottan önce donar (pilot Kozmik satırı, md. 101b); merkez kataloğu listesi şemayla donar (§6a, md. 95); pilot sonuçları pilottan önce donmuş sürümlerle,
+    sonraki yeniden hesap "pilot sonrası sürüm — keşif"; §8'e "zaman" sütunu. Sınıflandırmayı denetçi yapar. (e) ve sınıflandırma tablosu matematikçi tarafından plan sonrası yazıldı (eğilim sahibi
+    kendi seçeneğini yazdı; beyan kartta). Seçenekler (a) plan / (b) A+B önce / (c) hepsi önce / (d) ertele / **(e)**. Yönetici (e); matematikçi (e), ikinci (b).
