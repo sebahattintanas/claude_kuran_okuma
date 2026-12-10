@@ -47,6 +47,15 @@ Kararlar **md. 120–124**. Sıradaki madde: KARARLAR'ın sonundan + 1 (yazmadan
   (beklenen iletiler: HEPSI_GECTI, iki kez "Linux ile bayt eşit").
 - **Ders:** öz-sınama yardımcılarında da sabit mutlak yol aranmalı (denetim 1 ve 2 bunu kaçırdı). Kalıcı düzeltme (mt_sentetik K'yi `__file__`'dan) bir sonraki kapı değişikliğine; junction o zamana dek kalır.
 
+## Ek 2 — 2026-12-10 gece: kapı sonucu ve tur 7
+- Tam kapı koşusu Windows'ta 17:54–~23:10, 13 işçi, ~32 sn/birim. Çıktı kullanıcının push'u ulaşmadığı için salt okur köprüyle alındı (b2eb8225…). Kapı DÜŞTÜ (4, 5, 8; K6).
+  Denetim GEÇERLİ koşu (Linux'ta 8 birim birebir eşit). Matematikçi + kriptolog okuması → **md. 129 "(a) Kapat, sonra tasarım"**: Aşama 1 kapandı, güç yok.
+- Ekip masası tur 7 (dış bağlam kolu, yeni üyeler): 5 kart + SENTEZ; kuyruğa Q-53…Q-56 (sabah oturumu).
+- Anlatıcı: `notlar/anlati/aile3_sade_anlatim.md` (md. 129'dan önce yazıldı; güncellenmeli).
+- Bekleyen kullanıcı işleri: `ciktilar/aile3/ara/t3_kapi` zip + SHA (denetim K-3) ve Windows'ta çıktı SHA teyidi (K-2); Q-26 kör koşusu (adımlar sohbette, md. 127b);
+  "Kur'an içinden anahtar" öneri kartı yazılsın mı sorusu açık (kriptolog: yalnız sahte anahtar null'u N3 ile kurulabilir).
+- Ders: kapı bitince başlatma satırı yeniden çalıştırılırsa `.gunluk.json` üzerine yazılır → kılavuza "bitince yeniden çalıştırmayın" notu.
+
 ## Bekleyen (sırayla)
 1. **Kullanıcı:** kılavuz Bölüm 1–2 (kurulum + üç adımlı duman); geçerse Bölüm 3–4 ile **tam kapı koşusu** (Windows; ≈ 20 sa ÷ işçi). Çıktı `ciktilar/aile3/t3_kapi_onkayit.json` (+ `.gunluk.json`) depoya ya da sohbete.
    `uv python install 3.13.18` bulunamazsa → sürüm kartı (Seviye 3). Çapraz parmak izi FARKLI çıkarsa → kayıt + kullanıcı kararı (md. 124 gereği yine Windows).

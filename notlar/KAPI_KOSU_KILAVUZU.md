@@ -161,7 +161,7 @@ Elektrik gitti, bilgisayar yeniden başladı, pencere kapandı ya da Ctrl+C yapt
 `ciktilar\aile3\ara\t3_kapi` klasörünü **silmeyin**. Yeni tohumla yeniden koşma yoktur (V-7).
 
 ### Bittiğinde
-Son satırda `{"cikti": …, "ana_kapi": …, "k6_kol_kapisi": …}` görünür ve komut kendiliğinden biter. Sonucu yorumlamayın; yöneticiye gönderin.
+Son satırda `{"cikti": …, "ana_kapi": …, "k6_kol_kapisi": …}` görünür ve komut kendiliğinden biter. Sonucu yorumlamayın; yöneticiye gönderin. **Başlatma satırını bittikten sonra yeniden çalıştırmayın** (sonucu değiştirmez ama `.gunluk.json` süre kaydını 0 birimle üzerine yazar).
 
 ---
 
