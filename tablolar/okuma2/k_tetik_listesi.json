@@ -1,0 +1,1089 @@
+{
+ "bagli_kararlar": [
+  "md. 98b",
+  "md. 98c",
+  "md. 130"
+ ],
+ "betik": "betikler/okuma2/k_tetik_dondur.py",
+ "betik_sha256": "f3a15820fddf9e17c60733ea525c88704b738fb9e0830b178da927b2ad8f0240",
+ "bilinen_sinirlar": [
+  "A1 ölçüt belirsizliği (pilot sonrası Seviye 2).",
+  "37 sızıntısı ölçülmedi.",
+  "Aynı model ailesi ve Kur'an önbilgisi (Q-26 ajanı ile kozmolog).",
+  "Ardından Q-27 (md. 98c)."
+ ],
+ "diff_sonrasi_tasarim": true,
+ "diff_sonrasi_tasarim_notu": "Gölge liste ve onun karşılaştırması Q-26 diff görüldükten sonra tasarlandı (md. 130). Tetik listesi (KZ2 A) diff'ten önce SHA ile kilitlenmişti (0b568c85…).",
+ "dizge_notu": "`lemma` = envanter anahtarının NFC biçimi; `envanter_anahtari` = tablolar/kok_envanteri.json `lemmalar` anahtarının aynen kopyası (envanterde bazı anahtarlar NFC değil; NFC'de çakışma yok). Tetik eşleştirmesi morph lemması NFC'ye çevrilerek `lemma` ile yapılır.",
+ "ek_girdi": {
+  "yanit_t1": {
+   "diff_kaydiyla_eslesti": true,
+   "sha256": "e2db81403c5146faf47451a1f88c0a99027dbd6bb30b7fef42d06d0140a5bb98",
+   "yol": "ciktilar/kor/q26/yanit_t1.json"
+  }
+ },
+ "girdi_sha256": {
+  "kok_envanteri": {
+   "kapanis_oneki": "9c79c3ac",
+   "onek_eslesti": true,
+   "sha256": "9c79c3ac89f9588667589b56d1d5d7fca3fccf7e0c958f91d138ad20cb9c2126",
+   "yol": "tablolar/kok_envanteri.json"
+  },
+  "kz2": {
+   "kapanis_oneki": "0b568c85",
+   "onek_eslesti": true,
+   "sha256": "0b568c85aa19b0aa03e6afcdd4b4ba0c4b4a3468f602ac60112d4d348b1a1ebf",
+   "yol": "notlar/ekip_masasi/okuma2_tur2/kozmolog.md"
+  },
+  "morph": {
+   "kapanis_oneki": "742bfac5",
+   "onek_eslesti": true,
+   "sha256": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
+   "yol": "veri/morph.txt"
+  },
+  "morph_duzeltme": {
+   "kapanis_oneki": "f0ab7100",
+   "onek_eslesti": true,
+   "sha256": "f0ab71003bf76d2a8d7d359f1a433d2e257c87819714c832664c824ae459c7b8",
+   "yol": "tablolar/morph_duzeltme.json"
+  },
+  "q26_diff": {
+   "kapanis_oneki": "073dc524",
+   "onek_eslesti": true,
+   "sha256": "073dc5244cfcd20cfb8a7d344b133e2af0a01acad93402a6d67b6e736d5c365a",
+   "yol": "ciktilar/kor/q26/diff.json"
+  }
+ },
+ "golge_liste": [
+  {
+   "envanter_anahtari": "آناء",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "أني"
+   ],
+   "lemma": "آناء",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "أَحْقاب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "حقب"
+   ],
+   "lemma": "أَحْقاب",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "أَصِيل",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "أصل"
+   ],
+   "lemma": "أَصِيل",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "أَهِلَّة",
+   "envanter_anahtari_nfc_mi": false,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "هلل"
+   ],
+   "lemma": "أَهِلَّة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "أُفُق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "أفق"
+   ],
+   "lemma": "أُفُق",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "إِبْكار",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "بكر"
+   ],
+   "lemma": "إِبْكار",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "إِشْراق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "شرق"
+   ],
+   "lemma": "إِشْراق",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "إِصْباح",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "صبح"
+   ],
+   "lemma": "إِصْباح",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "بَيات",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "بيت"
+   ],
+   "lemma": "بَيات",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "بُرُوج",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "برج"
+   ],
+   "lemma": "بُرُوج",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "بُكْرَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "بكر"
+   ],
+   "lemma": "بُكْرَة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "جَوّ",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "جوو"
+   ],
+   "lemma": "جَوّ",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "جُمُعَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "جمع"
+   ],
+   "lemma": "جُمُعَة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "حُقُب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "حقب"
+   ],
+   "lemma": "حُقُب",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "حِجَج",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "حجج"
+   ],
+   "lemma": "حِجَج",
+   "secilme_payda": 3,
+   "secilme_sayisi": 1,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "خُنَّس",
+   "envanter_anahtari_nfc_mi": false,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "خنس"
+   ],
+   "lemma": "خُنَّس",
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "دُلُوك",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "دلك"
+   ],
+   "lemma": "دُلُوك",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "رَجْفَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "رجف"
+   ],
+   "lemma": "رَجْفَة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 1,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "رَمَضان",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "رمض"
+   ],
+   "lemma": "رَمَضان",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "زَلْزَلَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "زلزل"
+   ],
+   "lemma": "زَلْزَلَة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "زِلْزال",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "زلزل"
+   ],
+   "lemma": "زِلْزال",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "سَبْت",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "سبت"
+   ],
+   "lemma": "سَبْت",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "سَحَر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "سحر"
+   ],
+   "lemma": "سَحَر",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "شَهْر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "شهر"
+   ],
+   "lemma": "شَهْر",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "شُهُب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "شهب"
+   ],
+   "lemma": "شُهُب",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "شِتاء",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "شتو"
+   ],
+   "lemma": "شِتاء",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "شِعْرَى",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "شعر"
+   ],
+   "lemma": "شِعْرَى",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "شِهاب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "شهب"
+   ],
+   "lemma": "شِهاب",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "صَباح",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "صبح"
+   ],
+   "lemma": "صَباح",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "صَيْف",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "صيف"
+   ],
+   "lemma": "صَيْف",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "ضُحًى",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "ضحو"
+   ],
+   "lemma": "ضُحًى",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "طارِق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "طرق"
+   ],
+   "lemma": "طارِق",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "طُلُوع",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "طلع"
+   ],
+   "lemma": "طُلُوع",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "ظَهِيرَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "ظهر"
+   ],
+   "lemma": "ظَهِيرَة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "عام",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "عوم"
+   ],
+   "lemma": "عام",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "عَشِيَّة",
+   "envanter_anahtari_nfc_mi": false,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "عشو"
+   ],
+   "lemma": "عَشِيَّة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "عَشِيّ",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "عشو"
+   ],
+   "lemma": "عَشِيّ",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "عَصْر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "عصر"
+   ],
+   "lemma": "عَصْر",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "عِشاء",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "عشو"
+   ],
+   "lemma": "عِشاء",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غاسِق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "غسق"
+   ],
+   "lemma": "غاسِق",
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غَد",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "غدو"
+   ],
+   "lemma": "غَد",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A4",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غَداة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "غدو"
+   ],
+   "lemma": "غَداة",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غَسَق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "غسق"
+   ],
+   "lemma": "غَسَق",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غُدُوّ",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "غدو"
+   ],
+   "lemma": "غُدُوّ",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غُرُوب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "غرب"
+   ],
+   "lemma": "غُرُوب",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "فَلَق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "فلق"
+   ],
+   "lemma": "فَلَق",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "كُنَّس",
+   "envanter_anahtari_nfc_mi": false,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "كنس"
+   ],
+   "lemma": "كُنَّس",
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_ajan_t1": "A2",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "مَشْرِق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "شرق"
+   ],
+   "lemma": "مَشْرِق",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "مَطْلَع",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "طلع"
+   ],
+   "lemma": "مَطْلَع",
+   "secilme_payda": 3,
+   "secilme_sayisi": 1,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "مَطْلِع",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "طلع"
+   ],
+   "lemma": "مَطْلِع",
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_ajan_t1": "A3",
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "مَغْرِب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 ajan t1",
+   "kokler": [
+    "غرب"
+   ],
+   "lemma": "مَغْرِب",
+   "secilme_payda": 3,
+   "secilme_sayisi": 3,
+   "sinif_ajan_t1": "A1",
+   "tetikler": false
+  }
+ ],
+ "golge_notu": "Gölge liste TETİKLEMEZ (tetikler: false). Okuyuculara ve `kacirilan` rolüne gitmez; okuma paketlerine girmez. Pilottan sonra gölge eşleşmeleri `kacirilan` bulgularıyla yalnız betimsel olarak karşılaştırılır; karşılaştırma tanımı ayrı Seviye 3 kararıdır (şema ön-kaydı pilot bölümü).",
+ "karar": "md. 130",
+ "kullanici_sozu": "(d) KZ2 + gölge liste",
+ "nfc_olmayan_envanter_anahtari": {
+  "golge": 4,
+  "tetik": 0
+ },
+ "olcut": "KZ2 A: fiziksel evrenin bir öğesini, bir zaman birimini ya da bir gök/yer olayını adlandıran ad lemması; kök tetiklemez; eşlikçi fiiller tek başına tetiklemez (listede yok).",
+ "q26_t1_ortak": [
+  "أَرْض",
+  "دَهْر",
+  "ساعَة",
+  "سَماء",
+  "سَنَة",
+  "سِنِين",
+  "شَفَق",
+  "شَمْس",
+  "صُبْح",
+  "فَجْر",
+  "فَلَك",
+  "قَمَر",
+  "كَوْكَب",
+  "لَيْل",
+  "لَيْلَة",
+  "نَجْم",
+  "نَهار",
+  "يَوْم"
+ ],
+ "q26_t1_sinif_farki": [
+  {
+   "lemma": "فَلَك",
+   "sinif_ajan_t1": "A1",
+   "sinif_kozmolog_kz2": "A2",
+   "tetik_listesinde_kullanilan": "A2"
+  }
+ ],
+ "q26_t1_yalniz_kozmolog": [
+  "أَبَدًا",
+  "أَجَل",
+  "بَحْر",
+  "جَبَل",
+  "حِين",
+  "رِيح",
+  "سَحاب",
+  "ماء"
+ ],
+ "sayimlar": {
+  "golge": 51,
+  "golge_secilme": {
+   "1": 3,
+   "2": 4,
+   "3": 44
+  },
+  "golge_sinif_ajan_t1": {
+   "A1": 8,
+   "A2": 8,
+   "A3": 23,
+   "A4": 12
+  },
+  "q26_t1": {
+   "ajan": 69,
+   "kozmolog": 26,
+   "ortak": 18,
+   "ortak_beraberlik": 0,
+   "ortak_sinif_farkli": 1,
+   "yalniz_ajan": 51,
+   "yalniz_kozmolog": 8
+  },
+  "tetik": 26,
+  "tetik_sinif": {
+   "A1": 7,
+   "A2": 5,
+   "A3": 6,
+   "A4": 8
+  }
+ },
+ "siralama": "lemma alanına göre Python dizge sırası (NFC kod noktası).",
+ "surum": "1.0.0",
+ "tetik_listesi": [
+  {
+   "envanter_anahtari": "أَبَدًا",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "أبد"
+   ],
+   "lemma": "أَبَدًا",
+   "sinif": "A4",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "أَجَل",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "أجل"
+   ],
+   "lemma": "أَجَل",
+   "sinif": "A4",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "أَرْض",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "أرض"
+   ],
+   "lemma": "أَرْض",
+   "sinif": "A1",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "بَحْر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "بحر"
+   ],
+   "lemma": "بَحْر",
+   "sinif": "A1",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "جَبَل",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "جبل"
+   ],
+   "lemma": "جَبَل",
+   "sinif": "A1",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "حِين",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "حين"
+   ],
+   "lemma": "حِين",
+   "sinif": "A4",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "دَهْر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "دهر"
+   ],
+   "lemma": "دَهْر",
+   "sinif": "A4",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "رِيح",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "روح"
+   ],
+   "lemma": "رِيح",
+   "sinif": "A1",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "ساعَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "سوع"
+   ],
+   "lemma": "ساعَة",
+   "sinif": "A4",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "سَحاب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "سحب"
+   ],
+   "lemma": "سَحاب",
+   "sinif": "A1",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "سَماء",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "سمو"
+   ],
+   "lemma": "سَماء",
+   "sinif": "A1",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "سَنَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "سنو"
+   ],
+   "lemma": "سَنَة",
+   "sinif": "A4",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "سِنِين",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "سنو"
+   ],
+   "lemma": "سِنِين",
+   "sinif": "A4",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "شَفَق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "شفق"
+   ],
+   "lemma": "شَفَق",
+   "sinif": "A3",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "شَمْس",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "شمس"
+   ],
+   "lemma": "شَمْس",
+   "sinif": "A2",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "صُبْح",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "صبح"
+   ],
+   "lemma": "صُبْح",
+   "sinif": "A3",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "فَجْر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "فجر"
+   ],
+   "lemma": "فَجْر",
+   "sinif": "A3",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "فَلَك",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "فلك"
+   ],
+   "lemma": "فَلَك",
+   "sinif": "A2",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "قَمَر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "قمر"
+   ],
+   "lemma": "قَمَر",
+   "sinif": "A2",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "كَوْكَب",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "كوكب"
+   ],
+   "lemma": "كَوْكَب",
+   "sinif": "A2",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "لَيْل",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "ليل"
+   ],
+   "lemma": "لَيْل",
+   "sinif": "A3",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "لَيْلَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "ليل"
+   ],
+   "lemma": "لَيْلَة",
+   "sinif": "A3",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "ماء",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "موه"
+   ],
+   "lemma": "ماء",
+   "sinif": "A1",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "نَجْم",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "نجم"
+   ],
+   "lemma": "نَجْم",
+   "sinif": "A2",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "نَهار",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "نهر"
+   ],
+   "lemma": "نَهار",
+   "sinif": "A3",
+   "tetikler": true
+  },
+  {
+   "envanter_anahtari": "يَوْم",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "KZ2 A",
+   "kokler": [
+    "يوم"
+   ],
+   "lemma": "يَوْم",
+   "sinif": "A4",
+   "tetikler": true
+  }
+ ],
+ "tur": "k_tetik_listesi"
+}

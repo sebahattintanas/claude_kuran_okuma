@@ -51,3 +51,20 @@ Yalnız Seviye 1 işler. Yönetici her oturum başında bu dosyadaki son oturumu
 ### T27-4 — 12:39 / 12:41 morph gözleminin "bekliyor" kaydı
 `temsilci onayı (md. 58c yetkisiyle) — metin_tarihci §6-3 (12:39 / 12:41 morph i'râb gözlemi) "bekliyor" kaydı, dilbilimci değerlendirmesine — öneren: metin_tarihci, denetçi: GEÇER (rapor_oturum27_tur6.md §1 Ö1-4)`
 - Dilbilimci değerlendirdi (DB6, `kesin`); düzeltme Seviye 3 → kuyruk Q-52. "Okurken fark edildi" etiketi korunur.
+
+---
+
+## 2026-12-11 — Mercek Oturum 25 (gece; kripto hattının devamı — sabah hattı Oturum 27 kapandıktan sonra Okuma 2 işleri bu oturumda sürdü)
+
+### T25-2 — md. 130 uygulaması: 🜂 tetik + gölge liste dosyası (dondurma commit'i için dosya uygunluğu)
+`temsilci onayı (md. 58c yetkisiyle) — md. 130 uygulaması: betikler/okuma2/k_tetik_dondur.py (SURUM 1.0.0; sha256 f3a15820fddf9e17c60733ea525c88704b738fb9e0830b178da927b2ad8f0240) → tablolar/okuma2/k_tetik_listesi.json (sha256 9bc96018638e44a291eea5d3e4e2ab0f68c76de98b4c99c52daedcbddf640bc8); tetik 26 = KZ2 A (KZ2 sınıfı, فَلَك A2), gölge 51 = Q-26 ajan 1. tekrar yalnız-ajan (`tetikler: false`) — öneren: kozmolog (betik; md. 130 "Gereği"), denetçi: GEÇER (rapor_k_tetik_listesi.md)`
+
+- **Dayanak:** KARARLAR md. 130 (kullanıcı: "(d) KZ2 + gölge liste") — dondurma kararı kullanıcınındır (Seviye 3, verildi). Bu onay yalnız dosyanın kararı birebir uyguladığını kayda alır;
+  `OTURUM_2026-12-10_KAPANIS.md` Bekleyen 1 işi Seviye 1 sınıflar. Dondurma commit'i iki dosyanın ilk commit'idir; denetim raporu aynı commit'e girer.
+- **Girdi SHA'ları (betikte kilitli; kilit sınaması geçti):** morph 742bfac5… · morph_duzeltme f0ab7100… · kok_envanteri 9c79c3ac… · KZ2 (okuma2_tur2/kozmolog.md) 0b568c85… · Q-26 diff 073dc524….
+- **Denetim özeti:** iki koşu cwd'den bağımsız olarak bayt eşit; `--sina` 12/12; tetik 26 ve gölge 51 bağımsız ayrıştırmayla birebir; tetik ∩ gölge = ∅; seçilme sayıları 51/51 eşit.
+- **NFC:** `lemma` = NFC(envanter anahtarı), `envanter_anahtari` = ham anahtar aynen. CLAUDE.md "NFC ile kopyalanır" kuralının uygulamasıdır, ayrı kullanıcı kararı değildir (kanonik eşdeğerlik; etkilenen
+  yalnız gölgedeki 4 lemma — أَهِلَّة، خُنَّس، عَشِيَّة، كُنَّس — şedde/fetha sırası; tetikte 0). Kullanıcı geri almak isterse bu kayıt üzerinden söyler.
+- **Şartlar:** (1) uzman önerisi — VAR. (2) denetçi GEÇER — VAR (engelleyici yok; N1–N5 notları). (3) itiraz — YOK. Ek şart (commit öncesi `sha256sum` iki tam değerle eşit) — yönetici sağladı.
+- **Notlar:** N1, N3 uygulanmadı (zorunlu değil). N2 (kaynak dizgesi) ve N4 (anahtar tabanı, bu commit'ten sonra) ayrı Seviye 1 işler. N5 YAPILACAKLAR'a: eşleştirme `lemma` alanıyla;
+  GOLGE_KARSILASTIRMA_TASLAK.md §3.1 / §8 "envanter anahtarı" ifadesi kart öncesi netleştirilir. Gölge karşılaştırmasının tanımı bu onayın kapsamında değil (Seviye 3, ayrı kart).

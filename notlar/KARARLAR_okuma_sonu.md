@@ -2050,3 +2050,4 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - Gölge karşılaştırması yeni bir analiz tanımıdır (Seviye 3): ayrı dosya açılmaz, Okuma 2 şema ön-kaydının pilot bölümüne madde olarak girer; tanım metni (hangi sayılar raporlanır;
       eşik yok, betimsel; çoğunluk 78 ikincil mi) matematikçi taslağıyla ayrıca sorulur. Diff görüldükten sonra tasarlandığı kayda geçer.
     - Bilinen sınırlar (kart): A1 ölçüt belirsizliği (pilot sonrası Seviye 2); 37 sızıntısı ölçülmedi; aynı model ailesi ve Kur'an önbilgisi. Ardından Q-27 (md. 98c).
+    - *Temsilci onayı (md. 58c yetkisiyle; T25-2): dosya uygunluğu — k_tetik_dondur.py f3a15820… → k_tetik_listesi.json 9bc96018…; öneren: kozmolog, denetçi: GEÇER (`rapor_k_tetik_listesi.md`); itiraz yok. Dondurma commit'i bu dosyaların ilk commit'i.*
