@@ -256,3 +256,11 @@ kıraat (l)). Uzmanlar: dilbilimci, kriptolog, matematikçi, kozmolog, metin tar
 Kartlar: `notlar/ekip_masasi/okuma2_tur2/<uzman>.md`.
 - Tur 2 kartları geldi (6/6); yönetici taslağı `notlar/ONKAYIT_okuma2_sema_taslak.md` (0.1) ve karar kuyruğu `notlar/KUYRUK_okuma2.md` (Q-1…Q-17, sabah oturumu sorar). Sıradaki: tur 3 (çapraz yanıtlar) + denetçi.
 - Tur 5 kapandı (2026-12-08): denetçi son kontrolü 'Taslak 1.0'a hazır (kararlar beklenir)'; `ONKAYIT_okuma2_sema_taslak.md` 1.0 (DONDURULMADI), kuyruk Q-1…Q-30 sabah oturumunda sorulur.
+
+## Tur — Okuma 2: dış bağlam kolu ve yeni üyeler, tur 7 (açıldı 2026-12-10, yönetici; Mercek Oturum 25)
+Kullanıcının sorusu (2026-12-10): "zamanlanmış görev aslında ilk okumadan çıkardığımız dersler ile ikinci okumayı kurmak orada acana bir antrpolog, dinler tarihçisi,
+dünya tarihi, akan olayların diğer kaynaklarda eşleşmesi zaman çizelgesi açısından faydalı olur mu? ayrıca islam tarihi, siyer gib eşleşmeler" — yöneticinin ön görüşüne
+"evet" (tur açılsın). Kapsam: Okuma 2'ye dış kaynaklı bir bağlam kolu (dinler tarihi / kıssa paralelleri, İslam tarihi ve siyer zaman çizelgesi, dünya tarihi, antropoloji)
+girmeli mi, nereye (hangi evre), körlük ve "her tanım Kur'an'a dayalı" (md. 84) nasıl korunur, döngüsellik (siyer / nüzul / esbâb Kur'an'dan türetilmiş olabilir) nasıl
+ölçülür, kaç yeni üye (Seviye 3) gerekir. Uzmanlar: metin_tarihci, dilbilimci, matematikci, kriptolog, denetci. Kartlar: `notlar/ekip_masasi/okuma2_tur7/<uzman>.md`.
+Bu turda karar yok; olgunlaşan kartlar `notlar/KUYRUK_okuma2.md`'ye girer ve sabah oturumunda sorulur (md. 85h iş bölümü).
