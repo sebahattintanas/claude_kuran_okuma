@@ -43,7 +43,7 @@ h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
  <div class="wrap head">
   <div>
    <h1>Kur'an Mercek Okuma — iş panosu</h1>
-   <p>Güncelleme 10 Aralık 2026 sabahı (Mercek Oturum 27): Okuma 2 şema betiklerinin ilk ikisi yazıldı — taban–morph kelime hizası (6236 ayette 3 sapma, hepsi sınıflı) ve uyum hesaplayıcı v0.1.1 (sentetik sınama 35/35); denetim GEÇER, dondurulmadı. Kuyrukta 8 yeni soru (Q-45…Q-52: uyum ölçüleri, kelime adresi, konum sınıfı, 12:39/41 morph kusuru). Q-26 kör koşusu sizin bilgisayarınızda bekliyor. <b>10 Aralık gecesi (Mercek Oturum 25):</b> Aile 3 kapı koşusu Windows'ta tamamlandı (geçerli) ve <b>kapı düştü</b> — ölçüm aleti Arapçaya benzeyen yapay dillerde kalibre edilemedi; Aşama 1 kapandı (md. 129), Kur'an'a dokunulmadı. Her sabah 07:37'de bekleyen kararlar sorulur.</p>
+   <p>Güncelleme 10 Aralık 2026 sabahı (Mercek Oturum 27): Okuma 2 şema betiklerinin ilk ikisi yazıldı — taban–morph kelime hizası (6236 ayette 3 sapma, hepsi sınıflı) ve uyum hesaplayıcı v0.1.1 (sentetik sınama 35/35); denetim GEÇER, dondurulmadı. Kuyrukta 8 yeni soru (Q-45…Q-52: uyum ölçüleri, kelime adresi, konum sınıfı, 12:39/41 morph kusuru). <b>10 Aralık gecesi (Mercek Oturum 25):</b> Aile 3 kapı koşusu Windows'ta tamamlandı (geçerli) ve <b>kapı düştü</b> — ölçüm aleti Arapçaya benzeyen yapay dillerde kalibre edilemedi; Aşama 1 kapandı (md. 129), Kur'an'a dokunulmadı. Q-26 kör koşusu da yapıldı. <b>Bilgisayarınızda bekleyen koşu yok.</b> Her sabah 07:37'de bekleyen kararlar sorulur.</p>
   </div>
   <div class="figs" id="figs"></div>
  </div>
@@ -172,11 +172,11 @@ footer{font-size:13px;color:var(--mut);padding:18px max(5vw,16px) 28px;border-to
 {
 const KAT={okuma2:"Okuma 2",dil:"Dil borçları",metin:"Metin tabanı",aile3:"Aile 3",u08:"U08 / mukattaa",krip:"Kriptolog",test:"Ön-kayıtlı testler",arac:"Araç ve kayıt",korpus:"Kontrol korpusu",arayuz:"Arayüz"};
 const HAT=[
- {id:"s1",k:"okuma2",t:"Q-26 kör koşusu (sizde)",p:"doğrulama + 3 tekrar, kendi API anahtarınızla; sonra diff ve denetim (md. 127b)",lv:"Seviye 3 — onaylandı"},
+ {id:"s0b",k:"okuma2",t:"Sabah kartları: Q-12 dondurma, Q-27, Q-53…Q-56",p:"kozmik tetik listesinin dondurulması (Q-26 karşılaştırması ışığında) ve ön-dolgu kararı; tur 7 dış bağlam kolu: kolun açılması, şema yasak desenleri, yeni üye sayısı, döngüsellik kuralı",lv:"Seviye 2–3"},
  {id:"s1b",k:"okuma2",t:"Q-45…Q-52 kararları",p:"seyrek alanda ölçü, bant boşluğu, uç eşleme kapsamı, uyum paketi, eksik veride α, kelime adresi (morph k), konum sınıfı yolu, 12:39/41 morph düzeltmesi",lv:"Seviye 2–3"},
  {id:"s2",k:"okuma2",t:"Şema §8 betikleri (2 / 21 taslak)",p:"yazıldı: taban–morph hiza, uyum v0.1.1; sırada girdi betiği, opak adres (birim_no), izin listeli paket, doğrulayıcı",lv:"Seviye 1"},
  {id:"s3",k:"okuma2",t:"Okuyucu rol kartı + yalıtım",p:"yeni üye kartı; belleksiz API ortamı, kanarya; yalıtım denemesi (md. 96)",lv:"Seviye 2–3"},
- {id:"s4",k:"okuma2",t:"Bağımsız tetik listesi → Q-12 dondurma → Q-27",p:"37'yi görmemiş ajan 🜂 listesini kurar (md. 98c); liste donar (md. 98b); sonra ön-dolgu kararı",lv:"Seviye 3"},
+ {id:"s4",k:"okuma2",t:"Q-12 dondurma → Q-27",p:"bağımsız liste kuruldu (Q-26 bitti); sırada liste dondurma (md. 98b) ve ön-dolgu kararı — sabah",lv:"Seviye 3"},
  {id:"s5",k:"dil",t:"Altın kümenin kör tahlili",p:"60 kesin + 60 doğru, kör ajan; altın sürümü donar (md. 101c)",lv:"Seviye 3"},
  {id:"s6",k:"okuma2",t:"Şema dondurma",p:"ön-kayıt + kod kitabı donar",lv:"Seviye 3"},
  {id:"s7",k:"okuma2",t:"Evre 2: pilot sûre 37 Saffât",p:"iki kör okuyucu × 3 tekrar + denetçi; sizin 20 ayetiniz",lv:"Seviye 2–3"}];
@@ -194,6 +194,9 @@ const BEK=[
  {id:"b11",k:"arayuz",t:"Arayüz (kuran_okuma.html)",p:"fizikçi mercek metinleri kayıp; rozet kapsamı genişletilecek (A4)."},
  {id:"b12",k:"arayuz",t:"Ses / anlatım kolu",p:"Türkçe meal anlatımı, ses sentezi — ertelendi (A3)."},{id:"b13",k:"metin",t:"Diyanet meali (karşılaştırma kolu)",p:"Dış kaynak; dosya gerekirse sizden (md. 85b)."},{id:"b14",k:"aile3",t:"Aile 3 Aşama 1: KAPANDI (md. 129)",p:"kapı düştü (D3b YA 106/500; D3c, k8, K6 ölçüt ii) — koşu geçerli (denetim). Kur'an üzerinde T3 bu tasarımla koşulmaz; güç ölçümü yok. Sonra: daha güçlü null (kriptolog N1–N4) ayrı yeni ön-kayıtla; ELS / T4 / T15 aynı null sorununu taşır."},{id:"b15",k:"u08",t:"Mukattaa tam denetimi",p:"tasarım → koşu → U08 resmî kapanışı."},{id:"b16",k:"krip",t:"K-4 ve K-5 kartları",p:"kriptolog olgunlaştırır."},{id:"b17",k:"dil",t:"İ'râb ek gözlemleri (aday)",p:"-ات damme GEN 12 token; elif-i maksûreli adlar (مُوسَى) taranamadı; defter2 ACC sayımı edatları da sayıyor."},{id:"b18",k:"korpus",t:"Kontrol korpusu",p:"Kur'an'a özgülük için şart (md. 53d)."}];
 const BIT=[
+ {id:"d26",k:"aile3",t:"Aile 3 Aşama 1 kapandı — kapı düştü",p:"kapı-2 Windows'ta koşuldu (13 işçi, 4 500 birim; geçerli, Linux ile birebir). Uyumlu yapay dillerde iki null da tutmadı (D3b YA 106/500). Kur'an'a dokunulmadı; daha güçlü null ileride ayrı ön-kayıtla.",m:"md. 120–124, 129"},
+ {id:"d25",k:"okuma2",t:"Q-26 kör koşusu",p:"ortam doğrulaması temiz; R=3 geçerli 3/3; ajan 69 / kozmolog 26 / ortak 18 / sınıf farkı 1 (فَلَك). Yalnız kayıt.",m:"md. 126–127"},
+ {id:"d24",k:"okuma2",t:"Ekip masası tur 7: dış bağlam kolu",p:"5 uzman: ayrı kol, sûre kilidinden sonra; D0–D3 döngüsellik sınıfı; yeni üye 1 mi 2 mi → Q-53…Q-56",m:"Oturum 25"},
  {id:"d23",k:"okuma2",t:"İlk iki şema betiği (taslak)",p:"Taban–morph hiza: 3 sapma (37:130 tanım, 12:39/41 taban), morph kaynaklı 0. Uyum v0.1.1: κ/α/PABAK, bootstrap, H1–H3; v0.1 KALIR → GEÇER. Temsilci T27-1…T27-4.",m:"Oturum 27"},
  {id:"d21",k:"okuma2",t:"Şema ön-kayıt taslağı 1.1.1",p:"md. 92–105 metne işlendi; Q-31 tekrar kuralları yerleşti; denetim KALIR → GEÇER. Dondurulmadı.",m:"md. 92–105"},
  {id:"d22",k:"aile3",t:"Aile 3 Aşama 1 kararları",p:"iki null, K5/K7 (68 ayet), kesintide sürdürme, kapı erken ve Windows'ta, U-4/U-6 onayı, Kur'an kipi kapıdan içe aktarır.",m:"md. 106–123"},
