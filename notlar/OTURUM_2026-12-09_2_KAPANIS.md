@@ -52,7 +52,9 @@ Kararlar **md. 120–124**. Sıradaki madde: KARARLAR'ın sonundan + 1 (yazmadan
   Denetim GEÇERLİ koşu (Linux'ta 8 birim birebir eşit). Matematikçi + kriptolog okuması → **md. 129 "(a) Kapat, sonra tasarım"**: Aşama 1 kapandı, güç yok.
 - Ekip masası tur 7 (dış bağlam kolu, yeni üyeler): 5 kart + SENTEZ; kuyruğa Q-53…Q-56 (sabah oturumu).
 - Anlatıcı: `notlar/anlati/aile3_sade_anlatim.md` (md. 129'dan önce yazıldı; güncellenmeli).
-- Bekleyen kullanıcı işleri: `ciktilar/aile3/ara/t3_kapi` zip + SHA (denetim K-3) ve Windows'ta çıktı SHA teyidi (K-2); Q-26 kör koşusu (adımlar sohbette, md. 127b);
+- Denetim K-2 / K-3 kapandı (kullanıcının PowerShell çıktısı, 2026-12-10 23:49): Windows'ta `ciktilar/aile3/t3_kapi_onkayit.json` SHA256 B2EB8225DC9D7A0FB43920D5B3911A716752FDBE5B709CCAD6F595A0E93499BD (depodakiyle eşit);
+  ara kayıt arşivi `$HOME\Documents\t3_kapi_ara.zip` (kullanıcının makinesinde, depoda değil) SHA256 2BE92E71729EF15703937C26E1CCD06A1ECE5DF0FF59D31A4E08C50EF44D347D. Q-26 kör koşusu yapıldı (2e08fa56) ve diff kaydı başka oturumda (24e6257e); Q-12 dondurma kartı sabah oturumuna.
+- Bekleyen:
   "Kur'an içinden anahtar" öneri kartı yazılsın mı sorusu açık (kriptolog: yalnız sahte anahtar null'u N3 ile kurulabilir).
 - Ders: kapı bitince başlatma satırı yeniden çalıştırılırsa `.gunluk.json` üzerine yazılır → kılavuza "bitince yeniden çalıştırmayın" notu.
 
