@@ -2007,3 +2007,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       md. 126a); bu oturumun tek gerçek koşusu (md. 126c). Yönetici anahtarı görmez, kullanmaz. Sonuç gelince diff (`q26_diff.py --planlanan-r 3 --kozmolog-sha 0b568c85…`),
       ardından Q-12 dondurma kartı (Seviye 3, md. 98b).
 
+
+## 2026-12-10 — Mercek Oturum 27 (sabah hattı): uyum betiği v0.1.1'in üç ölçüm tanımı (`notlar/KUYRUK_okuma2.md` Q-45–Q-47; matematikçi kartı `notlar/ekip_masasi/okuma2_tur6/matematikci.md` §6 S1, S2, S4; denetim `notlar/denetim_okuma_sonu/rapor_oturum27_tur6.md` GEÇER)
+
+128. **Sabah kartları (AskUserQuestion ile tek tek, Seviye 2).**
+    - **(a) Q-45 seyrek alanda birincil uyum ölçüsü — kullanıcı: "(a) PABAK birincil".** Seçenekler: (a) seyrekte PABAK birincil, κ yanında; seyrek = ikili alanda pozitif
+      pay < 0,10 ya da > 0,90, çok kategoride en büyük pay > 0,90 · (b) κ her zaman birincil, PABAK yalnız ek · (c) seyrekte bant yok, yalnız betimleme. Yönetici ve matematikçi (a).
+      Örnek 21:30 (🜂 `tetik_gecerli` seyrek alan). Q-49 (S10, eksik veride α) ile birlikte okunur; Q-49 henüz sorulmadı.
+    - **(b) Q-46 bant boşluğu — kullanıcı: "(a) sinirli".** Nokta ≥ 0,80 ama %95 alt sınır < 0,67 → `sinirli`. Seçilmedi: (b) `guvenilmez`, (c) `kestirim_genis`. Yönetici (a).
+    - **(c) Q-47 uç eşlemesinde H2 / H3 kapsamı — kullanıcı: "(a) Sûre içi, pencereli".** Macar eşlemesi sûre içinde, pencere şartıyla; H3 H2 ile aynı pencereyi kullanır
+      (v0.1.1 hâli). Seçilmedi: (b) H3 yalnız aynı ayette, (c) H3 pencere şartsız. Yönetici (a). Örnek 35:19–20. Taslaktaki "ayet içi Macar eşlemesi" ifadesi buna göre düzeltilir.
+    - Sonuç: v0.1.1'in bu üç varsayılanı karar oldu; betik kodu değişmez. S3, S5, S7, S8, S9 (ilk yarı) ve S10 (Q-48, Q-49) açık.

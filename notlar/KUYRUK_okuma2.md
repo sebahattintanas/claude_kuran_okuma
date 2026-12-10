@@ -325,16 +325,16 @@ Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Bey
 Kaynak kısaltmaları: MA6 = `okuma2_tur6/matematikci.md` §6 (S1–S10), MT6 = `okuma2_tur6/metin_tarihci.md`, DB6 = `okuma2_tur6/dilbilimci.md`, KZ6 = `okuma2_tur6/kozmolog.md`, DN6 = denetim raporu.
 Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına kadar varsayılandır (temsilci).
 
-## Q-45 — Seyrek alanda birincil uyum ölçüsü ve "seyrek" tanımı · Seviye 2 (tek kart) · MA6 S1
+## Q-45 — Seyrek alanda birincil uyum ölçüsü ve "seyrek" tanımı · Seviye 2 (tek kart) · MA6 S1 · **KARAR: md. 128a (kullanıcı: "(a) PABAK birincil")**
 - (a) seyrekte PABAK birincil, κ yanında; seyrek = ikili alanda pozitif pay < 0,10 ya da > 0,90, çok kategoride en büyük pay > 0,90 · (b) κ her zaman birincil, PABAK yalnız ek · (c) seyrek alanda bant yok, yalnız betimleme. Eğilim (a) [MA6]. Taslak §4 "seyrekte PABAK"; MA2 B PABAK'ı "ek ölçü" sayıyordu. Q-49 (S10) ile birlikte okunur.
 - **Sade:** Bir etiket çok nadir ya da çok yaygınsa κ yapay olarak düşük çıkar; o durumda hangi sayıya bakılacağı.
 - **Örnek (21:30):** أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًۭا فَفَتَقْنَٰهُمَا — "İnkâr edenler görmediler mi ki gökler ve yer bitişikti, biz onları ayırdık." (yönetici çevirisi) 🜂 `tetik_gecerli` gibi alanlar ayetlerin çoğunda boştur: seyrek alan.
 
-## Q-46 — Bant boşluğu (nokta ≥ 0,80, %95 alt sınır < 0,67) · Seviye 2 (tek kart) · MA6 S2
+## Q-46 — Bant boşluğu (nokta ≥ 0,80, %95 alt sınır < 0,67) · Seviye 2 (tek kart) · MA6 S2 · **KARAR: md. 128b (kullanıcı: "(a) sinirli")**
 - (a) `sinirli` · (b) `guvenilmez` · (c) ayrı etiket `kestirim_genis`. Eğilim (a) [MA6].
 - **Sade:** Ortalama iyi ama belirsizlik çok büyükse etikete ne yazılacağı.
 
-## Q-47 — Uç eşlemesinde H2 / H3 kapsamı · Seviye 2 (tek kart) · MA6 S4
+## Q-47 — Uç eşlemesinde H2 / H3 kapsamı · Seviye 2 (tek kart) · MA6 S4 · **KARAR: md. 128c (kullanıcı: "(a) Sûre içi, pencereli")**
 - (a) v0.1: Macar eşlemesi sûre içinde, pencere koşuluyla; H3 H2 ile aynı pencere · (b) H3 yalnız aynı ayette · (c) H3 pencere koşulsuz, sûre içinde. Eğilim (a) [MA6]. Taslak "ayet içi" der, ama H2 tanımı gereği ayetler arasıdır.
 - **Sade:** İki okuyucu aynı karşıtlığı biraz farklı yerde ya da aynı kökün başka sözcüğüyle yazdığında neyin "aynı uç" sayılacağı.
 - **Örnek (35:19–20):** وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ · وَلَا ٱلظُّلُمَٰتُ وَلَا ٱلنُّورُ — "Kör ile gören bir olmaz, karanlıklar ile nur da." Bir okuyucu ucu 19'da, öteki 20'de yazarsa H2.
