@@ -165,3 +165,85 @@ dediğinde bu yedek kelimeleri mi gösteriyorlar, başka şeyleri mi? Yedek keli
 - "Ne kanıtlamaz" cümlesi kartla aynı tutulur.
 - İşlemsel ek (§3.7 öncelik, G-4 liste, G-9 "boş", §3.4 fark listesi): ya maddeye alınır ya da taslak şemayla birlikte SHA ile donar ve madde o SHA'yı anar (§5-4).
 - Betik denetim satırına şu eklenir: "4 NFC-dışı envanter anahtarlı lemma sentetik girdide eşleşir; kalıp / uç tetikli ama 🜂 tetiksiz sentetik ayet erişilebilir sayılır".
+
+---
+
+## Ek — md. 131 işleniş teyidi
+
+**Hüküm: KALIR.** Düzeltmeler kısa ve yalnız belge düzeyinde. Sayılar, betik ve bayt eşitliği doğru. Kalma nedenleri: K-1 (pilottan önce yapılması gereken körlük denetimi, pilottan sonra koşan betiğin satırına yazılmış) ve
+K-2 (G-2b maddede kullanıcı kararı gibi duruyor; geri alma talimatı da eksik). Düzeltmeden sonra kısa bir fark teyidi yeter.
+
+Denetçi: bağımsız denetim, Mercek Oturum 25 gece. Denetlenen commit 6029bc63 (HEAD~1 = f380ff31). Kur'an üzerinde ölçüm yapılmadı. Yalnız küme işlemi ve dosya karşılaştırması yapıldı.
+
+### 1. Şema 1.1.2 → 1.1.3 (`git diff HEAD~1 HEAD`)
+- SHA'lar: 1.1.2 f91bb470 → 1.1.3 68a25d8a. Taslak 0df88b04 → cb7cc2c1. Betik 51fa9a3f, JSON d4ec5f29. Hepsi iddiayla aynı. **GEÇER.**
+- numstat 47+ / 1−. Silinen tek satır durum satırı. `--word-diff` sonucuna göre bu satırda da yalnız sürüm (1.1.2 → 1.1.3), "ve 131" ve 1.1.3 tarih parçası değişmiş, başka sözcük silinmemiş.
+  Hunk yerleri şöyle: satır 3 (durum), 272–314 (§6, `kacirilan` duyarlılığı maddesinden sonra), 359–360 (§8), 430 (§9). §0–§5, §7, §10–§12'ye dokunulmamış. **GEÇER.**
+- Şema §6 maddesi (43 satır) ile taslak §8 madde bloğu karşılaştırıldı: bayt bayt eşit, şemada tek geçiş, iki dosya da NFC. **GEÇER.**
+- md. 131 ile çelişki: seçenek (c) doğru işlenmiş. 51 birincil. 30 ikincil kolda yalnız G-1, G-2, G-3 ve G-5 `fark30` satırı var; bu, kartın "geçiş, işaretlenme ve `kacirilan` dökümünde ayrı satır" sözüyle örtüşüyor. Ayrı tabloda tutuluyor, toplanmıyor.
+  `kacirilan` sınama ajanı dışarıda, kota cümlesi var. Seçimle çelişen ifade yok. Tek istisna G-2b (bkz. §4).
+- Hafif (H-1): durum satırının "Bağlayıcı: md. 83–89, 92–105" kısmı güncellenmemiş. 131 (ve 125) eklenmeli.
+
+### 2. `golge_fark30.py` → `golge_fark30.json`
+- İki koşu `/tmp` cwd'sinden yapıldı (`--cikti /tmp/gf{1,2}.json`). İkisi de d4ec5f29ad1d…cab50 verdi ve depodaki dosyayla eşit. cwd bağımsız, sınama 10/10. **GEÇER.**
+- Girdi kilitleri: diff 073dc5244cfc…, liste 9bc96018638e…, envanter 9c79c3ac89f9… tam 64 haneli SHA ile betikte, uyuşmazlıkta `dur`. Dosyaların bugünkü SHA'ları eşit. JSON `betik_sha256` 51fa9a3f… doğru. **GEÇER.**
+- Bağımsız türetim (betik kullanılmadan, iki yoldan):
+  (i) diff `toplu.cogunluk.yalniz_ajan` NFC (78) − liste `golge_liste.lemma` (51) = 30. Dosyanın `fark_kumesi` kümesiyle eşit.
+  (ii) Ham `yanit_t1..t3.json` `metin` → `secilen` çözüldü. KZ2 26 çıkarıldı (diff `kozmolog_tarafi.liste` = liste dosyasının tetik kümesi). n ≥ 2 → 78, t1 → 51, fark 30. Aynı küme çıktı.
+  30'un hepsi t1'de yok, t2 ve t3'te var, iki tekrarda da A1. 48 ortak. Gölgede olup çoğunlukta olmayanlar: حِجَج، رَجْفَة، مَطْلَع. Tetikle kesişim boş. **GEÇER.**
+- NFC-dışı ham envanter anahtarı: gölgede 4 (أَهِلَّة، خُنَّس، عَشِيَّة، كُنَّس), fark kümesinde 1 (صَيِّب). Toplam 5. Envanterden bağımsız sayıldı. JSON `nfc_olmayan_envanter_anahtari` = 1. **GEÇER.**
+- Hafif (H-2): taslak §5 satır 118–119 "betik ayrıca … gölge = diff t1 … sınar (10/10)" diyor. Gölge = t1 denetimi `dur` ile yapılıyor ve 10 sınamanın içinde değil. Sayı doğru, cümle kaba.
+
+### 3. Önceki bulgular (madde madde)
+| Madde | Yer | Hüküm |
+|---|---|---|
+| B-5 tetikli ayet | madde "Tetikli ayet"; taslak §2, §3.2 | **GEÇER** (26 🜂, kalıp / uç sayılmaz, tetikleyici 🜂 çıktısıyla eşit değilse durur) |
+| B-6 eşleşme alanı | madde "Gölge geçişi"; taslak §3.1 | **GEÇER** (`lemma` NFC; `envanter_anahtari` kullanılmaz; 4 + 1 doğru) |
+| ساعَة → غَد | taslak §7-1 | **GEÇER** (غَد ve سَبْت gölgede ve tetik değil; ساعَة tetik; düzeltme notu var) |
+| Ek 2-1 `lemma` alanı | madde | **GEÇER** |
+| Ek 2-2 26 🜂 | madde | **GEÇER** |
+| Ek 2-3 alan adları | madde "Girdiler" | **GEÇER** (`kaynak: "Q-26 ajan t1"`, `sinif_ajan_t1`, `secilme_sayisi` / `secilme_payda`) |
+| Ek 2-4 `kacirilan` kaynağı | madde "Girdiler" (kalın) | **GEÇER** |
+| Ek 2-5 K-kaydı sayısı (O-1) | madde "K-kaydı" | **GEÇER** |
+| Ek 2-6 (a)/(b) metni | — | **GEÇER** ((c) seçildiği için konusuz) |
+| Ek 2-7 "Ne kanıtlamaz" | madde son paragraf | **GEÇER** (kart cümleleri + md. 53d; içerik aynı) |
+| Ek 2-8 işlemsel ek | madde "K-kaydı kategorisi", G-4, G-9, "Katman", "Zaman ve kota" | **GEÇER** (ikisi birden; çelişkide madde geçerli) |
+| Ek 2-9 betik denetim satırı | şema §8 `golge_karsilastirma.py` | **GEÇER** (5 NFC-dışı lemma; kalıp / uç tetikli, 🜂 tetiksiz ayet erişilebilir) |
+| §10-1 | taslak §1, §10-1; madde | **GEÇER** |
+| O-3 katman | madde "Katman" | **GEÇER** |
+| O-4 ifadeler | taslak §1, G-6, madde | **GEÇER** |
+| O-2 → G-2b | madde, taslak §4 | **KALIR**: bkz. §4 |
+
+### 4. G-2b: sapma mı, izinli tamamlama mı (görüş)
+- **Olgu.** md. 131'in "Gereği" satırı şöyle: "denetim Ek 2 düzeltmeleri + (c) metni işlenir". O-2 Ek 2'de değil, benim "Önerilen" listemdeydi. Kullanıcının gördüğü kartın sayı listesinde de yok. md. 130'a göre hangi sayıların raporlanacağı Seviye 3 tanım içeriği.
+  Yani G-2b'yi eklemek ne yöneticinin ne matematikçinin karar verebileceği bir **tamamlama**. Bu bir kullanıcı kararı gerektiriyor.
+- **Sapma değil.** Henüz donmuş bir şey yok. Şema TASLAK, ölçüm de yapılmadı. Ekleme diff sonrası ama pilot öncesi. O-2'nin gerekçesi ("önceden yazılmazsa pilottan sonra eklenemez") ve geri alınabilir olması, taslakta durmasını meşru kılıyor.
+- **Şema dondurma kartında gösterilmesi yeter mi?** Koşullu evet. Bugünkü hâliyle hayır:
+  - **K-2a:** Madde başlığı "md. 131, kullanıcı: (c) …" diye başlıyor. G-2b satırı yalnız "kartın kısa sayı listesinde yoktu, … ayrıca gösterilir" diyor. Donmuş metni okuyan biri G-2b'yi kullanıcı kararı sanabilir.
+    Düzeltme: iki dosyada da (madde ve taslak §4 satırı) "**(öneri; kullanıcı onayı bekliyor, Seviye 3 — şema dondurma kartında tek madde olarak sorulur)**" etiketi olmalı. Madde bayt eşitliği korunmalı.
+  - **K-2b:** KUYRUK notu "yalnız o cümle ve taslak §4 G-2b satırı silinir" diyor. Bu eksik. G-2b şu yerlerde de geçiyor: şema §8 `golge_karsilastirma.py` satırı "(+ G-2b)", taslak §2 okuyucu kayıtları satırı ("(G-2b için) `tetik_gecerli` okunur"; bu, girdi kapsamını genişletiyor), §3.2 O-2 notu, §7-7, §8 tablo satırı ve §10-5.
+    Silme talimatı bu yerlerin hepsini saymalı. Yoksa silindiğinde artık izler kalır.
+  - **K-2c:** KUYRUK notunun bir Q numarası yok. Notun Q-numaralı kuyruk maddesine çevrilmesi gerekiyor: örnek ayet (9:36; يَوْم tetiği), (a) tut / (b) çıkar seçenekleri ve yönetici eğilimi ile. Böylece dondurma kartında ayrı ve örnekli sorulur, toplu onaya gömülmez.
+  - Hafif (H-3): G-2b "ayetteki bütün 🜂 tetikleri … `tetik_gecerli` kaydında" diyor. Bu, `tetik_gecerli`nin tetik başına tutulduğunu varsayıyor. Şema §3 bu alanın kardinalitesini yazmıyor (ayet başına mı, tetik başına mı). `belirsiz` değerinin nasıl sayılacağı da yazılı değil.
+    Bu nokta O-1 gibi "şema dondurulurken kesinleşir" bağımlılığına eklenmeli.
+
+### 5. §8 betik satırları ve denetim ölçütleri
+- `golge_fark30.py` satırı: iddialar doğru (bkz. §2). **GEÇER.**
+- **K-1 (orta):** Şema §8 `golge_karsilastirma.py` satırının denetim sütununun sonunda "paket denetimi: `golge_liste` / `fark_kumesi` lemmalarına ait işaret / ön-dolgu satırı 0" yazıyor. Bu betik **pilot kilidinden sonra** koşuyor. Körlük denetiminin ise paketler okuyuculara gitmeden **önce** yapılması gerekiyor.
+  Taslak §6-1 bunu doğru yerde istiyor ("§8 paket denetimine bir satır"). Ama şemada bu denetim pilot sonrası betiğin satırına yazılmış.
+  Ayrıca taslak §8'deki aynı tablo satırında bu cümle yok, yani şema §8 ile taslak §8 tablo satırı birbirinden farklı. (Değişiklik özetindeki bayt eşitliği iddiası yalnız madde içindi ve doğru. Tablo satırları için öyle bir iddia yok.)
+  Düzeltme: cümle `okuma2_girdi.py` satırının denetim sütununa (izin listesi taraması yanına) taşınmalı ve iki dosyada aynı yazılmalı.
+- Hafif (H-4): "tetikli ayet kümesi tetikleyici 🜂 çıktısıyla eşit" denetimi, §8 "kalıp / uç / 🜂 tetikleyicileri" betiğinin çıktısında türün ayrı işaretlenmesine bağlı. Bu, o satırın denetimine "tür alanı (kalıp / uç / 🜂) ayrı" diye eklenmeli.
+- Ölçütler (sentetik kayıtla birebir beklenen sayılar; NFC / NFD; 5 lemma; kalıp / uç tetikli, 🜂 tetiksiz ayet; `tetik` kategorisinde durma; iki koşu aynı SHA): yeterli. Bir eksik var: G-2b kalırsa `tetik_gecerli` = `anlam dışı` / karışık / `belirsiz` sentetik ayetleri de bu ölçütlere eklenmeli.
+
+### 6. Otomatik denetimler ve kayıt
+- `turkce_denetim.py` (`tablolar/` içinden): karşılıksız kök 0. **GEÇER.**
+- `anahtar_denetim.py` (`PYTHONHASHSEED=0`, `betikler/`): taban farkı yalnız 2. satır. "taranan 83827" (taban 83696), BOZUK 258 aynı, bozuk listesi birebir.
+  HEAD~1 worktree'sinde aynı betik 83806 verdi (önceki denetimdeki değer). +21'in tamamı bu commit'in iki `.py` / `.json` dosyasından geliyor. **GEÇER.** Taban yenileme hâlâ ayrı bir Seviye 1 iş.
+- `boyut_denetim.py`: rc 0.
+- Commit eksiksizliği: değişen 6 dosyanın hepsi 6029bc63'te. Çalışma ağacında yalnız `notlar/denetim_okuma_sonu/rapor_q27_kart.md` izlenmiyor. Bu işle ilgisi yok, ama yöneticinin bilmesi gerekir.
+- Değişiklik özeti (`GOLGE_md131_DEGISIKLIK.md`): eşleme tablosu taslakla tutarlı. "Değişmeyen §0–§5, §7, §10–§12" iddiası diff ile doğrulandı.
+
+### GEÇER için gerekenler
+Zorunlu: K-1 (paket denetimi cümlesi `okuma2_girdi.py` satırına; iki dosyada aynı); K-2a (G-2b "öneri, onay bekliyor" etiketi; madde bayt eşitliği korunur); K-2b (KUYRUK silme talimatı bütün yerleri sayar); K-2c (G-2b Q-numaralı, örnekli kuyruk maddesi).
+Önerilen: H-1 … H-4. Düzeltmeden sonra kısa bir fark teyidi yeter: şema ve taslakta yalnız bu satırlar değişmeli, madde bayt eşitliği yeniden sınanmalı.

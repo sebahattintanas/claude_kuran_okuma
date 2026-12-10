@@ -2062,3 +2062,13 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     Seçenekler: (a) + 78'in tamamı ikincil · (b) yalnız 51 · **(c) 51 + fark kümesi 30 ikincil kol** (ajanın 2.–3. tekrarı, hepsi A1: hava olayları, sular, yeryüzü şekilleri, iki yer adı; diff sonrası
     ortaya çıktı, tek çekilişe bağlı) · (d) şimdi karar verme. Yönetici (b), ikinci (c); matematikçi görüşü (c), ikinci (b). Kota: ajan çağrısı yok → gerçek koşu kotasına girmez (yönetici).
     Gereği: madde Okuma 2 şema ön-kaydının pilot bölümüne girer (yeni ön-kayıt açılmaz); denetim Ek 2 düzeltmeleri + (c) metni işlenir; denetçi fark teyidi.
+
+132. **Q-27 ön-dolgu görünürlüğü ve `ondolgu.jsonl` (Seviye 3, körlük usulü; md. 85e'nin ikinci daraltması; AskUserQuestion, tek kart) — kullanıcı: "(a1) Karşıtlık + gök/yer".**
+    Kart: denetim `notlar/denetim_okuma_sonu/rapor_q27_kart.md` (kuyruktaki hâl KALIR; düzeltilmiş kart soruldu). Okuyucu paketine 8. dosya `ondolgu.jsonl` girer; `katman` {`uc_k1`, `k_tetik`};
+    `k_tetik` adayları yalnız donmuş 26 tetik lemmasından (md. 130, `k_tetik_listesi.json` 9bc96018…); kalıp (`kalip`), vakıf adayı (`vakif`) ve anlatı ön-dolguları (1P, قَالَ alıntı derinliği,
+    adlı aktör, hitap) `gizli/ondolgu_gizli.jsonl`'da; gölge 51 hiçbir dosyaya girmez. Okuyucu `ondolgu.jsonl`'a yazmaz; yanıt `aday_yanit[]` ({aday_id, karar ∈ onay/ret/belirsiz}), değiştirilen aday
+    `yerine_aday_id`; kural ↔ okuyucu taban κ ve onay / el-ek ayrımı raporlanır. Kalıp tarafında md. 97b'nin "onaylanan aday" tabakası okuma sonrası eşlemeyle kurulur (bağımsız rastlaşma; şema §12-5).
+    Örnek 2:30 (ٱلْأَرْضِ `k_tetik`; قَالَ / "biz" anlatı → gizli). Seçenekler: (a1) · (a2) + kalıp ve vakıf · (b) hiçbiri (md. 98a yeniden açılır) · (c) gölge hariç hepsi · (d) ertele.
+    Seçenekler 2026-12-08'de, Q-26 diff'inden önce yazıldı. Yönetici (a1); kriptolog (a1) [KR3 §4.6]. Kota: koşu yok.
+    Gereği: şema §4 / §5 "Q-27 bekliyor" satırları tek düzeltmede, diff ile (denetim listesi: şema sat. 3–4, 145, 162, 174, 181, 191–192, 233, 397; kuyruk sat. 10, 27); `ifade` adayı (şema §3)
+    hangi tarafa — yönetici şema dondurmadan önce yazar; `okuma2_girdi.py` denetimi: her `k_tetik` adayı 26'dan, gölge 51'e ait hiçbir aday yok (paket ya da `gizli/`).
