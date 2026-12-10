@@ -84,3 +84,56 @@ Düzeltme: Dondurma kaydında `bilinen_sinirlar` alanına ve karta birer satır 
 
 ## GEÇER için gerekenler
 Zorunlu: B-1 … B-5, B-7, B-8 ve etiketsiz iki meal. Önerilen: B-6, B-9, B-10. Bunlar düzeltildikten sonra kısa kart ile kozmolog taslağı arasındaki fark (diff) yeniden denetlenir. Sayılarda düzeltme gerekmiyor.
+
+---
+
+## Ek: kısa kart yeniden denetimi (`notlar/okuma2/Q12_KART_kullanici.md`, yönetici)
+
+### Karar: **KALIR** (yalnız metin düzeltmesi gerekiyor; sayılar doğru)
+
+### Doğrulananlar
+- Diff tablosu (satır 14–16): 69/26/18/51/8, 100/26/22/78/4, 62/26/18/44/8. Bağımsız hesapla aynı.
+- 1. tekrardaki yalnız ajan dökümü (satır 18): G1 24 + G3 8 + G4 5 + G2a 3 + G5 3 + G2b 2 + G2c 3 + G2d 3 = 51, Ek A'dan yeniden sayıldı. Örnekler doğru: takvim birimleri شَهْر، عام، حِجَج; özel gün adları سَبْت، جُمُعَة، رَمَضان.
+- "30 lemma": G6/G7 grubunda 2. ve 3. tekrarın ikisinin birden seçtiği lemma sayısı doğru (birleşimde 36).
+- (b) 77, (b′) 104 (G7'nin çoğunluk değeri 15), (c) 66. "(c) 1. tekrarla 69" toplam liste sayısıdır: 26 + 43, eklenen 43 = G1 24, G2a 3, G3 8, G4 5, G5 3. Doğru; açıklık için hücreye "26 + 43 = 69" yazılmalı.
+- Yalnız kozmolog satırı (satır 19): 4 lemma 2/3 seçildi, حِين 1/3, ماء، أَجَل، أَبَدًا 0/3. Doğru.
+- md. 98b ve 98c okuması (satır 7–8) bu kez doğru: md. 98c'nin diff'in listeye yansıması konusunda sustuğu yazılmış.
+- (b′) sapma, (c) sonradan çizilen sınırlar ve ikincil düzey, (d) yeni analiz tanımı (Seviye 3) ve sonradan tasarım etiketlenmiş. فَلَك beyanı kozmoloğun bugünkü beyanı olarak etiketlenmiş. Ö-5 sınır 3'te yer almış.
+- Mealler: satır 20'de "meal bellekten" iki örneği de kapsıyor. Örnek ayetler daha önce morph ile doğrulanmıştı. Arapça + meal, (a)…(d), Sade satırı ve eğilim kartta var.
+
+### Bulgular
+**E-1 (ağır, olgu hatası), satır 31: "açık ön-kayıtlar: Okuma 2 şema taslağı, U08 = 2, kota dolu".** Kayıtla çelişiyor:
+- `OTURUM_2026-12-08_2_KAPANIS.md` satır 35: "Açık ön-kayıt kotası: Okuma 2 şeması + Aile 3 Aşama 1 = 2 (dolu)". Bu sayımda U08 yok.
+- md. 129 (KARARLAR satır 2034): Aile 3 Aşama 1 kapandı, "açık ön-kayıt sayısı bir azalır".
+- Kayda göre bugünkü sayı 1 (Okuma 2 şeması). U08'in durumu (`ONKAYIT_U08.md`: "DONDURMAYA HAZIR … DONDURULMADI") kotaya hiç sayılmamış.
+
+Bu sayı (d)'nin sonucunu değiştiriyor ("ayrı dosya açılamaz"). Düzeltme: Ya sayı 1 yazılır, ya U08'in açık sayıldığı bir kayıtla (md. numarası) gösterilir. Gösterilirse 12-08 sayımının hatalı olduğu da ayrıca kayda geçer.
+
+**E-2 (orta), satır 37 ve 42: "ajan listesinden eklenen hiçbir lemma 37 kaynaklı sızıntı taşıyamaz".**
+- Fazla güçlü bir iddia ve kartın kendi 3. sınırıyla çelişiyor. Ajan 37'yi bu projede görmedi; ama aynı model ailesinden ve Kur'an'ı (37 dahil) önceden tanıyor (Ö-5).
+- Doğru cümle şu olur: "proje içi maruziyetten (Okuma 1'de 37'nin okunması) gelen sızıntıyı taşımaz; model önbilgisi kapatılamaz".
+- "ماء، أَجَل، أَبَدًا، حِين genel sözcüklerdir" bir yorumdur ve sızıntı yok izlenimi veriyor. Ya silinmeli ya "yorum, ölçülmedi" diye etiketlenmeli.
+- "4'ünü ajanın çoğunluğu seçti" ikincil düzeydir; birincil düzeyde 8'in hepsi yalnız kozmolog tarafında kalıyor. Bu da yazılmalı.
+
+**E-3 (orta), satır 28 ve 42: (b) için "diff görüldükten sonra hiçbir seçim yapmadan".** Fazla iddialı:
+- md. 126a, 1. tekrarı diff raporu için birincil düzey olarak belirledi, listeyi kurmak için değil. "1. tekrarı listeye taşı" kuralı diff görüldükten sonra öneriliyor.
+- (b)'nin md. 98b'ye uyması da 1. tekrarın A1'i dar okumasına bağlı ve bu diff'te görüldü. 2. ya da 3. tekrar birincil olsaydı (b) sapma olurdu (G7).
+- Düzeltme: "birincil düzey önceden belirlenmişti; listeye taşıma kuralı diff'ten sonra önerildi; md. 98b uyumu 1. tekrarın dar A1 okumasına bağlı" yazılmalı. Bunu (b) satırına da eklemek gerekir.
+
+**E-4 (orta), denge, satır 28 ve 43:** (a), (c) ve (d)'nin bedelleri tablo ya da eğilim içinde yazılmış. (b)'nin yöntem bedeli ise yalnız kozmolog satırında var:
+- `kacirilan` artık karma bir listeyi ölçer;
+- sonradan yapılacak bir denetim için bağımsız kurucu kalmaz;
+- 1. tekrar, tekrarlar arasında en uç A1 okumasını yapan tek bir çekiliştir.
+
+Eğilim (b) olduğu için bu bedel (b)'nin "Not" hücresine taşınmalı. Taşınırsa eğilim kartı yanlı kılmaz.
+
+**E-5 (hafif), satır 22: "ajan üç tekrarda da 'zaman birimi değil' diye almadı".** T3'ün notu "belirli süre, ecel" (`sinirda`); "birim değil" notu yalnız T1 ve T2'de var. Düzeltme: "üç tekrarda da almadı; T1 ve T2 notu 'birim değil'".
+
+**E-6 (hafif), satır 42: "md. 98c listenin bağımsız ajan tarafından *kurulmasını* seçti".** Doğru. Ama satır 8'deki "98c listeye yansımayı söylemez" ile birlikte okunmalı. Gerekçe "98c'nin ruhuna en yakın" diye yumuşatılmalı, "98c gerektirir" izlenimi vermemeli.
+
+### GEÇER için gerekenler
+E-1 … E-4 zorunlu, E-5 ve E-6 önerilir. Sayılarda düzeltme gerekmiyor. Düzeltmeden sonra kısa bir fark (diff) teyidi yeter.
+
+**Ek 2 (kısa fark teyidi, E-1…E-6 sonrası): KALIR (tek satır).** E-1 (açık ön-kayıt 1, kaynak gösterildi), E-2, E-3, E-4 ve E-6 doğru işlenmiş; eğilim (a), ikinci tercih (b), kozmolog görüşü ayrı satırda; denge sorunu yok. **Kalan:** E-5 yalnız satır 19'da düzeltilmiş; satır 22'de hâlâ "ajan üç tekrarda da 'zaman birimi değil' diye almadı" yazıyor (T3 notu "belirli süre, ecel"). Düzeltme: "ajan üç tekrarda da almadı (T1–T2 notu 'birim değil')". Hafif öneri: satır 42'deki "md. 98b'nin öngördüğü … genişleme" ifadesi, 98b'nin pilot sonrasında yeniden soracağı şeyin "(b) ışık / atmosfer kapsamı" olduğunu açıkça yazsın; satır 3'e "E-1…E-6" eklensin. Satır 22 diff ile teyit edilince GEÇER.
+
+**Ek 3 (son teyit): GEÇER.** Satır 22 önerilen metinle düzeltilmiş; kartta "zaman birimi değil" ifadesi artık yok (0 eşleşme). Satır 3'e E-1…E-6 eklenmiş. Satır 42, md. 98b'nin pilottan sonra yeniden soracağı şeyi "(b) ışık / atmosfer" kapsamı olarak açıkça yazıyor. Açık bulgu kalmadı. Kart `notlar/okuma2/Q12_KART_kullanici.md` henüz izlenmiyor; commit'e girmesi gerekiyor.
