@@ -8744,3 +8744,9 @@ Beş sûre, 23 ayet, beş tek blok. Yeni kök 6 (جيد, مسد, صمد, كفأ,
 ## KAPANDI — o7_morph_duzeltme.py koruması (rapor_md89a C-1; 2026-12-08)
 temsilci onayı (md. 58c yetkisiyle) — betikler/o7_morph_duzeltme.py yazma öncesi koruma (morph_duzeltme.json md. 89a / 105 eklerini taşıyorsa "DUR"; rapor_md89a C-1 kapanır) — öneren: denetçi, denetçi: GEÇER (teyit: `rapor_md89a.md` "C-1 kapanış teyidi").
 o7 SHA b711a6867579428f24d9445d8ab3c9240823bead80692fcdd9dc1c6a29d9692d; morph_duzeltme.json f0ab71003bf76d2a8d7d359f1a433d2e257c87819714c832664c824ae459c7b8 değişmedi. Not: koruma o7'nin 30 kayıtlık meşru yeniden üretimini de durdurur; gerekirse dosya önce git geçmişinden alınır. Bir sonraki oturum başında kullanıcıya listelenir.
+
+## Mercek Oturum 27 (2026-12-10) — tur 6'dan açık borçlar
+- [ ] *(okurken fark edildi, DB6; doğrulanmadı)* `birim_no` 6 hex rakamla bitebilir → `4f2a91:3:1` içindeki `91:3:1` taslak §5 yasak deseni `\d+:\d+:\d+`'e uyar; temiz pakette yanlış alarm. Desen sola bağlanmalı ya da `birim_no` harfle bitmeli — `okuma2_girdi.py` yazılırken denetçiye.
+- [ ] Münâdâ muzâf i'râb borcu (DB6): 33:30, 55:33 (ayrı kart, Seviye 3); يَٰقَوْمِ / بُنَىّ / عَبْد sınıfında NOM–ACC tutarsızlığı (ayrı tarama, md. 85c gibi; Seviye 3, sonra). Araç açığı; kanıt değildir.
+- [ ] Taban–morph hiza öneri Ö1-1…Ö1-3 (denetim `rapor_oturum27_tur6.md` §1); uyum Ö2-6 (yapay dizgelerin korpus dışılığını sürekli denetleyen salt okur betik).
+- [ ] Uyum v0.2: Q-45…Q-49 yanıtlarından sonra; `kip` MASI-α, kenar Dice, Kat 3 B-cubed, uzunluk tabakası, kural↔okuyucu κ (Q-27), ağırlıklı uyum (Q-8).

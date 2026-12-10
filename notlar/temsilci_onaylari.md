@@ -31,3 +31,23 @@ Yalnız Seviye 1 işler. Yönetici her oturum başında bu dosyadaki son oturumu
   bugün BOZUK listesinde fark 0. Kalan tek fark buradaki sayı satırıydı.
 - **Uyarı:** `taranan` sayısı her yeni `.py` / `.json` dosyasında yine kayar (ör. `aile3_t3.py` sürüm 4, kapı çıktıları). Ölçüt BOZUK listesidir; sayı satırı farkı tek başına borç sayılmaz.
 - Commit / push yapılmadı (yöneticinin işi).
+
+---
+
+## 2026-12-10 — Mercek Oturum 27
+
+### T27-1 — taban–morph kelime hizası (taslak kaydı)
+`temsilci onayı (md. 58c yetkisiyle) — taban–morph kelime hizası: betikler/okuma2/taban_morph_hiza.py (f5cce614…c794), ciktilar/okuma2/taban_morph_hiza.json (38e8b207…9846) ve notlar/ekip_masasi/okuma2_tur6/metin_tarihci.md'nin depoya taslak kaydı (3 sapma sınıflı: 37:130 tanım kaynaklı, 12:39:1 / 12:41:1 taban kaynaklı; morph kaynaklı 0) — öneren: metin_tarihci, denetçi: GEÇER (rapor_oturum27_tur6.md §1)`
+- Açık öneriler (engelleyici değil): Ö1-1 `SINIF` dörtlü anahtar, Ö1-2 kıraat notu "bellekten, doğrulanmadı", Ö1-3 sıfır sayaçlar açık; uygulanırsa SHA değişir → yeni denetim + ayrı kayıt.
+
+### T27-2 — uyum + hizalama v0.1.1 (DONMAMIŞ taslak kaydı)
+`temsilci onayı (md. 58c yetkisiyle) — uyum + hizalama v0.1.1: betikler/okuma2/uyum.py (SURUM 0.1.1, a1887112…cdaa), betikler/okuma2/uyum_sinama.py (2c2989ab…aa63; 35/35) ve notlar/ekip_masasi/okuma2_tur6/matematikci.md'nin DONMAMIŞ taslak olarak depoya kaydı — öneren: matematikci, denetçi: GEÇER (rapor_oturum27_tur6.md, Ek: v0.1.1 yeniden denetimi)`
+- S1–S10 varsayılanları onaylanmış sayılmaz (kuyruk Q-45…Q-49). Dondurma Seviye 3.
+
+### T27-3 — kozmolog kartının kaydı
+`temsilci onayı (md. 58c yetkisiyle) — notlar/ekip_masasi/okuma2_tur6/kozmolog.md (KZ6) kartının depoya kaydı — öneren: kozmolog, denetçi: GEÇER (rapor_oturum27_tur6.md §3)`
+- Ad açıklığı (taslak sat. 101–102 → `kuram_kaynagi: dis_arac`) uygulanmadı (diff denetimi bekler); §11-8 "kapandı" yazılmadı, yalnız durum notu (üst seviyeye çıktı; kuyruk Q-51).
+
+### T27-4 — 12:39 / 12:41 morph gözleminin "bekliyor" kaydı
+`temsilci onayı (md. 58c yetkisiyle) — metin_tarihci §6-3 (12:39 / 12:41 morph i'râb gözlemi) "bekliyor" kaydı, dilbilimci değerlendirmesine — öneren: metin_tarihci, denetçi: GEÇER (rapor_oturum27_tur6.md §1 Ö1-4)`
+- Dilbilimci değerlendirdi (DB6, `kesin`); düzeltme Seviye 3 → kuyruk Q-52. "Okurken fark edildi" etiketi korunur.

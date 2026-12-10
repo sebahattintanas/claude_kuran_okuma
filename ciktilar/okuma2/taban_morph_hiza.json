@@ -1,0 +1,221 @@
+{
+ "ad": "taban–morph kelime hizası (Okuma 2 taslak §8; DB3 §4.10)",
+ "etiket": "altyapı denetimi; bulgu değil; metin istatistiği yok",
+ "betik": "betikler/okuma2/taban_morph_hiza.py",
+ "komut": "PYTHONHASHSEED=0 python3 -B betikler/okuma2/taban_morph_hiza.py",
+ "sha256": {
+  "betik": "f5cce614716c2eca71c16317f4aed42f7f7013da3ad503aadfbde09b76fac794",
+  "veri/morph.txt": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f",
+  "veri/kuran_veri.json": "64f9f07d28ae0eeed7bf2dae076713c0602e8003b365ac4635621bd8e5761853",
+  "tablolar/metin_duzeltme.json": "600b486091d5376a830aa94843454a7a3abbb0f3efaa9839d7de0fc9e60498bc",
+  "betikler/metin_taban.py": "5b83779acbe0099877d96e0ef0c72ca5cf10455970981e31a7374389349b4eeb",
+  "betikler/aile3_taban.py": "1ab258a59a7a458fefac4950add6ffecce1c37c009776bdd4299b9286c8d861d"
+ },
+ "morph_ayet_sayisi": 6236,
+ "dabt_notu": "Dabt farkı kod noktaları yalnız tabanda fazla: U+06ED (küçük alt mim) ve U+06E2 (küçük üst mim) iklâb / tenvin tecvid işaretleri morph'ta yok; U+FEFF 1:1'in ilk tokenındaki BOM (kodlama artığı, md. 71d). Normalleştirilmez; manifestte 'bilinen dabt farkı' (MT3 §2.3).",
+ "olcut": "ayet başına kelime sayısı eşit; sapma listesi 0 ya da kayıtlı (sınıflı)",
+ "kollar": {
+  "ana": {
+   "sayilar": {
+    "ayet": 6236,
+    "ayet_kesintili_k": 0,
+    "ayet_sayi_esit": 6235,
+    "kelime": 77426,
+    "kelime_dabt_farki": 6644,
+    "kelime_esit": 70780,
+    "kelime_rasm_farki": 2
+   },
+   "sapma_sayisi": 3,
+   "sapma_tur": {
+    "icerik": 2,
+    "sayi": 1
+   },
+   "sapmalar": [
+    {
+     "adres": "12:39:1",
+     "tur": "icerik",
+     "taban": "يَٰصَٰحِبَىِ",
+     "morph": "يَٰصَىٰحِبَىِ",
+     "taban_rasm2": "يصحبي",
+     "morph_rasm2": "يصيحبي",
+     "aciklama": "yalnız ana kol: md. 83a / 86 düzeltmesi (tablolar/metin_duzeltme.json K2) ana kola dişsiz يَٰصَٰحِبَىِ yazar; morph eski ar_saf'ın dişli يَٰصَىٰحِبَىِ biçimini taşır (= disli kolu). Sayı eşit; rasm-2'de bir diş (ي). Bilinen, karara bağlı fark.",
+     "sinif": "taban"
+    },
+    {
+     "adres": "12:41:1",
+     "tur": "icerik",
+     "taban": "يَٰصَٰحِبَىِ",
+     "morph": "يَٰصَىٰحِبَىِ",
+     "taban_rasm2": "يصحبي",
+     "morph_rasm2": "يصيحبي",
+     "aciklama": "12:39 ile aynı (md. 83a / 86, K2).",
+     "sinif": "taban"
+    },
+    {
+     "adres": "37:130",
+     "tur": "sayi",
+     "taban": 4,
+     "morph": 3,
+     "ilk_ayrisan_kelime": 3,
+     "taban_kesit": "إِلْ يَاسِينَ",
+     "morph_kesit": "إِلْ يَاسِينَ",
+     "aciklama": "إِلْ يَاسِينَ: mushaf rasmı iki token yazar (Hafs tek ad إِلْيَاسِينَ okur; Nâfi', İbn Âmir, Ya'kûb آلِ يَاسِينَ); morph 37:130:3 tek kelime (içinde boşluk). Önceden kayıtlı: notlar/AILE3_ASAMA0_rapor.md, aile3_taban.py sozcuk_birimi_notu.",
+     "sinif": "tanim"
+    }
+   ],
+   "dabt_farki_kod_noktasi": {
+    "tabanda_fazla": {
+     "U+06E2": 1935,
+     "U+06ED": 4708,
+     "U+FEFF": 1
+    },
+    "morphta_fazla": {}
+   },
+   "dabt_ornek_ilk10": [
+    {
+     "adres": "1:1:1",
+     "taban": "﻿بِسْمِ",
+     "morph": "بِسْمِ"
+    },
+    {
+     "adres": "2:2:6",
+     "taban": "هُدًۭى",
+     "morph": "هُدًى"
+    },
+    {
+     "adres": "2:5:3",
+     "taban": "هُدًۭى",
+     "morph": "هُدًى"
+    },
+    {
+     "adres": "2:7:9",
+     "taban": "غِشَٰوَةٌۭ",
+     "morph": "غِشَٰوَةٌ"
+    },
+    {
+     "adres": "2:7:12",
+     "taban": "عَظِيمٌۭ",
+     "morph": "عَظِيمٌ"
+    },
+    {
+     "adres": "2:10:3",
+     "taban": "مَّرَضٌۭ",
+     "morph": "مَّرَضٌ"
+    },
+    {
+     "adres": "2:10:6",
+     "taban": "مَرَضًۭا",
+     "morph": "مَرَضًا"
+    },
+    {
+     "adres": "2:17:5",
+     "taban": "نَارًۭا",
+     "morph": "نَارًا"
+    },
+    {
+     "adres": "2:17:15",
+     "taban": "ظُلُمَٰتٍۢ",
+     "morph": "ظُلُمَٰتٍ"
+    },
+    {
+     "adres": "2:18:3",
+     "taban": "عُمْىٌۭ",
+     "morph": "عُمْىٌ"
+    }
+   ],
+   "taban_birlesik_sha": "9d071b4bdd6e585b140694cfa7236aff762e48dd4396775116bdb911095f32d8"
+  },
+  "disli": {
+   "sayilar": {
+    "ayet": 6236,
+    "ayet_kesintili_k": 0,
+    "ayet_sayi_esit": 6235,
+    "kelime": 77426,
+    "kelime_dabt_farki": 6644,
+    "kelime_esit": 70782
+   },
+   "sapma_sayisi": 1,
+   "sapma_tur": {
+    "sayi": 1
+   },
+   "sapmalar": [
+    {
+     "adres": "37:130",
+     "tur": "sayi",
+     "taban": 4,
+     "morph": 3,
+     "ilk_ayrisan_kelime": 3,
+     "taban_kesit": "إِلْ يَاسِينَ",
+     "morph_kesit": "إِلْ يَاسِينَ",
+     "aciklama": "إِلْ يَاسِينَ: mushaf rasmı iki token yazar (Hafs tek ad إِلْيَاسِينَ okur; Nâfi', İbn Âmir, Ya'kûb آلِ يَاسِينَ); morph 37:130:3 tek kelime (içinde boşluk). Önceden kayıtlı: notlar/AILE3_ASAMA0_rapor.md, aile3_taban.py sozcuk_birimi_notu.",
+     "sinif": "tanim"
+    }
+   ],
+   "dabt_farki_kod_noktasi": {
+    "tabanda_fazla": {
+     "U+06E2": 1935,
+     "U+06ED": 4708,
+     "U+FEFF": 1
+    },
+    "morphta_fazla": {}
+   },
+   "dabt_ornek_ilk10": [
+    {
+     "adres": "1:1:1",
+     "taban": "﻿بِسْمِ",
+     "morph": "بِسْمِ"
+    },
+    {
+     "adres": "2:2:6",
+     "taban": "هُدًۭى",
+     "morph": "هُدًى"
+    },
+    {
+     "adres": "2:5:3",
+     "taban": "هُدًۭى",
+     "morph": "هُدًى"
+    },
+    {
+     "adres": "2:7:9",
+     "taban": "غِشَٰوَةٌۭ",
+     "morph": "غِشَٰوَةٌ"
+    },
+    {
+     "adres": "2:7:12",
+     "taban": "عَظِيمٌۭ",
+     "morph": "عَظِيمٌ"
+    },
+    {
+     "adres": "2:10:3",
+     "taban": "مَّرَضٌۭ",
+     "morph": "مَّرَضٌ"
+    },
+    {
+     "adres": "2:10:6",
+     "taban": "مَرَضًۭا",
+     "morph": "مَرَضًا"
+    },
+    {
+     "adres": "2:17:5",
+     "taban": "نَارًۭا",
+     "morph": "نَارًا"
+    },
+    {
+     "adres": "2:17:15",
+     "taban": "ظُلُمَٰتٍۢ",
+     "morph": "ظُلُمَٰتٍ"
+    },
+    {
+     "adres": "2:18:3",
+     "taban": "عُمْىٌۭ",
+     "morph": "عُمْىٌ"
+    }
+   ],
+   "taban_birlesik_sha": "4e94bccfdc8ed4440eef332235857fde7161033078ce52c3ff545529552b352b"
+  }
+ },
+ "karar": {
+  "ana": "GEÇER",
+  "disli": "GEÇER"
+ }
+}

@@ -400,7 +400,9 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 6. Kural özeti — dilbilimci yazar; son sürüm Q kararlarından sonra (DN4 §10-7; DB4 §2); md. 103a (Q-32: tek örnek 72:1, md. 55q / 55h çıkar) ve md. 103b (Q-33 eksik değer kuralları) ile; denetçi `kural_ozeti_denetim.py` + kör "hangi sûre?" sınaması.
 7. Okuyucu rol kartı (yeni üye; md. 96a).
 8. Kozmolog yanıtı — KR4'ün "K2 alt değeri, `dis_arac` etiketli konum sınıfı" önerisine (DNy (6)-11).
+   **Durum (Mercek Oturum 27):** kozmolog yanıtı geldi (KZ6, `notlar/ekip_masasi/okuma2_tur6/kozmolog.md`; denetim `rapor_oturum27_tur6.md` §3 GEÇER); zaman / mekân ayrımı cümlesi Seviye 2'de bekliyor (kuyruk Q-50). Kapanmadı.
 9. §8'deki betiklerin yazılması ve denetim ölçütlerinden geçmesi; `konkordans_disi` üst sınırı (matematikçi, DB5 §2).
+   **Durum (Mercek Oturum 27):** ilk iki betik yazıldı, DONMAMIŞ taslak: `betikler/okuma2/taban_morph_hiza.py` (3 sapma sınıflı, GEÇER) ve `betikler/okuma2/uyum.py` v0.1.1 + `uyum_sinama.py` (35/35, v0.1 KALIR → v0.1.1 GEÇER); açık tanım soruları kuyruk Q-45…Q-49.
 10. §12 belirsizliklerinin yöneticiye / kullanıcıya götürülmesi.
 11. Dondurma — Seviye 3, kullanıcının açık sözüyle.
 (Sıra: 1 → 2 → 3 → 4 zinciri DNs B-4, md. 98b–c ve kuyruk sabah sırasından; öteki maddelerin sırası yönetici önerisidir.)

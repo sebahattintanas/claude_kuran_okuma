@@ -319,3 +319,50 @@ Bekleyen dış kaynak notu (kart değil): âdd farkları için ed-Dânî *el-Bey
 ## Q-43 — Q-26 sınıf ölçütü metni · Seviye 2 · §5-5 · **KARAR: md. 127a (kullanıcı: "İkisi de (a)")**
 ## Q-44 — Q-26 paketi ve koşunun kendisi · Seviye 3 · §5-0 · **KARAR: md. 127b (kullanıcı: "(a) Onay, adımları ver")**
 
+
+---
+## Mercek Oturum 27 (2026-12-10) — tur 6 kartlarından (betikler `betikler/okuma2/`; denetim `notlar/denetim_okuma_sonu/rapor_oturum27_tur6.md`; temsilci T27-1…T27-4)
+Kaynak kısaltmaları: MA6 = `okuma2_tur6/matematikci.md` §6 (S1–S10), MT6 = `okuma2_tur6/metin_tarihci.md`, DB6 = `okuma2_tur6/dilbilimci.md`, KZ6 = `okuma2_tur6/kozmolog.md`, DN6 = denetim raporu.
+Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına kadar varsayılandır (temsilci).
+
+## Q-45 — Seyrek alanda birincil uyum ölçüsü ve "seyrek" tanımı · Seviye 2 (tek kart) · MA6 S1
+- (a) seyrekte PABAK birincil, κ yanında; seyrek = ikili alanda pozitif pay < 0,10 ya da > 0,90, çok kategoride en büyük pay > 0,90 · (b) κ her zaman birincil, PABAK yalnız ek · (c) seyrek alanda bant yok, yalnız betimleme. Eğilim (a) [MA6]. Taslak §4 "seyrekte PABAK"; MA2 B PABAK'ı "ek ölçü" sayıyordu. Q-49 (S10) ile birlikte okunur.
+- **Sade:** Bir etiket çok nadir ya da çok yaygınsa κ yapay olarak düşük çıkar; o durumda hangi sayıya bakılacağı.
+- **Örnek (21:30):** أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًۭا فَفَتَقْنَٰهُمَا — "İnkâr edenler görmediler mi ki gökler ve yer bitişikti, biz onları ayırdık." (yönetici çevirisi) 🜂 `tetik_gecerli` gibi alanlar ayetlerin çoğunda boştur: seyrek alan.
+
+## Q-46 — Bant boşluğu (nokta ≥ 0,80, %95 alt sınır < 0,67) · Seviye 2 (tek kart) · MA6 S2
+- (a) `sinirli` · (b) `guvenilmez` · (c) ayrı etiket `kestirim_genis`. Eğilim (a) [MA6].
+- **Sade:** Ortalama iyi ama belirsizlik çok büyükse etikete ne yazılacağı.
+
+## Q-47 — Uç eşlemesinde H2 / H3 kapsamı · Seviye 2 (tek kart) · MA6 S4
+- (a) v0.1: Macar eşlemesi sûre içinde, pencere koşuluyla; H3 H2 ile aynı pencere · (b) H3 yalnız aynı ayette · (c) H3 pencere koşulsuz, sûre içinde. Eğilim (a) [MA6]. Taslak "ayet içi" der, ama H2 tanımı gereği ayetler arasıdır.
+- **Sade:** İki okuyucu aynı karşıtlığı biraz farklı yerde ya da aynı kökün başka sözcüğüyle yazdığında neyin "aynı uç" sayılacağı.
+- **Örnek (35:19–20):** وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ · وَلَا ٱلظُّلُمَٰتُ وَلَا ٱلنُّورُ — "Kör ile gören bir olmaz, karanlıklar ile nur da." Bir okuyucu ucu 19'da, öteki 20'de yazarsa H2.
+
+## Q-48 — Uyum ölçüm ayrıntıları · Seviye 2 (toplu paket) · MA6 S3, S5, S7, S8, S9 (ilk yarı) + S6 bilgi
+- S3: birincil GA pilotta BCa, tüm metinde yüzdelik (v0.1) — ya da her yerde BCa; kararlılık K her evrede BCa (taslak §4 sat. 141), tüm metinde küme sûre · S5: `bulus: hafiza` uçları uç uyumunda ayrı tablo · S7: Δ okuyucu başına; üç tekrar farklıysa çoğunluk eksik · S8: PABAK k = değer kümesi ∪ gözlenen · S9: uç bandı n = |A| + |B| − |H1|; pencere blok sınırını aşan eşleşme A'nın kümesine. S6 (sıralı alanda eksik kod eksik veri sayılır) matematiksel zorunluluk, bilgi. S9 tohum akışları Seviye 1.
+- Seçenekler: (a) hepsi v0.1.1'deki gibi · (b) madde madde · (c) v0.2'ye kadar ertele. Eğilim (a) (yönetici önerisi: paket seçenekleri).
+- **Sade:** Uyum sayılarının hesap ayrıntıları; sonucu küçük ölçüde etkiler.
+
+## Q-49 — İki okuyucuda eksik veri varken birincil ölçü · Seviye 2 · MA6 S10 (denetim Y2-1)
+- (a) MA2 B aynen: eksik veri varsa α (v0.1.1) · (b) iki okuyucuda her zaman κ, α yanında · (c) eksik birim oranı bir eşiği (ör. %5) aşarsa α. Eğilim (a) [MA6].
+- md. 103b yüzünden hemen her alanda yapısal eksik olur; (a) pratikte α'yı birincil yapar, seyrek alanda α PABAK'ın önüne geçer. Q-45 ile birlikte okunur. Denetçinin örneği: aynı veride κ ile bant `guvenilmez`, α ile `sinirli` [DN6 Ek].
+- **Sade:** Bir okuyucunun boş bıraktığı birimler varken hangi uyum sayısına bakılacağı. (Q-48 paketine ya da Q-45 ile yan yana sorulabilir.)
+
+## Q-50 — Okuyucu token adresi `<birim_no>:k` neye dayanır · Seviye 2 (şema tanımı) · MT6 §6-1, DB6 soru 1
+- (a) morph k'si; 37:130 إِلْ يَاسِينَ manifestte tek istisna; talimata "k'yi `morph_opak.tsv`'den al, boşluk sayma" · (b) taban tokenı (boşlukla) · (c) (a) + `metin.jsonl`'a açık etiketli kelime dizisi (yüzey taban, k morph, vakıf işareti numara almaz; yeni alan). Eğilim: DB (c), MT (a).
+- Bilgi: ana kolda 82 008 ham token; 2 720 ayette vakıf işaretleri yüzünden boşluk sayımı morph k'sinden farklı [DB6].
+- **Sade:** "3. kelime" herkes için aynı kelime olmalı; numara morph listesinden gelir, durak işaretleri numara almaz.
+- **Örnek (2:2):** ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ — "Bu kitap; onda şüphe yoktur; müttakiler için yol göstericidir." فِيهِ morph'ta k = 5, boşluk sayımında 6. token.
+
+## Q-51 — Konum sınıfının gelecek yolu (zaman / mekân) · Seviye 2 · KZ6, DN6 §3, taslak sat. 101–102
+- (a) KZ6 cümlesi: "Konum sınıfı Okuma 2'de açılmaz; ileride gerekirse yeni ön-kayıtla ve `kuram_kaynagi: dis_arac` etiketiyle açılır: zaman kutbu K2 yönünün alt değeri, mekân kutbu ayrı alan; hiçbiri uç grafına girmez." · (b) KR4 cümlesi aynen · (c) gelecek yolu cümlesi silinir. Eğilim (a) [KZ6]. Bugünkü şema alanları değişmez.
+- **Sade:** Gökler / yer gibi konum bilgisi bu okumada ayrı sınıf olmaz; ileride açılırsa zaman ile mekân ayrı tutulur.
+- **Örnek (13:2):** ٱللَّهُ ٱلَّذِى رَفَعَ ٱلسَّمَٰوَٰتِ بِغَيْرِ عَمَدٍۢ تَرَوْنَهَا … كُلٌّۭ يَجْرِى لِأَجَلٍۢ مُّسَمًّۭى — "Allah, gökleri gördüğünüz bir direk olmaksızın yükselten … her biri belirlenmiş bir süreye kadar akıp gider." رَفَعَ "üst" (mekân), لِأَجَلٍ مُّسَمًّى K2 (zaman).
+
+## Q-52 — 12:39 / 12:41 يَٰصَٰحِبَىِ ٱلسِّجْنِ morph kusuru · Seviye 3 (`morph_duzeltme.json`, tek tek) · MT6 §6-3 ("okurken fark edildi"), DB6 soru 2 (`kesin`)
+- Kusur: 12:39:1:2 / 12:41:1:2 `NOM`, ikil etiketi yok (doğrusu `MD|ACC`, münâdâ muzâf ikil); `:3` ىِ yanlışlıkla `PRON|SUFF|1S` (ikil yâ'sı).
+- (a) iki etiket kaydı (`cikar "|NOM"` / `yaz "|MD|ACC"`); `:3` "bilinen segment kusuru" notu, zamir sayan betiklerde sabit listeyle dışlanır · (b) (a) + üst katmana `segment_birlestir` türü (usul) · (c) düzeltme yok, yalnız kayıt. Eğilim (a) [DB6].
+- Ayrı kart olacak benzerleri (bu karta karıştırılmaz): 33:30 يَٰنِسَآءَ ٱلنَّبِىِّ `NOM` (33:32'de `ACC`), 55:33 يَٰمَعْشَرَ ٱلْجِنِّ `NOM` (`IRAB_TARAMA_968_1038.md` §9 "ayrı borç"); يَٰقَوْمِ sınıfı 28 NOM / 19 ACC (ayrı tarama). Araç açığıdır, metin örüntüsü kanıtı değildir.
+- **Sade:** Yusuf zindandaki iki arkadaşına sesleniyor; dil aracı kelimeyi tek kişi + "benim" diye çözümlemiş, hâli de yanlış yazmış.
+- **Örnek (12:39):** يَٰصَٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌۭ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ — "Ey zindan arkadaşlarım! Ayrı ayrı rabler mi hayırlıdır, yoksa tek ve kahhâr olan Allah mı?"
