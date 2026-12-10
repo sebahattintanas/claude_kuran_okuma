@@ -2035,3 +2035,18 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     değil; iki null'un en belirgin periyodu rastlantıyla farklı yerlere (7 ve 6) düştü." Etkilenenler (kriptolog §2): ELS (md. 71e harf karıştırma null'u), T4, T15 aynı
     null sorununu taşır; T1, T2, K-3, U08, Aile 2 etkilenmez. Dersler: matematikçinin D3b öngörüsü (YA 0,057–0,067) ve kriptoloğun "uyumun %85–90'ı taşınır" kestirimi
     fazla iyimserdi (sınanmamış varsayım: iki null'un yayılım oranı = 1). Ara kayıtlar (`ciktilar/aile3/ara/t3_kapi`, kullanıcının makinesinde) silinmez, zip + SHA ile arşivlenir.
+
+## 2026-12-10 — Mercek Oturum 27 (sabah hattı): Q-12 🜂 tetik listesinin dondurulması (kart `notlar/okuma2/Q12_KART_kullanici.md`; denetim `notlar/denetim_okuma_sonu/rapor_q12_kart.md` KALIR → Ek 3 GEÇER; Q-26 koşu denetimi `rapor_q26_kosu.md` GEÇER; diff `ciktilar/kor/q26/diff.json` 073dc524…)
+
+130. **Q-12 dondurma (Seviye 3; AskUserQuestion, tek kart) — kullanıcı: "(d) KZ2 + gölge liste".**
+    Seçenekler: (a) KZ2 A aynen (26), diff kayda; eksikler pilotta `kacirilan` ile · (b) KZ2 A ∪ ajanın 1. tekrarı (77) · (c) KZ2 A + kozmologun seçtiği gruplar, çoğunlukla sınırlı (66; grup
+    sınırları diff'ten sonra çizildi) · **(d) KZ2 A (26) tetik olarak donar; ajanın 1. tekrar yalnız-ajan listesi (51) tetiklemeyen gölge liste olarak aynı kayıtta donar; pilottan sonra
+    gölge eşleşmeleri `kacirilan` bulgularıyla betimsel olarak karşılaştırılır** · (b′) KZ2 ∪ çoğunluk (104) md. 98b'den sapma olduğu için kartta seçenek olarak sunulmadı.
+    Yönetici (a), ikinci (b); kozmolog görüşü (d), sonra (a). Q-26 diff (birincil 1. tekrar): ajan 69, KZ2 26, ortak 18 (sınıf farkı فَلَك), yalnız ajan 51, yalnız kozmolog 8.
+    Örnekler 9:36 شَهْر (yalnız ajan), 13:2 أَجَل (yalnız kozmolog).
+    - Gereği (yönetici, uygulama): tetik listesi = KZ2 A 26 lemma; ortak lemmada KZ2 sınıfı (فَلَك A2). Gölge liste 51 lemma (ajan 1. tekrar sınıfı ve seçilme sayısıyla), `tetikler: false`;
+      okuyuculara ve `kacirilan` rolüne gitmez. Liste dosyası betikle üretilir (`betikler/okuma2/k_tetik_dondur.py` → `tablolar/okuma2/k_tetik_listesi.json`, NFC envanter anahtarları,
+      girdi SHA'ları), denetçi denetler; dondurma commit'i o dosyanın ilk commit'idir.
+    - Gölge karşılaştırması yeni bir analiz tanımıdır (Seviye 3): ayrı dosya açılmaz, Okuma 2 şema ön-kaydının pilot bölümüne madde olarak girer; tanım metni (hangi sayılar raporlanır;
+      eşik yok, betimsel; çoğunluk 78 ikincil mi) matematikçi taslağıyla ayrıca sorulur. Diff görüldükten sonra tasarlandığı kayda geçer.
+    - Bilinen sınırlar (kart): A1 ölçüt belirsizliği (pilot sonrası Seviye 2); 37 sızıntısı ölçülmedi; aynı model ailesi ve Kur'an önbilgisi. Ardından Q-27 (md. 98c).

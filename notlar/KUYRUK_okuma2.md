@@ -111,7 +111,7 @@ Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 - **Sade:** "Testlerde önceden sabitlenmiş ±3 ayet esas alınır. Okuyucunun çizdiği sınır ve ±1 / ±5 yalnız sağlama içindir." [MA4 §3]
 - **Örnek (4:143):** مُّذَبْذَبِينَ بَيْنَ ذَٰلِكَ لَآ إِلَىٰ هَٰٓؤُلَآءِ وَلَآ إِلَىٰ هَٰٓؤُلَآءِ — "İkisi arasında bocalayan; ne bunlara ne onlara." İki kutup pencere içindeki bağlamdan bağlanır [KR2 B].
 
-## Q-12 — 🜂 Tetik kapsamı · Seviye 2 (dondurma Seviye 3) · **KARAR: md. 98b (kullanıcı: "(a) A1–A4 ad lemmaları")**
+## Q-12 — 🜂 Tetik kapsamı · Seviye 2 (dondurma Seviye 3) · **KARAR: md. 98b (kullanıcı: "(a) A1–A4 ad lemmaları")** · **DONDURMA: md. 130 (kullanıcı: "(d) KZ2 + gölge liste")**
 - (a) A1–A4 ad lemmaları; fiiller yalnız eşlikçi [KZ2 F1(a)] · (b) (a) + ışık ve atmosfer sınıfları [KZ2 F1(b)] · (c) Kök düzeyi [KZ2 F1(c)].
 - Tur 3: dizgeler envanter anahtarlarına bağlı (NFC); 6:1'deki ışık lemmaları (ٱلظُّلُمَٰت / ٱلنُّور) bilerek dışarıda, uç kaydında yine görünür [KZ3 §5.7]. `tetik_gecerli` {kozmik, kozmik-mecaz, anlam dışı, belirsiz} [KZ3 §3]. Yeniden kurma denetimi: Q-26.
 - Eğilim: (a). "Pilottan sonra `kacirilan` verisiyle (b) yeni ön-kayıtla yeniden sorulur." [KZ2 F1]
