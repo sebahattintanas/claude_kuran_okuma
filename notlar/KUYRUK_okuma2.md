@@ -339,7 +339,7 @@ Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına ka
 - **Sade:** İki okuyucu aynı karşıtlığı biraz farklı yerde ya da aynı kökün başka sözcüğüyle yazdığında neyin "aynı uç" sayılacağı.
 - **Örnek (35:19–20):** وَمَا يَسْتَوِى ٱلْأَعْمَىٰ وَٱلْبَصِيرُ · وَلَا ٱلظُّلُمَٰتُ وَلَا ٱلنُّورُ — "Kör ile gören bir olmaz, karanlıklar ile nur da." Bir okuyucu ucu 19'da, öteki 20'de yazarsa H2.
 
-## Q-48 — Uyum ölçüm ayrıntıları · Seviye 2 (toplu paket) · MA6 S3, S5, S7, S8, S9 (ilk yarı) + S6 bilgi
+## Q-48 — Uyum ölçüm ayrıntıları · Seviye 2 (toplu paket) · MA6 S3, S5, S7, S8, S9 (ilk yarı) + S6 bilgi · **KARAR: md. 134 (kullanıcı: "(a′) Bugünkü gibi, S8 sabit")**
 - S3: birincil GA pilotta BCa, tüm metinde yüzdelik (v0.1) — ya da her yerde BCa; kararlılık K her evrede BCa (taslak §4 sat. 141), tüm metinde küme sûre · S5: `bulus: hafiza` uçları uç uyumunda ayrı tablo · S7: Δ okuyucu başına; üç tekrar farklıysa çoğunluk eksik · S8: PABAK k = değer kümesi ∪ gözlenen · S9: uç bandı n = |A| + |B| − |H1|; pencere blok sınırını aşan eşleşme A'nın kümesine. S6 (sıralı alanda eksik kod eksik veri sayılır) matematiksel zorunluluk, bilgi. S9 tohum akışları Seviye 1.
 - Seçenekler: (a) hepsi v0.1.1'deki gibi · (b) madde madde · (c) v0.2'ye kadar ertele. Eğilim (a) (yönetici önerisi: paket seçenekleri).
 - **Sade:** Uyum sayılarının hesap ayrıntıları; sonucu küçük ölçüde etkiler.

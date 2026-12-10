@@ -2080,3 +2080,11 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     çok etiketli / sıralı alanlarda α birincil kalır. Seçenekler: (a) v0.1.1 aynen (MA2 B) · (b) 128a önce, sonra eksik varsa α · **(c)** · (d) %5 eksik eşiği. (b)–(d) md. 128a'dan sonra bu
     denetimde yazıldı; (a) 74bf1831'de, 128a'dan önce. Yönetici (c); matematikçi eski görüşü (a). Kota: koşu yok. Gereği: `uyum.py` v0.2 (kod sırası) + `uyum_sinama.py`'ye iki sınama
     (iki okuyucuda n(α) = n(κ); seyrek alanda tek asimetrik eksik birim bandı değiştirmez); şema §4 metni; kuyruk / MA6 "md. 103b yüzünden" ifadesi (B-3) düzeltilir.
+
+134. **Q-48 uyum ölçüm ayrıntıları (Seviye 2, toplu paket; AskUserQuestion) — kullanıcı: "(a′) Bugünkü gibi, S8 sabit".**
+    Kart: `rapor_q48_q49_kart.md` Kart 2. S3 (birincil GA pilotta BCa, tüm metinde yüzdelik; kararlılık K her evrede BCa; tüm metinde küme = sûre, `--eslem` sözleşmesi), S5 (`bulus: hafiza`
+    uçları birincil uç uyum tablosundan çıkar; üç tablo), S7 (Δ = K − U okuyucu başına; çoğunluk: üç tekrardan en az ikisi aynı değilse eksik), S9 ilk yarı (bant n = |A| + |B| − |H1|; eşleşme
+    A'nın kümesine) **v0.1.1'deki gibi**; S6 bilgi. **S8: PABAK'ın k'sı = kod kitabı değer kümesinin eksik kod olmayan değerleri ∪ gözlenen (eksik kodlar `uygulanmaz` / `belirsiz_metin` /
+    `belirsiz_okuyucu` yalnız gözlenirse sayılır)** — (ii); PABAK kod kitabı yazımına göre kaymaz. Seçenekler: (a) hepsi v0.1.1 · (a′) · (b) madde madde · (c) ertele. S5/S7/S9 alternatifleri,
+    S8 (ii)/(iii) ve (a′) md. 128'den sonra denetimde yazıldı. Yönetici (a′). Kota: koşu yok. Gereği: `uyum.py` v0.2 (S8 + md. 133 sırası) + sınamalar; S9 ikinci yarı (tohum akışı belge satırı,
+    B-10) Seviye 1 belge düzeltmesi.
