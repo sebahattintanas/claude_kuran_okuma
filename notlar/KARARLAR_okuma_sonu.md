@@ -2018,3 +2018,20 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     - **(c) Q-47 uç eşlemesinde H2 / H3 kapsamı — kullanıcı: "(a) Sûre içi, pencereli".** Macar eşlemesi sûre içinde, pencere şartıyla; H3 H2 ile aynı pencereyi kullanır
       (v0.1.1 hâli). Seçilmedi: (b) H3 yalnız aynı ayette, (c) H3 pencere şartsız. Yönetici (a). Örnek 35:19–20. Taslaktaki "ayet içi Macar eşlemesi" ifadesi buna göre düzeltilir.
     - Sonuç: v0.1.1'in bu üç varsayılanı karar oldu; betik kodu değişmez. S3, S5, S7, S8, S9 (ilk yarı) ve S10 (Q-48, Q-49) açık.
+
+## 2026-12-10 gece — Mercek Oturum 25 (kripto hattı, md. 91c): Aile 3 Aşama 1 kapı sonucu
+
+129. **Kart 23, düşen kapıdan sonra yol (Seviye 3; md. 106a "kapı düşerse kullanıcıya dönülür") — kullanıcı: "(a) Kapat, sonra tasarım".**
+    Olgu: tam kapı koşusu (kapı-2, kullanıcının Windows makinesi, 13 işçi, 4 500 birim; çıktı `ciktilar/aile3/t3_kapi_onkayit.json` b2eb8225…) **düştü**: ana kapıda koşul 4 (D3b)
+    (i) ve (ii) ile — yanlış alarm 106/500 = 0,212 (eşik 37/500), 101'inde iki null'un en belirgin periyodu (6, 6); koşul 5 (D3c) ve 8 (D3c iskelet) yalnız (ii) ile; K6 kol
+    kapısı (D3v) yalnız (ii) ile (5·22 008 < 117 000). D1, D2, D3, het 0,15 / 0,3 geçti. Uyumlu dört dilde Markov-2 null'u 500/500 reddetti, sözcük karıştırma null'u
+    0,372 / 0,332 / 0,282 / 0,084 (matematikçi `matematikci_kapi_sonuc.md`; kriptolog `kriptolog_kapi_sonuc.md` sayıları onayladı). Denetim `rapor_aile3_kapi_sonuc.md`:
+    **GEÇERLİ koşu** (bağımlılıklar 5/5, karar bağımsız yeniden hesapla aynı, Linux'ta 8 birim Windows ile birebir eşit).
+    Seçenekler: (a) kapat — Aşama 1 "ölçüm aleti sözcükler arası uyumlu dil sınıfında kalibre edilemedi" olarak kaydedilir, daha güçlü null (kriptolog N1–N4) ayrı yeni
+    ön-kayıtla sonra · (b) hemen yeniden tasarım — sürüm 5 + sapma + yeni kapı (D_MIN = 21, yeni kök, önceden yazılmış yeni uyum dili, 9 koşul korunur) · (c) geçen
+    dillere daralt (ekip önermedi: Arapça düşen sınıfta, dilbilgisi bilgisi, ölçüm değil). Yönetici, matematikçi, kriptolog (a). Örnek 33:35.
+    Sonuç: Aile 3 Aşama 1 **KAPANDI — kapı düştü, Kur'an üzerinde T3 koşulmadı ve bu tasarımla koşulmayacak**; ön-kayıt `ONKAYIT_aile3_asama1.md` 4.3.1 DONDURULMADI,
+    "kapandı (md. 129)" olarak kalır; güç ölçümü (`--guc`) yapılmaz; açık ön-kayıt sayısı bir azalır. Kayda geçen cümle (kriptolog): "D3c / k8'de (i)'nin geçmesi kalibrasyon
+    değil; iki null'un en belirgin periyodu rastlantıyla farklı yerlere (7 ve 6) düştü." Etkilenenler (kriptolog §2): ELS (md. 71e harf karıştırma null'u), T4, T15 aynı
+    null sorununu taşır; T1, T2, K-3, U08, Aile 2 etkilenmez. Dersler: matematikçinin D3b öngörüsü (YA 0,057–0,067) ve kriptoloğun "uyumun %85–90'ı taşınır" kestirimi
+    fazla iyimserdi (sınanmamış varsayım: iki null'un yayılım oranı = 1). Ara kayıtlar (`ciktilar/aile3/ara/t3_kapi`, kullanıcının makinesinde) silinmez, zip + SHA ile arşivlenir.

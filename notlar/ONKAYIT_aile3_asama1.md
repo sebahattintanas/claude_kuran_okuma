@@ -1,3 +1,5 @@
+> **DURUM (2026-12-10, md. 129): KAPANDI — kapı düştü (koşul 4, 5, 8; K6 kol kapısı). Bu ön-kayıt DONDURULMADI; Kur'an üzerinde T3 bu tasarımla koşulmaz; güç ölçümü yapılmaz. Sonuç: `ciktilar/aile3/t3_kapi_onkayit.json`, okuma `notlar/ekip_masasi/aile3_asama1/matematikci_kapi_sonuc.md`, denetim `rapor_aile3_kapi_sonuc.md`.**
+
 # Ön-kayıt — Aile 3 Aşama 1: T3 (Kasiski / periyot) testi, rasm-2 harf akışı, iki null (öz-vekil Markov-2 ∩ sûre içi sözcük karıştırma vekili)
 
 ## Sürüm 4.3.1 (2026-12-09, yönetici, Mercek Oturum 25; yalnız belge — kapı dosyası değişmedi, 46f666cf…)
