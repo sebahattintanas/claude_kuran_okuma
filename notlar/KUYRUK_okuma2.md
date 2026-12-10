@@ -366,3 +366,24 @@ Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına ka
 - Ayrı kart olacak benzerleri (bu karta karıştırılmaz): 33:30 يَٰنِسَآءَ ٱلنَّبِىِّ `NOM` (33:32'de `ACC`), 55:33 يَٰمَعْشَرَ ٱلْجِنِّ `NOM` (`IRAB_TARAMA_968_1038.md` §9 "ayrı borç"); يَٰقَوْمِ sınıfı 28 NOM / 19 ACC (ayrı tarama). Araç açığıdır, metin örüntüsü kanıtı değildir.
 - **Sade:** Yusuf zindandaki iki arkadaşına sesleniyor; dil aracı kelimeyi tek kişi + "benim" diye çözümlemiş, hâli de yanlış yazmış.
 - **Örnek (12:39):** يَٰصَٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌۭ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ — "Ey zindan arkadaşlarım! Ayrı ayrı rabler mi hayırlıdır, yoksa tek ve kahhâr olan Allah mı?"
+
+## Q-53 — Okuma 2'ye dış bağlam kolu açılsın mı, ne zaman · Seviye 3 · tur 7 SENTEZ (beş uzman uzlaşı)
+- (a) Evet, ayrı kol: dış bağlam kör okuyucuya hiç girmez; satırlar sûre kilidinden sonra ayrı dosyada (`karsilastirma/dis_baglam.jsonl`, md. 85i / 99a emsali) dolar; ölçüler Evre 4–5'te; kolun ön-kaydı açık ön-kayıt kotası boşalınca · (b) yalnız betimleme: metinde adı geçen olaylar (A tipi: 30:2, 3:123, 9:25, 33:13, 105:1…) ve kıssa paralelleri listelenir, test yok · (c) şimdilik açılmasın; kontrol korpusundan sonra yeniden sorulsun
+- **Yönetici eğilimi:** (a).
+- **Sade:** Tarih, siyer ve önceki kutsal metinlerle karşılaştırmayı yapalım mı? Yapacaksak, okuyucular kör okumayı bitirdikten sonra, ayrı bir dosyada.
+- **Örnek (30:2–3):** غُلِبَتِ ٱلرُّومُ ۝ فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ — "Rumlar yenildi, yakın bir yerde. Onlar bu yenilgilerinden sonra galip gelecekler." (Diyanet meali yaklaşık; tarih eşlemesi kıraat bayrağından önce yapılmaz.)
+
+## Q-54 — Şema §5'e dış bağlam yasak desenleri · Seviye 2 (şema tanımı; şema dondurmadan ÖNCE) · tur 7 denetçi D1, dilbilimci-1, metin tarihçi T7-2
+- (a) Ekle: Mekkî / Medenî etiketi, nüzul sıra no, olay adı (Bedir, Uhud, Hendek, Hudeybiye…), hicrî / mîlâdî yıl okuyucu çıktısında yasak desen; sızıntı enjeksiyonuna 12. tür "dış bağlam dizgesi"; ayrı dış bağlam kanaryası · (b) yalnız yasak desen (enjeksiyon / kanarya yok) · (c) ekleme
+- **Yönetici eğilimi:** (a). Q-53'ten bağımsız: kol açılmasa da kör okuyucunun siyer bilgisini çıktıya taşıyıp taşımadığını ölçer.
+- **Sade:** Kör okuyucu "bu ayet Bedir'de indi" gibi dış bilgi yazarsa bunu yakalayacak süzgeç.
+
+## Q-55 — Dış bağlam kolu için yeni üye(ler) · Seviye 3 (yeni üye, tek tek) · tur 7 SENTEZ "Ayrışma"
+- (a) Bir üye: `dinler_tarihci` (karşılaştırmalı dinler + Geç Antik Çağ; kıssa paralelleri Tevrat, İncil, Talmud, Midraş, apokrif; siyer kaynak eleştirisi dahil); siyer / nüzul kolları `metin_tarihci`'nin görevi genişler; antropolog yok, gerekirse tek seferlik danışman · (b) İki üye: `dinler_tarihci` + `tarih_siyer` (İslam tarihi, dünya tarihi tanıkları, zaman çizelgesi) · (c) Yeni üye yok
+- **Yönetici eğilimi:** (a) (kriptolog, matematikçi, dilbilimci (a); metin tarihçi (b)). Yalnız Q-53 (a) ya da (b) seçilirse sorulur.
+- **Sade:** Bu işe ekibe bir kişi mi, iki kişi mi katalım, yoksa hiç mi?
+
+## Q-56 — Döngüsellik kuralı (kaynak bağımlılık sınıfı) · Seviye 2 (ön-kayıt tanımı) · tur 7 metin tarihçi T7-1, matematikçi §0, kriptolog T7-3
+- (a) Her dış rivayet D0–D3 sınıfı taşır (D0 Kur'an dışı / önce; D1 gelenek içi, ayet anmayan; D2 ayet çevresinde kurulmuş anlatı; D3 ayetten başlayan derleme); "eşleşme" hükmünü yalnız D0 ∪ D1 taşır, D2 / D3 yalnız betimlenir; sınıflama iki kör kodlayıcı, κ < 0,80 ise kol "keşif" etiketi · (b) (a) + D2 ayrıca test edilir (payda ×2) · (c) sınıflama yok, bütün kaynaklar eşit
+- **Yönetici eğilimi:** (a). Yalnız Q-53 (a) seçilirse sorulur.
+- **Sade:** Kur'an'dan türetilmiş anlatılarla Kur'an'ı "doğrulamamak" için kaynakları bağımsızlığına göre ayırıyoruz.

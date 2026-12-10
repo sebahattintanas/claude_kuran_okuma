@@ -34,6 +34,14 @@ Yanıtlar       : <uzman>: ...   (sonraki turlarda eklenir)
 | K-4 | kriptolog | 2026-12-06 | Konuşan / iltifât / edim merkezli söylem okuması (defter sah, bask, ilt, ilt_yon, edim; p1_isaret) | bekliyor, ertelendi (md. 71a; ilt_yon / edim marjinalleri görüldü — körlük notu md. 71h) | Aile 2 adayı |
 | K-5 | kriptolog | 2026-12-06 | Aktör izleri okuması: aktörün sûreler arası rol profili tutarlılığı (JS ıraksaması; aktor_tablosu, adli2, rol) | bekliyor, ertelendi (md. 71a) | Aile 2 adayı |
 | matematikci-1 | matematikçi | 2026-12-06 | K-3 / H1-k2 eşleşik havuz kuralı: 5 seçenek (A kriptolog üç boyut · B ¼×–4× bandı · C tabakalı en yakın k · D regresyon artığı · E ortak hedef ayet sayısına simetrik seyreltme); öneri E (v* = 40, isim + fiil, ortak havuz K = 196) + D duyarlılık kolu | bekliyor (md. 71g; kullanıcı kararı) | K-3 / H1-k2 ön-kaydının parçası (Aile 2 dışı) |
+| metin_tarihci-T7 | metin tarihçi | 2026-12-10 | Dış kaynak bağımlılık sınıfı D0–D3; ayet↔olay gönderme türü A/B/C; iki yeni üye önerisi | kuyrukta (Q-53, Q-55, Q-56) | Aile 5 adayı |
+| dilbilimci-T7 | dilbilimci | 2026-12-10 | Dış bağlamın anlama etkisi S0/S1/S2; sızıntı ölçüleri (meal ekleri, antropolog listesi grafı, kör↔bağlamlı fark κ); kıssa birimi motif + söz aktarımı | kuyrukta (Q-53, Q-54) | Aile 5 adayı |
+| matematikci-T7-1 | matematikçi | 2026-12-10 | Kör ayet–olay eşleştirme (gerçek + yem çiftleri; Δ, AUC; sûre içi etiket karıştırma) | kuyrukta (Q-53) | Aile 5 adayı |
+| matematikci-T7-2 | matematikçi | 2026-12-10 | Kör ↔ dış bağlamlı ↔ plasebo okuma karşılaştırması (~240 ayet; U(K,D)−U(K,P)) | kuyrukta (Q-53) | Aile 5 adayı |
+| kriptolog-T7-1 | kriptolog | 2026-12-10 | Zaman ekseni merkezi: çoklu kronoloji + 4 sahte kronoloji | bekliyor (nuzul.json doğrulanmadan kurulamaz, md. 71f / 85l) | Aile 5 adayı |
+| kriptolog-T7-2 | kriptolog | 2026-12-10 | Kıssa metinlerarası merkez: motif matrisi (ortak / yalnız Kur'an / yalnız dış / farklı biçim), ad maskeli, sahte motif kontrolü | kuyrukta (Q-53) | Aile 5 adayı |
+| kriptolog-T7-3 | kriptolog | 2026-12-10 | Siyer / dünya tarihi olay eşlemesi, bağımsızlık sınıfı A/B/C, sahte olay listesi | kuyrukta (Q-53, Q-56) | Aile 5 adayı |
+| denetci-T7 | denetçi | 2026-12-10 | Körlük sızıntısı yolları + 10 asgari şart; kota tanımı sorusu | kuyrukta (Q-54); kota sorusu açık | — |
 
 ## Turlar
 
@@ -264,3 +272,4 @@ dünya tarihi, akan olayların diğer kaynaklarda eşleşmesi zaman çizelgesi a
 girmeli mi, nereye (hangi evre), körlük ve "her tanım Kur'an'a dayalı" (md. 84) nasıl korunur, döngüsellik (siyer / nüzul / esbâb Kur'an'dan türetilmiş olabilir) nasıl
 ölçülür, kaç yeni üye (Seviye 3) gerekir. Uzmanlar: metin_tarihci, dilbilimci, matematikci, kriptolog, denetci. Kartlar: `notlar/ekip_masasi/okuma2_tur7/<uzman>.md`.
 Bu turda karar yok; olgunlaşan kartlar `notlar/KUYRUK_okuma2.md`'ye girer ve sabah oturumunda sorulur (md. 85h iş bölümü).
+- Tur 7 kapandı (2026-12-10): 5 kart + yönetici sentezi `notlar/ekip_masasi/okuma2_tur7/SENTEZ.md`; kuyruğa Q-53…Q-56 (sabah oturumu sorar).
