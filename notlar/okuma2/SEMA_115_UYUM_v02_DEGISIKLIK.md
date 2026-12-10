@@ -30,6 +30,7 @@ Satır numaraları yeni (1.1.5) dosyaya göredir.
 | md. 133 / B-3 | kuyruk Q-49 (sat. 349); MA6 `okuma2_tur6/matematikci.md` sat. 124 | "md. 103b yüzünden" → kapı / satır asimetrisi; eski ifade düzeltme notunda alıntı olarak durur. MA6 S10'a "Karar: md. 133" satırı |
 | durum / §8 / §9 / §11-9 | şema sat. 3–4; §8 uyum satırı; §9 1.1.5 satırı (sat. 465); §11-9 durum | bağlayıcı md. 130–134; Q-48 / Q-49 kapandı; uyum sentetik sınamaları; `uyum.py` v0.2 durumu |
 | taslak sürümü | başlık, durum, sürüm 2.2 notu, §8 başlığı (1.1.5), §8 satır notları, §10 başlığı | Z-3 madde metnini değiştirdiği için 2.1 → 2.2; §6 madde başlığındaki "sürüm 2.2" iki dosyada aynı |
+| kuyruk Q-57 "Soru" satırı (1.1.6'da eklendi; denetim `rapor_sema_115_uyum_v02.md` H-a) | kuyruk Q-57 "Soru" (sat. 392) | sürüm atfı "1.1.4 §6" → "§6 (1.1.4'ten beri; 1.1.5'te de)"; içerik değişmedi, yalnız atıf |
 
 **Bayt eşitliği:** şema §6 madde bloğu ile taslak §8 madde bloğu (`- **Gölge karşılaştırması** (` … `pilotta nasıl davrandığını betimler.\n`) Python ile karşılaştırıldı:
 **EŞİT**, 45 satır, 7738 bayt, sha256 dfb1f5e4b549dd29…; her dosyada tek geçiş. K-1 cümlesi (Z-3 sürümü) şemada 1, taslakta 2 kez (§6-1, §8), aynı dizge. Bütün dosyalar NFC.

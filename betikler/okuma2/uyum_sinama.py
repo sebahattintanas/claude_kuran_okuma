@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """uyum.py sentetik sınaması (taslak §8 denetim ölçütü: "iki taraf NFC; NFD sentetik test (DNy C-7); sentetik veride bilinen κ
 geri bulunur; donmuş iki kod + aynı SHA şartı"). v0.2 sınamaları (md. 133, md. 134 S8, denetim `rapor_q48_q49_kart.md` B-2, B-10)
-`v02_islev_sinamalari` ve ana koşudaki "v0.2" etiketli kontrollerdir; v0.1.1'in 35 sınaması korunur (biri md. 133 ile beklenen değer değiştirdi:
+`v02_islev_sinamalari` ve ana koşudaki "v0.2" etiketli kontrollerdir (1.1.6 eki: `v02_islev_sinamalari` sonunda k = 1 kenarı, denetim
+`rapor_sema_115_uyum_v02.md` H-d; uyum.py değişmedi); v0.1.1'in 35 sınaması korunur (biri md. 133 ile beklenen değer değiştirdi:
 "md. 133: iki okuyucuda eksik veri ölçüyü değiştirmez", eski adı "MA2 B: eksik veri varsa α birincil"). YALNIZ SENTETİK: Kur'an verisi okunmaz (veri/, tablolar/, okuma kayıtları açılmaz).
 Sentetik değerler Arapça harfli YAPAY dizgelerdir: kaynakta Arapça literal yoktur, dizgeler çalışma anında kod noktalarından kurulur
 (`yapay`); her biri üç harf, ilk harf hemzeli (U+0622–U+0626: NFD'de ayrışsın diye), öteki harfler U+062B, U+0630, U+0636, U+0638, U+063A'dan. 20 dizgenin hiçbiri
@@ -339,6 +340,22 @@ def v02_islev_sinamalari():
     ok = (r3["birincil"]["olcu"] == "alfa" and r3["birincil"]["nokta"] == r3["alfa"]["nokta"] and rs["birincil"]["olcu"] == "sirali_alfa")
     kontrol("md. 133: üç okuyucuda nominal ve iki okuyucuda sıralı alanda α birincil kalır", ok,
             f"3 okuyucu {r3['birincil']['olcu']}; sıralı {rs['birincil']['olcu']}")
+    # md. 134 S8, k = 1 kenarı (denetim `rapor_sema_115_uyum_v02.md` §3 (ii), H-d; şema 1.1.6 §4): değer kümesinde tek eksik-olmayan
+    # değer + üç eksik kod yazılı (gözlenmemiş), iki okuyucu 40 birimin hepsinde aynı değer → k = 1, PABAK / κ tanımsız, bant `kestirilemedi`
+    # (n ≥ 30); n < 30'da `bant_yok`. v0.1.1'de gözlenmemiş eksik kod k'yı 2 yapar, PABAK 1,0 `guvenilir` verirdi. uyum.py davranışı değişmedi.
+    tek = {"ad": "t", "tur": "nominal", "deger_kumesi": ["var"] + list(U.EKSIK_KODLAR), "pozitif": "var"}
+    v40, kd40 = ikili_veri(40, 0, 0, 0)
+    v20, kd20 = ikili_veri(20, 0, 0, 0)
+    r40 = {kol: kos_(v40, kd40, tek, kol) for kol in U.KOLLAR}
+    r20 = kos_(v20, kd20, tek)
+    ok = (all(r40[kol]["cift"]["A~B"]["kategori_sayisi"] == 1 and r40[kol]["cift"]["A~B"]["pabak"]["nokta"] is None
+              and r40[kol]["cift"]["A~B"]["kappa"]["nokta"] is None and r40[kol]["birincil"]["olcu"] == "pabak"
+              and r40[kol]["birincil"]["nokta"] is None and r40[kol]["birincil"]["n_birim"] == 40
+              and r40[kol]["birincil"]["bant"] == "kestirilemedi" for kol in U.KOLLAR)
+          and r20["birincil"]["bant"] == "bant_yok" and r20["birincil"]["nokta"] is None)
+    b40 = r40["birincil"]["birincil"]
+    kontrol("md. 134 S8 k = 1 kenarı: tek eksik-olmayan değer + oybirliği → k = 1, PABAK yok, bant kestirilemedi (n 40, üç kol); n 20 → bant_yok",
+            ok, f"k {r40['birincil']['cift']['A~B']['kategori_sayisi']} {b40['olcu']} {b40['nokta']} {b40['bant']}; n 20 → {r20['birincil']['bant']}")
 
 
 def main():
