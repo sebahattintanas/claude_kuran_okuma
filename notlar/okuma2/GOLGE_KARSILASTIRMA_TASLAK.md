@@ -1,6 +1,6 @@
-# Gölge karşılaştırması — tanım (matematikçi; sürüm 2, md. 131 uygulaması)
+# Gölge karşılaştırması — tanım (matematikçi; sürüm 2.1, md. 131 uygulaması)
 
-**Durum: KARAR VERİLDİ (md. 131, kullanıcı: "(c) 51 + fark kümesi 30") — DONDURULMADI; şema ön-kaydıyla (`notlar/ONKAYIT_okuma2_sema_taslak.md` 1.1.3 §6) birlikte SHA ile donar.**
+**Durum: KARAR VERİLDİ (md. 131, kullanıcı: "(c) 51 + fark kümesi 30"; G-2b bu kararın dışında: öneri; kullanıcı onayı bekliyor (Q-57)) — DONDURULMADI; şema ön-kaydıyla (`notlar/ONKAYIT_okuma2_sema_taslak.md` 1.1.4 §6) birlikte SHA ile donar.**
 
 **Sürüm notu.**
 - Sürüm 1 (c2a55576, 0df88b04…): Mercek Oturum 25 gece, 2026-12-10; kart taslağı. Denetim `notlar/denetim_okuma_sonu/rapor_golge_kart.md` KALIR (B-1…B-7, satır 105 ساعَة, Ek 2, O-1…O-4).
@@ -8,6 +8,9 @@
 - **Sürüm 2 (bu dosya; Mercek Oturum 25 gece, 2026-12-11):** md. 131 seçeneği (c) işlendi — 51 birincil, fark kümesi 30 ikincil kol; 30'un listesi betikle türetildi
   (`tablolar/okuma2/golge_fark30.json`, §5); denetim B-5, B-6, ساعَة düzeltmesi, Ek 2'nin bütün maddeleri, §10-1 cümlesi ve O-1…O-4 işlendi (madde → yer eşlemesi
   `notlar/okuma2/GOLGE_md131_DEGISIKLIK.md`). Kart metinleri (B-1, B-2, B-3, B-7) soruldu ve kapandı; §9 yalnız kayıt.
+- **Sürüm 2.1 (Mercek Oturum 25 gece, 2026-12-11; şema 1.1.4 ile):** md. 131 işleniş teyidi (`rapor_golge_kart.md` "Ek — md. 131 işleniş teyidi", KALIR): K-1 paket
+  denetimi cümlesi şema §8 `okuma2_girdi.py` satırına (§6-1, §8); K-2a G-2b her geçtiği yerde "öneri; kullanıcı onayı bekliyor (Q-57)"; K-2b / K-2c kuyruk Q-57 (§10-5); §3.2 9:36 notu
+  düzeltildi (ayette üç tetik var; sıklık iddiası kalktı); md. 132 (gölge `gizli/`de de yok) §6-1 ve maddeye. Eşleme `notlar/okuma2/SEMA_114_DEGISIKLIK.md`.
 
 Okunanlar: KARARLAR md. 98b, 98c, 99a, 126–131; `notlar/okuma2/Q12_KART_kullanici.md`; `notlar/ONKAYIT_okuma2_sema_taslak.md` (§3 🜂 Mercek, §4, §5 Y-3, §6, §8, §11);
 `notlar/ekip_masasi/okuma2_tur2/kozmolog.md` (KZ2 B `kacirilan` satırı); `ciktilar/kor/q26/diff.json` (073dc5244cfcd20cfb8a7d344b133e2af0a01acad93402a6d67b6e736d5c365a);
@@ -36,7 +39,7 @@ Karşılaştırılan `kacirilan` (§10-1 kapandı): **yalnız pilot (sûre 37) o
 | Tetik listesi (26) ve gölge liste (51) | `tablolar/okuma2/k_tetik_listesi.json` 9bc96018… (md. 130; dondu, 4da3b4f7) | tetik satırları `tetikler: true`, `kaynak: "KZ2 A"`, `sinif`; gölge satırları `tetikler: false`, `kaynak: "Q-26 ajan t1"`, `sinif_ajan_t1`, `secilme_sayisi` / `secilme_payda` (1–3 / 3); eşleşme alanı `lemma` (NFC) |
 | Fark kümesi (30; ikincil kol, md. 131) | `tablolar/okuma2/golge_fark30.json` d4ec5f29… (betik `betikler/okuma2/golge_fark30.py` 51fa9a3f…; girdi diff 073dc524…, liste 9bc96018…, envanter 9c79c3ac…) | satırlar `lemma` (NFC), `envanter_anahtari` (ham), `sinif_cogunluk`, `sinif_tekrar`, `secen_tekrarlar`, `secilme_sayisi`, `tetikler: false`, `kaynak: "Q-26 çoğunluk − gölge"` |
 | Tetikli ayet kümesi | betik, morph + 26 `tetikler: true` satırından kurar (aynı NFC eşleşmesi, aynı katman); §8 tetikleyici betiğinin **yalnız 🜂** çıktısıyla karşılaştırılır | kalıp / uç tetikleri sayılmaz (B-5); eşit değilse betik durur |
-| Okuyucu kayıtları | pilot (37) okuyucu A ve B, R = 3 (md. 97a), kilitli ve SHA'lı | yalnız `kacirilan` alanı ve (G-2b için) `tetik_gecerli` okunur |
+| Okuyucu kayıtları | pilot (37) okuyucu A ve B, R = 3 (md. 97a), kilitli ve SHA'lı | yalnız `kacirilan` alanı; G-2b kalırsa (öneri; kullanıcı onayı bekliyor (Q-57)) ayrıca `tetik_gecerli` okunur |
 | Adres eşlemesi | `birim_no` → s:a:k, okuma sonrası betik (§1, K-2) | token aralıklarını morph kelime adreslerine çevirir |
 | Morph | `veri/morph.txt` 742bfac5… (ham) ve `tablolar/morph_duzeltme.json` f0ab7100… | birincil katman: ham (§3.4) |
 
@@ -52,7 +55,9 @@ sayılmaz.** (§8 tetikleyici betiği üç tür tetik üretir — B3 tanım kal�
 - **erişilemez geçiş** = tetikli ayetteki gölge geçişi (o ayette `kacirilan` alanı açılmaz; yapı gereği görünmez).
 Örnek (pilot dışı; denetim §2'de ham morph ile teyitli): 9:36'daki iki شَهْر geçişi (9:36:3:2, 9:36:8:1) erişilemezdir (ayette يَوْم 9:36:12:1, سَماء 9:36:14:2, أَرْض 9:36:15:3
 tetiktir); 2:189'daki أَهِلَّة (2:189:3:2) erişilebilirdir (ayette 26 tetikten hiçbiri yok). Bütün oranların paydası **erişilebilir geçiş**tir; erişilemez geçiş yalnız sayı olarak yazılır.
-Not (O-2): 9:36'yı erişilemez yapan يَوْم'dur; sık geçen ve sık "anlam dışı" okunan bir tetik. Bunun için G-2b betimsel satırı (§4).
+Not (O-2): 9:36'da üç 🜂 tetik var (يَوْم, سَماء, أَرْض); يَوْم burada "yarattığı gün" anlamında zaman sözcüğüdür. Bir tetiğin `anlam dışı` okunduğu ayette gölge geçişi yine
+erişilemez kalır; bunun ne kadar olduğunu G-2b betimsel satırı (§4; öneri; kullanıcı onayı bekliyor (Q-57)) sayar. G-2b ayeti ancak bütün tetikleri `anlam dışı` ise sayar; 9:36'da yalnız يَوْم
+`anlam dışı` okunsa ayet G-2b'ye girmez. (Sürüm 2'deki "9:36'yı erişilemez yapan يَوْم'dur; sık … anlam dışı okunan" cümlesi kalktı: ayette üç tetik var, sıklık ölçülmedi.)
 
 3.3 **`kacirilan` kaydı (K-kayıt):** okuyucunun tetiksiz bir ayette `var` dediği satır; ifade token aralığı ve önerilen sınıf ile (KZ2 B: {yok / var + ifade + önerilen sınıf}).
 Yalnız pilot okuyucu A ve B kayıtları (§1). Alt alan adları şema dondurulurken kesinleşir; bu taslakta `durum`, `ifade` (token aralığı), `sinif` diye anılır. Aralık, adres
@@ -84,7 +89,7 @@ karşılığı da verilir.
 |---|---|---|
 | G-1 | Gölge geçişi (pilot) | §3.1; toplam kelime, ayet, farklı lemma (tür) sayısı; katman §3.4 |
 | G-2 | Erişilebilir / erişilemez ayrımı | §3.2; G-1'in iki parçası (kelime, ayet, tür); payda budur |
-| G-2b | Erişilemez geçişin "anlam dışı" tetikli payı (O-2) | erişilemez geçişlerden, ayetteki bütün 🜂 tetikleri o okuyucunun t1 `tetik_gecerli` kaydında `anlam dışı` olan ayetlerdekiler; okuyucu başına sayı. md. 131 kartının kısa listesinde yoktu; şema dondurma kartında ayrıca gösterilir |
+| G-2b | Erişilemez geçişin "anlam dışı" tetikli payı (O-2) — **öneri; kullanıcı onayı bekliyor (Q-57)** | erişilemez geçişlerden, ayetteki bütün 🜂 tetikleri o okuyucunun t1 `tetik_gecerli` kaydında `anlam dışı` olan ayetlerdekiler; okuyucu başına sayı. md. 131 kartının kısa listesinde yoktu, md. 131 seçimi kapsamaz; Seviye 3, şema dondurma kartıyla birlikte ayrı ve örnekli sorulur; `tetik_gecerli` kardinalitesi ve `belirsiz` sayımı şema §12-7 |
 | G-3 | İşaretlenen erişilebilir geçiş | §3.5 sıkı (birincil) ve gevşek; okuyucu A t1, okuyucu B t1 ayrı: x / G-2 erişilebilir, Wilson GA; lemma-tür düzeyinde "en az bir geçişi işaretlenen tür / erişilebilir tür"; ayet başına tek K-kaydı ise ayet düzeyiyle birlikte (O-1) |
 | G-4 | m dağılımı | §3.6 ikincil; m = 0…6 için geçiş sayısı; 6 okumanın hiçbirinde işaretlenmeyen geçişlerin lemma listesi **tam** |
 | G-5 | K-kaydı sayısı ve kategori dökümü | okuyucu A t1, B t1 ayrı: toplam K-kaydı; `golge` / `fark30` / `tetik` / `diger` sayıları (§3.7) |
@@ -139,7 +144,8 @@ Sıra: `lemma` alanına göre Python dizge sırası (NFC kod noktası), dosyadak
 ## 6. Zaman, sıra, körlük
 1. **Gölge liste ve fark kümesi kimseye gitmez:** okuyucu A / B paketlerine, `kacirilan` sınama ajanına, meal yargıcına, "hangi sûre?" sınamasına girmez (md. 130). Paket betiği
    `ondolgu` / `k_tetik` alanlarına yalnız `tetikler: true` satırlarının girdiğini doğrular; gölge ve fark lemmaları metinde doğal olarak geçer, hiçbir alan onları işaretlemez.
-   §8 paket denetimine bir satır: "`golge_liste` ve `fark_kumesi` lemmalarına ait hiçbir işaret / ön-dolgu satırı yok (0)".
+   Şema §8 `okuma2_girdi.py` satırına (paket okuyucuya gitmeden önce; `golge_karsilastirma.py` satırına değil — o betik pilot kilidinden sonra koşar; denetim K-1) şu cümle:
+   "paket denetimi (paket okuyucuya gitmeden önce; md. 131): `golge_liste` / `fark_kumesi` lemmalarına ait işaret / ön-dolgu satırı 0 (ne `ondolgu.jsonl`'da ne `gizli/ondolgu_gizli.jsonl`'da; md. 132)". md. 132 gereği gölge 51 `gizli/ondolgu_gizli.jsonl`'a da girmez.
 2. **`kacirilan` sınama örneklemi** (şema §6, n₀ = 300 / n₁ = 100) yalnız 26 tetikle tabakalanır; gölge liste ve fark kümesi örneklemeye girmez.
 3. **Sayım pilot kilidinden sonra:** bütün okuyucu kayıtları kilitlenip SHA'ları yazıldıktan ve adres eşlemesi yapıldıktan sonra, tek betik (`betikler/okuma2/golge_karsilastirma.py`,
    `PYTHONHASHSEED=0`, rastgelelik yok) koşar. Betik ve bu dosya pilottan **önce** SHA ile donar (şema dondurmasıyla birlikte; SHA'lar dondurma commit'inde şema §8'e yazılır;
@@ -158,12 +164,12 @@ Sıra: `lemma` alanına göre Python dizge sırası (NFC kod noktası), dosyadak
    ayrıca işaretlenmez, sayı olduğu gibi yazılır; oran yorumlanmaz. Fark kümesi (30) için de aynı.
 5. **Kur'an'a dair bir bulgu değildir**; özgülük iddiası kurulamaz (md. 53d). Ölçülen şey bir okuma aracının (tetik listesi + okuyucu) davranışıdır.
 6. **Diff sonrası tasarım:** tanım, gölge listenin ve fark kümesinin içeriği bilinerek yazıldı; eşik ve hipotez olmaması bunu kısmen dengeler, ortadan kaldırmaz.
-7. **Yapısal kör nokta:** erişilemez geçişler (§3.2) hiçbir okumada görünemez; gölgenin tetikli ayetlerde ne kattığı bu tasarımla bilinmez (G-2b yalnız bir sayı verir).
+7. **Yapısal kör nokta:** erişilemez geçişler (§3.2) hiçbir okumada görünemez; gölgenin tetikli ayetlerde ne kattığı bu tasarımla bilinmez (G-2b — öneri; kullanıcı onayı bekliyor (Q-57) — tutulursa yalnız bir sayı verir).
 8. **Fark kümesi tek çekilişe bağlıdır** (§5 bedel); 30'un `kacirilan`'da görünmesi okuyucunun donmuş A1 ölçütünü geniş okuduğunu da gösterebilir — bu ayrılmaz, raporda yazılır.
 
-## 8. Şema ön-kaydına giren madde (md. 131; `notlar/ONKAYIT_okuma2_sema_taslak.md` 1.1.3 §6, `kacirilan` duyarlılığı maddesinden sonra; aşağıdaki metinle bayt bayt aynı)
+## 8. Şema ön-kaydına giren madde (md. 131; `notlar/ONKAYIT_okuma2_sema_taslak.md` 1.1.4 §6, `kacirilan` duyarlılığı maddesinden sonra; aşağıdaki metinle bayt bayt aynı)
 
-- **Gölge karşılaştırması** (md. 130 ikinci madde; **md. 131**, kullanıcı: "(c) 51 + fark kümesi 30"; tanım: matematikçi `notlar/okuma2/GOLGE_KARSILASTIRMA_TASLAK.md` sürüm 2;
+- **Gölge karşılaştırması** (md. 130 ikinci madde; **md. 131**, kullanıcı: "(c) 51 + fark kümesi 30" — bu seçim G-1…G-10 ve ikincil kolu kapsar, G-2b'yi kapsamaz (G-2b: öneri; kullanıcı onayı bekliyor (Q-57)); tanım: matematikçi `notlar/okuma2/GOLGE_KARSILASTIRMA_TASLAK.md` sürüm 2.1;
   denetim `notlar/denetim_okuma_sonu/rapor_golge_kart.md`). **Q-26 diff'inden SONRA tasarlandı; betimsel; eşik, test ve karar kuralı yok.**
   **Girdiler.** Birincil: `tablolar/okuma2/k_tetik_listesi.json` (9bc96018…) gölge satırları (`tetikler: false`, `kaynak: "Q-26 ajan t1"`, 51 lemma, `sinif_ajan_t1`,
   `secilme_sayisi` / `secilme_payda`). İkincil kol: fark kümesi `tablolar/okuma2/golge_fark30.json` (d4ec5f29…; `betikler/okuma2/golge_fark30.py` 51fa9a3f… ile
@@ -195,11 +201,13 @@ Sıra: `lemma` alanına göre Python dizge sırası (NFC kod noktası), dosyadak
   ham / düzeltilmiş katman farkı ve fark eden kelimeler; adres eşlemesinde düşen aralık sayısı, 0 beklenir; tetikli ayet kümesi tetikleyici 🜂 çıktısıyla eşit).
   **İkincil kol (fark kümesi 30):** G-1, G-2, G-3 (sıkı ve gevşek; A t1, B t1 ayrı) ve G-5'teki `fark30` satırı; G-7 / G-8 uygulanmaz (30'un hepsi A1 ve 2/3). İkincil kol ayrı
   tabloda yazılır, birincil sayılarla toplanmaz.
-  **Ek betimsel satır (denetim O-2; md. 131 kartının kısa sayı listesinde yoktu, şema dondurma kartında ayrıca gösterilir):** G-2b = erişilemez geçişlerden, ayetteki bütün
-  🜂 tetikleri o okuyucunun 1. tekrar `tetik_gecerli` kaydında `anlam dışı` olan ayetlerdekiler (okuyucu başına sayı).
+  **Ek betimsel satır — öneri; kullanıcı onayı bekliyor (Q-57)** (Seviye 3; md. 131 kartının kısa sayı listesinde yoktu; denetim O-2; şema dondurma kartıyla birlikte ayrı ve örnekli sorulur, kullanıcı kararı değildir):
+  G-2b = erişilemez geçişlerden, ayetteki bütün 🜂 tetikleri o okuyucunun 1. tekrar `tetik_gecerli` kaydında `anlam dışı` olan ayetlerdekiler (okuyucu başına sayı);
+  `tetik_gecerli`nin tetik başına mı ayet başına mı tutulduğu ve `belirsiz` değerinin sayımı şema dondurulurken kesinleşir (şema §12-7).
   Hesaplanmaz: κ / α, okuyucular arası uyum, kaçırma oranı ya da tetik duyarlılığı tahmini (o, ayrı `kacirilan` sınamasının işidir), eşik, karşılaştırma testi.
-  **Körlük.** Gölge liste ve fark kümesi okuyuculara, `kacirilan` sınama ajanına, meal yargıcına ve öteki kör rollere gitmez; paket denetimi `golge_liste` ve `fark_kumesi`
-  lemmalarına ait işaret / ön-dolgu satırı sayısının 0 olduğunu doğrular; `kacirilan` sınama örneklemi yalnız 26 tetikle tabakalanır.
+  **Körlük.** Gölge liste ve fark kümesi okuyuculara, `kacirilan` sınama ajanına, meal yargıcına ve öteki kör rollere gitmez; paket denetimi (`okuma2_girdi.py`, paket okuyucuya
+  gitmeden önce; §8) `golge_liste` ve `fark_kumesi` lemmalarına ait işaret / ön-dolgu satırı sayısının 0 olduğunu doğrular (paket ve `gizli/`; md. 132); `kacirilan` sınama
+  örneklemi yalnız 26 tetikle tabakalanır.
   **Zaman ve kota.** `betikler/okuma2/golge_karsilastirma.py` (`PYTHONHASHSEED=0`, rastgelelik yok) ve bu maddenin işlemsel kaynağı `GOLGE_KARSILASTIRMA_TASLAK.md`
   şemayla birlikte SHA ile donar (SHA'lar dondurma commit'inde §8'e yazılır; ikisi çelişirse bu madde geçerlidir). Betik, pilot kayıtları kilitlenip SHA'ları yazıldıktan ve
   adres eşlemesi yapıldıktan sonra bir kez koşar; ara sonuç görülmez. Ajan çağrısı yoktur; gerçek koşu kotasına girmez (md. 131). Rapor md. 98b'nin pilot sonrası yeniden
@@ -207,13 +215,13 @@ Sıra: `lemma` alanına göre Python dizge sırası (NFC kod noktası), dosyadak
   **Ne kanıtlamaz.** Gölge listenin doğru ya da yanlış olduğunu; tetik listesinin duyarlılığını (o ayrıca ölçülür); sûre 37 sızıntısını; Kur'an'a dair herhangi bir yapıyı
   (md. 53d). Erişilemez geçişlerde okuyucunun ne göreceği bu tasarımla bilinmez. Karşılaştırma yalnız bir okuma aracının (tetik listesi + okuyucu) pilotta nasıl davrandığını betimler.
 
-Şemadaki §8 betik tablosu satırları (1.1.3'te eklendi):
+Şemadaki §8 betik tablosu satırları (1.1.3'te eklendi; 1.1.4'te `golge_karsilastirma.py` satırı düzeltildi ve `okuma2_girdi.py` satırına paket denetimi cümlesi girdi):
 - `golge_fark30.py` | `tablolar/okuma2/golge_fark30.json` (d4ec5f29…) | sınama 10/10 (30; 48 + 30 = 78; hepsi A1 ve [2, 3]; tetikle kesişim boş; NFC; sıra); iki koşu aynı SHA; girdi SHA'ları tam değerle denetlenir. **Koştu** (çıktı pilottan önce; Kur'an ölçümü yok).
-- `golge_karsilastirma.py` | G-1…G-10 (+ G-2b) tabloları, birincil ve ikincil kol | **DONMADI; pilot kilidinden sonra bir kez.** Denetim: sentetik kayıtla birebir beklenen sayılar;
-  NFC / NFD sentetik test; 5 NFC-dışı envanter anahtarlı lemma (gölge 4 + fark 1) sentetik girdide `lemma` ile eşleşir; kalıp / uç tetikli ama 🜂 tetiksiz sentetik ayet erişilebilir
-  sayılır; `tetik` kategorisi sentetik tutarsızlıkta durur; tetikli ayet kümesi tetikleyici 🜂 çıktısından farklıysa durur; aynı girdiyle iki koşu aynı SHA.
+- `golge_karsilastirma.py` (md. 131) | gölge karşılaştırması G-1…G-10 (+ G-2b: öneri; kullanıcı onayı bekliyor (Q-57)), birincil (51) ve ikincil (30) kol (§6 madde) | **DONMADI; pilot kilidinden sonra bir kez.** Sentetik kayıtla birebir beklenen sayılar; NFC / NFD sentetik test; 5 NFC-dışı envanter anahtarlı lemma (gölge 4 + fark 1) sentetik girdide `lemma` ile eşleşir; kalıp / uç tetikli ama 🜂 tetiksiz sentetik ayet erişilebilir sayılır; `tetik` kategorisi sentetik tutarsızlıkta durur; tetikli ayet kümesi tetikleyici 🜂 çıktısından farklıysa durur; aynı girdiyle iki koşu aynı SHA; G-2b kalırsa (Q-57) `tetik_gecerli` = `anlam dışı` (bütün tetikler), karışık (bir tetik `anlam dışı`, öteki değil) ve `belirsiz` sentetik ayetlerle birebir beklenen sayılar (paket denetimi bu satırda değil: `okuma2_girdi.py` satırı)
+- `okuma2_girdi.py` satırının denetim sütununa eklenen cümle (1.1.4; denetim K-1; şemadakiyle aynı dizge): paket denetimi (paket okuyucuya gitmeden önce; md. 131): `golge_liste` / `fark_kumesi` lemmalarına ait işaret / ön-dolgu satırı 0 (ne `ondolgu.jsonl`'da ne `gizli/ondolgu_gizli.jsonl`'da; md. 132)
 
 §9 değişiklik geçmişine: "1.1.2 → 1.1.3: md. 131 — gölge karşılaştırması pilot bölümüne eklendi (diff sonrası tasarım; betimsel; 51 birincil + 30 ikincil)."
+1.1.4'te: md. 131 işleniş teyidi K-1 / K-2 (şema §9 1.1.4 satırı).
 
 ## 9. Kullanıcı kartı (kayıt)
 Sorulan kart: denetimin Ek 1'deki düzeltilmiş kartı (`notlar/denetim_okuma_sonu/rapor_golge_kart.md` satır 108–156): B-1 (eğilim satırı "Yönetici … · Matematikçi görüşü"),
@@ -225,10 +233,11 @@ B-2 (mealler Okuma 1 mealinden, `notlar/okuma_metni.json`; Arapça korpustan NFC
 - **2:189** يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ … — "Sana hilâlleri soruyorlar. De ki: "Onlar insanlar ve hac için vakit ölçüleridir." …" (erişilebilir)
 - **9:36** إِنَّ عِدَّةَ ٱلشُّهُورِ عِندَ ٱللَّهِ ٱثْنَا عَشَرَ شَهْرًۭا فِى كِتَٰبِ ٱللَّهِ يَوْمَ خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ … — "Allah katında ayların sayısı, gökleri ve yeri yarattığı gün Allah'ın kitabında on ikidir; …" (erişilemez)
 
-## 10. Açık noktalar (sürüm 2 durumu)
+## 10. Açık noktalar (sürüm 2.1 durumu)
 1. **`kacirilan`ın iki kaynağı — kapandı.** Yalnız pilot okuyucu A ve B kayıtları; sınama ajanının yanıtları girmez (kartta ve maddede aynı cümle).
 2. **Alt alan adları (`durum`, `ifade`, `sinif`) ve ayet başına K-kaydı sayısı (O-1) — şema dondurma işi.** Maddede bağımlılık olarak yazılı; kullanıcıya ayrıca sorulmaz.
 3. **Kota — kapandı** (md. 131: ajan çağrısı yok, gerçek koşu kotasına girmez).
 4. **Liste dosyası — kapandı** (4da3b4f7; alan adları maddede dosyadakiyle aynı: `kaynak: "Q-26 ajan t1"`, `sinif_ajan_t1`, `secilme_sayisi` / `secilme_payda`).
-5. **Yeni (yöneticiye):** G-2b (O-2) md. 131 kartının kısa sayı listesinde yoktu; önceden yazılmazsa pilottan sonra eklenemeyeceği için maddeye alındı ve işaretlendi.
-   Kullanıcı şema dondurma kartında çıkarmak isterse yalnız o cümle ve §4 G-2b satırı silinir.
+5. **G-2b — öneri; kullanıcı onayı bekliyor (Q-57).** G-2b (O-2) md. 131 kartının kısa sayı listesinde yoktu; önceden yazılmazsa pilottan sonra eklenemeyeceği için maddeye alındı ve işaretlendi.
+   Kuyruk maddesi Q-57 (`notlar/KUYRUK_okuma2.md`; Seviye 3, şema dondurma kartıyla birlikte, ayrı ve örnekli). (b) seçilirse silinecek yerlerin **tam listesi** Q-57'dedir
+   (şema §6 madde iki yer + §8 iki yer + §11 madde 4 notu + §12-7'nin G-2b kısmı; bu dosyada sürüm notu, §2, §3.2, §4, §7-7, §8 madde ve satır, bu madde); yalnız §4 satırını silmek yetmez (denetim K-2b).

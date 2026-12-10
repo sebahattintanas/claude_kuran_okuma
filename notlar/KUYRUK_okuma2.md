@@ -7,7 +7,7 @@ Sorulan madde burada `KARAR: md. N` diye işaretlenir (sabah oturumu işaretler)
 Kısaltmalar: DB dilbilimci, KR kriptolog, MA matematikçi, KZ kozmolog, MT metin tarihçi, KD korpus dilbilimci, DN denetçi; rakam tur (`notlar/ekip_masasi/okuma2_tur{2,3,4,5}/`).
 Kartta olmayan seçenek ya da sıra "(yönetici önerisi)" etiketlidir. Örnek ayetlerdeki Türkçe karşılık kartta yoksa yönetici yazdı (ilk okuma kaydı değildir).
 
-> **UYARI (yönetici, 2026-12-08; güncellendi 1.0):** Tur 5 kapandı; denetçi son kontrolü: 1.0'a hazır (kararlar beklenir). Q-3/Q-25 notları eklendi. Q-27, Q-26'nın **koşu sonucunu** bekler; o koşu Q-29 ortamında yapılır (DNs B-4).
+> **UYARI (yönetici, 2026-12-08; güncellendi 1.0; güncellendi 2026-12-11, şema 1.1.4):** Tur 5 kapandı; denetçi son kontrolü: 1.0'a hazır (kararlar beklenir). Q-3/Q-25 notları eklendi. Q-27'nin koşulu sağlandı (Q-26 koşusu md. 126–127, Q-12 listesi md. 130 ile dondu) ve Q-27 karara bağlandı: md. 132, "(a1) Karşıtlık + gök/yer".
 
 ## Önerilen sabah sırası
 | Sabah | Kartlar | Gerekçe |
@@ -24,7 +24,7 @@ Kartta olmayan seçenek ya da sıra "(yönetici önerisi)" etiketlidir. Örnek a
 | 10 | **Seviye 2 paketi: Q-7 + Q-11 + Q-24** | ölçüm ayrıntıları (yönetici önerisi: paket içeriği) |
 | 11 | Q-25 | (yönetici önerisi: sıra) |
 | 12 | **Seviye 2 paketi: Q-32 + Q-33** | kural özeti TASLAK 0 (`notlar/okuma2/kural_ozeti_*_TASLAK0.md`); son sürüm Q kararlarından sonra (yönetici önerisi) |
-| koşula bağlı | **Q-27** | **zincir:** Q-29 ortamı kurulur → Q-26 koşusu (37'yi görmemiş ajan) yapılır ve Q-12 listesi donar → Q-27 sorulur [DNs B-4; DN5]. Q-27 (a1) / (a2) / (c) seçilirse Q-3'ün paketine 8. dosya eklenir (sabah 1'de bu koşul kartta söylenir) [DN5; KR5] |
+| koşula bağlı (tamamlandı) | **Q-27** · **KARAR: md. 132** | **zincir tamamlandı:** Q-29 ortamı (md. 96b) → Q-26 koşusu (md. 126–127) → Q-12 listesi dondu (md. 130) → Q-27 soruldu (md. 132, "(a1) Karşıtlık + gök/yer") [DNs B-4; DN5]. (a1) seçildi: Q-3'ün paketine 8. dosya `ondolgu.jsonl` eklendi (`katman` {`uc_k1`, `k_tetik`}; şema 1.1.4 §5) [DN5; KR5] |
 Kota (CLAUDE.md): tur başına en çok 3 kart; Seviye 3'ler tek tek.
 
 ---
@@ -388,5 +388,18 @@ Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına ka
 - **Yönetici eğilimi:** (a). Yalnız Q-53 (a) seçilirse sorulur.
 - **Sade:** Kur'an'dan türetilmiş anlatılarla Kur'an'ı "doğrulamamak" için kaynakları bağımsızlığına göre ayırıyoruz.
 
-## Not (Oturum 25, md. 131 sonrası) — şema dondurma kartında ayrıca gösterilecek
-- G-2b (matematikçi, denetim O-2'den; md. 131 kartının sayı listesinde YOKTU): "anlam dışı" tetikli ayetlerdeki erişilemez gölge geçişleri, okuyucu başına sayı. Şema 1.1.3 §6 maddesinde işaretli; kullanıcı istemezse yalnız o cümle ve taslak §4 G-2b satırı silinir.
+## Q-57 — Gölge karşılaştırmasında G-2b satırı tutulsun mu · **Seviye 3** (md. 130: hangi sayıların raporlanacağı Seviye 3 tanım içeriği) · şema dondurma kartıyla birlikte, **ayrı ve örnekli** sorulur (toplu onaya girmez) · kaynak: matematikçi, denetim `rapor_golge_kart.md` O-2 ve "Ek — md. 131 işleniş teyidi" K-2a…K-2c
+- **Soru:** md. 131'de seçilen (c) "51 + fark kümesi 30" kartının sayı listesinde G-2b yoktu. G-2b = erişilemez gölge geçişlerinden (26 🜂 tetikten en az birini taşıyan ayetteki geçişler), ayetteki **bütün** 🜂 tetikleri o okuyucunun 1. tekrar `tetik_gecerli` kaydında `anlam dışı` olan ayetlerdekiler; okuyucu başına sayı. Bu satır şema 1.1.4 §6 maddesinde "öneri; kullanıcı onayı bekliyor (Q-57)" etiketiyle duruyor; md. 131 kararı onu kapsamaz.
+- **Ne zaman önerildi (beyan):** denetim O-2, Q-26 diff'inden **sonra**, pilottan **önce**; md. 131 kartı sorulduktan sonra maddeye alındı. Sûre 37 okunmadı; hiçbir okuyucu kaydı yok.
+- (a) **G-2b tutulsun** — betimsel tek sayı (okuyucu başına), eşik / test yok. Bedel: girdi kapsamı genişler (sayım betiği `kacirilan`a ek olarak `tetik_gecerli` alanını da okur); `tetik_gecerli`nin tetik başına mı ayet başına mı tutulduğu ve `belirsiz` değerinin sayımı (şema §12-7) dondurmadan önce kapanmalı; `golge_karsilastirma.py` sentetik ölçütüne `anlam dışı` / karışık / `belirsiz` ayetler girer; diff sonrası önerilmiş bir satırdır.
+- (b) **G-2b çıkarılsın** — md. 131'de seçilen sayı listesi aynen kalır. Bedel: erişilemez geçişlerin ne kadarının, okuyucunun tetiği kozmik saymadığı ayetlerde kaldığı bilinmez; pilottan sonra eklenmek istenirse sapma olur (Seviye 3).
+- **Sade:** Gölge listedeki bir kelime, gök / yer gibi bir tetik kelimesiyle aynı ayette geçerse okuyucu o ayette "kaçırılan" yazamaz. Bu ayetlerin bir kısmında okuyucu tetiği zaten "kozmik değil" diyebilir. G-2b bunun kaç kez olduğunu sayan tek bir sayı. Tutalım mı, çıkaralım mı?
+- **Örnek (9:36; Arapça `veri/kuran_veri.json`, NFC; meal Okuma 1 mealinden, `notlar/okuma_metni.json`; örnek yalnız bu kart içindir, okuyucu paketine girmez):**
+  إِنَّ عِدَّةَ ٱلشُّهُورِ عِندَ ٱللَّهِ ٱثْنَا عَشَرَ شَهْرًۭا فِى كِتَٰبِ ٱللَّهِ يَوْمَ خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ مِنْهَآ أَرْبَعَةٌ حُرُمٌۭ ۚ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ ۚ فَلَا تَظْلِمُوا۟ فِيهِنَّ أَنفُسَكُمْ ۚ وَقَٰتِلُوا۟ ٱلْمُشْرِكِينَ كَآفَّةًۭ كَمَا يُقَٰتِلُونَكُمْ كَآفَّةًۭ ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ مَعَ ٱلْمُتَّقِينَ
+  "Allah katında ayların sayısı, gökleri ve yeri yarattığı gün Allah'ın kitabında on ikidir; bunlardan dördü haramdır. Dosdoğru din budur; o aylarda kendinize zulmetmeyin. Müşriklerle topyekûn savaşın, onların sizinle topyekûn savaştığı gibi. Bilin ki Allah sakınanlarla beraberdir."
+  Ayette gölge lemması شَهْر iki kez geçer (9:36:3:2, 9:36:8:1) ve üç 🜂 tetik vardır: يَوْم (9:36:12:1; burada "yarattığı gün"), سَماء (9:36:14:2), أَرْض (9:36:15:3). Geçişler erişilemezdir. G-2b bu ayeti yalnız okuyucu üç tetiğin üçüne de `anlam dışı` derse sayar; yalnız يَوْم'a `anlam dışı` derse saymaz.
+- **Yönetici:** yönetici belirleyecek · **matematikçi görüşü:** (a) — yapısal kör noktayı (erişilemez geçiş) tamamen boş bırakmamanın en ucuz yolu, tek betimsel sayı, çıkarım yok; şartı §12-7'nin dondurmadan önce kapanması (kapanmazsa (b)).
+- **(b) seçilirse silinecek yerler (tam liste; denetim K-2b):**
+  - `notlar/ONKAYIT_okuma2_sema_taslak.md`: §6 "Gölge karşılaştırması" maddesinin başlık parantezindeki " — bu seçim G-1…G-10 ve ikincil kolu kapsar, G-2b'yi kapsamaz (G-2b: öneri; kullanıcı onayı bekliyor (Q-57))" parçası; §6 maddesindeki "**Ek betimsel satır — …**" paragrafı (üç satır, §12-7 atfı dahil); §8 `golge_karsilastirma.py` satırında "(+ G-2b: öneri; kullanıcı onayı bekliyor (Q-57))" ve denetim sütunundaki "G-2b kalırsa (Q-57) … sayılar" yan cümlesi; §12-7'nin G-2b'ye ilişkin kısmı ("G-2b (Q-57; …)" ve "`belirsiz` değerinin G-2b'de …"); §11 madde 4 kapanış notundaki "ve G-2b (Q-57)".
+  - `notlar/okuma2/GOLGE_KARSILASTIRMA_TASLAK.md`: durum satırındaki "G-2b bu kararın dışında: …" parçası; sürüm 2.1 notundaki K-2a / K-2b / K-2c ve 9:36 notu atıfları kayıt olarak kalır; §2 okuyucu kayıtları satırındaki "G-2b kalırsa (…) ayrıca `tetik_gecerli` okunur" (→ "yalnız `kacirilan` alanı okunur"); §3.2 "Not (O-2)" paragrafı; §4 tablo G-2b satırı; §7-7'deki "(G-2b — … — tutulursa yalnız bir sayı verir)" parantezi; §8 madde kopyasında şemadaki iki yerin aynısı (bayt eşitliği korunur); §8 `golge_karsilastirma.py` satırında şemadaki iki yerin aynısı; §10-5.
+  - Bu dosya: Q-57 başlığı "KARAR: md. N" ile işaretlenir (madde silinmez).
