@@ -72,7 +72,7 @@ TANIMLAR (hepsi kaynaklı; kaynağı olmayan seçim "(v0.1 seçimi)" etiketli; m
        çocuk akış = `default_rng(o dört sayı)`.
      Her akış içinde tek bir küme yeniden örneklem matrisi (W) bütün istatistiklere uygulanır. Akış önekleri ayrışıktır (ikincil kol
      `[sira, kol_no]` ile öğe `[sira, j]` aynı `sira`da birlikte kullanılmaz: öğe alanında kol yoktur); `[*tohum, sira, …]`
-     ile `[*tohum, 900 + j, …]` ancak alan sayısı ≥ 900 olursa çakışır → v0.2 bunu kullanım hatası sayar (rc 1). `[…, 3]` ile `[…, 3, 0]`
+     ile `[*tohum, 900 + j, …]` ancak alan sayısı ≥ 901 olursa (`sira` = 900) çakışır → v0.2 ≥ 900'ü kullanım hatası sayar (rc 1; bir alan temkinli). `[…, 3]` ile `[…, 3, 0]`
      numpy'de farklı akıştır.
  * Bant (MA2 B; taslak §4; md. 101b): n < 30 → "bant_yok"; nokta ≥ 0,80 ve birincil GA alt sınırı ≥ 0,67 → "guvenilir";
    nokta ≥ 0,67 → "sinirli" (nokta ≥ 0,80 ama alt < 0,67 durumu da buraya düşer; md. 128b); aksi "guvenilmez".

@@ -3,7 +3,7 @@
 Kaynaklar: denetim `notlar/denetim_okuma_sonu/rapor_sema_114.md` (KALIR dar: Z-1…Z-4, H-1…H-9); KARARLAR md. 133 (Q-49, kullanıcı: "(c) Boş birim ölçüyü değiştirmez")
 ve md. 134 (Q-48, kullanıcı: "(a′) Bugünkü gibi, S8 sabit"); denetim `notlar/denetim_okuma_sonu/rapor_q48_q49_kart.md` (B-2, B-3, B-10).
 **Kur'an üzerinde ölçüm yok.** `uyum.py` yalnız sentetik veriyle koşturuldu (`uyum_sinama.py`). Önceki SHA'lar: şema f52f9889…, gölge taslağı e115c737…, kuyruk cd9b654c…,
-`uyum.py` a1887112…, `uyum_sinama.py` 2c2989ab…, MA6 439c11d6…, `SEMA_114_DEGISIKLIK.md` 8797a655…. Yeni SHA'lar yönetici kaydında / commit mesajında.
+`uyum.py` a1887112…, `uyum_sinama.py` 2c2989ab…, MA6 439c11d6…, `SEMA_114_DEGISIKLIK.md` 8797a655…. Yeni SHA'lar (commit 940a8ddf; denetim `rapor_sema_115_uyum_v02.md` Z-1 üzerine yazıldı): şema 1.1.5 2c21535b… · gölge taslak 2.2 e9391ad3… · kuyruk 8f7bc593… · `uyum.py` v0.2 2d050cdf… · `uyum_sinama.py` 006ae98c… · MA6 0a4b6019… · `SEMA_114_DEGISIKLIK.md` 8e9a9303…; `uyum.py` belge cümlesi (Z-2) bu kayıttan sonra düzeltildi, yeni SHA sonraki commit'te.
 Satır numaraları yeni (1.1.5) dosyaya göredir.
 
 ## İş 1 — şema 1.1.5, gölge taslağı 2.2, kuyruk
@@ -42,7 +42,7 @@ Bloktaki değişiklik yalnız iki yer: "sürüm 2.1" → "sürüm 2.2" ve Körl�
 | `birincil.yaninda` | {`alfa`, `alfa_n_birim`, `eksik_veri_birim`} her alanda, her kolda | md. 133 "her zaman yanında" |
 | S8 k | `kk` = değer kümesinin eksik kod olmayan değerleri (kol eşlemesinden geçmiş) ∪ gözlenen; eksik kod yalnız gözlenirse | md. 134 |
 | Belge | başlık (v0.2, şema 1.1.5, md. 128 / 133 / 134); "Nominal" maddesi; tohum akışları kodla birebir (alan, ikincil kol, kararlılık, öğe, uç, koşullu H1 çocuk akışı; W paylaşımı; çakışma koşulu); md. 128 / 134 ile karara bağlanan "v0.1 seçimi" etiketleri madde numarasına çevrildi | md. 128, 134; B-10 |
-| Akış koruması | alan sayısı ≥ 900 → rc 1 (alan akışı uç akışıyla çakışırdı) | B-10 (yeni davranış yalnız bu uç durumda) |
+| Akış koruması | alan sayısı ≥ 900 → rc 1 (çakışma alan sayısı ≥ 901'de doğar — `sira` = 900; koruma bir alan temkinli, zararsız; denetim Z-2) | B-10 (yeni davranış yalnız bu uç durumda) |
 
 `SURUM = "0.2"`. Hesap yolu (bootstrap, GA, bant, hizalama, kararlılık) değişmedi.
 
