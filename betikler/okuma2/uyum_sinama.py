@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """uyum.py sentetik sınaması (taslak §8 denetim ölçütü: "iki taraf NFC; NFD sentetik test (DNy C-7); sentetik veride bilinen κ
-geri bulunur; donmuş iki kod + aynı SHA şartı"). YALNIZ SENTETİK: Kur'an verisi okunmaz (veri/, tablolar/, okuma kayıtları açılmaz).
+geri bulunur; donmuş iki kod + aynı SHA şartı"). v0.2 sınamaları (md. 133, md. 134 S8, denetim `rapor_q48_q49_kart.md` B-2, B-10)
+`v02_islev_sinamalari` ve ana koşudaki "v0.2" etiketli kontrollerdir; v0.1.1'in 35 sınaması korunur (biri md. 133 ile beklenen değer değiştirdi:
+"md. 133: iki okuyucuda eksik veri ölçüyü değiştirmez", eski adı "MA2 B: eksik veri varsa α birincil"). YALNIZ SENTETİK: Kur'an verisi okunmaz (veri/, tablolar/, okuma kayıtları açılmaz).
 Sentetik değerler Arapça harfli YAPAY dizgelerdir: kaynakta Arapça literal yoktur, dizgeler çalışma anında kod noktalarından kurulur
 (`yapay`); her biri üç harf, ilk harf hemzeli (U+0622–U+0626: NFD'de ayrışsın diye), öteki harfler U+062B, U+0630, U+0636, U+0638, U+063A'dan. 20 dizgenin hiçbiri
 morph.txt'in ROOT / LEM kümelerinde harekesiz olarak geçmez (2026-12-10 tek seferlik salt okur denetim; bu betik veri/ açmaz).
@@ -203,6 +205,10 @@ def ana_veri(d, rng):
         {"ad": "cevap", "yol": "anlati.cevap", "tur": "nominal", "deger_kumesi": KAT,
          "kapi": {"yol": "anlati.kip", "icerir": "yemin"}},
         {"ad": "kavram_oge", "tur": "hizalama", "liste": "kavram.ogeler"},
+        # v0.2 (md. 134 S8): değer kümesinde üç eksik kod yazılı; gözlenmeyen eksik kod k'yı artırmamalı
+        {"ad": "tetik_s8", "yol": "mercek.tetik_gecerli", "tur": "nominal", "deger_kumesi": ["evet", "hayir"] + list(U.EKSIK_KODLAR),
+         "pozitif": "evet"},
+        {"ad": "eksik_s8", "yol": "anlati.eksik", "tur": "nominal", "deger_kumesi": KAT + list(U.EKSIK_KODLAR)},
     ]
     return eslem, A, B, uA, uB, alanlar, lemma_kok, beklenen
 
@@ -275,10 +281,71 @@ def islev_sinamalari():
     kontrol("BCa ve yüzdelik GA tutarlı (ortalama)", ok, f"bca {g['ga_bca']} yüzdelik {g['ga_yuzdelik']}")
 
 
+def ikili_veri(a, d, b, c, eksik_A=0, eksik_B_degeri="yok", kume_say=20):
+    """Denetim `rapor_q48_q49_kart.md` §1 / Ek 1 sentetik verisi: a = ikisi var, d = ikisi yok, b = A var B yok, c = A yok B var;
+    eksik_A birimde A kapıyı kapatır, B `eksik_B_degeri` der (asimetrik eksik birim)."""
+    ciftler = [("var", "var")] * a + [("yok", "yok")] * d + [("var", "yok")] * b + [("yok", "var")] * c
+    veri = {"A": {}, "B": {}}
+    for i, (x, y) in enumerate(ciftler):
+        bn, k = f"u{i:05d}", f"k{i % kume_say:02d}"
+        veri["A"][bn], veri["B"][bn] = (k, (x, False), True), (k, (y, False), True)
+    for i in range(eksik_A):
+        bn, k = f"e{i:05d}", f"k{i % kume_say:02d}"
+        veri["A"][bn], veri["B"][bn] = (k, ("var", False), False), (k, (eksik_B_degeri, False), True)
+    kume_dizin = {f"k{i:02d}": i for i in range(kume_say)}
+    return veri, kume_dizin
+
+
+def v02_islev_sinamalari():
+    ikili = {"ad": "x", "tur": "nominal", "deger_kumesi": ["var", "yok"], "pozitif": "var"}
+    def kos_(veri, kd, al=ikili, kol="birincil", ok=("A", "B")):
+        return U.alan_kol_uyumu(veri, list(ok), al, kol, kd, 2000, np.random.default_rng([2026, 12, 11]), "tum")
+    # md. 133 — Örnek B (seyrek, 1600 birim): tek asimetrik eksik birim bandı değiştirmez
+    v0, kd = ikili_veri(10, 1580, 5, 5)
+    v1, _ = ikili_veri(10, 1580, 5, 5, eksik_A=1, eksik_B_degeri="yok")
+    r0, r1 = kos_(v0, kd), kos_(v1, kd)
+    b0, b1 = r0["birincil"], r1["birincil"]
+    ayni = {k: v for k, v in b0.items() if k != "yaninda"} == {k: v for k, v in b1.items() if k != "yaninda"}
+    eski_bant = U.bant(b1["yaninda"]["alfa"], r1["alfa"]["ga_yuzdelik"][0], r1["alfa"]["n_birim"])   # v0.1.1 bu α'yı birincil yapardı
+    ok = (ayni and b1["olcu"] == "pabak" and abs(b1["nokta"] - 0.9875) < 1e-9 and b1["bant"] == "guvenilir"
+          and b0["yaninda"]["eksik_veri_birim"] == 0 and b1["yaninda"]["eksik_veri_birim"] == 1
+          and abs(b1["yaninda"]["alfa"] - 0.663617) < 1e-6 and eski_bant == "guvenilmez"
+          and r1["alfa"]["n_birim"] == r1["cift"]["A~B"]["n_birim"] == 1600)
+    kontrol("md. 133: seyrek alanda (1600 birim) tek asimetrik eksik birim bandı değiştirmez (PABAK 0,9875 guvenilir; α 0,6636 yanında)",
+            ok, f"{b0['olcu']} {b0['nokta']} {b0['bant']} → {b1['olcu']} {b1['nokta']} {b1['bant']}; α {b1['yaninda']['alfa']} "
+                f"(birincil olsaydı {eski_bant}); n(α) {r1['alfa']['n_birim']} n(κ) {r1['cift']['A~B']['n_birim']}")
+    # md. 133 — Örnek A (yaygın, 36 + 4 eksik): κ birincil, α yanında; eksik birimler α'ya veri kazandırmaz
+    va, kda = ikili_veri(15, 15, 3, 3, eksik_A=4, eksik_B_degeri="var")
+    va0, _ = ikili_veri(15, 15, 3, 3)
+    ra, ra0 = kos_(va, kda), kos_(va0, kda)
+    ba = ra["birincil"]
+    ok = (ba["olcu"] == "kappa" and abs(ba["nokta"] - 2 / 3) < 1e-6 and ba["bant"] == "guvenilmez" and ba["n_birim"] == 36
+          and ba["yaninda"]["eksik_veri_birim"] == 4 and abs(ba["yaninda"]["alfa"] - 0.671296) < 1e-6
+          and ra["alfa"]["nokta"] == ra0["alfa"]["nokta"] and ra["alfa"]["n_birim"] == ra["cift"]["A~B"]["n_birim"] == 36)
+    kontrol("md. 133: yaygın alanda 4 asimetrik eksik birimle κ birincil (0,667 guvenilmez); α 0,6713 yanında ve eksiksiz veriyle aynı",
+            ok, f"{ba['olcu']} {ba['nokta']} {ba['bant']} α {ba['yaninda']['alfa']} eksik {ba['yaninda']['eksik_veri_birim']}")
+    # md. 134 S8 — değer kümesinde üç eksik kod yazılı, hiçbiri gözlenmemiş: k = 2, PABAK 0,667 (v0.1.1: k = 4 / 5, 0,778 / 0,792)
+    s8 = dict(ikili, deger_kumesi=["var", "yok"] + list(U.EKSIK_KODLAR))
+    rk = {kol: kos_(va0, kda, s8, kol)["cift"]["A~B"] for kol in U.KOLLAR}
+    ok = all(rk[kol]["kategori_sayisi"] == 2 and abs(rk[kol]["pabak"]["nokta"] - 2 / 3) < 1e-6 and "ppos" in rk[kol] for kol in U.KOLLAR)
+    kontrol("md. 134 S8: değer kümesinde gözlenmemiş eksik kod k'yı artırmaz (ikili alan k = 2, PABAK 0,667, üç kol; ppos / pneg hesaplanır)",
+            ok, str({kol: (rk[kol]["kategori_sayisi"], rk[kol]["pabak"]["nokta"]) for kol in U.KOLLAR}))
+    # md. 133 son cümle — üç okuyucuda ve sıralı / çok etiketli alanda α birincil
+    v3 = {o: {bn: (k, (x if o != "C" else ("var" if i % 7 else "yok"), False), True) for i, (bn, (k, (x, _), _)) in enumerate(va0["A"].items())}
+          for o in ("A", "B", "C")}
+    r3 = kos_(v3, kda, ok=("A", "B", "C"))
+    sir = {"ad": "s", "tur": "sirali", "deger_kumesi": ["var", "yok"]}
+    rs = kos_(va, kda, sir)
+    ok = (r3["birincil"]["olcu"] == "alfa" and r3["birincil"]["nokta"] == r3["alfa"]["nokta"] and rs["birincil"]["olcu"] == "sirali_alfa")
+    kontrol("md. 133: üç okuyucuda nominal ve iki okuyucuda sıralı alanda α birincil kalır", ok,
+            f"3 okuyucu {r3['birincil']['olcu']}; sıralı {rs['birincil']['olcu']}")
+
+
 def main():
     if os.environ.get("PYTHONHASHSEED") != "0":
         sys.exit("PYTHONHASHSEED=0 ile çalıştırın.")
     islev_sinamalari()
+    v02_islev_sinamalari()
     rng = np.random.default_rng([2026, 12, 10, 6])
     eslem, A, B, uA, uB, alanlar, lemma_kok, bek = ana_veri(None, rng)
     with tempfile.TemporaryDirectory() as d:
@@ -322,14 +389,60 @@ def main():
                 f"n {b1['n_birim']}/{b2['n_birim']}/{b3['n_birim']} po {b1['po']['nokta']}/{b2['po']['nokta']}/{b3['po']['nokta']}")
         kp = alan(c, "cevap")["kollar"]["birincil"]["cift"]["A~B"]
         kontrol("kapı: kapısı kapalı birimler çıkar", kp["n_birim"] == bek["kapi_n"], f"n {kp['n_birim']}")
-        # Y2-1 (MA2 B): iki okuyucuda eksik veri varsa birincil α; yoksa κ
+        # md. 133 (Q-49 (c)): iki okuyuculu nominal alanda asimetrik eksik birim ölçüyü değiştirmez; α + eksik birim `yaninda`.
+        # v0.1.1'de bu sınama "MA2 B: eksik veri varsa α birincil (kapı 300, bo_eksik 100), yoksa κ" idi; beklenen ölçü
+        # kapı (300 eksik) ve bo_eksik (100 eksik) için α → κ oldu (iki alan seyrek değil: 4 kategori, düzgün). Eksik birim sayıları aynı.
         e3 = alan(c, "eksik")["kollar"]
-        ok = (alan(c, "cevap")["kollar"]["birincil"]["birincil"]["olcu"] == "alfa"
-              and alan(c, "cevap")["kollar"]["birincil"]["eksik_veri_birim"] == 300
+        cv = alan(c, "cevap")["kollar"]["birincil"]
+        ok = (cv["birincil"]["olcu"] == "kappa" and cv["eksik_veri_birim"] == 300
+              and cv["birincil"]["yaninda"]["eksik_veri_birim"] == 300 and cv["birincil"]["yaninda"]["alfa"] == cv["alfa"]["nokta"]
               and e3["birincil"]["birincil"]["olcu"] == "kappa" and e3["birincil"]["eksik_veri_birim"] == 0
-              and e3["ikincil_bo_eksik"]["birincil"]["olcu"] == "alfa" and e3["ikincil_bo_eksik"]["eksik_veri_birim"] == 100
+              and e3["ikincil_bo_eksik"]["birincil"]["olcu"] == "kappa" and e3["ikincil_bo_eksik"]["eksik_veri_birim"] == 100
               and alan(c, "k08")["kollar"]["birincil"]["birincil"]["olcu"] == "kappa")
-        kontrol("MA2 B: eksik veri varsa α birincil (kapı 300, bo_eksik 100), yoksa κ", ok)
+        kontrol("md. 133: iki okuyucuda eksik veri ölçüyü değiştirmez (kapı 300, bo_eksik 100 → κ; α ve eksik birim yanında)", ok,
+                f"cevap {cv['birincil']['olcu']} eksik {cv['eksik_veri_birim']}; bo_eksik {e3['ikincil_bo_eksik']['birincil']['olcu']}")
+        # v0.2 (denetim B-2): iki okuyucuda α ve κ aynı birimlerden — bütün nominal alanlar, üç kol
+        fark = []
+        for x in c["alanlar"]:
+            if x["tur"] != "nominal":
+                continue
+            for kol, kx in x["kollar"].items():
+                if kx["alfa"]["n_birim"] != kx["cift"]["A~B"]["n_birim"] or kx["birincil"]["yaninda"]["alfa_n_birim"] != kx["alfa"]["n_birim"]:
+                    fark.append((x["ad"], kol, kx["alfa"]["n_birim"], kx["cift"]["A~B"]["n_birim"]))
+        n_nom = sum(1 for x in c["alanlar"] if x["tur"] == "nominal")
+        kontrol("v0.2: iki okuyucuda n(α) = n(κ) (bütün nominal alanlar × 3 kol; kapı 1300, bo_eksik 1450 dahil)", not fark and n_nom == 10
+                and alan(c, "cevap")["kollar"]["birincil"]["alfa"]["n_birim"] == 1300, f"{n_nom} alan; farklı: {fark}")
+        # v0.2 (md. 134 S8): değer kümesindeki gözlenmemiş eksik kod k'yı artırmaz; gözlenen sayılır
+        ts, tg = alan(c, "tetik_s8")["kollar"], alan(c, "tetik_gecerli")["kollar"]
+        es_, eg = alan(c, "eksik_s8")["kollar"], alan(c, "eksik")["kollar"]
+        kk = {kol: (ts[kol]["cift"]["A~B"]["kategori_sayisi"], es_[kol]["cift"]["A~B"]["kategori_sayisi"]) for kol in U.KOLLAR}
+        ok = (all(ts[kol]["cift"]["A~B"]["kategori_sayisi"] == 2 and ts[kol]["cift"]["A~B"]["pabak"]["nokta"] == tg[kol]["cift"]["A~B"]["pabak"]["nokta"]
+                  and "ppos" in ts[kol]["cift"]["A~B"] for kol in U.KOLLAR)
+              and ts["birincil"]["birincil"]["olcu"] == "pabak" and ts["birincil"]["birincil"]["bant"] == tg["birincil"]["birincil"]["bant"]
+              and kk["birincil"][1] == 6 and kk["ikincil_ayri"][1] == 7 and kk["ikincil_bo_eksik"][1] == 5
+              and all(es_[kol]["cift"]["A~B"]["pabak"]["nokta"] == eg[kol]["cift"]["A~B"]["pabak"]["nokta"] for kol in U.KOLLAR))
+        kontrol("v0.2 S8: değer kümesinde gözlenmemiş eksik kod k'yı artırmaz (ikili alan k = 2 üç kolda; gözlenen eksik kod sayılır: 6 / 7 / 5)",
+                ok, f"k (tetik_s8, eksik_s8) {kk}; PABAK {ts['birincil']['cift']['A~B']['pabak']['nokta']}")
+        # v0.2 (B-10): belgedeki tohum akışları kodla birebir — alan (birincil + ikincil kol) ve uç akışı dışarıdan yeniden kurulur
+        tohum = [2026, 12, 8]
+        kume_dizin = {k: i for i, k in enumerate(sorted({e["kume"] for e in eslem.values()}, key=str))}
+        sira = next(i for i, x in enumerate(alanlar) if x["ad"] == "krnd")
+        al = alanlar[sira]
+        veri = {o: U.birim_degerleri(rows, al, eslem, set()) for o, rows in (("A", A), ("B", B))}
+        r0 = U.alan_kol_uyumu(veri, ["A", "B"], al, "birincil", kume_dizin, 1000, np.random.default_rng(tohum + [sira]), "pilot")
+        r1 = U.alan_kol_uyumu(veri, ["A", "B"], al, "ikincil_ayri", kume_dizin, 1000, np.random.default_rng(tohum + [sira, 1]), "pilot")
+        ok_alan = (r0["cift"]["A~B"]["kappa"]["ga_bca"] == alan(c, "krnd")["kollar"]["birincil"]["cift"]["A~B"]["kappa"]["ga_bca"]
+                   and r1["alfa"]["ga_bca"] == alan(c, "krnd")["kollar"]["ikincil_ayri"]["alfa"]["ga_bca"])
+        uAo = [U.uc_ogesi(u, eslem, lemma_kok) for u in uA if u["bulus"] != "hafiza"]
+        uBo = [U.uc_ogesi(u, eslem, lemma_kok) for u in uB if u["bulus"] != "hafiza"]
+        es, _, _ = U.uc_hizala(uAo, uBo, 3)
+        ru = U.esleme_ozeti(uAo, uBo, es, kume_dizin, 1000, np.random.default_rng(tohum + [900 + 0, 0]), "pilot", "birincil",
+                            ("iliski", "yon", "isaret_turu"))
+        ok_uc = (ru["F1"]["F1_H1"]["ga_bca"] == c["uc"]["A~B"]["birincil"]["F1"]["F1_H1"]["ga_bca"]
+                 and ru["kosullu_H1"]["iliski"]["cift"]["A~B"]["po"]["ga_bca"]
+                 == c["uc"]["A~B"]["birincil"]["kosullu_H1"]["iliski"]["cift"]["A~B"]["po"]["ga_bca"])
+        kontrol("v0.2 B-10: belgedeki tohum akışlarıyla GA'lar dışarıdan birebir yeniden üretilir (alan [t, sıra], kol [t, sıra, 1], uç [t, 900 + j, 0] + çocuk akış)",
+                ok_alan and ok_uc, f"alan {ok_alan} uç {ok_uc}")
         u = c["uc"]["A~B"]
         ub, uh = u["birincil"], u["hafiza"]
         be = bek["uc"]
@@ -428,6 +541,11 @@ def main():
         rc7, _ = kos(d, argumanlar(y7, "cq.json", onek="q_"))
         kontrol("önkoşul: girdi SHA birim başına (iki paket geçer; okuyucular farklıysa rc 2)", rc6 == 0 and rc7 == 2,
                 f"rc {rc6} / {rc7}")
+        # v0.2 (B-10): alan sayısı ≥ 900 → akış çakışma koruması, kullanım hatası (rc 1)
+        yaz_json(os.path.join(d, "alanlar.json"), [alanlar[0]] * 900)
+        rc900, err900 = kos(d, argumanlar(y, "c900.json"))
+        yaz_json(os.path.join(d, "alanlar.json"), alanlar)
+        kontrol("v0.2 B-10: alan sayısı ≥ 900 → rc 1 (tohum akışı çakışma koruması)", rc900 == 1 and "900" in err900, err900.strip()[-120:])
         # kararlılık (md. 97a): A üç tekrar özdeş; B t2 = t1, t3'te 160 birim değişik
         Ak = [dict(x, tekrar_no=t) for t in (1, 2, 3) for x in A]
         Bk = []

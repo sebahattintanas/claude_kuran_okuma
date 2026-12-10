@@ -21,6 +21,8 @@ Kaynaklar: `notlar/denetim_okuma_sonu/rapor_golge_kart.md` "Ek — md. 131 işle
 **Bayt eşitliği:** şema §6 madde bloğu ile taslak §8 madde bloğu (`- **Gölge karşılaştırması** (` … `pilotta nasıl davrandığını betimler.\n`, 45 satır, 7623 bayt) Python ile karşılaştırıldı: EŞİT. Üç dosya NFC.
 
 ## İş 2 — md. 132 (Q-27, kullanıcı: "(a1) Karşıtlık + gök/yer")
+Satır numaraları ("eski sat. N") md. 132 "Gereği" ve `rapor_q27_kart.md` §2'deki gibi **şema 1.1.2'ye göredir** (74bf1831); 1.1.3 değil. (1.1.5'te eklendi, denetim `rapor_sema_114.md` Z-2.)
+
 | Gereklilik | Nerede (şema 1.1.4) |
 |---|---|
 | Durum satırı / satır 4 "Q-27 açık" | sat. 3–4: Q-27 kapandı (md. 132); açık kuyruk maddeleri örnekle |
@@ -35,10 +37,11 @@ Kaynaklar: `notlar/denetim_okuma_sonu/rapor_golge_kart.md` "Ek — md. 131 işle
 | `okuma2_girdi.py` denetimi | §8: her `k_tetik` adayının `LEM`'i (NFC) 26'dan; gölge 51'e ait aday yok (paket ve `gizli/`); sentetik: gölge lemmalı tetiksiz ayet aday üretmez; `katman` dışı satır 0; K-1 cümlesi |
 | §11-4 | "Kapandı (md. 132)" notu |
 | §12-5 | 1.1.4 notu: bağ kartta vardı, (a1) seçildi |
-| Eski sat. 397 ve 1.1 satırı madde 3 (§9) | **değiştirilmedi:** değişiklik geçmişi tarihî kayıttır; 1.1.4 satırı bunu açıkça yazar |
+| Eski sat. 397 (1.1.2'de §11 madde 4: "Q-27 kararı … sorulur") | **değişti:** §11-4'e "Kapandı (md. 132 …)" notu ve dondurma kartı teyitleri (`ifade`, G-2b) eklendi; md. 132'nin istediği iş bu. [1.1.5 düzeltmesi, denetim Z-2: bu satır önceden §9 satırıyla birleşikti ve yanlışlıkla "değiştirilmedi" diyordu.] |
+| 1.1 satırı madde 3 (§9) ve 0.4 / 1.0 satırlarındaki Q-27 ifadeleri | **değiştirilmedi:** değişiklik geçmişi tarihî kayıttır; 1.1.4 satırı bunu açıkça yazar |
 | Kuyruk sat. ~10 (UYARI), ~27 (zincir) | UYARI güncellendi (koşul sağlandı, md. 132); sabah sırası satırı "koşula bağlı (tamamlandı) · KARAR: md. 132", zincir md. 96b → 126–127 → 130 → 132 |
 
 ## Yapılmayanlar / açık
 - `rapor_golge_kart.md` H-2 (taslak §5 "10/10" cümlesi kaba) bu işin listesinde yoktu; dokunulmadı.
-- `vakif` adayının okuyucu alanı (B-5 (ii)) ve `kodkitabi.md`'de 26 lemmalık listenin yer alıp almadığı (`rapor_q27_kart.md` §2) şemada açık; dondurmadan önce kapanmalı.
+- `vakif` adayının okuyucu alanı (B-5 (ii)) ve `kodkitabi.md`'de 26 lemmalık listenin yer alıp almadığı (`rapor_q27_kart.md` §2) dondurmadan önce kapanmalı. [1.1.5 düzeltmesi, denetim `rapor_sema_114.md` Z-1: 1.1.4'te burada "şemada açık" yazıyordu; bu doğru değildi — `vakif` alanı yalnız §5'te yan cümleydi, `kodkitabi.md` listesi şemada hiç yoktu. 1.1.5'te §12-8 ve §12-9 olarak eklendi.]
 - `ifade` gizli önerisi ve G-2b (Q-57) şema dondurma kartında kullanıcıya gider.

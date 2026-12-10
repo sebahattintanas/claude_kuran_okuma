@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Okuma 2 — hizalama (H1–H3) + uyum betiği. İLK SÜRÜM (0.1), DONDURULMADI (dondurma Seviye 3, kullanıcının).
-Kaynak: `notlar/ONKAYIT_okuma2_sema_taslak.md` (TASLAK 1.1.2) §4 ve §8 "hizalama (H1–H3) + uyum" satırı; MA2 B–C
+"""Okuma 2 — hizalama (H1–H3) + uyum betiği. SÜRÜM 0.2, DONMAMIŞ TASLAK (dondurma Seviye 3, kullanıcının).
+Kaynak: `notlar/ONKAYIT_okuma2_sema_taslak.md` (TASLAK 1.1.5) §4 ve §8 "hizalama (H1–H3) + uyum" satırı; MA2 B–C
 (`okuma2_tur2/matematikci.md`), MA3 §1, §3, §5 (`okuma2_tur3/matematikci.md`), MA4 §2; md. 97a (Q-31, MQ31), md. 101b (Q-22),
-md. 102 (Q-11 pencere ±3), md. 103b (Q-33 eksik değerler).
+md. 102 (Q-11 pencere ±3), md. 103b (Q-33 eksik değerler), md. 128 (Q-45–Q-47), md. 133 (Q-49 birincil ölçü sırası),
+md. 134 (Q-48: S3, S5, S7, S9 v0.1.1 gibi; S8 PABAK k'si).
+v0.1.1 → v0.2 (değişiklik özeti `notlar/okuma2/SEMA_115_UYUM_v02_DEGISIKLIK.md`): (1) md. 133 seçim sırası; (2) md. 134 S8 k tanımı;
+(3) tohum akışı belge satırı kodla birebir (denetim `rapor_q48_q49_kart.md` B-10); (4) alan sayısı ≥ 900 ise kullanım hatası (akış çakışması
+koruması, B-10); (5) birincil özetine `yaninda` {α, eksik birim} alanı (md. 133 "her zaman yanında").
 Uyum bir KESTİRİMDİR: p yok, aile paydasına girmez (taslak §4). Bu betik gerçek okuma verisine henüz koşulmadı; yalnız sentetik
 sınaması vardır (`uyum_sinama.py`).
 
@@ -33,40 +37,59 @@ GİRDİ SÖZLEŞMESİ (şema JSON'u `okuma2/sema/okuma2.schema.json` henüz yok;
      (taslak §4 sat. 136: "hizalama betiği SHA'sı"); mühürdeki SHA çalışan betikle uyuşmazsa uyum hesaplanmaz.
  * --lemma-kok: isteğe bağlı {lemma: kök}; H3 (kök) için. Kök anahtarları `tablolar/kok_envanteri.json`'dan NFC kopyalanmalıdır.
 
-TANIMLAR (hepsi kaynaklı; kaynağı olmayan seçim "(v0.1 seçimi)" etiketli ve kartta Seviye 2 soru olarak listelendi):
+TANIMLAR (hepsi kaynaklı; kaynağı olmayan seçim "(v0.1 seçimi)" etiketli; md. 128 / 133 / 134 ile karara bağlananlar madde numarasıyla):
  * NFC: bütün dizgeler okunur okunmaz NFC'ye çevrilir; bütün karşılaştırmalar NFC'den sonradır (DN3 C-7; DNy C-7; taslak §4, §8).
- * Nominal: Cohen κ (iki okuyucu), Krippendorff α nominal (≥ 3 okuyucu ya da eksik veri); yaygınlık uçtaysa PABAK + pozitif /
-   negatif özgül uyum (MA2 B; taslak §4 "nominal κ / α (seyrekte PABAK)"). Birincil ölçü seçim sırası: alan `olcu` > eksik veri
-   varsa α > seyrekse PABAK > κ. "Eksik veri" = en az bir okuyucunun değer verdiği ama en az bir okuyucunun eksik olduğu birim
-   (kural `uygulanmaz`, kapı kapalı, `ikincil_bo_eksik` kolunda `belirsiz_okuyucu`, satırı olmayan okuyucu) (v0.1 seçimi: MA2 B'ye göre; kart S10). PABAK = (k·Po − 1)/(k − 1), k = kategori sayısı
-   (deger_kumesi ∪ gözlenen; v0.1 seçimi). Seyrek: ikili alanda pozitif (ya da azınlık) payı < 0,10 ya da > 0,90; çok
-   kategoride en büyük pay > 0,90 (v0.1 seçimi; MA2 B eşiği). Seyrekte birincil ölçü PABAK (taslak §4 metni), κ yanında.
+ * Nominal: Cohen κ (iki okuyucu), Krippendorff α nominal (≥ 3 okuyucu); yaygınlık uçtaysa PABAK + pozitif / negatif özgül uyum
+   (MA2 B; taslak §4 "nominal κ / α (seyrekte PABAK)"). Birincil ölçü seçim sırası, İKİ OKUYUCULU NOMİNAL alanda (md. 133, Q-49
+   kullanıcı: "(c) Boş birim ölçüyü değiştirmez"): alan `olcu` > seyrekse PABAK (md. 128a) > κ. Asimetrik eksik birim ölçüyü
+   DEĞİŞTİRMEZ; α ve eksik birim sayısı her zaman `birincil.yaninda`'da raporlanır. Üç ve daha fazla okuyucuda ve çok etiketli /
+   sıralı alanlarda α birincil (alan `olcu` yoksa). İki okuyucuda α ile κ aynı birimlerden hesaplanır (yalnız iki okuyucunun da
+   dolu olduğu birim; denetim B-2): n(α) = n(κ). "Asimetrik eksik birim" (`eksik_veri_birim`) = en az bir okuyucunun dolu, en az
+   birinin boş olduğu birim (tek taraflı kural `uygulanmaz`, kapı farkı, `ikincil_bo_eksik` kolunda tek taraflı `belirsiz_okuyucu`,
+   satırı olmayan okuyucu); iki okuyucunun da boş olduğu birim sayılmaz (denetim B-3).
+   PABAK = (k·Po − 1)/(k − 1). k (md. 134 S8, kullanıcı: "(a′) Bugünkü gibi, S8 sabit") = kod kitabı `deger_kumesi`nin eksik kod
+   OLMAYAN değerleri (kol eşlemesinden geçmiş) ∪ o çiftte gözlenen kategoriler; üç eksik kod (`uygulanmaz` / `belirsiz_metin` /
+   `belirsiz_okuyucu`, birincil kolda birleşik `belirsiz`) yalnız gözlenirse sayılır; PABAK kod kitabı yazımına göre kaymaz.
+   Seyrek (md. 128a): ikili alanda pozitif (ya da azınlık) payı < 0,10 ya da > 0,90; çok kategoride en büyük pay > 0,90.
+   Seyrekte birincil ölçü PABAK, κ yanında.
  * Çok etiketli: Krippendorff α, uzaklık 1 − MASI; MASI = Jaccard · M, M = 1 (eşit), 2/3 (biri ötekinin alt kümesi), 1/3
    (kesişir), 0 (ayrık) (MA2 B; taslak §4; Passonneau 2006).
- * Sıralı: Krippendorff α sıralı metrik, sıra `deger_kumesi` sırası (taslak §4). Eksik kodları sıralı ölçekte yer almaz → eksik (v0.1 seçimi).
+ * Sıralı: Krippendorff α sıralı metrik, sıra `deger_kumesi` sırası (taslak §4). Eksik kodları sıralı ölçekte yer almaz → eksik (md. 134 S6: bilgi, matematiksel zorunluluk).
  * Eksik değerler (md. 103b): kural `uygulanmaz` → yapısal eksik, ölçüye girmez; okuyucunun seçtiği `uygulanmaz` nominal kategori.
    Üç kol: `birincil` (belirsiz_metin + belirsiz_okuyucu → tek "belirsiz"), `ikincil_ayri` (ayrı kategoriler),
    `ikincil_bo_eksik` (`belirsiz_okuyucu` eksik veri). Üçü de raporlanır.
  * Kapı (MA2 A madde 6): kapısı kapalı okuyucunun değeri yapısal eksik; κ yalnız iki okuyucunun da kapıyı açtığı birimlerde.
  * GA: küme bootstrap (kümeler iadeli, B varsayılan 10.000; MA2 B); hem yüzdelik hem BCa (jackknife: bir küme dışarıda; z0 eşitlikleri
-   yarım sayar). Birincil GA: pilot → BCa (taslak §4 "Pilotta küme 18 blok … BCa"; MQ31), tüm metin → yüzdelik (MA2 B).
-   Tohum: alan başına `default_rng([*tohum, alan_sirasi])` (MA2 B biçimi); ikincil kollar `[*tohum, alan_sirasi, kol_no]`,
-   kararlılık `[*tohum, alan_sirasi, 100 + okuyucu_sirasi]`, uç `[*tohum, 900 + j]` (v0.1 seçimi: akış ayrımı).
+   yarım sayar). Birincil GA: pilot → BCa (taslak §4 "Pilotta küme 18 blok … BCa"; MQ31), tüm metin → yüzdelik (MA2 B); alan uyumu ile uç / öğe
+   F1'de aynı (md. 134 S3; tüm metinde küme = sûre `--eslem` girdi sözleşmesidir).
+   Tohum akışları (v0.2; kodla birebir, denetim B-10; hepsi `np.random.default_rng(liste)`; `sira` = `--alanlar`daki 0 tabanlı alan sırası):
+     - alan uyumu, birincil kol: `[*tohum, sira]`; ikincil kollar: `[*tohum, sira, kol_no]` (kol_no 1 = `ikincil_ayri`, 2 = `ikincil_bo_eksik`);
+     - kararlılık: `[*tohum, sira, 100 + o_i]` (o_i = okuyucunun sıralı okuyucu listesindeki 0 tabanlı yeri);
+     - öğe hizalaması (`tur: hizalama`): `[*tohum, sira, j]` (j = okuyucu çiftinin `itertools.combinations` sırası);
+     - uç: `[*tohum, 900 + j, k_no]` (j = okuyucu çifti sırası; k_no 0 = birincil (hafıza hariç), 1 = hafiza, 2 = tümü);
+     - H1 koşullu κ (yalnız uç; öğe hizalamasında koşullu alan yok): uç akışından, o akışın F1 bootstrap'ından SONRA, koşullu alan
+       sırasıyla (`iliski`, `yon`, `isaret_turu`) her alan için `rng.integers(0, 2**32, size=4)` çekilir (H1 eşleşmesi yoksa çekiliş yok);
+       çocuk akış = `default_rng(o dört sayı)`.
+     Her akış içinde tek bir küme yeniden örneklem matrisi (W) bütün istatistiklere uygulanır. Akış önekleri ayrışıktır (ikincil kol
+     `[sira, kol_no]` ile öğe `[sira, j]` aynı `sira`da birlikte kullanılmaz: öğe alanında kol yoktur); `[*tohum, sira, …]`
+     ile `[*tohum, 900 + j, …]` ancak alan sayısı ≥ 900 olursa çakışır → v0.2 bunu kullanım hatası sayar (rc 1). `[…, 3]` ile `[…, 3, 0]`
+     numpy'de farklı akıştır.
  * Bant (MA2 B; taslak §4; md. 101b): n < 30 → "bant_yok"; nokta ≥ 0,80 ve birincil GA alt sınırı ≥ 0,67 → "guvenilir";
-   nokta ≥ 0,67 → "sinirli" (nokta ≥ 0,80 ama alt < 0,67 durumu da buraya düşer; v0.1 seçimi); aksi "guvenilmez".
+   nokta ≥ 0,67 → "sinirli" (nokta ≥ 0,80 ama alt < 0,67 durumu da buraya düşer; md. 128b); aksi "guvenilmez".
  * Kararlılık (md. 97a; MQ31): okuyucu başına R tekrar arası α (blok kümeli GA) = K; birim düzeyinde tam eşleşme oranı;
    birincil U = önceden belirlenmiş tekrarlar (`--birincil-tekrar`, varsayılan 1) arası; ikincil U = çoğunluk kodları arası,
-   "yukari_yanli" etiketli; Δ = K − U (α ile α; okuyucu başına ayrı); K < 0,67 → "kararsiz". Çoğunluk yoksa (hepsi farklı) eksik (v0.1 seçimi).
+   "yukari_yanli" etiketli; Δ = K − U (α ile α; okuyucu başına ayrı; md. 134 S7); K < 0,67 → "kararsiz". Çoğunluk: üç tekrardan en az ikisi
+   aynı değeri vermiyorsa (bir ya da iki tekrar boşsa da) eksik (md. 134 S7).
    K'nin GA'sı her evrede blok kümeli BCa (taslak §4 sat. 141); `--birincil-tekrar` bir okuyucuda yoksa önkoşul ihlali (MQ31 "önceden belirlenmiş").
  * Önkoşullar (taslak §4 sat. 136; MA3 §1): aynı birimi okuyan okuyucu / tekrarlarda `kodkitabi_surum` + `girdi_sha` aynı; hizalama betiği
    SHA'sı (bu dosya) mühürde ve çalışan betikle aynı; kod dosyaları mühürde (MA2 D); `hakem_karar` boş (DN3 C-5). Taslaktan SIKI / ek
    şartlar (v0.1 seçimi): `sema_surum` da birim başına aynı; `kodkitabi_surum` bütün kayıtta tek; öğe düzeyinde yinelenen anahtar yok.
  * Uç hizalaması (MA3 §3; taslak §4): H1 aynı `isaret_token` + aynı sırasız lemma çifti; H2 aynı pencere (aynı sûre, |Δsıra| ≤ N,
    N = 3, md. 102 / MA4 §2) + aynı lemma çifti, farklı işaret; H3 aynı pencere + aynı sırasız kök çifti, farklı lemma çifti
-   (H3 pencere koşulu v0.1 seçimi). Öncelik H1 > H2 > H3 (MA2 C; md. 101b); her katta kalanlar arasında Macar eşlemesi
+   (H3 pencere koşulu md. 128c: sûre içi, pencereli). Öncelik H1 > H2 > H3 (MA2 C; md. 101b); her katta kalanlar arasında Macar eşlemesi
    (en çok eşleşme, sonra en küçük ayet uzaklığı). Uç-F1(H1) = 2·|H1| / (|A| + |B|) birincil; birikimli F1(H1+H2), F1(H1+H2+H3)
-   ayrı. `bulus: hafiza` uçları birincil tablodan çıkar, ayrı tabloda (taslak §3 Uç; MA3 §1 kenar kuralının uca uygulanması, v0.1).
-   H1 eşleşmelerinde `iliski`, `yon`, `isaret_turu` koşullu κ (MA3 §3 (c)). Eşleşmenin kümesi A tarafının birimidir.
+   ayrı. `bulus: hafiza` uçları birincil tablodan çıkar, ayrı tabloda (taslak §3 Uç; MA3 §1 kenar kuralının uca uygulanması; md. 134 S5).
+   H1 eşleşmelerinde `iliski`, `yon`, `isaret_turu` koşullu κ (MA3 §3 (c)). Eşleşmenin kümesi A tarafının birimidir; bant n = |A| + |B| − |H1| (md. 134 S9 ilk yarı).
  * Öğe hizalaması (`tur: hizalama`; MA2 C): H1 aynı adres + aynı lemma; H2 aynı birim + aynı lemma, farklı token; H3 aynı birim +
    aynı kök, farklı lemma; Macar eşlemesi birim içinde.
 UYGULANMAYANLAR (v0.1): `kip` MASI-α token izdüşümü ve söz sınırı F1 (±0, ±1); kenar Dice (kavram_bag); Kat 3 B-cubed F;
@@ -79,7 +102,7 @@ from statistics import NormalDist
 
 import numpy as np
 
-SURUM = "0.1.1"
+SURUM = "0.2"
 EKSIK_KODLAR = ("uygulanmaz", "belirsiz_metin", "belirsiz_okuyucu")
 KOLLAR = ("birincil", "ikincil_ayri", "ikincil_bo_eksik")
 SOYAGACI_ZORUNLU = ("kodkitabi_surum", "sema_surum", "girdi_sha")
@@ -503,7 +526,9 @@ def alan_kol_uyumu(veri, okuyucular, alan, kol, kume_dizin, B, rng, evre):
             if not ortak:
                 continue
             kats = sorted({deger[(o, b)][1] for b in ortak for o in (o1, o2)})
-            kk = sorted(set(kats) | {tek_esle(d, kol, tur) for d in alan.get("deger_kumesi", [])} - {None})
+            # md. 134 S8: değer kümesinin eksik kod OLMAYAN değerleri ∪ gözlenen; eksik kod yalnız gözlenirse sayılır
+            kk = sorted(set(kats) | {tek_esle(d, kol, tur) for d in alan.get("deger_kumesi", [])
+                                     if deger_metni(d) not in EKSIK_KODLAR} - {None})
             K = len(kk)
             di = {c: i for i, c in enumerate(kk)}
             S = np.zeros((nc, K * K))
@@ -538,18 +563,17 @@ def alan_kol_uyumu(veri, okuyucular, alan, kol, kume_dizin, B, rng, evre):
             if f"{olcu}:{cad}" in bs:
                 d[olcu] = bs[f"{olcu}:{cad}"]
         sonuc["cift"][cad] = d
-    # birincil ölçü seçimi (MA2 B; taslak §4)
+    # birincil ölçü seçimi (md. 133: iki okuyuculu nominal alanda alan tanımı > seyrekse PABAK (md. 128a) > κ;
+    # asimetrik eksik birim ölçüyü değiştirmez; α ve eksik birim sayısı `yaninda`)
     if tur == "nominal" and len(okuyucular) == 2 and sonuc["cift"]:
         cad = next(iter(sonuc["cift"]))
         c = sonuc["cift"][cad]
         if alan.get("olcu"):
             olcu, gerekce = alan["olcu"], "alan tanımı"
-        elif eksik_birim > 0:
-            olcu, gerekce = "alfa", "eksik veri var (MA2 B; v0.1 seçimi, S10)"
         elif c["seyrek"]:
-            olcu, gerekce = "pabak", "seyrek (taslak §4; S1)"
+            olcu, gerekce = "pabak", "seyrek (md. 128a; md. 133)"
         else:
-            olcu, gerekce = "kappa", "iki okuyucu, eksik veri yok (MA2 B)"
+            olcu, gerekce = "kappa", "iki okuyucu, seyrek değil (md. 133)"
         bo = c[olcu] if olcu in c else sonuc["alfa"]
         n = c["n_birim"] if olcu in c else n_alfa
     else:
@@ -558,7 +582,8 @@ def alan_kol_uyumu(veri, okuyucular, alan, kol, kume_dizin, B, rng, evre):
         bo, n = sonuc["alfa"], n_alfa
     ga = bo.get(birincil_ga) if bo else None
     sonuc["birincil"] = {"olcu": olcu, "secim_gerekcesi": gerekce, "nokta": bo.get("nokta") if bo else None, "ga": ga, "ga_turu": birincil_ga,
-                         "n_birim": n, "bant": bant(bo.get("nokta") if bo else None, ga[0] if ga else None, n)}
+                         "n_birim": n, "bant": bant(bo.get("nokta") if bo else None, ga[0] if ga else None, n),
+                         "yaninda": {"alfa": sonuc["alfa"].get("nokta"), "alfa_n_birim": n_alfa, "eksik_veri_birim": eksik_birim}}
     return sonuc
 
 
@@ -713,6 +738,9 @@ def main(argv=None):
             (kayitlar if rol == "kayit" else uclar).extend(satirlar)
     eslem = json_oku(a.eslem, nfc_say)
     alanlar = json_oku(a.alanlar, nfc_say)
+    if len(alanlar) >= 900:  # tohum akışı çakışma koruması (belge "Tohum akışları"; denetim B-10)
+        print("alan sayısı ≥ 900: alan akışı [*tohum, sira, …] uç akışı [*tohum, 900 + j, …] ile çakışır.", file=sys.stderr)
+        return 1
     muhur = json_oku(a.muhur, nfc_say)
     lemma_kok = json_oku(a.lemma_kok, nfc_say) if a.lemma_kok else {}
     for rol, y in (("eslem", a.eslem), ("alanlar", a.alanlar), ("muhur", a.muhur), ("lemma_kok", a.lemma_kok)):

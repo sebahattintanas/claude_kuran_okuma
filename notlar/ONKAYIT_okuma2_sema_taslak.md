@@ -1,7 +1,7 @@
 # ÖN-KAYIT TASLAĞI — Okuma 2 kayıt şeması (Evre 1)
 
-**Durum: TASLAK 1.1.4 — DONDURULMADI; md. 92–105, 125, 131 ve 132 işlendi; Q-27 kapandı (md. 132); dondurma Seviye 3.** 2026-12-09 (1.0: 2026-12-08; 1.1.4: 2026-12-11, md. 131 işleniş teyidi K-1 / K-2 + md. 132 Q-27 (a1); 1.1.3: 2026-12-11, md. 131 gölge karşılaştırması §6; 1.1.1: denetim `notlar/denetim_okuma_sonu/rapor_okuma2_taslak11.md` Z-1…Z-4, Ö-1…Ö-10). 0.4 (e5e5f67) + denetçi son kontrolü (`okuma2_tur5/denetci_son.md` = DNs: "1.0'a hazır, kararlar beklenir"). Önceki: denetçi yeniden denetimi (`okuma2_tur4/denetci_yeniden.md` = DNy), tur 5 (DN5, KR5, DB5). Bağlayıcı: md. 83–89, 92–105, 125–128, 130–132 (md. 106–124 ve 129 kripto hattı, bu şemaya bağlı değil).
-Kullanıcı kararları (md. 92–105, 125, 131, 132) metne işlendi; her değişen cümlenin sonunda "(md. N)" atfı vardır. Q-27 md. 132 ile kapandı (kullanıcı: "(a1) Karşıtlık + gök/yer"; 1.1.4). Şemayı etkileyen açık kuyruk maddeleri (ör. Q-37, Q-48–Q-51, Q-54, Q-57) `notlar/KUYRUK_okuma2.md`'de. İşlemesi tek anlamlı olmayan yerler §12'dedir. Kartlarda olmayan her şey "(yönetici önerisi)" etiketlidir.
+**Durum: TASLAK 1.1.5 — DONDURULMADI; md. 92–105, 125, 131, 132, 133 ve 134 işlendi; Q-27 kapandı (md. 132); dondurma Seviye 3.** 2026-12-09 (1.0: 2026-12-08; 1.1.5: 2026-12-11, denetim `notlar/denetim_okuma_sonu/rapor_sema_114.md` Z-1…Z-4, H-1…H-9 + md. 133 (Q-49) + md. 134 (Q-48); 1.1.4: 2026-12-11, md. 131 işleniş teyidi K-1 / K-2 + md. 132 Q-27 (a1); 1.1.3: 2026-12-11, md. 131 gölge karşılaştırması §6; 1.1.1: denetim `notlar/denetim_okuma_sonu/rapor_okuma2_taslak11.md` Z-1…Z-4, Ö-1…Ö-10). 0.4 (e5e5f67) + denetçi son kontrolü (`okuma2_tur5/denetci_son.md` = DNs: "1.0'a hazır, kararlar beklenir"). Önceki: denetçi yeniden denetimi (`okuma2_tur4/denetci_yeniden.md` = DNy), tur 5 (DN5, KR5, DB5). Bağlayıcı: md. 83–89, 92–105, 125–128, 130–134 (md. 106–124 ve 129 kripto hattı, bu şemaya bağlı değil).
+Kullanıcı kararları (md. 92–105, 125, 131–134) metne işlendi; her değişen cümlenin sonunda "(md. N)" atfı vardır. Q-27 md. 132 ile kapandı (kullanıcı: "(a1) Karşıtlık + gök/yer"; 1.1.4). Şemayı etkileyen açık kuyruk maddeleri (ör. Q-37, Q-50, Q-51, Q-54, Q-57; Q-48 / Q-49 md. 134 / 133 ile kapandı) `notlar/KUYRUK_okuma2.md`'de. İşlemesi tek anlamlı olmayan yerler §12'dedir. Kartlarda olmayan her şey "(yönetici önerisi)" etiketlidir.
 Kaynak kısaltmaları (`notlar/ekip_masasi/okuma2_tur{2,3}/`): DB = dilbilimci, KR = kriptolog, MA = matematikçi, KZ = kozmolog, MT = metin tarihçi,
 KD = korpus dilbilimci, DN = denetçi; rakam tur no (`okuma2_tur{2,3,4,5}/`; DB3 §2 = dilbilimci tur 3, bölüm 2).
 
@@ -68,7 +68,7 @@ kapı: yalnız iki 🜂 tetik lemması arasındaki و / فَ / ثُمَّ / بَ
 her içerik tokenı otomatik kodlanır, adres segment düzeyinde (md. 94a). **Birincil analiz birimi lemma**; `anlam_no`
 yalnız ikincil kol; açılış kuralı donar: her anlam ≥ 2 tanık ayet, en az biri ayet içi işaretli (B3 kalıbı ya da i'râb farkı), karar sûre sonunda, gerekçe + SHA
 zinciri; açılan anlam sayısı betikle raporlanır (MA3 §1); Q-23'te kullanıcı: "(a) ≥ 2 tanık ayet" (md. 101a). **رَبّ (Rab)'de `anlam_no` yok;** tek yer `rab_gonderge` (DB3 §3). Çok sözcüklü `ifade`: betik izafet
-ve sıfat tamlaması adayı çıkarır, okuyucu onaylar; kimlik sıralı lemma demeti (DB3 §1). **`ifade` adayı gizli:** `gizli/ondolgu_gizli.jsonl`'da (`katman: ifade`), md. 132 (a1)
+ve sıfat tamlaması adayı çıkarır, okuyucu onaylar (md. 132 sonrası: bkz. aşağı — aday gizli, "onay" okuma sonrası eşlemedir); kimlik sıralı lemma demeti (DB3 §1). **`ifade` adayı gizli:** `gizli/ondolgu_gizli.jsonl`'da (`katman: ifade`), md. 132 (a1)
 katman kümesinde yok (yönetici önerisi; şema dondurma kartında teyit); teyit edilirse okuyucu `ifade`'yi el ile yazar (`el_ek`), "onay" okuma sonrası eşlemedir (§12-5). `islev` **9 değer** (`karsit` çıkar): `tanimlanan`, `tanimlayan`,
 `olumsuz_tanim`, `ornek`, `es`, `kosul`, `sonuc`, `nitelik`, `anma` (varsayılan); **bir birincil + en çok bir ikincil**, MASI-α + birincil için κ (DB3 §1–2).
 `uc_id[]` + `kutup` (a / b) `uc.jsonl`'dan **türetilir, salt okunur**; doğrulayıcı iki yönde denetler (DB3 §2; KR3 §2). Tanım kalıpları soyut adlarla
@@ -125,9 +125,24 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
   **Tanımlar** (md. 103b; tanım metni kuyruk Q-33, DLKO İÇ EK B — seçilen (a)'nın içeriği): `uygulanmaz` — alan bu birimde sorulamaz (ör. konuşan yoksa konuşan alanı);
   `belirsiz_metin` — metin iki okumaya da açık, belirsizlik metnin kendisinde; `belirsiz_okuyucu` — metin belki açık ama okuyucu karar veremiyor; üçü ayrı kategori,
   birbirinin ve boş bırakmanın yerine geçmez. Seviye 2 teyit bekliyor (kural özeti sunulurken; §12-3).
-- Ölçek tablosu: nominal κ / α (seyrekte PABAK); sıralı α; çok etiketli MASI-α; `kip` MASI-α **tokenlara izdüşürülerek**, söz sınırı F1 (±0, ±1) (MA3 §1);
+- Ölçek tablosu: nominal κ / α (seyrekte PABAK; iki okuyucuda birincil ölçü sırası md. 133, aşağıda); sıralı α; çok etiketli MASI-α; `kip` MASI-α **tokenlara izdüşürülerek**, söz sınırı F1 (±0, ±1) (MA3 §1);
   K1 nominal / MASI, K2 nominal, K3 sıralı (en küçük / en büyük ayrı), K4 özne + kip nominal, `tetik_gecerli` PABAK, `kacirilan` α yok (KZ3 §1); meal: gönderge κ +
   içerik ortaklığı + kör 0/1/2 yargısı.
+- **Birincil ölçü sırası** (Q-49'da kullanıcı: "(c) Boş birim ölçüyü değiştirmez"; md. 133): **iki okuyuculu nominal alanda** sıra alan tanımı (kod kitabında alanın
+  açık ölçüsü) > seyrekse PABAK (md. 128a) > κ; α ve asimetrik eksik birim sayısı her zaman yanında raporlanır. Asimetrik eksik birim = bir okuyucunun dolu, ötekinin
+  boş olduğu birim (kapı farkı, satır yokluğu, tek taraflı kural `uygulanmaz`, `ikincil_bo_eksik` kolunda tek taraflı `belirsiz_okuyucu`); iki okuyucunun da boş bıraktığı
+  birim sayılmaz. Asimetrik eksik birim ölçüyü değiştirmez: iki okuyucuda α ile κ aynı birimlerden hesaplanır, boş birim ikisine de girmez (denetim
+  `rapor_q48_q49_kart.md` B-2, B-3). **Üç ve daha fazla okuyucuda ve çok etiketli / sıralı alanlarda α birincil kalır.** Şema bu kararla MA2 B tablosundaki "(… ya da eksik veri)"
+  ibaresinden ayrılır (MA2 B uzman kartıdır, kullanıcı kararı değildir). Seçilmedi: (a) v0.1.1 aynen (alan tanımı > eksik varsa α > seyrekse PABAK > κ) · (b) md. 128a önce, sonra eksik varsa α ·
+  (d) %5 eksik eşiği (md. 133).
+- **Uyum ölçüm ayrıntıları** (Q-48'de kullanıcı: "(a′) Bugünkü gibi, S8 sabit"; md. 134; `uyum.py` v0.1.1 davranışı, S8 hariç): S3 birincil GA pilotta BCa, tüm metinde
+  yüzdelik (alan uyumu ile uç / öğe F1'de aynı); kararlılık K her evrede BCa; tüm metinde küme = sûre (`--eslem` girdi sözleşmesi; eşlemi üreten betiğin sınamasına girer) ·
+  S5 `bulus: hafiza` uçları birincil uç uyum tablosundan çıkar; üç tablo (birincil, hafıza, hepsi) · S7 Δ = K − U okuyucu başına; U = iki okuyucunun 1. tekrarları
+  arası α (birincil ölçü κ ya da PABAK olsa da); çoğunluk kodu: üç tekrardan en az ikisi aynı değeri vermiyorsa eksik (bir ya da iki tekrar boşsa da) · S9 (ilk yarı) uç
+  bandında n = |A| + |B| − |H1|; eşleşme bootstrap'ta A tarafının kümesine · **S8 PABAK'ın k'sı = kod kitabı değer kümesinin eksik kod olmayan değerleri ∪ gözlenen
+  kategoriler; üç eksik kod (`uygulanmaz` / `belirsiz_metin` / `belirsiz_okuyucu`) yalnız gözlenirse sayılır** — PABAK kod kitabı yazımına göre kaymaz · S6 (bilgi):
+  sıralı alanda eksik kodlar ölçekte yer almaz, eksik sayılır; md. 103b'nin "iki belirsiz tek kategori" kuralı sıralı ölçekte uygulanamaz. S9 ikinci yarı (tohum akışları)
+  `uyum.py` belgesinde, kodla birebir (Seviye 1; denetim B-10). Seçilmedi: (a) hepsi v0.1.1 (S8: değer kümesi ∪ gözlenen) · (b) madde madde · (c) ertele (md. 134).
 - **Kenar:** Dice / F1 birincil; eşleşme = kaynak aralığı kesişir + baş lemma + hedef lemma + hedef adres (±0); eşleşenlerde `kalip`, `islev`, `mesafe` koşullu κ;
   konkordans evreninde nominal α / κ; `hafiza` ayrı tablo (MA3 §1).
 - **Uç:** **Uç-F1(H1) = 2·|H1| / (|A| + |B|)** birincil; H1 aynı işaret tokenı + aynı sırasız lemma çifti, H2 aynı pencere farklı işaret, H3 kök çifti; ayet içi Macar eşlemesi.
@@ -137,14 +152,14 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 - **Önkoşullar:** uyum yalnız `kodkitabi_surum`, hizalama betiği SHA'sı ve girdi SHA'sı iki okuyucuda aynıysa (MA3 §1); **iki kod donup hash'lenmeden uyum yok** ve uyum
   **hakemden önce** hesaplanır; hakem kararı ayrı alanda (MA2 D; DN3 C-5). Uzunluk tabakası (birim token üçlüleri) (MA3 §1).
 - **Kör okuyucu tekrarları** (Q-31'de kullanıcı: "(a) R=3 pilot + %10" — matematikçi önerisi olduğu gibi; md. 97a; metin kuyruk Q-31, MQ31): okuyucu-içi kararlılık (K)
-  önce ölçülür; okuyucular-arası uyum (U) yanında Δ = K − U ile raporlanır; Δ ≈ 0 ise sonuç "model içi tekrar uyumu" adını alır, bağımsız güvenilirlik sayılmaz.
+  önce ölçülür; okuyucular-arası uyum (U) yanında Δ = K − U ile raporlanır (Δ okuyucu başına; md. 134 S7); Δ ≈ 0 ise sonuç "model içi tekrar uyumu" adını alır, bağımsız güvenilirlik sayılmaz.
   Tekrarlar ayrı okuyucu sayılmaz. Birincil U: iki okuyucunun önceden belirlenmiş 1. tekrarları arası; ikincil U: çoğunluk kodları arası, "yukarı yanlı" etiketiyle.
   Kararlılık ölçüsü: bu bölümdeki alan ölçüsü, 3 tekrar arası α, blok kümeli BCa; eşik bu bölümün bantları (≥ 0,80, %95 alt sınır ≥ 0,67); K < 0,67 alanı "kararsız"
   bayrağı, U raporlanır ama yorumlanmaz; birim düzeyinde tam eşleşme oranı (md. 97a; MQ31). Seçilmedi: (b) R = 3 yalnız pilotta · (c) R = 1 (md. 97a).
 - **Ön-dolgulu alanlarda** (kalıp, uç Kat 1, `k_tetik`, vakıf) ek iki değer: "kural ↔ okuyucu" taban κ'sı ve onay / el-ek ayrımı (DN3 C-3). Eşleme: her iki
   tarafta `birim_no` + `aralik` + `sinif`; el-ek adaylarla H1 kuralıyla eşlenir, 2×2 tablonun dört gözü dolar; onay / el-ek ayrımı `aday_id` dolu / boş ile çıkar;
   gizli ön-dolgular aynı şemayla `okuma2/gizli/ondolgu_gizli.jsonl`'da, κ okuma bittikten sonra (KR5). Q-27'de kullanıcı: "(a1) Karşıtlık + gök/yer" — `uc_k1` ve `k_tetik`
-  açık: taban κ + onay / el-ek ayrımı okumadan kurulur; `kalip` ve `vakif` gizli: kural ↔ okuyucu κ okuma sonrası eşlemeyle, onay / el-ek ayrımı yerine bağımsız rastlaşma;
+  açık: taban κ + onay / el-ek ayrımı okumadan kurulur; `kalip` ve `vakif` gizli: kural ↔ okuyucu κ okuma sonrası eşlemeyle (`vakif` için bağlanacağı okuyucu alanı tanımlanmadan hesaplanamaz: §12-8), onay / el-ek ayrımı yerine bağımsız rastlaşma;
   md. 97b'nin kalıp tarafındaki "onaylanan aday" tabakası bu eşlemeyle kurulur (§12-5) (md. 132). Seçilmedi: (a2) + `kalip` ve `vakif` · (b) hiçbiri (md. 98a yeniden açılırdı)
   · (c) gölge hariç hepsi · (d) ertele (md. 132).
 - Pilotta küme 18 blok; küme az olduğundan BCa ve yalnız betimleme (MA3 §5). Uyum kestirimdir: p yok, aile paydasına girmez.
@@ -175,8 +190,13 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 | `sablon.jsonl` | boş alanlar, `birim_no` | adres, dolu değer |
 | `talimat.md` | iş tarifi, yalıtım kuralı | sûre adı / no, adres |
 | `manifest.json` | dosya adları + SHA, `paket_id`, bilinen dabt farkı | eşleme içeriği, sûre no |
-| `ondolgu.jsonl` (Q-27 (a1), md. 132) | kural adayları, opak; `katman` ∈ {`uc_k1`, `k_tetik`}; satır sırası `metin.jsonl` ile aynı | `sablon` yasakları + lemma / `POS:` / `LEM:` dizgesi, `betik_sha`, puan, sayaç (KR5); adres, `morph_duzeltme` izi, Okuma 1'den türetilmiş değer, güven puanı (DN5); `kalip` / `vakif` / `ifade` / anlatı katmanı; gölge 51 ve fark kümesi 30 lemmalarına ait satır (md. 132) |
+| `ondolgu.jsonl` (Q-27 (a1), md. 132) | kural adayları, opak; `katman` ∈ {`uc_k1`, `k_tetik`}; satır sırası `metin.jsonl` ile aynı | `sablon` yasakları + lemma / `POS:` / `LEM:` dizgesi, `betik_sha`, puan, sayaç (KR5); adres, `morph_duzeltme` izi, Okuma 1'den türetilmiş değer, güven puanı (DN5); `kalip` / `vakif` / anlatı katmanı (md. 132 `katman` kümesinin dışında); `ifade` katmanı (aynı nedenle; `ifade` adayının üretilip `gizli/`de tutulması: yönetici önerisi; şema dondurma kartında teyit); üreten lemması gölge 51 ya da fark kümesi 30'da olan satır (üreten lemma: tablonun altında, Z-3; md. 131; md. 132) |
 
+  **Üreten lemma** (denetim `rapor_sema_114.md` Z-3; 1.1.5): bir adayın üreten lemması, adayı doğuran tokenın ham morph `LEM` değeridir (NFC): `k_tetik`'te tetik tokenı;
+  `uc_k1` ve `kalip`'ta `kalip_kodu`nun eşleştiği işaret token(lar)ı; anlatı ve `vakif` adaylarında kuralın eşleştiği token(lar). "Gölge / fark lemmalarına ait satır 0" kuralı
+  (bu tablo, §6 Körlük, §8 `okuma2_girdi.py`, gölge taslağı §6-1) **yalnız bu tanımla** okunur: üreten lemması gölge 51 ya da fark 30 kümesinde olan aday 0. Adayın
+  `aralik`'ında (ör. bir `uc_k1` kutbunda) gölge / fark lemmalı token geçmesi adayı **düşürmez**; böyle meşru `uc_k1`, `kalip` ve anlatı adayları pakette ya da `gizli/`de kalır
+  (düşürülselerdi gizli kümede seçici bir boşluk doğar ve taban κ etkilenirdi; adayın yokluğu da iz olurdu). Sentetik vaka §8'de.
   Ortak yasak: Okuma 1 meal / gloss n-gramları (≥ 5 sözcük), `IRAB_TARAMA_*` / `irab_tarama*` adları, `kesin|tartismali` altın etiketleri, depo yolları (DN4).
   Ham morph adıyla **"izinli araç girdisi"**dir; bu, md. 85e'deki "araç çıktıları gizli" hükmünün daraltılmasıdır (DNy (2); DN5). **md. 85e daraltması:** kullanıcı
   Q-3 kartıyla ("(a) Ham morph") onayladı — ham morph bir araç çıktısı olarak okuyucuya açılır; i'râb taraması (md. 89a'nın 246 düzeltmesi) gizli altın kümedir;
@@ -194,8 +214,8 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
     hiçbir dosyaya girmez (ne pakette ne `gizli/`de). Okuyucu `ondolgu.jsonl`'a yazmaz; yanıt `aday_yanit[]` {`aday_id`, `karar` ∈ {onay, ret, belirsiz}}, değiştirilen aday
     `yerine_aday_id`; kural ↔ okuyucu taban κ ve onay / el-ek ayrımı raporlanır (§4). Kalıp tarafında md. 97b'nin "onaylanan aday" tabakası okuma sonrası eşlemeyle kurulur
     (bağımsız rastlaşma; §12-5). `ifade` adayı (§3): gizli (yönetici önerisi; şema dondurma kartında teyit). Vakıf işaretleri Q-5 (a) gereği `metin.jsonl`'da görünür;
-    `vakif` gizli aday satırıdır, bağlanacağı okuyucu alanı tanımsız (denetim `rapor_q27_kart.md` B-5 (ii); bu alan tanımlanmadan `vakif` için §4 taban κ'sı hesaplanamaz — açık nokta, dondurmadan önce kapanır).
-    Seçilmedi: (a2) + `kalip` ve `vakif` (DN5) · (b) 7 dosya, bütün kural çıktısı `gizli/` (md. 98a yeniden açılırdı) · (c) gölge hariç bütün katmanlar · (d) ertele (md. 132).
+    `vakif` gizli aday satırıdır, bağlanacağı okuyucu alanı tanımsız (denetim `rapor_q27_kart.md` B-5 (ii); bu alan tanımlanmadan `vakif` için §4 taban κ'sı hesaplanamaz — açık nokta §12-8, dondurmadan önce kapanır).
+    Seçilmedi: (a2) + `kalip` ve `vakif` (DN5; (a1) / (a2) bölmesi DNs (2)) · (b) 7 dosya, bütün kural çıktısı `gizli/` (md. 98a yeniden açılırdı) · (c) gölge hariç bütün katmanlar · (d) ertele (md. 132).
   - Çatışma (DN5, okurken bulundu): Q-5 (b) / (d) vakıf işaretlerini silerse `vakif` ön-dolgusu onları geri taşır → o durumda `vakif` yasak. Q-5'te kullanıcı:
     "(a) Taban olduğu gibi" — vakıf işaretleri metinde kalır, (b) / (d) seçilmedi; bu çatışma doğmaz (md. 93c). `k_tetik` adayı yalnız donmuş 26 tetik lemmasından
     gelir (`tetikler: true`, KZ2 A; `tablolar/okuma2/k_tetik_listesi.json` 9bc96018…; md. 130); gölge 51 hiçbir dosyada yok (md. 132). Zincir tamamlandı: Q-26 koşusu
@@ -280,7 +300,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
   ikinci kısa pilot (MA2 D); ikinci pilot Seviye 3 (md. 101b).
 - **`kacirilan` duyarlılığı** (MA3 §1): karışık kör örneklem n₀ = 300 tetiksiz + n₁ = 100 tetikli; denetçi listeyi görmeden donmuş sınıf ölçütüyle yanıtlar — **denetçi değil, 37'yi görmemiş yalıtılmış yeni ajan** (DN5 Y-3);
   tetik duyarlılığı = T / (T + N₀·p̂/d); tohum `[2026, 12, 8, 3, 2]`, sûre uzunluğu tabakalı. Ölçüm, test değil.
-- **Gölge karşılaştırması** (md. 130 ikinci madde; **md. 131**, kullanıcı: "(c) 51 + fark kümesi 30" — bu seçim G-1…G-10 ve ikincil kolu kapsar, G-2b'yi kapsamaz (G-2b: öneri; kullanıcı onayı bekliyor (Q-57)); tanım: matematikçi `notlar/okuma2/GOLGE_KARSILASTIRMA_TASLAK.md` sürüm 2.1;
+- **Gölge karşılaştırması** (md. 130 ikinci madde; **md. 131**, kullanıcı: "(c) 51 + fark kümesi 30" — bu seçim G-1…G-10 ve ikincil kolu kapsar, G-2b'yi kapsamaz (G-2b: öneri; kullanıcı onayı bekliyor (Q-57)); tanım: matematikçi `notlar/okuma2/GOLGE_KARSILASTIRMA_TASLAK.md` sürüm 2.2;
   denetim `notlar/denetim_okuma_sonu/rapor_golge_kart.md`). **Q-26 diff'inden SONRA tasarlandı; betimsel; eşik, test ve karar kuralı yok.**
   **Girdiler.** Birincil: `tablolar/okuma2/k_tetik_listesi.json` (9bc96018…) gölge satırları (`tetikler: false`, `kaynak: "Q-26 ajan t1"`, 51 lemma, `sinif_ajan_t1`,
   `secilme_sayisi` / `secilme_payda`). İkincil kol: fark kümesi `tablolar/okuma2/golge_fark30.json` (d4ec5f29…; `betikler/okuma2/golge_fark30.py` 51fa9a3f… ile
@@ -317,8 +337,8 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
   `tetik_gecerli`nin tetik başına mı ayet başına mı tutulduğu ve `belirsiz` değerinin sayımı şema dondurulurken kesinleşir (şema §12-7).
   Hesaplanmaz: κ / α, okuyucular arası uyum, kaçırma oranı ya da tetik duyarlılığı tahmini (o, ayrı `kacirilan` sınamasının işidir), eşik, karşılaştırma testi.
   **Körlük.** Gölge liste ve fark kümesi okuyuculara, `kacirilan` sınama ajanına, meal yargıcına ve öteki kör rollere gitmez; paket denetimi (`okuma2_girdi.py`, paket okuyucuya
-  gitmeden önce; §8) `golge_liste` ve `fark_kumesi` lemmalarına ait işaret / ön-dolgu satırı sayısının 0 olduğunu doğrular (paket ve `gizli/`; md. 132); `kacirilan` sınama
-  örneklemi yalnız 26 tetikle tabakalanır.
+  gitmeden önce; §8) adayı üreten lemması (şema §5; Z-3) `golge_liste` ya da `fark_kumesi` kümesinde olan işaret / ön-dolgu satırı sayısının 0 olduğunu doğrular
+  (paket ve `gizli/`; md. 132); aralığında gölge / fark lemmalı token geçen meşru aday düşmez; `kacirilan` sınama örneklemi yalnız 26 tetikle tabakalanır.
   **Zaman ve kota.** `betikler/okuma2/golge_karsilastirma.py` (`PYTHONHASHSEED=0`, rastgelelik yok) ve bu maddenin işlemsel kaynağı `GOLGE_KARSILASTIRMA_TASLAK.md`
   şemayla birlikte SHA ile donar (SHA'lar dondurma commit'inde §8'e yazılır; ikisi çelişirse bu madde geçerlidir). Betik, pilot kayıtları kilitlenip SHA'ları yazıldıktan ve
   adres eşlemesi yapıldıktan sonra bir kez koşar; ara sonuç görülmez. Ajan çağrısı yoktur; gerçek koşu kotasına girmez (md. 131). Rapor md. 98b'nin pilot sonrası yeniden
@@ -346,13 +366,13 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 ## 8. Betikler (pilottan önce; hepsi `PYTHONHASHSEED=0`, depoda, SHA kayıtlı; DN3 (7) + (3))
 | Betik | Üretir | Denetim ölçütü |
 |---|---|---|
-| `okuma2_girdi.py` | 8 dosyalık paket (`ondolgu.jsonl` `katman` {`uc_k1`, `k_tetik`}; md. 132), opak eşleme, manifest, izin listesi taraması, `gizli/ondolgu_gizli.jsonl` (`kalip`, `vakif`, anlatı; `ifade` yönetici önerisi) | iki koşu SHA eşit; tohumlu sahte sızıntı yakalanır; her `k_tetik` adayının morph `LEM`'i (NFC) 26 tetik lemmasından biri (`tetikler: true`); gölge 51'e ait hiçbir aday yok, ne pakette ne `gizli/`de (md. 132); sentetik sınama: gölge lemmalı tetiksiz ayet aday üretmez; `ondolgu.jsonl`'da `katman` ∉ {`uc_k1`, `k_tetik`} satırı 0; paket denetimi (paket okuyucuya gitmeden önce; md. 131): `golge_liste` / `fark_kumesi` lemmalarına ait işaret / ön-dolgu satırı 0 (ne `ondolgu.jsonl`'da ne `gizli/ondolgu_gizli.jsonl`'da; md. 132) |
+| `okuma2_girdi.py` | 8 dosyalık paket (`ondolgu.jsonl` `katman` {`uc_k1`, `k_tetik`}; md. 132), opak eşleme, manifest, izin listesi taraması, `gizli/ondolgu_gizli.jsonl` (`kalip`, `vakif`, anlatı; `ifade` adayının üretilip `gizli/`de tutulması: yönetici önerisi; şema dondurma kartında teyit) | iki koşu SHA eşit; tohumlu sahte sızıntı yakalanır; her `k_tetik` adayının morph `LEM`'i (NFC) 26 tetik lemmasından biri (`tetikler: true`); üreten lemması (§5; Z-3) gölge 51'de olan hiçbir aday yok, ne pakette ne `gizli/`de (md. 132); sentetik sınama: gölge lemmalı tetiksiz ayet aday üretmez; sentetik sınama (Z-3): `aralik`'ında (kutbunda) gölge ya da fark lemmalı token geçen bir `uc_k1` adayı ve bir `kalip` adayı korunur (aday sayısı beklenenle birebir), üreten lemması gölge / fark kümesinde olan sentetik aday paketi durdurur; `ondolgu.jsonl`'da `katman` ∉ {`uc_k1`, `k_tetik`} satırı 0; paket denetimi (paket okuyucuya gitmeden önce; md. 131): adayı üreten lemması (şema §5; Z-3) `golge_liste` / `fark_kumesi` kümesinde olan işaret / ön-dolgu satırı 0 (ne `ondolgu.jsonl`'da ne `gizli/ondolgu_gizli.jsonl`'da; md. 132) |
 | `okuma2_sablon.py` | boş kayıt | adres deseni içermez |
 | şema doğrulayıcı | blok sonu denetim | geçersiz örnekleri reddeder; `uc_id` iki yönde; lemma karşılaştırmasında NFC (DNy C-7); her `aday_id` için yanıt (KR5) |
 | kalıp / uç / 🜂 tetikleyicileri | ön-dolgu adayları (ham morph'tan, DN5) | NFC sentetik test; sûre 37 dışında el örneklemi; çıktıda tür alanı (kalıp / uç / 🜂) ayrı tutulur (gölge karşılaştırmasının tetikli ayet denetimi buna bağlı; denetim `rapor_golge_kart.md` H-4) |
 | konkordans (paket 2) | `uzak_id`'li satırlar, `manifest2.json` | bütün geçişler; NFC; pilot içi geçiş 0; paket 1 kilit SHA'sı ve `uzak_hafiza.jsonl` mührü teslimden önce (DB5) |
 | taban–morph kelime hizası (DB3 §4.10) | ayet başına kelime bölümü eşitliği | sapma listesi 0 ya da kayıtlı |
-| hizalama (H1–H3) + uyum | uyum tablosu | iki taraf NFC; NFD sentetik test (DNy C-7); sentetik veride bilinen κ geri bulunur; donmuş iki kod + aynı SHA şartı |
+| hizalama (H1–H3) + uyum | uyum tablosu | iki taraf NFC; NFD sentetik test (DNy C-7); sentetik veride bilinen κ geri bulunur; donmuş iki kod + aynı SHA şartı; md. 133 sırası (iki okuyucuda n(α) = n(κ); seyrek alanda tek asimetrik eksik birim bandı değiştirmez) ve md. 134 S8 (gözlenmemiş eksik kod k'yı artırmaz) sentetik sınamaları |
 | örneklem çekici | pilot 20 ayet, kullanıcının 40 tüm metin ayeti (md. 102), B tabakaları, `kacirilan`, altın denetimi, kör çift, tüm metinde R = 3 için ~%10 tohumlu tabakalı alt örneklem (md. 97a) | tohumdan birebir yeniden üretim |
 | `turet_gorunum.py` (yönetici önerisi: ad) | ayet özeti, `cift`, `sira` (i)(ii), K1, `uc_id[]`, `pasaj` | aynı girdiyle aynı SHA |
 | uç grafı (Kat 3) | graf + birleştirmeler | düğüm / kenar sayısı kayıtla eşit |
@@ -442,6 +462,13 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 - **1.1.2 (2026-12-09, Mercek Oturum 26):** md. 125a — kör rol sayısı 7 (§5 Y-3 iki yer, §8 yalıtım denemesi; gölge hakem izin listesi satırı Y-3'ten çıktı), §12-1 kapandı; md. 125b — §11 altın küme maddesindeki sıra sorusu karara bağlandı.
 - **1.1.3 (2026-12-11, Mercek Oturum 25 gece):** md. 131 (kullanıcı: "(c) 51 + fark kümesi 30") — §6'ya gölge karşılaştırması maddesi (`kacirilan` duyarlılığından sonra; diff sonrası tasarım; betimsel; 51 birincil + fark kümesi 30 ikincil; metin `notlar/okuma2/GOLGE_KARSILASTIRMA_TASLAK.md` sürüm 2 §8 ile bayt bayt aynı; işlemsel kaynak taslak dosyası şemayla birlikte SHA ile donar); §8'e `golge_fark30.py` (koştu) ve `golge_karsilastirma.py` (DONMADI, pilot kilidinden sonra bir kez) satırları; durum satırı 1.1.3. Denetim `rapor_golge_kart.md` Ek 2 maddeleri madde metninde (eşleme `notlar/okuma2/GOLGE_md131_DEGISIKLIK.md`).
 - **1.1.4 (2026-12-11, Mercek Oturum 25 gece):** (i) md. 131 işleniş teyidi (`rapor_golge_kart.md` "Ek — md. 131 işleniş teyidi", KALIR): K-1 paket denetimi cümlesi §8'de `golge_karsilastirma.py` satırından `okuma2_girdi.py` satırına (paket okuyucuya gitmeden önce); K-2a G-2b her geçtiği yerde "öneri; kullanıcı onayı bekliyor (Q-57)", §6 madde başlığında md. 131 seçimi G-2b'yi kapsamaz; K-2b / K-2c kuyrukta Q-57 (Seviye 3; (b) seçilirse silinecek yerlerin tam listesi orada); H-1 bağlayıcı maddeler md. 125–128, 130–132; H-3 §12-7; H-4 tetikleyici satırında tür alanı; G-2b sentetik ölçütü §8. §6 madde metni taslak sürüm 2.1 §8 ile bayt bayt aynı. (ii) md. 132 (kullanıcı: "(a1) Karşıtlık + gök/yer"): durum satırı; §3 `ifade` adayı gizli (yönetici önerisi; dondurma kartında teyit); §4 ön-dolgulu alanlar; §5 K-1 8 dosya, `ondolgu.jsonl` tablo satırı, satır şeması maddesi, çatışma maddesi, ön-dolgu görünürlüğü; §8 `okuma2_girdi.py` denetimi (26'dan aday; gölge 51 yok, paket ve `gizli/`). 1.1 satırı madde 3 ve 0.4 / 1.0 satırlarındaki Q-27 ifadeleri tarihî kayıttır, değiştirilmedi. Eşleme `notlar/okuma2/SEMA_114_DEGISIKLIK.md`.
+- **1.1.5 (2026-12-11, Mercek Oturum 25 gece):** (i) denetim `notlar/denetim_okuma_sonu/rapor_sema_114.md` (KALIR dar): Z-1 §12-8 (`vakif` okuyucu alanı) ve §12-9 (`kodkitabi.md` tetik listesi),
+  §5 `vakif` cümlesi ve §4 (H-8) §12-8'e bağlı; Z-2 `SEMA_114_DEGISIKLIK.md` eşleme tablosu düzeltildi (eski sat. 397 = 1.1.2'de §11-4; §11-4 notu md. 132'ye uygun); Z-3 "üreten lemma"
+  tanımı (§5 tablonun altında) ve onu kullanan dört yer (§5 tablo, §6 Körlük, §8 `okuma2_girdi.py` + sentetik vaka, gölge taslağı §6-1 / §8); Z-4 kuyruk Q-57'ye (c) ertele ve bedeli;
+  H-1 §3 `ifade` "okuyucu onaylar" işaretlendi; H-2 `ifade` etiketi (§5 tablo, §8); H-3 "md. 131; md. 132"; H-4 Q-57 "kayıt olarak kalır" satırı; H-5 §12 başlığı; H-6 / H-7 gölge
+  taslağı (sürüm 2.2); H-9 §5 "Seçilmedi" satırına DNs (2) atfı. §6 madde metni taslak sürüm 2.2 §8 ile bayt bayt aynı. (ii) md. 133 (Q-49, kullanıcı: "(c) Boş birim ölçüyü
+  değiştirmez") ve md. 134 (Q-48, kullanıcı: "(a′) Bugünkü gibi, S8 sabit") §4'e; §8 uyum satırına sentetik sınamalar; §11-9 durum (`uyum.py` v0.2). 1.1.4 satırı tarihî kayıttır,
+  değiştirilmedi. Eşleme `notlar/okuma2/SEMA_115_UYUM_v02_DEGISIKLIK.md`.
 
 ## 10. Tur 4, tur 5 ve son kontrol sonucu
 0.2 §10 maddeleri 0.3'te, DNy'nin karar beklemeyen 1–10 maddesi 0.4'te, DNs'nin karar beklemeyen 1–8 maddesi 1.0'da kapandı. DNs (5)-9 (anahtar tabanı, kozmolog yanıtı) §11'de.
@@ -456,6 +483,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 3. Q-12 🜂 tetik listesinin dondurulması — Seviye 3, kullanıcının açık sözüyle (md. 98b: "dondurma ayrıca Seviye 3"); Q-26 diff'i kullanıcıya gösterilerek (kuyruk sabah sırası: "Q-26 koşusu (37'yi görmemiş ajan) yapılır ve Q-12 listesi donar → Q-27 sorulur").
 4. Q-27 kararı (Seviye 3): Q-26 koşu sonucundan ve Q-12 listesi donduktan sonra sorulur (md. 98c; DNs B-4); 8. paket dosyası ve `ondolgu.jsonl` şeması buna bağlı (§5).
    **Kapandı (md. 132, kullanıcı: "(a1) Karşıtlık + gök/yer"; 1.1.4).** Dondurma kartında teyit: `ifade` adayının gizli tarafta olması (yönetici önerisi) ve G-2b (Q-57).
+   (md. 132 "Gereği"ndeki "sat. 397" 1.1.2'ye göre bu maddedir; 1.1.5'te teyit edildi, denetim Z-2.)
 5. Altın küme (md. 101c): kör yeniden tahlil (60 `kesin` + 60 `dogru`, tohum `[2026, 12, 8, 3, 1]`, 1. maddenin ortamında); hata çıkarsa Seviye 3 `morph_duzeltme`; altın küme sürümü (SHA) md. 104b–c / 105 düzeltmelerinden sonra (281 kayıtlık durumdan), okumadan önce donar.
    **Sıra (md. 125b, kullanıcı: "(a)"):** altın küme şimdi Hafs i'râbıyla donar; md. 105b–c kıraat notları en-Neşr gelince ayrı katmanda doğrulanır, altın değerleri değiştirmez. Seçilmedi: (b) en-Neşr'i bekle, (c) 4 teyit kaydını çıkar.
 6. Kural özeti — dilbilimci yazar; son sürüm Q kararlarından sonra (DN4 §10-7; DB4 §2); md. 103a (Q-32: tek örnek 72:1, md. 55q / 55h çıkar) ve md. 103b (Q-33 eksik değer kuralları) ile; denetçi `kural_ozeti_denetim.py` + kör "hangi sûre?" sınaması.
@@ -464,6 +492,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
    **Durum (Mercek Oturum 27):** kozmolog yanıtı geldi (KZ6, `notlar/ekip_masasi/okuma2_tur6/kozmolog.md`; denetim `rapor_oturum27_tur6.md` §3 GEÇER); zaman / mekân ayrımı cümlesi Seviye 2'de bekliyor (kuyruk Q-50). Kapanmadı.
 9. §8'deki betiklerin yazılması ve denetim ölçütlerinden geçmesi; `konkordans_disi` üst sınırı (matematikçi, DB5 §2).
    **Durum (Mercek Oturum 27):** ilk iki betik yazıldı, DONMAMIŞ taslak: `betikler/okuma2/taban_morph_hiza.py` (3 sapma sınıflı, GEÇER) ve `betikler/okuma2/uyum.py` v0.1.1 + `uyum_sinama.py` (35/35, v0.1 KALIR → v0.1.1 GEÇER); açık tanım soruları kuyruk Q-45…Q-49.
+   **Durum (Mercek Oturum 25 gece, 1.1.5):** Q-45–Q-47 md. 128, Q-48 md. 134, Q-49 md. 133 ile kapandı; `uyum.py` v0.2 (md. 133 sırası, md. 134 S8, tohum akışı belgesi B-10) + `uyum_sinama.py` 43/43, DONMAMIŞ taslak; denetim bekliyor.
 10. §12 belirsizliklerinin yöneticiye / kullanıcıya götürülmesi.
 11. Dondurma — Seviye 3, kullanıcının açık sözüyle.
 (Sıra: 1 → 2 → 3 → 4 zinciri DNs B-4, md. 98b–c ve kuyruk sabah sırasından; öteki maddelerin sırası yönetici önerisidir.)
@@ -473,7 +502,7 @@ DNs A-1 "30 kayıt, uygulama bekliyor" diyordu; bu, uygulamadan önceki duruma b
 seçildi (md. 93b): 246 düzeltme okuyucuya açılmaz, i'râb taraması gizli altın kümedir. Q-25'teki "hata çıkarsa altın düzeltilir" adımı Seviye 3 `morph_duzeltme`
 değişikliğidir (DNs (3); md. 101c). md. 104b–c ve 105a–b ile 5 kayıt eklendi: 276 → 281 (md. 105; `_meta.ek_md105`; betik `betikler/onarim_md105/irab_tartismali_uygula.py`; önceki 276 kayıt değişmedi; 4 teyit `_meta.teyit_md105`'te, düzeltme kaydı değil).
 
-## 12. İşleme belirsizlikleri (1.1; 1.1.1'de güncellendi)
+## 12. İşleme belirsizlikleri (1.1; 1.1.1, 1.1.4 ve 1.1.5'te güncellendi)
 1. **Gölge hakem rolü (§5 Y-3, §8 yalıtım denemesi) — kapandı (1.1.2, md. 125a: kullanıcı "(a)").** Rol sayısı 7 (gölge hakem seçilmedi, md. 96c); kullanıcıya bilgi / teyit. md. 96a'daki "8" kartın o anki sayımıydı
    (kuyruk Q-18 (a) listesi gölge hakemi sayar); kalan kör roller: okuyucu A, okuyucu B, meal yargıcı, "hangi sûre?", Q-25, Q-26, `kacirilan` (denetim Ö-2). Metindeki "8 rol"
    sayıları 1.1.2'de 7 olarak düzeltildi (§5 Y-3, §8).
@@ -497,3 +526,11 @@ değişikliğidir (DNs (3); md. 101c). md. 104b–c ve 105a–b ile 5 kayıt ekl
    ({kozmik, kozmik-mecaz, anlam dışı, belirsiz}) verir, kardinalitesini vermez. Etkilediği yerler: §4 PABAK'ın birimi; `anlam_no` tutarlılık raporu; G-2b (Q-57; "ayetteki bütün
    🜂 tetikleri … `anlam dışı`" tetik başına kaydı varsayar); `belirsiz` değerinin G-2b'de `anlam dışı` sayılıp sayılmadığı. Varsayılan yazılmadı; şema dondurulurken kesinleşir
    (O-1'deki K-kaydı kardinalitesiyle birlikte).
+8. **`vakif` adayının okuyucu alanı (1.1.5; denetim `rapor_sema_114.md` Z-1, `rapor_q27_kart.md` B-5 (ii)) — açık; dondurmadan önce kapanır.** `vakif` `gizli/ondolgu_gizli.jsonl`'da
+   bir aday satırıdır (md. 132), ama okuyucu kaydında bağlanacağı alan tanımlı değil (vakıf işaretleri Q-5 (a) gereği `metin.jsonl`'da görünür; §3 katmanlarında vakıf alanı yok).
+   Alan tanımlanmadan §4'teki kural ↔ okuyucu taban κ'sı `vakif` için hesaplanamaz (§4, §5). Yol: alan tanımı (Seviye 2, kod kitabı kartı) ya da `vakif`'ın gizli kümeden
+   çıkarılması (md. 132'yi değiştirir → Seviye 3). Varsayılan yazılmadı.
+9. **`kodkitabi.md`'de 🜂 tetik listesi (1.1.5; denetim `rapor_sema_114.md` Z-1, `rapor_q27_kart.md` §2) — açık; dondurmadan önce kapanır.** `k_tetik` adayları pakette açıktır
+   (md. 132) ve lemma `morph_opak.tsv`'den okunur; kod kitabının 🜂 tetik listesini içerip içermediği şemada yazılı değil. İçerirse liste **tam 26 lemma** olmalı (donmuş
+   `tablolar/okuma2/k_tetik_listesi.json` 9bc96018… `tetikler: true` satırları; md. 130), gölge 51 ve fark 30 içermemeli (md. 130, 131); içermezse `ondolgu.jsonl` tek kaynak olur.
+   Denetim ölçütü önerisi (matematikçi önerisi; iki durumda da): kod kitabındaki lemma kümesi ⊆ 26 ve gölge / fark kümesiyle kesişimi boş (§8 örnek denetimi satırına). Karar Seviye 2.

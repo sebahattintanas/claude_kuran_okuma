@@ -121,8 +121,9 @@ Kendim karar vermedim. Betik bir varsayılanla çalışıyor ama bu varsayılan 
   - Eksik veri: en az bir okuyucunun değer verdiği ama en az birinin eksik olduğu birim (kural `uygulanmaz`, kapı kapalı, `ikincil_bo_eksik` kolunda `belirsiz_okuyucu`, satırı olmayan okuyucu).
   - Seçim sırası: alan tanımı > eksik veri varsa α > seyrekse PABAK > κ. Çıktıda `secim_gerekcesi` ve `eksik_veri_birim` yazılı.
   - Seçenekler: (a) MA2 B aynen (v0.1.1) · (b) iki okuyucuda her zaman κ, α yanında · (c) eksik birim oranı bir eşiği (ör. %5) aşarsa α. Eğilim (a).
-  - Not: md. 103b'den dolayı hemen her alanda yapısal eksik olacak. Bu yüzden (a) pratikte iki okuyuculu alanların çoğunda α'yı birincil yapar; seyrek alanda (ör. `tetik_gecerli`, taslakta açıkça PABAK) eksik veri varsa α PABAK'ın önüne geçer. S1 ile birlikte okunmalı.
+  - Not: kapı / satır asimetrisi yüzünden (bir okuyucu kapıyı açar, öteki kapatır; bir okuyucuda satır yok; tek taraflı kural `uygulanmaz`; `ikincil_bo_eksik` kolunda tek taraflı `belirsiz_okuyucu`) kapılı alanların çoğunda en az bir asimetrik eksik birim çıkacak; iki okuyucunun da boş bıraktığı birim sayılmaz. [Düzeltme, denetim `rapor_q48_q49_kart.md` B-3; eski ifade "md. 103b'den dolayı hemen her alanda yapısal eksik olacak" idi.] Bu yüzden (a) pratikte iki okuyuculu alanların çoğunda α'yı birincil yapar; seyrek alanda (ör. `tetik_gecerli`, taslakta açıkça PABAK) eksik veri varsa α PABAK'ın önüne geçer. S1 ile birlikte okunmalı.
   - Sade: Bir okuyucunun boş bıraktığı birimler varken hangi uyum sayısına bakılacağı.
+  - **Karar: md. 133** (kullanıcı: "(c) Boş birim ölçüyü değiştirmez"); `uyum.py` v0.2'de işlendi. S8 → md. 134 (a′).
 
 ## 7. Sonraki adım önerisi
 - Denetçi bağımsız denetimi: betik + sınama (Seviye 1 işi; kayıt ve SHA).
