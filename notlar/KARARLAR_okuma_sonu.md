@@ -2051,3 +2051,14 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
       eşik yok, betimsel; çoğunluk 78 ikincil mi) matematikçi taslağıyla ayrıca sorulur. Diff görüldükten sonra tasarlandığı kayda geçer.
     - Bilinen sınırlar (kart): A1 ölçüt belirsizliği (pilot sonrası Seviye 2); 37 sızıntısı ölçülmedi; aynı model ailesi ve Kur'an önbilgisi. Ardından Q-27 (md. 98c).
     - *Temsilci onayı (md. 58c yetkisiyle; T25-2): dosya uygunluğu — k_tetik_dondur.py f3a15820… → k_tetik_listesi.json 9bc96018…; öneren: kozmolog, denetçi: GEÇER (`rapor_k_tetik_listesi.md`); itiraz yok. Dondurma commit'i bu dosyaların ilk commit'i.*
+
+## 2026-12-11 — Mercek Oturum 25 (gece; sabah hattı Oturum 27 kapandıktan sonra Okuma 2 işleri bu oturumda)
+
+131. **Gölge karşılaştırmasının tanımı (Seviye 3; md. 130 ikinci madde; AskUserQuestion, tek kart) — kullanıcı: "(c) 51 + fark kümesi 30".**
+    Tanım (matematikçi taslağı `notlar/okuma2/GOLGE_KARSILASTIRMA_TASLAK.md`; denetim `rapor_golge_kart.md` KALIR → düzeltilmiş kart soruldu): pilottan sonra gölge listenin (51; `k_tetik_listesi.json`
+    `lemma` alanı, NFC) sûre 37 geçişleri, iki pilot okuyucunun `kacirilan` kayıtlarıyla betimsel karşılaştırılır (eşik / test / karar kuralı yok; `kacirilan` sınama ajanının tüm metin yanıtları girmez).
+    Tetikli ayet = 26 🜂 tetik lemmasından en az birini taşıyan ayet (kalıp / uç sayılmaz); tetiksiz ayetteki gölge geçişi "erişilebilir", tetikli ayettekiler "erişilemez" (yalnız sayı).
+    Örnekler 2:189 أَهِلَّة (erişilebilir), 9:36 شَهْر (erişilemez). Tanım Q-26 diff'inden SONRA yazıldı.
+    Seçenekler: (a) + 78'in tamamı ikincil · (b) yalnız 51 · **(c) 51 + fark kümesi 30 ikincil kol** (ajanın 2.–3. tekrarı, hepsi A1: hava olayları, sular, yeryüzü şekilleri, iki yer adı; diff sonrası
+    ortaya çıktı, tek çekilişe bağlı) · (d) şimdi karar verme. Yönetici (b), ikinci (c); matematikçi görüşü (c), ikinci (b). Kota: ajan çağrısı yok → gerçek koşu kotasına girmez (yönetici).
+    Gereği: madde Okuma 2 şema ön-kaydının pilot bölümüne girer (yeni ön-kayıt açılmaz); denetim Ek 2 düzeltmeleri + (c) metni işlenir; denetçi fark teyidi.
