@@ -42,6 +42,8 @@ Yanıtlar       : <uzman>: ...   (sonraki turlarda eklenir)
 | kriptolog-T7-2 | kriptolog | 2026-12-10 | Kıssa metinlerarası merkez: motif matrisi (ortak / yalnız Kur'an / yalnız dış / farklı biçim), ad maskeli, sahte motif kontrolü | kuyrukta (Q-53) | Aile 5 adayı |
 | kriptolog-T7-3 | kriptolog | 2026-12-10 | Siyer / dünya tarihi olay eşlemesi, bağımsızlık sınıfı A/B/C, sahte olay listesi | kuyrukta (Q-53, Q-56) | Aile 5 adayı |
 | denetci-T7 | denetçi | 2026-12-10 | Körlük sızıntısı yolları + 10 asgari şart; kota tanımı sorusu | kuyrukta (Q-54); kota sorusu açık | — |
+| matematikci-kapi-sonuc | matematikçi | 2026-12-10 | Kapı sonucunun okunması; seçenekler (c) kapat · (a1) D_MIN = 21 + sürüm 5 + yeni kapı | kullanıcıya (Seviye 3) | Aile 3 Aşama 1 (çatal 1) |
+| kriptolog-kapi-sonuc | kriptolog | 2026-12-10 | Yanıt: (c) şimdi; (a1) için 3 ek şart; güçlü null önerileri N1 üçlü-sınıf karıştırma · N2 blok karıştırma (tanı) · N3 sahte anahtar null'u · N4 karşılaştırmalı T3 | kullanıcıya (Seviye 3); N1–N4 bekliyor | Aile 3 Aşama 1 (çatal 1 alt dalları) |
 
 ## Turlar
 
