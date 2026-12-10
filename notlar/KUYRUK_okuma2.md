@@ -387,3 +387,6 @@ Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına ka
 - (a) Her dış rivayet D0–D3 sınıfı taşır (D0 Kur'an dışı / önce; D1 gelenek içi, ayet anmayan; D2 ayet çevresinde kurulmuş anlatı; D3 ayetten başlayan derleme); "eşleşme" hükmünü yalnız D0 ∪ D1 taşır, D2 / D3 yalnız betimlenir; sınıflama iki kör kodlayıcı, κ < 0,80 ise kol "keşif" etiketi · (b) (a) + D2 ayrıca test edilir (payda ×2) · (c) sınıflama yok, bütün kaynaklar eşit
 - **Yönetici eğilimi:** (a). Yalnız Q-53 (a) seçilirse sorulur.
 - **Sade:** Kur'an'dan türetilmiş anlatılarla Kur'an'ı "doğrulamamak" için kaynakları bağımsızlığına göre ayırıyoruz.
+
+## Not (Oturum 25, md. 131 sonrası) — şema dondurma kartında ayrıca gösterilecek
+- G-2b (matematikçi, denetim O-2'den; md. 131 kartının sayı listesinde YOKTU): "anlam dışı" tetikli ayetlerdeki erişilemez gölge geçişleri, okuyucu başına sayı. Şema 1.1.3 §6 maddesinde işaretli; kullanıcı istemezse yalnız o cümle ve taslak §4 G-2b satırı silinir.

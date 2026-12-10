@@ -1,0 +1,690 @@
+{
+ "bagli_kararlar": [
+  "md. 98b",
+  "md. 126a",
+  "md. 130",
+  "md. 131"
+ ],
+ "betik": "betikler/okuma2/golge_fark30.py",
+ "betik_sha256": "51fa9a3f6bbd8949633b4623f8c0b4b12af1781451cc1d7b8515734b661a0f27",
+ "diff_sonrasi_tasarim": true,
+ "diff_sonrasi_tasarim_notu": "30'luk küme Q-26 diff görüldükten sonra ortaya çıktı (78 − 51) ve tamamen 2. ve 3. tekrarın ortak seçimidir; 1. tekrar başka bir çekiliş olsaydı küme farklı olurdu (md. 131; denetim rapor_golge_kart.md B-4 (iii)).",
+ "dizge_notu": "`lemma` NFC; `envanter_anahtari` envanter anahtarının ham kopyası. Eşleştirme morph LEM'i NFC'ye çevrilerek `lemma` ile yapılır; `envanter_anahtari` eşleştirmede kullanılmaz.",
+ "fark_kumesi": [
+  {
+   "envanter_anahtari": "أَحْقاف",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "حقف"
+   ],
+   "lemma": "أَحْقاف",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "أَوْدِيَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "ودي"
+   ],
+   "lemma": "أَوْدِيَة",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "إِعْصار",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "عصر"
+   ],
+   "lemma": "إِعْصار",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "بَرَد",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "برد"
+   ],
+   "lemma": "بَرَد",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "بَرّ",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "برر"
+   ],
+   "lemma": "بَرّ",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "بَرْق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "برق"
+   ],
+   "lemma": "بَرْق",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "ثَرَى",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "ثري"
+   ],
+   "lemma": "ثَرَى",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "جُودِيّ",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "جود"
+   ],
+   "lemma": "جُودِيّ",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "رَعْد",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "رعد"
+   ],
+   "lemma": "رَعْد",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "رَواسِي",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "رسو"
+   ],
+   "lemma": "رَواسِي",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "ساحِل",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "سحل"
+   ],
+   "lemma": "ساحِل",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "سَيْل",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "سيل"
+   ],
+   "lemma": "سَيْل",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "شاطِئ",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "شطأ"
+   ],
+   "lemma": "شاطِئ",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "صاعِقَة",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "صعق"
+   ],
+   "lemma": "صاعِقَة",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "صَيِّب",
+   "envanter_anahtari_nfc_mi": false,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "صوب"
+   ],
+   "lemma": "صَيِّب",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "طَوْد",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "طود"
+   ],
+   "lemma": "طَوْد",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "طُوفان",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "طوف"
+   ],
+   "lemma": "طُوفان",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "عارِض",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "عرض"
+   ],
+   "lemma": "عارِض",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غَمام",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "غمم"
+   ],
+   "lemma": "غَمام",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "غَيْث",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "غيث"
+   ],
+   "lemma": "غَيْث",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "مَطَر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "مطر"
+   ],
+   "lemma": "مَطَر",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "مَوْج",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "موج"
+   ],
+   "lemma": "مَوْج",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "مُزْن",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "مزن"
+   ],
+   "lemma": "مُزْن",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "نَهَر",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "نهر"
+   ],
+   "lemma": "نَهَر",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "وابِل",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "وبل"
+   ],
+   "lemma": "وابِل",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "واد",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "ودي"
+   ],
+   "lemma": "واد",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "وادِي",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "ودي"
+   ],
+   "lemma": "وادِي",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "وَدْق",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "ودق"
+   ],
+   "lemma": "وَدْق",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "يَمّ",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "يمم"
+   ],
+   "lemma": "يَمّ",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  },
+  {
+   "envanter_anahtari": "يَنبُوع",
+   "envanter_anahtari_nfc_mi": true,
+   "kaynak": "Q-26 çoğunluk − gölge",
+   "kokler": [
+    "نبع"
+   ],
+   "lemma": "يَنبُوع",
+   "secen_tekrarlar": [
+    2,
+    3
+   ],
+   "secilme_payda": 3,
+   "secilme_sayisi": 2,
+   "sinif_cogunluk": "A1",
+   "sinif_tekrar": {
+    "2": "A1",
+    "3": "A1"
+   },
+   "tetikler": false
+  }
+ ],
+ "girdi_sha256": {
+  "k_tetik_listesi": {
+   "sha256": "9bc96018638e44a291eea5d3e4e2ab0f68c76de98b4c99c52daedcbddf640bc8",
+   "yol": "tablolar/okuma2/k_tetik_listesi.json"
+  },
+  "kok_envanteri": {
+   "sha256": "9c79c3ac89f9588667589b56d1d5d7fca3fccf7e0c958f91d138ad20cb9c2126",
+   "yol": "tablolar/kok_envanteri.json"
+  },
+  "q26_diff": {
+   "sha256": "073dc5244cfcd20cfb8a7d344b133e2af0a01acad93402a6d67b6e736d5c365a",
+   "yol": "ciktilar/kor/q26/diff.json"
+  }
+ },
+ "golge_cogunluk_disi": [
+  "حِجَج",
+  "رَجْفَة",
+  "مَطْلَع"
+ ],
+ "golge_notu": "Fark kümesi TETİKLEMEZ (tetikler: false). Okuyuculara, `kacirilan` sınama ajanına ve öteki kör rollere gitmez; okuma paketlerine girmez. Yalnız pilot sonrası gölge karşılaştırmasının ikincil kolunda sayılır.",
+ "karar": "md. 131",
+ "kullanici_sozu": "(c) 51 + fark kümesi 30",
+ "nfc_olmayan_envanter_anahtari": 1,
+ "sayimlar": {
+  "cogunluk_yalniz_ajan": 78,
+  "fark": 30,
+  "fark_secilme": {
+   "1": 0,
+   "2": 30,
+   "3": 0
+  },
+  "fark_sinif_cogunluk": {
+   "A1": 30,
+   "A2": 0,
+   "A3": 0,
+   "A4": 0
+  },
+  "golge": 51,
+  "golge_cogunluk_disi": 3,
+  "ortak_cogunluk_golge": 48
+ },
+ "siralama": "lemma alanına göre Python dizge sırası (NFC kod noktası).",
+ "surum": "1.0.0",
+ "tanim": "fark = diff toplu.cogunluk.yalniz_ajan (78; çoğunluk eşiği n > R/2, R = 3, diff'ten önce belirlenmişti) − k_tetik_listesi.json golge_liste (51); `lemma` (NFC) ile. İkincil kol; birincil gölge liste 51'dir (md. 131).",
+ "tur": "golge_fark30"
+}
