@@ -2116,3 +2116,15 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     `karsilastirma_denetim.py` bütünüyle pilottan önce donar (pilot Kozmik satırı, md. 101b); merkez kataloğu listesi şemayla donar (§6a, md. 95); pilot sonuçları pilottan önce donmuş sürümlerle,
     sonraki yeniden hesap "pilot sonrası sürüm — keşif"; §8'e "zaman" sütunu. Sınıflandırmayı denetçi yapar. (e) ve sınıflandırma tablosu matematikçi tarafından plan sonrası yazıldı (eğilim sahibi
     kendi seçeneğini yazdı; beyan kartta). Seçenekler (a) plan / (b) A+B önce / (c) hepsi önce / (d) ertele / **(e)**. Yönetici (e); matematikçi (e), ikinci (b).
+
+139. **K-A2c sûre sonu işleri (Seviye 3; Ek 4) — kullanıcı: "(a) Ayrı son çağrı".** Blok kayıtları SHA ile kilitlendikten sonra (okuyucu, tekrar) başına bir geçmişsiz sûre sonu çağrısı S
+    (toplam 6): girdi sûre sonu talimatı + paket metni (mushaf sırası) + o tekrarın kendi kilitli blok kayıtlarından gereken alanlar; öteki okuyucunun / tekrarın çıktısı verilmez; S blok kayıtlarını
+    değiştiremez. S'de uç Kat 3 birleştirmesi (md. 98a), `anlam_no` (md. 101a), `uzak_hafiza.jsonl` (S'den sonra, paket 2'den önce mühürlenir; md. 94c). `pasaj_siniri` blok çağrısında kalır.
+    S çıktıları sûre düzeyinde; pilotta blok kümeli aralık yok, yalnız betimleme. Seçenekler: **(a)** · (b) program önerir okuyucu onaylar (md. 132 yeniden açılır) · (c) son bloğa ekle · (d) ertele.
+    Yönetici (a); matematikçi (a).
+
+140. **P-A2 kayıt ayrıntıları (Seviye 2, toplu; Ek 5) — kullanıcı: "Hepsi (a)".** P-1: S alanlarında tekrar tutarlılığı "zincir kararlılığı" adıyla, birincil K tablosundan ayrı, nokta + sayı, bant yok ·
+    P-2: `govde_modelsiz_sha256` (gövdeden `model` anahtarı çıkarılarak; iki okuyucuda aynı; doğrulayıcı denetler); S için `sabit_kisim_sha256` (talimat + metin; üç tekrarda ve modelsiz olarak
+    iki okuyucuda aynı) + `girdi_kayit_sha` · P-3: `pasaj_siniri`'nin blok ilk ayetinde konma oranı öteki ayetlerle yan yana, okuyucu başına, betimleme · P-4: API'siz çıktı boyu provası en büyük
+    blokla (12 ayet; düşünme belirteçleri kestirilemez, Q-26'da %42–54); kestirim + Q-26 düşünme payı 16000'in %70'ini aşarsa blok boyu DEĞİŞMEZ, kullanıcıya dönülür · P-5: md. 97a "okuyucu başına
+    en çok 2" yenileme sınırı blok ve S çağrılarının toplamına uygulanır. Beklenen gönderilen-metin SHA tablosu Seviye 1 kayıt işi.
