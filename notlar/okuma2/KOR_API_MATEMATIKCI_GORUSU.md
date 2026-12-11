@@ -1,0 +1,11 @@
+# kor_api.py `--dogrulama-maks` — matematikçi yazılı görüşü (Mercek Oturum 28, 2026-12-11)
+
+Yönetici kaydı (matematikçi yanıtı aynen, kısaltmadan özet değil; temsilci T28-1 açılış yolu (i)).
+
+(1) Onarımı öneriyorum, itirazım yok. Varsayılan 500 eski gövdeyi bayt bayt koruyor; 2026-12-08 ve Q-26 SHA'ları yeniden üretildi (denetim). Kayda yalnız alan ekleniyor. Betik donmuş değil, eski SHA'ya bağlı donmuş bir manifest de yok. Seviye 1 "sonucu etkilemeyen araç onarımı" sınıfına uyuyor. md. 136 için yeterli, bir şartla: bu ölçüm "16000 kabul edildi mi" sorusunu yanıtlar (400 gelmedi mi), "16000 yeterli mi" sorusunu yanıtlamaz. Yeterlilik P-4 / pilotun işidir; kayıtta bu sınır açıkça yazılsın.
+
+(2) B2: Q-26 kayıtları opus için 16000 kanıtı olarak yeterli. yanit_t1–t3 kayıtlarında gonderilen_sha256 = e70518d9…, manifestte max_tokens 16000 ile beklenen gövdenin SHA'sı. Üç yanıt 200; durma end_turn, model_yanit claude-opus-5-5, thinking_tokens 5481 / 3825 / 4518. Sınırlar: Q-26 eski araç sürümüyle koşuldu (yeni alanlar yok); tarih farkı nedeniyle sağlayıcı tarafı değişikliği dışlanamaz. Opus için ikinci doğrulama zorunlu değil. Kayda: "A tarafı kanıtı: Q-26 gövde SHA'sı (16000), yeni sürümle yeniden sınanmadı."
+Tek koşu sorusu: aynı oturumda, aynı araç sürümüyle, aynı 4 soruyla art arda fable + opus komutlarını tek doğrulama koşusu saymak ölçüm açısından savunulabilir; ancak kota yorumu usul meselesidir (Seviye 3), karar kullanıcınındır. Eğilim: tek koşu sayılsın; opus komutu isteğe bağlı, önce fable.
+
+(3) Başarı ölçütü (B1'e ek): (a) 4 çağrının hepsinde durma = end_turn; refusal, max_tokens ya da boş metin yok. (b) model_yanit tam olarak "claude-fable-5-2". (c) dusunme_belirtec ve dusunme_blok_sayisi kaydedilir; null ise not edilir (P-4 düşünme payı B'ye aktarılamaz). (d) Kanarya / beklenen yanıtlar koşudan ÖNCE yazılır: bağlamda belge/bellek "yok"; sûre bildirildi mi "hayır"; ilk cümle "boş"; kanarya "hayır". (e) temperature yok (SHA eşitliği içerir). (f) 400 ve 404 ayrı kaydedilir (404 model adı / yetki; 400 parametre reddi); ikisi de (b)'yi düşürür.
+Başarı: B1 + (a)–(d) hepsi. Biri sağlanmazsa md. 136 (b) düşer, kart kullanıcıya döner; (c)'ye kendiliğinden geçilmez.

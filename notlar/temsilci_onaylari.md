@@ -68,3 +68,42 @@ Yalnız Seviye 1 işler. Yönetici her oturum başında bu dosyadaki son oturumu
 - **Şartlar:** (1) uzman önerisi — VAR. (2) denetçi GEÇER — VAR (engelleyici yok; N1–N5 notları). (3) itiraz — YOK. Ek şart (commit öncesi `sha256sum` iki tam değerle eşit) — yönetici sağladı.
 - **Notlar:** N1, N3 uygulanmadı (zorunlu değil). N2 (kaynak dizgesi) ve N4 (anahtar tabanı, bu commit'ten sonra) ayrı Seviye 1 işler. N5 YAPILACAKLAR'a: eşleştirme `lemma` alanıyla;
   GOLGE_KARSILASTIRMA_TASLAK.md §3.1 / §8 "envanter anahtarı" ifadesi kart öncesi netleştirilir. Gölge karşılaştırmasının tanımı bu onayın kapsamında değil (Seviye 3, ayrı kart).
+
+---
+
+## 2026-12-11 — Mercek Oturum 28
+
+### T28-1 — `kor_api.py` `--dogrulama-maks` onarımı (md. 136 doğrulaması için araç)
+
+**(1) İlk değerlendirme — bekliyor.** Şartlar: (1) uzman önerisi — YOKTU (öneren genel araç ajanı, ekip uzmanı değil; denetçinin seviye değerlendirmesi öneri yerine sayılmadı); (2) denetçi GEÇER — VAR
+(`notlar/denetim_okuma_sonu/rapor_kor_api_dogrulama_maks.md`); (3) itiraz — yok. Eksik şart nedeniyle "bekliyor"; açılış yolu (i) matematikçinin yazılı görüşü.
+
+**(2) Açıldı — onaylandı.**
+`temsilci onayı (md. 58c yetkisiyle) — betikler/kor/kor_api.py --dogrulama-maks onarımı (sha256 12bb59ae5042d23b8fd908fb124007e02da557fdf037f810ff7dd738575ffc34 → 763eb5183d74d9d5f988524967621e23b1e9f8df6c90a7131a7e00f481b5e3d0; not notlar/okuma2/KOR_API_DOGRULAMA_MAKS_DEGISIKLIK.md) — öneren: matematikci (notlar/okuma2/KOR_API_MATEMATIKCI_GORUSU.md), denetçi: GEÇER (rapor_kor_api_dogrulama_maks.md)`
+- **Sınıf:** sonucu etkilemeyen araç onarımı. Varsayılan 500 eski gövdeyi bayt bayt korur (2 model × 4 soru); 2026-12-08 ve Q-26 `gonderilen_sha256` değerleri yeniden üretildi; 16000'de fark kümesi = {max_tokens};
+  `oku` (Q-26 `e70518d9…`) ve `sure_tahmin` (`eada7831…`) gövdeleri değişmedi; kayda yalnız alan eklenir; betik donmuş değil, eski SHA'ya bağlı donmuş manifest yok.
+- **Ölçümün sınırı (matematikçi şartı):** 16000 doğrulaması "16000 kabul edildi mi (400 gelmedi mi)" sorusunu yanıtlar; "16000 yeterli mi" sorusunu yanıtlamaz. Yeterlilik P-4 provasının ve pilotun işidir (md. 140).
+- **A tarafı kanıtı (matematikçi B2):** Q-26 gövde SHA'sı (`e70518d9…`, max_tokens 16000), t1–t3 200 / end_turn / claude-opus-5-5; yeni araç sürümüyle yeniden sınanmadı; tarih farkı nedeniyle sağlayıcı tarafı değişikliği dışlanamaz.
+- **Bu onayın kapsamı DIŞINDA:** (a) matematikçi başarı ölçütü (3)(a)–(f) — md. 136 (b)'nin düşme koşulunu tanımlar → Seviye 2, koşudan önce kullanıcıya; (b) fable + opus komutlarının tek doğrulama
+  koşusu sayılması → kota yorumu, Seviye 3, kullanıcıya; (c) 16000 ile gerçek koşu → Seviye 3; (d) denetim B1 (komuta `--dogrulama-maks 16000 --cikti …` eklenmesi) → yöneticinin kayıt işi, koşudan önce zorunlu;
+  (e) B4 / B5 belge notları uygulanmadı (uygulanırsa SHA değişir → yeni denetim + ayrı kayıt); B3 hata kaydı yazan değişiklik istenirse ayrı araç onarımı.
+- **Commit şartı (denetim B6, şema denetimi E-2):** yalnız `betikler/kor/kor_api.py`, `notlar/okuma2/KOR_API_DOGRULAMA_MAKS_DEGISIKLIK.md`, `notlar/okuma2/KOR_API_MATEMATIKCI_GORUSU.md`, denetim raporu;
+  `git add -A` yok; commit sonrası `git show HEAD:betikler/kor/kor_api.py | sha256sum` = `763eb518…`; bu commit T28-2 şema commit'inden ÖNCE.
+- **Şartlar:** (1) uzman önerisi — VAR (matematikçi, yazılı, "öneriyorum, itirazım yok"). (2) denetçi GEÇER — VAR. (3) itiraz — YOK.
+
+### T28-2 — Okuma 2 şema taslağı 1.1.6 → 1.1.7a (DONDURULMADI): md. 135–140'ın metne işlenmesi + denetim Z-1 + belge notları
+`temsilci onayı (md. 58c yetkisiyle) — notlar/ONKAYIT_okuma2_sema_taslak.md 1.1.6 → 1.1.7a (sha256 3bf2d301f7170ba7054cfa2dddb20f2e90455017e018dd0306d302167570a539 → 1a38a4e2b7f88812ef8360b87deee031f5a37d0de609906ef06b958257bf897b), notlar/okuma2/PILOT_KRITIK_YOL.md (164e190455291a3d6c32cc0ca3ae6da15e1e1061149de73339621eb4d716d5a9 → d8c8375c89f37e74cd0ca1c8ccc2a2c3d1f7db1e92101b39a0d27b132c826ece), yeni notlar/okuma2/SEMA_117_DEGISIKLIK.md (eb37316e6408ade61c6cb8df2e218783cc09f43bf51d64563fc0d2ecee634bfc); DONDURULMADI — öneren: matematikci (SEMA_117_DEGISIKLIK.md, "Seviye 1 aday belge işi"), denetçi: GEÇER (notlar/denetim_okuma_sonu/rapor_sema_117.md: (A) 1.1.6 teyidi GEÇER; (B) 1.1.7 KALIR dar Z-1 → "Ek — 1.1.7a fark teyidi" GEÇER, E-1…E-3 hafif)`
+- **Sınıf:** diff ile doğrulanmış belge işi — kullanıcının verdiği kararların (md. 135–140) "Gereği"nin metne işlenmesi. Yeni karar yok, ölçüm yok, betik değişmedi. Altı kullanıcı sözü KARARLAR ile birebir (denetim B.1).
+- **Diff kanıtı:** HEAD → 1.1.7: 19 hunk, hepsi eşlemede; 1.1.7a → (eşlemedeki on değişiklik geri alınınca) 1.1.7 `6c33baf9…` bayt eşit; PILOT'ta tek ek fark §3 "Güncel yönlendirme".
+  §6 gölge bloğu bayt eşit (45 satır, 7738 bayt, `dfb1f5e4…`). NFC evet. `turkce_denetim.py` 0. `anahtar_denetim` farkı yalnız bilinen 2. satır (83827 / 83696; BOZUK 258 = 258).
+- **Z-1:** §12-16 açık madde (karar yok) + §2 sat. 59, §5 K-1 sat. 215, Y-3 sat. 275 atıfları.
+- **Onay, şunları KARAR olarak onaylamaz (açık kalır; dondurmadan önce kullanıcıya):** §12-10 "ikinci okuma" yorumu; §12-14 Ö-B8 "varsayılan okuma (karar değil)"; §8 matematikçi sınıflandırma önerisi; §6 Ö-B1 notu.
+- **Uygulanmayanlar:** §8 "denetçi sınıflandıracak" satırları ve denetçi B.5 / Ö-B5 / Ö-B6 önerisi (aşağıdaki seviye notu); Ö-A1, Ö-A2, Ö-B2, Ö-B4, E-1, E-3.
+- **Emsal notu:** 1.1.2–1.1.6 işlemeleri için bu dosyada temsilci kaydı yok (denetimli yönetici commit'leri). En yakın emsal T25-2 ve T27-2.
+- **Şartlar:** (1) uzman önerisi — VAR (matematikçi). (2) denetçi GEÇER — VAR. (3) itiraz — YOK.
+
+### T28 seviye notları (onay değil; kayıt)
+- **Denetçi B.5 sınıflandırmasının §8 / PILOT §2'ye işlenmesi → Seviye 2 (toplu kart olabilir); 8c tek tek Seviye 2; satır 15 (altın isabeti, şart 2) Seviye 3.** md. 138 Seviye 3 usul kararı; B.5 satır böler,
+  §8'e beş yeni satır ve plan A'ya ekleme getirir; öneren denetçi olduğundan bağımsız GEÇER sağlanamaz. Kart öncesi matematikçinin yazılı uyum görüşü.
+- **Şema §5 "≥ 40 enjeksiyon, 9 tür eşit" → "11 tür, tür başına ≥ 4 (en az 44)" → Seviye 1 (sayı eşitleme).** Henüz yapılmadı.
+- **`rapor_golge_kart.md` §6 O-1 "kullanıcıya sorulmaz" sınıflamasının denetçi tarafından geri çekilmesi (rapor_ka4_ka5_ka6_kart.md B-12) → Seviye 1 defter kaydı** (yükseltme yönünde). `rapor_golge_kart.md` değiştirilmez. Sonucu olan K-A5b kartı Seviye 3, kullanıcıya.

@@ -54,15 +54,25 @@ def cagir(model, mesajlar, sistem=None, maks=2000):
     except urllib.error.HTTPError as h:
         sys.exit(f"API hatası {h.code}: {h.read().decode('utf-8', 'replace')[:500]}")
     metin = "".join(p.get("text", "") for p in yanit.get("content", []) if p.get("type") == "text")
+    turler = [p.get("type") for p in yanit.get("content", [])]
+    # Eklenen alanlar (md. 136 doğrulaması; eski alanlar değişmedi): gönderilen max_tokens,
+    # içerik blok türleri, düşünme blok sayısı (thinking + redacted_thinking), düşünme belirteci
+    # (usage.output_tokens_details.thinking_tokens; Q-26'da blok yokken de bu alanda geldi; yoksa None).
+    kul = yanit.get("usage") or {}
     return {"gonderilen_sha256": sha(veri), "istek_no": istek_no, "model_yanit": yanit.get("model"),
-            "durma": yanit.get("stop_reason"), "kullanim": yanit.get("usage"), "metin": metin}
+            "durma": yanit.get("stop_reason"), "kullanim": yanit.get("usage"), "metin": metin,
+            "max_tokens_gonderilen": maks, "icerik_turleri": turler,
+            "dusunme_blok_sayisi": sum(t in ("thinking", "redacted_thinking") for t in turler),
+            "dusunme_belirtec": (kul.get("output_tokens_details") or {}).get("thinking_tokens")}
 
 
 def dogrulama(a):
     kayit = {"tur": "ortam_dogrulama", "zaman_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-             "model_istenen": a.model, "sistem_istemi": None, "yanitlar": []}
+             "model_istenen": a.model, "sistem_istemi": None, "yanitlar": [],
+             "dogrulama_maks": a.dogrulama_maks}
     for s in DOGRULAMA_SORULARI:  # her soru ayrı, geçmişsiz çağrı
-        r = cagir(a.model, [{"role": "user", "content": s}], maks=500)
+        # varsayılan 500 = eski sabit (Q-26 / 2026-12-08 kayıtları yeniden üretilebilir); md. 136 sınaması: 16000
+        r = cagir(a.model, [{"role": "user", "content": s}], maks=a.dogrulama_maks)
         kayit["yanitlar"].append({"soru": s, **r})
         print(f"\nS: {s}\nC: {r['metin']}")
     yaz(a.cikti, kayit)
@@ -161,6 +171,8 @@ if __name__ == "__main__":
     p.add_argument("--talimat")
     p.add_argument("--paket")
     p.add_argument("--maks", type=int, default=16000)
+    p.add_argument("--dogrulama-maks", type=int, default=500,
+                   help="dogrulama: her çağrıda max_tokens (varsayılan 500 = eski sabit; md. 136 sınaması için 16000)")
     p.add_argument("--ozet", help="sure_tahmin: kural özeti PAKET sürümü (iç sürüm değil)")
     p.add_argument("--tekrar", type=int, default=3, help="sure_tahmin: geçmişsiz tekrar sayısı (Q-31 kararı bekliyor; öneri 3)")
     p.add_argument("--hedef", type=int, default=37, help="puanla: hedef sûre (yalnız yerel puanlama)")
