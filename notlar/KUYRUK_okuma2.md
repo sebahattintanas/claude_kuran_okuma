@@ -373,7 +373,7 @@ Betikteki "(v0.1 seçimi)" değerleri karar değildir; kullanıcı yanıtına ka
 - **Sade:** Tarih, siyer ve önceki kutsal metinlerle karşılaştırmayı yapalım mı? Yapacaksak, okuyucular kör okumayı bitirdikten sonra, ayrı bir dosyada.
 - **Örnek (30:2–3):** غُلِبَتِ ٱلرُّومُ ۝ فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ — "Rumlar yenildi, yakın bir yerde. Onlar bu yenilgilerinden sonra galip gelecekler." (Diyanet meali yaklaşık; tarih eşlemesi kıraat bayrağından önce yapılmaz.)
 
-## Q-54 — Şema §5'e dış bağlam yasak desenleri · Seviye 2 (şema tanımı; şema dondurmadan ÖNCE) · tur 7 denetçi D1, dilbilimci-1, metin tarihçi T7-2
+## Q-54 — Şema §5'e dış bağlam yasak desenleri · Seviye 2 (şema tanımı; şema dondurmadan ÖNCE) · tur 7 denetçi D1, dilbilimci-1, metin tarihçi T7-2 · **KARAR: md. 142 (kullanıcı: "2:a")**
 - (a) Ekle: Mekkî / Medenî etiketi, nüzul sıra no, olay adı (Bedir, Uhud, Hendek, Hudeybiye…), hicrî / mîlâdî yıl okuyucu çıktısında yasak desen; sızıntı enjeksiyonuna 12. tür "dış bağlam dizgesi"; ayrı dış bağlam kanaryası · (b) yalnız yasak desen (enjeksiyon / kanarya yok) · (c) ekleme
 - **Yönetici eğilimi:** (a). Q-53'ten bağımsız: kol açılmasa da kör okuyucunun siyer bilgisini çıktıya taşıyıp taşımadığını ölçer.
 - **Sade:** Kör okuyucu "bu ayet Bedir'de indi" gibi dış bilgi yazarsa bunu yakalayacak süzgeç.

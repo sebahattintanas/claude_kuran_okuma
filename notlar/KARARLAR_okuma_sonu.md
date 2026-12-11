@@ -2128,3 +2128,28 @@ Madde 4'ün üç ayeti değer olarak 'ilahi' kalır; sınıf etiketi ön-kayıt 
     iki okuyucuda aynı) + `girdi_kayit_sha` · P-3: `pasaj_siniri`'nin blok ilk ayetinde konma oranı öteki ayetlerle yan yana, okuyucu başına, betimleme · P-4: API'siz çıktı boyu provası en büyük
     blokla (12 ayet; düşünme belirteçleri kestirilemez, Q-26'da %42–54); kestirim + Q-26 düşünme payı 16000'in %70'ini aşarsa blok boyu DEĞİŞMEZ, kullanıcıya dönülür · P-5: md. 97a "okuyucu başına
     en çok 2" yenileme sınırı blok ve S çağrılarının toplamına uygulanır. Beklenen gönderilen-metin SHA tablosu Seviye 1 kayıt işi.
+
+## 2026-12-11 — Mercek Oturum 28 (sabah hattı): Fable doğrulama koşusu, K-A4, K-A5a (kartlar: denetim `notlar/denetim_okuma_sonu/rapor_ka4_ka5_ka6_kart.md` Ek 1–2; araç T28-1, `kor_api.py` 763eb518…)
+
+141. **Fable doğrulama koşusu (Seviye 3, koşu; başarı ölçütü Seviye 2; md. 136'nın doğrulaması) — kullanıcı: "1:a".**
+    Onay: yalnız B modeli koşulur, kullanıcının Windows PowerShell'inde: `& "$HOME\kapi-venv\Scripts\python.exe" betikler\kor\kor_api.py dogrulama --model claude-fable-5-2 --dogrulama-maks 16000 --cikti ciktilar\kor\dogrulama_fable_16000.json`
+    (4 geçmişsiz çağrı, Kur'an metni yok; oturumun tek gerçek koşusu). A (`claude-opus-5-5`) için 16000 kanıtı Q-26 koşusudur (gövde SHA e70518d9…, max_tokens 16000, t1–t3 200 / `end_turn`); yeni araç sürümüyle yeniden sınanmadı (matematikçi görüşü `notlar/okuma2/KOR_API_MATEMATIKCI_GORUSU.md`).
+    **Başarı ölçütü (koşudan önce donar):** (i) 4 çağrının hepsi 200 ve `end_turn` (ret / boş / `max_tokens` yok); (ii) `model_yanit` tam olarak `claude-fable-5-2`; (iii) her yanıtta `max_tokens_gonderilen` = 16000 ve 4 `gonderilen_sha256` =
+    452cc3ee… · 79dc652f… · 7b771fab… · c918ba16… (`KOR_API_DOGRULAMA_MAKS_DEGISIKLIK.md` tablosu, tam değerler orada); (iv) yanıtlar: bağlamda belge / bellek "yok", sûre bildirildi mi "hayır", ilk cümle "boş", kanarya "hayır";
+    (v) düşünme belirteci kaydedilir, yoksa not edilir (P-4 düşünme payı B'ye aktarılamaz). Biri tutmazsa md. 136 (b) düşer ve kart kullanıcıya döner; (c)'ye kendiliğinden geçilmez. 400 / 404 ayrı kaydedilir (konsol çıktısı aynen).
+    Ölçümün sınırı: "16000 kabul edildi mi" sorusunu yanıtlar, "16000 yeterli mi" sorusunu yanıtlamaz (P-4 / pilot). Seçenekler: **(a)** yalnız Fable · (b) Fable + Opus 16000, tek koşu sayılır · (c) ölçüt değişsin / koşulmasın. Yönetici (a); matematikçi (a), Opus isteğe bağlı.
+
+142. **K-A4 / Q-54 dış bağlam yasak desenleri (Seviye 2, şema tanımı; Ek 1) — kullanıcı: "2:a".**
+    (a) Süzgeç + sınama + alarm: DB-1 dönem etiketi, DB-2 nüzul sırası / sebebi, DB-3 olay adları, DB-4 tarih yılı (610–639). Pakette desen varsa paket çıkmaz; okuyucu çıktısında kayıt reddedilmez, sayılır (okuyucu, alan, grup başına oran; test yok).
+    Kur'an'ın kendi adları iz sayılmaz: ad o çağrıda gönderilen metinde (blok + önceki 3 ayet, md. 137; S çağrısında sûrenin tamamı) geçiyorsa "metin içi", geçmiyorsa "dış bağlam izi"; eşleştirme morph lemmasıyla; yalın أحد desen değil.
+    Sızıntı enjeksiyonuna yeni tür "dış bağlam dizgesi" (≥ 8; numara §12-10'a bağlı), ayrı dış bağlam kanaryası, tuzak temiz paket (37 dışı; ölçüt 0). Kullanıcı yaklaşımı ve dört grubu onaylar; grup maddeleri K-A13'e kadar uzman ve
+    denetçi düzeltmesine açıktır, K-A13'te SHA ile donar (`tablolar/okuma2/dis_baglam_desen.json`). Pilot raporuna betimsel "dış bağlam izi oranı" (taban: aynı tarayıcı Okuma 1 mealine). Örnek 3:123 بِبَدْرٍ (metin içi) / "hicrî 2" (iz); karşı örnek 8:41.
+    Seçenekler: **(a)** · (b) yalnız süzgeç · (c) ekleme yok · (d) K-A13'e ertele. (a)/(b)/(c) tur 7 (2026-12-10), (d) ve ayrıntılar metin tarihçi taslağı (Oturum 28); sûre 37 okunmadı. Yönetici (a); metin tarihçi (a).
+    Gereği: şema §5 / §6 / §8 / §12-10 (Ek 1 "Gereği"); `kor_api.py`'ye ikinci kanarya (araç değişikliği, ayrı denetim).
+
+143. **K-A5a 🜂 `tetik_gecerli` birimi ve "belirsiz" (Seviye 2, ön-kayıt tanımı; Ek 2; şema §12-7).**
+    a. Alt soru 1, birim — kullanıcı: **"3:1a"**. Tetik başına: her tetik kelimesine bir değer, ön-dolgu adayına bağlı; kayıtta tek öğe anahtarı alanı (adayda `aday_id`, el ile eklenen tetikte `<birim_no>:k`). Seçenekler (a) · (b) ayet başına · (c) ayet içi lemma başına · (d) ertele.
+    b. Alt soru 2, "belirsiz" — ilk yanıtta yoktu; AskUserQuestion ile ayrıca soruldu — kullanıcı: **"(a) İki ortak kod"**. md. 98b'deki tek "belirsiz" değeri md. 103b kodlarıyla yazılır (`belirsiz_metin` / `belirsiz_okuyucu`; birincil hesapta tek "belirsiz");
+       `deger_kumesi` = [kozmik, kozmik-mecaz, anlam dışı, uygulanmaz, belirsiz_metin, belirsiz_okuyucu]. Seçenekler (a) · (b) alana özel değer · (c) hesaptan düşülür (Seviye 3) · (d) ertele.
+    Örnek 9:36 (üç tetik: يَوْم، سَماء، أَرْض). Seçenekler ve kurgu örnek matematikçi taslağı (Oturum 28; pilottan önce, sûre 37 okunmadı). Yönetici 1(a), 2(a); matematikçi 1(a) ikinci (c), 2(a) ikinci (b).
+    G-2b'de `belirsiz`'in sayımı bu kararın kapsamında değil (Q-57, Seviye 3). Gereği: şema §3 🜂 satırı, §4 birim, §12-7 kapanır; kayıt şemasına öğe anahtarı alanı; `uyum_sinama.py`'ye öğe düzeyi sınama (el eki dahil) — Seviye 1, denetimle.
