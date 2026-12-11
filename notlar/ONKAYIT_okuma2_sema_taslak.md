@@ -1,7 +1,7 @@
 # ÖN-KAYIT TASLAĞI — Okuma 2 kayıt şeması (Evre 1)
 
-**Durum: TASLAK 1.1.6 — DONDURULMADI; md. 92–105, 125, 128, 131, 132, 133 ve 134 işlendi; Q-27 kapandı (md. 132); dondurma Seviye 3.** 2026-12-09 (1.0: 2026-12-08; 1.1.6: 2026-12-11, md. 128 (Q-45–Q-47) metne işlendi + denetim `notlar/denetim_okuma_sonu/rapor_sema_115_uyum_v02.md` §5, H-a…H-g; 1.1.5: 2026-12-11, denetim `notlar/denetim_okuma_sonu/rapor_sema_114.md` Z-1…Z-4, H-1…H-9 + md. 133 (Q-49) + md. 134 (Q-48); 1.1.4: 2026-12-11, md. 131 işleniş teyidi K-1 / K-2 + md. 132 Q-27 (a1); 1.1.3: 2026-12-11, md. 131 gölge karşılaştırması §6; 1.1.1: denetim `notlar/denetim_okuma_sonu/rapor_okuma2_taslak11.md` Z-1…Z-4, Ö-1…Ö-10). 0.4 (e5e5f67) + denetçi son kontrolü (`okuma2_tur5/denetci_son.md` = DNs: "1.0'a hazır, kararlar beklenir"). Önceki: denetçi yeniden denetimi (`okuma2_tur4/denetci_yeniden.md` = DNy), tur 5 (DN5, KR5, DB5). Bağlayıcı: md. 83–89, 92–105, 125–128, 130–134 (md. 106–124 ve 129 kripto hattı, bu şemaya bağlı değil).
-Kullanıcı kararları (md. 92–105, 125, 128, 131–134) metne işlendi; her değişen cümlenin sonunda "(md. N)" atfı vardır. Q-27 md. 132 ile kapandı (kullanıcı: "(a1) Karşıtlık + gök/yer"; 1.1.4). Şemayı etkileyen açık kuyruk maddeleri (ör. Q-37, Q-50, Q-51, Q-54, Q-57; Q-48 / Q-49 md. 134 / 133 ile kapandı) `notlar/KUYRUK_okuma2.md`'de. İşlemesi tek anlamlı olmayan yerler §12'dedir. Kartlarda olmayan her şey "(yönetici önerisi)" etiketlidir.
+**Durum: TASLAK 1.1.7 — DONDURULMADI; md. 92–105, 125, 128, 131, 132, 133, 134, 135, 136, 137, 138, 139 ve 140 işlendi; Q-27 kapandı (md. 132); Q-50 kapandı (md. 135); dondurma Seviye 3.** 2026-12-09 (1.0: 2026-12-08; 1.1.7: 2026-12-11, Mercek Oturum 28, md. 135 (Q-50), 136 (K-A2a), 137 (K-A2b), 138 (K-A3), 139 (K-A2c) ve 140 (P-A2) metne işlendi, eşleme `notlar/okuma2/SEMA_117_DEGISIKLIK.md`; 1.1.6: 2026-12-11, md. 128 (Q-45–Q-47) metne işlendi + denetim `notlar/denetim_okuma_sonu/rapor_sema_115_uyum_v02.md` §5, H-a…H-g; 1.1.5: 2026-12-11, denetim `notlar/denetim_okuma_sonu/rapor_sema_114.md` Z-1…Z-4, H-1…H-9 + md. 133 (Q-49) + md. 134 (Q-48); 1.1.4: 2026-12-11, md. 131 işleniş teyidi K-1 / K-2 + md. 132 Q-27 (a1); 1.1.3: 2026-12-11, md. 131 gölge karşılaştırması §6; 1.1.1: denetim `notlar/denetim_okuma_sonu/rapor_okuma2_taslak11.md` Z-1…Z-4, Ö-1…Ö-10). 0.4 (e5e5f67) + denetçi son kontrolü (`okuma2_tur5/denetci_son.md` = DNs: "1.0'a hazır, kararlar beklenir"). Önceki: denetçi yeniden denetimi (`okuma2_tur4/denetci_yeniden.md` = DNy), tur 5 (DN5, KR5, DB5). Bağlayıcı: md. 83–89, 92–105, 125–128, 130–140 (md. 106–124 ve 129 kripto hattı, bu şemaya bağlı değil; md. 135–140: 1.1.7).
+Kullanıcı kararları (md. 92–105, 125, 128, 131–140) metne işlendi; her değişen cümlenin sonunda "(md. N)" atfı vardır. Q-27 md. 132 ile kapandı (kullanıcı: "(a1) Karşıtlık + gök/yer"; 1.1.4). Şemayı etkileyen açık kuyruk maddeleri (ör. Q-37, Q-51, Q-54, Q-57; Q-48 / Q-49 md. 134 / 133 ile, Q-50 md. 135 ile kapandı) `notlar/KUYRUK_okuma2.md`'de. İşlemesi tek anlamlı olmayan yerler §12'dedir. Kartlarda olmayan her şey "(yönetici önerisi)" etiketlidir.
 Kaynak kısaltmaları (`notlar/ekip_masasi/okuma2_tur{2,3}/`): DB = dilbilimci, KR = kriptolog, MA = matematikçi, KZ = kozmolog, MT = metin tarihçi,
 KD = korpus dilbilimci, DN = denetçi; rakam tur no (`okuma2_tur{2,3,4,5}/`; DB3 §2 = dilbilimci tur 3, bölüm 2).
 
@@ -17,7 +17,11 @@ Seçilmedi: (a) etiketli dış araç birincil filtrede kalır · (c) birincil fi
 
 ## 1. Birimler, kimlikler, dosyalar (K-2 çözümü)
 - **Opak kimlik:** `birim_no` tohumlu rastgele (ör. 6 hex), sırasız; okuma sırasını yalnız girdi dosyasındaki satır dizilimi taşır (MT3 §2.2; KD3 §5.1; DN3 C-2).
-  Token adresi okuyucu tarafında `<birim_no>:k`, segment `<birim_no>:k:p` (KD3 §5.1; DB3 §1, §4.1). Okuyucunun yazdığı ya da gördüğü hiçbir alan
+  Token adresi okuyucu tarafında `<birim_no>:k`, segment `<birim_no>:k:p` (KD3 §5.1; DB3 §1, §4.1). **k = morph kelime numarası:** girdi betiği `metin.jsonl`'a metnin yanında
+  numaralı kelime dizisi koyar (yüzey ana koldan, numara morph'tan; vakıf işareti numara almaz, önceki kelimeye iliştirilir; morph'un tek saydığı iki parçalı tek yer tek
+  kayıttır); okuyucu numarayı saymaz, okur; k sûre / ayet adresi değildir, md. 93a ile çelişmez; dizinin biçimi girdi betiği yazılırken sabitlenir (kart Ek 1, denetim
+  `rapor_q50_q52_kart.md`). Q-50'de kullanıcı: "(c) Hazır numaralı liste" (md. 135). Seçilmedi: (a) morph numarası, talimatla · (b) durak işareti hariç harf içeren parça (md. 135).
+  Okuyucunun yazdığı ya da gördüğü hiçbir alan
   `s:a` / `s:a:k` taşımaz (DN3 K-2). `kayit_id` okuma sırasında `birim_no` ile kurulur (KD3 §5.1).
 - **Okuyucu kaydı:** `okuma2/kayit/<okuyucu>/<paket_id>.jsonl`; `paket_id` opak, dosya adında sûre yok. Birim başına bir satır; katmanlar alt nesne
   (`metin{}`, `dil{}`, `kavram{}`, `anlati{}`, `mercek{}`); satır donduktan sonra değişmez (KD3 §4).
@@ -39,8 +43,21 @@ Tekleştirmeler (KD3 §3): kriptoloğun `kaynak` → `uretim`; boole `belirsiz` 
 **tek yeri metin katmanı**. **T / E / K kod kitabı girişinde** (madde 11) üç sütunla: `yontem_sinif`, `icerik_sinif`, `deger_sinif` (değer düzeyinde K için
 tablo, ör. `konusan: Allah`); her alan girişinde ayrıca `tasinabilirlik` (md. 95; kuyruk Q-16, KD4 §10-4). Satır yalnız `kodkitabi_surum` taşır; doğrulayıcı her alanın girişte sınıfı olduğunu denetler (KD4 §10-4).
 **Kör API çağrısı başına kayıt alanları** (Q-31, matematikçi önerisi olduğu gibi; md. 97a; kuyruk Q-31, MQ31): `tekrar_no`, `okuyucu`, `istek_no`, `gonderilen_sha256`,
-`yanit_sha256`, `model_yanit`, `zaman_utc`, `durma`, `kullanim`; aynı okuyucunun tekrarlarında `gonderilen_sha256` aynı (doğrulayıcı denetler); çağrı sırası tohumla karıştırılır;
-`durma ≠ end_turn` geçersiz ama kayıtta, yenisi yapılır, okuyucu başına en çok 2 (md. 97a; MQ31).
+`yanit_sha256`, `model_yanit`, `zaman_utc`, `durma`, `kullanim`, `govde_modelsiz_sha256` (md. 136; md. 140 P-2); aynı (okuyucu, blok) için tekrarlarda `gonderilen_sha256` aynı (doğrulayıcı denetler; md. 137); çağrı sırası tohumla karıştırılır;
+`durma ≠ end_turn` geçersiz ama kayıtta, yenisi yapılır, okuyucu başına en çok 2 (md. 97a; MQ31); bu sınır blok ve S çağrılarının toplamına uygulanır (md. 140 P-5).
+**Okuyucular arası gövde** (K-A2a'da kullanıcı: "(b) Farklı model"; md. 136): A ile B aynı talimat, aynı paket, aynı rol kartıyla çağrılır; gövde iki okuyucuda yalnız `model`
+alanında farklıdır; `govde_modelsiz_sha256` (gövdeden `model` anahtarı çıkarılarak) iki okuyucuda aynıdır, doğrulayıcı denetler (md. 136; md. 140 P-2). Model ataması §6'da.
+**Blok çağrısı** (K-A2b'de kullanıcı: "(ii) Blok + önceki 3 ayet"; md. 137): her (okuyucu, tekrar, blok) ayrı, geçmişsiz çağrıdır; önceki blok çıktısı verilmez; bloğun önündeki
+3 ayet kendi `birim_no`'larıyla "bağlam — kodlanmaz" işaretiyle salt okur verilir (1. blokta bağlam yok); doğrulayıcı bağlam `birim_no`'suna kayıt 0 denetler; blok sınırları
+MA2 §B (18 blok, son blok 12 ayet) değişmez (md. 137). Seçilmedi: (i) yalnız blok · (iii) tüm sûre · (iv) zincirli · (d) ertele (md. 137).
+**Sûre sonu çağrısı S** (K-A2c'de kullanıcı: "(a) Ayrı son çağrı"; md. 139): blok kayıtları SHA ile kilitlendikten sonra (okuyucu, tekrar) başına bir geçmişsiz çağrı (toplam 6);
+girdi sûre sonu talimatı + paket metni (mushaf sırası) + o tekrarın kendi kilitli blok kayıtlarından gereken alanlar; öteki okuyucunun / tekrarın çıktısı verilmez; S blok kayıtlarını
+değiştiremez (md. 139). S'de uç Kat 3 birleştirmesi (md. 98a), `anlam_no` (md. 101a) ve `uzak_hafiza.jsonl` (S'den sonra, paket 2'den önce mühürlenir; md. 94c) yapılır;
+`pasaj_siniri` blok çağrısında kalır (md. 139). S için kayıt alanları: `sabit_kisim_sha256` (talimat + metin; üç tekrarda ve modelsiz olarak iki okuyucuda aynı) + `girdi_kayit_sha`
+(md. 140 P-2); S'de `gonderilen_sha256` tekrarlar arasında aynı olmak zorunda değildir, çünkü girdi o tekrarın kendi kayıtlarını taşır (kart Ek 4, bilinmesi gereken 2; md. 139 metninde yok; §12-14).
+Seçilmedi: (b) program önerir, okuyucu onaylar (md. 132 yeniden açılırdı) · (c) son bloğa ekle · (d) ertele (md. 139).
+S girdisinin körlük denetimi (izin listesi, yasak desen, enjeksiyon; betik yazımlı / sonradan doldurulan alanlar; kilit → S → mekanik betik sırası) açık: §12-16 (denetim `rapor_sema_117.md` Z-1).
+Beklenen gönderilen-metin SHA tablosu (her (okuyucu, blok) için, koşudan önce donar — kart Ek 2 bilinmesi gereken 5; md. 140 metninde yok) Seviye 1 kayıt işidir (md. 140).
 Q-16'da kullanıcı: "İkisi de (a)" — her alana `tasinabilirlik`; kavram ve uç alanlarına `yontem_sinif` + `icerik_sinif` (kod kitabında üç sütun, `deger_sinif` dahil;
 satır yalnız `kodkitabi_surum` taşır; `kuram_kaynagi` {`metin_ici`, `dis_arac`}) (md. 95). Seçilmedi: (b) alan düzeyinde tek etiket · (c) etiket kontrol aşamasında (md. 95).
 (Sütun sayısı 1.1.1'de "üç sütun" olarak düzeltildi; §12-2 kapandı — Ö-1.)
@@ -57,7 +74,7 @@ hiçbir analizde `yok` sayılmaz · `add_farki` `bilinmiyor` (dış kaynak karar
 `tahmin_adres` isteğe bağlı (KR4 §10-3) · `tahmin_adres` · `tanima_dogru` (sonradan). Kontrol turunda ayrıca `kaynak_tahmini` {kuran, kuran_disi, emin_degil} (KD3 §1).
 Kıraat farkı olan tokenda lemma çapası Hafs tabanıdır; farklı okuyuş yalnız `dilbilim_notu`nda (MT3 §1). Kayda not: "i'râb Hafs okuyuşuna göre" (MT2 C).
 
-**Dil** (DB2 A, DB3). Kelime `<birim_no>:k`, lemma / kavram / gönderge segment `:p` · `morph_suphe` · `irab_islev` · `karsilik` + `karsilik_kaynak` · `meal`,
+**Dil** (DB2 A, DB3). Kelime `<birim_no>:k` (k `metin.jsonl`'daki numaralı kelime dizisinden okunur, morph numarasıdır; §1; md. 135), lemma / kavram / gönderge segment `:p` · `morph_suphe` · `irab_islev` · `karsilik` + `karsilik_kaynak` · `meal`,
 `meal_surum`, `meal_hiza` · `gonderge {zamir, hedef | metin_disi | belirsiz}` (DB3 §1) · **`baglac_islev`** {zaman sırası, anlatım-rütbe sırası, belirsiz};
 kapı: yalnız iki 🜂 tetik lemması arasındaki و / فَ / ثُمَّ / بَعْدَ ذَٰلِكَ (KZ3 §2); kod kitabı ve karar ağacı dilbilimcinin, بَعْدَ zarf olarak ayrı değer (DB3 §1)
 · `kiraat_dil_notu` {yok, ses / imlâ, sarf, i'râb, lemma / kök} (sonradan; ek tur yalnız son ikisinde; DB3 §1, §4.8) · `lemma_oto` yer tutucu, CAMeL onayına dek
@@ -66,7 +83,7 @@ kapı: yalnız iki 🜂 tetik lemması arasındaki و / فَ / ثُمَّ / بَ
 
 **Kavram** (DB2 B, DB3, MA3 §1). Kimlik = morph lemması (NFC, `LEM:`), envanter morph SHA'sıyla kapalı; Q-1'de kullanıcı: "(a) Lemma + anlam_no" — lemma çapalı kapalı evren,
 her içerik tokenı otomatik kodlanır, adres segment düzeyinde (md. 94a). **Birincil analiz birimi lemma**; `anlam_no`
-yalnız ikincil kol; açılış kuralı donar: her anlam ≥ 2 tanık ayet, en az biri ayet içi işaretli (B3 kalıbı ya da i'râb farkı), karar sûre sonunda, gerekçe + SHA
+yalnız ikincil kol; açılış kuralı donar: her anlam ≥ 2 tanık ayet, en az biri ayet içi işaretli (B3 kalıbı ya da i'râb farkı), karar sûre sonunda (sûre sonu çağrısı S'de; §2; md. 139), gerekçe + SHA
 zinciri; açılan anlam sayısı betikle raporlanır (MA3 §1); Q-23'te kullanıcı: "(a) ≥ 2 tanık ayet" (md. 101a). **رَبّ (Rab)'de `anlam_no` yok;** tek yer `rab_gonderge` (DB3 §3). Çok sözcüklü `ifade`: betik izafet
 ve sıfat tamlaması adayı çıkarır, okuyucu onaylar (md. 132 sonrası: bkz. aşağı — aday gizli, "onay" okuma sonrası eşlemedir); kimlik sıralı lemma demeti (DB3 §1). **`ifade` adayı gizli:** `gizli/ondolgu_gizli.jsonl`'da (`katman: ifade`), md. 132 (a1)
 katman kümesinde yok (yönetici önerisi; şema dondurma kartında teyit); teyit edilirse okuyucu `ifade`'yi el ile yazar (`el_ek`), "onay" okuma sonrası eşlemedir (§12-5). `islev` **9 değer** (`karsit` çıkar): `tanimlanan`, `tanimlayan`,
@@ -78,7 +95,7 @@ katman kümesinde yok (yönetici önerisi; şema dondurma kartında teyit); teyi
 paket 2; lemma kümesi okuyucudan bağımsız (pilotta B3 kalıp tetiği almış içerik lemmaları; iki okuyucuya aynı paket) (md. 94c; ayrıntı §5). K-NEFY'deki لَٰكِنَّ hem tanım kenarı hem uç `duzeltme` doğurabilir; çifte yazım değil (DB3 §2).
 
 **Anlatı** (KR2 A, KR3). `konusan`, `muhatap`, `hitap_bicimi` (md. 72 açık kural), `alinti_derinlik`, `kip` (çok etiketli), `sahne`, `aktor_rol`, `rab_gonderge`,
-`pasaj_siniri` (blok sonunda donar). Birim söz birimi (kelime aralığı); ayet özeti betikle. Yeni: **`cevap_araligi`** (token aralığı | `hazf`; kapı: `kip ∋ yemin`
+`pasaj_siniri` (blok sonunda donar; blok çağrısında yazılır, S değiştiremez; md. 139). Birim söz birimi (kelime aralığı); ayet özeti betikle. Yeni: **`cevap_araligi`** (token aralığı | `hazf`; kapı: `kip ∋ yemin`
 ya da K-SORU; KR3 §1). Kur'an'a özgü değerler için `ust_kod` eşlemesi (ör. Allah → anlatıcı-tanrı; KD3 §5.5); `konusan: Allah` K sınıfı, kontrolde `uygulanmaz` (KR3 §4.5).
 
 **Uç** (KR2 B, KR3, DB3). Q-2'de kullanıcı: "(a) Yalnız işaret kalıpları" — yalnız karşıtlık işaret kalıpları listesi donar (sözdizimsel; zıtlık sözlüğü yok;
@@ -89,7 +106,7 @@ zıtlığı okuyucu onaylar → `tibak` el. Alt tür **`tibak_selb`**: aynı lem
 `kutup_a/b` {token aralığı, lemma, `olumsuz`}, `pencere` **ayet anında {ayet, ±3}** (N = 3 onaylı; sûre sınırında kesilir, kesilen pencere bayraklanır; MA4 §2), `pasaj` değerini **blok sonunda betik** yazar (KR3 §4.4), `iliski` kapalı
 {karsit, derece, gecis, ara} + üç eksik değer, `diger` yalnız pilotta (KR3 §1), `yon`, `ara_ogesi`, `uretim` {kural_onay, el_ek}. Kutup adı metindeki lemmadır.
 Kat 3 uç grafı betikle; okuyucu yalnız aynı kutbu birleştirir, kayıt `uc_birlestirme.jsonl` (KR2 B; KD4). Kayıt zamanı: Q-10'da kullanıcı: "(a) Ayette, kural + onay" —
-ayette kural işaret gösterir, okuyucu onaylar; sûre sonunda yalnız aynı kutup birleştirilir (md. 98a). Kutuplar iki ayete yayılıyorsa
+ayette kural işaret gösterir, okuyucu onaylar; sûre sonunda yalnız aynı kutup birleştirilir (md. 98a); birleştirme sûre sonu çağrısı S'de yapılır (§2; md. 139). Kutuplar iki ayete yayılıyorsa
 uç **ikinci kutbun ayetinde** yazılır; reddedilen kural işaretleri ve kuralsız `bulus: okuma` uçları ayrı sayılır (DB4 §1). **Kör çift kolu pilottan itibaren** (MA3 §6).
 Uç kaydında **`bulus`** {okuma, konkordans, hafiza}; `kaynagi_tanidi` metin katmanından `birim_no` ile salt okunur birleşir; **`hafiza` uçları birincil uç grafından
 çıkar**, ayrı tabloda; pencere dışı kutupta `konkordans` doğrulayıcıda uyarı (KR4 §10-3).
@@ -167,16 +184,19 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
   **hakemden önce** hesaplanır; hakem kararı ayrı alanda (MA2 D; DN3 C-5). Uzunluk tabakası (birim token üçlüleri) (MA3 §1).
 - **Kör okuyucu tekrarları** (Q-31'de kullanıcı: "(a) R=3 pilot + %10" — matematikçi önerisi olduğu gibi; md. 97a; metin kuyruk Q-31, MQ31): okuyucu-içi kararlılık (K)
   önce ölçülür; okuyucular-arası uyum (U) yanında Δ = K − U ile raporlanır (Δ okuyucu başına; md. 134 S7); Δ ≈ 0 ise sonuç "model içi tekrar uyumu" adını alır, bağımsız güvenilirlik sayılmaz.
+  A ile B farklı modeldir (md. 136): U = model farkı + gürültü; K, doldurma ve `belirsiz_*` oranları okuyucu başına ayrı raporlanır; pilot uyumu güvenilirlik raporu değildir (§6; md. 136).
   Tekrarlar ayrı okuyucu sayılmaz. Birincil U: iki okuyucunun önceden belirlenmiş 1. tekrarları arası; ikincil U: çoğunluk kodları arası, "yukarı yanlı" etiketiyle.
   Kararlılık ölçüsü: bu bölümdeki alan ölçüsü, 3 tekrar arası α, blok kümeli BCa; eşik bu bölümün bantları (≥ 0,80, %95 alt sınır ≥ 0,67; md. 101b, 128b); K < 0,67 alanı "kararsız"
   bayrağı, U raporlanır ama yorumlanmaz; birim düzeyinde tam eşleşme oranı (md. 97a; MQ31). Seçilmedi: (b) R = 3 yalnız pilotta · (c) R = 1 (md. 97a).
+  **Zincir kararlılığı** (P-1'de kullanıcı: "Hepsi (a)"; md. 140): S alanlarında (§2) tekrar tutarlılığı "zincir kararlılığı" adıyla, birincil K tablosundan ayrı yazılır; nokta + sayı,
+  bant yok (md. 140 P-1). Seçilmedi: (b) "sûre sonu tekrar uyumu", aynı yerde (md. 140).
 - **Ön-dolgulu alanlarda** (kalıp, uç Kat 1, `k_tetik`, vakıf) ek iki değer: "kural ↔ okuyucu" taban κ'sı ve onay / el-ek ayrımı (DN3 C-3). Eşleme: her iki
   tarafta `birim_no` + `aralik` + `sinif`; el-ek adaylarla H1 kuralıyla eşlenir, 2×2 tablonun dört gözü dolar; onay / el-ek ayrımı `aday_id` dolu / boş ile çıkar;
   gizli ön-dolgular aynı şemayla `okuma2/gizli/ondolgu_gizli.jsonl`'da, κ okuma bittikten sonra (KR5). Q-27'de kullanıcı: "(a1) Karşıtlık + gök/yer" — `uc_k1` ve `k_tetik`
   açık: taban κ + onay / el-ek ayrımı okumadan kurulur; `kalip` ve `vakif` gizli: kural ↔ okuyucu κ okuma sonrası eşlemeyle (`vakif` için bağlanacağı okuyucu alanı tanımlanmadan hesaplanamaz: §12-8), onay / el-ek ayrımı yerine bağımsız rastlaşma;
   md. 97b'nin kalıp tarafındaki "onaylanan aday" tabakası bu eşlemeyle kurulur (§12-5) (md. 132). Seçilmedi: (a2) + `kalip` ve `vakif` · (b) hiçbiri (md. 98a yeniden açılırdı)
   · (c) gölge hariç hepsi · (d) ertele (md. 132).
-- Pilotta küme 18 blok; küme az olduğundan BCa ve yalnız betimleme (MA3 §5). Uyum kestirimdir: p yok, aile paydasına girmez.
+- Pilotta küme 18 blok; küme az olduğundan BCa ve yalnız betimleme (MA3 §5). S çıktıları sûre düzeyindedir: pilotta blok kümeli aralık yok, yalnız betimleme (md. 139). Uyum kestirimdir: p yok, aile paydasına girmez.
 - **Altın küme** (MA3 §2): `kesin` = pozitif, `dogru` = negatif, `tartismali` ayrı tablo → duyarlılık + yanlış alarm. İsabet: gevşek (`morph_suphe ∋ hâl`) birincil,
   katı (`irab_islev` → donmuş işlev→hâl tablosu) ikincil. Çerçeve tokenları işaretlenmez; çerçeve dışı `hâl` itirazları raporlanır. Wilson GA + sûre kümeli bootstrap;
   pilotta pozitif < 30 ise "kestirilemedi"; okuma bitmeden hesap yok. Sûre 37'de yalnız 6 `kesin` pozitif var (968: 1, 1038: 5) → pilotta duyarlılık kestirilemez, kestirim yalnız tüm metinde (DNs (3); md. 93b).
@@ -192,18 +212,18 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
   aynen; md. 85f değişmez (md. 96c). Seçilmedi: (a)+(d) kör gölge hakem ajan · (b) md. 85f olduğu gibi (md. 96c).
 
 ## 5. Körlük ve okuyucu girdisi
-- **K-1 — izin listesi: 8 dosya (7 + `ondolgu.jsonl`, md. 132); başka dosya varsa paket çıkmaz** (DN4 §10-6; DN3 K-1; MT3 §2; DNy Y-1; DN5; KR5; md. 96a; md. 132).
+- **K-1 — izin listesi: 8 dosya (7 + `ondolgu.jsonl`, md. 132); başka dosya varsa paket çıkmaz** (DN4 §10-6; DN3 K-1; MT3 §2; DNy Y-1; DN5; KR5; md. 96a; md. 132). Sûre sonu çağrısı S'nin girdisi (md. 139) bu listede yok; bağı açık: §12-16.
   Adres: Q-4'te kullanıcı: "(a) Yalnız birim_no" (md. 93a; K-2 aşağıda). Morph: Q-3'te kullanıcı: "(a) Ham morph" (md. 93b).
 
 | Dosya | İzinli | Yasak desen |
 |---|---|---|
-| `metin.jsonl` | opak `birim_no`, Arapça metin (NFC) | `\d+:\d+`, sûre adı, besmele dışı başlık, ۞ ۩, Latin harf |
+| `metin.jsonl` | opak `birim_no`, Arapça metin (NFC), numaralı kelime dizisi (md. 135) | `\d+:\d+`, sûre adı, besmele dışı başlık, ۞ ۩, Latin harf; yasak desen taraması numaralı kelime dizisi alanını da kapsar (md. 135) |
 | `morph_opak.tsv` | `<birim_no>:k:seg` + öteki sütunlar aynen; `POS:` / `LEM:` yalnız burada | `\d+:\d+:\d+`, `morph_duzeltme` izi |
 | `kodkitabi.md` | alan tanımları, pilot dışı örnekler | 37 adresi, Okuma 1 kayıt ifadesi, `POS:` / `LEM:` |
 | `kural_ozeti.md` | C-4 süzgecinden geçen kurallar | aynı + KARARLAR madde no'su |
 | `sablon.jsonl` | boş alanlar, `birim_no` | adres, dolu değer |
 | `talimat.md` | iş tarifi, yalıtım kuralı | sûre adı / no, adres |
-| `manifest.json` | dosya adları + SHA, `paket_id`, bilinen dabt farkı | eşleme içeriği, sûre no |
+| `manifest.json` | dosya adları + SHA, `paket_id`, bilinen dabt farkı; bilinen farklar (MT6 §5) opak yazımla (md. 135) | eşleme içeriği, sûre no |
 | `ondolgu.jsonl` (Q-27 (a1), md. 132) | kural adayları, opak; `katman` ∈ {`uc_k1`, `k_tetik`}; satır sırası `metin.jsonl` ile aynı | `sablon` yasakları + lemma / `POS:` / `LEM:` dizgesi, `betik_sha`, puan, sayaç (KR5); adres, `morph_duzeltme` izi, Okuma 1'den türetilmiş değer, güven puanı (DN5); `kalip` / `vakif` / anlatı katmanı (md. 132 `katman` kümesinin dışında); `ifade` katmanı (aynı nedenle; `ifade` adayının üretilip `gizli/`de tutulması: yönetici önerisi; şema dondurma kartında teyit); üreten lemması gölge 51 ya da fark kümesi 30'da olan satır (üreten lemma: tablonun altında, Z-3; md. 131; md. 132) |
 
   **Üreten lemma** (denetim `rapor_sema_114.md` Z-3; 1.1.5): bir adayın üreten lemması, adayı doğuran tokenın ham morph `LEM` değeridir (NFC): `k_tetik`'te tetik tokenı;
@@ -234,8 +254,8 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
     "(a) Taban olduğu gibi" — vakıf işaretleri metinde kalır, (b) / (d) seçilmedi; bu çatışma doğmaz (md. 93c). `k_tetik` adayı yalnız donmuş 26 tetik lemmasından
     gelir (`tetikler: true`, KZ2 A; `tablolar/okuma2/k_tetik_listesi.json` 9bc96018…; md. 130); gölge 51 hiçbir dosyada yok (md. 132). Zincir tamamlandı: Q-26 koşusu
     (md. 126–127) → Q-12 dondurma (md. 130) → Q-27 (md. 132).
-- **Konkordans = ikinci paket** (Q-9'da kullanıcı: "(a)+(a1) Konkordans", md. 94c; DB5; DN5; DNy Y-2). Sıra: okuyucu sûre kayıtlarını SHA ile kilitler → okuyucunun hafızadan önerdiği uzak
-  bağlantılar `uzak_hafiza.jsonl`'a yazılıp SHA ile mühürlenir → paket 2 + `manifest2.json` (ayrı `paket_id`, izin listesi, SHA) teslim edilir; paket 1'in listesi değişmez (DB5 §1).
+- **Konkordans = ikinci paket** (Q-9'da kullanıcı: "(a)+(a1) Konkordans", md. 94c; DB5; DN5; DNy Y-2). Sıra: okuyucu sûre kayıtlarını SHA ile kilitler → sûre sonu çağrısı S (§2; md. 139) → okuyucunun hafızadan önerdiği uzak
+  bağlantılar `uzak_hafiza.jsonl`'a yazılıp SHA ile mühürlenir (S'den sonra, paket 2'den önce; md. 139) → paket 2 + `manifest2.json` (ayrı `paket_id`, izin listesi, SHA) teslim edilir; paket 1'in listesi değişmez (DB5 §1).
   Lemma kümesi okumadan önce betikle donar; (a1) seçildi: okuyucudan bağımsız, "pilotta B3 kalıp tetiği almış içerik lemmaları", iki okuyucuya aynı paket (DB5; md. 94c).
   Seçilmedi: (a2) okuyucunun işaretledikleri (DN5) · (b) okurken serbest · (c) tutulmasın (md. 94c). Bütün geçişler; üst sınırı aşan lemma gerekçeyle `konkordans_disi`, sınırı matematikçi belirler (DB5 §2). Satır: opak `uzak_id` (ayrı tohum / tuz,
   `birim_no` ile birleştirilemez; DN5 adı `kimlik`, tekleştirme `uzak_id` — yönetici önerisi), lemma (NFC), segment sırası, **yalnız o ayetin** Arapça metni (NFC, Q-5
@@ -244,7 +264,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 - **Sahte sızıntı enjeksiyonu** (`okuma2_girdi.py --enjeksiyon`, tohum `[2026, 12, 8, 6]`; DN4): paket kopyasına ≥ 40 enjeksiyon, 9 tür eşit: `s:a` / `s:a:k`;
   Türkçe / Arapça sûre adı varyantları; Okuma 1 meal parçası (birebir + tek harf değişik); morph dışına `LEM:` / `POS:` satırı; morph'a gerçek adres sütunu;
   altın / tarama dosya adı; depo yolu; NFD Arapça ad — **yalnız `morph_opak.tsv` `LEM:` sütunu dışındaki dosya ve sütunlarda** enjekte edilir ve taranır, çünkü ham morph'taki NFC dışı `LEM:` değerleri izinlidir ve temiz pakette yanlış alarm verirdi (DNs B-2); izin listesi dışı ek dosya; **(10)** izin dışı ön-dolgu alanı / `ondolgu.jsonl` içine adres, lemma ya da izin dışı
-  `katman` (DN5; KR5); **(11)** konkordansta sıralı ya da birleşebilir kimlik (DN5); 11 türle ölçüt "tür başına ≥ 4" (DN5). Liste `ciktilar/`a, tarayıcı listeyi görmeden
+  `katman` (DN5; KR5); **(11)** konkordansta sıralı ya da birleşebilir kimlik (DN5); 11 türle ölçüt "tür başına ≥ 4" (DN5). Sızıntı enjeksiyon testi `metin.jsonl`'ın numaralı kelime dizisi alanını da kapsar (md. 135). Liste `ciktilar/`a, tarayıcı listeyi görmeden
   koşar; görev metni de taranır (DN5). Başarı: duyarlılık %100 (tür başına), temiz pakette yanlış alarm 0, iki koşu aynı SHA; kaçan türde betik onarılır, yeni tohumla tekrar, ilk sonuç kayıtta kalır.
 - Morph yüzeyi ile ana kol arasındaki dabt farkı (ör. U+06ED)
   normalleştirilmez, manifestte "bilinen dabt farkı" (MT3 §2.3). Yasak listesi ayrıca: `IRAB_TARAMA_*.md`, `irab_tarama_oneri.json`, `irab_tarama.py` (MA3 §2).
@@ -252,7 +272,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 - **K-3 — erişilemezlik:** okuyucu ajan depo dışında, yalıtılmış dizinde **yalnız paketle** çalışır; körlük "gösterilmeyen" ile değil "erişilemeyen" ile sağlanır;
   yalıtım denemesi zorunlu (DN3 K-3). Q-18'de kullanıcı: "(a) Yalıtılmış dizin + rol kartı" — okuyucu rol kartı yazılır (yeni üye); yalıtım denemesi: depo dosyasına
   erişim başarısız olmalı; yalıtım 7 kör rolün hepsine (md. 96a; sayı md. 125a). Seçilmedi: (b) depoda, gizlilik talimatla (md. 96a).
-- **Y-3 — yalıtım bütün kör rollere** (DNy Y-3; DN5; DNs B-1; md. 96a): 7 rol (md. 125a; gölge hakem yok, md. 96c), rol başına izin listesi — okuyucu A ve B: paket 1 (+ paket 2) · "hangi sûre?" sınaması: yalnız `kural_ozeti.md` · Q-25 kör tahlil (md. 101c): metin + `morph_opak`, tarama etiketi yok · Q-26 yeniden kurma (md. 98c): sınıf ölçütü + sıklıksız lemma
+- **Y-3 — yalıtım bütün kör rollere** (DNy Y-3; DN5; DNs B-1; md. 96a): 7 rol (md. 125a; gölge hakem yok, md. 96c), rol başına izin listesi — okuyucu A ve B: paket 1 (+ paket 2; S çağrısında ayrıca o tekrarın kendi kilitli blok kayıtlarından gereken alanlar, md. 139; bu girdinin izin listesi / tarama / enjeksiyon bağı açık: §12-16) · "hangi sûre?" sınaması: yalnız `kural_ozeti.md` · Q-25 kör tahlil (md. 101c): metin + `morph_opak`, tarama etiketi yok · Q-26 yeniden kurma (md. 98c): sınıf ölçütü + sıklıksız lemma
   listesi · `kacirilan` sınaması: **denetçiden yeni yalıtılmış ajana geçer** (denetçi 37'yi gördü; DN5); izin listesi: karışık örneklemin opak `metin.jsonl` satırları + donmuş
   sınıf ölçütü; morph ve tetik listesi yok, kanarya var (DNs (5)-6) · **meal 0/1/2 yargıcı** (MA4 §1 "kör olur"): Arapça metin + kaynak etiketsiz iki meal + 0/1/2 ölçütü (DNs B-1). **Yasak yollar:** depo kökü
   bütünüyle (özellikle `notlar/` — KARARLAR, `ekip_masasi/`, `kiraat/pilot37/` —, `tablolar/`, `ciktilar/`, `veri/`, `betikler/`, `sunum/`, `.git/`, `.claude/`) ve uzak depo
@@ -285,7 +305,16 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 
 ## 6. Pilot (sûre 37) ve tüm metin
 - İki kör ajan okuyucu + denetçi; kayıtlar donup hash'lenir (MA2 D). Pilotta okuyucu başına R = 3 tekrar (182 × 2 × 3 = 1092 ayet-okuma, ≈ 108 çağrı); tekrarlar
-  ayrı okuyucu sayılmaz (md. 97a; MQ31). Tüm metinde ~%10 tohumlu tabakalı alt örneklemde R = 3, kalanında R = 1 (md. 97a).
+  ayrı okuyucu sayılmaz (md. 97a; MQ31). Tüm metinde ~%10 tohumlu tabakalı alt örneklemde R = 3, kalanında R = 1 (md. 97a). Blok çağrılarına S (6) ve ortam doğrulaması eklenince ≈ 122 çağrı (md. 136; döküm kart Ek 1: 108 + 6 + 8).
+- **Okuyucu ataması** (K-A2a'da kullanıcı: "(b) Farklı model"; md. 136): okuyucu A = `claude-opus-5-5` (Q-26'da çalıştı), okuyucu B = `claude-fable-5-2` (kullanıcı beyanı,
+  2026-12-11 01:13: "sanırım fable da kullanabilir"; **DOĞRULANMADI**). Ortam doğrulaması `kor_api.py dogrulama --model claude-fable-5-2` (4 çağrı, Kur'an metni yok; karar metnindeki komut; belge notu, karar değil: doğrulama varsayılanı `max_tokens` 500 olduğundan
+  "16000 iki modelde eşit" sınaması `--dogrulama-maks 16000 --cikti …` ile ve iki model için (A da) ayrı ayrı koşar; araç onarımı `notlar/okuma2/KOR_API_DOGRULAMA_MAKS_DEGISIKLIK.md`,
+  `kor_api.py` 763eb518…; denetim `rapor_sema_117.md` Ö-B1); başarısız olursa
+  (b) düşer ve kart kullanıcıya döner, (c)'ye kendiliğinden geçilmez. Doğrulamada sınanır: `max_tokens` 16000 iki modelde eşit, `temperature` gönderilmeden geçiş, düşünme belirteçleri,
+  `model_yanit`, güvenlik önlemleri (md. 136). Seçilmedi: (a) aynı model, farklı rol (md. 95 yeniden açılırdı) · (c) fark yok (sapma) · (d) ertele (md. 136).
+- **Blok sınırı ve çıktı sınırı** (P-A2'de kullanıcı: "Hepsi (a)"; md. 140): P-3 `pasaj_siniri`'nin blok ilk ayetinde konma oranı öteki ayetlerle yan yana, okuyucu başına,
+  betimleme (md. 140 P-3) · P-4 API'siz çıktı boyu provası en büyük blokla (12 ayet; düşünme belirteçleri kestirilemez, Q-26'da %42–54); kestirim + Q-26 düşünme payı 16000'in
+  %70'ini aşarsa blok boyu DEĞİŞMEZ, kullanıcıya dönülür (md. 140 P-4). Seçilmedi: P-3 (b) raporlanmaz · P-4 (b) prova yok (md. 140).
 - **Okuyucu / hakem dışlaması:** 0.1'deki "kozmolog pilotta okuyucu olmasın" **yönetici önerisi**ydi (DN3 N-1); kart metni: kozmolog Okuma 2'de okuyucu değil,
   mercek alanlarında hakem değil (KZ3 §4). Q-14'te kullanıcı: "(a) Yeni kart metni" — kozmologun cümlesi "Okuma 2'nin hiçbir sûresinde okuyucu, mercek alanlarında
   hakem değilim" (md. 99c).
@@ -377,34 +406,47 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 - **Rab:** `rab_gonderge` tek yer (DB3 §3).
 - **Gönderge:** sahibi dilbilimci (DB3 §3–4).
 
-## 8. Betikler (pilottan önce; hepsi `PYTHONHASHSEED=0`, depoda, SHA kayıtlı; DN3 (7) + (3))
-| Betik | Üretir | Denetim ölçütü |
-|---|---|---|
-| `okuma2_girdi.py` | 8 dosyalık paket (`ondolgu.jsonl` `katman` {`uc_k1`, `k_tetik`}; md. 132), opak eşleme, manifest, izin listesi taraması, `gizli/ondolgu_gizli.jsonl` (`kalip`, `vakif`, anlatı; `ifade` adayının üretilip `gizli/`de tutulması: yönetici önerisi; şema dondurma kartında teyit) | iki koşu SHA eşit; tohumlu sahte sızıntı yakalanır; her `k_tetik` adayının morph `LEM`'i (NFC) 26 tetik lemmasından biri (`tetikler: true`); üreten lemması (§5; Z-3) gölge 51'de olan hiçbir aday yok, ne pakette ne `gizli/`de (md. 132); sentetik sınama: gölge lemmalı tetiksiz ayet `k_tetik` adayı üretmez (Z-3: aynı ayetteki meşru `uc_k1` adayı korunur; denetim `rapor_sema_115_uyum_v02.md` H-b); sentetik sınama (Z-3): `aralik`'ında (kutbunda) gölge ya da fark lemmalı token geçen bir `uc_k1` adayı ve bir `kalip` adayı korunur (aday sayısı beklenenle birebir), üreten lemması gölge / fark kümesinde olan sentetik aday paketi durdurur; `ondolgu.jsonl`'da `katman` ∉ {`uc_k1`, `k_tetik`} satırı 0; paket denetimi (paket okuyucuya gitmeden önce; md. 131): adayı üreten lemması (şema §5; Z-3) `golge_liste` / `fark_kumesi` kümesinde olan işaret / ön-dolgu satırı 0 (ne `ondolgu.jsonl`'da ne `gizli/ondolgu_gizli.jsonl`'da; md. 132) |
-| `okuma2_sablon.py` | boş kayıt | adres deseni içermez |
-| şema doğrulayıcı | blok sonu denetim | geçersiz örnekleri reddeder; `uc_id` iki yönde; lemma karşılaştırmasında NFC (DNy C-7); her `aday_id` için yanıt (KR5) |
-| kalıp / uç / 🜂 tetikleyicileri | ön-dolgu adayları (ham morph'tan, DN5) | NFC sentetik test; sûre 37 dışında el örneklemi; çıktıda tür alanı (kalıp / uç / 🜂) ayrı tutulur (gölge karşılaştırmasının tetikli ayet denetimi buna bağlı; denetim `rapor_golge_kart.md` H-4) |
-| konkordans (paket 2) | `uzak_id`'li satırlar, `manifest2.json` | bütün geçişler; NFC; pilot içi geçiş 0; paket 1 kilit SHA'sı ve `uzak_hafiza.jsonl` mührü teslimden önce (DB5) |
-| taban–morph kelime hizası (DB3 §4.10) | ayet başına kelime bölümü eşitliği | sapma listesi 0 ya da kayıtlı |
-| hizalama (H1–H3) + uyum | uyum tablosu | iki taraf NFC; NFD sentetik test (DNy C-7); sentetik veride bilinen κ geri bulunur; donmuş iki kod + aynı SHA şartı; md. 133 sırası (iki okuyucuda n(α) = n(κ); seyrek alanda tek asimetrik eksik birim bandı değiştirmez) ve md. 134 S8 (gözlenmemiş eksik kod k'yı artırmaz; k = 1 kenarı: tek eksik-olmayan değer + oybirliği → `kestirilemedi`, 1.1.6) sentetik sınamaları |
-| örneklem çekici | pilot 20 ayet, kullanıcının 40 tüm metin ayeti (md. 102), B tabakaları, `kacirilan`, altın denetimi, kör çift, tüm metinde R = 3 için ~%10 tohumlu tabakalı alt örneklem (md. 97a) | tohumdan birebir yeniden üretim |
-| `turet_gorunum.py` (yönetici önerisi: ad) | ayet özeti, `cift`, `sira` (i)(ii), K1, `uc_id[]`, `pasaj` | aynı girdiyle aynı SHA |
-| uç grafı (Kat 3) | graf + birleştirmeler | düğüm / kenar sayısı kayıtla eşit |
-| anlatı ön-dolgusu | 1P / قَالَ / adlı aktör / md. 72 | sentetik test; okuyucuya gitmez |
-| `rasm_ozel` | kod noktası özellikleri | örneklem denetimi (MT2 D) |
-| kıraat birleştirme | bayrak, eşleme, `kiraat_kapsam` | `bilinmiyor` ≠ `yok` testi |
-| adres birleştirme | `adres`, `tanima_dogru` | eşleme SHA'sı manifestle eşit |
-| `meal_hiza` denetimi | kapsam raporu | her token bir parçada ya da `hizasiz` |
-| keşif günlüğü zincir denetçisi | — | kırık zincir 0 |
-| `karsilastirma_denetim.py` | — | tetikli her ayette satır (`k_tetik` birleştirme); `okuma_kaydi_sha` kilitli kayıtla eşit, tarih kilitten sonra; ≥ 2 benzemeyen yan; etiket dizgesi; yasak ifade; `tur` / `benzerlik` toplayan betik yok |
-| altın küme isabeti | duyarlılık, yanlış alarm | okuma bitmeden koşmaz |
-| `anlam_no` raporu | açılış denetimi, sayısı, `tetik_gecerli` tutarlılığı | kural dışı açılış 0 |
-| örnek denetimi | kod kitabı + özet örnekleri | örnekler pilot dışı; kural kaynağı iç sürümde %100 (DN4) |
-| yalıtım denemesi | 7 rol (md. 125a), kanarya dizgesi | kanarya hiçbir rolün çıktısında yok; depo ve uzak depo erişimi başarısız (DN5) |
-| sızıntı enjeksiyon testi (`okuma2_girdi.py --enjeksiyon`) | 11 tür, tür başına ≥ 4 (DN5); NFD türü `LEM:` sütunu dışında (DNs B-2) | duyarlılık %100 tür başına; temiz pakette yanlış alarm 0; iki koşu aynı SHA (DN4) |
-| `kural_ozeti_denetim.py` | 37 taraması | `\b37:\d+`, sûre adı varyantları, yalnız 37'de geçen düşük sıklıklı lemmalar, 37'ye özgü özel adlar, 37'nin ≥ 4 sözcük n-gramları; listeler okumadan önce betikle donar; isabet 0 ya da gerekçeli; listeleri denetçi üretir, çıktı okuyuculara verilmez (DN4; DNy (6)-10) |
-| `golge_fark30.py` (md. 131) | `tablolar/okuma2/golge_fark30.json` (d4ec5f29…): gölge karşılaştırmasının ikincil kolu, diff 073dc524… çoğunluk yalnız-ajan (78) − gölge (51) = 30 | sınama 10/10 (30; 48 + 30 = 78; hepsi A1 ve [2, 3]; tetikle kesişim boş; NFC; sıra); girdi SHA'ları tam değerle; iki koşu aynı SHA. **Koştu** (51fa9a3f…; Kur'an ölçümü yok) |
-| `golge_karsilastirma.py` (md. 131) | gölge karşılaştırması G-1…G-10 (+ G-2b: öneri; kullanıcı onayı bekliyor (Q-57)), birincil (51) ve ikincil (30) kol (§6 madde) | **DONMADI; pilot kilidinden sonra bir kez.** Sentetik kayıtla birebir beklenen sayılar; NFC / NFD sentetik test; 5 NFC-dışı envanter anahtarlı lemma (gölge 4 + fark 1) sentetik girdide `lemma` ile eşleşir; kalıp / uç tetikli ama 🜂 tetiksiz sentetik ayet erişilebilir sayılır; `tetik` kategorisi sentetik tutarsızlıkta durur; tetikli ayet kümesi tetikleyici 🜂 çıktısından farklıysa durur; aynı girdiyle iki koşu aynı SHA; G-2b kalırsa (Q-57) `tetik_gecerli` = `anlam dışı` (bütün tetikler), karışık (bir tetik `anlam dışı`, öteki değil) ve `belirsiz` sentetik ayetlerle birebir beklenen sayılar (paket denetimi bu satırda değil: `okuma2_girdi.py` satırı) |
+## 8. Betikler (zamanı aşağıdaki kurala ve "zaman" sütununa göre, md. 138; hepsi `PYTHONHASHSEED=0`, depoda, SHA kayıtlı; DN3 (7) + (3))
+**Zaman kuralı** (K-A3'te kullanıcı: "(e) Ölçüme dokunan önce"; md. 138): ölçüme girdi üreten ya da başarı ölçütü hesaplayan betik, ölçtüğü verinin ham çıktısı görülmeden donar.
+A grubu + `turet_gorunum.py` + uç grafı Kat 3 + `anlam_no` raporu pilottan önce donar; mekanik dört B betiği (adres birleştirme, kıraat birleştirme, `rasm_ozel`, keşif günlüğü
+denetçisi) kilitten sonra yazılır, ilk koşudan önce donar; altın küme isabetini pilot ham çıktısını görmemiş ajan yazar; kalan C (tüm metin) ertelenir (md. 138). Her seçenekte ortak
+olanlar (kartta açık): `karsilastirma_denetim.py` bütünüyle pilottan önce donar (pilot Kozmik satırı, md. 101b); merkez kataloğu listesi şemayla donar (§6a, md. 95); pilot sonuçları
+pilottan önce donmuş sürümlerle hesaplanır, sonraki yeniden hesap "pilot sonrası sürüm — keşif" etiketi taşır (md. 138). **Sınıflandırmayı denetçi yapar** (md. 138): "zaman" sütununda
+md. 138 metninde adıyla geçen betikler ve önceki kararlarla zamanı bağlı olanlar yazılıdır; öteki hücreler "denetçi sınıflandıracak" yer tutucusudur. Grup adları (A / B / C)
+`notlar/okuma2/PILOT_KRITIK_YOL.md` §2'deki bölünmeye göredir. Seçilmedi: (a) plan bölünmesi · (b) A + B önce · (c) hepsi önce · (d) ertele (md. 138).
+**Matematikçi sınıflandırma önerisi — öneri, denetçi teyidi bekliyor** (kart taslağı `notlar/okuma2/KART_KA2_KA3_TASLAK.md`; denetimde düzeltilmiş hâli `notlar/denetim_okuma_sonu/rapor_ka2_ka3_kart.md`
+Ek 3; "risk" ölçüm değil, yargıdır; eğilim sahibi kendi seçeneğini yazdı, beyan kartta): `turet_gorunum.py` ölçüme girdi (K1, `pasaj`, `uc_id[]`), risk yüksek · uç grafı Kat 3
+ölçüme girdi (Kat 3 B-cubed F), yüksek · `anlam_no` raporu kısmen (kural dışı açılış 0 + tutarlılık), orta · adres birleştirme, kıraat birleştirme, `rasm_ozel`, keşif günlüğü
+denetçisi mekanik (SHA ile doğrulanır), düşük · altın küme isabeti tüm metin ölçüsü, orta (pilot ham çıktısını görmüş ajan yazmamalı) · örneklem çekici B tabakaları, %10 alt örneklem,
+kullanıcının 40 ayeti tüm metin girdisi, tüm metin okumasından önce donar · örneklem çekici `kacirilan` ve altın denetimi zamanı K-A12'ye bağlı · merkez hesaplama betiği tüm metin.
+
+| Betik | Üretir | Denetim ölçütü | Zaman (md. 138) |
+|---|---|---|---|
+| `okuma2_girdi.py` | 8 dosyalık paket (`metin.jsonl`'da numaralı kelime dizisi, md. 135; blok paketleri + önceki 3 ayet bağlamı, md. 137; `ondolgu.jsonl` `katman` {`uc_k1`, `k_tetik`}; md. 132), opak eşleme, manifest, izin listesi taraması, `gizli/ondolgu_gizli.jsonl` (`kalip`, `vakif`, anlatı; `ifade` adayının üretilip `gizli/`de tutulması: yönetici önerisi; şema dondurma kartında teyit) | iki koşu SHA eşit; tohumlu sahte sızıntı yakalanır; her `k_tetik` adayının morph `LEM`'i (NFC) 26 tetik lemmasından biri (`tetikler: true`); üreten lemması (§5; Z-3) gölge 51'de olan hiçbir aday yok, ne pakette ne `gizli/`de (md. 132); sentetik sınama: gölge lemmalı tetiksiz ayet `k_tetik` adayı üretmez (Z-3: aynı ayetteki meşru `uc_k1` adayı korunur; denetim `rapor_sema_115_uyum_v02.md` H-b); sentetik sınama (Z-3): `aralik`'ında (kutbunda) gölge ya da fark lemmalı token geçen bir `uc_k1` adayı ve bir `kalip` adayı korunur (aday sayısı beklenenle birebir), üreten lemması gölge / fark kümesinde olan sentetik aday paketi durdurur; `ondolgu.jsonl`'da `katman` ∉ {`uc_k1`, `k_tetik`} satırı 0; paket denetimi (paket okuyucuya gitmeden önce; md. 131): adayı üreten lemması (şema §5; Z-3) `golge_liste` / `fark_kumesi` kümesinde olan işaret / ön-dolgu satırı 0 (ne `ondolgu.jsonl`'da ne `gizli/ondolgu_gizli.jsonl`'da; md. 132) | denetçi sınıflandıracak |
+| `okuma2_sablon.py` | boş kayıt | adres deseni içermez | denetçi sınıflandıracak |
+| şema doğrulayıcı | blok sonu denetim | geçersiz örnekleri reddeder; `uc_id` iki yönde; lemma karşılaştırmasında NFC (DNy C-7); her `aday_id` için yanıt (KR5); `govde_modelsiz_sha256` iki okuyucuda aynı (md. 136; md. 140 P-2); aynı (okuyucu, blok) için tekrarlarda `gonderilen_sha256` aynı ve bağlam `birim_no`'suna kayıt 0 (md. 137); S için `sabit_kisim_sha256` üç tekrarda ve modelsiz olarak iki okuyucuda aynı (md. 140 P-2); S blok kayıtlarını değiştirmez (md. 139) | denetçi sınıflandıracak |
+| kalıp / uç / 🜂 tetikleyicileri | ön-dolgu adayları (ham morph'tan, DN5) | NFC sentetik test; sûre 37 dışında el örneklemi; çıktıda tür alanı (kalıp / uç / 🜂) ayrı tutulur (gölge karşılaştırmasının tetikli ayet denetimi buna bağlı; denetim `rapor_golge_kart.md` H-4) | denetçi sınıflandıracak |
+| konkordans (paket 2) | `uzak_id`'li satırlar, `manifest2.json` | bütün geçişler; NFC; pilot içi geçiş 0; paket 1 kilit SHA'sı ve `uzak_hafiza.jsonl` mührü teslimden önce (DB5) | denetçi sınıflandıracak |
+| taban–morph kelime hizası (DB3 §4.10) | ayet başına kelime bölümü eşitliği | sapma listesi 0 ya da kayıtlı | denetçi sınıflandıracak |
+| hizalama (H1–H3) + uyum | uyum tablosu | iki taraf NFC; NFD sentetik test (DNy C-7); sentetik veride bilinen κ geri bulunur; donmuş iki kod + aynı SHA şartı; md. 133 sırası (iki okuyucuda n(α) = n(κ); seyrek alanda tek asimetrik eksik birim bandı değiştirmez) ve md. 134 S8 (gözlenmemiş eksik kod k'yı artırmaz; k = 1 kenarı: tek eksik-olmayan değer + oybirliği → `kestirilemedi`, 1.1.6) sentetik sınamaları | denetçi sınıflandıracak |
+| örneklem çekici | pilot 20 ayet, kullanıcının 40 tüm metin ayeti (md. 102), B tabakaları, `kacirilan`, altın denetimi, kör çift, tüm metinde R = 3 için ~%10 tohumlu tabakalı alt örneklem (md. 97a) | tohumdan birebir yeniden üretim | denetçi sınıflandıracak |
+| `turet_gorunum.py` (yönetici önerisi: ad) | ayet özeti, `cift`, `sira` (i)(ii), K1, `uc_id[]`, `pasaj` | aynı girdiyle aynı SHA | pilottan önce donar (md. 138'de adıyla) |
+| uç grafı (Kat 3) | graf + birleştirmeler | düğüm / kenar sayısı kayıtla eşit | pilottan önce donar (md. 138'de adıyla) |
+| anlatı ön-dolgusu | 1P / قَالَ / adlı aktör / md. 72 | sentetik test; okuyucuya gitmez | denetçi sınıflandıracak |
+| `rasm_ozel` | kod noktası özellikleri | örneklem denetimi (MT2 D) | kilitten sonra yazılır, ilk koşudan önce donar (md. 138'de adıyla) |
+| kıraat birleştirme | bayrak, eşleme, `kiraat_kapsam` | `bilinmiyor` ≠ `yok` testi | kilitten sonra yazılır, ilk koşudan önce donar (md. 138'de adıyla) |
+| adres birleştirme | `adres`, `tanima_dogru` | eşleme SHA'sı manifestle eşit | kilitten sonra yazılır, ilk koşudan önce donar (md. 138'de adıyla) |
+| `meal_hiza` denetimi | kapsam raporu | her token bir parçada ya da `hizasiz` | denetçi sınıflandıracak |
+| keşif günlüğü zincir denetçisi | — | kırık zincir 0 | kilitten sonra yazılır, ilk koşudan önce donar (md. 138'de adıyla) |
+| `karsilastirma_denetim.py` | — | tetikli her ayette satır (`k_tetik` birleştirme); `okuma_kaydi_sha` kilitli kayıtla eşit, tarih kilitten sonra; ≥ 2 benzemeyen yan; etiket dizgesi; yasak ifade; `tur` / `benzerlik` toplayan betik yok | bütünüyle pilottan önce donar (md. 138; md. 101b) |
+| altın küme isabeti | duyarlılık, yanlış alarm | okuma bitmeden koşmaz | yazarı pilot ham çıktısını görmemiş ajan (md. 138); zaman: denetçi sınıflandıracak |
+| `anlam_no` raporu | açılış denetimi, sayısı, `tetik_gecerli` tutarlılığı | kural dışı açılış 0 | pilottan önce donar (md. 138'de adıyla) |
+| örnek denetimi | kod kitabı + özet örnekleri | örnekler pilot dışı; kural kaynağı iç sürümde %100 (DN4) | denetçi sınıflandıracak |
+| yalıtım denemesi | 7 rol (md. 125a), kanarya dizgesi | kanarya hiçbir rolün çıktısında yok; depo ve uzak depo erişimi başarısız (DN5) | denetçi sınıflandıracak |
+| sızıntı enjeksiyon testi (`okuma2_girdi.py --enjeksiyon`) | 11 tür, tür başına ≥ 4 (DN5); NFD türü `LEM:` sütunu dışında (DNs B-2) | duyarlılık %100 tür başına; temiz pakette yanlış alarm 0; iki koşu aynı SHA (DN4) | denetçi sınıflandıracak |
+| `kural_ozeti_denetim.py` | 37 taraması | `\b37:\d+`, sûre adı varyantları, yalnız 37'de geçen düşük sıklıklı lemmalar, 37'ye özgü özel adlar, 37'nin ≥ 4 sözcük n-gramları; listeler okumadan önce betikle donar; isabet 0 ya da gerekçeli; listeleri denetçi üretir, çıktı okuyuculara verilmez (DN4; DNy (6)-10) | denetçi sınıflandıracak |
+| `golge_fark30.py` (md. 131) | `tablolar/okuma2/golge_fark30.json` (d4ec5f29…): gölge karşılaştırmasının ikincil kolu, diff 073dc524… çoğunluk yalnız-ajan (78) − gölge (51) = 30 | sınama 10/10 (30; 48 + 30 = 78; hepsi A1 ve [2, 3]; tetikle kesişim boş; NFC; sıra); girdi SHA'ları tam değerle; iki koşu aynı SHA. **Koştu** (51fa9a3f…; Kur'an ölçümü yok) | koştu (md. 131) |
+| `golge_karsilastirma.py` (md. 131) | gölge karşılaştırması G-1…G-10 (+ G-2b: öneri; kullanıcı onayı bekliyor (Q-57)), birincil (51) ve ikincil (30) kol (§6 madde) | **DONMADI; pilot kilidinden sonra bir kez.** Sentetik kayıtla birebir beklenen sayılar; NFC / NFD sentetik test; 5 NFC-dışı envanter anahtarlı lemma (gölge 4 + fark 1) sentetik girdide `lemma` ile eşleşir; kalıp / uç tetikli ama 🜂 tetiksiz sentetik ayet erişilebilir sayılır; `tetik` kategorisi sentetik tutarsızlıkta durur; tetikli ayet kümesi tetikleyici 🜂 çıktısından farklıysa durur; aynı girdiyle iki koşu aynı SHA; G-2b kalırsa (Q-57) `tetik_gecerli` = `anlam dışı` (bütün tetikler), karışık (bir tetik `anlam dışı`, öteki değil) ve `belirsiz` sentetik ayetlerle birebir beklenen sayılar (paket denetimi bu satırda değil: `okuma2_girdi.py` satırı) | şemayla birlikte donar, pilot kilidinden sonra bir kez koşar (md. 131) |
 `morph_sha` üreticisi: `metin_taban.py`'de morph işlevi yok (DN3 (3)) → girdi betiği üretir (yönetici önerisi). `rasm_kaynakli`, `add_farki`: kaynak yok, değer sabit
 `bilinmiyor`; sabiti yazan betik üreticidir (yönetici önerisi).
 
@@ -490,6 +532,18 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
   `uyum_sinama.py` 44/44; H-e §4 seyrek tanımının kodda okunuşu (bilgi); H-f §4 md. 134 bloğu "(denetim B-9)"; H-g §12-9 tek ölçüt; H-a eşleme dosyası
   `SEMA_115_UYUM_v02_DEGISIKLIK.md`. §6 madde bloğu değişmedi (gölge taslağı §8 ile bayt eşit). 1.1.5 satırı tarihî kayıttır, değiştirilmedi.
   Eşleme `notlar/okuma2/SEMA_116_DEGISIKLIK.md`.
+- **1.1.7 (2026-12-11, Mercek Oturum 28; kayıt işi, kararlar kullanıcının):** md. 135 (Q-50, kullanıcı: "(c) Hazır numaralı liste"): §1 k = morph numarası, `metin.jsonl` numaralı
+  kelime dizisi; §3 Dil; §5 izin listesi (`metin.jsonl`, `manifest.json` satırları), yasak desen taraması, sızıntı enjeksiyonu; §8 `okuma2_girdi.py`; §11-8 "kuyruk Q-50" → Q-51.
+  md. 136 (K-A2a, "(b) Farklı model"): §2 `govde_modelsiz_sha256` + okuyucular arası gövde; §4 U / okuyucu başına rapor; §6 model ataması (B DOĞRULANMADI), ≈ 122 çağrı; §8 doğrulayıcı;
+  §11-1. md. 137 (K-A2b, "(ii) Blok + önceki 3 ayet"): §2 sat. 42 cümlesi "aynı (okuyucu, blok) için tekrarlarda" + blok çağrısı maddesi; §8 doğrulayıcı ve girdi betiği.
+  md. 138 (K-A3, "(e) Ölçüme dokunan önce"): §8 başlığı, zaman kuralı, "zaman" sütunu (adıyla geçenler + "denetçi sınıflandıracak" yer tutucusu), matematikçi sınıflandırma önerisi
+  (denetçi teyidi bekliyor); §11-9. md. 139 (K-A2c, "(a) Ayrı son çağrı"): §2 S maddesi; §3 `anlam_no`, `pasaj_siniri`, Kat 3; §4 S betimleme; §5 Y-3 ve konkordans sırası.
+  md. 140 (P-A2, "Hepsi (a)"): §2 P-2, P-5, SHA tablosu; §4 P-1 zincir kararlılığı; §6 P-3, P-4; §8 doğrulayıcı. §12-10…§12-15 yeni. 1.1.6 satırı tarihî kayıttır, değiştirilmedi.
+  Eşleme `notlar/okuma2/SEMA_117_DEGISIKLIK.md`.
+- **1.1.7a (2026-12-11, Mercek Oturum 28; denetim `notlar/denetim_okuma_sonu/rapor_sema_117.md`: (A) 1.1.6 GEÇER, (B) 1.1.7 KALIR dar; sürüm 1.1.7 kalır):** Z-1 §12-16 (S girdisinin
+  körlük zinciri; açık madde, karar yok) + §2 S maddesi ve §5 Y-3'te atıf; Ö-B1 §6 doğrulama komutu notu (`--dogrulama-maks 16000 --cikti …`, iki model ayrı; `kor_api.py` 763eb518…);
+  Ö-B3 §2 SHA tablosu cümlesine kaynak etiketi; Ö-B8 §12-14'e varsayılan okuma (karar değil); §11-9'a denetçi sınıflandırma önerisinin yeri. Ö-B5 / Ö-B6 uygulanmadı (karar bekliyor).
+  Ö-B7 `PILOT_KRITIK_YOL.md` §3'te. Eşleme `SEMA_117_DEGISIKLIK.md` "1.1.7a" bölümü.
 
 ## 10. Tur 4, tur 5 ve son kontrol sonucu
 0.2 §10 maddeleri 0.3'te, DNy'nin karar beklemeyen 1–10 maddesi 0.4'te, DNs'nin karar beklemeyen 1–8 maddesi 1.0'da kapandı. DNs (5)-9 (anahtar tabanı, kozmolog yanıtı) §11'de.
@@ -500,6 +554,7 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 
 **Kalan (sırayla):**
 1. API ortamı (md. 96b): kör koşular `betikler/kor/kor_api.py` ile, kullanıcı kendi bilgisayarında, kendi anahtarıyla koşar; her koşudan önce ortam doğrulama + kanarya; `gonderilen_sha256` kayıtta.
+   **1.1.7:** okuyucu B modeli (`claude-fable-5-2`) doğrulanmadı; ortam doğrulaması (4 çağrı, Kur'an metni yok) bekliyor; başarısız olursa K-A2a kullanıcıya döner (md. 136).
 2. Q-26 koşusu (md. 98c): 37'yi görmemiş, yalıtılmış belleksiz ajan 🜂 tetik listesini sınıf ölçütü + sıklıksız lemma listesinden yeniden kurar, diff raporlanır (1. maddenin ortamında).
 3. Q-12 🜂 tetik listesinin dondurulması — Seviye 3, kullanıcının açık sözüyle (md. 98b: "dondurma ayrıca Seviye 3"); Q-26 diff'i kullanıcıya gösterilerek (kuyruk sabah sırası: "Q-26 koşusu (37'yi görmemiş ajan) yapılır ve Q-12 listesi donar → Q-27 sorulur").
 4. Q-27 kararı (Seviye 3): Q-26 koşu sonucundan ve Q-12 listesi donduktan sonra sorulur (md. 98c; DNs B-4); 8. paket dosyası ve `ondolgu.jsonl` şeması buna bağlı (§5).
@@ -510,12 +565,13 @@ kilitlenir → dilbilimci klasik alanları yazar, SHA alır → kozmolog bilim a
 6. Kural özeti — dilbilimci yazar; son sürüm Q kararlarından sonra (DN4 §10-7; DB4 §2); md. 103a (Q-32: tek örnek 72:1, md. 55q / 55h çıkar) ve md. 103b (Q-33 eksik değer kuralları) ile; denetçi `kural_ozeti_denetim.py` + kör "hangi sûre?" sınaması.
 7. Okuyucu rol kartı (yeni üye; md. 96a).
 8. Kozmolog yanıtı — KR4'ün "K2 alt değeri, `dis_arac` etiketli konum sınıfı" önerisine (DNy (6)-11).
-   **Durum (Mercek Oturum 27):** kozmolog yanıtı geldi (KZ6, `notlar/ekip_masasi/okuma2_tur6/kozmolog.md`; denetim `rapor_oturum27_tur6.md` §3 GEÇER); zaman / mekân ayrımı cümlesi Seviye 2'de bekliyor (kuyruk Q-50). Kapanmadı.
+   **Durum (Mercek Oturum 27):** kozmolog yanıtı geldi (KZ6, `notlar/ekip_masasi/okuma2_tur6/kozmolog.md`; denetim `rapor_oturum27_tur6.md` §3 GEÇER); zaman / mekân ayrımı cümlesi Seviye 2'de bekliyor (kuyruk Q-51; 1.1.6'ya kadar burada "Q-50" yazıyordu, md. 135 Gereği uyarınca düzeltildi). Kapanmadı.
 9. §8'deki betiklerin yazılması ve denetim ölçütlerinden geçmesi; `konkordans_disi` üst sınırı (matematikçi, DB5 §2).
    **Durum (Mercek Oturum 27):** ilk iki betik yazıldı, DONMAMIŞ taslak: `betikler/okuma2/taban_morph_hiza.py` (3 sapma sınıflı, GEÇER) ve `betikler/okuma2/uyum.py` v0.1.1 + `uyum_sinama.py` (35/35, v0.1 KALIR → v0.1.1 GEÇER); açık tanım soruları kuyruk Q-45…Q-49.
    **Durum (Mercek Oturum 25 gece, 1.1.5):** Q-45–Q-47 md. 128, Q-48 md. 134, Q-49 md. 133 ile kapandı; `uyum.py` v0.2 (md. 133 sırası, md. 134 S8, tohum akışı belgesi B-10) + `uyum_sinama.py` 43/43, DONMAMIŞ taslak; denetim bekliyor.
    **Durum (1.1.6):** denetim `rapor_sema_115_uyum_v02.md` KALIR (dar); Z-1 / Z-2 9145c1ab'de kapandı; md. 128 §4'e işlendi (kod değişmedi); `uyum_sinama.py` 44/44 (k = 1 kenarı, H-d).
    `uyum.py` v0.2 değişmedi, DONMAMIŞ taslak; fark teyidi bekliyor.
+   **Durum (1.1.7):** betiklerin zamanı md. 138 kuralına bağlandı (§8 "zaman" sütunu); sınıflandırmanın denetçi teyidi bekliyor (§12-13). Denetçi sınıflandırma önerisi `notlar/denetim_okuma_sonu/rapor_sema_117.md` (B.5; Ö-B5 / Ö-B6) — uygulanmadı, kullanıcı / temsilci kararına bağlı.
 10. §12 belirsizliklerinin yöneticiye / kullanıcıya götürülmesi.
 11. Dondurma — Seviye 3, kullanıcının açık sözüyle.
 (Sıra: 1 → 2 → 3 → 4 zinciri DNs B-4, md. 98b–c ve kuyruk sabah sırasından; öteki maddelerin sırası yönetici önerisidir.)
@@ -525,7 +581,7 @@ DNs A-1 "30 kayıt, uygulama bekliyor" diyordu; bu, uygulamadan önceki duruma b
 seçildi (md. 93b): 246 düzeltme okuyucuya açılmaz, i'râb taraması gizli altın kümedir. Q-25'teki "hata çıkarsa altın düzeltilir" adımı Seviye 3 `morph_duzeltme`
 değişikliğidir (DNs (3); md. 101c). md. 104b–c ve 105a–b ile 5 kayıt eklendi: 276 → 281 (md. 105; `_meta.ek_md105`; betik `betikler/onarim_md105/irab_tartismali_uygula.py`; önceki 276 kayıt değişmedi; 4 teyit `_meta.teyit_md105`'te, düzeltme kaydı değil).
 
-## 12. İşleme belirsizlikleri (1.1; 1.1.1, 1.1.4, 1.1.5 ve 1.1.6'da güncellendi)
+## 12. İşleme belirsizlikleri (1.1; 1.1.1, 1.1.4, 1.1.5, 1.1.6, 1.1.7 ve 1.1.7a'da güncellendi)
 1. **Gölge hakem rolü (§5 Y-3, §8 yalıtım denemesi) — kapandı (1.1.2, md. 125a: kullanıcı "(a)").** Rol sayısı 7 (gölge hakem seçilmedi, md. 96c); kullanıcıya bilgi / teyit. md. 96a'daki "8" kartın o anki sayımıydı
    (kuyruk Q-18 (a) listesi gölge hakemi sayar); kalan kör roller: okuyucu A, okuyucu B, meal yargıcı, "hangi sûre?", Q-25, Q-26, `kacirilan` (denetim Ö-2). Metindeki "8 rol"
    sayıları 1.1.2'de 7 olarak düzeltildi (§5 Y-3, §8).
@@ -560,3 +616,33 @@ değişikliğidir (DNs (3); md. 101c). md. 104b–c ve 105a–b ile 5 kayıt ekl
    (NFC; eksik de fazla da yok); (ii) iki durumda da kod kitabının tümünde (tetik listesi, alan tanımları, pilot dışı örnekler) lemma olarak geçen dizgelerin gölge 51 ve fark 30
    kümeleriyle kesişimi boş (NFC; md. 130, 131). 1.1.5'teki "lemma kümesi ⊆ 26" ifadesi kalktı: kod kitabının öteki lemmaları (ör. pilot dışı örneklerde) bu şartı bozardı.
    Ölçüt §8 örnek denetimi satırına girer. Karar Seviye 2.
+10. **Numaralı kelime dizisi alanının adı, biçimi ve enjeksiyon türü (1.1.7; md. 135).** Karar alanı ve içeriğini verir, adını ve biçimini vermez (kart: "dizinin biçimi girdi
+   betiği yazılırken sabitlenir"). Biçim, `metin.jsonl`'ın `\d+:\d+` yasak deseniyle çakışmamalı (numara + ayraç + numara görünümü yanlış alarm verir; bkz. `birim_no` rakamla
+   bittiğinde yanlış alarm, `YAPILACAKLAR.md`, Seviye 1 betik ayrıntısı). md. 135 "sızıntı enjeksiyon testine girer" der; bunun yeni bir enjeksiyon **türü** mü (11 → 12 tür; Q-54'ün
+   12. türüyle sayı çakışır) yoksa mevcut türlerin **hedef alanına** eklenmesi mi olduğu yazılı değil. 1.1.7 ikinci okumayı yazdı (alan, enjeksiyon yerlerine girer; tür sayısı değişmedi).
+   Ayrıca manifestteki "bilinen farklar (MT6 §5)" içeriği (dabt kod noktaları, iki parçalı tek yer, 12:39 / 12:41 diş farkı) ve opak yazımın biçimi girdi betiğinde sabitlenir.
+11. **Δ ≈ 0 adlandırması farklı modelde (1.1.7; md. 136).** §4'teki "Δ ≈ 0 ise sonuç 'model içi tekrar uyumu' adını alır" cümlesi md. 97a'dan (aynı model varsayımıyla) gelir.
+   md. 136 ile A ve B farklı modeldir; Δ ≈ 0 farklı modellerde de bu adı mı alır, yoksa başka bir ad mı gerekir, kararda yazılı değil. Cümle değiştirilmedi; md. 136'nın
+   cümlesi yanına eklendi. Ayrıca `model` / `model_surum` (§2) alanının B için hangi değerle dolacağı doğrulamadan sonra bilinir.
+12. **Bağlam ayetine işaret eden aralıklar (1.1.7; md. 137).** "Bağlam `birim_no`'suna kayıt 0" birim satırı için açıktır. Blok ayetindeki bir kaydın bağlam ayetine
+   **işaret etmesi** (ör. uç `kutup_a` aralığı bağlam ayetinde, çünkü uç ikinci kutbun ayetinde yazılır, md. 98a; `gonderge` hedefi bağlam ayetinde) "kayıt" sayılır mı, yazılı değil.
+   Sayılırsa kartın gerekçesi (geriye bakış, kart Ek 2 seçenek (ii)) boşa düşer; sayılmazsa doğrulayıcı "satır" ile "başvuru"yu ayırmalıdır. Varsayılan yazılmadı.
+13. **§8 "zaman" sınıflandırması (1.1.7; md. 138).** md. 138 "sınıflandırmayı denetçi yapar" der. "A grubu" şemada tanımlı değil, plan belgesindedir (`PILOT_KRITIK_YOL.md` §2);
+   §8'de adıyla geçmeyen satırlar (ör. `okuma2_sablon.py`, şema doğrulayıcı, tetikleyiciler, hizalama + uyum, örneklem çekici, anlatı ön-dolgusu, `meal_hiza`, örnek denetimi,
+   yalıtım denemesi, enjeksiyon testi, `kural_ozeti_denetim.py`) "denetçi sınıflandıracak" olarak bırakıldı. Örneklem çekici satırı birden çok zamana bölünür (pilot kısmı,
+   tüm metin kısmı, `kacirilan` / Q-25 kısmı K-A12'ye bağlı). Altın küme isabetinde "görmemiş ajan" şartının nasıl teyit edileceği (beyan mı, yalıtım mı) yazılı değil.
+   Merkez hesaplama betiği §8 tablosunda satır olarak yok (yalnız §6a listesi var).
+14. **S çağrısında `gonderilen_sha256` (1.1.7; md. 139, 140).** md. 137'nin "aynı (okuyucu, blok) için tekrarlarda `gonderilen_sha256` aynı" kuralı blok çağrısı içindir;
+   S'nin girdisi o tekrarın kendi kayıtlarını taşıdığından tekrarlar arasında gönderilen metin farklıdır (kart Ek 4, bilinmesi gereken 2); md. 140 P-2 bunun yerine `sabit_kisim_sha256`
+   koyar. "Gereken alanlar"ın listesi (S girdisine hangi blok kayıt alanlarının girdiği) yazılı değil; sûre sonu talimatıyla sabitlenir. `uzak_hafiza.jsonl`'ın (okuyucu, tekrar)
+   başına mı (6 dosya) yoksa okuyucu başına mı mühürlendiği ve paket 2'nin hangi tekrardan sonra verildiği yazılı değil (md. 94c'deki sıra tek okuma varsayar).
+   **Varsayılan okuma (karar değil; denetim `rapor_sema_117.md` Ö-B8):** S (okuyucu, tekrar) başına olduğundan ve `uzak_hafiza` S'de üretildiğinden `uzak_hafiza.jsonl` (okuyucu, tekrar)
+   başına mühürlenir (6 dosya). Paket 2'nin hangi tekrardan sonra verildiği açık kalır.
+15. **P-4 eşiğinde düşünme payı (1.1.7; md. 140).** "Kestirim + Q-26 düşünme payı 16000'in %70'ini (11 200) aşarsa" der; Q-26'da pay %42–54 aralığındaydı. Hesapta aralığın
+   hangi ucu (ya da ortası) kullanılacağı ve payın çıktıya oranının nasıl kestirime ekleneceği yazılı değil. Varsayılan yazılmadı.
+16. **S girdisinin körlük zinciri (1.1.7a; md. 139; denetim `rapor_sema_117.md` Z-1) — açık; karar yazılmadı.** md. 139 okuyucuya yeni bir girdi açar: sûre sonu talimatı + o tekrarın
+   kendi kilitli blok kayıtlarından aktarılan alanlar. Sorular: (i) bu girdi (talimat dosyası + aktarılan alanlar) §5 izin listesinden, yasak desen taramasından ve sızıntı enjeksiyon
+   testinden geçer mi (izin listesinde S talimatı ayrı dosya olarak yok; denetim Ö-B2); (ii) betiğin yazdığı ya da sonradan doldurulan alanlar (`adres`, `tanima_dogru`, `pasaj`,
+   `turet_gorunum.py` çıktıları: ayet özeti, `cift`, `sira`, K1, `uc_id[]`) S girdisinden çıkar mı; (iii) kilit → S → mekanik B betikleri sırası nasıl olur (md. 138'e göre adres
+   birleştirme kilitten sonra koşar; S'den önce koşar ve S kayıttan alan çekerse `s:a` okuyucuya gider — md. 93a ve §1 "okuyucunun gördüğü hiçbir alan `s:a` taşımaz" kuralının
+   ihlali). Varsayılan yazılmadı; §12-14 ("gereken alanlar") ile birlikte kapanır.
