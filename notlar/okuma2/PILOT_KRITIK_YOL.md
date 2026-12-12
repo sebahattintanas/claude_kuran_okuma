@@ -16,8 +16,8 @@ Dayanaklar: şema taslağı `ONKAYIT_okuma2_sema_taslak.md` 1.1.5, `KUYRUK_okuma
 | K-A1 | Q-50: token adresi `<birim_no>:k` neye dayanır — karara bağlandı (md. 135) | 2 |
 | K-A2 | **YENİ:** okuyucu A ile B'yi ne ayırır (model / rol kartı / tohumlu sıra) + blok başına çağrı tasarımı + sûre sonu işleri — karara bağlandı (md. 136–137, 139–140; B modeli doğrulanmadı) | 3 |
 | K-A3 | **YENİ:** §8 betiklerinin pilot öncesi / pilot sonrası / tüm metin bölünmesi — karara bağlandı (md. 138) | 3 |
-| K-A4 | Q-54: dış bağlam yasak desenleri, 12. enjeksiyon türü, kanarya | 2 |
-| K-A5 | §12-7 + O-1: `tetik_gecerli` tetik başına mı ayet başına mı; `belirsiz` sayımı; K-kaydı ayet başına tek mi çok mu | 2 |
+| K-A4 | Q-54: dış bağlam yasak desenleri, 12. enjeksiyon türü, kanarya — karara bağlandı (md. 142) | 2 |
+| K-A5 | §12-7 + O-1: `tetik_gecerli` tetik başına mı ayet başına mı; `belirsiz` sayımı; K-kaydı ayet başına tek mi çok mu — K-A5a md. 143; K-A5b (K-kaydı sayısı, Seviye 3) açık | 2 / 3 |
 | K-A6 | §12-8: `vakif` adayının okuyucu alanı | 2 / 3 |
 | K-A7 | §12-9: kod kitabı 🜂 tetik listesini içersin mi | 2 |
 | K-A8 | Q-37: eksik değer tanımlarının kural özetine girişi | 2 |
